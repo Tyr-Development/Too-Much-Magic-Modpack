@@ -1,0 +1,5246 @@
+{
+  "status": "owner-approved tier allocation; actual Path candidate 875 compatible Unlimited ranks plus 1 proposed capstone; 0 unallocated; native advancement overlays staged outside live data, engine #923/#924/#875/#940/#945/#947/#948/#949 pending; damage endpoint, capstone and Unlimited equipment scope owner-approved; integrated parser, free trials, Elixir/Metabolism decision and other engine prerequisites remain",
+  "basis": "b5ee6bc0fc44d86ea5161221afbfb3f4f950b12e",
+  "classic_points": 125,
+  "advanced_points": 875,
+  "capstone_points": 1,
+  "proposed_additional_ranks": [
+    {
+      "skill": "adamantine_palm",
+      "ranks": 20
+    },
+    {
+      "skill": "invulnerability",
+      "ranks": 14
+    },
+    {
+      "skill": "soul_piercing_palm",
+      "ranks": 12
+    },
+    {
+      "skill": "heaven_rending_palm",
+      "ranks": 10
+    },
+    {
+      "skill": "mountain_splitting_strike",
+      "ranks": 15
+    },
+    {
+      "skill": "golden_body",
+      "ranks": 10
+    },
+    {
+      "skill": "flowing_counter",
+      "ranks": 10
+    },
+    {
+      "skill": "perfect_metabolism",
+      "ranks": 10
+    },
+    {
+      "skill": "gathering_aura",
+      "ranks": 10
+    },
+    {
+      "skill": "worldly_wisdom",
+      "ranks": 10
+    },
+    {
+      "skill": "spiritual_aegis",
+      "ranks": 8
+    },
+    {
+      "skill": "elemental_fist",
+      "ranks": 10
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "frontier",
+      "minimum_invested": 125,
+      "minimum_skill_ranks": {},
+      "native_advancement": "apotheosis:progression/frontier",
+      "native_combat_criterion": null
+    },
+    {
+      "tier": "ascent",
+      "minimum_invested": 300,
+      "minimum_skill_ranks": {
+        "adamantine_palm": 9,
+        "diamond_body": 6,
+        "boundless_vitality": 6,
+        "wind_step": 6,
+        "mountain_breaking_palm": 5,
+        "boundless_reservoir": 6
+      },
+      "native_advancement": "apotheosis:progression/ascent",
+      "native_combat_criterion": "kill_apothic_invader"
+    },
+    {
+      "tier": "summit",
+      "minimum_invested": 550,
+      "minimum_skill_ranks": {
+        "adamantine_palm": 25,
+        "diamond_body": 17,
+        "boundless_vitality": 17,
+        "wind_step": 17,
+        "mountain_breaking_palm": 13,
+        "boundless_reservoir": 17
+      },
+      "native_advancement": "apotheosis:progression/summit",
+      "native_combat_criterion": "kill_wither"
+    },
+    {
+      "tier": "pinnacle",
+      "minimum_invested": 800,
+      "minimum_skill_ranks": {
+        "adamantine_palm": 41,
+        "diamond_body": 28,
+        "boundless_vitality": 28,
+        "wind_step": 28,
+        "mountain_breaking_palm": 21,
+        "boundless_reservoir": 28
+      },
+      "native_advancement": "apotheosis:progression/pinnacle",
+      "native_combat_criterion": "kill_ender_dragon"
+    }
+  ],
+  "rank_schedules": [
+    {
+      "skill": "flurry_of_blows",
+      "max": 12,
+      "caps": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 9,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 11,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 12,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "shattering_strike",
+      "max": 12,
+      "caps": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 9,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 11,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 12,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "rending_palm",
+      "max": 20,
+      "caps": [
+        6,
+        11,
+        16,
+        20
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 15,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 16,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 19,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 20,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "perfect_precision",
+      "max": 12,
+      "caps": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 9,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 11,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 12,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "perfect_impact",
+      "max": 20,
+      "caps": [
+        6,
+        11,
+        16,
+        20
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 15,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 16,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 19,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 20,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "heavenly_kick",
+      "max": 5,
+      "caps": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 5,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "vampiric_palm",
+      "max": 18,
+      "caps": [
+        6,
+        10,
+        15,
+        18
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 11,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 15,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 16,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "greater_reaping_palm",
+      "max": 7,
+      "caps": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 6,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 7,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "paralyzing_palm",
+      "max": 6,
+      "caps": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 5,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 6,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "far_reaching_palm",
+      "max": 12,
+      "caps": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 9,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 11,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 12,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "adamantine_palm",
+      "max": 60,
+      "caps": [
+        18,
+        33,
+        48,
+        60
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 13,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 14,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 15,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 16,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 17,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 18,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 23,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 24,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 25,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 26,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 27,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 28,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 29,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 30,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 31,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 32,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 33,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 34,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 35,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 36,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 37,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 38,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 39,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 40,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 41,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 42,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 43,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 44,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 45,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 46,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 47,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 48,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 49,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 50,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 51,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 52,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 53,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 54,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 55,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 56,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 57,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 58,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 59,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 60,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "diamond_body",
+      "max": 40,
+      "caps": [
+        12,
+        22,
+        32,
+        40
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 25,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 33,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 34,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 35,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 36,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "adamantine_bones",
+      "max": 9,
+      "caps": [
+        3,
+        5,
+        8,
+        9
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "invulnerability",
+      "max": 16,
+      "caps": [
+        5,
+        9,
+        13,
+        16
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 11,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 14,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 15,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 16,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "boundless_vitality",
+      "max": 40,
+      "caps": [
+        12,
+        22,
+        32,
+        40
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 25,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 33,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 34,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 35,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 36,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "unmovable_mountain",
+      "max": 6,
+      "caps": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 5,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 6,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "immortal_flesh",
+      "max": 12,
+      "caps": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 9,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 11,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 12,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "inner_harmony",
+      "max": 20,
+      "caps": [
+        6,
+        11,
+        16,
+        20
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 15,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 16,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 19,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 20,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "blast_ward",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "spellward",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "alchemical_ward",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "withering_ward",
+      "max": 5,
+      "caps": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 5,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "dragonbreath_ward",
+      "max": 5,
+      "caps": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 5,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "wind_step",
+      "max": 40,
+      "caps": [
+        12,
+        22,
+        32,
+        40
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 25,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 33,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 34,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 35,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 36,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "heavenward_leap",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "flowing_water",
+      "max": 20,
+      "caps": [
+        6,
+        11,
+        16,
+        20
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 15,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 16,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 19,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 20,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "ghost_step",
+      "max": 5,
+      "caps": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 5,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "shadow_form",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "sixth_sense",
+      "max": 2,
+      "caps": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "ascent",
+          "invested": 300
+        }
+      ]
+    },
+    {
+      "skill": "cloud_riding",
+      "max": 5,
+      "caps": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 5,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "mountain_breaking_palm",
+      "max": 30,
+      "caps": [
+        9,
+        17,
+        24,
+        30
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 12,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 18,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 19,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 20,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 21,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 22,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 25,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 26,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 27,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 28,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 29,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 30,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "heavenly_fortune",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "resonant_palm",
+      "max": 5,
+      "caps": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 4,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 5,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "shattering_palm",
+      "max": 3,
+      "caps": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 3,
+          "tier": "summit",
+          "invested": 550
+        }
+      ]
+    },
+    {
+      "skill": "far_reaching_hands",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "bountiful_harvest",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "worldly_fortune",
+      "max": 30,
+      "caps": [
+        9,
+        17,
+        24,
+        30
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 12,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 18,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 19,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 20,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 21,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 22,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 25,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 26,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 27,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 28,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 29,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 30,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "boundless_reservoir",
+      "max": 40,
+      "caps": [
+        12,
+        22,
+        32,
+        40
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 25,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 33,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 34,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 35,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 36,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "eternal_wellspring",
+      "max": 40,
+      "caps": [
+        12,
+        22,
+        32,
+        40
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 25,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 33,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 34,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 35,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 36,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "perfect_efficiency",
+      "max": 20,
+      "caps": [
+        6,
+        11,
+        16,
+        20
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 10,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 11,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 15,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 16,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 19,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 20,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "transcendent_potency",
+      "max": 40,
+      "caps": [
+        12,
+        22,
+        32,
+        40
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 14,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 23,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 24,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 25,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 33,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 34,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 35,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 36,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "arcane_mastery",
+      "max": 45,
+      "caps": [
+        14,
+        25,
+        36,
+        45
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 6,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 7,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 8,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 9,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 10,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 11,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 12,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 13,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 14,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 15,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 16,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 17,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 18,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 19,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 20,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 21,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 22,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 23,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 24,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 25,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 26,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 27,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 28,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 29,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 30,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 31,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 32,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 33,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 34,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 35,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 36,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 37,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 38,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 39,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 40,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 41,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 42,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 43,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 44,
+          "tier": "pinnacle",
+          "invested": 950
+        },
+        {
+          "rank": 45,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "meditative_elixir",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "enlightenment",
+      "max": 18,
+      "caps": [
+        4,
+        9,
+        14,
+        18
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 100
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 150
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 200
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 250
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 350
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 400
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 500
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 11,
+          "tier": "summit",
+          "invested": 600
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 650
+        },
+        {
+          "rank": 13,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 14,
+          "tier": "summit",
+          "invested": 750
+        },
+        {
+          "rank": 15,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 16,
+          "tier": "pinnacle",
+          "invested": 850
+        },
+        {
+          "rank": 17,
+          "tier": "pinnacle",
+          "invested": 900
+        },
+        {
+          "rank": 18,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "soul_piercing_palm",
+      "max": 12,
+      "caps": [
+        4,
+        7,
+        10,
+        12
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 9,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 11,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 12,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "heaven_rending_palm",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "mountain_splitting_strike",
+      "max": 15,
+      "caps": [
+        5,
+        9,
+        12,
+        15
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 4,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 5,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 7,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 8,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 9,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 10,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 11,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 12,
+          "tier": "summit",
+          "invested": 700
+        },
+        {
+          "rank": 13,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 14,
+          "tier": "pinnacle",
+          "invested": 875
+        },
+        {
+          "rank": 15,
+          "tier": "pinnacle",
+          "invested": 950
+        }
+      ]
+    },
+    {
+      "skill": "golden_body",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "flowing_counter",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "perfect_metabolism",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "gathering_aura",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "worldly_wisdom",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    },
+    {
+      "skill": "spiritual_aegis",
+      "max": 8,
+      "caps": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 8,
+          "tier": "pinnacle",
+          "invested": 800
+        }
+      ]
+    },
+    {
+      "skill": "elemental_fist",
+      "max": 10,
+      "caps": [
+        3,
+        6,
+        8,
+        10
+      ],
+      "ranks": [
+        {
+          "rank": 1,
+          "tier": "frontier",
+          "invested": 125
+        },
+        {
+          "rank": 2,
+          "tier": "frontier",
+          "invested": 175
+        },
+        {
+          "rank": 3,
+          "tier": "frontier",
+          "invested": 225
+        },
+        {
+          "rank": 4,
+          "tier": "ascent",
+          "invested": 300
+        },
+        {
+          "rank": 5,
+          "tier": "ascent",
+          "invested": 375
+        },
+        {
+          "rank": 6,
+          "tier": "ascent",
+          "invested": 450
+        },
+        {
+          "rank": 7,
+          "tier": "summit",
+          "invested": 550
+        },
+        {
+          "rank": 8,
+          "tier": "summit",
+          "invested": 625
+        },
+        {
+          "rank": 9,
+          "tier": "pinnacle",
+          "invested": 800
+        },
+        {
+          "rank": 10,
+          "tier": "pinnacle",
+          "invested": 875
+        }
+      ]
+    }
+  ],
+  "spiritual_rank_requirements": [
+    {
+      "skill": "arcane_mastery",
+      "from_rank": 26,
+      "enlightenment_rank": 8
+    },
+    {
+      "skill": "arcane_mastery",
+      "from_rank": 37,
+      "enlightenment_rank": 14
+    },
+    {
+      "skill": "transcendent_potency",
+      "from_rank": 33,
+      "enlightenment_rank": 14
+    },
+    {
+      "skill": "spiritual_aegis",
+      "from_rank": 8,
+      "enlightenment_rank": 14
+    }
+  ],
+  "choice_groups": [
+    {
+      "id": "tyr_progression:unlimited/elemental_fist",
+      "compatible_paid_ranks": 10,
+      "requires_classic": "tyr_progression:classic/stunning_palm",
+      "activation": "toggle",
+      "alternatives": [
+        {
+          "id": "flame_fist",
+          "native_reference": "apothic_attributes:fire_damage",
+          "proposed_max": 91.77,
+          "status": "authored in nonshipping candidate"
+        },
+        {
+          "id": "frost_fist",
+          "native_reference": "apothic_attributes:cold_damage",
+          "proposed_max": 91.77,
+          "status": "authored in nonshipping candidate"
+        },
+        {
+          "id": "thunder_fist",
+          "native_reference": "apotheosis thunderstruck",
+          "proposed_max_chain_damage": 8,
+          "requires_engine": true,
+          "status": "authored in nonshipping candidate"
+        }
+      ]
+    }
+  ],
+  "reachability": [
+    {
+      "tier": "frontier",
+      "start": 125,
+      "reachable": 396,
+      "nominal": 396,
+      "next_threshold": 300,
+      "foundations": {
+        "adamantine_palm": 18,
+        "diamond_body": 12,
+        "boundless_vitality": 12,
+        "wind_step": 12,
+        "mountain_breaking_palm": 9,
+        "boundless_reservoir": 12
+      }
+    },
+    {
+      "tier": "ascent",
+      "start": 396,
+      "reachable": 623,
+      "nominal": 623,
+      "next_threshold": 550,
+      "foundations": {
+        "adamantine_palm": 33,
+        "diamond_body": 22,
+        "boundless_vitality": 22,
+        "wind_step": 22,
+        "mountain_breaking_palm": 17,
+        "boundless_reservoir": 22
+      }
+    },
+    {
+      "tier": "summit",
+      "start": 623,
+      "reachable": 831,
+      "nominal": 831,
+      "next_threshold": 800,
+      "foundations": {
+        "adamantine_palm": 48,
+        "diamond_body": 32,
+        "boundless_vitality": 32,
+        "wind_step": 32,
+        "mountain_breaking_palm": 24,
+        "boundless_reservoir": 32
+      }
+    },
+    {
+      "tier": "pinnacle",
+      "start": 831,
+      "reachable": 1000,
+      "nominal": 1000,
+      "next_threshold": 1000,
+      "foundations": {
+        "adamantine_palm": 60,
+        "diamond_body": 40,
+        "boundless_vitality": 40,
+        "wind_step": 40,
+        "mountain_breaking_palm": 30,
+        "boundless_reservoir": 40
+      }
+    }
+  ]
+}
