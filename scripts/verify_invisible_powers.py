@@ -50,7 +50,7 @@ def main() -> None:
     require("ProgressionMod.java", "VirtualElytra.register(modBus)",
             "PassivePowerNetwork::register")
     require("runtime/NewbieMode.java", "VirtualElytra.reconcile(player,true)")
-    require("runtime/ClassAbilities.java", "if (changed) VirtualElytra.reconcile(p,true)")
+    require("runtime/BuiltinModes.java", "afterToggle(ServerPlayer p", "VirtualElytra.reconcile(p,true)")
     require("runtime/ProgressionEvents.java", "PassivePowers.forget(player)")
     require("network/ProgressionMenuNetwork.java", "VirtualElytra.reconcile(player,true)")
     require("mixin/VirtualElytraItemExtensionMixin.java",
@@ -75,18 +75,23 @@ def main() -> None:
     require("runtime/MutationPowers.java",
             "return new MobEffectInstance(effect,240,amp,true,false,false)",
             "holder.value().createModifiers", "effect.applyEffectTick")
-    require("runtime/EffectRuntime.java", "addTransientModifier(")
+    require("runtime/AttributeRuntime.java", "addTransientModifier(",
+            "addOrReplacePermanentModifier(", "HealthModifierPolicy.owns(",
+            "HealthModifierPolicy.clamp(")
     # Finite buffs/debuffs remain ordinary potion effects with visible icons.
-    require("runtime/MechanicalEffects.java",
-            "target.addEffect(new MobEffectInstance(holder,duration,amp,true,false,true))",
-            "status_on_hit", "status_on_hurt", "health_threshold_status", "status_pulse",
-            "MobEffects.GLOWING")
+    require("runtime/StatusRuntime.java",
+            "target.addEffect(new MobEffectInstance(holder,policy.duration(),policy.amplifier(),true,false,true))",
+            "holder.value().isInstantenous()")
+    require("runtime/BuiltinCapabilities.java",
+            "status_on_hit", "status_on_hurt", "health_threshold_status", "status_pulse")
+    require("runtime/capabilities/ReactiveNative.java", "StatusRuntime.apply(")
+    require("runtime/capabilities/AreaNative.java", "StatusRuntime.apply(", "MobEffects.GLOWING")
     require("runtime/forms/LichEffects.java",
             "p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE")
     require("runtime/ElixirRuntime.java",
             "p.addEffect(new MobEffectInstance(holder,buff.ticks(),buff.amplifier()))")
-    require("runtime/ClassAbilities.java",
-            "new MobEffectInstance(MobEffects.BLINDNESS", "new MobEffectInstance(MobEffects.WITHER")
+    require("runtime/OrdealRuntime.java", "new MobEffectInstance(MobEffects.BLINDNESS")
+    require("runtime/capabilities/WitheringStareNative.java", "new MobEffectInstance(MobEffects.WITHER")
     require("data/HunterMutationPolicy.java",
             "moddedEffectWhitelist.contains(effectId)", "!effectBlacklist.contains(effectId)")
     print("PASS #532: permanent powers stay out of the effect map; finite status effects remain native")

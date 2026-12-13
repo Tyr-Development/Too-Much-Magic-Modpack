@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "sourceRepository": "heatwaveqc/Too-Much-Magic-Modpack",
+  "sourcePR": 887,
+  "sourceCommit": "4ae02c2bd17222d0bdc04c635c2782c2a6214865",
+  "sourceBase": "4675ce623c2a72d82f1e5d9849088a102f9a16b6",
+  "destination": "Tyr-Progression",
+  "state": "inactive exact source staging",
+  "ownerDecision": "2026-12-01: encounters owned by Progression because of Newbie integration",
+  "files": [
+    {
+      "path": ".github/workflows/encounter-balance-research.yml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/.github/workflows/encounter-balance-research.yml",
+      "category": "reference",
+      "sha": "f3477f9246dd3f70f07bce6ddabb0f809695a29a",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/EconomyMod.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/EconomyMod.java",
+      "category": "reference",
+      "sha": "2e1d356646ff5c11332d12e75668e0047e6e4162",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/ApotheosisEncounterBridge.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/ApotheosisEncounterBridge.java",
+      "category": "engine",
+      "sha": "ac2b8f49d77fe10f5ff4e83e940fc81740d1d920",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/BornInChaosTierBridge.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/BornInChaosTierBridge.java",
+      "category": "engine",
+      "sha": "263dc09d9566a6e7a1708b544d90832a75addb8d",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterEvents.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterEvents.java",
+      "category": "engine",
+      "sha": "346da4ca0ea053365b899008a4a607d881e8a6bb",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicy.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicy.java",
+      "category": "engine",
+      "sha": "55c1173f8ee18e7e821cac793a33697716904611",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/ApotheosisEncounterTierMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/ApotheosisEncounterTierMixin.java",
+      "category": "engine",
+      "sha": "7b13e015dcff904e433a3123b7aa8376bb5718de",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosBadFeelingMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosBadFeelingMixin.java",
+      "category": "engine",
+      "sha": "ca7ad20f61f300d4a85865304f020246103c01d6",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosPinnacleSpawnMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosPinnacleSpawnMixin.java",
+      "category": "engine",
+      "sha": "0e643d6f0dcf186e4022eafb9a0c9636f19c00e8",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerDamageMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerDamageMixin.java",
+      "category": "engine",
+      "sha": "899b6a11ddf31430a04ee6ca5689427938a3f8b8",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerHurtMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerHurtMixin.java",
+      "category": "engine",
+      "sha": "d8662b140021f56119bd16ec52daeb9930431b27",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerTickMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosStalkerTickMixin.java",
+      "category": "engine",
+      "sha": "b3d578f396d9121605e62609aa469a728a0b3079",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosSummitSpawnMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosSummitSpawnMixin.java",
+      "category": "engine",
+      "sha": "e5c793c3bdac41a1c594a633178d9dad82f7b1ea",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosTerrifyingPresenceMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosTerrifyingPresenceMixin.java",
+      "category": "engine",
+      "sha": "f556f0e475cfee52f89e6576fa6341f7910892fa",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/BornChaosWarningSoundMixin.java",
+      "category": "engine",
+      "sha": "3b94dd8183dce3bb8153dd143cc7c01345354e8e",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/EconomyEnchantingMixinPlugin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/EconomyEnchantingMixinPlugin.java",
+      "category": "reference",
+      "sha": "361438dc0889ced634ec25350706d6281aa326ba",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/GraveyardHordeEncounterMixin.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/main/java/io/github/heatwaveqc/tmm/economy/mixin/GraveyardHordeEncounterMixin.java",
+      "category": "engine",
+      "sha": "1e1263b5cf47463cc59786ca8bf95dd5264cc8a2",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/assets/apotheosis/lang/en_us.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/src/main/resources/assets/apotheosis/lang/en_us.json",
+      "category": "reference",
+      "sha": "12a5edba446f70a9a262ab887d0e650923a87d40",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/ascent.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/ascent.json",
+      "category": "pack-data",
+      "sha": "26b13883471f8ded3aec21a9f88425244491432c",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/frontier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/frontier.json",
+      "category": "pack-data",
+      "sha": "80d6445c1c39bdeb1b79c8e31f1f4016ac50e3b2",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/native_rate.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/native_rate.json",
+      "category": "pack-data",
+      "sha": "0789f66e46c4b1fb8f24ff2cf33caf2f017565a4",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/pinnacle.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/pinnacle.json",
+      "category": "pack-data",
+      "sha": "5346064c37decfab2b9ef1f2536ef9045ba6a0e6",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/summit.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/compat/economy/src/main/resources/data/tmm/tags/entity_type/encounters/summit.json",
+      "category": "pack-data",
+      "sha": "173bff52c3742960e06cf8e9b472fbb17c08ca8a",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/main/resources/tmm_economy.mixins.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/src/main/resources/tmm_economy.mixins.json",
+      "category": "reference",
+      "sha": "2510950fd0863e361733aacdb2bd4b9438a2309b",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/src/test/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicyTest.java",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/engine/compat/economy/src/test/java/io/github/heatwaveqc/tmm/economy/encounters/EncounterPolicyTest.java",
+      "category": "engine",
+      "sha": "153a318fcefccb6721022a4438618209038f6d58",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "config/mowziesmobs-common.toml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/config/mowziesmobs-common.toml",
+      "category": "pack-data",
+      "sha": "46dedb5a65906f6eae9665d7b7c73f531c25b178",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "docs/qa/ENCOUNTER-TIERS-886.md",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/docs/qa/ENCOUNTER-TIERS-886.md",
+      "category": "reference",
+      "sha": "09cad64ce5cb9c6d9546ed2acc7882701d9f595c",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "docs/qa/encounter-balance-2026-11-29.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/docs/qa/encounter-balance-2026-11-29.json",
+      "category": "reference",
+      "sha": "c0f0d0e20f1258c7fa8c276b17860410323ea0ff",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "index.toml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/index.toml",
+      "category": "reference",
+      "sha": "3a7a269c770f21235fa1df6d6c957ea24c4dde3a",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/apotheosis/advancement/progression/frontier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/apotheosis/advancement/progression/frontier.json",
+      "category": "pack-data",
+      "sha": "51cbcdfb752c92f98fa931015861fde29a1741e2",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/baby_skeleton_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/baby_skeleton_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "3ec731c47e090ff987950443201bb6bd4a3056b0",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/baby_spider_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/baby_spider_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "08299a2c846d7de288199d9007c46dc4c69c826a",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/barrel_zombie_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/barrel_zombie_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "ccdda6cd7d066e1ed8b928d1abb122812d62d94c",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/bloody_gadfly_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/bloody_gadfly_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "8e8b82edeccd8be86e68ad503a8c4aa928727f06",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/bone_imp_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/bone_imp_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "c6913bce1e12ec070c9828d3e24b863423f7256f",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/bonescaller_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/bonescaller_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "e13316b15c491f12e53104cea05ae5091d352403",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/dark_vortex_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/dark_vortex_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "3eb4d29dc71f21c9c060369d1e648cd02493c11a",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/decaying_zombie_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/decaying_zombie_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "33a4e0f24be27a12cf626311dfa2691432e4b035",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/decrepit_skeleton_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/decrepit_skeleton_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "700b9f1c3fcaa8d49838ec49efc32c710158e386",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/door_knight_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/door_knight_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "1ea1976d2c7146e421355f55e3b422972ce36b90",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/dread_hound_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/dread_hound_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "398b77e2609ae717ade08014ebbdb656f80ce02e",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/fallen_chaos_knight_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/fallen_chaos_knight_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "2dedba162571b270dd843078ce6e33d8e4c66ed0",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/firelight_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/firelight_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "1c92102b21b58fb6910f0d087bd6f47d719ec7da",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/mother_spider_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/mother_spider_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "235b5feb2f2e937c5dff177bb1e8f76026ea6b84",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/phantom_creeper_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/phantom_creeper_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "941add2aced9b06a468fc355d51c5902b3038406",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/restless_spirit_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/restless_spirit_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "bde6753842dc8730ae096dbe39f47a3ee29f72be",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/siamese_skeletons_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/siamese_skeletons_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "f988156d25b6b9b2761fa11fd4a418dd43b283d2",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/skeleton_demoman_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/skeleton_demoman_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "8116ec9e639ea09d3724899bc2bc55456aca0f04",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/skeleton_thrasher_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/skeleton_thrasher_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "2e43aa713f9967f7516b5f55f65f55485dc0f1b1",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/spirit_guide_assistant_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/spirit_guide_assistant_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "4aa480ac5d1714880bfbd7ca0ed8dcee114f8b05",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/spirit_guide_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/spirit_guide_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "3c9712483f2648f678931af04283d90c08237fa0",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/spiritof_chaos_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/spiritof_chaos_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "cc1c097a02d0954880e3fdc56fb2990e620242ae",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/swarmer_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/swarmer_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "638a8aadc634a1e6c6daa794ef710cb4a437edfb",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_bruiser_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_bruiser_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "3df517f2f3df6da329b9db3054bc1f007a022e1d",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_clown_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_clown_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "c1c6646dfc6549515796f0a8fbd2f8dba181d0d3",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_fisherman_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_fisherman_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "fd7896d76a0708362eb51f46769a68d058db8d99",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_lumberjack_biome_modifier.json",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/pack-data/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_lumberjack_biome_modifier.json",
+      "category": "pack-data",
+      "sha": "613b015af1fac10ee73bbb3bcd85bd1a68ad3e69",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "pack.toml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/pack.toml",
+      "category": "reference",
+      "sha": "e815b4b869ae0bb6f5742e3af602937718b9b005",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "scripts/audit_encounter_balance.py",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/scripts/audit_encounter_balance.py",
+      "category": "reference",
+      "sha": "43cce752fbccb7fd8be52b22163e05e646de6d26",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "tests/test_encounter_balance.py",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/tests/test_encounter_balance.py",
+      "category": "reference",
+      "sha": "6bbdbd1e9dbb172a9f295672b727537f1b002520",
+      "mode": "100644",
+      "changed": true
+    },
+    {
+      "path": "compat/economy/build.gradle",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/build.gradle",
+      "category": "reference",
+      "sha": "274f621c39d75bf3267fa29089d17443170858c6",
+      "mode": "100644",
+      "changed": false
+    },
+    {
+      "path": "compat/economy/gradle.properties",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/gradle.properties",
+      "category": "reference",
+      "sha": "13d2847134397d2ecfb9d7e515c0aa3652e2eff9",
+      "mode": "100644",
+      "changed": false
+    },
+    {
+      "path": "compat/economy/src/main/resources/META-INF/neoforge.mods.toml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/src/main/resources/META-INF/neoforge.mods.toml",
+      "category": "reference",
+      "sha": "daa794f0d08676e1314de419e0094364d4119898",
+      "mode": "100644",
+      "changed": false
+    },
+    {
+      "path": "compat/economy/LICENSE",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/LICENSE",
+      "category": "reference",
+      "sha": "b6266ded4f7fa777f510d8c9743f0cfdef106238",
+      "mode": "100644",
+      "changed": false
+    },
+    {
+      "path": "compat/economy/THIRD_PARTY_NOTICES.md",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/compat/economy/THIRD_PARTY_NOTICES.md",
+      "category": "reference",
+      "sha": "51da61b7ebe143188ff11408e14308efd9dad8be",
+      "mode": "100644",
+      "changed": false
+    },
+    {
+      "path": "mods/apotheosis.pw.toml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/mods/apotheosis.pw.toml",
+      "category": "reference",
+      "sha": "0a30251972f008e26c6034ee37d733377797750d",
+      "mode": "100644",
+      "changed": false
+    },
+    {
+      "path": "mods/placebo.pw.toml",
+      "staged": "compat/progression/design/migration-inputs/encounters-886/reference/mods/placebo.pw.toml",
+      "category": "reference",
+      "sha": "21de0d0288f4b5d0d79e82e693e012dca7ddf13b",
+      "mode": "100644",
+      "changed": false
+    }
+  ]
+}

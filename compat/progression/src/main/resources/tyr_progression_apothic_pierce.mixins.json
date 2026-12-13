@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "io.github.heatwaveqc.tyr.progression.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ApothicScopedArmorPierceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

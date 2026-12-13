@@ -11,7 +11,8 @@ public final class MilestoneFeedback {
     private MilestoneFeedback() {}
 
     public record Notice(String milestoneId,String title,int current,int total,
-                         boolean complete,boolean discovered) {
+                         boolean complete,boolean discovered,int criterionIndex) {
+        public Notice(String milestoneId,String title,int current,int total,boolean complete,boolean discovered){this(milestoneId,title,current,total,complete,discovered,0);}
         public String message() {
             if(complete)return "Challenge complete: "+title;
             return (discovered?"Challenge discovered: ":"Challenge: ")+title+
@@ -40,7 +41,7 @@ public final class MilestoneFeedback {
                 int oldCount=Math.min(criterion.count(),before.criterionCount(key));
                 int newCount=Math.min(criterion.count(),after.criterionCount(key));
                 if(newCount<=oldCount)continue;
-                var n=new Notice(m.id(),label(m),newCount,criterion.count(),completed,oldCount==0);
+                var n=new Notice(m.id(),label(m),newCount,criterion.count(),completed,oldCount==0,i);
                 if(completed && finished==null)finished=n;
                 if(!completed && partial==null)partial=n;
             }
@@ -48,7 +49,7 @@ public final class MilestoneFeedback {
             // 'after' prerequisite becomes true on a later server event.
             if(completed && finished==null){
                 var criterion=m.criteria().getLast();
-                finished=new Notice(m.id(),label(m),criterion.count(),criterion.count(),true,false);
+                finished=new Notice(m.id(),label(m),criterion.count(),criterion.count(),true,false,m.criteria().size()-1);
             }
         }
         return finished!=null?finished:partial;
@@ -64,7 +65,7 @@ public final class MilestoneFeedback {
                 int n=Math.min(criterion.count(),
                     current.criterionCount(ProgressionMath.counterKey(m.id(),i)));
                 if(n<criterion.count())return new Notice(m.id(),label(m),
-                    n,criterion.count(),false,n==0);
+                    n,criterion.count(),false,n==0,i);
             }
         }
         return null;

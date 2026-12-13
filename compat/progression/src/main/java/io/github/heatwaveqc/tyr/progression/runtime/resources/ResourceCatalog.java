@@ -11,7 +11,6 @@ import java.util.*;
 public final class ResourceCatalog {
     private ResourceCatalog(){}
     public static final int MAX_PER_PATH=16,MAX_DEFINITIONS=256,MAX_RULES=32;
-    private static volatile Map<String,Spec> active=Map.of();
     public record Rule(String event,ResourcePolicy.Operation operation,int amount,int perUnit,
                        Condition<ServerPlayer> when){}
     public record Spec(String id,String path,int capacity,int initial,boolean resetOnDeath,
@@ -22,8 +21,7 @@ public final class ResourceCatalog {
             return (int)Math.min(ResourcePolicy.MAX,(long)capacity+(long)Math.max(0,rank)*capacityPerRank);
         }
     }
-    public static Map<String,Spec> current(){return active;}
-    public static void install(Map<String,Spec> next){active=Map.copyOf(next);}
+    public static Map<String,Spec> current(){return io.github.heatwaveqc.tyr.progression.data.PathRegistry.snapshot().catalogs().resources();}
     public static Map<String,Spec> parse(Map<String,JsonObject> paths,Map<String,Definition.Path> definitions){
         var out=new TreeMap<String,Spec>();
         for(var entry:paths.entrySet()){

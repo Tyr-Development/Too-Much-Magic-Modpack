@@ -14,7 +14,9 @@ public final class RitualSettlement {
         if(rule==null)return false;
         if(rule.band().repeat()==0&&MxpService.inspect(player).firstCompletions().contains("ritual:"+rule.family()))return false;
         try {
-            return MxpService.ritual(player,rule.family(),receipt.transaction(),rule.band().first(),rule.band().repeat()).accepted();
+            var status=MxpService.ritual(player,rule.family(),receipt.transaction(),rule.band().first(),rule.band().repeat());
+            MagicAffinityReceipts.publish(player,"tyr_progression:ritual",receipt.transaction(),status,NativeMagicIdentity.ritual(receipt.recipeId()));
+            return status.accepted();
         } catch(RuntimeException e){
             MxpMod.LOGGER.error("MXP ritual settlement failed ({})",receipt.recipeId(),e);
             return false;

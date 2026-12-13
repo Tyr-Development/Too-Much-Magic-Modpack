@@ -15,6 +15,7 @@ public final class PrimalPaidCast {
     private static final class Scope {
         final ServerPlayer player; final ItemStack wand;
         MultiSourcePayment payment;
+        io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity identity;
         boolean consuming,accepted,valid=true;
         Scope(ServerPlayer player,ItemStack wand){this.player=player;this.wand=wand;}
     }
@@ -27,9 +28,21 @@ public final class PrimalPaidCast {
         try{
             InteractionResultHolder<ItemStack> result=original.get();
             if(s.valid&&s.accepted&&s.payment!=null&&s.payment.complete()&&result.getResult().consumesAction())
-                NativePaidSources.credit(p,"primalmagick:mana",s.payment.nominal(),MxpSourceConfig.PRIMAL_CENTIMANA_POOL.get(),s.payment.actual());
+                NativePaidSources.credit(p,"primalmagick:mana",s.payment.nominal(),MxpSourceConfig.PRIMAL_CENTIMANA_POOL.get(),s.payment.actual(),s.identity);
             return result;
         }finally{ACTIVE.remove();}
+    }
+    /** The exact package actually invoked by native wand.use, not the payment source list. */
+    public static void castPackage(Object spellPackage,net.minecraft.world.level.Level level,net.minecraft.world.entity.LivingEntity player,ItemStack wand,Runnable original){
+        Scope s=ACTIVE.get();
+        boolean paidScope=s!=null&&s.player==player&&s.wand==wand&&s.accepted;
+        // Independent evidence: no change to the accepted paid settlement identity.
+        var paidIdentity=paidScope&&player instanceof ServerPlayer p&&MxpPlayerPolicy.eligible(p)
+            ?NativeMagicIdentity.primal(spellPackage):null;
+        var observed=PrimalDirectCast.capture(spellPackage,level,player);
+        original.run(); // exceptions never publish an observation
+        if(paidScope)s.identity=paidIdentity;
+        PrimalDirectCast.completed(level,player,observed);
     }
     public static boolean consume(Player player,ItemStack wand,Object sources,java.util.function.BooleanSupplier original){
         Scope s=ACTIVE.get();

@@ -84,7 +84,25 @@ public final class UtilityEffects {
     }
     public static void crops(ServerPlayer p,BlockDropsEvent event){
         if(!usable(p)||event.isCanceled()||event.getBlockEntity()!=null||!(event.getState().getBlock() instanceof CropBlock crop)||!crop.isMaxAge(event.getState()))return;
-        for(var a:EffectRuntime.active(p)){
+        // Snapshot native drops: additive configured yield never sees its own output or the legacy bonus.
+        var active=EffectRuntime.active(p);
+        for(var drop:List.copyOf(event.getDrops())){
+            var stack=drop.getItem();if(stack.isEmpty())continue;
+            double rate=0,cap=0;
+            for(var a:active){
+                var fx=a.effect();
+                if(!fx.type().equals("harvest_yield")||!Selectors.block(fx.selector(),event.getState())||
+                    !Selectors.item(fx.weapon(),event.getTool())||!Selectors.item(fx.params().get("produce"),stack))continue;
+                rate+=fx.amountPerRank()*a.rank();cap=Math.max(cap,MechanicalSpec.number(fx.params(),"max_bonus",5,0,10));
+            }
+            if(rate<=0||cap<=0)continue;
+            int extra=LootBonusMath.harvestExtra(stack.getCount(),Math.min(rate,cap),p.getRandom().nextDouble());
+            int size=Math.max(1,stack.getMaxStackSize());
+            while(extra>0){int count=Math.min(size,extra);extra-=count;
+                event.getDrops().add(new ItemEntity(event.getLevel(),drop.getX(),drop.getY(),drop.getZ(),stack.copyWithCount(count)));
+            }
+        }
+        for(var a:active){
             var fx=a.effect();if(!fx.type().equals("crop_bonus")||!Selectors.block(fx.selector(),event.getState())||
                 !Selectors.item(fx.weapon(),event.getTool())||!roll(p,a))continue;
             for(var drop:event.getDrops()){

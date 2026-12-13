@@ -1,6 +1,10 @@
 package io.github.heatwaveqc.tyr.progression.runtime.forms;
 
 import io.github.heatwaveqc.tyr.progression.foundation.NativeAttackScope;
+import io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity;
+import io.github.heatwaveqc.tyr.progression.data.MagicAffinityCatalog.Action;
+import io.github.heatwaveqc.tyr.progression.mxp.hooks.MagicAffinityReceipts;
+import java.util.List;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
@@ -33,7 +37,13 @@ public final class NativeBiteContext {
            source.getDirectEntity()!=p||!source.is(DamageTypes.PLAYER_ATTACK))return original.get();
         if(!(WOLF.equals(kind)&&wolf(p)||VAMPIRE.equals(kind)&&JawrFormState.present(p,"vampire")))
             return original.get();
-        return SCOPE.around(kind,p,target,source,original);
+        boolean accepted=SCOPE.around(kind,p,target,source,original);
+        // Only the native, pinned, form-verified ability hurt call; never hunger,
+        // passive feeding, ordinary attacks or a failed damage attempt.
+        if(accepted)MagicAffinityReceipts.observe(p,new MagicActionIdentity("witchery",
+            List.of(new Action("ability",WOLF.equals(kind)?"witchery:bite":"witchery:drink_blood")),
+            MagicActionIdentity.Evidence.NATIVE_EFFECT_ACCEPTED));
+        return accepted;
     }
     public static String kind(ServerPlayer p,LivingEntity target,DamageSource source){
         return SCOPE.kind(p,target,source);

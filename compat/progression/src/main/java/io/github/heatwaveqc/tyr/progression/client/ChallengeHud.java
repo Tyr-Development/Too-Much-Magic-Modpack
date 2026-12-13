@@ -36,7 +36,7 @@ public final class ChallengeHud {
         var g=event.getGuiGraphics();
         int width=Math.min(208,g.guiWidth()/2-12);
         if(width<80)return;
-        int right=g.guiWidth()-8,left=right-width,bottom=g.guiHeight()-58;
+        int right=g.guiWidth()-8,left=right-width,bottom=MxpGainHud.challengeBottom(g.guiWidth(),g.guiHeight(),g.guiHeight()-58);
         // Primary lane nearest the lower-right; later independent lanes above it.
         for(var row:rows){
             String progress=row.total()>1?row.current()+"/"+row.total():"";

@@ -12,8 +12,11 @@ public final class NativePaidSources {
     private NativePaidSources(){}
     public static boolean eligible(ServerPlayer p){return MxpMod.active()&&MxpPlayerPolicy.eligible(p);}
     public static void credit(ServerPlayer p,String source,double nominal,double pool,double actual){
+        credit(p,source,nominal,pool,actual,null);
+    }
+    public static void credit(ServerPlayer p,String source,double nominal,double pool,double actual,io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity identity){
         if(!eligible(p)||!PaymentReceiptPolicy.positive(nominal)||!PaymentReceiptPolicy.positive(pool)||!PaymentReceiptPolicy.positive(actual))return;
-        try{MxpService.resource(p,source,source+":"+UUID.randomUUID(),nominal,pool,actual);}
+        try{MagicAffinityReceipts.resource(p,source,source+":"+UUID.randomUUID(),nominal,pool,actual,identity);}
         catch(RuntimeException e){MxpMod.LOGGER.warn("{} MXP receipt rejected: {}",source,e.toString());}
     }
     public static final class Hex {
@@ -33,7 +36,8 @@ public final class NativePaidSources {
             try{
                 long remaining=run.getAsLong();
                 if(s.valid&&remaining<=0&&ObservedPayment.funded(s.paid,s.price))
-                    credit(p,"hexcasting:media",s.nominal,MxpSourceConfig.HEX_MEDIA_POOL.get(),s.paid);
+                    credit(p,"hexcasting:media",s.nominal,MxpSourceConfig.HEX_MEDIA_POOL.get(),s.paid,
+                    io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.of("hexcasting",io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.Evidence.PAID_CAST));
                 return remaining;
             }finally{CURRENT.remove();}
         }
@@ -74,7 +78,8 @@ public final class NativePaidSources {
             if(!(caster instanceof ServerPlayer p)||!eligible(p)||MxpSourceConfig.ROOTS_TERRA_POOL.get()<=0){run.run();return;}
             Scope outer=CURRENT.get();if(outer!=null){outer.valid=false;run.run();return;}
             Scope s=new Scope(p);CURRENT.set(s);
-            try{run.run();if(s.valid)credit(p,"rootsclassic:terra",s.nominal,MxpSourceConfig.ROOTS_TERRA_POOL.get(),s.debit);}
+            try{run.run();if(s.valid)credit(p,"rootsclassic:terra",s.nominal,MxpSourceConfig.ROOTS_TERRA_POOL.get(),s.debit,
+                    io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.of("rootsclassic",io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.Evidence.PAID_EFFECT_RETURN));}
             finally{CURRENT.remove();}
         }
         public static double before(Object mana){return CURRENT.get()==null?Double.NaN:MxpReflect.number(MxpReflect.call(mana,"getMana"));}
@@ -153,14 +158,14 @@ public final class NativePaidSources {
             if(!(totem instanceof ItemStack stack)||stack.isEmpty())return null;
             return new Wallet(false,stack,MxpReflect.number(MxpReflect.staticCall(ENERGY,"currentSouls",stack)));
         }
-        public static void cast(net.minecraft.world.entity.LivingEntity caster,Runnable run){
+        public static void cast(net.minecraft.world.entity.LivingEntity caster,Object spell,ItemStack wand,Runnable run){
             if(!(caster instanceof ServerPlayer p)||!MxpPlayerPolicy.eligible(p)){run.run();return;}
             Scope outer=CURRENT.get();if(outer!=null){outer.valid=false;run.run();return;}
             Scope s=new Scope(p);CURRENT.set(s);
             try{
                 run.run();
                 if(s.valid&&s.finished&&ObservedPayment.funded(s.paid,s.expected)){
-                    credit(p,"goety:soul_energy",s.nominal,MxpSourceConfig.GOETY_SOUL_POOL.get(),s.paid);
+                    credit(p,"goety:soul_energy",s.nominal,MxpSourceConfig.GOETY_SOUL_POOL.get(),s.paid,NativeMagicIdentity.goety(spell,wand));
                     rebate(s);
                 }
             }finally{CURRENT.remove();}

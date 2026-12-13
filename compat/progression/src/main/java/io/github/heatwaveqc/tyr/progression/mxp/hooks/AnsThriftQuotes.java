@@ -59,8 +59,14 @@ public final class AnsThriftQuotes {
             Object raw=MxpReflect.field(owner,"PLANS");
             Object data=MxpReflect.staticCall("io.redspace.ironsspellbooks.api.magic.MagicData","getPlayerMagicData",p);
             if(!(raw instanceof Map<?,?> plans)||data==null)return quote;
-            Object prior=MxpReflect.field(plans.get(data),"quote");
-            if(prior==null)return quote;
+            Object plan=plans.get(data);
+            Object frame=MxpReflect.staticCall("com.otectus.arsnspells.casting.IronsCastLifecycle","current");
+            if(MxpReflect.field(frame,"player")!=p||MxpReflect.field(frame,"data")!=data||
+                !Boolean.TRUE.equals(MxpReflect.field(frame,"owns")))return quote;
+            Object spellId=MxpReflect.call(MxpReflect.field(frame,"spell"),"getSpellId");
+            if(!(spellId instanceof String id)||!id.equals(MxpReflect.field(plan,"spellId")))return quote;
+            Object prior=MxpReflect.field(plan,"quote");
+            if(prior==null||!"IRONS_MANA".equals(String.valueOf(MxpReflect.call(MxpReflect.call(prior,"origin"),"unit"))))return quote;
             // A plan with no marker deliberately has the native price.
             double frozen=marker(prior);
             return AnsThriftMath.validFactor(frozen)?transform(quote,"IRONS_MANA",frozen):quote;
@@ -95,6 +101,9 @@ public final class AnsThriftQuotes {
             // Never transform a quote already carrying our marker (even a malformed marker).
             double existing=marker(quote);
             if(existing!=1)return quote;
+            Object existingSteps=MxpReflect.call(quote,"breakdown");
+            if(!(existingSteps instanceof List<?> existingList)||
+                existingList.stream().anyMatch(step->AnsThriftMath.MARKER.equals(MxpReflect.call(step,"id"))))return quote;
             Object origin=MxpReflect.call(quote,"origin");
             Object rawSteps=MxpReflect.call(quote,"breakdown");
             Object rawLegs=MxpReflect.call(quote,"legs");

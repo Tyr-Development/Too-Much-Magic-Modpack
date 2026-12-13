@@ -59,11 +59,20 @@ public final class CharmRuntime {
         try{return Long.parseLong(ProgressionApi.mode(p,COOLDOWN,"0"));}
         catch(NumberFormatException invalid){return 0;}
     }
+    public static double bonusReach(ServerPlayer p){
+        return Math.min(8,io.github.heatwaveqc.tyr.progression.runtime.ActiveEffects.type(p,"charm_range_bonus").stream()
+            .mapToDouble(a->a.effect().amountPerRank()*a.rank()).sum());
+    }
+    private static int effectiveCooldown(ServerPlayer p,int base){
+        double reduction=io.github.heatwaveqc.tyr.progression.runtime.ActiveEffects.type(p,"charm_cooldown_reduction").stream()
+            .mapToDouble(a->a.effect().amountPerRank()*a.rank()).sum();
+        return Math.max(1,base-(int)Math.min(base-1,reduction));
+    }
     public static boolean attempt(ServerPlayer p,Mob mob,java.util.function.BooleanSupplier permission){
         if(!MxpPlayerPolicy.eligible(p)
             ||!p.isAlive()||NewbieMode.isNewbie(p)||!p.getMainHandItem().isEmpty()
             ||mob.level()!=p.level()||!supported(mob)
-            ||!p.canInteractWithEntity(mob,0)||!p.hasLineOfSight(mob)||charmed(mob)
+            ||!p.canInteractWithEntity(mob,bonusReach(p))||!p.hasLineOfSight(mob)||charmed(mob)
             ||io.github.heatwaveqc.tyr.progression.runtime.taming.TamingRuntime.hasCompanionReceipt(mob))return false;
         long now=now(mob);
         if(!CharmPolicy.cooldownReady(now,cooldown(p)))return false;
@@ -76,7 +85,7 @@ public final class CharmRuntime {
             if((spec.sneaking()&&!p.isCrouching())||!Selectors.entity(fx.selector(),mob))continue;
             if(!permission.getAsBoolean())return false;
             long expiry=CharmPolicy.until(now,CharmPolicy.DURATION);
-            long nextUse=CharmPolicy.until(now,spec.cooldown());
+            long nextUse=CharmPolicy.until(now,effectiveCooldown(p,spec.cooldown()));
             if(spec.cost()>0&&!PathResources.spend(p,spec.resource(),spec.cost(),
                 "charm/"+mob.getUUID()+"/"+now))continue;
             // All target and affordability checks precede mutation. This changes
@@ -86,6 +95,7 @@ public final class CharmRuntime {
             mob.setTarget(null);
             mob.getNavigation().stop();
             mob.setAggressive(false);
+            ProgressionApi.recordExternal(p,"tyr_progression:charm_succeeded");
             p.displayClientMessage(Component.literal("Charmed "+mob.getDisplayName().getString()+" for 30 seconds."),true);
             return true;
         }

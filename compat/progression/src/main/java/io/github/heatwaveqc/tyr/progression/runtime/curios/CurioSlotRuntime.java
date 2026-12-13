@@ -30,10 +30,13 @@ public final class CurioSlotRuntime {
      * vanilla advancement, including acquisition during Newbie. No replayed
      * activity signals, ordinary XP awards or arbitrary milestone completion. */
     private static void replayAcquisition(ServerPlayer player) {
-        var core = PathRegistry.get(BaselinePaths.CORE);
-        if (core == null || PathRegistry.channel(core.id()) == null || !PathRegistry.eligible(player,core.id())) return;
+        var snapshot = PathRegistry.snapshot();
+        var core = snapshot.paths().get(BaselinePaths.CORE);
+        var config = snapshot.economy().channels();
+        var catalog = snapshot.economy().catalog();
+        if (core == null || !config.paths().containsKey(core.id()) || !snapshot.access().eligible(player,core.id())) return;
         var ledger = player.getData(ProgressionAttachments.LEDGER.get());
-        var track = ChannelEngine.view(ledger,core,PathRegistry.config());
+        var track = ChannelEngine.view(ledger,core,config,catalog);
         if (!track.joined() || track.completed(FIRST_BOOK.toString())) return;
         var milestone = core.milestones().stream().filter(m -> m.id().equals(FIRST_BOOK.toString())).findFirst().orElse(null);
         if (milestone == null || milestone.xp() != 0 || milestone.points() != 0 || milestone.fixedRewardXp() != 0
@@ -44,8 +47,8 @@ public final class CurioSlotRuntime {
         var collected = ProgressionMath.collectMilestoneCriteria(core,track,signal);
         if (collected.criterionCount(ProgressionMath.counterKey(milestone.id(),0)) < 1) return;
         var completed = ProgressionMath.completeMilestone(collected,milestone);
-        var next = ChannelEngine.ownership(ledger,core,completed,PathRegistry.config());
-        player.setData(ProgressionAttachments.LEDGER.get(),next.withEconomy(next.economy().withAchievement(milestone.id())));
+        var next = ChannelEngine.ownership(ledger,core,completed,config);
+        player.setData(ProgressionAttachments.LEDGER.get(),next.withEconomy(next.economy().withAchievement(milestone.id()),catalog));
     }
 
     public static void reconcile(ServerPlayer player, List<EffectRuntime.Active> effects) {

@@ -106,7 +106,10 @@ public final class VampireEffects {
         finally{DRINKING.remove();}
     }
     private static void applyFeedingGain(ServerPlayer p,Balance before,int amount,int sourceDebit,IntConsumer original){
-        double fraction=rate(p,"jawr_feeding_bonus");
+        // General Wellspring and native feeding ranks share one existing bounded bonus.
+        double fraction=rate(p,"jawr_feeding_bonus")+
+            io.github.heatwaveqc.tyr.progression.runtime.MagicSkillRuntime.contribution(
+                p,"magic_resource_recovery","witchery:player_blood",1);
         original.accept(amount);
         if(fraction<=0||!eligible(p))return;
         Balance after=read(p);

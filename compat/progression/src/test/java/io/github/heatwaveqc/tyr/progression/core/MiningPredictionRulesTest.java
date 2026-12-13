@@ -27,4 +27,15 @@ class MiningPredictionRulesTest {
         assertThrows(IllegalArgumentException.class,()->MiningPredictionRules.encode(java.util.Collections.nCopies(129,rule)));
         assertTrue(MiningPredictionRules.decode("").isEmpty());
     }
+    @Test void advancedFloorAndExclusionsPreserveDragonFlatProjection(){
+        var flat=new Rule("flat","#minecraft:mineable/pickaxe","dragon_claw",30,false,false);
+        var nativeTool=new Rule("native","#minecraft:mineable/pickaxe","test:tool",0,true,true,"#test:reserved");
+        var floor=new Rule("native_speed","test:trial","test:tool",1200000,true,true);
+        var all=List.of(flat,nativeTool,floor);
+        assertEquals(java.util.Set.copyOf(all),java.util.Set.copyOf(MiningPredictionRules.decode(MiningPredictionRules.encode(all))));
+        assertEquals(List.of(flat),MiningPredictionRules.decode("flat\t#minecraft:mineable/pickaxe\tdragon_claw\t30.0\t0\t0"));
+        assertTrue(MiningPredictionRules.excluded(nativeTool.exclusions(),"#test:reserved"::equals));
+        assertFalse(MiningPredictionRules.excluded(nativeTool.exclusions(),"#test:other"::equals));
+        assertThrows(IllegalArgumentException.class,()->new Rule("flat","*","dragon_claw",30,false,false,"#test:reserved"));
+    }
 }

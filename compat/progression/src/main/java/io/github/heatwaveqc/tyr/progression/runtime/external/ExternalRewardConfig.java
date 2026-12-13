@@ -12,16 +12,13 @@ import net.minecraft.server.packs.resources.ResourceManager;
 
 /** Reloadable, strict declarative external-reward offers; no client price input. */
 public final class ExternalRewardConfig {
-    private static volatile Map<String, ExternalRewardPolicy.Offer> active = Map.of();
     private static final String DIR = "tyr_progression/external_rewards/";
     private ExternalRewardConfig() {}
 
-    public static Map<String, ExternalRewardPolicy.Offer> current() { return active; }
-    public static ExternalRewardPolicy.Offer get(String id) { return active.get(id); }
-
-    public static void install(Map<String, ExternalRewardPolicy.Offer> verified) {
-        active = Map.copyOf(verified);
+    public static Map<String, ExternalRewardPolicy.Offer> current(){
+        return io.github.heatwaveqc.tyr.progression.data.PathRegistry.snapshot().catalogs().externalOffers();
     }
+    public static ExternalRewardPolicy.Offer get(String id){return current().get(id);}
 
     public static Map<String, ExternalRewardPolicy.Offer> parse(ResourceManager manager) {
         Map<String, ExternalRewardPolicy.Offer> result = new HashMap<>();

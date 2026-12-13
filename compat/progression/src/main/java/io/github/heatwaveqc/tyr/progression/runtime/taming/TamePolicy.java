@@ -43,7 +43,7 @@ public final class TamePolicy {
             throw new IllegalArgumentException("Tame requires explicit entity ID/tag and no numeric rank effect");
         var p=fx.params();
         for(String key:p.keySet())if(!Set.of("resource","resource_cost","requires_milestone",
-            "requires_sprinting","passive").contains(key))
+            "requires_sprinting","passive","trial_milestone").contains(key))
             throw new IllegalArgumentException("Unknown tame parameter "+key);
         return new Spec(p.getOrDefault("resource",""),Integer.parseInt(p.getOrDefault("resource_cost","0")));
     }

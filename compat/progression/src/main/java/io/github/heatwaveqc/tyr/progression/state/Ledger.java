@@ -2,6 +2,7 @@ package io.github.heatwaveqc.tyr.progression.state;
 
 import io.github.heatwaveqc.tyr.progression.core.ExperienceEconomy;
 import io.github.heatwaveqc.tyr.progression.data.ExperienceEconomyRuntime;
+import io.github.heatwaveqc.tyr.progression.data.ExperienceEconomyConfig;
 import io.github.heatwaveqc.tyr.progression.model.XpChannel;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
@@ -39,8 +40,11 @@ public record Ledger(Map<String, Track> paths, Map<String, Wallet> wallets,
      * Other independent native channels retain their prior wallet until cutover.
      */
     public Wallet wallet(String id) {
+        return wallet(id,ExperienceEconomyRuntime.current());
+    }
+    public Wallet wallet(String id,ExperienceEconomyConfig.Catalog catalog) {
         Wallet stored = wallets.get(id);
-        var spec=ExperienceEconomyRuntime.current().systems().get(id);
+        var spec=catalog.systems().get(id);
         if (spec==null || !economy.currentXp().containsKey(id)) return stored;
         BigDecimal total = economy.currentXp().get(id);
         BigDecimal goal = spec.xpPerPoint();
@@ -65,17 +69,23 @@ public record Ledger(Map<String, Track> paths, Map<String, Wallet> wallets,
         return new Ledger(copy,wallets,payments,economy);
     }
     public Ledger withWallet(String id,Wallet wallet) {
+        return withWallet(id,wallet,ExperienceEconomyRuntime.current());
+    }
+    public Ledger withWallet(String id,Wallet wallet,ExperienceEconomyConfig.Catalog catalog) {
         // MXP's former mutable rank/points record must not be persisted again
         // once the generic current-XP ledger is authoritative.
-        if (ExperienceEconomyRuntime.current().systems().containsKey(id)
+        if (catalog.systems().containsKey(id)
                 && economy.currentXp().containsKey(id)) return this;
         var copy = new HashMap<>(wallets);copy.put(id,wallet);
         return new Ledger(paths,copy,payments,economy);
     }
     public Ledger withEconomy(ExperienceEconomy.Ledger state) {
+        return withEconomy(state,ExperienceEconomyRuntime.current());
+    }
+    public Ledger withEconomy(ExperienceEconomy.Ledger state,ExperienceEconomyConfig.Catalog catalog) {
         var copy = new HashMap<>(wallets);
         for(String id:state.currentXp().keySet())
-            if(ExperienceEconomyRuntime.current().systems().containsKey(id))
+            if(catalog.systems().containsKey(id))
                 copy.remove(id);
         return new Ledger(paths,copy,payments,state);
     }

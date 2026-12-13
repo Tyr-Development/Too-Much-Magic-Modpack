@@ -1,0 +1,20 @@
+name: Encounter balance exact-pin research (NO GAME BOOT)
+on:
+  pull_request:
+    paths:
+      - 'scripts/audit_encounter_balance.py'
+      - '.github/workflows/encounter-balance-research.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Inspect exact-pin spawn and escalation controls
+        run: python scripts/audit_encounter_balance.py

@@ -10,6 +10,13 @@ public final class SkillGraph {
     public record Connection(String parent,String child,boolean alternative){}
     public record Graph(TreeLayout.Layout layout,List<Connection> connections){}
     public static Graph arrange(List<Skill> skills,int columns,int w,int h,int gapX,int gapY){
+        return arrangeInternal(skills,columns,w,h,gapX,gapY,false);
+    }
+    /** Lane order is passed as rank by the presentation caller; ties retain authored order. */
+    public static Graph arrangeGrouped(List<Skill> skills,int columns,int w,int h,int gapX,int gapY){
+        return arrangeInternal(skills,columns,w,h,gapX,gapY,true);
+    }
+    private static Graph arrangeInternal(List<Skill> skills,int columns,int w,int h,int gapX,int gapY,boolean grouped){
         if(skills.size()>4096||columns<1||columns>32)throw new IllegalArgumentException("Graph too large");
         var remaining=new LinkedHashMap<String,Skill>();var placed=new HashSet<String>();
         for(var skill:skills)if(remaining.putIfAbsent(skill.id(),skill)!=null)throw new IllegalArgumentException("Duplicate skill");
@@ -24,10 +31,10 @@ public final class SkillGraph {
         int depth=0;
         while(!remaining.isEmpty()){
             var ready=remaining.values().stream().filter(skill->placed.containsAll(skill.required())&&placed.containsAll(skill.alternatives()))
-                .sorted(Comparator.comparingInt(Skill::rank).thenComparing(Skill::id)).toList();
+                .sorted(grouped?Comparator.comparingInt(Skill::rank):Comparator.comparingInt(Skill::rank).thenComparing(Skill::id)).toList();
             if(ready.isEmpty())throw new IllegalArgumentException("Cyclic graph");
             int firstRank=ready.getFirst().rank();
-            var row=ready.stream().filter(skill->skill.rank()==firstRank).limit(columns).toList();
+            var row=ready.stream().filter(skill->grouped||skill.rank()==firstRank).limit(columns).toList();
             for(var skill:row){
                 nodes.add(new TreeLayout.Node(skill.id(),depth));
                 placed.add(skill.id());remaining.remove(skill.id());

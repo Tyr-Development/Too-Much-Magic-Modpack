@@ -20,7 +20,7 @@ public final class GrowthEffects {
     private static final int MAX_PENDING=256;
     private record CropKey(ServerLevel level,BlockPos pos){}
     private record CropReceipt(ServerPlayer player,BonemealEvent event,int count,int age){}
-    private record BreedReceipt(ServerPlayer player,BabyEntitySpawnEvent event,long tick){}
+    private record BreedReceipt(ServerPlayer player,BabyEntitySpawnEvent event,long tick,Set<String> paths){}
     private static final Map<CropKey,CropReceipt> CROPS=new HashMap<>();
     private static final Set<CropKey> AMBIGUOUS=new HashSet<>();
     private static final List<BreedReceipt> BREEDS=new ArrayList<>();
@@ -31,8 +31,13 @@ public final class GrowthEffects {
         if(event.isCanceled()||!(event.getCausedByPlayer() instanceof ServerPlayer p)
             ||!usable(p)||!(event.getParentA() instanceof Animal)||!(event.getParentB() instanceof Animal)
             ||event.getChild()==null||BREEDS.size()>=MAX_PENDING)return;
-        if(EffectRuntime.active(p).stream().noneMatch(a->Set.of("breeding_cooldown","baby_growth").contains(a.effect().type())))return;
-        BREEDS.add(new BreedReceipt(p,event,p.serverLevel().getGameTime()));
+        if(!io.github.heatwaveqc.tyr.progression.mxp.hooks.MxpPlayerPolicy.eligible(p))return;
+        var paths=io.github.heatwaveqc.tyr.progression.data.PathRegistry.all().values().stream()
+            .filter(path->io.github.heatwaveqc.tyr.progression.core.ProgressionApi.track(p,path.id()).joined()&&
+                io.github.heatwaveqc.tyr.progression.data.PathRegistry.eligible(p,path.id()))
+            .map(path->path.id()).collect(java.util.stream.Collectors.toUnmodifiableSet());
+        if(paths.isEmpty()&&EffectRuntime.active(p).stream().noneMatch(a->Set.of("breeding_cooldown","baby_growth").contains(a.effect().type())))return;
+        BREEDS.add(new BreedReceipt(p,event,p.serverLevel().getGameTime(),paths));
     }
     public static void bonemeal(BonemealEvent event){
         if(event.isCanceled()||!(event.getLevel() instanceof ServerLevel level))return;
@@ -77,7 +82,8 @@ public final class GrowthEffects {
     }
     private static void finishBreed(ServerTickEvent.Post tick,BreedReceipt r,Set<UUID> done){
         var p=r.player();var e=r.event();var level=p.serverLevel();
-        if(p.server!=tick.getServer()||!usable(p)||e.isCanceled()
+        if(p.server!=tick.getServer()||!usable(p)||e.isCanceled()||
+            !io.github.heatwaveqc.tyr.progression.mxp.hooks.MxpPlayerPolicy.eligible(p)
             ||level.getGameTime()-r.tick()<0||level.getGameTime()-r.tick()>1
             ||!(e.getParentA() instanceof Animal first)||!(e.getParentB() instanceof Animal second)
             ||first==second||first.level()!=level||second.level()!=level||first.getAge()<=0||second.getAge()<=0
@@ -93,5 +99,8 @@ public final class GrowthEffects {
         }
         if(cooldown>0){first.setAge(MechanicalSpec.fasterTimer(first.getAge(),cooldown));second.setAge(MechanicalSpec.fasterTimer(second.getAge(),cooldown));}
         if(growth>0)child.setAge(-MechanicalSpec.fasterTimer(-child.getAge(),growth));
+        // Record only after evaluating preexisting benefits; the unlock cannot modify its qualifying birth.
+        io.github.heatwaveqc.tyr.progression.core.ProgressionApi.recordFiltered(p,
+            Selectors.entityAction("animal_bred",child),path->r.paths().contains(path.id()));
     }
 }

@@ -39,6 +39,7 @@ public final class ClientPowerSnapshot {
         receivedAt = player.tickCount;
     }
 
+    public static boolean leased(LivingEntity player,String id){return active(player,id)&&PassivePowerLease.valid(receivedAt,player.tickCount);}
     public static boolean active(LivingEntity player, String id) {return valid(player)&&active.contains(id);}
     public static int mutation(LivingEntity player,String id){return valid(player)?mutations.getOrDefault(id,-1):-1;}
     public static java.util.List<io.github.heatwaveqc.tyr.progression.core.MiningPredictionRules.Rule> mining(LivingEntity player){return valid(player)&&PassivePowerLease.valid(receivedAt, player.tickCount)?mining:java.util.List.of();}

@@ -18,7 +18,7 @@ public abstract class GoetySoulPaymentMixin {
     private static final String RESULTS="MagicResults(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lcom/Polarice3/Goety/api/magic/ISpell;)V";
     @WrapMethod(method=RESULTS,require=0,remap=false)
     private void tmm$cast(ItemStack stack,Level level,LivingEntity caster,@Coerce Object spell,Operation<Void> original){
-        NativePaidSources.Goety.cast(caster,()->original.call(stack,level,caster,spell));
+        NativePaidSources.Goety.cast(caster,spell,stack,()->original.call(stack,level,caster,spell));
     }
     @WrapOperation(method=RESULTS,at=@At(value="INVOKE",target="Lcom/Vivideru/Goety/common/magic/SpellTypeDamage;cast(Lcom/Polarice3/Goety/api/magic/ISpell;Ljava/lang/Runnable;)V"),require=0,remap=false)
     private void tmm$effect(@Coerce Object spell,Runnable effect,Operation<Void> original){

@@ -100,6 +100,8 @@ public final class Eligibility {
             case "time_window" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.time(node.get("start").getAsInt(),node.get("end").getAsInt());
             case "moon_phase" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.moon(node.get("phase").getAsInt());
             case "nearby_block" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.nearbyBlock(node.get("target").getAsString(),node.get("radius").getAsInt(),node.has("minimum")?node.get("minimum").getAsInt():1);
+            case "standing_on" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.standingOn(node.get("target").getAsString());
+            case "sunlight" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.sunlight(Comparison.fromKey(node.get("comparison").getAsString()),node.get("value").getAsDouble());
             case "weather" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.weather(node.get("value").getAsString());
             case "player_state" -> io.github.heatwaveqc.tyr.progression.foundation.ContextConditions.state(node.get("state").getAsString(),
                 !node.has("value")||node.get("value").getAsBoolean());
@@ -114,6 +116,7 @@ public final class Eligibility {
                 node.get("provider").getAsString(),Comparison.fromKey(node.get("comparison").getAsString()),node.get("value").getAsInt());
             case "vampire_blood_fraction" -> io.github.heatwaveqc.tyr.progression.runtime.forms.NativeFormConditions.blood(
                 Comparison.fromKey(node.get("comparison").getAsString()),node.get("value").getAsDouble());
+            case "dragon_blessed" -> io.github.heatwaveqc.tyr.progression.runtime.forms.NativeFormConditions::blessed;
             case "dragon_growth" -> io.github.heatwaveqc.tyr.progression.runtime.forms.NativeFormConditions.growth(
                 Comparison.fromKey(node.get("comparison").getAsString()),node.get("value").getAsDouble());
             case "dragon_species" -> {

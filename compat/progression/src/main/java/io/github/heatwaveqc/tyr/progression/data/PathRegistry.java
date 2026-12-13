@@ -8,12 +8,20 @@ import io.github.heatwaveqc.tyr.progression.compat.physiology.NativePhysiologyGa
 import io.github.heatwaveqc.tyr.progression.compat.physiology.NativePhysiologyPolicy;
 import io.github.heatwaveqc.tyr.progression.compat.physiology.NativePhysiologyPolicy.Form;
 import io.github.heatwaveqc.tyr.progression.model.Definition;
+import io.github.heatwaveqc.tyr.progression.foundation.CapabilityRegistry;
+import io.github.heatwaveqc.tyr.progression.foundation.EffectIndex;
+import io.github.heatwaveqc.tyr.progression.runtime.EffectHandlers;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
 import java.util.HashMap;
 import java.util.Map;
+import io.github.heatwaveqc.tyr.progression.runtime.external.ExternalRewardPolicy;
+import io.github.heatwaveqc.tyr.progression.runtime.resources.ResourceCatalog;
+import java.util.List;
+import java.util.Set;
+import java.util.Objects;
 import com.google.gson.JsonObject;
 import io.github.heatwaveqc.tyr.progression.model.XpChannel;
 import io.github.heatwaveqc.tyr.progression.foundation.Condition;
@@ -21,115 +29,162 @@ import net.minecraft.server.level.ServerPlayer;
 
 /** data/<namespace>/tyr_progression/paths/<name>.json -> <namespace>:<name>. */
 public final class PathRegistry extends SimpleJsonResourceReloadListener {
-    private static volatile Map<String,Definition.Path> active = Map.of();
-    private static volatile NativePhysiologyPolicy.Rules nativeCompatibilityRules =
-        NativePhysiologyGateway.withApprovedPairData(Map.of());
-
-    /** The last fully validated data reload, shared by join and native-form preflight. */
-    public static NativePhysiologyPolicy.Rules nativeCompatibilityRules() {
-        return nativeCompatibilityRules;
+    /** Immutable path admission, ownership gates and activation metadata. */
+    public record Access(PathCompatibility.Rules compatibility,NativePhysiologyPolicy.Rules nativeCompatibility,
+        Map<String,String> enrollmentModes,Map<String,PotionEnrollmentTrigger> potionTriggers,
+        Map<GateKey,Condition<ServerPlayer>> gates,Map<GateKey,ActivationSpec> activations,
+        Map<GateKey,Condition<ServerPlayer>> purchaseGates,Map<GateKey,RankPurchaseGate> rankPurchaseGates,
+        Map<GateKey,List<Condition<ServerPlayer>>> liveRankGates){
+        public Access{
+            Objects.requireNonNull(compatibility);Objects.requireNonNull(nativeCompatibility);
+            enrollmentModes=Map.copyOf(enrollmentModes);potionTriggers=Map.copyOf(potionTriggers);
+            gates=Map.copyOf(gates);activations=Map.copyOf(activations);
+            purchaseGates=Map.copyOf(purchaseGates);rankPurchaseGates=Map.copyOf(rankPurchaseGates);
+            liveRankGates=freezeLists(liveRankGates);
+        }
+        static Access empty(){return new Access(new PathCompatibility.Rules(Map.of(),Map.of()),
+            NativePhysiologyGateway.withApprovedPairData(Map.of()),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of());}
+        private boolean test(ServerPlayer player,GateKey key){
+            var condition=gates.get(key);return condition!=null&&condition.test(player);
+        }
+        public boolean eligible(ServerPlayer player,String path){return test(player,new GateKey(path,"",-1));}
+        public boolean skillEligible(ServerPlayer player,String path,String skill){
+            return eligible(player,path)&&test(player,new GateKey(path,skill,-1));
+        }
+        public boolean effectEligible(ServerPlayer player,String path,String skill,int index){
+            return skillEligible(player,path,skill)&&test(player,new GateKey(path,skill,index));
+        }
+        public ActivationSpec activation(String path,String skill){return activations.get(new GateKey(path,skill,-1));}
+        public int effectiveRank(ServerPlayer p,String path,String skill,int owned){
+            var schedule=liveRankGates.get(new GateKey(path,skill,-1));
+            return schedule==null?owned:io.github.heatwaveqc.tyr.progression.foundation.LiveRankGate.prefix(schedule,p,owned);
+        }
+        public boolean liveRankPurchaseEligible(ServerPlayer p,String path,String skill,int owned){
+            var schedule=liveRankGates.get(new GateKey(path,skill,-1));
+            return schedule==null||io.github.heatwaveqc.tyr.progression.foundation.LiveRankGate.canPurchase(schedule,p,owned);
+        }
     }
-    private static volatile PathCompatibility.Rules compatibility =
-            new PathCompatibility.Rules(Map.of(),Map.of());
-    public static boolean canCoexist(String first,String second) {
-        return compatibility.canCoexist(active,first,second);
+    /** Independent channel/ledger configuration and its validated source gates. */
+    public record Economy(ChannelConfig channels,ExperienceEconomyConfig.Catalog catalog,
+        Map<String,TrainingXpSpec> training,Map<String,HunterXpPolicy> hunterXp,
+        Map<String,Condition<ServerPlayer>> economyGates,Map<SourceKey,Condition<ServerPlayer>> sourceGates){
+        public Economy{
+            Objects.requireNonNull(channels);Objects.requireNonNull(catalog);
+            training=Map.copyOf(training);hunterXp=Map.copyOf(hunterXp);
+            economyGates=Map.copyOf(economyGates);sourceGates=Map.copyOf(sourceGates);
+        }
+        static Economy empty(){return new Economy(ChannelConfig.empty(),ExperienceEconomyConfig.tmmDefault(),Map.of(),Map.of(),Map.of(),Map.of());}
     }
-    private static volatile Map<String,String> enrollmentModes = Map.of();
-    private static volatile Map<String,PotionEnrollmentTrigger> potionTriggers = Map.of();
-    private static volatile Map<String,HunterXpPolicy> hunterXpPolicies = Map.of();
-    public static Map<String,HunterXpPolicy> computedXp(){return hunterXpPolicies;}
-    public static HunterXpPolicy hunterXp(String path) { var c=channel(path);return c==null?null:hunterXpPolicies.get(c.id()); }
-    private static volatile Map<String,HunterMutationPolicy> mutationPolicies = Map.of();
-    public static HunterMutationPolicy hunterMutationPolicy(String path) { return mutationPolicies.get(path); }
-    public static Map<String,HunterMutationPolicy> mutationPolicies(){return mutationPolicies;}
-    public static Map<String,PotionEnrollmentTrigger> potionTriggers() { return potionTriggers; }
-    public static String enrollment(String path) { return enrollmentModes.getOrDefault(path,"admin"); }
-
-    private static volatile ChannelConfig channelConfig=ChannelConfig.empty();
-    public static XpChannel channel(String path) { return channelConfig.paths().get(path); }
-    public static XpChannel economy(String id) { return channelConfig.channels().get(id); }
-    public static ChannelConfig config(){return channelConfig;}
-    public static ExperienceEconomyConfig.Catalog economyCatalog(){
-        return ExperienceEconomyRuntime.current();
+    /** Path-owned declarations used by enrollment, progression receipts and presentation. */
+    public record Content(Map<String,HunterMutationPolicy> mutations,Map<String,TimedEnrollment> timed,
+        Map<String,FoodRite> foodRites,Map<String,EntityOfferingSpec> entityOfferings,Map<String,MasteryCompletion> masteryCompletions,
+        Map<String,List<AdvancementCriterionGrant>> criterionGrants,Map<GateKey,PresentationSpec> presentations,
+        Map<String,Map<String,Set<String>>> generatedTrials,Map<String,List<ChallengeHudSpec.Lane>> challengeHuds,
+        Map<String,List<HeightFallTrialSpec>> heightFallTrials,Map<String,List<ObservedTrialSpec>> observedTrials){
+        public Content{
+            mutations=Map.copyOf(mutations);timed=Map.copyOf(timed);foodRites=Map.copyOf(foodRites);entityOfferings=Map.copyOf(entityOfferings);
+            masteryCompletions=Map.copyOf(masteryCompletions);criterionGrants=freezeLists(criterionGrants);
+            presentations=Map.copyOf(presentations);
+            var generated=new HashMap<String,Map<String,Set<String>>>();
+            generatedTrials.forEach((path,tools)->{
+                var copied=new HashMap<String,Set<String>>();
+                tools.forEach((tool,blocks)->copied.put(tool,Set.copyOf(blocks)));
+                generated.put(path,Map.copyOf(copied));
+            });
+            generatedTrials=Map.copyOf(generated);
+            challengeHuds=freezeLists(challengeHuds);heightFallTrials=freezeLists(heightFallTrials);observedTrials=freezeLists(observedTrials);
+        }
+        static Content empty(){return new Content(Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of(),Map.of());}
     }
-    public static Map<String,XpChannel> economies(){return channelConfig.channels();}
-    private static volatile Map<String,TrainingXpSpec> training=Map.of();
-    public static Map<String,TrainingXpSpec> trainingXp(){return training;}
-
+    private static <K,V> Map<K,List<V>> freezeLists(Map<K,List<V>> input){
+        var copy=new HashMap<K,List<V>>();input.forEach((key,value)->copy.put(key,List.copyOf(value)));return Map.copyOf(copy);
+    }
+    public record Catalogs(Map<String,ExternalRewardPolicy.Offer> externalOffers,Map<String,ResourceCatalog.Spec> resources){
+        public Catalogs{externalOffers=Map.copyOf(externalOffers);resources=Map.copyOf(resources);}
+        static Catalogs empty(){return new Catalogs(Map.of(),Map.of());}
+    }
+    /** One accepted generation: the structural index and every dependent path catalog. */
+    public record Snapshot(Map<String,Definition.Path> paths,CapabilityRegistry.Compiled<EffectHandlers.Handler> capabilities,
+                           EffectIndex effectIndex,Access access,Economy economy,Content content,Catalogs catalogs){
+        public Snapshot(Map<String,Definition.Path> paths,CapabilityRegistry.Compiled<EffectHandlers.Handler> capabilities){
+            this(paths,capabilities,null,Access.empty(),Economy.empty(),Content.empty(),Catalogs.empty());
+        }
+        public Snapshot{
+            paths=Map.copyOf(paths);Objects.requireNonNull(capabilities);
+            Objects.requireNonNull(access);Objects.requireNonNull(economy);Objects.requireNonNull(content);Objects.requireNonNull(catalogs);
+            effectIndex=EffectIndex.buildMulti(paths,capabilities::routesOfType);
+        }
+        static Snapshot empty(){return new Snapshot(Map.of(),CapabilityRegistry.Compiled.empty());}
+    }
+    private static final Snapshot EMPTY=Snapshot.empty();
+    public static Snapshot snapshot(){
+        var snapshot=ConfigurationRuntime.snapshot();return snapshot==null?EMPTY:snapshot;
+    }
     private record SourceKey(String system,int index) {}
-    private static volatile Map<String,Condition<ServerPlayer>> economyGates=Map.of();
-    private static volatile Map<SourceKey,Condition<ServerPlayer>> sourceGates=Map.of();
-    public static boolean economyEligible(ServerPlayer player,String id){
-        if(ExperienceEconomyRuntime.current().systems().containsKey(id))
-            return economy(id)!=null;
-        if(XpChannel.MXP.equals(id))return economy(id)!=null;
-        var condition=economyGates.get(id);return condition!=null&&condition.test(player);
-    }
-    public static boolean sourceEligible(ServerPlayer player,String id,int index){
-        var condition=sourceGates.get(new SourceKey(id,index));return condition!=null&&condition.test(player);
-    }
     private record GateKey(String path,String skill,int index) {}
-    private static volatile Map<GateKey,ActivationSpec> activations=Map.of();
-    private static volatile Map<GateKey,Condition<ServerPlayer>> purchaseGates=Map.of();
-    private static volatile Map<GateKey,RankPurchaseGate> rankPurchaseGates=Map.of();
-    private static volatile Map<String,java.util.List<AdvancementCriterionGrant>> criterionGrants=Map.of();
-    public static Map<String,java.util.List<AdvancementCriterionGrant>> criterionGrants(){return criterionGrants;}
-    public static RankPurchaseGate nextRankPurchaseGate(ServerPlayer p,String path,String skill){
-        int owned=io.github.heatwaveqc.tyr.progression.core.ProgressionApi.track(p,path).skillRank(skill);
-        return rankPurchaseGates.get(new GateKey(path,skill,owned));
-    }
-    private static volatile Map<GateKey,PresentationSpec> presentations=Map.of();
-    public static boolean purchaseEligible(ServerPlayer p,String path,String skill){
-        var gate=purchaseGates.get(new GateKey(path,skill,-1));
-        if(!skillEligible(p,path,skill)||gate==null||!gate.test(p))return false;
-        var rankGate=nextRankPurchaseGate(p,path,skill);
-        return rankGate==null||rankGate.condition().test(p);
-    }
-    public static PresentationSpec presentation(String path,String skill){
-        return presentations.getOrDefault(new GateKey(path,skill,-1),PresentationSpec.empty());
-    }
-    public static ActivationSpec activation(String path,String skill){return activations.get(new GateKey(path,skill,-1));}
-    private static volatile Map<GateKey,Condition<ServerPlayer>> gates=Map.of();
-    private static boolean test(ServerPlayer player,GateKey key) {
-        var condition=gates.get(key);
-        return condition!=null && condition.test(player);
-    }
-    public static boolean eligible(ServerPlayer player,String path) {
-        return test(player,new GateKey(path,"",-1));
-    }
-    public static boolean skillEligible(ServerPlayer player,String path,String skill) {
-        return eligible(player,path) && test(player,new GateKey(path,skill,-1));
-    }
-    public static boolean effectEligible(ServerPlayer player,String path,String skill,int index) {
-        return skillEligible(player,path,skill) && test(player,new GateKey(path,skill,index));
-    }
-
     public record FoodRite(FoodRiteSpec spec,Condition<ServerPlayer> conditions){}
     public record MasteryCompletion(String milestone,String event,Condition<ServerPlayer> condition){}
-    private static volatile Map<String,MasteryCompletion> masteryCompletions=Map.of();
-    public static Map<String,MasteryCompletion> masteryCompletions(){return masteryCompletions;}
-    private static volatile Map<String,FoodRite> foodRites=Map.of();
-    public static Map<String,FoodRite> foodRites(){return foodRites;}
-    private static volatile Map<String,TimedEnrollment> timedEnrollments=Map.of();
-    public static Map<String,TimedEnrollment> timedEnrollments(){return timedEnrollments;}
-
-    public PathRegistry() { super(new Gson(), "tyr_progression/paths"); }
-    public static Definition.Path get(String id) { return active.get(id); }
-    public static Map<String,Definition.Path> all() { return active; }
-
+    public static NativePhysiologyPolicy.Rules nativeCompatibilityRules(){return snapshot().access().nativeCompatibility();}
+    public static boolean canCoexist(String first,String second){
+        var s=snapshot();return s.access().compatibility().canCoexist(s.paths(),first,second);
+    }
+    public static Map<String,HunterXpPolicy> computedXp(){return snapshot().economy().hunterXp();}
+    public static HunterXpPolicy hunterXp(String path){
+        var s=snapshot();var c=s.economy().channels().paths().get(path);return c==null?null:s.economy().hunterXp().get(c.id());
+    }
+    public static HunterMutationPolicy hunterMutationPolicy(String path){return snapshot().content().mutations().get(path);}
+    public static Map<String,HunterMutationPolicy> mutationPolicies(){return snapshot().content().mutations();}
+    public static Map<String,PotionEnrollmentTrigger> potionTriggers(){return snapshot().access().potionTriggers();}
+    public static String enrollment(String path){return snapshot().access().enrollmentModes().getOrDefault(path,"admin");}
+    public static XpChannel channel(String path){return config().paths().get(path);}
+    public static XpChannel economy(String id){return config().channels().get(id);}
+    public static ChannelConfig config(){return snapshot().economy().channels();}
+    public static ExperienceEconomyConfig.Catalog economyCatalog(){return ExperienceEconomyRuntime.current();}
+    public static Map<String,XpChannel> economies(){return config().channels();}
+    public static Map<String,TrainingXpSpec> trainingXp(){return snapshot().economy().training();}
+    public static boolean economyEligible(ServerPlayer player,String id){
+        var economy=snapshot().economy();
+        if(economy.catalog().systems().containsKey(id)||XpChannel.MXP.equals(id))
+            return economy.channels().channels().containsKey(id);
+        var condition=economy.economyGates().get(id);return condition!=null&&condition.test(player);
+    }
+    public static boolean sourceEligible(ServerPlayer player,String id,int index){
+        var condition=snapshot().economy().sourceGates().get(new SourceKey(id,index));return condition!=null&&condition.test(player);
+    }
+    public static Map<String,List<AdvancementCriterionGrant>> criterionGrants(){return snapshot().content().criterionGrants();}
+    public static RankPurchaseGate nextRankPurchaseGate(ServerPlayer p,String path,String skill){
+        var s=snapshot();int owned=io.github.heatwaveqc.tyr.progression.core.ProgressionApi.track(p,path,s).skillRank(skill);
+        return s.access().rankPurchaseGates().get(new GateKey(path,skill,owned));
+    }
+    public static boolean purchaseEligible(ServerPlayer p,String path,String skill){
+        var s=snapshot();var gate=s.access().purchaseGates().get(new GateKey(path,skill,-1));
+        if(!s.access().skillEligible(p,path,skill)||gate==null||!gate.test(p))return false;
+        int owned=io.github.heatwaveqc.tyr.progression.core.ProgressionApi.track(p,path,s).skillRank(skill);
+        var rankGate=s.access().rankPurchaseGates().get(new GateKey(path,skill,owned));
+        return (rankGate==null||rankGate.condition().test(p))&&s.access().liveRankPurchaseEligible(p,path,skill,owned);
+    }
+    public static PresentationSpec presentation(String path,String skill){
+        return snapshot().content().presentations().getOrDefault(new GateKey(path,skill,-1),PresentationSpec.empty());
+    }
+    public static ActivationSpec activation(String path,String skill){return snapshot().access().activation(path,skill);}
+    public static boolean eligible(ServerPlayer p,String path){return snapshot().access().eligible(p,path);}
+    public static boolean skillEligible(ServerPlayer p,String path,String skill){return snapshot().access().skillEligible(p,path,skill);}
+    public static boolean effectEligible(ServerPlayer p,String path,String skill,int index){return snapshot().access().effectEligible(p,path,skill,index);}
+    public static Map<String,MasteryCompletion> masteryCompletions(){return snapshot().content().masteryCompletions();}
+    public static Map<String,EntityOfferingSpec> entityOfferings(){return snapshot().content().entityOfferings();}
+    public static Map<String,FoodRite> foodRites(){return snapshot().content().foodRites();}
+    public static Map<String,TimedEnrollment> timedEnrollments(){return snapshot().content().timed();}
+    public PathRegistry(){super(new Gson(),"tyr_progression/paths");}
+    public static Definition.Path get(String id){return snapshot().paths().get(id);}
+    public static Map<String,Definition.Path> all(){return snapshot().paths();}
     private record Pending(Map<ResourceLocation,JsonElement> data,ResourceManager manager){}
     private static volatile Pending pending;
-    private static volatile Map<String,java.util.List<ObservedTrialSpec>> observedTrials=Map.of();
-    public static Map<String,java.util.List<ObservedTrialSpec>> observedTrials(){return observedTrials;}
-    private static volatile Map<String,java.util.List<HeightFallTrialSpec>> heightFallTrials=Map.of();
-    public static Map<String,java.util.List<HeightFallTrialSpec>> heightFallTrials(){return heightFallTrials;}
-    private static volatile Map<String,java.util.List<ChallengeHudSpec.Lane>> challengeHuds=Map.of();
-    public static Map<String,java.util.List<ChallengeHudSpec.Lane>> challengeHuds(){return challengeHuds;}
-    private static volatile Map<String,Map<String,java.util.Set<String>>> generatedTrials=Map.of();
-
+    public static Map<String,List<ObservedTrialSpec>> observedTrials(){return snapshot().content().observedTrials();}
+    public static Map<String,List<HeightFallTrialSpec>> heightFallTrials(){return snapshot().content().heightFallTrials();}
+    public static Map<String,List<ChallengeHudSpec.Lane>> challengeHuds(){return snapshot().content().challengeHuds();}
     /** Null means an explicitly authored material criterion, not a generated one. */
-    public static java.util.Set<String> generatedTrainingBlocks(String path,String tool){
-        return generatedTrials.getOrDefault(path,Map.of()).get(tool);
+    public static Set<String> generatedTrainingBlocks(String path,String tool){
+        return snapshot().content().generatedTrials().getOrDefault(path,Map.of()).get(tool);
     }
 
     @Override
@@ -151,9 +206,19 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
         var ready=pending;pending=null;
         if(ready!=null)install(ready.data(),ready.manager());
     }
-    public static void serverStopped(net.neoforged.neoforge.event.server.ServerStoppedEvent event){pending=null;}
+    public static void serverStopped(net.neoforged.neoforge.event.server.ServerStoppedEvent event){
+        pending=null;
+        ConfigurationRuntime.clear();
+    }
 
-    private static void install(Map<ResourceLocation,JsonElement> data, ResourceManager manager) {
+    private static void install(Map<ResourceLocation,JsonElement> data, ResourceManager manager){
+        var next=ConfigurationRuntime.reload(()->prepare(data,manager));
+        ProgressionMod.LOGGER.info("Loaded {} progression path definitions",next.paths().size());
+    }
+
+    /** No writes to live configuration or player state during candidate preparation. */
+    private static Snapshot prepare(Map<ResourceLocation,JsonElement> data,ResourceManager manager){
+        var compilation=EffectHandlers.registry().beginCompilation();
         Map<String,Map<String,java.util.Set<String>>> nextGenerated=new HashMap<>();
         Map<String,java.util.List<ChallengeHudSpec.Lane>> nextHuds=new HashMap<>();
         Map<String,java.util.List<HeightFallTrialSpec>> nextFalls=new HashMap<>();
@@ -168,11 +233,13 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
         Map<String,TrainingXpSpec> newTraining=new HashMap<>();
         Map<String,TimedEnrollment> timed=new HashMap<>();
         Map<String,FoodRite> rites=new HashMap<>();
+        Map<String,EntityOfferingSpec> offerings=new HashMap<>();
         Map<String,MasteryCompletion> completions=new HashMap<>();
         Map<GateKey,Condition<ServerPlayer>> nextGates=new HashMap<>();
         Map<GateKey,ActivationSpec> nextActivations=new HashMap<>();
         Map<GateKey,Condition<ServerPlayer>> nextPurchase=new HashMap<>();
         Map<GateKey,RankPurchaseGate> nextRankPurchase=new HashMap<>();
+        Map<GateKey,List<Condition<ServerPlayer>>> nextLiveRanks=new HashMap<>();
         Map<String,java.util.List<AdvancementCriterionGrant>> nextCriterionGrants=new HashMap<>();
         Map<GateKey,PresentationSpec> nextPresentation=new HashMap<>();
         Map<String,JsonObject> experience=new HashMap<>();
@@ -225,7 +292,7 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
                 var generated=HarvestGeneration.expand(key.toString(),element.getAsJsonObject(),
                     io.github.heatwaveqc.tyr.progression.runtime.NativeHarvest::fingerprints);
                 var raw=generated.path();
-                Definition.Path path = PathJson.read(key.toString(), ChannelConfig.treeInput(MagicCatalog.expand(raw,magicStats),systems));
+                Definition.Path path = PathJson.read(key.toString(), ChannelConfig.treeInput(MagicCatalog.expand(raw,magicStats),systems),compilation);
                 nextGenerated.put(path.id(),generated.trials());
                 var hud=ChallengeHudSpec.parse(raw,path);
                 if(!hud.isEmpty())nextHuds.put(path.id(),hud);
@@ -242,6 +309,8 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
                 nextPresentation.put(new GateKey(path.id(),"",-1),PresentationSpec.parse(raw));
                 var rite=FoodRiteSpec.parse(raw);
                 if(rite!=null)rites.put(path.id(),new FoodRite(rite,Eligibility.parse(rite.when())));
+                var offering=EntityOfferingSpec.parse(raw);
+                if(offering!=null)offerings.put(path.id(),offering);
                 if(raw.has("mastery_completion")){
                     var completion=raw.getAsJsonObject("mastery_completion");
                     if(!completion.keySet().equals(java.util.Set.of("milestone","event","when")))
@@ -263,6 +332,11 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
                     String skillId=skill.get("id").getAsString();
                     nextPresentation.put(new GateKey(path.id(),skillId,-1),PresentationSpec.parse(skill));
                     nextPurchase.put(new GateKey(path.id(),skillId,-1),Eligibility.parse(skill.get("purchase_when")));
+                    if(skill.has("live_rank_when")){
+                        var schedule=new java.util.ArrayList<Condition<ServerPlayer>>();
+                        for(var node:skill.getAsJsonArray("live_rank_when"))schedule.add(Eligibility.parse(node));
+                        nextLiveRanks.put(new GateKey(path.id(),skillId,-1),List.copyOf(schedule));
+                    }
                     var rankGates=RankPurchaseGate.read(skill,path.skill(skillId).maxRank());
                     for(int i=0;i<rankGates.size();i++)
                         nextRankPurchase.put(new GateKey(path.id(),skillId,i),rankGates.get(i));
@@ -283,16 +357,17 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
                 if(physical!=null)newTraining.put(path.id(),physical);
                 var grants=AdvancementCriterionGrant.read(raw);
                 if(!grants.isEmpty())nextCriterionGrants.put(path.id(),grants);
+                String enrollment=element.getAsJsonObject().has("enrollment") ?
+                    element.getAsJsonObject().get("enrollment").getAsString() : "admin";
+                modes.put(path.id(),enrollment);
                 rawPaths.put(path.id(),raw);
                 next.put(path.id(),path);
-                modes.put(path.id(),element.getAsJsonObject().has("enrollment") ?
-                    element.getAsJsonObject().get("enrollment").getAsString() : "admin");
             } catch (RuntimeException exception) {
-                ProgressionMod.LOGGER.error("Rejected path {}: {}",key,exception.getMessage());
+                throw new IllegalArgumentException("Rejected path "+key+"; retaining previous configuration",exception);
             }
         });
-        ChannelConfig config=ChannelConfig.bind(systems,next,rawPaths);
         if(next.size()!=data.size()) throw new IllegalArgumentException("Rejected path; retaining previous configuration");
+        ChannelConfig config=ChannelConfig.bind(systems,next,rawPaths);
         ExperienceEconomyConfig.validateReferences(economy,next,experience.keySet());
         if(!economy.systems().containsKey(XpChannel.MXP))
             throw new IllegalArgumentException("Current TMM live legacy adapters require configured MXP");
@@ -307,34 +382,13 @@ public final class PathRegistry extends SimpleJsonResourceReloadListener {
         var nextCompatibility=PathCompatibility.parse(rawPaths,next);
         for(var policy:xpPolicies.values())if(!policy.specialtyPath().isEmpty()&&!next.containsKey(policy.specialtyPath()))
             throw new IllegalArgumentException("Unknown specialty path "+policy.specialtyPath());
-        channelConfig=config;
-        training=Map.copyOf(newTraining);
-        compatibility=nextCompatibility;
-        ExperienceEconomyRuntime.install(economy);
-        io.github.heatwaveqc.tyr.progression.runtime.external.ExternalRewardConfig.install(externalOffers);
-        economyGates=Map.copyOf(newEconomyGates);
-        sourceGates=Map.copyOf(newSourceGates);
-        timedEnrollments=Map.copyOf(timed);
-        foodRites=Map.copyOf(rites);
-        masteryCompletions=Map.copyOf(completions);
-        gates=Map.copyOf(nextGates);
-        activations=Map.copyOf(nextActivations);
-        purchaseGates=Map.copyOf(nextPurchase);
-        rankPurchaseGates=Map.copyOf(nextRankPurchase);
-        criterionGrants=Map.copyOf(nextCriterionGrants);
-        presentations=Map.copyOf(nextPresentation);
-        potionTriggers = Map.copyOf(triggers);
-        hunterXpPolicies = Map.copyOf(xpPolicies);
-        mutationPolicies = Map.copyOf(mutations);
-        enrollmentModes = Map.copyOf(modes);
-        nativeCompatibilityRules = NativePhysiologyGateway.withApprovedPairData(nativePairs);
-        generatedTrials=Map.copyOf(nextGenerated);
-        challengeHuds=Map.copyOf(nextHuds);
-        heightFallTrials=Map.copyOf(nextFalls);
-        observedTrials=Map.copyOf(nextObserved);
-        active = Map.copyOf(next);
-        io.github.heatwaveqc.tyr.progression.runtime.resources.ResourceCatalog.install(resourceCatalog);
-        io.github.heatwaveqc.tyr.progression.runtime.GildedMechanics.clearFoodCache();
-        ProgressionMod.LOGGER.info("Loaded {} progression path definitions",active.size());
+        // All potentially rejecting work, including native pair construction and defensive copies,
+        // completes before the one publication write.
+        var access=new Access(nextCompatibility,NativePhysiologyGateway.withApprovedPairData(nativePairs),
+            modes,triggers,nextGates,nextActivations,nextPurchase,nextRankPurchase,nextLiveRanks);
+        var economyConfig=new Economy(config,economy,newTraining,xpPolicies,newEconomyGates,newSourceGates);
+        var content=new Content(mutations,timed,rites,offerings,completions,nextCriterionGrants,nextPresentation,
+            nextGenerated,nextHuds,nextFalls,nextObserved);
+        return new Snapshot(next,compilation.finish(),null,access,economyConfig,content,new Catalogs(externalOffers,resourceCatalog));
     }
 }

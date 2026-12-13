@@ -82,6 +82,8 @@ public final class ProgressionMenuNetwork {
                         boolean changed = switch (payload.action()) {
                             case "buy" -> validId(payload.skill()) && validId(payload.currency())
                                     && ProgressionApi.buy(player, payload.path(), payload.skill(),payload.currency());
+                            case "choose" -> validId(payload.skill()) && validId(payload.currency())
+                                    && choose(player,payload.path(),payload.skill(),payload.currency());
                             case "external_buy" -> "tyr_progression:core".equals(payload.path())
                                     && validId(payload.skill())
                                     && io.github.heatwaveqc.tyr.progression.runtime.external.ExternalRewardService.purchase(player,payload.skill());
@@ -89,7 +91,7 @@ public final class ProgressionMenuNetwork {
                             case "activate","activate_key" -> validId(payload.skill()) && io.github.heatwaveqc.tyr.progression.runtime.SkillActivation.request(player,payload.path(),payload.skill());
                             default -> false;
                         };
-                        if (changed && ("buy".equals(payload.action()) || "respec".equals(payload.action()))) {
+                        if (changed && ("buy".equals(payload.action()) || "choose".equals(payload.action()) || "respec".equals(payload.action()))) {
                             io.github.heatwaveqc.tyr.progression.runtime.EffectRuntime.reconcile(player);
                             io.github.heatwaveqc.tyr.progression.runtime.VirtualElytra.reconcile(player,true);
                         }
@@ -108,6 +110,14 @@ public final class ProgressionMenuNetwork {
                         context.enqueueWork(() -> ProgressionScreen.receive(payload.json())));
     }
 
+    /** Modal confirmation is first-rank-only; repeated packets cannot buy extra ranks. */
+    private static boolean choose(ServerPlayer player,String pathId,String skillId,String currency){
+        var path=PathRegistry.get(pathId);
+        if(path==null||ProgressionApi.track(player,pathId).skillRank(skillId)!=0)return false;
+        if(path.skills().stream().noneMatch(s->s.id().equals(skillId)&&!s.choiceGroup().isEmpty()))return false;
+        return ProgressionApi.buy(player,pathId,skillId,currency);
+    }
+
     private static boolean validId(String value) {
         return value != null && value.length() <= 128 &&
                 value.matches("[a-z0-9_.-]+:[a-z0-9_./-]+");
@@ -120,10 +130,17 @@ public final class ProgressionMenuNetwork {
     }
 
     private static void send(ServerPlayer player, String pathId) {
-        if(pathId.isEmpty()||!PathRegistry.all().containsKey(pathId)){
-            pathId=PathRegistry.all().keySet().stream().sorted()
-                .filter(id->ProgressionApi.track(player,id).joined()&&PathRegistry.eligible(player,id)).findFirst()
-                .orElseGet(()->PathRegistry.all().keySet().stream().sorted().findFirst().orElse(""));
+        var activePaths=PathRegistry.all().keySet().stream().sorted()
+            .filter(id->ProgressionApi.track(player,id).joined()&&PathRegistry.eligible(player,id)).toList();
+        pathId=io.github.heatwaveqc.tyr.progression.foundation.SkillPresentation.activePath(activePaths,pathId);
+        if(pathId.isEmpty()){
+            LAST_VIEW.put(player.getUUID(),"");
+            var empty=new JsonObject();
+            empty.addProperty("path","");
+            empty.add("paths",strings(activePaths));
+            empty.add("skills",new JsonArray());
+            PacketDistributor.sendToPlayer(player,new Snapshot(empty.toString()));
+            return;
         }
         if (!validId(pathId)) return;
         Definition.Path path = PathRegistry.get(pathId);
@@ -133,9 +150,10 @@ public final class ProgressionMenuNetwork {
         JsonObject json = new JsonObject();
         json.addProperty("path", pathId);
         json.addProperty("title",PathRegistry.presentation(pathId,"").title());
+        json.add("lane_order",strings(PathRegistry.presentation(pathId,"").laneOrder()));
         var channel=PathRegistry.channel(pathId);
         json.addProperty("xp_channel",channel==null?"":channel.id());
-        json.add("paths",strings(PathRegistry.all().keySet().stream().sorted().toList()));
+        json.add("paths",strings(activePaths));
         json.addProperty("joined", state.joined());
         json.addProperty("eligible",PathRegistry.eligible(player,pathId));
         var ledger=player.getData(io.github.heatwaveqc.tyr.progression.state.ProgressionAttachments.LEDGER.get());
@@ -192,6 +210,18 @@ public final class ProgressionMenuNetwork {
         }
         json.add("wallets",wallets);
         json.add("completed_milestones", strings(state.milestones()));
+        var completion=PathRegistry.masteryCompletions().get(pathId);
+        if(completion!=null){
+            json.addProperty("phase_gate",completion.milestone());
+            json.addProperty("phase_unlocked",state.completed(completion.milestone()));
+            json.addProperty("classic_label","Classic");
+            json.addProperty("unlimited_label","Unlimited");
+            var graduation=path.milestones().stream().filter(m->m.id().equals(completion.milestone())).findFirst().orElse(null);
+            json.addProperty("graduation_title",graduation==null||graduation.title().isBlank()?"Classic Mastery":graduation.title());
+            json.addProperty("graduation_ready",state.completed(completion.milestone())||completion.condition().test(player));
+        }
+        json.add("challenge_lanes",io.github.heatwaveqc.tyr.progression.data.ChallengeMenuProjection.project(
+            path,state,PathRegistry.challengeHuds().getOrDefault(pathId,java.util.List.of())));
         var upcoming=state.joined()
             ? io.github.heatwaveqc.tyr.progression.core.MilestoneFeedback.next(path,state) : null;
         if(upcoming!=null){
@@ -210,6 +240,9 @@ public final class ProgressionMenuNetwork {
             item.addProperty("id", skill.id());
             var present=PathRegistry.presentation(pathId,skill.id());
             item.addProperty("title",present.title());item.addProperty("description",present.description());item.addProperty("lane",present.lane());
+            item.addProperty("phase",present.phase());
+            item.addProperty("presentation_role",present.role());
+            item.add("auto_achievements",strings(PathRegistry.config().achievements().getOrDefault(new io.github.heatwaveqc.tyr.progression.data.ChannelConfig.SkillKey(pathId,skill.id()),java.util.List.of())));
             item.addProperty("owned", owned);
             item.addProperty("maximum", skill.maxRank());
             item.addProperty("required_rank", skill.nextRequiredRank(owned));
@@ -225,7 +258,7 @@ public final class ProgressionMenuNetwork {
                 }
             }
             item.addProperty("eligible",PathRegistry.skillEligible(player,pathId,skill.id()));
-            item.addProperty("auto", !skill.autoRanks().isEmpty());
+            item.addProperty("auto", !skill.autoRanks().isEmpty() || !PathRegistry.config().achievements().getOrDefault(new io.github.heatwaveqc.tyr.progression.data.ChannelConfig.SkillKey(pathId,skill.id()),java.util.List.of()).isEmpty());
             var binding=PathRegistry.config().skills().get(new io.github.heatwaveqc.tyr.progression.data.ChannelConfig.SkillKey(pathId,skill.id()));
             item.addProperty("currency",binding.currency().id());
             item.addProperty("permanent",binding.permanent());
@@ -273,6 +306,7 @@ public final class ProgressionMenuNetwork {
             JsonArray effects = new JsonArray();
             for (Definition.Effect fx : skill.effects()) effects.add(fx.type());
             item.add("effects", effects);
+            item.add("effect_preview",io.github.heatwaveqc.tyr.progression.data.SkillEffectPreview.project(skill,owned));
             skills.add(item);
         }
         // External native rewards are ordinary graph nodes in Core's server
@@ -290,6 +324,11 @@ public final class ProgressionMenuNetwork {
         }
         json.add("skills", skills);
         String payload=json.toString();
+        if(payload.length()>262144){
+            // Optional numerical previews must not prevent the ordinary tree from opening.
+            for(var entry:skills)entry.getAsJsonObject().remove("effect_preview");
+            payload=json.toString();
+        }
         if(payload.length()>262144){ProgressionMod.LOGGER.warn("Tree snapshot too large: {}",pathId);return;}
         PacketDistributor.sendToPlayer(player, new Snapshot(payload));
     }

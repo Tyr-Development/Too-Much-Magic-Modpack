@@ -7,6 +7,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -19,6 +20,15 @@ public final class Selectors {
     private static ResourceLocation location(String value) {
         return ResourceLocation.parse(value.startsWith("#") ? value.substring(1) : value);
     }
+    public static boolean damageSource(String selector, DamageSource source) {
+        if (selector.isEmpty() || selector.equals("*")) return true;
+        String key = selector.startsWith("#") ? selector.substring(1) : selector;
+        ResourceLocation id = ResourceLocation.parse(key);
+        return selector.startsWith("#") ?
+            source.is(TagKey.create(Registries.DAMAGE_TYPE,id)) :
+            source.is(net.minecraft.resources.ResourceKey.create(Registries.DAMAGE_TYPE,id));
+    }
+
     public static boolean block(String selector, BlockState state) {
         if (selector.isEmpty() || selector.equals("*")) return true;
         return selector.startsWith("#") ?

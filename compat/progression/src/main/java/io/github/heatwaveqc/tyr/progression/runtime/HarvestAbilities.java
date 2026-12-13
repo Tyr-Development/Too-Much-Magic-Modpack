@@ -56,9 +56,8 @@ public final class HarvestAbilities {
             event.setDroppedExperience(0);
             return;
         }
-        if (has(player,"treasure_hand",state)
-                && "silk".equals(ProgressionApi.mode(player,
-                    "tyr_progression:treasure_mode","fortune"))) {
+        if (TreasureRuntime.matches(player,state)
+                && "silk".equals(ModeRuntime.value(player,"treasure"))) {
             ItemStack contextTool = new ItemStack(Items.NETHERITE_PICKAXE);
             var enchants = event.getLevel().registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
             contextTool.enchant(enchants.getOrThrow(Enchantments.SILK_TOUCH), 1);

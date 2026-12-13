@@ -26,7 +26,10 @@ public final class JawrBloodCapacity {
             }
             if(!JawrFormState.present(p,"vampire"))return;
             // Native setData checks level-one progression; don't enlarge that quest pool.
-            double rate=level>1?VampireEffects.rate(p,"jawr_blood_capacity"):0;
+            double rate=level>1&&VampireEffects.eligible(p)?
+                VampireEffects.rate(p,"jawr_blood_capacity")+
+                io.github.heatwaveqc.tyr.progression.runtime.MagicSkillRuntime.contribution(
+                    p,"magic_resource_capacity","witchery:player_blood",1):0;
             if(rate<=0&&marker.equals("0/0"))return;
             int oldBase=0,oldMax=0;
             String[] parts=marker.split("/",-1);

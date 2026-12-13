@@ -24,7 +24,7 @@ public final class CharmPolicy {
             throw new IllegalArgumentException("Charm requires an explicit entity ID/tag and no numeric rank effect");
         var p=fx.params();
         for(String key:p.keySet())if(!Set.of("cooldown_ticks","requires_sneaking","resource","resource_cost",
-            "requires_milestone","requires_sprinting","requires_not_sneaking","passive").contains(key))
+            "requires_milestone","requires_sprinting","requires_not_sneaking","passive","trial_milestone").contains(key))
             throw new IllegalArgumentException("Unknown Charm parameter "+key);
         String sneaking=p.getOrDefault("requires_sneaking","false");
         if(!sneaking.equals("true")&&!sneaking.equals("false"))throw new IllegalArgumentException("Invalid sneak gate");

@@ -60,6 +60,16 @@ public final class NativeFormConditions {
             return comparison.test((double)c/m,threshold)?PASS:FAIL;
         };
     }
+    /** Native grant state, not currently-spread wings or a client advancement claim. */
+    public static Condition.Result blessed(ServerPlayer p){
+        if(!server(p)||!pin("dragonsurvival","2.0.74"))return UNAVAILABLE;
+        var dragon=ProviderFlags.nativeDragon(p);
+        if(dragon!=PASS)return dragon;
+        Object state=MxpReflect.staticCall("by.dragonsurvivalteam.dragonsurvival.common.capability.DragonStateProvider","getData",p);
+        Object grant=MxpReflect.field(state,"flightWasGranted"), mark=MxpReflect.field(state,"markedByEnderDragon");
+        if(!(grant instanceof Boolean g)||!(mark instanceof Boolean m))return UNAVAILABLE;
+        return g&&!m?PASS:FAIL;
+    }
     public static Condition<ServerPlayer> growth(Comparison comparison,double threshold){
         if(!Double.isFinite(threshold)||threshold<0||threshold>1000000)throw new IllegalArgumentException("Invalid native growth threshold");
         return p->{

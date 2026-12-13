@@ -1,0 +1,44 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = mod_version
+group = 'io.github.heatwaveqc.tmm'
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = neo_version
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+repositories { mavenCentral() }
+// Use the hash-verified installed mod directory supplied by the integration
+// writer, never download a moving version or redistribute upstream jars.
+def modsDir = providers.gradleProperty('tmmCompileModsDir')
+def exactJars = ['qshop-neoforge-1.21.1-1.8.5.jar', 'ProjectE-1.21.1-PE1.1.0.jar', 'Apotheosis-1.21.1-8.9.0.jar', 'Placebo-1.21.1-9.9.4.jar', 'Botania-Revived-1.21.1-2.0.2-NeoForge.jar', 'evilcraft-1.21.1-neoforge-1.2.102.jar', 'ars_nouveau-1.21.1-5.13.5.jar', 'Draconic-Evolution-1.21.1-3.1.4.633.jar', 'BrandonsCore-1.21.1-3.2.1.309.jar', 'neovitae-1.21.1-1.1.54.jar', 'malum-1.21.1-1.8.2.jar', 'lodestone-1.21.1-1.8.2.jar', 'theurgy-1.21.1-neoforge-1.79.0.jar', 'forbidden_arcanus-2.6.1.jar', 'valhelsia_core-neoforge-1.21.1-1.1.4.jar', 'embers-reignited-1.21.1-1.5.9.jar', 'goety-3.2.3.jar', 'primalmagick-neoforge-1.21.1-6.0.7.jar', 'AstralSorcery-2.0.3.59.jar', 'Pastel-1.1.5.5.jar', 'irons_spellbooks-1.21.1-3.16.3.jar', 'irons_lib-1.21.1-2.3.0.jar', 'projectexpansion-1.21.1-1.0.6.jar', 'projecte-energy-0.1.4.jar', 'ApothicEnchanting-1.21.1-1.6.4.jar', 'ImprovableSkills-1.21-21.0.2.jar', 'HammerLib-1.21-21.0.17.jar', 'occultism-1.21.1-neoforge-1.227.0.jar', 'ftb-quests-neoforge-2101.1.38.jar', 'ftb-library-neoforge-2101.1.39.jar', 'ftb-teams-neoforge-2101.1.12.jar']
+if (modsDir.isPresent()) {
+    exactJars.each { name ->
+        if (!file("${modsDir.get()}/${name}").isFile()) throw new GradleException("Missing pinned compile dependency: ${name}")
+    }
+    dependencies { compileOnly fileTree(dir: modsDir.get(), include: ['*.jar']) }
+}
+tasks.named('compileJava') {
+    doFirst { if (!modsDir.isPresent()) throw new GradleException('Supply -PtmmCompileModsDir=<hash-verified installed mods directory>') }
+}
+dependencies {
+    // Minecraft provides Gson at runtime; declare it explicitly for isolated JUnit.
+    testImplementation 'com.google.code.gson:gson:2.11.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.named('test', Test) { useJUnitPlatform() }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('processResources') {
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand(mod_version: mod_version) }
+}
+
+tasks.named('jar', Jar) {
+    from(project.files('LICENSE', 'THIRD_PARTY_NOTICES.md', 'ASSET-CREDITS.md', 'BOTANIA-ASSET-LICENSE.md')) {
+        into 'META-INF'
+    }
+}

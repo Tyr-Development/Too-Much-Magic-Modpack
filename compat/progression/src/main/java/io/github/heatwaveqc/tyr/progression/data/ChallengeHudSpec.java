@@ -21,8 +21,9 @@ public final class ChallengeHudSpec {
     public record Objective(String milestone,List<Text> criteria){
         public Objective{criteria=List.copyOf(criteria);}
     }
-    public record Lane(String id,Text title,List<Objective> objectives){
-        public Lane{objectives=List.copyOf(objectives);}
+    public record Lane(String id,Text title,List<Objective> objectives,String menuSide){
+        public Lane(String id,Text title,List<Objective> objectives){this(id,title,objectives,"");}
+        public Lane{objectives=List.copyOf(objectives);if(!Set.of("","left","right").contains(menuSide))throw new IllegalArgumentException("Invalid challenge menu side");}
     }
     public record Row(Text title,Text objective,int current,int total){
         public Row{
@@ -48,14 +49,16 @@ public final class ChallengeHudSpec {
     public static List<Lane> parse(JsonObject raw,Definition.Path path){
         var titles=new LinkedHashMap<String,Text>();
         var members=new LinkedHashMap<String,List<Objective>>();
+        var sides=new HashMap<String,String>();
         for(var element:array(raw,"challenge_hud")){
             var j=element.getAsJsonObject();
-            if(!Set.of("id","title","title_key").containsAll(j.keySet()))
+            if(!Set.of("id","title","title_key","menu_side").containsAll(j.keySet()))
                 throw new IllegalArgumentException("Unknown challenge HUD lane field");
             String id=laneId(string(j,"id",""));
             if(titles.putIfAbsent(id,new Text(string(j,"title",""),string(j,"title_key","")))!=null)
                 throw new IllegalArgumentException("Duplicate challenge HUD lane "+id);
             members.put(id,new ArrayList<>());
+            sides.put(id,string(j,"menu_side",titles.size()==1?"left":"right"));
             if(titles.size()>MAX_ROWS)throw new IllegalArgumentException("Too many challenge HUD lanes");
         }
         var milestones=new HashMap<String,Definition.Milestone>();
@@ -83,7 +86,7 @@ public final class ChallengeHudSpec {
                 throw new IllegalArgumentException("HUD objectives must match criteria count: "+id);
             list.add(new Objective(id,objectives));
         }
-        return titles.entrySet().stream().map(e->new Lane(e.getKey(),e.getValue(),members.get(e.getKey()))).toList();
+        return titles.entrySet().stream().map(e->new Lane(e.getKey(),e.getValue(),members.get(e.getKey()),sides.get(e.getKey()))).toList();
     }
     /** In definition order, one currently available incomplete objective per lane. */
     public static List<Row> select(Definition.Path path,Track current,List<Lane> lanes){

@@ -66,6 +66,9 @@ public final class ObservedTrials {
                 case "powder_snow" -> timed(session,p.isInPowderSnow&&p.canFreeze(),spec.ticks());
                 case "night_lightning" -> session.lightning.complete(p.serverLevel().getDayTime(),spec.strikes());
                 case "fire_walk" -> fire(p,session);
+                case "dark_night" -> timed(session,darkNight(p),spec.ticks());
+                case "lava_submerged" -> timed(session,p.isEyeInFluid(net.minecraft.tags.FluidTags.LAVA)&&!p.isPassenger(),spec.ticks());
+                case "lava_travel" -> lavaTravel(p,session);
                 case "arrow_dodge" -> {arrows(p,key,session);yield false;}
                 default -> false;
             };
@@ -102,6 +105,20 @@ public final class ObservedTrials {
     private static boolean timed(Session s,boolean condition,int target){
         s.duration=condition?s.duration+1:0;
         return s.duration>=target;
+    }
+    private static boolean darkNight(ServerPlayer p){
+        long time=Math.floorMod(p.level().getDayTime(),24000L);
+        return time>=13000&&time<=23000&&!p.level().canSeeSky(p.blockPosition().above())
+            &&p.level().getMaxLocalRawBrightness(p.blockPosition())<=4&&!p.isPassenger();
+    }
+    private static boolean lavaTravel(ServerPlayer p,Session s){
+        Vec3 pos=p.position(),prior=s.previous;
+        boolean valid=p.isInLava()&&!p.isPassenger()&&!p.isFallFlying()&&!p.getAbilities().flying;
+        s.previous=valid?pos:null;
+        if(!valid||prior==null){s.distance=0;return false;}
+        double d=Math.hypot(pos.x-prior.x,pos.z-prior.z);
+        if(d>1.25||Math.abs(pos.y-prior.y)>0.6){s.distance=0;return false;}
+        s.distance+=d;return s.distance>=s.spec.distance();
     }
     private static boolean moon(ServerPlayer p,double cosine){
         long time=Math.floorMod(p.level().getDayTime(),24000L);

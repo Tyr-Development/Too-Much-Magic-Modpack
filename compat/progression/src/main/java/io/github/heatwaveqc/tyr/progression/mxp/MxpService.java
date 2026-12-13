@@ -83,6 +83,10 @@ public final class MxpService {
     }
 
     public static AwardStatus resource(ServerPlayer player,String source,String tx,double nominal,double pool,double actual){
+        // A shield native debit is settled explicitly once after verified movement.
+        // Suppress nested provider spend receipts during that synchronous transaction.
+        if(io.github.heatwaveqc.tyr.progression.runtime.resources.PersonalManaRegistry.debiting(player))
+            return ignored(player,"Shield debit is settled by its owning transaction");
         if(!Double.isFinite(actual)||actual<=0||!Double.isFinite(nominal)||nominal<=0||!Double.isFinite(pool)||pool<=0)
             return ignored(player,"No verified positive debit");
         double base=MxpMath.normalizedBase(nominal,pool);

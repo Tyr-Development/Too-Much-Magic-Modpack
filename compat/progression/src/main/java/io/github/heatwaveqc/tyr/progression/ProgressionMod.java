@@ -7,6 +7,7 @@ import io.github.heatwaveqc.tyr.progression.network.PassivePowerNetwork;
 import io.github.heatwaveqc.tyr.progression.network.ProgressionMenuNetwork;
 import io.github.heatwaveqc.tyr.progression.data.PathRegistry;
 import io.github.heatwaveqc.tyr.progression.data.FoodPolicyRegistry;
+import io.github.heatwaveqc.tyr.progression.data.MagicAffinityRegistry;
 import io.github.heatwaveqc.tyr.progression.runtime.ProgressionEvents;
 import io.github.heatwaveqc.tyr.progression.runtime.NewbieMode;
 import io.github.heatwaveqc.tyr.progression.runtime.VirtualElytra;
@@ -41,6 +42,8 @@ public final class ProgressionMod {
         ProgressionAttachments.ATTACHMENTS.register(modBus);
         VirtualElytra.register(modBus);
         io.github.heatwaveqc.tyr.progression.runtime.WallClimbing.register();
+        io.github.heatwaveqc.tyr.progression.runtime.HoverRuntime.register();
+        io.github.heatwaveqc.tyr.progression.runtime.AppearanceRuntime.register();
         HunterItems.ITEMS.register(modBus);
         io.github.heatwaveqc.tyr.progression.runtime.clothing.ClothingComponents.COMPONENTS.register(modBus);
         io.github.heatwaveqc.tyr.progression.runtime.clothing.ClothingItems.MATERIALS.register(modBus);
@@ -49,24 +52,29 @@ public final class ProgressionMod {
         io.github.heatwaveqc.tyr.progression.runtime.cuisine.BloodCuisineItems.ITEMS.register(modBus);
         io.github.heatwaveqc.tyr.progression.runtime.cuisine.BloodCuisineRecipes.SERIALIZERS.register(modBus);
         modBus.addListener(io.github.heatwaveqc.tyr.progression.network.PathResourceNetwork::register);
+        modBus.addListener(io.github.heatwaveqc.tyr.progression.network.RootsResourceNetwork::register);
         modBus.addListener(io.github.heatwaveqc.tyr.progression.network.ChallengeHudNetwork::register);
         modBus.addListener(AbilityNetwork::register);
+        modBus.addListener(io.github.heatwaveqc.tyr.progression.network.AppearanceNetwork::register);
         modBus.addListener(PassivePowerNetwork::register);
         modBus.addListener(io.github.heatwaveqc.tyr.progression.network.DietNetwork::register);
         modBus.addListener(io.github.heatwaveqc.tyr.progression.network.VisionNetwork::register);
         modBus.addListener(io.github.heatwaveqc.tyr.progression.network.DangerSenseNetwork::register);
         modBus.addListener(ProgressionMenuNetwork::register);
+        modBus.addListener(io.github.heatwaveqc.tyr.progression.network.MxpGainNetwork::register);
         modBus.addListener(io.github.heatwaveqc.tyr.progression.network.TooltipMilestoneNetwork::register);
         NeoForge.EVENT_BUS.addListener(ProgressionCommands::register);
         NeoForge.EVENT_BUS.addListener(HunterBrewing::register);
         NeoForge.EVENT_BUS.addListener(StandPotionEligibility::serverStarted);
         NeoForge.EVENT_BUS.addListener(StandPotionEligibility::serverStopped);
         NeoForge.EVENT_BUS.addListener(FoodPolicyRegistry::serverStopped);
+        NeoForge.EVENT_BUS.addListener(MagicAffinityRegistry::serverStopped);
         NeoForge.EVENT_BUS.addListener(PathRegistry::tagsUpdated);
         NeoForge.EVENT_BUS.addListener(PathRegistry::serverStopped);
         NeoForge.EVENT_BUS.addListener((AddReloadListenerEvent e) -> {
             e.addListener(new PathRegistry());
             e.addListener(new FoodPolicyRegistry());
+            e.addListener(new MagicAffinityRegistry());
         });
         io.github.heatwaveqc.tyr.progression.runtime.forms.ProviderFlags.register();
         // Single server-authoritative Path admission gate. The native provider
@@ -79,8 +87,12 @@ public final class ProgressionMod {
         // Exactly one registration site in the one-JAR target architecture.
         io.github.heatwaveqc.tmm.transformations.TransformationsMod.register(modBus, container);
         ProgressionEvents.register();
+        io.github.heatwaveqc.tyr.progression.runtime.resources.ResourceShieldRuntime.register();
+        modBus.addListener((net.neoforged.fml.event.config.ModConfigEvent.Reloading event) ->
+            io.github.heatwaveqc.tyr.progression.runtime.resources.ResourceShieldRuntime.invalidate());
         io.github.heatwaveqc.tyr.progression.runtime.LethalRescue.register();
         io.github.heatwaveqc.tyr.progression.runtime.ChallengeHudRuntime.register();
+        io.github.heatwaveqc.tyr.progression.runtime.MxpGainFeedback.register();
         io.github.heatwaveqc.tyr.progression.runtime.BountifulDecreeSeals.register();
         io.github.heatwaveqc.tyr.progression.runtime.taming.TamingRuntime.register();
         io.github.heatwaveqc.tyr.progression.runtime.charm.CharmRuntime.register();

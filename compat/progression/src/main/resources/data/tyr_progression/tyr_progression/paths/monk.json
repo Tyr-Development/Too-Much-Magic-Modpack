@@ -59,19 +59,23 @@
   "challenge_hud": [
     {
       "id": "journey",
-      "title": "Monk's Journey"
+      "title": "Spiritual Journey",
+      "menu_side": "left"
     },
     {
       "id": "harvesting",
-      "title": "Harvesting"
+      "title": "Harvesting Trials",
+      "menu_side": "right"
     },
     {
       "id": "tools",
-      "title": "Earthly Arts"
+      "title": "Tool Forms",
+      "menu_side": "right"
     },
     {
       "id": "magic",
-      "title": "Otherworldly Discoveries"
+      "title": "Otherworldly Discoveries",
+      "menu_side": "left"
     }
   ],
   "milestones": [
@@ -85,7 +89,16 @@
         }
       ],
       "xp": 0,
-      "points": 0
+      "points": 0,
+      "title": "First Light",
+      "hud": {
+        "group": "journey",
+        "objectives": [
+          {
+            "text": "In the Overworld, face the sunrise or sunset for ten consecutive seconds under a clear, dry sky, with an empty hand and no armor."
+          }
+        ]
+      }
     },
     {
       "id": "tyr_progression:classic/deep_breath",
@@ -614,7 +627,7 @@
     {
       "id": "tyr_progression:classic/reserved_fist",
       "title": "Reserved Fist",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Reserve the first hotbar slot for your fist.",
       "max_rank": 1,
       "base_cost": 0,
@@ -625,12 +638,13 @@
         {
           "type": "reserved_fist"
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/armor_lock",
       "title": "Armor Lock",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Your training requires freedom from armor.",
       "max_rank": 1,
       "base_cost": 0,
@@ -641,12 +655,13 @@
         {
           "type": "armor_lock"
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/water_breathing",
       "title": "Water Breathing",
-      "lane": "Journey",
+      "lane": "Tempering the Body",
       "description": "Breathe freely underwater.",
       "max_rank": 1,
       "base_cost": 0,
@@ -660,12 +675,13 @@
             "full_breathing": true
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/aqua_affinity",
       "title": "Aqua Affinity",
-      "lane": "Harvesting",
+      "lane": "Earthly Arts",
       "description": "Mine underwater at normal submerged mining speed with bare hands and no armor. Floating mining penalty still applies.",
       "max_rank": 1,
       "base_cost": 0,
@@ -681,7 +697,8 @@
           "empty_hand": true,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/patient_defense",
@@ -701,12 +718,13 @@
             "amplifier": 0
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/animal_friendship",
       "title": "Animal Friendship",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Pet eligible animals with empty hands.",
       "max_rank": 1,
       "base_cost": 0,
@@ -722,12 +740,13 @@
             "trial_milestone": "tyr_progression:classic/animal_trial"
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/catch_arrows",
       "title": "Arrow Catching",
-      "lane": "Journey",
+      "lane": "Martial Arts",
       "description": "Automatically return incoming arrows and ghast fireballs toward your aim; legacy catching handles other eligible arrows.",
       "max_rank": 1,
       "base_cost": 0,
@@ -747,12 +766,13 @@
             "allow_ownerless": true
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/step_assist",
       "title": "Step Assist",
-      "lane": "Journey",
+      "lane": "Lightness Arts",
       "description": "Step up higher blocks while not sneaking.",
       "max_rank": 1,
       "base_cost": 0,
@@ -770,12 +790,13 @@
             "requires_not_sneaking": true
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/water_walking",
       "title": "Water Walking",
-      "lane": "Journey",
+      "lane": "Lightness Arts",
       "description": "Walk across the surface of water; crouch to dive.",
       "max_rank": 1,
       "base_cost": 0,
@@ -786,12 +807,13 @@
         {
           "type": "water_walk"
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/fire_immunity",
       "title": "Fire Discipline",
-      "lane": "Journey",
+      "lane": "Tempering the Body",
       "description": "Become immune to fire and lava damage.",
       "max_rank": 1,
       "base_cost": 0,
@@ -806,12 +828,13 @@
         {
           "type": "lava_protection"
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/creeper_kiss",
       "title": "Creeper Kiss",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Pacify eligible creepers barehanded.",
       "max_rank": 1,
       "base_cost": 0,
@@ -826,12 +849,13 @@
             "trial_milestone": "tyr_progression:classic/creeper_trial"
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/fall_immunity",
       "title": "Feather Fall",
-      "lane": "Journey",
+      "lane": "Lightness Arts",
       "description": "Ignore fall damage.",
       "max_rank": 1,
       "base_cost": 0,
@@ -844,12 +868,13 @@
           "damage_tag": "minecraft:fall",
           "per_rank": 1
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/wall_climbing",
       "title": "Wall Climbing",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Toggle native climbing against solid walls.",
       "max_rank": 1,
       "base_cost": 0,
@@ -864,12 +889,13 @@
       ],
       "activation": {
         "mode": "toggle"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/bedrock_rest",
       "title": "Bedrock Rest",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Rest against exposed bedrock without resetting your spawn.",
       "max_rank": 1,
       "base_cost": 0,
@@ -885,7 +911,8 @@
             "trial_milestone": "tyr_progression:classic/bedrock_trial"
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/feign_death",
@@ -907,12 +934,13 @@
       ],
       "activation": {
         "mode": "toggle"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/blindness_ordeal",
       "title": "Blindness Ordeal",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Use the ordeal binding to practice blind combat.",
       "max_rank": 1,
       "base_cost": 0,
@@ -929,12 +957,13 @@
             "trial_milestone": "tyr_progression:classic/blind_trial"
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/night_vision",
       "title": "Night Vision",
-      "lane": "Journey",
+      "lane": "Lightness Arts",
       "description": "See in darkness.",
       "max_rank": 1,
       "base_cost": 0,
@@ -949,12 +978,13 @@
             "default_enabled": true
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/purification",
       "title": "Purification",
-      "lane": "Journey",
+      "lane": "Spiritual Journey",
       "description": "Clear harmful effects quickly without interrupting an active ordeal.",
       "max_rank": 1,
       "base_cost": 0,
@@ -969,12 +999,13 @@
             "exclude_effects": ""
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/momentum_glide",
       "title": "Momentum Glide",
-      "lane": "Journey",
+      "lane": "Lightness Arts",
       "description": "Toggle native wingless gliding.",
       "max_rank": 1,
       "base_cost": 0,
@@ -988,12 +1019,13 @@
             "requires_milestone": "tyr_progression:classic/wither_trial"
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/wood_speed",
       "title": "Wooden Hands",
-      "lane": "Harvesting",
+      "lane": "Earthly Arts",
       "description": "Double base barehand mining speed on tool-mineable blocks; no material permissions.",
       "max_rank": 1,
       "base_cost": 0,
@@ -1008,7 +1040,8 @@
           "empty_hand": true,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/silk_touch",
@@ -1032,7 +1065,8 @@
       "activation": {
         "mode": "toggle",
         "exclusive_group": "tyr_progression:classic/tool_forms"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/shears",
@@ -1058,7 +1092,8 @@
       "activation": {
         "mode": "toggle",
         "exclusive_group": "tyr_progression:classic/tool_forms"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/shovel",
@@ -1083,7 +1118,8 @@
       "activation": {
         "mode": "toggle",
         "exclusive_group": "tyr_progression:classic/tool_forms"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/hoe",
@@ -1108,7 +1144,8 @@
       "activation": {
         "mode": "toggle",
         "exclusive_group": "tyr_progression:classic/tool_forms"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/axe",
@@ -1133,12 +1170,13 @@
       "activation": {
         "mode": "toggle",
         "exclusive_group": "tyr_progression:classic/tool_forms"
-      }
+      },
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/otherworld_sight",
       "title": "Otherworld Sight",
-      "lane": "Otherworldly Discoveries",
+      "lane": "Magical Cultivation",
       "description": "See the Otherworld without a potion.",
       "max_rank": 1,
       "base_cost": 0,
@@ -1150,12 +1188,13 @@
           "type": "otherworld_sight",
           "tier": 2
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/iesnium_palm",
       "title": "Iesnium Palm",
-      "lane": "Otherworldly Discoveries",
+      "lane": "Earthly Arts",
       "description": "Native Iesnium harvesting, subject to sight and harvest permission.",
       "max_rank": 1,
       "base_cost": 0,
@@ -1170,7 +1209,8 @@
           "empty_hand": true,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/iron_palm",
@@ -1188,7 +1228,8 @@
           "unarmored": true,
           "damage_tag": "minecraft:player_attack"
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/fist_tempo",
@@ -1207,7 +1248,8 @@
           "unarmored": true,
           "empty_hand": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/forceful_palm",
@@ -1226,7 +1268,8 @@
           "empty_hand": true,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/flying_kick",
@@ -1248,7 +1291,8 @@
             "min_clearance": 1
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/reaping_palm",
@@ -1270,7 +1314,8 @@
             "max_total": 3
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/stunning_palm",
@@ -1292,12 +1337,13 @@
             "chance": 1
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/natural_armor",
       "title": "Natural Armor",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Gain two natural armor per rank.",
       "max_rank": 10,
       "base_cost": 1,
@@ -1310,12 +1356,13 @@
           "per_rank": 2,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/natural_toughness",
       "title": "Natural Toughness",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Gain two toughness per rank.",
       "max_rank": 6,
       "base_cost": 1,
@@ -1328,12 +1375,13 @@
           "per_rank": 2,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/protection",
       "title": "Protection",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Gain two enchantment protection points per rank while unarmored; native protection cap applies.",
       "max_rank": 8,
       "base_cost": 1,
@@ -1344,12 +1392,13 @@
           "unarmored": true,
           "per_rank": 2
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/vitality",
       "title": "Vitality",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Gain four maximum health per rank.",
       "max_rank": 5,
       "base_cost": 1,
@@ -1362,12 +1411,13 @@
           "per_rank": 4,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/rooted_body",
       "title": "Rooted Body",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Gain ten percentage points of knockback resistance per rank.",
       "max_rank": 4,
       "base_cost": 1,
@@ -1380,12 +1430,13 @@
           "per_rank": 0.1,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/regeneration",
       "title": "Regeneration",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Recover 0.2 health per second per rank.",
       "max_rank": 4,
       "base_cost": 1,
@@ -1400,12 +1451,13 @@
             "after_damage_ticks": 0
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/hunger_discipline",
       "title": "Hunger Discipline",
-      "lane": "Body",
+      "lane": "Tempering the Body",
       "description": "Reduce exhaustion ten percentage points per rank.",
       "max_rank": 5,
       "base_cost": 1,
@@ -1416,12 +1468,13 @@
           "per_rank": 0.1,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/swift_step",
       "title": "Swift Step",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Increase walk speed by 0.01 per rank, double intrinsic bonus when sprinting.",
       "max_rank": 8,
       "base_cost": 1,
@@ -1444,12 +1497,13 @@
             "requires_sprinting": true
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/monk_leap",
       "title": "Monk Leap",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Increase jump impulse by 0.1 per rank.",
       "max_rank": 2,
       "base_cost": 1,
@@ -1462,12 +1516,13 @@
           "per_rank": 0.1,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/depth_strider",
       "title": "Depth Strider",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Improve water movement efficiency by one third per rank.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1480,12 +1535,13 @@
           "per_rank": 0.3333333333333333,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/soul_step",
       "title": "Soul Step",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Move across soul sand and soul soil with native Soul Speed I–III equivalent speed and no soul sand slowdown.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1496,12 +1552,13 @@
           "unarmored": true,
           "per_rank": 1
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/silent_step",
       "title": "Silent Step",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Increase sneak movement ratio by 0.15 per rank.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1514,12 +1571,13 @@
           "per_rank": 0.15,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/hide_in_shadows",
       "title": "Hide in Shadows",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "While sneaking, reduce hostile acquisition range by ten percentage points per rank.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1534,12 +1592,13 @@
             "sneak_only": true
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/danger_sense",
       "title": "Danger Sense",
-      "lane": "Movement",
+      "lane": "Lightness Arts",
       "description": "Sense mobs targeting you within eight blocks per rank.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1553,12 +1612,13 @@
             "alert_cooldown_ticks": 100
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/dodge",
       "title": "Dodge",
-      "lane": "Movement",
+      "lane": "Tempering the Body",
       "description": "Chance to evade a verified direct hit: 10/20/30%. Area damage and unclassified damage cannot be dodged.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1569,12 +1629,13 @@
           "unarmored": true,
           "per_rank": 0.1
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/hand_mining",
       "title": "Hand Mining",
-      "lane": "Harvesting",
+      "lane": "Earthly Arts",
       "description": "Increase native barehand mining-speed factor; 49 with Wooden Hands at full rank.",
       "max_rank": 9,
       "base_cost": 1,
@@ -1587,12 +1648,13 @@
           "empty_hand": true,
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/fortunate_hands",
       "title": "Fortunate Hands",
-      "lane": "Harvesting",
+      "lane": "Earthly Arts",
       "description": "Gain one native Fortune level per rank for scoped pickaxe blocks.",
       "max_rank": 3,
       "base_cost": 1,
@@ -1608,7 +1670,8 @@
             "max_total": 3
           }
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/inner_reservoir",
@@ -1626,9 +1689,9 @@
           "rank_values": [
             20,
             40,
-            59,
-            79,
-            99
+            60,
+            80,
+            100
           ],
           "unarmored": true
         },
@@ -1639,9 +1702,9 @@
           "rank_values": [
             20,
             40,
-            59,
-            79,
-            99
+            60,
+            80,
+            100
           ],
           "unarmored": true
         },
@@ -1650,15 +1713,52 @@
           "attribute": "psi:total_psi",
           "operation": "add_value",
           "rank_values": [
-            990,
-            1980,
-            2970,
-            3960,
-            4950
+            1000,
+            2000,
+            3000,
+            4000,
+            5000
+          ],
+          "unarmored": true
+        },
+        {
+          "type": "magic_resource_capacity",
+          "target": "mahoutsukai:personal_mana",
+          "rank_values": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
+          ],
+          "unarmored": true
+        },
+        {
+          "type": "magic_resource_capacity",
+          "target": "rootsclassic:terra",
+          "rank_values": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
+          ],
+          "unarmored": true
+        },
+        {
+          "type": "magic_resource_capacity",
+          "target": "witchery:player_blood",
+          "rank_values": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
           ],
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/inner_wellspring",
@@ -1674,11 +1774,11 @@
           "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
           "operation": "add_value",
           "rank_values": [
-            0.495,
-            0.99,
-            1.485,
-            1.98,
-            2.475
+            0.5,
+            1,
+            1.5,
+            2,
+            2.5
           ],
           "unarmored": true
         },
@@ -1687,11 +1787,11 @@
           "attribute": "irons_spellbooks:mana_regen",
           "operation": "add_value",
           "rank_values": [
-            0.198,
-            0.396,
-            0.594,
-            0.792,
-            0.99
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
           ],
           "unarmored": true
         },
@@ -1700,11 +1800,11 @@
           "attribute": "psi:regen",
           "operation": "add_value",
           "rank_values": [
-            4.95,
-            9.9,
-            14.85,
-            19.8,
-            24.75
+            5,
+            10,
+            15,
+            20,
+            25
           ],
           "unarmored": true
         },
@@ -1713,15 +1813,52 @@
           "attribute": "forbidden_arcanus:generic.aureal_regeneration",
           "operation": "add_value",
           "rank_values": [
-            0.495,
-            0.99,
-            1.485,
-            1.98,
-            2.475
+            0.5,
+            1,
+            1.5,
+            2,
+            2.5
+          ],
+          "unarmored": true
+        },
+        {
+          "type": "magic_resource_recovery",
+          "target": "mahoutsukai:personal_mana",
+          "rank_values": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
+          ],
+          "unarmored": true
+        },
+        {
+          "type": "magic_resource_recovery",
+          "target": "rootsclassic:terra",
+          "rank_values": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
+          ],
+          "unarmored": true
+        },
+        {
+          "type": "magic_resource_recovery",
+          "target": "witchery:player_blood",
+          "rank_values": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
           ],
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/inner_thrift",
@@ -1737,11 +1874,11 @@
           "attribute": "goety:soul_discount",
           "operation": "add_value",
           "rank_values": [
-            0.0594,
-            0.1188,
-            0.1782,
-            0.2376,
-            0.297
+            0.06,
+            0.12,
+            0.18,
+            0.24,
+            0.3
           ],
           "unarmored": true
         },
@@ -1750,15 +1887,16 @@
           "attribute": "neovitae:sigil_cost_reduction",
           "operation": "add_value",
           "rank_values": [
-            5.94,
-            11.88,
-            17.82,
-            23.76,
-            29.7
+            6,
+            12,
+            18,
+            24,
+            30
           ],
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/inner_potency",
@@ -1774,11 +1912,11 @@
           "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
           "operation": "add_value",
           "rank_values": [
-            0.99,
-            1.98,
-            2.97,
-            3.96,
-            4.95
+            1,
+            2,
+            3,
+            4,
+            5
           ],
           "unarmored": true
         },
@@ -1787,11 +1925,11 @@
           "attribute": "irons_spellbooks:spell_power",
           "operation": "add_value",
           "rank_values": [
-            0.198,
-            0.396,
-            0.594,
-            0.792,
-            0.99
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
           ],
           "unarmored": true
         },
@@ -1802,26 +1940,26 @@
           "rank_values": [
             20,
             40,
-            59,
-            79,
-            99
+            60,
+            80,
+            100
           ],
           "unarmored": true
         },
         {
-          "type": "attribute",
-          "attribute": "eidolon_repraised:magic_power",
-          "operation": "add_value",
+          "type": "magic_potency",
+          "target": "eidolon_repraised:frost",
           "rank_values": [
-            0.198,
-            0.396,
-            0.594,
-            0.792,
-            0.99
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1
           ],
           "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     },
     {
       "id": "tyr_progression:classic/arcane_attunement",
@@ -1845,8 +1983,73 @@
           "per_rank": 0.005,
           "operation": "add_value",
           "unarmored": true
+        },
+        {
+          "type": "attribute",
+          "attribute": "goety:casting_speed",
+          "per_rank": 0.005,
+          "operation": "add_value",
+          "unarmored": true
+        },
+        {
+          "type": "attribute",
+          "attribute": "goety:cooldown_discount",
+          "per_rank": 0.005,
+          "operation": "add_value",
+          "unarmored": true
+        },
+        {
+          "type": "attribute",
+          "attribute": "ars_conflux:cast_time_reduction",
+          "per_rank": 0.005,
+          "operation": "add_value",
+          "unarmored": true
+        },
+        {
+          "type": "attribute",
+          "attribute": "ars_conflux:cooldown_reduction",
+          "per_rank": 0.005,
+          "operation": "add_value",
+          "unarmored": true
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "target": "primalmagick:spell",
+          "per_rank": 0.005,
+          "unarmored": true
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "target": "scriptor:personal_spell",
+          "per_rank": 0.005,
+          "unarmored": true
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "target": "scriptor:artifact_spell",
+          "per_rank": 0.005,
+          "unarmored": true
+        },
+        {
+          "type": "magic_cast_time_reduction",
+          "target": "voidscape:spell_tome",
+          "per_rank": 0.005,
+          "unarmored": true
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "target": "voidscape:spell_tome",
+          "per_rank": 0.005,
+          "unarmored": true
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "target": "hexcasting:packaged_hex",
+          "per_rank": 0.005,
+          "unarmored": true
         }
-      ]
+      ],
+      "phase": "classic"
     }
   ],
   "harvest_generation": [
@@ -1887,7 +2090,7 @@
           "minecraft:diamond_hoe"
         ]
       },
-      "lane": "Harvesting",
+      "lane": "Earthly Arts",
       "hud_group": "harvesting",
       "unarmored": true,
       "exclude_tools": [
@@ -2195,5 +2398,13 @@
         }
       ]
     }
-  }
+  },
+  "lane_order": [
+    "Martial Arts",
+    "Tempering the Body",
+    "Lightness Arts",
+    "Earthly Arts",
+    "Magical Cultivation",
+    "Spiritual Journey"
+  ]
 }

@@ -1,15 +1,15 @@
 package io.github.heatwaveqc.tmm.transformations.mob;
 
 import io.github.heatwaveqc.tmm.transformations.TransformationsMod;
+import io.github.heatwaveqc.tyr.progression.runtime.CreatureAffinity;
+import io.github.heatwaveqc.tyr.progression.runtime.CreatureFriendship;
+import io.github.heatwaveqc.tyr.progression.foundation.CreatureAffinityPolicy;
 import io.github.heatwaveqc.tmm.transformations.adapters.JAWRVampireProbe;
 import io.github.heatwaveqc.tmm.transformations.adapters.GoetyLichProbe;
 import io.github.heatwaveqc.tmm.transformations.adapters.ForbiddenMagicLichProbe;
 import io.github.heatwaveqc.tmm.transformations.core.Observation;
-import io.github.heatwaveqc.tyr.progression.runtime.CreatureFriendship;
-import java.lang.reflect.Method;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.EntityTypeTags;
@@ -18,10 +18,8 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobCategory;
-import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.entity.living.LivingChangeTargetEvent;
-import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.tick.EntityTickEvent;
 
@@ -32,13 +30,12 @@ import net.neoforged.neoforge.event.tick.EntityTickEvent;
  * actual dragon entity types are assigned by a future mod integration.
  */
 public final class MobAllianceEvents {
-    private static final String PROVOKED_BY = "tmm.alliances.provoked_by";
-    private static final String PROVOKED_UNTIL = "tmm.alliances.provoked_until";
-    private static final long RETALIATION_TICKS = 600L;
 
     private static final TagKey<EntityType<?>> EXTRA_UNDEAD = tag("undead_extra");
     private static final TagKey<EntityType<?>> FAE = tag("fae");
-    private static final TagKey<EntityType<?>> DEMONS = tag("demons");
+    private static final TagKey<EntityType<?>> DEMONS = tag("demon");
+    private static final TagKey<EntityType<?>> AQUATIC = tag("aquatic");
+    private static final TagKey<EntityType<?>> SEA_DRAGONS = tag("sea_dragons");
     private static final TagKey<EntityType<?>> FOREST_DRAGONS = tag("forest_dragons");
     private static final TagKey<EntityType<?>> CAVE_DRAGONS = tag("cave_dragons");
     private static final TagKey<EntityType<?>> BOSS_EXEMPT = tag("boss_exempt");
@@ -52,7 +49,7 @@ public final class MobAllianceEvents {
 
     public static void register() {
         NeoForge.EVENT_BUS.addListener(MobAllianceEvents::onTarget);
-        NeoForge.EVENT_BUS.addListener(MobAllianceEvents::onIncomingDamage);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,CreatureAffinity::incoming);
         NeoForge.EVENT_BUS.addListener(MobAllianceEvents::onMobTick);
         NeoForge.EVENT_BUS.addListener(MobAllianceEvents::onServerStarted);
     }
@@ -77,54 +74,33 @@ public final class MobAllianceEvents {
                 || FORBIDDEN_LICH.observe(player) == Observation.PRESENT;
     }
 
-    private static boolean provoked(Mob mob, LivingEntity target) {
-        CompoundTag data = mob.getPersistentData();
-        return data.hasUUID(PROVOKED_BY)
-                && data.getUUID(PROVOKED_BY).equals(target.getUUID())
-                && mob.level().getGameTime() <= data.getLong(PROVOKED_UNTIL);
-    }
-
-    /**
-     * Damage by the potential victim (including arrows) permits the mob
-     * to defend itself for 30 seconds. Natural hostility remains blocked.
-     */
-    private static void onIncomingDamage(LivingIncomingDamageEvent event) {
-        if (!(event.getEntity() instanceof Mob mob)) return;
-        if (!(event.getSource().getEntity() instanceof LivingEntity source)) return;
-        CompoundTag data = mob.getPersistentData();
-        data.putUUID(PROVOKED_BY, source.getUUID());
-        data.putLong(PROVOKED_UNTIL, mob.level().getGameTime() + RETALIATION_TICKS);
-    }
-
-    private static boolean commandedOrBoss(Mob mob) {
-        if (mob.getType().is(BOSS_EXEMPT)) return true;
-        // Preserve summoned servants' explicit owner/defense behavior.
-        String id = BuiltInRegistries.ENTITY_TYPE.getKey(mob.getType()).getPath();
-        return id.endsWith("_servant") || id.endsWith("_minion") || id.startsWith("summoned_");
-    }
-
-    private static boolean shouldDropTarget(Mob mob, LivingEntity target) {
-        if (mob.level().isClientSide()) return false;
-        // Explicit permanent friendship takes precedence over temporary faction retaliation.
-        if (CreatureFriendship.protects(mob,target)) return true;
-
-        boolean protectedPlayer = undead(mob) && target instanceof ServerPlayer player
-                && vampireOrLich(player);
+    private static boolean shouldDropTarget(Mob mob, LivingEntity target,boolean includePathAffinity) {
+        if (!(mob.level() instanceof net.minecraft.server.level.ServerLevel)||!mob.isAlive()||!target.isAlive()) return false;
+        // Permanent personal friendship precedes temporary faction retaliation.
+        if(CreatureFriendship.protects(mob,target))return true;
+        boolean protectedPlayer = target instanceof ServerPlayer player &&
+            ((undead(mob) && vampireOrLich(player)) || includePathAffinity&&CreatureAffinity.playerAffinity(mob,player));
+        // These are actual MOB subtype tags, never player entity tags. Player form
+        // affinity is only through the active effect and its native eligibility.
         boolean forestAffinity =
-                (mob.getType().is(FOREST_DRAGONS) && fae(target))
-                || (fae(mob) && target.getType().is(FOREST_DRAGONS));
+            (mob.getType().is(FOREST_DRAGONS) && fae(target)) ||
+            (fae(mob) && target.getType().is(FOREST_DRAGONS));
         boolean caveAffinity =
-                (mob.getType().is(CAVE_DRAGONS) && target.getType().is(DEMONS))
-                || (mob.getType().is(DEMONS) && target.getType().is(CAVE_DRAGONS));
-
-        return MobAlliancePolicy.ignoresTarget(undead(mob), protectedPlayer,
-                forestAffinity, caveAffinity, provoked(mob, target), commandedOrBoss(mob));
+            (mob.getType().is(CAVE_DRAGONS) && target.getType().is(DEMONS)) ||
+            (mob.getType().is(DEMONS) && target.getType().is(CAVE_DRAGONS));
+        boolean seaAffinity =
+            (mob.getType().is(SEA_DRAGONS) && target.getType().is(AQUATIC)) ||
+            (mob.getType().is(AQUATIC) && target.getType().is(SEA_DRAGONS));
+        boolean matches=protectedPlayer||!(target instanceof ServerPlayer)&&(forestAffinity||caveAffinity||seaAffinity);
+        if(!matches)return false;
+        return CreatureAffinityPolicy.suppress(true,CreatureAffinity.exempt(mob)||
+            target instanceof Mob other&&CreatureAffinity.exempt(other),CreatureAffinity.provoked(mob,target));
     }
 
     private static void onTarget(LivingChangeTargetEvent event) {
         if (!(event.getEntity() instanceof Mob mob)) return;
         LivingEntity proposed = event.getNewAboutToBeSetTarget();
-        if (!event.isCanceled() && proposed != null && shouldDropTarget(mob, proposed)) {
+        if (!event.isCanceled() && proposed != null && shouldDropTarget(mob, proposed,false)) {
             event.setNewAboutToBeSetTarget(null);
         }
     }
@@ -134,7 +110,7 @@ public final class MobAllianceEvents {
         if (!(event.getEntity() instanceof Mob mob) || mob.tickCount % 10 != 0) return;
         CreatureFriendship.reconcile(mob);
         LivingEntity target = mob.getTarget();
-        if (target != null && shouldDropTarget(mob, target)) mob.setTarget(null);
+        if (target != null && shouldDropTarget(mob, target,true)) mob.setTarget(null);
     }
 
     /** Complete non-vanilla living-mob census, emitted for each test server. */
@@ -149,6 +125,8 @@ public final class MobAllianceEvents {
                     : type.is(DEMONS) ? "demon"
                     : type.is(FOREST_DRAGONS) ? "forest_dragon"
                     : type.is(CAVE_DRAGONS) ? "cave_dragon"
+                    : type.is(SEA_DRAGONS) ? "sea_dragon"
+                    : type.is(AQUATIC) ? "aquatic"
                     : "unclassified";
             if (!"unclassified".equals(group)) classified++;
             TransformationsMod.LOGGER.info("TMM_MOB_CENSUS id={} category={} alliance={}",

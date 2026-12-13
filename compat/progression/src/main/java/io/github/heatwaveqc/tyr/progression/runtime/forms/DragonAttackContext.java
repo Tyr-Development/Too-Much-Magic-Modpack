@@ -2,6 +2,8 @@ package io.github.heatwaveqc.tyr.progression.runtime.forms;
 
 import io.github.heatwaveqc.tyr.progression.mxp.hooks.MxpReflect;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.player.Player;
+import net.neoforged.fml.ModList;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
 import static io.github.heatwaveqc.tyr.progression.foundation.Condition.Result.PASS;
@@ -11,8 +13,12 @@ public final class DragonAttackContext {
     private static final String CLAWS="by.dragonsurvivalteam.dragonsurvival.registry.attachments.ClawInventoryData";
     private static final String STATE="by.dragonsurvivalteam.dragonsurvival.common.capability.DragonStateProvider";
     private DragonAttackContext(){}
-    private static Object claws(ServerPlayer p){
-        return ProviderFlags.nativeDragon(p)==PASS?MxpReflect.staticCall(CLAWS,"getData",p):null;
+    private static Object claws(Player p){
+        boolean nativeDragon=p instanceof ServerPlayer server?ProviderFlags.nativeDragon(server)==PASS:
+            p.level().isClientSide()&&ModList.get().getModContainerById("dragonsurvival")
+                .filter(m->m.getModInfo().getVersion().toString().startsWith("2.0.74")).isPresent()&&
+            Boolean.TRUE.equals(MxpReflect.staticCall(STATE,"isDragon",p));
+        return nativeDragon?MxpReflect.staticCall(CLAWS,"getData",p):null;
     }
     private static String slot(Object data){
         Object value=MxpReflect.field(data,"switchedToolSlot");
@@ -33,7 +39,8 @@ public final class DragonAttackContext {
             "SWORD".equals(slot(data))&&!p.getMainHandItem().isEmpty()&&
             MxpReflect.field(data,"storedMainHandTool") instanceof ItemStack;
     }
-    public static boolean legalClawMining(ServerPlayer p,BlockState block){
+    public static boolean legalClawMining(ServerPlayer p,BlockState block){return legalClawMining((Player)p,block);}
+    public static boolean legalClawMining(Player p,BlockState block){
         Object data=claws(p);
         Object switched=MxpReflect.field(data,"switchedTool");
         if(!(switched instanceof Boolean s))return false;

@@ -127,7 +127,7 @@ public final class ProgressionMath {
                 String key=counterKey(milestone.id(),i);
                 if(!signal.matches(criterion.event(),criterion.selector())
                     ||next.criterionCount(key)>=criterion.count())continue;
-                if(criterion.event().equals("animal_petted_unique")||criterion.event().equals("arrow_dodged")){
+                if(criterion.event().equals("animal_petted_unique")||criterion.event().equals("arrow_dodged")||criterion.event().equals("animal_bred")){
                     if(signal.subject()==null)continue;
                     String distinct=key+"/subject/"+signal.subject();
                     if(next.criterionCount(distinct)>0)continue;

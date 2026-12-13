@@ -19,6 +19,11 @@ public final class FeignDeath {
     private record Session(Vec3 origin,Object level){}
     private static final Map<ServerPlayer,Session> ACTIVE=new WeakHashMap<>();
     public static void register(){
+        ActivationHooks.register("feign_death",new io.github.heatwaveqc.tyr.progression.foundation.ActivationLifecycle.Hooks<ServerPlayer>(){
+            public boolean mayStart(ServerPlayer p){return validPose(p);}
+            public boolean sessionBound(){return true;}
+            public void changed(ServerPlayer p){activationChanged(p);}
+        });
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST,FeignDeath::targetChange);
         NeoForge.EVENT_BUS.addListener(FeignDeath::tick);
         NeoForge.EVENT_BUS.addListener(FeignDeath::login);

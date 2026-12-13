@@ -17,6 +17,8 @@
     "OwnedPiglinBruteMixin",
     "OwnedAmmoMixin",
     "OwnedNativeMiningMixin",
+    "NativeHarvestRoutingMixin",
+    "FinalBlockDropRoutingMixin",
     "VirtualToolLootMixin",
     "ClientHarvestPredictionMixin",
     "HeightFallTrialMixin",
@@ -27,6 +29,7 @@
     "DirectMobAttackMixin",
     "VirtualProtectionMixin",
     "WallClimbingMixin",
+    "HoverPressurePlateMixin",
     "FeignTargetingMixin",
     "FeignFoodRegenMixin",
     "ProjectileOwnerAccess",
@@ -34,7 +37,8 @@
     "CreeperFuseAccess",
     "CompanionMobGoalsAccess",
     "CompanionPatrolAccess",
-    "ElixirFoodDataMixin"
+    "ElixirFoodDataMixin",
+    "OwnedCurioExclusionMixin"
   ],
   "client": ["ThreatOutlineMixin","ThreatColorMixin"],
   "injectors": {

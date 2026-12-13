@@ -21,6 +21,14 @@ public final class LootBonusMath {
         return fortuneFormula&&!materialized?actual+legacyBonus.getAsInt():actual;
     }
 
+    /** Additional produce only; bounded probabilistic rounding of a native drop count. */
+    public static int harvestExtra(int base,double rate,double roll){
+        if(base<=0||base>99||!Double.isFinite(rate)||rate<=0||!Double.isFinite(roll)||roll<0||roll>=1)return 0;
+        double raw=base*Math.min(10,rate);
+        int whole=(int)Math.floor(raw);
+        return whole+(roll<raw-whole?1:0);
+    }
+
     /** Favored prey counts as Looting I, including kills made with a bow. */
     public static int favoredLooting(boolean joinedHunter, boolean validKill,
                                     boolean matchesSpecialty) {

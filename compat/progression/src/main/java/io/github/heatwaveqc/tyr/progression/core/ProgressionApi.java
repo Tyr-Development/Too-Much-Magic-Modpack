@@ -3,6 +3,7 @@ package io.github.heatwaveqc.tyr.progression.core;
 import io.github.heatwaveqc.tyr.progression.data.PathRegistry;
 import io.github.heatwaveqc.tyr.progression.data.XpSourceRouting;
 import io.github.heatwaveqc.tyr.progression.model.Definition;
+import io.github.heatwaveqc.tyr.progression.runtime.SourceCooldownRuntime;
 import io.github.heatwaveqc.tyr.progression.state.Ledger;
 import io.github.heatwaveqc.tyr.progression.state.Discoveries;
 import io.github.heatwaveqc.tyr.progression.state.Modes;
@@ -31,7 +32,6 @@ import java.math.BigDecimal;
  */
 public final class ProgressionApi {
     private ProgressionApi() {}
-    private static final Map<UUID,Map<String,Long>> cooldowns = new HashMap<>();
     /** Registration-time join vetoes, including optional supernatural-species compatibility. */
     private static final List<BiPredicate<ServerPlayer,String>> JOIN_VETOES = new CopyOnWriteArrayList<>();
 
@@ -40,11 +40,11 @@ public final class ProgressionApi {
         JOIN_VETOES.add(java.util.Objects.requireNonNull(policy));
     }
 
-    public static Track track(ServerPlayer player, String pathId) {
-        var path=PathRegistry.get(pathId);
-        var channel=PathRegistry.channel(pathId);
-        return path==null || channel==null ? Track.empty() :
-            ChannelEngine.view(player.getData(ProgressionAttachments.LEDGER.get()),path,PathRegistry.config());
+    public static Track track(ServerPlayer player,String pathId){return track(player,pathId,PathRegistry.snapshot());}
+    public static Track track(ServerPlayer player,String pathId,PathRegistry.Snapshot snapshot){
+        var path=snapshot.paths().get(pathId);var config=snapshot.economy().channels();
+        return path==null||!config.paths().containsKey(pathId)?Track.empty():
+            ChannelEngine.view(player.getData(ProgressionAttachments.LEDGER.get()),path,config,snapshot.economy().catalog());
     }
 
     /** Any joined path, including future Gilded or data-defined paths. */
@@ -89,10 +89,10 @@ public final class ProgressionApi {
         if(ledger.get(pathId).joined())return true;
         // Join is a real Path change: TMM's configured default sacrifices
         // unallocated MXP, but never already purchased Core/retained Path ranks.
-        Ledger next=ChannelEngine.join(ledger,path,channel);
+        Ledger next=ChannelEngine.join(ledger,path,channel,PathRegistry.economyCatalog());
         if(!BaselinePaths.isCore(pathId)) {
             // Actual specialist enrollment forfeits any unallocated MXP.
-            next=ChannelEngine.pathChange(next,java.util.Set.of());
+            next=ChannelEngine.pathChange(next,java.util.Set.of(),PathRegistry.economyCatalog());
             // Normie is only the graduated, unspecialized fallback.
             next=BaselinePaths.reconcile(next,false);
         }
@@ -141,7 +141,7 @@ public final class ProgressionApi {
             Track removed=new Track(false,0,0,0,Map.of(),track.milestones(),track.counters());
             next=next.with(row.getKey(),removed).clearAllReceipts(row.getKey());
         }
-        next=ChannelEngine.pathChange(next,departed);
+        next=ChannelEngine.pathChange(next,departed,PathRegistry.economyCatalog());
         player.setData(ProgressionAttachments.LEDGER.get(),next);
         for(String id:departed){
             clearPathDiscoveries(player,id);
@@ -169,7 +169,7 @@ public final class ProgressionApi {
             || NewbieMode.isNewbie(player)
             || !PathRegistry.purchaseEligible(player,pathId,skillId))return false;
         Ledger before=player.getData(ProgressionAttachments.LEDGER.get());
-        return ChannelEngine.buy(before,path,PathRegistry.config(),skillId,systemId)!=before;
+        return ChannelEngine.buy(before,path,PathRegistry.config(),skillId,systemId,PathRegistry.economyCatalog())!=before;
     }
 
     /** Fail closed on unknown currencies, prerequisites, caps, or insufficient points. */
@@ -182,7 +182,7 @@ public final class ProgressionApi {
         if(path==null || PathRegistry.channel(pathId)==null
             || !canBuy(player,pathId,skillId,systemId))return false;
         Ledger before=player.getData(ProgressionAttachments.LEDGER.get());
-        Ledger next=ChannelEngine.buy(before,path,PathRegistry.config(),skillId,systemId);
+        Ledger next=ChannelEngine.buy(before,path,PathRegistry.config(),skillId,systemId,PathRegistry.economyCatalog());
         if(next==before)return false;
         player.setData(ProgressionAttachments.LEDGER.get(),next);
         return true;
@@ -194,7 +194,7 @@ public final class ProgressionApi {
         if (path == null || channel==null || !track(player,pathId).joined()) return false;
         Ledger ledger = player.getData(ProgressionAttachments.LEDGER.get());
         player.setData(ProgressionAttachments.LEDGER.get(),
-            ChannelEngine.refund(ledger,path));
+            ChannelEngine.refund(ledger,path,PathRegistry.economyCatalog()));
         clearPathDiscoveries(player,pathId);
         io.github.heatwaveqc.tyr.progression.runtime.SkillActivation.stopPath(player,pathId);
         return true;
@@ -216,7 +216,7 @@ public final class ProgressionApi {
             return awardExplicitConfiguredXp(player,channel.id(),"tyr_progression:admin_grant",
                     "admin:"+UUID.randomUUID(),null,BigDecimal.valueOf(xp),false);
         if(!channel.earnsFrom(pathId))return false;
-        player.setData(ProgressionAttachments.LEDGER.get(),ChannelEngine.grant(ledger,channel,io.github.heatwaveqc.tyr.progression.runtime.ExperienceBonuses.apply(player,channel.id(),xp),0));
+        player.setData(ProgressionAttachments.LEDGER.get(),ChannelEngine.grant(ledger,channel,io.github.heatwaveqc.tyr.progression.runtime.ExperienceBonuses.apply(player,channel.id(),xp),0,PathRegistry.economyCatalog()));
         return true;
     }
 
@@ -241,6 +241,7 @@ public final class ProgressionApi {
     /** Reset local first-taste progress, not permanent paid XP receipts. */
     private static void clearPathDiscoveries(ServerPlayer player,String pathId){
         io.github.heatwaveqc.tyr.progression.runtime.ElixirRuntime.resetPath(player,pathId);
+        io.github.heatwaveqc.tyr.progression.runtime.resources.ResourceShieldRuntime.resetPath(player,pathId);
         var previous=player.getData(ProgressionAttachments.PATH_DISCOVERIES.get());
         var cleared=previous.clear(pathId);
         if(cleared!=previous)player.setData(ProgressionAttachments.PATH_DISCOVERIES.get(),cleared);
@@ -268,7 +269,7 @@ public final class ProgressionApi {
         if(milestone==null||milestone.criteria().size()!=1
                 ||!milestone.criteria().getFirst().event().equals("arrow_dodged"))return;
         Ledger ledger=player.getData(ProgressionAttachments.LEDGER.get());
-        Track initial=ChannelEngine.view(ledger,path,PathRegistry.config());
+        Track initial=ChannelEngine.view(ledger,path,PathRegistry.config(),PathRegistry.economyCatalog());
         Track next=ProgressionMath.resetCriterion(initial,milestone,0);
         if(!next.equals(initial))player.setData(ProgressionAttachments.LEDGER.get(),
             ChannelEngine.ownership(ledger,path,next,PathRegistry.config()));
@@ -290,6 +291,7 @@ public final class ProgressionApi {
         Ledger ledger = player.getData(ProgressionAttachments.LEDGER.get());
         Ledger next = ledger;
         MilestoneFeedback.Notice progressNotice = null;
+        String noticePath="";
         for(var system:PathRegistry.economies().values()){
             if(system.magic()||!PathRegistry.economyEligible(player,system.id()))continue;
             if(!PathRegistry.config().usesNative(system.id(),id->{
@@ -311,14 +313,11 @@ public final class ProgressionApi {
                     io.github.heatwaveqc.tyr.progression.admin.XpTrace.note(player,()->cooldownKey+" rejected: source eligibility");continue;
                 }
                 long now=player.level().getGameTime();
-                var recent=cooldowns.computeIfAbsent(player.getUUID(),ignored->new HashMap<>());
-                long last=recent.getOrDefault(cooldownKey,Long.MIN_VALUE);
-                if(last!=Long.MIN_VALUE&&now>=last&&now-last<source.cooldownTicks()){
+                if(!SourceCooldownRuntime.claim(player.getUUID(),cooldownKey,now,source.cooldownTicks())){
                     io.github.heatwaveqc.tyr.progression.admin.XpTrace.note(player,()->cooldownKey+" rejected: source cooldown");continue;
                 }
-                recent.put(cooldownKey,now);
                 long xp=io.github.heatwaveqc.tyr.progression.runtime.ExperienceBonuses.apply(player,system.id(),source.xp());
-                next=ChannelEngine.grant(next,system,xp,0);
+                next=ChannelEngine.grant(next,system,xp,0,PathRegistry.economyCatalog());
                 io.github.heatwaveqc.tyr.progression.admin.XpTrace.note(player,()->cooldownKey+" native grant nominal="+xp);
             }
         }
@@ -342,7 +341,7 @@ public final class ProgressionApi {
             if (!eligiblePath.test(path)) continue;
             var channel=PathRegistry.channel(path.id());
             if(channel==null || !PathRegistry.eligible(player,path.id())) continue;
-            Track initial=ChannelEngine.view(next,path,PathRegistry.config());
+            Track initial=ChannelEngine.view(next,path,PathRegistry.config(),PathRegistry.economyCatalog());
             Track state=initial;
             if (!state.joined()) continue;
 
@@ -367,11 +366,11 @@ public final class ProgressionApi {
                         state=ProgressionMath.completeMilestone(state,milestone);
                         // This is a permanent achievement, independent of
                         // current Path membership or purchased skill ranks.
-                        next=next.withEconomy(next.economy().withAchievement(milestone.id()));
+                        next=next.withEconomy(next.economy().withAchievement(milestone.id()),PathRegistry.economyCatalog());
                         for(String alias:milestone.completionAliases())
-                            next=next.withEconomy(next.economy().withAchievement(alias));
+                            next=next.withEconomy(next.economy().withAchievement(alias),PathRegistry.economyCatalog());
                         if(milestone.xp()>0||milestone.points()>0)
-                            next=ChannelEngine.grant(next,channel,milestone.xp(),milestone.points());
+                            next=ChannelEngine.grant(next,channel,milestone.xp(),milestone.points(),PathRegistry.economyCatalog());
                         // One permanent receipt per distinct Path trial, independent
                         // of the ordinary event's independent scaled earning.
                         if(milestone.fixedRewardXp()>0) {
@@ -387,15 +386,28 @@ public final class ProgressionApi {
             } while(changed);
             if (!state.equals(initial)) {
                 var candidate=MilestoneFeedback.changed(path,initial,state);
-                if(candidate!=null && (progressNotice==null || candidate.complete() && !progressNotice.complete()))
-                    progressNotice=candidate;
+                if(candidate!=null && (progressNotice==null || candidate.complete() && !progressNotice.complete())){
+                    progressNotice=candidate;noticePath=path.id();
+                }
                 next=ChannelEngine.ownership(next,path,state,PathRegistry.config());
             }
         }
-        if (next != ledger) player.setData(ProgressionAttachments.LEDGER.get(),next);
+        if (next != ledger) {
+            player.setData(ProgressionAttachments.LEDGER.get(),next);
+            io.github.heatwaveqc.tyr.progression.runtime.MxpGainFeedback.committed(player,ledger,next);
+        }
         // Notifications follow committed server-side state; they never issue XP.
-        if(progressNotice!=null)
-            player.displayClientMessage(net.minecraft.network.chat.Component.literal(progressNotice.message()),true);
+        if(progressNotice!=null){
+            var message=net.minecraft.network.chat.Component.literal(progressNotice.message());
+            if(!progressNotice.complete())for(var lane:PathRegistry.challengeHuds().getOrDefault(noticePath,List.of())){
+                for(var objective:lane.objectives())if(objective.milestone().equals(progressNotice.milestoneId())&&progressNotice.criterionIndex()<objective.criteria().size()){
+                    var t=objective.criteria().get(progressNotice.criterionIndex());
+                    var action=t.key().isEmpty()?net.minecraft.network.chat.Component.literal(t.text()):net.minecraft.network.chat.Component.translatableWithFallback(t.key(),t.text());
+                    message=net.minecraft.network.chat.Component.literal(progressNotice.title()+" — ").append(action).append(" ("+progressNotice.current()+"/"+progressNotice.total()+")");
+                }
+            }
+            player.displayClientMessage(message,true);
+        }
     }
 
     /**
@@ -413,10 +425,10 @@ public final class ProgressionApi {
         // Legacy native bonus points must never mint a second spendable
         // Monk wallet after the data-defined shared-MXP cutover.
         if(path==null || channel==null || channel.magic()) return false;
-        Track monk=ChannelEngine.view(ledger,path,PathRegistry.config());
+        Track monk=ChannelEngine.view(ledger,path,PathRegistry.config(),PathRegistry.economyCatalog());
         if (!monk.joined() || monk.rank() < 17 || monk.completed(marker)) return false;
         player.setData(ProgressionAttachments.LEDGER.get(),
-                ChannelEngine.grant(ChannelEngine.ownership(ledger,path,monk.complete(marker)),channel,0,1));
+                ChannelEngine.grant(ChannelEngine.ownership(ledger,path,monk.complete(marker)),channel,0,1,PathRegistry.economyCatalog()));
         return true;
     }
 
@@ -477,6 +489,7 @@ public final class ProgressionApi {
     private static boolean publishAward(ServerPlayer player,Ledger prior,Ledger next){
         if(next==prior)return false;
         player.setData(ProgressionAttachments.LEDGER.get(),next);
+        io.github.heatwaveqc.tyr.progression.runtime.MxpGainFeedback.committed(player,prior,next);
         return true;
     }
 
@@ -508,7 +521,7 @@ public final class ProgressionApi {
         Ledger prior=player.getData(ProgressionAttachments.LEDGER.get());
         var result=ExperienceModifiers.earn(player,prior,spec,sourceCategory,transaction,
                 completionId,nominalXp,fixed,catalog.growth(systemId));
-        return result.accepted()&&publishAward(player,prior,prior.withEconomy(result.ledger()));
+        return result.accepted()&&publishAward(player,prior,prior.withEconomy(result.ledger(),PathRegistry.economyCatalog()));
     }
 
     /** One authenticated event, potentially several independently configured categories. */
@@ -540,31 +553,15 @@ public final class ProgressionApi {
                 prior.get(path).joined()&&PathRegistry.eligible(player,path)))return false;
         long nominal=io.github.heatwaveqc.tyr.progression.runtime.ExperienceBonuses.apply(player,id,xp);
         player.setData(ProgressionAttachments.LEDGER.get(),
-                ChannelEngine.grant(prior,system,nominal,0));
+                ChannelEngine.grant(prior,system,nominal,0,PathRegistry.economyCatalog()));
         return true;
     }
-    /** Existing legacy source cooldowns; separate from persisted skill activation. */
-    public static java.util.Set<String> adminSourceCooldownKeys(ServerPlayer p){
-        var keys=new java.util.TreeSet<String>();
-        for(var system:PathRegistry.economies().values()){
-            if(system.magic())continue;
-            for(int i=0;i<system.sources().size();i++)
-                if(system.sources().get(i).cooldownTicks()>0)keys.add(system.id()+"/"+i);
-        }
-        keys.addAll(cooldowns.getOrDefault(p.getUUID(),Map.of()).keySet());
-        return java.util.Set.copyOf(keys);
-    }
-    public static Long adminSourceCooldown(ServerPlayer p,String key){
-        return cooldowns.getOrDefault(p.getUUID(),Map.of()).get(key);
-    }
-    public static void adminResetSourceCooldown(ServerPlayer p,String key,Long expected){
-        if(p.getServer()==null||!p.getServer().isSameThread())throw new IllegalStateException("Server thread required");
-        if(!java.util.Objects.equals(adminSourceCooldown(p,key),expected))throw new IllegalStateException("Cooldown changed");
-        var rows=cooldowns.get(p.getUUID());
-        if(rows!=null){rows.remove(key);if(rows.isEmpty())cooldowns.remove(p.getUUID());}
-    }
+    /** Compatibility operator entry points; cooldown ownership is in SourceCooldownRuntime. */
+    public static java.util.Set<String> adminSourceCooldownKeys(ServerPlayer p){return SourceCooldownRuntime.keys(p);}
+    public static Long adminSourceCooldown(ServerPlayer p,String key){return SourceCooldownRuntime.last(p.getUUID(),key);}
+    public static void adminResetSourceCooldown(ServerPlayer p,String key,Long expected){SourceCooldownRuntime.reset(p,key,expected);}
     public static void forgetTransient(UUID playerId) {
-        cooldowns.remove(playerId);
+        SourceCooldownRuntime.forget(playerId);
         io.github.heatwaveqc.tyr.progression.admin.XpTrace.forget(playerId);
         io.github.heatwaveqc.tyr.progression.runtime.forms.ProviderFlags.forget(playerId);
     }

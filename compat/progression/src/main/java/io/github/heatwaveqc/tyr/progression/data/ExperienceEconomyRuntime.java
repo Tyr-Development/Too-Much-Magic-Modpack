@@ -1,23 +1,9 @@
 package io.github.heatwaveqc.tyr.progression.data;
 
-import java.util.Objects;
-
-/**
- * Coherent snapshot of the *validated* server economy configuration.
- * Levels, wallet views, award divisors and purchase eligibility read the same
- * installed catalog; reload swaps it only after PathRegistry accepts all data.
- */
+/** Compatibility access to the economy projection of the accepted configuration generation. */
 public final class ExperienceEconomyRuntime {
-    private ExperienceEconomyRuntime() {}
-
-    private static volatile ExperienceEconomyConfig.Catalog active =
-            ExperienceEconomyConfig.tmmDefault();
-
-    public static ExperienceEconomyConfig.Catalog current() {
-        return active;
-    }
-
-    public static void install(ExperienceEconomyConfig.Catalog next) {
-        active=Objects.requireNonNull(next,"validated XP catalog");
-    }
+    private ExperienceEconomyRuntime(){}
+    public static ExperienceEconomyConfig.Catalog current(){return ConfigurationRuntime.economy();}
+    /** Standalone pure engine configuration only; live server reload publishes the entire generation. */
+    public static void install(ExperienceEconomyConfig.Catalog next){ConfigurationRuntime.installStandaloneEconomy(next);}
 }

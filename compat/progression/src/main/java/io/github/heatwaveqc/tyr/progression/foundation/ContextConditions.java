@@ -58,6 +58,31 @@ public final class ContextConditions {
             var result=incomplete?UNAVAILABLE:FAIL;cache.put(p,new Sample(level,center,now,result));return result;
         };
     }
+    /** The native supporting block, not merely any block nearby or beneath a flying player. */
+    public static Condition<ServerPlayer> standingOn(String target){
+        ConditionSpec.standingTarget(target);
+        boolean tag=target.startsWith("#");
+        var id=ResourceLocation.parse(tag?target.substring(1):target);
+        return p->{
+            if(tag?BuiltInRegistries.BLOCK.getTag(TagKey.create(Registries.BLOCK,id)).isEmpty():!BuiltInRegistries.BLOCK.containsKey(id))return UNAVAILABLE;
+            if(!p.onGround())return FAIL;
+            var pos=p.getOnPos();var level=p.serverLevel();
+            if(!level.hasChunkAt(pos))return UNAVAILABLE;
+            return truth(Selectors.block(target,level.getBlockState(pos)));
+        };
+    }
+    /** Direct sky exposure with effective daylight, not torch light or unadjusted skylight at night. */
+    public static Condition<ServerPlayer> sunlight(Comparison comparison,double value){
+        double threshold=ConditionSpec.threshold(value,0,15);
+        return p->{
+            var level=p.serverLevel();var pos=net.minecraft.core.BlockPos.containing(p.getEyePosition());
+            if(!level.dimensionType().hasSkyLight())return FAIL;
+            if(!level.hasChunkAt(pos))return UNAVAILABLE;
+            if(!level.canSeeSky(pos))return FAIL;
+            int light=EnvironmentalMath.daylight(level.getBrightness(net.minecraft.world.level.LightLayer.SKY,pos),level.getSkyDarken());
+            return truth(comparison.test(light,threshold));
+        };
+    }
     public static Condition<ServerPlayer> weather(String value){
         if(!Set.of("clear","rain","thunder").contains(value))throw new IllegalArgumentException("Unknown weather");
         return p->{
@@ -66,13 +91,16 @@ public final class ContextConditions {
         };
     }
     public static Condition<ServerPlayer> state(String name,boolean expected){
-        if(!Set.of("sneaking","sprinting","underwater","in_lava","on_ground","sky_visible","empty_hand","empty_hands","curios_empty","unarmored").contains(name))
-            throw new IllegalArgumentException("Unknown movement/environment state");
+        ConditionSpec.movementState(name);
         return p->truth(expected==switch(name){
             case "sneaking"->p.isCrouching();
             case "sprinting"->p.isSprinting();
             case "underwater"->p.isUnderWater();
             case "in_lava"->p.isInLava();
+            case "burning"->p.isOnFire();
+            case "wet"->p.isInWaterOrRain();
+            case "submerged_lava"->p.isEyeInFluid(net.minecraft.tags.FluidTags.LAVA);
+            case "swimming"->p.isSwimming();
             case "on_ground"->p.onGround();
             case "sky_visible"->p.level().canSeeSky(p.blockPosition().above());
             case "empty_hand"->p.getMainHandItem().isEmpty();

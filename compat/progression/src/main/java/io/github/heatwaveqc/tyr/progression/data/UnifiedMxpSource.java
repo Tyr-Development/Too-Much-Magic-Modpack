@@ -15,7 +15,8 @@ public record UnifiedMxpSource(String systemId,String category,String event,
     public UnifiedMxpSource {
         if(!systemId.matches("[a-z0-9_.-]+:[a-z0-9_./-]+")||
            !category.matches("[a-z0-9_.-]+:[a-z0-9_./-]+")||
-           !Set.of("advancement","animal_petted").contains(event)||
+           !Set.of("advancement","animal_petted","food_consumed","external").contains(event)||
+           ("external".equals(event)&&!selector.matches("[a-z0-9_.-]+:[a-z0-9_./-]+"))||
            !("*".equals(selector)||selector.matches("[a-z0-9_.-]+:[a-z0-9_./-]+")||
                    selector.matches("#[a-z0-9_.-]+:[a-z0-9_./-]+"))||
            nominal.signum()<=0||nominal.compareTo(new BigDecimal("1000000"))>0||

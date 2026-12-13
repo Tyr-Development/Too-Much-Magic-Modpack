@@ -51,7 +51,7 @@ public final class VirtualElytra {
                 || !player.isAlive() || player.isCreative() || player.isSpectator()) return Set.of();
         boolean newbie = NewbieMode.isNewbie(player);
         // Do not enumerate Monk effects for Newbies or players with no glide.
-        boolean monk = !newbie && ClassAbilities.unlocked(player,"momentum_glide");
+        boolean monk = !newbie && MovementRuntime.glideUnlocked(player);
         boolean toggled = monk && "on".equals(ProgressionApi.mode(
                 player,"tyr_progression:momentum_glide","off"));
         return VirtualElytraPolicy.sources(player.isAlive(),player.isCreative(),

@@ -29,11 +29,12 @@ public final class FlyingKick {
     private static final class Attempt {
         final ServerPlayer player;
         final LivingEntity primary;
-        EffectRuntime.Active selected;
+        EffectRuntime.Active selected,chain;
+        final float charge;
         Vec3 impact;
         float raw;
         boolean hurtSeen, committed;
-        Attempt(ServerPlayer player,LivingEntity primary){this.player=player;this.primary=primary;}
+        Attempt(ServerPlayer player,LivingEntity primary){this.player=player;this.primary=primary;this.charge=player.getAttackStrengthScale(0.5F);}
     }
     public static void register(){NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST,FlyingKick::critical);}
     private static boolean actor(ServerPlayer p){
@@ -52,10 +53,14 @@ public final class FlyingKick {
             original.run();return;
         }
         Attempt a=new Attempt(p,living);
+        a.chain=ElementalChain.select(p,living,a.charge);
         CURRENT.set(a);
         try{
             original.run();
-            if(a.committed&&actor(p)&&p.level()==living.level())release(a);
+            if(a.committed&&actor(p)&&p.level()==living.level()){
+                if(a.selected!=null)release(a);
+                if(a.chain!=null)ElementalChain.release(p,living,a.impact,a.chain);
+            }
         }finally{CURRENT.remove();}
     }
     public static boolean areaAttack(DamageSource source){
@@ -88,7 +93,7 @@ public final class FlyingKick {
     /** Wrap only the original target.hurt call; capture unmodified native damage, never reapply modified damage. */
     public static boolean primary(Entity target,DamageSource source,float amount,BooleanSupplier original){
         Attempt a=CURRENT.get();
-        if(a==null||a.selected==null||a.hurtSeen||target!=a.primary||source.getEntity()!=a.player
+        if(a==null||(a.selected==null&&a.chain==null)||a.hurtSeen||target!=a.primary||source.getEntity()!=a.player
             ||source.getDirectEntity()!=a.player||!source.is(DamageTypes.PLAYER_ATTACK))return original.getAsBoolean();
         a.hurtSeen=true;
         a.impact=a.primary.position();

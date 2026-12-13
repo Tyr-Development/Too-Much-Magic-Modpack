@@ -19,7 +19,7 @@ public record ObservedTrialSpec(String milestone,String kind,String dimension,in
     }
     private static boolean id(String s){return s.matches("[a-z0-9_.-]+:[a-z0-9_./-]+");}
     public ObservedTrialSpec{
-        if(!id(milestone)||!(id(dimension)||(Set.of("fire_walk","powder_snow").contains(kind)&&"*".equals(dimension)))||!Set.of("underwater","moon_boat","fire_walk","arrow_dodge","powder_snow","night_lightning").contains(kind)
+        if(!id(milestone)||!(id(dimension)||(Set.of("fire_walk","powder_snow").contains(kind)&&"*".equals(dimension)))||!Set.of("underwater","moon_boat","fire_walk","arrow_dodge","powder_snow","night_lightning","dark_night","lava_submerged","lava_travel").contains(kind)
             ||ticks<1||ticks>72000||!Double.isFinite(distance)||distance<1||distance>1000
             ||!Double.isFinite(lookCosine)||lookCosine<0||lookCosine>1||!Double.isFinite(radius)||radius<1||radius>4
             ||!id(shooter)||strikes<1||strikes>64)throw new IllegalArgumentException("Invalid observed trial");
@@ -51,8 +51,8 @@ public record ObservedTrialSpec(String milestone,String kind,String dimension,in
             double strikes=num(o,"strikes",3);
             if(strikes!=Math.rint(strikes)||strikes<1||strikes>64||o.has("strikes")&&!kind.equals("night_lightning"))
                 throw new IllegalArgumentException("Invalid strikes");
-            if(kind.equals("night_lightning")&&!o.has("strikes")||(kind.equals("underwater")||kind.equals("moon_boat")||kind.equals("powder_snow"))&&!o.has("ticks")
-                ||kind.equals("fire_walk")&&!o.has("distance"))
+            if(kind.equals("night_lightning")&&!o.has("strikes")||(kind.equals("underwater")||kind.equals("moon_boat")||kind.equals("powder_snow")||kind.equals("dark_night")||kind.equals("lava_submerged"))&&!o.has("ticks")
+                ||(kind.equals("fire_walk")||kind.equals("lava_travel"))&&!o.has("distance"))
                 throw new IllegalArgumentException("Observed trial threshold missing");
             out.add(new ObservedTrialSpec(mid,kind,str(o,"dimension","minecraft:overworld"),(int)ticks,
                 num(o,"distance",10),num(o,"look_cosine",0.92),num(o,"radius",2.5),str(o,"shooter","minecraft:skeleton"),(int)strikes));

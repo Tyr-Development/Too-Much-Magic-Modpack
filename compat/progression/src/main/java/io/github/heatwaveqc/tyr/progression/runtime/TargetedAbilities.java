@@ -29,7 +29,8 @@ public final class TargetedAbilities {
         if(!p.isAlive()||p.isSpectator()||p.isCreative()||!p.getMainHandItem().isEmpty()
                 ||checkingPermission())return false;
         if(!action.equals("charm")&&(!action.equals("tame")||nativeTaming(p)))return false;
-        double reach=p.entityInteractionRange();
+        double extra=action.equals("charm")?CharmRuntime.bonusReach(p):0;
+        double reach=p.entityInteractionRange()+extra;
         if(!Double.isFinite(reach)||reach<=0)return false;
         var start=p.getEyePosition();
         var delta=p.getLookAngle().scale(reach);
@@ -38,7 +39,7 @@ public final class TargetedAbilities {
         if(block.getType()==HitResult.Type.BLOCK)end=block.getLocation();
         var hit=ProjectileUtil.getEntityHitResult(p,start,end,p.getBoundingBox().expandTowards(delta).inflate(1),
                 e->!e.isSpectator()&&e.isPickable(),start.distanceToSqr(end));
-        if(hit==null||!(hit.getEntity() instanceof Mob mob)||!p.canInteractWithEntity(mob,0)
+        if(hit==null||!(hit.getEntity() instanceof Mob mob)||!p.canInteractWithEntity(mob,extra)
                 ||!p.hasLineOfSight(mob))return false;
         // Memoize the permission event so alternative affordable effects cannot
         // post it twice. Native right-click uses its actual event instead.

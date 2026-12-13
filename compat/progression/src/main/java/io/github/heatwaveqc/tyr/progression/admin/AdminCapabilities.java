@@ -503,24 +503,24 @@ public final class AdminCapabilities {
 
     private static final class ClassMode implements Handler<ServerPlayer>{
         public String description(){return "Validated class switch; set 0/1 (off/on, fortune/silk, off/active), reset defaults; completed ordeal protected";}
-        public Collection<String> keys(ServerPlayer p){return io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminModeKeys();}
+        public Collection<String> keys(ServerPlayer p){return io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.keys();}
         public String inspect(ServerPlayer p,String key){
-            return io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.mode(p,key)+", unlocked="+io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminUnlocked(p,key);
+            return io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.value(p,key)+", unlocked="+io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.unlocked(p,key);
         }
         public List<String> validate(ServerPlayer p,String key){
-            return io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminValues(key)
-                .contains(io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.mode(p,key))?List.of():List.of("Invalid saved class mode; reset recommended");
+            return io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.spec(key).values()
+                .contains(io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.value(p,key))?List.of():List.of("Invalid saved class mode; reset recommended");
         }
         public Set<Action> actions(){return Set.of(Action.SET,Action.RESET);}
         public Change plan(ServerPlayer p,String key,Action action,long amount){
-            var old=io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.mode(p,key);
-            if("ordeal".equals(key)&&"done".equals(old))throw new IllegalArgumentException("Completed ordeal is durable");
+            var old=io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.value(p,key);
+            var spec=io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.spec(key);
+            if(spec.terminal(old))throw new IllegalArgumentException("Completed ordeal is durable");
             if(amount>1)throw new IllegalArgumentException("Use mode index 0 or 1");
-            String next=action==Action.RESET?io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminDefault(key):
-                switch(key){case "treasure"->amount==0?"fortune":"silk";case "ordeal"->amount==0?"off":"active";default->amount==0?"off":"on";};
-            if(!next.equals(io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminDefault(key))
-                &&!io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminUnlocked(p,key))throw new IllegalArgumentException("Ability not unlocked");
-            return new Change(old,next,()->io.github.heatwaveqc.tyr.progression.runtime.ClassAbilities.adminSetMode(p,key,old,next));
+            String next=action==Action.RESET?spec.defaultValue():spec.adminValue(amount);
+            if(!next.equals(io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.spec(key).defaultValue())
+                &&!io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.unlocked(p,key))throw new IllegalArgumentException("Ability not unlocked");
+            return new Change(old,next,()->io.github.heatwaveqc.tyr.progression.runtime.ModeRuntime.adminSet(p,key,old,next));
         }
     }
     private static final class Stage implements Handler<ServerPlayer>{

@@ -10,6 +10,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.HashMap;
 import io.github.heatwaveqc.tyr.progression.runtime.EffectHandlers;
+import io.github.heatwaveqc.tyr.progression.foundation.CapabilityRegistry;
 import java.util.Set;
 
 /** Strict data-only parser. Unknown effect types fail closed rather than silently executing. */
@@ -53,17 +54,23 @@ public final class PathJson {
         return "*".equals(text) ? text : id(text);
     }
     private static String event(String text) {
-        if (!Set.of("kill", "unarmed_kill", "block_break", "barehand_block_break", "external", "food_consumed", "food_discovered", "animal_petted", "advancement", "item_crafted", "dimension_entered", "material_harvest_trial", "height_fall_trial", "observed_trial", "animal_petted_unique", "arrow_dodged", "strict_fist_victory", "submerged_barehand_harvest").contains(text))
+        if (!Set.of("kill", "unarmed_kill", "block_break", "barehand_block_break", "external", "food_consumed", "food_discovered", "animal_petted", "advancement", "item_crafted", "dimension_entered", "material_harvest_trial", "height_fall_trial", "observed_trial", "animal_petted_unique", "arrow_dodged", "strict_fist_victory", "submerged_barehand_harvest", "native_harvest_success", "animal_bred").contains(text))
             throw new IllegalArgumentException("Unsupported event " + text);
         return text;
     }
 
     public static Definition.Path read(String pathId, JsonObject source) {
+        return read(pathId, source, EffectHandlers.registry().beginCompilation());
+    }
+
+    /** Same parser for a reload-local candidate or isolated extension fixture. */
+    public static Definition.Path read(String pathId, JsonObject source, CapabilityRegistry.Compilation<?> handlers) {
         id(pathId);
         if (number(source,"schema",0) != 1) throw new IllegalArgumentException("schema must be 1");
-        if (!Set.of("admin","manual","sunset","potion","automatic","food").contains(str(source,"enrollment","admin")))
+        if (!Set.of("admin","manual","sunset","potion","automatic","food","entity_offering").contains(str(source,"enrollment","admin")))
             throw new IllegalArgumentException("Unknown enrollment mechanism");
         FoodRiteSpec.parse(source);
+        EntityOfferingSpec.parse(source);
         PotionEnrollmentTrigger.parse(source); // fail closed before path is accepted
         HunterXpPolicy.parse(source); // strictly validate any dynamic XP policy
         HunterMutationPolicy.parse(source); // blacklist, hunger and target must be safe
@@ -107,7 +114,7 @@ public final class PathJson {
                 if (n < 1 || n > 1000000) throw new IllegalArgumentException("Bad criterion count");
                 String kind=event(str(c,"event",""));
                 String target=selector(str(c,"target",""));
-                if((kind.equals("animal_petted_unique")||kind.equals("arrow_dodged"))&&n>256)
+                if((kind.equals("animal_petted_unique")||kind.equals("arrow_dodged")||kind.equals("animal_bred"))&&n>256)
                     throw new IllegalArgumentException("Distinct trial count exceeds 256");
                 if(kind.equals("material_harvest_trial")&&(!strictFlag(j,"strict_order")
                     ||target.startsWith("#")||target.equals("*")))
@@ -174,11 +181,24 @@ public final class PathJson {
                 || j.has("auto_achievements") || j.has("refundable")&&!flag(j,"refundable")))
                 throw new IllegalArgumentException("Invested gates require a refundable purchased rank schedule");
             RankPurchaseSpec.gates(j,max);
+            if(j.has("live_rank_when")){
+                var schedule=j.get("live_rank_when");
+                if(!schedule.isJsonArray()||schedule.getAsJsonArray().size()!=max||j.has("auto_achievements")||j.has("auto_ranks")||j.has("activation"))
+                    throw new IllegalArgumentException("live_rank_when requires a passive purchased skill and one condition per rank");
+                for(var condition:schedule.getAsJsonArray()){
+                    if(!condition.isJsonObject())throw new IllegalArgumentException("live_rank_when requires condition objects");
+                    var typeNode=condition.getAsJsonObject().get("type");
+                    if(typeNode==null||!typeNode.isJsonPrimitive()||!typeNode.getAsJsonPrimitive().isString()||typeNode.getAsString().isBlank())
+                        throw new IllegalArgumentException("live_rank_when requires a condition type");
+                    // The native registry compiles every condition before publishing the snapshot.
+                    // Keep PathJson free of server-only classes for offline schema checks.
+                }
+            }
             List<Definition.Effect> effects = new ArrayList<>();
             for (JsonElement effect : entries(j,"effects")) {
                 JsonObject f = effect.getAsJsonObject();
                 String type = str(f,"type","");
-                if (!EffectHandlers.known(type))
+                if (!handlers.known(type))
                     throw new IllegalArgumentException("Unregistered effect handler: " + type);
                 String attribute = str(f,"attribute","");
                 String target = str(f,"target","");
@@ -195,16 +215,6 @@ public final class PathJson {
                 int tier = number(f,"tier",0);
                 if (!Double.isFinite(amount) || Math.abs(amount) > 10000 || tier < 0 || tier > 5)
                     throw new IllegalArgumentException("Unsafe effect value");
-                if (type.equals("attribute") && attribute.isEmpty())
-                    throw new IllegalArgumentException("Attribute handler requires attribute");
-                if (type.equals("damage_multiplier") && (amount < 0 || amount > 1))
-                    throw new IllegalArgumentException("Damage reduction must be in [0,1]");
-                if (type.equals("evasion") && (!target.startsWith("#") || amount < 0 || amount > 0.75))
-                    throw new IllegalArgumentException("Evasion requires a quarry entity tag and a chance in [0,0.75]");
-                if (type.equals("hunter_specialty") && (!target.startsWith("#") || !weapon.isEmpty()))
-                    throw new IllegalArgumentException("Hunter specialty requires a creature category tag");
-                if (type.equals("fast_hands") && (weapon.isEmpty() || amount < 0 || amount > 2))
-                    throw new IllegalArgumentException("Fast Hands requires a weapon ID/tag and bounded speed bonus");
                 Map<String,String> params = new HashMap<>();
                 if (f.has("params")) {
                     f.getAsJsonObject("params").entrySet().forEach(entry -> {
@@ -214,29 +224,6 @@ public final class PathJson {
                         params.put(entry.getKey(),value);
                     });
                 }
-                if(type.equals("water_breathing")&&params.containsKey("full_breathing"))
-                    MechanicalSpec.bool(params,"full_breathing",false);
-                if(type.equals("purification")){
-                    MechanicalSpec.integer(params,"interval_ticks",10,1,1200);
-                    String excluded=params.getOrDefault("exclude_effects","");
-                    if(!excluded.isEmpty())for(String entry:excluded.split(",",-1))
-                        if(!entry.matches("[a-z0-9_.-]+:[a-z0-9_./-]+"))
-                            throw new IllegalArgumentException("Invalid purification exclusion");
-                }
-                if (type.equals("gear_durability")) {
-                    String slot = params.getOrDefault("slot","mainhand");
-                    String action = params.getOrDefault("action","repair");
-                    int interval;
-                    try { interval = Integer.parseInt(params.getOrDefault("interval_ticks","20")); }
-                    catch (NumberFormatException bad) { throw new IllegalArgumentException("Invalid gear interval"); }
-                    if (!Set.of("mainhand","offhand","head","chest","legs","feet","armor","all").contains(slot)
-                            || !Set.of("repair","damage").contains(action) || interval < 1 || interval > 72000
-                            || amount < 0 || amount > 64)
-                        throw new IllegalArgumentException("Unsafe gear durability effect");
-                }
-                if (type.equals("damage_bonus") &&
-                    !Set.of("melee","arrow","any").contains(params.getOrDefault("delivery","melee")))
-                    throw new IllegalArgumentException("Damage delivery must be melee, arrow or any");
                 List<Double> rankValues=new ArrayList<>();
                 for(var value:entries(f,"rank_values")){
                     double n=value.getAsDouble();
@@ -245,28 +232,6 @@ public final class PathJson {
                 }
                 if(f.has("rank_values")&&(rankValues.size()!=max||f.has("per_rank")))
                     throw new IllegalArgumentException("rank_values must cover every rank and replace per_rank");
-                if(type.equals("feign_death")){
-                    var activation=ActivationSpec.read(j);
-                    if(activation==null||!activation.mode().equals("toggle")||!activation.exclusiveGroup().isEmpty()
-                        ||activation.jawrBloodCost()!=0||activation.jawrHealOnActivation()!=0
-                        ||"true".equals(params.get("passive"))||params.containsKey("trial_milestone"))
-                        throw new IllegalArgumentException("Feign Death requires a standalone owned toggle: "+sid);
-                }
-                if((type.equals("projectile_return")||type.equals("flying_kick")||type.equals("direct_dodge")||type.equals("virtual_protection")||type.equals("soul_step"))&&(j.has("activation")||params.containsKey("trial_milestone")))
-                    throw new IllegalArgumentException("Effect is automatic: "+sid);
-                if(type.equals("wall_climbing")){
-                    var activation=ActivationSpec.read(j);
-                    if(activation==null||!activation.mode().equals("toggle")
-                        ||"true".equals(params.get("passive"))||params.containsKey("trial_milestone"))
-                        throw new IllegalArgumentException("Wall climbing requires an owned toggle: "+sid);
-                }
-                if(type.equals("tool_form")||type.equals("virtual_silk_touch")){
-                    var activation=ActivationSpec.read(j);
-                    if(activation==null||!activation.mode().equals("toggle")
-                        ||activation.exclusiveGroup().isEmpty()||"true".equals(params.get("passive"))
-                        ||params.containsKey("trial_milestone"))
-                        throw new IllegalArgumentException("Virtual tools and Silk Touch require an exclusive toggle activation: "+sid);
-                }
                 // A trial may expose only the specified effect of a single-rank
                 // achievement-backed skill, never ownership or its other effects.
                 if(params.containsKey("trial_milestone")){
@@ -278,23 +243,21 @@ public final class PathJson {
                             ||milestones.stream().noneMatch(m->m.id().equals(trial)&&m.strictOrder()))
                         throw new IllegalArgumentException("Trial effect must belong to a single-rank achievement skill with matching strict milestone: "+sid);
                 }
+                if(j.has("live_rank_when")&&(!type.equals("attribute")||params.containsKey("trial_milestone")))
+                    throw new IllegalArgumentException("live_rank_when currently supports passive attribute effects only");
                 var parsedEffect=new Definition.Effect(type,attribute,operation,target,weapon,damageTag,
                     amount,tier,flag(f,"empty_hand"),flag(f,"unarmored"),params,rankValues);
-                if(rankValues.isEmpty())MechanicalSpec.validate(parsedEffect);
+                handlers.validateSkill(parsedEffect,sid,j.has("activation"),()->ActivationSpec.read(j));
+                if(rankValues.isEmpty())handlers.validate(parsedEffect);
                 else{
                     // Only handlers whose numeric contribution is explicitly rank-scaled opt into this schema.
-                    if(!Set.of("attribute","melee_bonus","damage_bonus","damage_multiplier","break_speed",
-                        "magnet","heal_on_kill","heal_on_hit","critical_hit","status_on_hit","status_on_hurt",
-                        "damage_at_low_health","food_efficiency","vanilla_xp_bonus","crop_bonus","ordinary_drop_bonus",
-                        "virtual_fortune","virtual_looting","magic_cost_discount","hunger_efficiency",
-                        "jump_bonus","fall_reduction","delayed_regeneration","lava_vision","experience_gain_bonus","glide_control_bonus","backstab","counter_attack","breeding_cooldown","baby_growth","bonemeal_growth","projectile_deflection","hit_streak","health_threshold_status","melee_reflection","quarry_mark","area_pull","landing_shockwave","detection_range","stunning_strike","status_duration_reduction","virtual_unbreaking","vein_mining","radial_mining","ore_sense","villager_attraction","ammo_conservation","jawr_blood_thrift","jawr_feeding_bonus","jawr_sun_resistance","jawr_blood_capacity","jawr_bat_duration","lich_soul_recovery","lich_soul_treasury","lich_soul_capacity","lich_servant_damage","lich_servant_protection","lich_rescue_heal","lich_rescue_resistance","lich_servant_capacity").contains(type))
+                    if(!handlers.supportsRankValues(type))
                         throw new IllegalArgumentException("rank_values not supported for "+type);
                     for(int rank=1;rank<=max;rank++){
                         var effective=parsedEffect.atRank(rank);
-                        if(Math.abs(effective.amountPerRank())>10000||
-                            type.equals("damage_multiplier")&&(effective.amountPerRank()<0||effective.amountPerRank()>1))
+                        if(Math.abs(effective.amountPerRank())>10000)
                             throw new IllegalArgumentException("Unsafe rank value for "+type);
-                        MechanicalSpec.validate(effective);
+                        handlers.validate(effective);
                     }
                 }
                 effects.add(parsedEffect);
@@ -313,6 +276,7 @@ public final class PathJson {
                     || !anySkills.isEmpty() || !strings(j,"requires_milestones").isEmpty()
                     || !choiceGroup.isEmpty())))
                 throw new IllegalArgumentException("Automatic baseline cannot have paid prerequisites or choices");
+            if(j.has("live_rank_when")&&effects.isEmpty())throw new IllegalArgumentException("live_rank_when requires an attribute effect");
             skills.add(new Definition.Skill(sid,max,required,base,step,strings(j,"requires_skills"),
                 anySkills, strings(j,"requires_milestones"),choiceGroup,auto,effects,prices,rankRequirements,investedRequirements));
         }

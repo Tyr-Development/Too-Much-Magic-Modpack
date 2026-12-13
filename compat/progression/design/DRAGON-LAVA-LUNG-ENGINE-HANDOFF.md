@@ -1,0 +1,28 @@
+# Lava Lung — fluid respiration and verified harvest routing
+
+Owner-approved Cave Dragon #871; follows Dragon engine #913/#914/#919/#925. Independent engine-only review boundary from dev/progression 34ab79e76852f02be0ff6f878161862eaf999542. No shipping Path data; #919 supplies submerged_lava condition for later consumer. Coordinate additive schema, event and mixin list edits with other pending engine writers (#798, #836, #913, #914, #919, #920); do not restore stale shared files. Existing native loot formula and harvest permission are unchanged.
+
+## Config consumer
+
+One zero-point, single-rank achievement entitlement, for native Cave Dragon Path:
+- criterion event native_harvest_success, target minecraft:ancient_debris, count 1. Native species identity must be verified by Path eligibility and challenge enrollment. No rank/currency payment.
+- {"type":"fluid_breathing","target":"#minecraft:lava"}
+- {"type":"harvest_to_inventory","target":"*","when":{"type":"player_state","state":"submerged_lava"}}
+
+These are examples only, not activated content. Explicit fluid tag required (no wildcard); routing requires explicit block ID/tag or wildcard. Both are qualitative effects with zero numeric per_rank. No new cooldown or hotkey. Native Lava Swimming movement/skill ranks and native fire/temperature mechanics unchanged. General reusable handlers, no Dragon-specific IDs.
+
+## Respiration
+
+Exact Dragon Survival upstream 2.0.74 revision 658c63608adc0194c9c9516804ecd66c1fd10112: ILivingEntityExtensionMixin.canDrownInFluidType and SwimData.getMaxOxygen/handleOxygen read per-fluid capacity and previous-fluid transitions. Native -1 unlimited sentinel also participates in transition arithmetic; rather than modifying native saved SwimData or sentinel, prevent consumption in matching fluid via LivingBreatheEvent and prevent LivingDrownEvent only in matching fluid. This provides effective unlimited time in lava, including depleted air. No refill bonus, native oxygen capacity or saved attachment modification, no new water breathing or fire immunity; existing native refill and transitions remain authoritative. Client air display may still look finite or disagree until native sync; test client HUD and fluid transitions before gameplay acceptance. No claim that native max oxygen becomes -1.
+
+## Harvest proof and routing
+
+NeoForge 1.21.1 ServerPlayerGameMode patch calls Block.playerDestroy only after canHarvestBlock AND successful removeBlock. Wrap this exact invocation, establishing a scoped real player/level/position receipt (including held tools, no dependence on Monk empty-hand context). Skip disconnected/fake players, Newbie, creative/spectator, and captured spell-mining scopes. Clear/restore nested scopes in finally. Snapshot routing entitlement at entry and check live eligibility again when routing. No activation during the unlock-causing harvest.
+NeoForge CommonHooks.handleBlockDrops posts BlockDropsEvent, checks cancellation, then iterates getDrops before XP and spawnAfterBreak. Wrap that post-cancellation getDrops invocation; consume receipt only for same exact actor/level/position with nonempty final loot. Work with original event list, original item components, vanilla Inventory.add remainder; leave overflow on original item entities at original coordinates. No second loot roll, no new items, no nearby item collection, no XP changes, no tool/claim/harvest permission modifications. If the same item entity appears twice, route it once. Emit native_harvest_success after original playerDestroy returns normally with confirmed nonempty uncanceled drop list, independent of owning routing skill; no change to legacy block_break signals. This proves legal native removal with approved nonempty drops, not that a spawned entity later survived or was picked up. Other mods' direct world spawns, nonstandard harvest APIs, or multiple separate drop lists per invocation are outside this conservative scope and need acceptance/adapters.
+
+Source: https://github.com/neoforged/NeoForge/blob/1.21.1/patches/net/minecraft/server/level/ServerPlayerGameMode.java.patch ; https://github.com/neoforged/NeoForge/blob/1.21.1/src/main/java/net/neoforged/neoforge/common/CommonHooks.java ; https://github.com/DragonSurvivalTeam/DragonSurvival/blob/658c63608adc0194c9c9516804ecd66c1fd10112/src/main/java/by/dragonsurvivalteam/dragonsurvival/registry/attachments/SwimData.java . NeoForge 1.21.1 branch source inspected, exact installed artifact and bytecode/mixin application not verified.
+
+## Evidence / acceptance
+
+A: Java 21.0.12.1 isolated javac/java ran 13/13 receipt assertions; git hash-object of copied source matches remote blob ae176ee3ea4dfd4e10533b550038040d344bac02. Wrong actor/world/position, nulls, duplicate claim, independent receipts and constructor rejection. JUnit equivalent and schema rejection tests committed; full module compilation, parser tests and exact-head quick CI not yet verified. No boot/build.
+B/C: ordinary Cave native finite lava oxygen before unlock, Ancient Debris legal harvest vs wrong tool/creative/claim denial/canceled drops, correct form vs wrong form, after unlock remain submerged beyond native allowance, zero air, leave/re-enter lava, water oxygen unchanged, native fire/weakness and swim ranks unchanged. Held pickaxe and claws, Fortune/Silk Touch, partially/full inventory including components/nonstackables, source overflow can burn normally, XP/tool wear, canceled event after earlier handler, multiplayer wrong player, spell/nested/synthetic events, no double loot, death/exit/rejoin/respec. Test #913 Fortune integration and #919 submerged_lava predicate before Path activation. Client HUD and native providers may need follow-up. Canonical ledger #431.

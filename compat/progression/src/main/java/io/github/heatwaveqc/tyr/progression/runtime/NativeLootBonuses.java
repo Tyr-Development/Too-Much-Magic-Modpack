@@ -34,10 +34,9 @@ public final class NativeLootBonuses {
     }
 
     private static int legacyBarehandFortune(ServerPlayer player) {
-        if (!ClassAbilities.unlocked(player, "treasure_hand")) return 0;
+        if (!TreasureRuntime.unlocked(player)) return 0;
         return LootBonusMath.monkFortune(1, 0,
-                "fortune".equals(ProgressionApi.mode(player,
-                        "tyr_progression:treasure_mode", "fortune")), true);
+                "fortune".equals(ModeRuntime.value(player,"treasure")), true);
     }
 
     public static int hunterLooting(ServerPlayer player, LootContext context) {
@@ -54,7 +53,7 @@ public final class NativeLootBonuses {
      * predicates run. Selectors see the real empty fist, not its carrier. */
     static int barehandFortune(ServerPlayer player,BlockState block){
         if(!ToolForms.usable(player)||!HarvestAbilities.canHarvestBarehand(player,block))return 0;
-        return legacyBarehandFortune(player)+configuredFortuneForTool(player,block,ItemStack.EMPTY);
+        return legacyBarehandFortune(player)+configuredFortuneForTool(player,block,ItemStack.EMPTY,null);
     }
 
     /** Legacy formula fallback for contexts not materialized by NativeHarvest. */
@@ -72,14 +71,18 @@ public final class NativeLootBonuses {
             tool=ItemStack.EMPTY;
         }
         // A fist cannot become a higher-tier harvester through Fortune alone.
-        if(tool.isEmpty()&&!HarvestAbilities.canHarvestBarehand(player,block))return 0;
-        return configuredFortuneForTool(player,block,tool);
+        return configuredFortuneForTool(player,block,tool,context);
     }
-    private static int configuredFortuneForTool(ServerPlayer player,BlockState block,ItemStack tool){
+    private static int configuredFortuneForTool(ServerPlayer player,BlockState block,ItemStack tool,LootContext context){
+        boolean ordinaryHarvest=!tool.isEmpty()||HarvestAbilities.canHarvestBarehand(player,block);
         double total=0;int cap=8;
-        for(var a:EffectRuntime.active(player)){
+        for(var a:ActiveEffects.type(player,"virtual_fortune")){
             var fx=a.effect();
-            if(fx.type().equals("virtual_fortune")&&(!fx.emptyHand()||tool.isEmpty())&&
+            if(fx.params().containsKey("native_mining")){
+                if(context==null||!NativeHarvest.realLootScope(player,context)||NativeHarvest.virtualContext(player,context.getParamOrNull(LootContextParams.TOOL))||
+                    !io.github.heatwaveqc.tyr.progression.runtime.forms.FormCombatContext.mining(player,block,fx))continue;
+            }else if(!ordinaryHarvest)continue;
+            if((!fx.emptyHand()||tool.isEmpty())&&
                 (!fx.params().containsKey("mode_key")||fx.params().get("mode_value").equals(
                     ProgressionApi.mode(player,fx.params().get("mode_key"),"")))&&
                 Selectors.block(fx.selector(),block)&&Selectors.item(fx.weapon(),tool)){
@@ -95,12 +98,13 @@ public final class NativeLootBonuses {
         if(source==null||source.getEntity()!=player||victim instanceof net.minecraft.world.entity.player.Player)return 0;
         boolean direct=source.getDirectEntity()==player;
         var tool=direct?player.getMainHandItem():source.getDirectEntity() instanceof net.minecraft.world.entity.projectile.AbstractArrow arrow?arrow.getWeaponItem():null;
-        if(tool==null)return 0;
         double total=0;int cap=8;
-        for(var a:EffectRuntime.active(player)){
+        for(var a:ActiveEffects.type(player,"virtual_looting")){
             var fx=a.effect();
-            if(fx.type().equals("virtual_looting")&&(!fx.emptyHand()||direct&&tool.isEmpty())&&
-                Selectors.entity(fx.selector(),victim)&&Selectors.item(fx.weapon(),tool)&&EffectRuntime.sourceMatches(fx.damageTag(),source))
+            boolean universal=io.github.heatwaveqc.tyr.progression.data.MechanicalSpec.bool(fx.params(),"all_living",false);
+            if(tool==null&&!universal)continue;
+            if((!fx.emptyHand()||direct&&tool!=null&&tool.isEmpty())&&
+                Selectors.entity(fx.selector(),victim)&&(universal||Selectors.item(fx.weapon(),tool))&&Selectors.damageSource(fx.damageTag(),source))
                 {total+=fx.amountPerRank()*a.rank();cap=Math.max(cap,io.github.heatwaveqc.tyr.progression.data.MechanicalSpec.integer(fx.params(),"max_total",8,1,32));}
         }
         return io.github.heatwaveqc.tyr.progression.foundation.UtilityMath.virtualLevel(total,cap);

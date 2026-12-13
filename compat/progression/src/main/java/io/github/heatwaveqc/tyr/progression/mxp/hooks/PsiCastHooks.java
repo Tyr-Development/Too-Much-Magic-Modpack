@@ -70,7 +70,8 @@ public final class PsiCastHooks {
         ACTIVE.remove();
         if(!supported()||!MxpPlayerPolicy.eligible(p.player)||p.tick!=p.player.server.overworld().getGameTime()||!PaymentReceiptPolicy.fullyFunded(p.debit,p.price))return;
         double pool=MxpSourceConfig.PSI_INITIAL_POOL.get();
-        if(pool>0)MxpService.resource(p.player,"psi:cad_cast",p.tx,p.nominal,pool,p.debit);
+        if(pool>0)MagicAffinityReceipts.resource(p.player,"psi:cad_cast",p.tx,p.nominal,pool,p.debit,
+                io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.of("psi",io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.Evidence.PAID_EFFECT_RETURN));
     }
     /** Only invoked inside the native tick's realCost call, not ordinary CAD previews. */
     public static int loopPrice(Object data,ItemStack stack,ItemStack bullet,int nominal,int quote) {
@@ -107,7 +108,8 @@ public final class PsiCastHooks {
             !PaymentReceiptPolicy.fullyFunded(p.debit,p.price))return;
         double pool=MxpSourceConfig.PSI_INITIAL_POOL.get();
         if(pool>0){
-            try{MxpService.resource(p.player,"psi:cad_cast",p.tx,p.nominal,pool,p.debit);}
+            try{MagicAffinityReceipts.resource(p.player,"psi:cad_cast",p.tx,p.nominal,pool,p.debit,
+                io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.of("psi",io.github.heatwaveqc.tyr.progression.data.MagicActionIdentity.Evidence.PAID_EFFECT_RETURN));}
             catch(RuntimeException failure){MxpMod.LOGGER.warn("Psi loopcast MXP receipt rejected: {}",failure.toString());}
         }
     }

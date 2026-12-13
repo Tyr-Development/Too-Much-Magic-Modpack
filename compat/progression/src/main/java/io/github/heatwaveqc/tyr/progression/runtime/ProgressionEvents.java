@@ -29,10 +29,13 @@ public final class ProgressionEvents {
     private ProgressionEvents() {}
     public static void register() {
         TreeChopXpBridge.register();
+        SurfaceLeap.register();
         AttackIdleDefense.register();
         DangerSenseRuntime.register();
         StunningStrike.register();
         FlyingKick.register();
+        DodgeCounter.register();
+        EquipmentExclusion.register();
         SoulStep.register();
         FeignDeath.register();
         VerifiedCombatXp.registerStrictVictory(ProgressionEvents::strictVictory);
@@ -43,12 +46,13 @@ public final class ProgressionEvents {
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,VerifiedMiningXp::beforeBreak);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::kill);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::entityLeave);
+        NeoForge.EVENT_BUS.addListener(EnvironmentalDefense::reduce);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,VerifiedCombatXp::beforeDamage);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,VerifiedCombatXp::afterDamage);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,VerifiedCombatXp::death);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::mobDrops);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::fall);
-        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, MechanicalEffects::landing);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, AreaRuntime::landing);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::consumedFood);
         NeoForge.EVENT_BUS.addListener(UtilityEffects::foodTick);
         NeoForge.EVENT_BUS.addListener(UtilityEffects::foodStopped);
@@ -66,6 +70,8 @@ public final class ProgressionEvents {
         NeoForge.EVENT_BUS.addListener(BedrockRest::wake);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::pickup);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::blockDrops);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,FluidHarvestEffects::breathe);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,FluidHarvestEffects::drown);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::projectileImpact);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, GrowthEffects::breed);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, GrowthEffects::bonemeal);
@@ -75,9 +81,10 @@ public final class ProgressionEvents {
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::jump);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::advancement);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.HIGHEST,HeightFallTrial::protectLanding);
-        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.HIGHEST,EffectRuntime::cancelImmuneDamage);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.HIGHEST,CoreDamageRuntime::cancelImmuneDamage);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::incoming);
-        NeoForge.EVENT_BUS.addListener(MechanicalEffects::postDamage);
+        NeoForge.EVENT_BUS.addListener(MagicSkillRuntime::damage);
+        NeoForge.EVENT_BUS.addListener(PostDamageRuntime::postDamage);
         NeoForge.EVENT_BUS.addListener(ObservedTrials::hit);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,ObservedTrials::lightning);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::breakSpeed);
@@ -85,9 +92,14 @@ public final class ProgressionEvents {
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::tick);
         NeoForge.EVENT_BUS.addListener(MutationPowers::preTick);
         NeoForge.EVENT_BUS.addListener(MutationPowers::login);
-        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,EffectRuntime::login);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST,AttributeRuntime::login);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::logout);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::respawn);
+        NeoForge.EVENT_BUS.addListener(HungerRuntime::serverStopped);
+        NeoForge.EVENT_BUS.addListener(ProcRuntime::serverStopped);
+        NeoForge.EVENT_BUS.addListener(SourceCooldownRuntime::serverStopped);
+        NeoForge.EVENT_BUS.addListener(HitStreakRuntime::serverStopped);
+        NeoForge.EVENT_BUS.addListener(AttributeRuntime::serverStopped);
         NeoForge.EVENT_BUS.addListener(ProgressionEvents::dimension);
     }
 
@@ -127,9 +139,9 @@ public final class ProgressionEvents {
             if (event.getSource().getDirectEntity() == player
                     && player.getMainHandItem().isEmpty())
                 ProgressionApi.recordFiltered(player,Selectors.unarmedKill(event.getEntity()),path->HunterExperience.allowsMilestone(path.id(),credited));
-            ClassAbilities.creditedKill(player,event);
+            OrdealRuntime.kill(player,event);
             EffectHandlers.kill(player,event);
-            MechanicalEffects.kill(player,event);
+            PostDamageRuntime.kill(player,event);
         }
     }
     private static void mobDrops(LivingDropsEvent event) {
@@ -158,18 +170,19 @@ public final class ProgressionEvents {
     /** Server-authoritative bow draw and crossbow charging adjustments. */
     private static void useTick(LivingEntityUseItemEvent.Tick event) {
         if (event.getEntity() instanceof ServerPlayer player && !event.isCanceled()) {
-            EffectRuntime.useTick(player,event);
+            InteractionRuntime.useTick(player,event);
             EffectHandlers.useTick(player,event);
         }
     }
     private static void pickup(ItemEntityPickupEvent.Pre event) {
-        if (event.getPlayer() instanceof ServerPlayer p) ClassAbilities.pickup(p,event);
+        if (event.getPlayer() instanceof ServerPlayer p) EffectHandlers.reservedPickup(p,event);
     }
     private static void entityInteract(PlayerInteractEvent.EntityInteract event) {
         if (!(event.getEntity() instanceof ServerPlayer player) || event.isCanceled()) return;
+        if (Enrollment.entityOffering(player,event)) return;
         if (ToolForms.entityInteract(player,event)) return;
-        if (!ClassAbilities.entityInteract(player,event)
-                && !EffectRuntime.animalFriendship(player,event))
+        if (!CombatRuntime.interact(player,event)
+                && !InteractionRuntime.animalFriendship(player,event))
             EffectHandlers.entityInteract(player,event);
     }
     /** Loot-aware callback needed for Monk Glass Touch and Treasure Hand; no generic drop mutation. */
@@ -203,8 +216,8 @@ public final class ProgressionEvents {
         if (event.getRayTraceResult() instanceof EntityHitResult hit && hit.getEntity() instanceof ServerPlayer defender)
             { if(ProjectileReturn.tryReturn(defender,event))return;
               if(FeignDeath.active(defender))return;
-              ClassAbilities.arrowImpact(defender,event);
-              if (!event.isCanceled()) MechanicalEffects.deflect(defender,event);
+              CombatRuntime.arrowImpact(defender,event);
+              if (!event.isCanceled()) MechanicalCombatRuntime.deflect(defender,event);
               if (!event.isCanceled()) EffectHandlers.projectileImpact(defender,event); }
     }
     private static void equipmentChange(LivingEquipmentChangeEvent event) {
@@ -215,12 +228,12 @@ public final class ProgressionEvents {
     }
     private static void targetChange(LivingChangeTargetEvent event) {
         if (event.getNewAboutToBeSetTarget() instanceof ServerPlayer player)
-            { ClassAbilities.targetChange(player,event);
+            { AffinityRuntime.targetChange(player,event);
               EffectHandlers.targetChange(player,event); }
     }
     private static void jump(LivingEvent.LivingJumpEvent event) {
         if (event.getEntity() instanceof ServerPlayer player)
-            { ClassAbilities.jump(player,event);
+            { MovementRuntime.jump(player);
               EffectHandlers.jump(player,event); }
     }
     private static void advancement(AdvancementEvent.AdvancementEarnEvent event) {
@@ -242,44 +255,44 @@ public final class ProgressionEvents {
     }
     private static void fall(LivingFallEvent event) {
         if (event.getEntity() instanceof ServerPlayer player) {
-            ClassAbilities.fall(player,event);
+            MovementRuntime.fall(player,event);
             EffectHandlers.fall(player,event);
         }
     }
     private static void incoming(LivingIncomingDamageEvent event) {
         if (event.isCanceled()) return;
-        ClassAbilities.incoming(event);
+        CombatRuntime.incoming(event);
         if(!event.isCanceled())GildedMechanics.fireDamage(event);
         if (event.isCanceled()) return;
-        EffectRuntime.incoming(event);
+        CoreDamageRuntime.incoming(event);
         if (!event.isCanceled()) EffectHandlers.incoming(event);
-        if (!event.isCanceled()) MechanicalEffects.incoming(event);
+        if (!event.isCanceled()) MechanicalCombatRuntime.incoming(event);
         if (!event.isCanceled()) io.github.heatwaveqc.tyr.progression.runtime.forms.LichServantEffects.incoming(event);
     }
     private static void breakSpeed(PlayerEvent.BreakSpeed event) {
-        EffectRuntime.breakSpeed(event);
+        HarvestRuntime.breakSpeed(event);
         if (event.getEntity() instanceof ServerPlayer player)
             EffectHandlers.breakSpeed(player,event);
     }
     private static void harvest(PlayerEvent.HarvestCheck event) {
-        EffectRuntime.harvest(event);
+        HarvestRuntime.harvest(event);
         if (event.getEntity() instanceof ServerPlayer player)
             EffectHandlers.harvest(player,event);
     }
     private static void tick(PlayerTickEvent.Post event) {
         if (event.getEntity() instanceof ServerPlayer player) {
-            if (player.tickCount % 10 == 0) { SkillActivation.reconcile(player); EffectRuntime.reconcile(player); }
+            if (player.tickCount % 10 == 0) { SkillActivation.reconcile(player); AttributeRuntime.reconcile(player); }
             Enrollment.tick(player);
             MasteryCompletionRuntime.tick(player);
             ObservedTrials.tick(player);
             if (player.tickCount % 20 == 0) HunterMutations.tick(player);
-            ClassAbilities.tick(player);
+            CapabilityTickPipeline.tick(player);
             io.github.heatwaveqc.tyr.progression.runtime.forms.JawrBloodCapacity.tick(player);
             io.github.heatwaveqc.tyr.progression.runtime.forms.LichSoulCapacity.tick(player);
             GildedMechanics.tick(player);
-            EffectRuntime.tick(player);
+            EffectHandlers.tickRoute(player,EffectHandlers.GEAR_DURABILITY);
             EffectHandlers.tick(player);
-            MechanicalEffects.tick(player);
+            AreaRuntime.tick(player);
             MiningUtilities.tick(player);
             io.github.heatwaveqc.tyr.progression.runtime.clothing.WeightedClothing.reconcile(player);
             VerifiedMiningXp.tick(player);
@@ -297,9 +310,13 @@ public final class ProgressionEvents {
             Enrollment.clear(player);
             ObservedTrials.forget(player);
             BedrockRest.forget(player);
-            ClassAbilities.forget(player);
+            DodgeCounter.forget(player);
+            EquipmentExclusion.forget(player);
+            ModeRuntime.forget(player);
+            HungerRuntime.forget(player);
             PassivePowers.forget(player);
-            MechanicalEffects.forget(player);
+            ProcRuntime.forget(player);
+            HitStreakRuntime.forget(player);
             UtilityEffects.forget(player);
             MiningUtilities.forget(player);
             VerifiedMiningXp.forget(player);
@@ -314,7 +331,7 @@ public final class ProgressionEvents {
             AbilityNetwork.forget(player);
             ProgressionMenuNetwork.forget(player);
             SkillActivation.onRespawn(player);
-            EffectRuntime.reconcile(player);
+            AttributeRuntime.reconcile(player);
             MutationPowers.reconcile(player);
             VirtualElytra.reconcile(player,true);
             VisionRuntime.reconcile(player,true);
@@ -337,6 +354,8 @@ public final class ProgressionEvents {
             Enrollment.clear(player);
             ObservedTrials.forget(player);
             BedrockRest.forget(player);
+            DodgeCounter.forget(player);
+            EquipmentExclusion.forget(player);
             PassivePowers.forget(player);
             VirtualElytra.reconcile(player,true);
             VisionRuntime.reconcile(player,true);
@@ -347,15 +366,19 @@ public final class ProgressionEvents {
     private static void logout(PlayerEvent.PlayerLoggedOutEvent event) {
         if (event.getEntity() instanceof ServerPlayer player) {
             io.github.heatwaveqc.tyr.progression.runtime.clothing.WeightedClothing.clear(player);
-            EffectRuntime.logout(player);
+            AttributeRuntime.logout(player);
             MutationPowers.forget(player);
             PassivePowers.forget(player);
             ProgressionApi.forgetTransient(player.getUUID());
             Enrollment.clear(player);
             ObservedTrials.forget(player);
             BedrockRest.forget(player);
-            ClassAbilities.forget(player);
-            MechanicalEffects.forget(player);
+            DodgeCounter.forget(player);
+            EquipmentExclusion.forget(player);
+            ModeRuntime.forget(player);
+            HungerRuntime.forget(player);
+            ProcRuntime.forget(player);
+            HitStreakRuntime.forget(player);
             UtilityEffects.forget(player);
             MiningUtilities.forget(player);
             VerifiedMiningXp.forget(player);
