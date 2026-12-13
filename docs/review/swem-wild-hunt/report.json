@@ -1,0 +1,164 @@
+{
+  "native_modifiers": [
+    {
+      "modifier": "swem:bastion",
+      "source": "swem:modifiers/bastion",
+      "replacement": "tmm:chests/swem/bastion",
+      "targets": [
+        "minecraft:chests/bastion_bridge",
+        "minecraft:chests/bastion_hoglin_stable",
+        "minecraft:chests/bastion_other"
+      ],
+      "entries": 10,
+      "native_expected_stacks": 6.19
+    },
+    {
+      "modifier": "swem:bastion_treasure",
+      "source": "swem:modifiers/bastion_treasure",
+      "replacement": "tmm:chests/swem/bastion_treasure",
+      "targets": [
+        "minecraft:chests/bastion_treasure"
+      ],
+      "entries": 10,
+      "native_expected_stacks": 6.3
+    },
+    {
+      "modifier": "swem:dungeon",
+      "source": "swem:modifiers/dungeon",
+      "replacement": "tmm:chests/wild_hunt",
+      "targets": [
+        "minecraft:chests/simple_dungeon"
+      ],
+      "entries": 11,
+      "native_expected_stacks": 2.61
+    },
+    {
+      "modifier": "swem:end_city_treasure",
+      "source": "swem:modifiers/end_city_treasure",
+      "replacement": "tmm:chests/swem/end_city_treasure",
+      "targets": [
+        "minecraft:chests/end_city_treasure"
+      ],
+      "entries": 13,
+      "native_expected_stacks": 9.27
+    },
+    {
+      "modifier": "swem:nether_bridge",
+      "source": "swem:modifiers/nether_bridge",
+      "replacement": "tmm:chests/swem/nether_bridge",
+      "targets": [
+        "minecraft:chests/nether_bridge"
+      ],
+      "entries": 9,
+      "native_expected_stacks": 5.44
+    },
+    {
+      "modifier": "swem:pillager_outpost",
+      "source": "swem:modifiers/pillager_outpost",
+      "replacement": "tmm:chests/swem/pillager_outpost",
+      "targets": [
+        "minecraft:chests/pillager_outpost"
+      ],
+      "entries": 12,
+      "native_expected_stacks": 4.7
+    },
+    {
+      "modifier": "swem:ruined_portal",
+      "source": "swem:modifiers/ruined_portal",
+      "replacement": "tmm:chests/swem/ruined_portal",
+      "targets": [
+        "minecraft:chests/ruined_portal"
+      ],
+      "entries": 9,
+      "native_expected_stacks": 3.76
+    },
+    {
+      "modifier": "swem:stronghold",
+      "source": "swem:modifiers/stronghold",
+      "replacement": "tmm:chests/swem/stronghold",
+      "targets": [
+        "minecraft:chests/stronghold_corridor",
+        "minecraft:chests/stronghold_crossing"
+      ],
+      "entries": 12,
+      "native_expected_stacks": 4.17
+    },
+    {
+      "modifier": "swem:treasure",
+      "source": "swem:modifiers/treasure",
+      "replacement": "tmm:chests/swem/treasure",
+      "targets": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/desert_pyramid",
+        "minecraft:chests/igloo_chest",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/shipwreck_supply"
+      ],
+      "entries": 15,
+      "native_expected_stacks": 6.76
+    },
+    {
+      "modifier": "swem:woodland_mansion",
+      "source": "swem:modifiers/woodland_mansion",
+      "replacement": "tmm:chests/swem/woodland_mansion",
+      "targets": [
+        "minecraft:chests/woodland_mansion"
+      ],
+      "entries": 11,
+      "native_expected_stacks": 6.01
+    }
+  ],
+  "targets": [
+    "minecraft:chests/bastion_bridge",
+    "minecraft:chests/bastion_hoglin_stable",
+    "minecraft:chests/bastion_other",
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/buried_treasure",
+    "minecraft:chests/desert_pyramid",
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/igloo_chest",
+    "minecraft:chests/jungle_temple",
+    "minecraft:chests/nether_bridge",
+    "minecraft:chests/pillager_outpost",
+    "minecraft:chests/ruined_portal",
+    "minecraft:chests/shipwreck_supply",
+    "minecraft:chests/simple_dungeon",
+    "minecraft:chests/stronghold_corridor",
+    "minecraft:chests/stronghold_crossing",
+    "minecraft:chests/woodland_mansion"
+  ],
+  "dungeon_entries": 11,
+  "preserved_nonchest_modifier": "swem:grass_drops",
+  "chance": 0.075,
+  "normal_rolls": 10,
+  "greater_rolls": 20,
+  "swem_sha1": "55ba0684e7bd852ba298a666595ac9c9f83977af",
+  "born_in_chaos_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+  "files": [
+    "data/swem/loot_modifiers/bastion.json",
+    "data/swem/loot_modifiers/bastion_treasure.json",
+    "data/swem/loot_modifiers/dungeon.json",
+    "data/swem/loot_modifiers/end_city_treasure.json",
+    "data/swem/loot_modifiers/nether_bridge.json",
+    "data/swem/loot_modifiers/pillager_outpost.json",
+    "data/swem/loot_modifiers/ruined_portal.json",
+    "data/swem/loot_modifiers/stronghold.json",
+    "data/swem/loot_modifiers/treasure.json",
+    "data/swem/loot_modifiers/woodland_mansion.json",
+    "data/tmm/gateways/wild_hunt.json",
+    "data/tmm/gateways/wild_hunt_pumpkinhead.json",
+    "data/tmm/loot_table/chests/swem/bastion.json",
+    "data/tmm/loot_table/chests/swem/bastion_treasure.json",
+    "data/tmm/loot_table/chests/swem/end_city_treasure.json",
+    "data/tmm/loot_table/chests/swem/nether_bridge.json",
+    "data/tmm/loot_table/chests/swem/pillager_outpost.json",
+    "data/tmm/loot_table/chests/swem/ruined_portal.json",
+    "data/tmm/loot_table/chests/swem/stronghold.json",
+    "data/tmm/loot_table/chests/swem/treasure.json",
+    "data/tmm/loot_table/chests/swem/woodland_mansion.json",
+    "data/tmm/loot_table/chests/wild_hunt.json",
+    "data/tmm/recipe/gateways/wild_hunt.json",
+    "data/tmm/recipe/gateways/wild_hunt_pumpkinhead.json"
+  ],
+  "status": "review candidate; not runtime accepted"
+}

@@ -1,0 +1,138 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#736C94",
+  "rules": {
+    "spawn_range": 10,
+    "leash_range": 40,
+    "spacing": 56,
+    "remove_mobs_on_failure": true,
+    "requires_nearby_player": true
+  },
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "minecraft:skeleton_horse",
+          "count": 2,
+          "finalize_spawn": false,
+          "nbt": {
+            "Tame": 0,
+            "Passengers": [
+              {
+                "id": "minecraft:skeleton",
+                "HandItems": [
+                  {
+                    "id": "minecraft:bow",
+                    "count": 1
+                  },
+                  {}
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 120
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:skeleton_horse",
+          "count": 4,
+          "finalize_spawn": false,
+          "nbt": {
+            "Tame": 0,
+            "Passengers": [
+              {
+                "id": "minecraft:skeleton",
+                "HandItems": [
+                  {
+                    "id": "minecraft:bow",
+                    "count": 1
+                  },
+                  {}
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 120
+    },
+    {
+      "entities": [
+        {
+          "entity": "born_in_chaos_v1:felsteed",
+          "count": 2,
+          "finalize_spawn": true
+        }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 120
+    },
+    {
+      "entities": [
+        {
+          "entity": "born_in_chaos_v1:felsteed",
+          "count": 3,
+          "finalize_spawn": true
+        },
+        {
+          "entity": "born_in_chaos_v1:fallen_chaos_knight",
+          "count": 2,
+          "finalize_spawn": true
+        }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 120
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:skeleton_horse",
+          "count": 4,
+          "finalize_spawn": false,
+          "nbt": {
+            "Tame": 0,
+            "Passengers": [
+              {
+                "id": "minecraft:skeleton",
+                "HandItems": [
+                  {
+                    "id": "minecraft:bow",
+                    "count": 1
+                  },
+                  {}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "entity": "born_in_chaos_v1:felsteed",
+          "count": 2,
+          "finalize_spawn": true
+        },
+        {
+          "entity": "born_in_chaos_v1:fallen_chaos_knight",
+          "count": 1,
+          "finalize_spawn": true
+        }
+      ],
+      "max_wave_time": 2400,
+      "setup_time": 120
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "tmm:chests/wild_hunt",
+      "rolls": 10,
+      "desc": "SWEM equestrian supplies"
+    }
+  ],
+  "failures": []
+}

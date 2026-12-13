@@ -1,0 +1,27 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "tmm_wild_hunt",
+  "pattern": [
+    " B ",
+    "LML",
+    " E "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "M": {
+      "item": "born_in_chaos_v1:infernal_evil_pumpkin"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "id": "gateways:gate_pearl"
+  },
+  "gateway": "tmm:wild_hunt_pumpkinhead"
+}
