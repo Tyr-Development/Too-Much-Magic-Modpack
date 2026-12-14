@@ -9,9 +9,8 @@ import subprocess
 from pathlib import Path
 import prepare_integration_candidate as helper
 
-REPO="heatwaveqc/Too-Much-Magic-Modpack"
+import tmm_repository_identity as identity
 DASHBOARD=975
-OWNER="heatwaveqc"
 READY="status: ready-for-integration"
 BLOCK=re.compile(r"<!--\s*tyr-integration\s*\n(.*?)\n\s*-->",re.S)
 SHA=re.compile(r"[0-9a-f]{40}")
@@ -34,14 +33,15 @@ def branch_name(target,base,pairs):
     return "integration/candidate/"+target.replace("/","-")+"-"+key
 
 def api(path):
-    return json.loads(subprocess.check_output(["gh","api","repos/"+REPO+path],timeout=60))
+    return json.loads(subprocess.check_output(["gh","api","repos/"+identity.environment_repository(os.environ)+path],timeout=60))
 
-def check_live(target,base,pairs,read=api,rehearsal=False):
+def check_live(target,base,pairs,read=api,rehearsal=False,*,repo):
+    identity.owner_tuple(repo)
     if read("/git/ref/heads/"+target)["object"]["sha"]!=base:
         raise ValueError("target advanced")
     for n,h in pairs:
         p=read("/pulls/"+str(n))
-        if p["state"]!="open" or (p["draft"] and not rehearsal) or p["base"]["ref"]!=target or p["head"]["sha"]!=h or (p["head"].get("repo") or {}).get("full_name")!=REPO:
+        if p["state"]!="open" or (p["draft"] and not rehearsal) or p["base"]["ref"]!=target or p["head"]["sha"]!=h or not identity.repository_matches(p["head"].get("repo")) or p["head"]["repo"]["full_name"]!=repo:
             raise ValueError("member not current/open/same-repo: "+str(n))
         if rehearsal: continue  # identity leases only; no publication authority
         if READY not in {l["name"] for l in p.get("labels",[])}:
@@ -66,24 +66,32 @@ def reject_workflows(base,candidate):
     paths=helper.git("diff","--name-only","-z",base,candidate).stdout.split("\0")
     if any(p.startswith(".github/workflows/") for p in paths): raise ValueError("workflow changes need a separate reviewed publication route")
 
+def publication_command(event, env):
+    repo=identity.command_repository(event,env)
+    comment=event["comment"]
+    if (event.get("action")!="created" or event["issue"]["number"]!=DASHBOARD
+        or event["issue"].get("pull_request") or not identity.authorized_comment(repo,comment)
+        or not identity.human(event.get("sender")) or env.get("GITHUB_ACTOR")!=identity.HUMAN_LOGIN
+        or env.get("GITHUB_ACTOR_ID")!=str(identity.HUMAN_ID) or env.get("GITHUB_RUN_ATTEMPT")!="1"):
+        raise ValueError("owner dashboard publication command required")
+    return comment["body"]
+
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--preview",action="store_true")
     args=p.parse_args()
     e=os.environ
-    if e.get("GITHUB_REPOSITORY")!=REPO: raise ValueError("wrong repository")
+    repo=identity.environment_repository(e)
     event=json.loads(Path(e["GITHUB_EVENT_PATH"]).read_text())
     if args.preview:
         if e["GITHUB_EVENT_NAME"]!="pull_request": raise ValueError("preview event required")
         command="/integration-publish test/full-integration aa44fc8a4f593633ffbd9b59b9e4f40fcb8698dc 956:145d2b410a4e020c08d70ee50057ca323a88130d"
     else:
-        comment=event["comment"]
-        if e["GITHUB_EVENT_NAME"]!="issue_comment" or e["GITHUB_REF"]!="refs/heads/main" or event["issue"]["number"]!=DASHBOARD or event["issue"].get("pull_request") or comment["user"]["login"]!=OWNER or comment["author_association"]!="OWNER" or event["sender"]["login"]!=OWNER:
-            raise ValueError("owner dashboard publication command required")
-        command=comment["body"]
+        command=publication_command(event,e)
     target,base,pairs=parse(command)
     branch=branch_name(target,base,pairs)
-    check_live(target,base,pairs,rehearsal=args.preview)
+    check_live(target,base,pairs,rehearsal=args.preview,repo=repo)
     if helper.tip("refs/remotes/origin/"+target)!=base: raise ValueError("fetched target stale")
     helper.git("config","user.name","TMM integration candidate")
     helper.git("config","user.email","integration-candidate@users.noreply.github.com")
@@ -101,18 +109,18 @@ def main():
     candidate=result["candidate"]
     reject_workflows(base,candidate)
     if helper.tip("HEAD")!=before or helper.git("status","--porcelain").stdout.strip(): raise ValueError("unexpected checkout change")
-    check_live(target,base,pairs,rehearsal=args.preview)
+    check_live(target,base,pairs,rehearsal=args.preview,repo=repo)
     result.update(run_id=e["GITHUB_RUN_ID"],run_attempt=e["GITHUB_RUN_ATTEMPT"],published=False)
     out=Path(e["RUNNER_TEMP"])/"publication.json"
     if not args.preview:
         ref="refs/heads/"+branch
         # Empty lease is CREATE ONLY; never overwrite even an existing
         # candidate ref. No arbitrary remote, shared ref, deletion or PR write.
-        url="https://github.com/"+REPO+".git"
+        url="https://github.com/"+repo+".git"
         helper.git("-c","credential.helper=","-c","credential.helper=!gh auth git-credential","push","--force-with-lease="+ref+":",url,candidate+":"+ref)
         if api("/git/ref/heads/"+branch)["object"]["sha"]!=candidate: raise ValueError("published ref readback mismatch")
         result["published"]=True
-        try: check_live(target,base,pairs)
+        try: check_live(target,base,pairs,repo=repo)
         except ValueError: result["stale_after_publish"]=True
     out.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps(result,indent=2))

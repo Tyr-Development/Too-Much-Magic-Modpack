@@ -6,20 +6,30 @@ from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import select_integration_candidate as c
+import tmm_repository_identity as identity
+
+HUMAN={"login":identity.HUMAN_LOGIN,"id":identity.HUMAN_ID,"type":"User"}
+def repository(repo):
+    login,uid,kind=identity.owner_tuple(repo)
+    return {"full_name":repo,"id":identity.REPOSITORY_ID,"owner":{"login":login,"id":uid,"type":kind}}
+
+def runner(repo):
+    login,uid,_=identity.owner_tuple(repo)
+    return {"GITHUB_REPOSITORY":repo,"GITHUB_REPOSITORY_ID":str(identity.REPOSITORY_ID),"GITHUB_REPOSITORY_OWNER":login,"GITHUB_REPOSITORY_OWNER_ID":str(uid)}
 
 class CandidateTests(unittest.TestCase):
     def setUp(self):
         fixture=patch.object(c,"TARGETS",["dev/progression"]);fixture.start();self.addCleanup(fixture.stop)
         self.base="a"*40;self.head="b"*40;self.merge="c"*40;self.tree="d"*40
-        self.repo="owner/repo"
-        self.pr={"state":"open","draft":False,"mergeable":True,"head":{"sha":self.head,"repo":{"full_name":self.repo}},"base":{"ref":"dev/progression"},"merge_commit_sha":self.merge}
+        self.repo=identity.PERSONAL_REPO
+        self.pr={"state":"open","draft":False,"mergeable":True,"head":{"sha":self.head,"repo":repository(self.repo)},"base":{"ref":"dev/progression"},"merge_commit_sha":self.merge}
     def mock_api(self,path):
         if "/git/ref/heads/" in path: return {"object":{"sha":self.base}}
         if "/pulls/" in path: return self.pr
         if "/git/commits/" in path: return {"parents":[{"sha":self.base},{"sha":self.head}],"tree":{"sha":self.tree}}
         raise AssertionError(path)
     def test_exact_snapshot(self):
-        with patch.dict(os.environ,GITHUB_REPOSITORY=self.repo),patch.object(c,"api",side_effect=self.mock_api):
+        with patch.dict(os.environ,runner(self.repo)),patch.object(c,"api",side_effect=self.mock_api):
             s=c.snapshot("dev/progression",12)
             self.assertEqual((s["base"],s["head"],s["candidate"],s["tree"],s["ref"]),(self.base,self.head,self.merge,self.tree,"refs/pull/12/merge"))
             self.assertEqual(c.snapshot("dev/progression",0)["candidate"],self.base)
@@ -34,7 +44,7 @@ class CandidateTests(unittest.TestCase):
             if "/git/commits/" in path:
                 return {"parents":[{"sha":"e"*40},{"sha":self.head}],"tree":{"sha":self.tree}}
             return self.mock_api(path)
-        with patch.dict(os.environ,GITHUB_REPOSITORY=self.repo),patch.object(c,"api",side_effect=stale):
+        with patch.dict(os.environ,runner(self.repo)),patch.object(c,"api",side_effect=stale):
             with self.assertRaisesRegex(ValueError,"stale"): c.snapshot("dev/progression",12)
     def test_automatic_selection(self):
         baseline={"target":"dev/progression","key":"baseline"}
@@ -56,42 +66,56 @@ class CandidateTests(unittest.TestCase):
             row["candidate"]["base"]="e"*40
             self.assertIsNone(c.pick(data))
     def comment_fixture(self):
-        event={"action":"created","repository":{"full_name":self.repo,"default_branch":"main"},
+        event={"action":"created","repository":{**repository(self.repo),"default_branch":"main"},
                "issue":{"number":12,"pull_request":{ "url":"https://example.invalid/pull/12"}},
-               "comment":{"user":{"login":"owner"},"author_association":"OWNER",
+               "comment":{"user":dict(HUMAN),"author_association":"OWNER",
                           "body":f"/integration-check {self.head} {self.base}"},
-               "sender":{"login":"owner"}}
-        env={"GITHUB_EVENT_NAME":"issue_comment","GITHUB_REPOSITORY":self.repo,
-             "GITHUB_REF":"refs/heads/main","GITHUB_ACTOR":"owner"}
-        policy={"repository":self.repo,"default_branch":"main","publishers":["owner"]}
-        return event,env,policy
+               "sender":dict(HUMAN)}
+        env={**runner(self.repo),"GITHUB_EVENT_NAME":"issue_comment",
+             "GITHUB_REF":"refs/heads/main","GITHUB_ACTOR":identity.HUMAN_LOGIN,"GITHUB_ACTOR_ID":str(identity.HUMAN_ID)}
+        if self.repo==identity.ORG_REPO: event["comment"]["author_association"]="MEMBER"
+        return event,env
     def test_comment_exact_retry(self):
-        event,env,policy=self.comment_fixture()
-        with patch.dict(os.environ,env),patch.object(c,"POLICY",policy),patch.object(c,"api",side_effect=self.mock_api),patch.object(c,"attempted",side_effect=AssertionError("dedup consulted")),patch.object(c,"ordinary_covers",side_effect=AssertionError("coverage consulted")):
+        event,env=self.comment_fixture()
+        with patch.dict(os.environ,env),patch.object(c,"api",side_effect=self.mock_api),patch.object(c,"attempted",side_effect=AssertionError("dedup consulted")),patch.object(c,"ordinary_covers",side_effect=AssertionError("coverage consulted")):
             self.assertEqual(c.comment_snapshot(event,env)["tree"],self.tree)
+    def test_org_comment_exact_identity(self):
+        self.repo=identity.ORG_REPO
+        self.pr["head"]["repo"]=repository(self.repo)
+        event,env=self.comment_fixture()
+        with patch.dict(os.environ,env),patch.object(c,"api",side_effect=self.mock_api):
+            self.assertEqual(c.comment_snapshot(event,env)["tree"],self.tree)
+            event["comment"]["author_association"]="COLLABORATOR"
+            with self.assertRaises(ValueError):c.comment_snapshot(event,env)
+            event["comment"]["author_association"]="MEMBER"
+            event["sender"]["id"]=1
+            with self.assertRaises(ValueError):c.comment_snapshot(event,env)
+            self.pr["head"]["repo"]["id"]=1
+            with self.assertRaises(ValueError):c.snapshot("dev/progression",12)
+
     def test_comment_authentication(self):
         from copy import deepcopy
-        event,env,policy=self.comment_fixture()
+        event,env=self.comment_fixture()
         variants=[]
         for path,value in [(("comment","author_association"),"NONE"),(("comment","user","login"),"stranger"),(("sender","login"),"stranger"),(("repository","full_name"),"fork/repo"),(("repository","default_branch"),"other"),(("issue","pull_request"),None),(("action",),"edited"),(("issue","number"),True)]:
             changed=deepcopy(event);cursor=changed
             for k in path[:-1]: cursor=cursor[k]
             cursor[path[-1]]=value;variants.append((changed,env))
         variants.extend((event,{**env,k:v}) for k,v in [("GITHUB_REF","refs/heads/other"),("GITHUB_ACTOR","stranger"),("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REPOSITORY","other/repo")])
-        with patch.object(c,"POLICY",policy),patch.object(c,"api",side_effect=AssertionError("unauthorized API call")):
+        with patch.object(c,"api",side_effect=AssertionError("unauthorized API call")):
             for e,v in variants:
                 with self.subTest(e=e,v=v),self.assertRaises(ValueError): c.comment_snapshot(e,v)
     def test_comment_exact_leases_and_grammar(self):
-        event,env,policy=self.comment_fixture()
-        with patch.dict(os.environ,env),patch.object(c,"POLICY",policy),patch.object(c,"api",side_effect=self.mock_api):
+        event,env=self.comment_fixture()
+        with patch.dict(os.environ,env),patch.object(c,"api",side_effect=self.mock_api):
             for body in [f"/integration-check {'e'*40} {self.base}",f"/integration-check {self.head} {'e'*40}","/integration-check 12",f"/integration-check {self.head} {self.base}\nextra",f"/integration-check {self.head} {self.base};"]:
                 event["comment"]["body"]=body
                 with self.subTest(body=body),self.assertRaises(ValueError): c.comment_snapshot(event,env)
     def test_comment_pr_eligibility(self):
         from copy import deepcopy
-        event,env,policy=self.comment_fixture()
+        event,env=self.comment_fixture()
         original=deepcopy(self.pr)
-        with patch.dict(os.environ,env),patch.object(c,"POLICY",policy),patch.object(c,"api",side_effect=self.mock_api):
+        with patch.dict(os.environ,env),patch.object(c,"api",side_effect=self.mock_api):
             for changes in [{"draft":True},{"state":"closed"},{"mergeable":False},{"base":{"ref":"other"}},{"head":{"sha":self.head,"repo":{"full_name":"fork/repo"}}}]:
                 self.pr={**original,**changes}
                 with self.subTest(changes=changes),self.assertRaises(ValueError): c.comment_snapshot(event,env)

@@ -13,11 +13,11 @@ SHA=re.compile(r"[0-9a-f]{40}")
 TARGETS=("dev/progression","test/full-integration")
 # Local trusted comment policy; existing TMM coverage stays unchanged.
 # Standards #45 immutable adoption: a9bc0c3964e2560493c2d8fdd066dc743d418057
-POLICY={"repository":"heatwaveqc/Too-Much-Magic-Modpack","default_branch":"main","publishers":["heatwaveqc"]}
+import tmm_repository_identity as identity
 ADVISORY={"shared paths require semantic review","independent review and exact-candidate required checks"}
 
 def api(path):
-    repo=os.environ["GITHUB_REPOSITORY"]
+    repo=identity.environment_repository(os.environ)
     req=Request("https://api.github.com/repos/"+repo+path,headers={"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"],"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"tmm-candidate-selector"})
     with urlopen(req,timeout=30) as r: return json.load(r)
 
@@ -34,7 +34,7 @@ def snapshot(target,number):
     if number:
         pr=api("/pulls/"+str(number))
         repo=pr.get("head",{}).get("repo") or {}
-        if pr["state"]!="open" or pr["draft"] or repo.get("full_name")!=os.environ["GITHUB_REPOSITORY"] or pr["base"]["ref"]!=target:
+        if pr["state"]!="open" or pr["draft"] or not identity.repository_matches(repo) or repo.get("full_name")!=identity.environment_repository(os.environ) or pr["base"]["ref"]!=target:
             raise ValueError("not an open non-draft same-repository PR for this target")
         if pr.get("mergeable") is not True: raise ValueError("mergeability unknown or false")
         head=sha(pr["head"]["sha"]); candidate=sha(pr["merge_commit_sha"])
@@ -107,22 +107,16 @@ def pick(data):
 
 def comment_snapshot(event, env):
     """Explicit read-only retry; bypass only automatic attempt/coverage dedup."""
-    repo=POLICY["repository"]
-    default=POLICY["default_branch"]
+    repo=identity.command_repository(event,env)
     comment=event.get("comment") or {}
-    user=(comment.get("user") or {}).get("login")
     issue=event.get("issue") or {}
-    if (env.get("GITHUB_EVENT_NAME")!="issue_comment"
-        or env.get("GITHUB_REPOSITORY")!=repo
-        or env.get("GITHUB_REF")!="refs/heads/"+default
-        or (event.get("repository") or {}).get("full_name")!=repo
-        or (event.get("repository") or {}).get("default_branch")!=default
+    if ((event.get("repository") or {}).get("default_branch")!="main"
         or event.get("action")!="created"
         or not issue.get("pull_request")
-        or user not in POLICY["publishers"]
-        or (event.get("sender") or {}).get("login")!=user
-        or env.get("GITHUB_ACTOR")!=user
-        or comment.get("author_association") not in ("OWNER","MEMBER","COLLABORATOR")):
+        or not identity.authorized_comment(repo,comment)
+        or not identity.human(event.get("sender"))
+        or env.get("GITHUB_ACTOR")!=identity.HUMAN_LOGIN
+        or env.get("GITHUB_ACTOR_ID")!=str(identity.HUMAN_ID)):
         raise ValueError("unauthorized candidate comment")
     body=comment.get("body")
     m=re.fullmatch(r"/integration-check ([0-9a-f]{40}) ([0-9a-f]{40})",body) if isinstance(body,str) else None
@@ -147,7 +141,7 @@ def main():
     p.add_argument("--target")
     p.add_argument("--pr",type=int,default=0)
     args=p.parse_args()
-    if POLICY["repository"]!=os.environ.get("GITHUB_REPOSITORY"): raise ValueError("repository mismatch")
+    identity.environment_repository(os.environ)
     if args.pr<0 or args.pr>2**31-1: raise ValueError("invalid PR number")
     if args.comment:
         if args.target is not None or args.pr: raise ValueError("comment mode derives PR and target from event")

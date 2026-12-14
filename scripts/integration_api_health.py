@@ -38,8 +38,8 @@ def inspect(url, token):
         return {"status":"unavailable","classification":type(e).__name__}
 
 def main():
-    repo=os.environ["GITHUB_REPOSITORY"]
-    if repo!="heatwaveqc/Too-Much-Magic-Modpack": raise ValueError("unexpected repository")
+    from tmm_repository_identity import environment_repository
+    repo=environment_repository(os.environ)
     token=os.environ["GITHUB_TOKEN"]
     root="https://api.github.com"
     report={"rate_limit":inspect(root+"/rate_limit",token)}
