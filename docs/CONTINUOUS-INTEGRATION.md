@@ -118,8 +118,51 @@ writer or baseline maintainer; do not repeatedly retry stale or failed pairs.
 
 A merge still requires locally delegated authority, exact current target/head,
 scope approval, semantic review, dependencies/provenance and required
-checks. For ordinary eligible owner-approved own-scope work, the accountable coding agent is the delegated integration writer (owner #103, 2026-12-05): document critical review, obtain current exact candidate binding, issue the bounded authenticated grant, execute the protected controller and verify readback. No separate routine sign-off. Coordinate one active target transaction; sensitive changes and cross-feature exceptions remain with the designated integrator. Owner Standards #103 authorizes the reviewed native executor on the four permanent targets, using target-specific ledgers, strict native protection and exact candidate receipts. No GitHub merge queue is claimed. No assembly, game boot, launcher
+checks. For ordinary eligible owner-approved own-scope work, the accountable coding agent is the delegated integration writer (owner #103, 2026-12-05): document critical review, obtain current exact candidate binding, issue the bounded authenticated grant, execute the protected controller and verify readback. No separate routine sign-off. Coordinate one active target transaction; sensitive changes and cross-feature exceptions remain with the designated integrator. Owner Standards #103 authorizes the reviewed native executor on the four permanent targets, using target-specific ledgers, strict native protection and exact candidate receipts. Until an individual target's separately approved native queue transition is accepted, no GitHub merge queue is claimed for it; see the conditional transition contract below. No assembly, game boot, launcher
 package or publication is performed by these workflows.
+
+## Conditional native merge queue transition
+
+Standards #135 / local #1019 govern the source-only preparation and subsequent
+per-target cutover. The current personal-namespace protected route and
+target-specific legacy config, checks, grants and revocation remain in force.
+Do not replace non-main workflow blob projections with unmerged candidates.
+Coordinate the main projection writer and each target writer in a quiet
+transaction: verify the exact current protection and gate blobs, review the
+target source and CI, agree the protected source integration and immediate
+main projection reconciliation order, and keep affected legacy execution on
+hold whenever a target's current blob differs from the verified projection.
+No bypass, direct permanent-ref writes or claim of an active queue from source
+changes. Recheck actual merged target blobs before changing main projections;
+restore verified legacy consistency before ordinary work resumes. Do not
+reuse personal-namespace grants after transfer.
+
+Only after separately approved eligible organization transfer/activation,
+verified effective protections/required contexts, no bypass, reviewed local
+settings mirror and compatible group-capable source, and quiescence of the
+affected legacy writer, may the designated integrator use the native queue
+for an authorized acceptance transaction. Verify a real reviewed group and
+actual main/target push CI, exact tree/ancestry and disposition before declaring
+the target accepted. Preserve other targets' independent protections. Until
+acceptance, use the designated integrator's protected expected-head PR route
+where supported by the actual rules; hold on a real mismatch or unknown result.
+
+On individually accepted targets, the accountable coding agent may admit its
+own ordinary owner-approved non-draft scope under the trusted connector
+contract already used in TMT (#42) and Standards #135. Synchronize to the
+actual target, critically review exact head/scope/dependencies, record actual
+CI state and structured handoff, and verify exact head/target immediately
+before and after native admission. Pending ordinary PR CI is permitted only
+where the accepted local queue supports it; successful required cumulative
+merge-group checks remain mandatory. Native connector admission is not atomic
+expected-head enforcement: on changed or uncertain head/entry, stop and
+explicitly dequeue or verify closure/removal; draft conversion is not
+cancellation. Verify native group and actual integration readback, including
+tree/ancestry, required CI and relevant QA obligations. Main policy,
+control-plane, cross-feature conflicts and other sensitive changes remain
+with the designated integrator and heightened review. No legacy grant or
+parallel write route on a native-queue target. No owner build, launcher,
+publication, release or retirement authority follows from this adoption.
 
 ## Connector-readable status bridge
 
