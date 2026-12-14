@@ -2,6 +2,9 @@ name: TMM policy quick checks
 on:
   pull_request:
     branches: [main]
+  merge_group:
+    types: [checks_requested]
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -26,8 +29,17 @@ jobs:
       - name: Validate integration configuration
         run: |
           python3 -B - <<'PY'
-          import json, pathlib, subprocess, sys
+          import json, os, pathlib, re, subprocess, sys
           root = pathlib.Path.cwd()
+          if os.environ["GITHUB_EVENT_NAME"] == "merge_group":
+              group = json.loads(pathlib.Path(os.environ["GITHUB_EVENT_PATH"]).read_text())["merge_group"]
+              candidate = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+              assert group["base_ref"] == "refs/heads/main"
+              assert re.fullmatch(r"[0-9a-f]{40}", group["base_sha"])
+              assert group["head_ref"] == os.environ["GITHUB_REF"]
+              assert group["head_sha"] == os.environ["GITHUB_SHA"] == candidate
+              tree = subprocess.check_output(["git", "rev-parse", "HEAD^{tree}"], text=True).strip()
+              print(f"Merge group candidate={candidate} base={group['base_sha']} tree={tree}")
           tooling = root / ".tyr-standards"
           pin = subprocess.check_output(["git", "-C", str(tooling), "rev-parse", "HEAD"], text=True).strip()
           sys.path.insert(0, str(tooling / "scripts"))
