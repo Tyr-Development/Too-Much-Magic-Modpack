@@ -5,6 +5,9 @@ on:
     branches: ['dev/progression']
   pull_request:
     branches: ['dev/progression']
+  merge_group:
+    types: [checks_requested]
+    branches: ['dev/progression']
   workflow_dispatch:
 
 permissions:
