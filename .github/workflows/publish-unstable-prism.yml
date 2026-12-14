@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: ${{ github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && (github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.head_branch == 'main')) }}
+    if: ${{ github.repository_id == '1457296889' && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner_id == '22598785') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner_id == '365746652')) && (github.event_name == 'push' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && (github.actor_id == '22598785' || github.actor_id == '41898282')) || (github.event_name == 'workflow_run' && github.event.workflow_run.workflow_id == 418560460 && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.repository.id == 1457296889)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -42,3 +42,4 @@ jobs:
           RECONCILE_LATEST: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: |
           python3 scripts/publish_unstable_prism.py
+
