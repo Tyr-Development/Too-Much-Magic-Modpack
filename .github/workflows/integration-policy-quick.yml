@@ -26,6 +26,40 @@ jobs:
           ref: a00a43feebb70cbabb9a544fbe4663f147b72efe
           path: .tyr-standards
           persist-credentials: false
+      - name: Checkout organization-aware settings validator
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: heatwaveqc/Tyr-Development-Standards
+          ref: 7300e0fb1f0bf760331278e9ef9bc32e6b0c82ad
+          path: .tyr-mirror
+          persist-credentials: false
+      - name: Validate current organization settings and archived baseline
+        run: |
+          python3 -IB - <<'PY'
+          import hashlib, os, pathlib, subprocess, sys
+          root = pathlib.Path.cwd()
+          tools = root / ".tyr-mirror"
+          assert subprocess.check_output(["git", "-C", str(tools), "rev-parse", "HEAD"], text=True).strip() == "7300e0fb1f0bf760331278e9ef9bc32e6b0c82ad"
+          sys.path.insert(0, str(tools / "scripts"))
+          import repository_settings_mirror as mirror
+          repo = "Tyr-Development/Too-Much-Magic-Modpack"
+          assert os.environ["GITHUB_REPOSITORY"] == repo
+          assert os.environ["GITHUB_REPOSITORY_ID"] == "1457296889"
+          assert os.environ["GITHUB_REPOSITORY_OWNER_ID"] == "365746652"
+          doc = (root / "docs/repository-settings.md").read_text()
+          for key, expected in {
+              "actions.variable.TYR_NATIVE_INTEGRATION_ENABLED": "false",
+              "actions.setting.enabled": True,
+              "actions.setting.default_workflow_permissions": "read",
+              "actions.setting.can_approve_pull_request_reviews": False,
+              "repository.allow_merge_commit": True,
+              "repository.allow_auto_merge": True,
+              "repository.delete_branch_on_merge": True,
+          }.items():
+              mirror.lookup(doc, repo, key, observed=expected)
+          archived = (root / "docs/history/pre-transfer-repository-settings.md").read_bytes()
+          assert hashlib.sha256(archived).hexdigest() == "5ac9d9fc7b835c2c7e54d22e25e35ecbf4c0f4758daedc28636af080e38c2608"
+          PY
       - name: Validate integration configuration
         run: |
           python3 -B - <<'PY'
@@ -44,7 +78,7 @@ jobs:
           pin = subprocess.check_output(["git", "-C", str(tooling), "rev-parse", "HEAD"], text=True).strip()
           sys.path.insert(0, str(tooling / "scripts"))
           from provision_native_integration import render
-          settings = (root / "docs/repository-settings.md").read_text()
+          settings = (root / "docs/history/pre-transfer-repository-settings.md").read_text()
           names = {
               "integration-policy-quick.yml": "TMM policy quick checks",
               "verify.yml": "Verify bootstrap",
