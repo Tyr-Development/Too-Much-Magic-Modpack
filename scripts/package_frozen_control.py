@@ -14,8 +14,7 @@ import urllib.error
 import urllib.request
 from dataclasses import dataclass
 
-REPO = "heatwaveqc/Too-Much-Magic-Modpack"
-OWNER_ID = 22598785
+import tmm_repository_identity as identity
 ISSUE = 291
 SMOKE_RUN = 44980284571
 SMOKE_SOURCE = "2373d50732866e460dc9e9454f7187f9045e1cdc"
@@ -41,25 +40,22 @@ def parse(body: str) -> Request:
     return Request(match.group(1))
 
 
-def is_owner(user: dict) -> bool:
-    return user.get("login") == "heatwaveqc" and user.get("id") == OWNER_ID and user.get("type") == "User"
-
-
 def verify_event(event: dict, now: dt.datetime, live: dict) -> Request:
     issue, comment = event.get("issue", {}), event.get("comment", {})
     repo = event.get("repository", {})
-    if (event.get("action") != "created" or repo.get("full_name") != REPO
-        or repo.get("owner", {}).get("id") != OWNER_ID
+    if (event.get("action") != "created" or not identity.repository_matches(repo)
         or issue.get("number") != ISSUE or issue.get("state") != "open"
-        or issue.get("pull_request") is not None or comment.get("author_association") != "OWNER"
-        or not is_owner(comment.get("user", {})) or not is_owner(event.get("sender", {}))):
+        or issue.get("pull_request") is not None
+        or not identity.authorized_comment(repo["full_name"], comment)
+        or not identity.human(event.get("sender"))):
         raise Refused("Owner, source issue or event not verified")
+    current = identity.repository_name(repo)
     if (not isinstance(comment.get("id"), int) or live.get("id") != comment["id"]
         or live.get("body") != comment.get("body")
         or live.get("updated_at") != live.get("created_at")
-        or live.get("author_association") != "OWNER"
-        or live.get("issue_url") != f"https://api.github.com/repos/{REPO}/issues/{ISSUE}"
-        or not is_owner(live.get("user", {}))):
+        or live.get("created_at") != comment.get("created_at")
+        or not identity.corroborated_comment(current, live)
+        or live.get("issue_url") != f"{identity.api_root(current)}/issues/{ISSUE}"):
         raise Refused("Edited or untrusted comment")
     created = dt.datetime.fromisoformat(live["created_at"].replace("Z", "+00:00"))
     if not dt.timedelta(0) <= now - created <= dt.timedelta(minutes=30):
@@ -68,7 +64,8 @@ def verify_event(event: dict, now: dt.datetime, live: dict) -> Request:
 
 
 def verify_prior_smoke(run: dict, jobs: list, ref: dict, tag: dict) -> None:
-    if (run.get("id") != SMOKE_RUN or run.get("status") != "completed"
+    if (not identity.repository_matches(run.get("repository"))
+        or run.get("id") != SMOKE_RUN or run.get("status") != "completed"
         or run.get("conclusion") != "success" or run.get("event") != "workflow_dispatch"
         or run.get("head_branch") != "main"
         or run.get("path", "").split("@")[0] != ".github/workflows/full-integration-launcher.yml"
@@ -97,10 +94,10 @@ def verify_prior_smoke(run: dict, jobs: list, ref: dict, tag: dict) -> None:
         raise Refused("Frozen smoke tag does not reference expected immutable snapshot")
 
 
-def api(token: str, path: str, *, method: str = "GET", data=None):
+def api(token: str, repo: str, path: str, *, method: str = "GET", data=None):
     if not token:
         raise Refused("No GitHub Actions token")
-    url = "https://api.github.com/repos/" + REPO + "/" + path
+    url = identity.api_root(repo) + "/" + path
     body = json.dumps(data).encode() if data is not None else None
     headers = {"Accept": "application/vnd.github+json",
                "Authorization": "Bearer " + token, "User-Agent": "TMM-Frozen-Control-Packager"}
@@ -121,25 +118,26 @@ def authorize() -> None:
     if os.environ.get("GITHUB_RUN_ATTEMPT") != "1":
         raise Refused("Cannot rerun an owner-authorized package workflow")
     event = json.loads(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8").read())
+    repo = identity.command_repository(event, os.environ)
     comment_id = event.get("comment", {}).get("id")
     if not isinstance(comment_id, int):
         raise Refused("Missing comment ID")
     token = os.environ.get("GH_TOKEN", "")
-    live = api(token, f"issues/comments/{comment_id}")
+    live = api(token, repo, f"issues/comments/{comment_id}")
     request = verify_event(event, dt.datetime.now(dt.timezone.utc), live)
-    run = api(token, f"actions/runs/{SMOKE_RUN}")
-    jobs = api(token, f"actions/runs/{SMOKE_RUN}/jobs?per_page=100")
+    run = api(token, repo, f"actions/runs/{SMOKE_RUN}")
+    jobs = api(token, repo, f"actions/runs/{SMOKE_RUN}/jobs?per_page=100")
     if jobs.get("total_count", 0) > len(jobs.get("jobs", [])):
         raise Refused("Prior smoke jobs pagination incomplete")
-    ref = api(token, "git/ref/tags/" + TAG)
-    tag = api(token, "git/tags/" + ref["object"]["sha"])
+    ref = api(token, repo, "git/ref/tags/" + TAG)
+    tag = api(token, repo, "git/tags/" + ref["object"]["sha"])
     verify_prior_smoke(run, jobs.get("jobs", []), ref, tag)
     # The prior run's referenced workflow is frozen at the reviewed source.
     refs = run.get("referenced_workflows", [])
     if not any(x.get("sha") == SMOKE_SOURCE for x in refs):
         raise Refused("Prior smoke was not sourced from the expected approved commit")
     # Nonce receipt is create-only, atomic and never deleted or retried.
-    api(token, "git/refs", method="POST",
+    api(token, repo, "git/refs", method="POST",
         data={"ref": "refs/tags/qa-frozen-prism/" + request.nonce, "sha": SNAPSHOT})
     print(f"Owner package authorization accepted. Prior smoke {SMOKE_RUN} PASS; frozen source {SNAPSHOT}; nonce consumed.")
     with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
@@ -150,5 +148,5 @@ def authorize() -> None:
 if __name__ == "__main__":
     try:
         authorize()
-    except (Refused, KeyError, OSError, TypeError, json.JSONDecodeError) as error:
+    except (ValueError, KeyError, OSError, TypeError) as error:
         raise SystemExit(f"REFUSED (no Prism build): {error}")

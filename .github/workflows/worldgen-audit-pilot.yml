@@ -26,7 +26,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.authorized_build == true && github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.ref == 'refs/heads/main' && (github.actor_id == '22598785' || (github.actor == 'github-actions[bot]' && inputs.expected_launcher_sha != '' && inputs.request_nonce != '')) && github.run_attempt == 1 }}
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.authorized_build == true && github.repository_id == '1457296889' && github.event.repository.id == 1457296889 && github.event.repository.full_name == github.repository && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785' && github.event.repository.owner.login == 'heatwaveqc' && github.event.repository.owner.id == 22598785 && github.event.repository.owner.type == 'User') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652' && github.event.repository.owner.login == 'Tyr-Development' && github.event.repository.owner.id == 365746652 && github.event.repository.owner.type == 'Organization')) && github.ref == 'refs/heads/main' && ((github.actor_id == '22598785' && github.actor == 'heatwaveqc') || (github.actor == 'github-actions[bot]' && github.actor_id == '41898282' && inputs.expected_launcher_sha != '' && inputs.request_nonce != '')) && github.run_attempt == 1 }}
     runs-on: ubuntu-latest
     timeout-minutes: 100
     env:
