@@ -2,6 +2,9 @@ name: Verify bootstrap
 on:
   push:
   pull_request:
+  merge_group:
+    types: [checks_requested]
+    branches: ['test/full-integration']
   workflow_dispatch:
     inputs:
       full_smoke:
@@ -32,10 +35,10 @@ jobs:
           python3 scripts/audit_smoke_workflows.py
           python3 -m unittest discover -s tests -p 'test_smoke_workflow_policy.py'
       - name: Fetch frozen integration source refs for read-only preflight
-        if: ${{ github.ref == 'refs/heads/test/full-integration' || github.base_ref == 'test/full-integration' }}
+        if: ${{ github.ref == 'refs/heads/test/full-integration' || github.base_ref == 'test/full-integration' || (github.event_name == 'merge_group' && github.event.merge_group.base_ref == 'refs/heads/test/full-integration') }}
         run: git fetch --no-tags origin '+refs/heads/*:refs/remotes/origin/*'
       - name: Integration Preflight — immutable refs and source ownership
-        if: ${{ github.ref == 'refs/heads/test/full-integration' || github.base_ref == 'test/full-integration' }}
+        if: ${{ github.ref == 'refs/heads/test/full-integration' || github.base_ref == 'test/full-integration' || (github.event_name == 'merge_group' && github.event.merge_group.base_ref == 'refs/heads/test/full-integration') }}
         run: |
           python3 scripts/validate_integration_sources.py
           python3 -m unittest discover -s tests -p 'test_integration_source_preflight.py'
