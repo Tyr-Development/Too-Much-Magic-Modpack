@@ -4,6 +4,12 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import ordinary_pr_evidence as m
+import tmm_repository_identity as identity
+
+
+def repository(repo=identity.PERSONAL_REPO):
+    login, uid, kind = identity.owner_tuple(repo)
+    return {"full_name":repo,"id":identity.REPOSITORY_ID,"owner":{"login":login,"id":uid,"type":kind}}
 
 class EvidenceTests(unittest.TestCase):
     def setUp(self):
@@ -12,7 +18,7 @@ class EvidenceTests(unittest.TestCase):
                   f"2026-12-01T15:00:00.1Z [command]/usr/bin/git log -1 --format=%H\n"
                   f"2026-12-01T15:00:00.2Z {self.candidate}\n").encode()
         self.pr={"number":42,"state":"open","draft":False,"mergeable":True,
-                 "base":{"ref":m.TARGET},"head":{"sha":self.head,"repo":{"full_name":m.status.REPO}},"merge_commit_sha":self.candidate}
+                 "base":{"ref":m.TARGET},"head":{"sha":self.head,"repo":repository()},"merge_commit_sha":self.candidate}
     def test_checkout(self):
         self.assertTrue(m.checkout_matches(self.log,self.candidate,self.base,self.head))
         self.assertFalse(m.checkout_matches(self.log,self.candidate,"e"*40,self.head))
@@ -22,6 +28,13 @@ class EvidenceTests(unittest.TestCase):
         def api(path):return {"tree":{"sha":self.tree},"parents":[{"sha":self.base},{"sha":self.head}]}
         self.assertEqual(m.exact_candidate(self.pr,{m.TARGET:self.base},api)["tree"],self.tree)
         with self.assertRaises(ValueError):m.exact_candidate(self.pr,{m.TARGET:"e"*40},api)
+    def test_org_candidate_identity(self):
+        self.pr["head"]["repo"]=repository(identity.ORG_REPO)
+        def api(path):return {"tree":{"sha":self.tree},"parents":[{"sha":self.base},{"sha":self.head}]}
+        self.assertEqual(m.exact_candidate(self.pr,{m.TARGET:self.base},api)["tree"],self.tree)
+        self.pr["head"]["repo"]["id"]=1
+        with self.assertRaises(ValueError):m.exact_candidate(self.pr,{m.TARGET:self.base},api)
+
     def test_run_outcomes(self):
         snap={"base":self.base,"head":self.head,"candidate":self.candidate}
         run={"id":1,"run_attempt":2,"status":"completed","conclusion":"success"}
@@ -33,7 +46,7 @@ class EvidenceTests(unittest.TestCase):
         self.assertIsNone(m.check_run(run,snap,api))
     def test_full_scope(self):
         runs=[{"id":i+10,"run_attempt":1,"path":".github/workflows/"+p,"event":"pull_request","head_sha":self.head,
-               "head_repository":{"full_name":m.status.REPO},"status":"completed","conclusion":"success"} for i,p in enumerate(m.MONK_POLICY)]
+               "head_repository":repository(),"status":"completed","conclusion":"success"} for i,p in enumerate(m.MONK_POLICY)]
         lookup={r["id"]:p for r,p in zip(runs,m.MONK_POLICY)}
         def api(path,binary=False):
             if path.startswith("/git/commits/"):return {"tree":{"sha":self.tree},"parents":[{"sha":self.base},{"sha":self.head}]}

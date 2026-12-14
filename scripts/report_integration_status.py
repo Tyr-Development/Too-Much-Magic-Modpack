@@ -9,7 +9,7 @@ import subprocess
 import zipfile
 from datetime import datetime, timezone
 
-REPO="heatwaveqc/Too-Much-Magic-Modpack"
+import tmm_repository_identity as identity
 ISSUE=975
 MARKER="<!-- tmm-integration-status:v1 -->"
 TARGETS=("dev/progression","test/full-integration","main","dev/art")
@@ -37,9 +37,8 @@ def timestamp(v):
     return v if isinstance(v,str) and STAMP.fullmatch(v) else "unknown"
 
 def api(path, body=None, binary=False):
-    if os.environ.get("GITHUB_REPOSITORY")!=REPO:
-        raise ValueError("unexpected repository")
-    args=["gh","api","repos/"+REPO+path]
+    repo=identity.environment_repository(os.environ)
+    args=["gh","api","repos/"+repo+path]
     data=None
     if body is not None:
         args += ["--method","PATCH","--input","-"]
@@ -53,7 +52,7 @@ def runs(workflow):
     data=api("/actions/workflows/"+workflow+"/runs?branch=main&per_page=20")
     return sorted((r for r in data["workflow_runs"]
                    if r.get("head_branch")=="main" and r.get("path","").split("@")[0]==".github/workflows/"+workflow
-                   and (r.get("head_repository") or {}).get("full_name")==REPO),
+                   and identity.repository_matches(r.get("head_repository"))),
                   key=lambda r:integer(r["id"]),reverse=True)
 
 def artifacts(run):
@@ -84,7 +83,8 @@ def live_bases():
 def run_line(run):
     if not run: return "No matching run found in recent history."
     n=integer(run["id"]); attempt=integer(run["run_attempt"])
-    return f"[Run {n}](https://github.com/{REPO}/actions/runs/{n}/attempts/{attempt}) · attempt {attempt} · **{state(run.get('status'))}/{state(run.get('conclusion'))}** · updated {timestamp(run.get('updated_at'))}"
+    repo=identity.repository_name(run.get("head_repository"))
+    return f"[Run {n}](https://github.com/{repo}/actions/runs/{n}/attempts/{attempt}) · attempt {attempt} · **{state(run.get('status'))}/{state(run.get('conclusion'))}** · updated {timestamp(run.get('updated_at'))}"
 
 def queue_next_action(reasons):
     """Use fixed, validated reason codes; never render handoff prose."""

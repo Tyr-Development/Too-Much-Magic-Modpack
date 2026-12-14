@@ -14,8 +14,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-REPO = "heatwaveqc/Too-Much-Magic-Modpack"
-OWNER_ID = "22598785"
+import tmm_repository_identity as identity
+
+OWNER_ID = str(identity.HUMAN_ID)
 RETIRE_CONSOLE = 359
 DIGEST = re.compile(r"[0-9a-f]{64}")
 NONCE = re.compile(r"[0-9a-f]{32}")
@@ -28,7 +29,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 
 def api(path, *, method="GET", data=None):
     req = urllib.request.Request(
-        "https://api.github.com/repos/" + REPO + path,
+        identity.api_root(identity.environment_repository(os.environ)) + path,
         method=method, data=json.dumps(data).encode("utf-8") if data is not None else None,
         headers={"Accept": "application/vnd.github+json",
                  "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
@@ -71,7 +72,9 @@ def local_pr_refs(prs):
         for side in ("head", "base"):
             ref = p[side]
             repo = ref.get("repo")
-            if repo is None or repo.get("full_name") == REPO:
+            if repo is not None and (repo.get("full_name") in identity.OWNERS or repo.get("id") == identity.REPOSITORY_ID) and not identity.repository_matches(repo):
+                raise ValueError("ambiguous TMM PR repository identity")
+            if repo is None or identity.repository_matches(repo):
                 refs.add(ref["ref"])
     return refs
 
@@ -107,7 +110,7 @@ def validate_manifest(path, raw):
             type(row.get("archive_history", False)) is not bool or
             not isinstance(row.get("reason"), str) or not row["reason"].strip() or
             not isinstance(row.get("evidence"), list) or not row["evidence"] or
-            any(not isinstance(link, str) or not link.startswith("https://github.com/" + REPO + "/") for link in row["evidence"])):
+            any(not isinstance(link, str) or not any(link.startswith("https://github.com/" + repo + "/") for repo in identity.OWNERS) for link in row["evidence"])):
             raise ValueError("invalid or duplicate candidate: " + str(name))
         names.add(name)
     return entries
@@ -150,20 +153,19 @@ def parse_console(body):
 
 
 def console_request():
-    expected = {"GITHUB_REPOSITORY": REPO, "GITHUB_REF": "refs/heads/main",
-                "GITHUB_EVENT_NAME": "issue_comment", "GITHUB_ACTOR_ID": OWNER_ID,
+    expected = {"GITHUB_REF": "refs/heads/main",
+                "GITHUB_EVENT_NAME": "issue_comment", "GITHUB_ACTOR_ID": OWNER_ID, "GITHUB_ACTOR": identity.HUMAN_LOGIN,
                 "GITHUB_RUN_ATTEMPT": "1"}
     if any(os.environ.get(k) != v for k, v in expected.items()):
         raise ValueError("retirement console requires fresh owner issue comment on main")
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes())
+    repo = identity.command_repository(event, os.environ)
     issue, comment = event["issue"], event["comment"]
     if (event.get("action") != "created" or
-            event["repository"]["full_name"] != REPO or
             event["repository"]["default_branch"] != "main" or
             issue["number"] != RETIRE_CONSOLE or issue.get("pull_request") or
-            issue["state"] != "open" or str(event["sender"]["id"]) != OWNER_ID or
-            str(comment["user"]["id"]) != OWNER_ID or
-            comment["author_association"] != "OWNER" or
+            issue["state"] != "open" or not identity.human(event.get("sender")) or
+            not identity.authorized_comment(repo, comment) or
             type(comment.get("id")) is not int or comment["id"] <= 0):
         raise ValueError("wrong issue, author or event")
     path, digest, nonce = parse_console(comment["body"])
@@ -172,8 +174,8 @@ def console_request():
     live = api(f"/issues/comments/{comment['id']}")
     if (live_issue["state"] != "open" or live_issue.get("pull_request") or
             live_issue["number"] != RETIRE_CONSOLE or live["id"] != comment["id"] or
-            str(live["user"]["id"]) != OWNER_ID or live["author_association"] != "OWNER" or
-            live["issue_url"] != "https://api.github.com/repos/" + REPO + f"/issues/{RETIRE_CONSOLE}" or
+            not identity.corroborated_comment(repo, live) or
+            live["issue_url"] != identity.api_root(repo) + f"/issues/{RETIRE_CONSOLE}" or
             live["body"] != comment["body"] or
             comment["created_at"] != comment["updated_at"] or
             live["created_at"] != live["updated_at"] or
@@ -243,11 +245,12 @@ def retire(path, digest, execute):
             if nonce is None or (approved_path, approved_digest) != (path, digest):
                 raise ValueError("owner console authorization does not match exact batch")
         else:
-            expected = {"GITHUB_REPOSITORY": REPO, "GITHUB_REF": "refs/heads/main",
-                        "GITHUB_EVENT_NAME": "workflow_dispatch", "GITHUB_ACTOR_ID": OWNER_ID,
+            expected = {"GITHUB_REF": "refs/heads/main",
+                        "GITHUB_EVENT_NAME": "workflow_dispatch", "GITHUB_ACTOR_ID": OWNER_ID, "GITHUB_ACTOR": identity.HUMAN_LOGIN,
                         "GITHUB_RUN_ATTEMPT": "1", "RETIRE_AUTHORIZED": "true"}
             if any(os.environ.get(k) != v for k, v in expected.items()):
                 raise ValueError("retirement requires a fresh owner-authorized main dispatch")
+            identity.environment_repository(os.environ)
             nonce = None
         # Ensure the exact reviewed bytes are tracked at the authorized main commit.
         committed = subprocess.check_output(["git", "show", "HEAD:" + path])

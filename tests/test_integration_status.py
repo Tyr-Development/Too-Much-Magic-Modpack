@@ -8,16 +8,46 @@ import zipfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import report_integration_status as m
+import tmm_repository_identity as identity
+
+
+def repository(repo):
+    login, uid, kind = identity.owner_tuple(repo)
+    return {"full_name":repo,"id":identity.REPOSITORY_ID,"owner":{"login":login,"id":uid,"type":kind}}
 
 class StatusTests(unittest.TestCase):
     def setUp(self):
         self.base="a"*40; self.head="b"*40; self.merge="c"*40; self.tree="d"*40
         self.bases={t:self.base for t in m.TARGETS}
-        self.run={"id":12,"run_attempt":2,"conclusion":"success","status":"completed"}
+        self.run={"head_repository":repository(identity.PERSONAL_REPO),"id":12,"run_attempt":2,"conclusion":"success","status":"completed"}
         self.data={"schema":1,"run_id":"12","run_attempt":"2","target":"dev/progression","pr":"973",
                    "base":self.base,"head":self.head,"candidate":self.merge,"tree":self.tree,
                    "result":"success","identity":"success","metadata":"success","freshness":"success","progression":"success"}
         self.artifact={"id":13,"name":"candidate-dev-progression-"+self.base+"-"+self.head}
+    def test_historical_and_current_same_id_runs(self):
+        old = dict(self.run, head_branch="main", path=".github/workflows/"+m.QUEUE)
+        new = dict(old, id=13, head_repository=repository(identity.ORG_REPO))
+        spoof = dict(new, id=14, head_repository=dict(repository(identity.ORG_REPO), id=1))
+        with patch.object(m,"api",return_value={"workflow_runs":[old,new,spoof]}):
+            self.assertEqual(m.runs(m.QUEUE),[new,old])
+        self.assertIn(identity.PERSONAL_REPO,m.run_line(old))
+        self.assertIn(identity.ORG_REPO,m.run_line(new))
+
+    def test_status_uses_current_api_not_historical_run_namespace(self):
+        import os
+        import subprocess
+        env={"GITHUB_REPOSITORY":identity.ORG_REPO,"GITHUB_REPOSITORY_ID":str(identity.REPOSITORY_ID),
+             "GITHUB_REPOSITORY_OWNER":identity.ORG_LOGIN,"GITHUB_REPOSITORY_OWNER_ID":str(identity.ORG_ID)}
+        response=subprocess.CompletedProcess([],0,stdout=b"{}",stderr=b"")
+        with patch.dict(os.environ,env,clear=True),patch.object(m.subprocess,"run",return_value=response) as call:
+            self.assertEqual(m.api("/issues/975"),{})
+            self.assertEqual(call.call_args.args[0],["gh","api","repos/"+identity.ORG_REPO+"/issues/975"])
+            self.assertEqual(m.api("/issues/975",body={"body":"fixture"}),{})
+            self.assertEqual(call.call_args.args[0],["gh","api","repos/"+identity.ORG_REPO+"/issues/975","--method","PATCH","--input","-"])
+        with patch.dict(os.environ,{**env,"GITHUB_REPOSITORY_ID":"1"},clear=True),patch.object(m.subprocess,"run") as call:
+            with self.assertRaises(ValueError):m.api("/issues/975")
+            call.assert_not_called()
+
     def test_zip_strict(self):
         def zipped(name):
             buf=io.BytesIO()

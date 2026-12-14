@@ -12,6 +12,7 @@ on:
       - 'tests/test_ordinary_pr_evidence.py'
       - '.github/workflows/integration-refresh-signal.yml'
       - 'scripts/select_integration_candidate.py'
+      - 'scripts/tmm_repository_identity.py'
       - 'tests/test_integration_candidate_selection.py'
       - 'tests/test_packwiz_lock_reconciliation.py'
       - '.github/workflows/feature-reconciliation.yml'
@@ -30,6 +31,7 @@ on:
       - 'tests/test_ordinary_pr_evidence.py'
       - '.github/workflows/integration-refresh-signal.yml'
       - 'scripts/select_integration_candidate.py'
+      - 'scripts/tmm_repository_identity.py'
       - 'tests/test_integration_candidate_selection.py'
       - 'tests/test_packwiz_lock_reconciliation.py'
 permissions:
@@ -50,7 +52,7 @@ jobs:
       - run: python3 -m unittest discover -s tests -p test_prepare_integration_candidate.py -v
       - run: python3 -m unittest discover -s tests -p test_ordinary_pr_evidence.py -v
   live-read-only-inventory-pilot:
-    if: github.event_name == 'pull_request'
+    if: ${{ github.repository_id == '1457296889' && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652')) && github.event_name == 'pull_request' }}
     permissions:
       contents: read
       pull-requests: read

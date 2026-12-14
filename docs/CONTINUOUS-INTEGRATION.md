@@ -335,8 +335,9 @@ conflict paths, membership deltas, index digest, changed locks). Review
 this evidence and the exact candidate diff; ordinary candidate CI and
 preflight remain mandatory. Workflow-file publication restrictions and
 all owner, dependency, lease and merge gates are unchanged. The
-read-only rehearsal may use a stale/draft member for mechanical testing;
-that does not change its eligibility for actual publication.
+PR-only rehearsal uses a disposable native Git/Packwiz fixture and synthetic
+metadata, applying the same verifier as production without any remote reads or
+push. Fixture evidence is not eligibility for actual publication.
 
 ## Pilot operation
 
