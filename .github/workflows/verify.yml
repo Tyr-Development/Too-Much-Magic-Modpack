@@ -2,6 +2,9 @@ name: Verify bootstrap
 on:
   push:
   pull_request:
+  merge_group:
+    types: [checks_requested]
+    branches: ['dev/progression']
   workflow_dispatch:
     inputs:
       full_smoke:
