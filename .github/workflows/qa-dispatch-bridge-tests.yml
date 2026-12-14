@@ -7,7 +7,16 @@ on:
       - '.github/workflows/qa-dispatch-bridge-tests.yml'
       - '.github/workflows/full-integration-launcher.yml'
       - 'scripts/qa_dispatch_bridge.py'
+      - 'scripts/tmm_repository_identity.py'
+      - 'scripts/qa_update_smoke_guard.py'
+      - 'scripts/worldgen_audit_dispatch.py'
+      - 'scripts/worldgen_dispatch_diagnostics.py'
+      - '.github/workflows/qa-update-smoke.yml'
+      - '.github/workflows/worldgen-audit-dispatch.yml'
       - 'tests/test_qa_dispatch_bridge.py'
+      - 'tests/test_qa_update_smoke_guard.py'
+      - 'tests/test_worldgen_audit_dispatch.py'
+      - 'tests/test_tmm_repository_identity.py'
 permissions:
   contents: read
 jobs:
@@ -21,4 +30,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run fake API authorization, stale-head, CI, concurrent and replay rejection tests
-        run: python3 tests/test_qa_dispatch_bridge.py
+        run: |
+          python3 tests/test_qa_dispatch_bridge.py
+          python3 -m unittest discover -s tests -p test_tmm_repository_identity.py -v

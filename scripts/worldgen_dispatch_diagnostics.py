@@ -48,7 +48,7 @@ class DiagnosticAPI(qa.API):
         if method!="POST" or path!=DISPATCH:
             return super().__call__(path,method,body)
         # Match canonical API headers and request exactly; add only safe error classification.
-        req=urllib.request.Request(f"https://api.github.com/repos/{qa.REPO}/{path}",
+        req=urllib.request.Request(f"{self.root}/{path}",
             data=json.dumps(body).encode(),method=method,headers={
                 "Authorization":"Bearer "+self.token,"Accept":"application/vnd.github+json",
                 "X-GitHub-Api-Version":"2022-11-28","User-Agent":"TMM-QA-Dispatch-Bridge",

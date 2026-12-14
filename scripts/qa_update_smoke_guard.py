@@ -15,8 +15,7 @@ import sys
 import urllib.parse
 import urllib.request
 
-REPO = "heatwaveqc/Too-Much-Magic-Modpack"
-OWNER_ID = 22598785
+import tmm_repository_identity as identity
 ISSUE = 291
 SHA = r"[0-9a-f]{40}"
 NONCE = r"[0-9a-f]{32}"
@@ -39,9 +38,9 @@ def parse(body: str) -> tuple[str, str, str, str]:
     return match.groups()
 
 
-def get(path: str, token: str, method: str = "GET", data: dict | None = None) -> dict:
+def get(repo: str, path: str, token: str, method: str = "GET", data: dict | None = None) -> dict:
     request = urllib.request.Request(
-        "https://api.github.com/repos/" + REPO + "/" + path,
+        identity.api_root(repo) + "/" + path,
         method=method, headers={
             "Authorization": "Bearer " + token,
             "Accept": "application/vnd.github+json",
@@ -58,43 +57,40 @@ def get(path: str, token: str, method: str = "GET", data: dict | None = None) ->
         raise Refused(f"GitHub API request failed ({method}, status {exc.code}, resource {path.split('?')[0]})") from None
 
 
-def owner(user: dict) -> bool:
-    return (user.get("id") == OWNER_ID and user.get("login") == "heatwaveqc"
-            and user.get("type") == "User")
-
-
 def validate(event: dict, token: str, now: dt.datetime) -> tuple[str, str, str, str]:
     issue, comment = event.get("issue", {}), event.get("comment", {})
     repository = event.get("repository", {})
-    if (event.get("action") != "created" or repository.get("full_name") != REPO
-        or repository.get("owner", {}).get("id") != OWNER_ID or issue.get("number") != ISSUE
+    if (event.get("action") != "created" or not identity.repository_matches(repository)
+        or issue.get("number") != ISSUE
         or issue.get("state") != "open" or issue.get("pull_request") is not None
-        or comment.get("author_association") != "OWNER" or not owner(comment.get("user", {}))
-        or not owner(event.get("sender", {}))):
+        or not identity.authorized_comment(repository["full_name"], comment)
+        or not identity.human(event.get("sender"))):
         raise Refused("Untrusted owner, issue or repository")
+    repo = identity.repository_name(repository)
     mode, branch, sha, nonce = parse(comment.get("body"))
     if not isinstance(comment.get("id"), int):
         raise Refused("Missing comment ID")
-    live = get(f"issues/comments/{comment['id']}", token)
+    live = get(repo, f"issues/comments/{comment['id']}", token)
     if (live.get("body") != comment.get("body") or live.get("id") != comment["id"]
-        or live.get("author_association") != "OWNER" or not owner(live.get("user", {}))
+        or not identity.corroborated_comment(repo, live)
         or live.get("created_at") != live.get("updated_at")
-        or live.get("issue_url") != f"https://api.github.com/repos/{REPO}/issues/{ISSUE}"):
+        or live.get("issue_url") != f"{identity.api_root(repo)}/issues/{ISSUE}"):
         raise Refused("Edited or inconsistent owner comment")
     posted = dt.datetime.fromisoformat(live["created_at"].replace("Z", "+00:00"))
     if not (dt.timedelta(0) <= now - posted <= dt.timedelta(minutes=30)):
         raise Refused("Owner authorization comment expired")
-    head = get("git/ref/heads/" + branch, token).get("object", {}).get("sha")
+    head = get(repo, "git/ref/heads/" + branch, token).get("object", {}).get("sha")
     if head != sha:
         raise Refused("Candidate branch HEAD differs from authorized immutable SHA")
-    prs = get("pulls?" + urllib.parse.urlencode({"head": "heatwaveqc:" + branch, "state": "open", "per_page": 100}), token)
+    prs = get(repo, "pulls?" + urllib.parse.urlencode({"head": repo.split("/", 1)[0] + ":" + branch, "state": "open", "per_page": 100}), token)
     if not isinstance(prs, list) or not any(
         p.get("head", {}).get("sha") == sha and p.get("base", {}).get("ref") == "test/full-integration"
-        and p.get("head", {}).get("repo", {}).get("full_name") == REPO for p in prs
+        and identity.repository_matches(p.get("head", {}).get("repo"))
+        and p["head"]["repo"]["full_name"] == repo for p in prs
     ):
         raise Refused("Expected open candidate PR against test/full-integration at exact SHA")
     # A successful static/bootstrap run is a prerequisite, not a substitute for smoke.
-    runs = get("actions/runs?" + urllib.parse.urlencode({
+    runs = get(repo, "actions/runs?" + urllib.parse.urlencode({
         "branch": branch, "head_sha": sha, "event": "push", "per_page": 100
     }), token).get("workflow_runs", [])
     verify = [r for r in runs if r.get("path", "").split("@", 1)[0].endswith("/verify.yml")
@@ -110,7 +106,7 @@ def validate(event: dict, token: str, now: dt.datetime) -> tuple[str, str, str, 
     # own serial concurrency group, so excluding issue_comment runs also avoids
     # falsely detecting the current candidate job as its own competitor.
     for status in ACTIVE:
-        result = get("actions/runs?" + urllib.parse.urlencode(
+        result = get(repo, "actions/runs?" + urllib.parse.urlencode(
             {"event": "workflow_dispatch", "status": status, "per_page": 100}), token)
         runs = result.get("workflow_runs", [])
         if result.get("total_count", len(runs)) > len(runs):
@@ -118,7 +114,7 @@ def validate(event: dict, token: str, now: dt.datetime) -> tuple[str, str, str, 
         for run in runs:
             if run.get("path", "").split("@", 1)[0].rsplit("/", 1)[-1] in BLOCKED_WORKFLOWS:
                 raise Refused("Another full QA launcher is already active")
-    if get("git/ref/heads/" + branch, token).get("object", {}).get("sha") != sha:
+    if get(repo, "git/ref/heads/" + branch, token).get("object", {}).get("sha") != sha:
         raise Refused("Candidate HEAD advanced while checking")
     return mode, branch, sha, nonce
 
@@ -127,11 +123,12 @@ def main() -> int:
     if os.getenv("GITHUB_RUN_ATTEMPT") != "1":
         raise Refused("Re-running update smoke command is prohibited")
     event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
+    repo = identity.command_repository(event, os.environ)
     token = os.environ["GH_TOKEN"]
     mode, branch, sha, nonce = validate(event, token, dt.datetime.now(dt.timezone.utc))
     # Unique one-shot receipt, atomically create-only; never clean up or retry.
-    get("git/refs", token, "POST", {"ref": "refs/tags/qa-update-request/" + nonce, "sha": sha})
-    if get("git/ref/heads/" + branch, token).get("object", {}).get("sha") != sha:
+    get(repo, "git/refs", token, "POST", {"ref": "refs/tags/qa-update-request/" + nonce, "sha": sha})
+    if get(repo, "git/ref/heads/" + branch, token).get("object", {}).get("sha") != sha:
         raise Refused("Candidate moved after receipt; authorization consumed, no smoke")
     output = os.environ["GITHUB_OUTPUT"]
     with open(output, "a", encoding="utf-8") as handle:

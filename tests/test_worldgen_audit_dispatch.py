@@ -11,6 +11,7 @@ from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import worldgen_audit_dispatch as bridge
+import tmm_repository_identity as identity
 from worldgen_dispatch_diagnostics import classify, registration
 from run_worldgen_vanilla_control import occupancy
 
@@ -18,7 +19,7 @@ OWNER = {"login":"heatwaveqc","id":22598785,"type":"User"}
 SHA = "a"*40
 NONCE = "b"*32
 def event():
-    return {"action":"created","repository":{"full_name":bridge.qa.REPO,"owner":{"id":22598785}},
+    return {"action":"created","repository":{"id":identity.REPOSITORY_ID,"full_name":identity.PERSONAL_REPO,"owner":dict(OWNER)},
             "issue":{"number":746,"state":"open"},
             "sender":dict(OWNER),"comment":{"id":123,"author_association":"OWNER","user":dict(OWNER),
             "body":f"/tmm worldgen {bridge.TOOLS} {NONCE}"}}

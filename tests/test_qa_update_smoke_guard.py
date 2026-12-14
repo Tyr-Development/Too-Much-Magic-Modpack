@@ -10,22 +10,23 @@ import unittest
 from unittest.mock import patch
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
 import qa_update_smoke_guard as m
+import tmm_repository_identity as identity
 
 NOW = dt.datetime(2026, 11, 21, 20, 0, tzinfo=dt.timezone.utc)
 SHA = "a"*40
 NONCE = "b"*32
 BRANCH = "experiment/four-mod-update-smoke-20261121"
-OWNER = {"id": m.OWNER_ID, "login":"heatwaveqc", "type":"User"}
+OWNER = {"id":identity.HUMAN_ID,"login":identity.HUMAN_LOGIN,"type":"User"}
 COMMAND = f"/tmm-update smoke {BRANCH} {SHA} {NONCE}"
 
 def event():
     posted=(NOW-dt.timedelta(minutes=1)).isoformat().replace("+00:00", "Z")
     return {
-        "action":"created", "repository":{"full_name":m.REPO,"owner":{"id":m.OWNER_ID}},
+        "action":"created", "repository":{"id":identity.REPOSITORY_ID,"full_name":identity.PERSONAL_REPO,"owner":dict(OWNER)},
         "issue":{"number":291,"state":"open"}, "sender":dict(OWNER),
         "comment":{"id":123,"body":COMMAND,"author_association":"OWNER","user":dict(OWNER),
                    "created_at":posted,"updated_at":posted,
-                   "issue_url":f"https://api.github.com/repos/{m.REPO}/issues/291"},
+                   "issue_url":f"{identity.api_root(identity.PERSONAL_REPO)}/issues/291"},
     }
 
 class Fake:
@@ -36,7 +37,8 @@ class Fake:
         self.head = SHA
         self.edited = False
         self.writes = []
-    def __call__(self, path, token, method="GET", data=None):
+    def __call__(self, repo, path, token, method="GET", data=None):
+        assert repo == self.ev["repository"]["full_name"]
         if method == "POST":
             self.writes.append((path, data))
             return {}
@@ -47,7 +49,7 @@ class Fake:
         if path.startswith("git/ref/heads/"):
             return {"object":{"sha":self.head}}
         if path.startswith("pulls?"):
-            return [{"head":{"sha":SHA,"repo":{"full_name":m.REPO}},
+            return [{"head":{"sha":SHA,"repo":dict(self.ev["repository"])},
                      "base":{"ref":"test/full-integration"}}]
         if path.startswith("actions/runs?") and "head_sha=" in path:
             return {"workflow_runs":[{"id":1, "path":".github/workflows/verify.yml",

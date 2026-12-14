@@ -11,9 +11,7 @@ import urllib.parse
 import urllib.request
 from dataclasses import dataclass
 
-REPO = "heatwaveqc/Too-Much-Magic-Modpack"
-OWNER = "heatwaveqc"
-OWNER_ID = 22598785
+import tmm_repository_identity as identity
 ISSUE = 291
 BRANCH = "test/full-integration"
 LAUNCHER = ".github/workflows/full-integration-launcher.yml"
@@ -38,28 +36,26 @@ def parse(body: str) -> Request:
     if match: return Request("check", match.group(1))
     raise Refused("Expected exactly one standalone /tmm check, smoke or prism command with complete lowercase SHA and nonce when required")
 
-def owner(user: dict) -> bool:
-    return user.get("login") == OWNER and user.get("id") == OWNER_ID and user.get("type") == "User"
-
 def validate_event(event: dict) -> Request:
     issue = event.get("issue", {})
     comment = event.get("comment", {})
     repo = event.get("repository", {})
-    if (event.get("action") != "created" or repo.get("full_name") != REPO
-        or repo.get("owner", {}).get("id") != OWNER_ID
+    if (event.get("action") != "created" or not identity.repository_matches(repo)
         or issue.get("number") != ISSUE or issue.get("state") != "open"
-        or issue.get("pull_request") is not None or comment.get("author_association") != "OWNER"
-        or not owner(comment.get("user", {})) or not owner(event.get("sender", {}))):
+        or issue.get("pull_request") is not None
+        or not identity.authorized_comment(repo["full_name"], comment)
+        or not identity.human(event.get("sender"))):
         raise Refused("Untrusted identity, issue, repository, or event")
     if not isinstance(comment.get("id"), int): raise Refused("Invalid comment ID")
     return parse(comment.get("body"))
 
 class API:
-    def __init__(self, token: str):
+    def __init__(self, token: str, repo: str):
         if not token: raise Refused("Missing workflow token")
+        self.root = identity.api_root(repo)
         self.token = token
     def __call__(self, path: str, method="GET", body=None):
-        url = f"https://api.github.com/repos/{REPO}/{path}"
+        url = f"{self.root}/{path}"
         headers = {"Authorization":"Bearer "+self.token, "Accept":"application/vnd.github+json",
                    "X-GitHub-Api-Version":"2022-11-28", "User-Agent":"TMM-QA-Dispatch-Bridge"}
         data = None if body is None else json.dumps(body).encode()
@@ -75,18 +71,19 @@ class API:
 def query(path, **fields):
     return path + "?" + urllib.parse.urlencode(fields)
 
-def live_comment(api, event, now):
+def live_comment(api, event, now, *, issue_number=ISSUE):
+    repo = identity.repository_name(event["repository"])
     c = event["comment"]
     current = api(f"issues/comments/{c['id']}")
     if (current.get("id") != c["id"] or current.get("body") != c["body"]
         or current.get("updated_at") != current.get("created_at")
-        or current.get("author_association") != "OWNER" or not owner(current.get("user", {}))
-        or current.get("issue_url") != f"https://api.github.com/repos/{REPO}/issues/{ISSUE}"):
+        or not identity.corroborated_comment(repo, current)
+        or current.get("issue_url") != f"{identity.api_root(repo)}/issues/{issue_number}"):
         raise Refused("Comment was changed, removed or has incorrect provenance")
     timestamp = dt.datetime.fromisoformat(current["created_at"].replace("Z","+00:00"))
     if not dt.timedelta(0) <= now - timestamp <= dt.timedelta(minutes=30):
         raise Refused("Request expired; obtain fresh owner approval, no retry")
-    issue = api(f"issues/{ISSUE}")
+    issue = api(f"issues/{issue_number}")
     if issue.get("state") != "open" or issue.get("pull_request") is not None:
         raise Refused("Command console is not an open ordinary issue")
 
@@ -164,9 +161,10 @@ def main():
     event = json.load(open(os.environ["GITHUB_EVENT_PATH"],encoding="utf-8"))
     if os.environ.get("GITHUB_RUN_ATTEMPT") != "1":
         print("Refused: bridge rerun prohibited"); return 1
-    api = API(os.environ["GH_TOKEN"])
+    repo = identity.command_repository(event, os.environ)
+    api = API(os.environ["GH_TOKEN"], repo)
     run = os.environ["GITHUB_RUN_ID"]
-    link = f"https://github.com/{REPO}/actions/runs/{run}"
+    link = f"https://github.com/{repo}/actions/runs/{run}"
     comment = event.get("comment",{}).get("id")
     try:
         result = execute(api,event,dt.datetime.now(dt.timezone.utc),print)

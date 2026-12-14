@@ -7,6 +7,7 @@ import re
 import sys
 
 import qa_dispatch_bridge as qa
+import tmm_repository_identity as identity
 from worldgen_dispatch_diagnostics import DiagnosticAPI, registration
 
 ISSUE = 746
@@ -14,25 +15,20 @@ TOOLS = "990c97ce355aac191419354809ab013efddb10f0"
 LAUNCHER = ".github/workflows/worldgen-audit-pilot.yml"
 REQUIRED = {"Worldgen audit fixtures (offline)", "Worldgen size audit (offline)", "Verify bootstrap",
             "Python regression suite (NO GAME BOOT)", "Branch lifecycle report"}
-# Reuse canonical API and identity checks without permanently changing its console.
+# Reuse the canonical live-comment check with the exact worldgen console.
 def live_comment(api, event, now):
-    previous = qa.ISSUE
-    try:
-        qa.ISSUE = ISSUE
-        qa.live_comment(api, event, now)
-    finally:
-        qa.ISSUE = previous
+    qa.live_comment(api, event, now, issue_number=ISSUE)
 
 def report(api, message):
     api(f"issues/{ISSUE}/comments", "POST", {"body": message})
 
 def validate(event):
     issue, comment, repo = event.get("issue", {}), event.get("comment", {}), event.get("repository", {})
-    if (event.get("action") != "created" or repo.get("full_name") != qa.REPO
-        or repo.get("owner", {}).get("id") != qa.OWNER_ID
+    if (event.get("action") != "created" or not identity.repository_matches(repo)
         or issue.get("number") != ISSUE or issue.get("state") != "open"
-        or issue.get("pull_request") is not None or comment.get("author_association") != "OWNER"
-        or not qa.owner(comment.get("user", {})) or not qa.owner(event.get("sender", {}))
+        or issue.get("pull_request") is not None
+        or not identity.authorized_comment(repo["full_name"], comment)
+        or not identity.human(event.get("sender"))
         or not isinstance(comment.get("id"), int)):
         raise qa.Refused("Untrusted worldgen command")
     match = re.fullmatch(r"/tmm worldgen (?:(?:vanilla|density|cave|cave-tectonic|cave-alex|cave-aquifer|cave-c3-pair|cave-router-pair|cave-router-c3) )?([0-9a-f]{40}) ([0-9a-f]{32})", comment.get("body", "").strip())
@@ -117,8 +113,9 @@ def main():
     if os.environ.get("GITHUB_RUN_ATTEMPT") != "1":
         return 1
     event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
-    api = DiagnosticAPI(os.environ["GH_TOKEN"])
-    url = f"https://github.com/{qa.REPO}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
+    repo = identity.command_repository(event, os.environ)
+    api = DiagnosticAPI(os.environ["GH_TOKEN"], repo)
+    url = f"https://github.com/{repo}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
     try:
         print('WORKFLOW_REGISTRATION '+json.dumps(registration(api),sort_keys=True),flush=True)
         nonce = execute(api, event, dt.datetime.now(dt.timezone.utc), os.environ["GITHUB_SHA"])
