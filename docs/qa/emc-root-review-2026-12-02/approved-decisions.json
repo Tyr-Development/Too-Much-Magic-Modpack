@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "kind": "research_decision_register_not_runtime_config",
+  "status": "approved_initial_balance_pending_engine_contract_and_cutover",
+  "issue": 326,
+  "denomination": {
+    "base_unit": "base_emc",
+    "runtime_unit": "runtime_emc",
+    "runtime_units_per_base_unit": 100,
+    "apply": "exactly_once_before_final_quantization",
+    "unknown_or_mixed_units": "reject",
+    "source": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/47#issuecomment-7351073502"
+  },
+  "snapshot": {
+    "build": "2fb5d1cf11fb7c6e2ccaec5824c36698888ef956",
+    "capture_utc": "2026-11-30T01:42:35.707962300Z",
+    "sqlite_sha256": "e4567509b4485080d858a6a602334303ec973526b653dab830d6540fe4087798",
+    "historical_emc_build": "721ea058294f838b9d7f145af427f5db228d248d",
+    "post_map_current": "unavailable"
+  },
+  "numeric_anchors": [
+    {
+      "id": "pastel:raw_malachite",
+      "base_emc": 108,
+      "expected_runtime_emc": 10800,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7333832456"
+    },
+    {
+      "id": "pastel:raw_azurite",
+      "base_emc": 216,
+      "expected_runtime_emc": 21600,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7333832456"
+    },
+    {
+      "id": "pastel:shimmerstone_gem",
+      "base_emc": 256,
+      "expected_runtime_emc": 25600,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7333832456"
+    },
+    {
+      "id": "pastel:stratine_fragments",
+      "base_emc": 512,
+      "expected_runtime_emc": 51200,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7333832456"
+    },
+    {
+      "id": "pastel:paltaeria_fragments",
+      "base_emc": 1024,
+      "expected_runtime_emc": 102400,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7333832456"
+    },
+    {
+      "id": "eternal_starlight:dimslag",
+      "base_emc": 1,
+      "expected_runtime_emc": 100,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7350780554"
+    },
+    {
+      "id": "eternal_starlight:glacite_shard",
+      "base_emc": 512,
+      "expected_runtime_emc": 51200,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7350780554"
+    },
+    {
+      "id": "eternal_starlight:soul_dew",
+      "base_emc": 128,
+      "expected_runtime_emc": 12800,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7350780554"
+    },
+    {
+      "id": "eternal_starlight:starfire",
+      "base_emc": 1024,
+      "expected_runtime_emc": 102400,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7350780554"
+    },
+    {
+      "id": "eternal_starlight:thioquartz_shard",
+      "base_emc": 64,
+      "expected_runtime_emc": 6400,
+      "decision": "existing exotic_material_roots.json"
+    },
+    {
+      "id": "eternal_starlight:red_starlight_crystal_shard",
+      "base_emc": 256,
+      "expected_runtime_emc": 25600,
+      "decision": "existing exotic_material_roots.json"
+    },
+    {
+      "id": "eternal_starlight:blue_starlight_crystal_shard",
+      "base_emc": 256,
+      "expected_runtime_emc": 25600,
+      "decision": "existing exotic_material_roots.json"
+    },
+    {
+      "id": "goety:grave_dust",
+      "base_emc": 1024,
+      "expected_runtime_emc": 102400,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7364186616"
+    },
+    {
+      "id": "goety:venomous_fang",
+      "base_emc": 128,
+      "expected_runtime_emc": 12800,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7365348956"
+    },
+    {
+      "id": "goety:henbane_seeds",
+      "base_emc": 16,
+      "expected_runtime_emc": 1600,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366112117"
+    },
+    {
+      "id": "goety:nightshade_seeds",
+      "base_emc": 16,
+      "expected_runtime_emc": 1600,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366112117"
+    },
+    {
+      "id": "goety:ominous_shard",
+      "base_emc": 8192,
+      "expected_runtime_emc": 819200,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366662948"
+    },
+    {
+      "id": "goety:void_shard",
+      "base_emc": 65536,
+      "expected_runtime_emc": 6553600,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366879101"
+    }
+  ],
+  "relative_anchors": [
+    {
+      "id": "pastel:citrine_shard",
+      "reference": "minecraft:amethyst_shard",
+      "multiplier": 1
+    },
+    {
+      "id": "pastel:topaz_shard",
+      "reference": "minecraft:amethyst_shard",
+      "multiplier": 1
+    },
+    {
+      "id": "pastel:moonstone_shard",
+      "reference": "minecraft:amethyst_shard",
+      "multiplier": 4
+    },
+    {
+      "id": "eternal_starlight:dusted_shard",
+      "reference": "minecraft:flint",
+      "multiplier": 1
+    },
+    {
+      "id": "goety:soul_ruby",
+      "reference": "minecraft:nether_star",
+      "multiplier": 1,
+      "reference_base_emc": 139264,
+      "expected_runtime_emc": 13926400,
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366574651"
+    }
+  ],
+  "recipe_derived": [
+    {
+      "id": "pastel:onyx_shard",
+      "base_inputs": [
+        {
+          "id": "minecraft:amethyst_shard",
+          "count": 1
+        },
+        {
+          "id": "pastel:citrine_shard",
+          "count": 1
+        },
+        {
+          "id": "pastel:topaz_shard",
+          "count": 1
+        },
+        {
+          "fluid": "minecraft:lava",
+          "millibuckets": 1000
+        }
+      ],
+      "status": "approved_cost_formula_native_debit_verification_pending"
+    },
+    {
+      "id": "pastel:stratine_gem",
+      "base_inputs": [
+        {
+          "id": "pastel:stratine_fragments",
+          "count": 8
+        },
+        {
+          "id": "minecraft:emerald",
+          "count": 1
+        }
+      ],
+      "status": "additional_consumed_resources_pending"
+    },
+    {
+      "id": "pastel:paltaeria_gem",
+      "base_inputs": [
+        {
+          "id": "pastel:paltaeria_fragments",
+          "count": 8
+        },
+        {
+          "id": "minecraft:diamond",
+          "count": 1
+        }
+      ],
+      "status": "additional_consumed_resources_pending"
+    },
+    {
+      "id": "goety:ominous_orb",
+      "base_inputs": [
+        {
+          "id": "goety:ominous_shard",
+          "count": 4
+        }
+      ],
+      "expected_base_emc": 32768,
+      "expected_runtime_emc": 3276800,
+      "status": "approved_recipe_derived_not_independent_anchor",
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366662948"
+    }
+  ],
+  "principles": {
+    "ordinary_environment": "explicit appropriate vanilla analogues; no blanket tag/namespace anchor",
+    "ore": "compare recoverable yield and spawn abundance against vanilla; preserve existing approved raw/ore multiples and acquisition gates",
+    "derived": "native ProjectE recipe graph and reusable adapters, not per-item hardcoded prices",
+    "restricted": "preserve independent entitlement/document restrictions",
+    "runtime_acceptance": "matched post-map census and flow/capacity/currency/recipe regression; no silent scaling failure",
+    "grass_seeds": "Wheat seed parity for ordinary grass-breaking seeds, including verified native event or tool-gated renewable seed routes; not a blanket seed tag override. Preserve explicit progression gates and review exceptions."
+  },
+  "notes": [
+    "This register is not an executable schema and must not be installed alongside legacy fixed values.",
+    "Relative rules and exact recipe inputs are base-unit expressions; no pre-multiplied inputs fed to scale boundary.",
+    "Approved values are initial balance, not current measured EMC."
+  ],
+  "approved_exclusions": [
+    {
+      "id": "goety:howling_soul",
+      "scope": "all_item_variants",
+      "emc": "unavailable",
+      "reason": "serialized servant identity; no EMC synthesis or consumption",
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366574651"
+    },
+    {
+      "id": "goety:magic_thorn",
+      "scope": "all_item_variants",
+      "emc": "unavailable",
+      "reason": "transient spell-generated trap; ordinary survival acquisition not evidenced",
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366662948"
+    },
+    {
+      "id": "goety:bone_shard",
+      "scope": "all_item_variants",
+      "emc": "unavailable",
+      "reason": "internal projectile; native pickup explicitly disabled; ordinary survival acquisition not evidenced",
+      "decision": "https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/326#issuecomment-7366879101"
+    }
+  ]
+}
