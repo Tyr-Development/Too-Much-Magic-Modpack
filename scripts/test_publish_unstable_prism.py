@@ -6,15 +6,22 @@ import io
 import json
 import zipfile
 import tempfile
+import os
 from pathlib import Path
 from unittest.mock import patch
 import publish_unstable_prism as pub
+import tmm_repository_identity as identity
 
 class WaitForSourceTest(unittest.TestCase):
     def run_data(self, status="completed", conclusion="success", **changes):
-        data = dict(id=123, status=status, conclusion=conclusion, event="workflow_dispatch",
+        repo = {"id": identity.REPOSITORY_ID, "full_name": identity.PERSONAL_REPO,
+                "owner": {"id": identity.HUMAN_ID, "login": identity.HUMAN_LOGIN, "type": "User"}}
+        data = dict(id=123, workflow_id=pub.LAUNCHER_WORKFLOW_ID, run_attempt=1,
+                    repository=repo, head_repository=repo,
+                    actor={"id": pub.ACTIONS_BOT_ID}, triggering_actor={"id": pub.ACTIONS_BOT_ID},
+                    status=status, conclusion=conclusion, event="workflow_dispatch",
                     head_branch="main", path=".github/workflows/full-integration-launcher.yml",
-                    display_title="QA Prism abc")
+                    display_title="QA Prism "+"a"*40+" "+"b"*32)
         data.update(changes)
         return data
 
@@ -35,7 +42,9 @@ class WaitForSourceTest(unittest.TestCase):
     @patch.object(pub, "api")
     def test_smoke_and_wrong_branch_refused(self, api):
         for change in (dict(display_title="QA Smoke abc"), dict(head_branch="other"),
-                       dict(event="push"), dict(id=124)):
+                       dict(event="push"), dict(id=124), dict(workflow_id=999),
+                       dict(repository={"id": identity.REPOSITORY_ID, "full_name": identity.PERSONAL_REPO,
+                                        "owner": {"id": 99, "login": "heatwaveqc", "type": "User"}})):
             api.return_value = self.run_data(**change)
             with self.assertRaisesRegex(RuntimeError, "canonical Prism launcher"):
                 pub.wait_for_source("123")
@@ -117,8 +126,48 @@ class FrozenRuntimeTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "metadata mismatch"):
                 pub.validate_runtime(meta, archive, self.snap)
 
+
+class RepositoryIdentityTest(unittest.TestCase):
+    def env(self, repo=identity.PERSONAL_REPO):
+        owner, owner_id, _ = identity.OWNERS[repo]
+        return {"GITHUB_REPOSITORY": repo, "GITHUB_REPOSITORY_ID": str(identity.REPOSITORY_ID),
+                "GITHUB_REPOSITORY_OWNER": owner, "GITHUB_REPOSITORY_OWNER_ID": str(owner_id)}
+
+    def test_personal_and_org_context_are_exact(self):
+        for repo in (identity.PERSONAL_REPO, identity.ORG_REPO):
+            with patch.dict(os.environ, self.env(repo), clear=False):
+                self.assertEqual(pub.current_repo(), repo)
+        for bad in (dict(GITHUB_REPOSITORY_ID="7"), dict(GITHUB_REPOSITORY_OWNER_ID="7"),
+                    dict(GITHUB_REPOSITORY="attacker/Too-Much-Magic-Modpack")):
+            with patch.dict(os.environ, self.env(), clear=False):
+                os.environ.update(bad)
+                with self.assertRaises(RuntimeError):
+                    pub.current_repo()
+
+    def test_historical_snapshot_keeps_personal_origin_but_new_snapshot_uses_context(self):
+        snap = "db6fddb76207e89029bcde861042e2853af6cb4f"
+        with patch.dict(os.environ, self.env(identity.ORG_REPO), clear=False):
+            self.assertEqual(pub.expected_pack_url(snap, 48126858751, 1),
+                "https://raw.githubusercontent.com/heatwaveqc/Too-Much-Magic-Modpack/"+snap+"/pack.toml")
+            self.assertEqual(pub.expected_pack_url(snap, 48126858751, 2),
+                "https://raw.githubusercontent.com/Tyr-Development/Too-Much-Magic-Modpack/"+snap+"/pack.toml")
+            self.assertEqual(pub.expected_pack_url("a"*40, 50000000000, 1),
+                "https://raw.githubusercontent.com/Tyr-Development/Too-Much-Magic-Modpack/"+"a"*40+"/pack.toml")
+
+    def test_no_arbitrary_host_and_redirects_stay_safe(self):
+        source = Path(pub.__file__).read_text()
+        self.assertIn('"--location"', source)
+        self.assertNotIn('"--location-trusted"', source)
+        self.assertIn('RAW_GITHUB_CONTENTS = "https://raw.githubusercontent.com/"', source)
+        self.assertNotIn("--repo", source[source.index("def main():"):])
+
 class FixedDeliveryTest(unittest.TestCase):
     snap = "a"*40
+
+    def setUp(self):
+        self.env_patch = patch.dict(os.environ, RepositoryIdentityTest().env(), clear=False)
+        self.env_patch.start()
+        self.addCleanup(self.env_patch.stop)
 
     def artifact(self, data, name=None):
         return dict(id=1, name=name or pub.FIXED, state="uploaded",
@@ -139,10 +188,27 @@ class FixedDeliveryTest(unittest.TestCase):
             curl.side_effect = lambda args, **kw: Path(args[args.index("--output")+1]).write_bytes(data)
             pub.verify_fixed("123", 1, self.snap, asset["digest"][7:], len(data))
             self.assertEqual(curl.call_args.args[0][-1],
-                             "https://github.com/"+pub.REPO+"/releases/download/unstable/"+pub.FIXED)
+                             "https://github.com/"+pub.current_repo()+"/releases/download/unstable/"+pub.FIXED)
             curl.side_effect = lambda args, **kw: Path(args[args.index("--output")+1]).write_bytes(b"stale")
             with self.assertRaisesRegex(RuntimeError, "Public fixed URL bytes differ"):
                 pub.verify_fixed("123", 1, self.snap, asset["digest"][7:], len(data))
+
+    def test_old_source_replay_cannot_replace_newer_fixed_asset(self):
+        old_data = self.zip_bytes()
+        current = dict(id=851695424, name=pub.FIXED, state="uploaded",
+                       label="QA run 48130000000 attempt 1 snapshot "+"b"*40,
+                       digest="sha256:"+"c"*64, size=999)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/pub.FIXED
+            path.write_bytes(old_data)
+            with patch.object(pub, "release_or_none", return_value={"assets": [current]}), \
+                 patch.object(pub, "gh") as gh, patch.object(pub, "patch_asset") as rename, \
+                 patch.object(pub, "verify_fixed") as verify:
+                pub.publish("48126858751", 1, self.snap, {}, path,
+                            hashlib.sha256(old_data).hexdigest(), {})
+                gh.assert_not_called()
+                rename.assert_not_called()
+                verify.assert_not_called()
 
     def test_exact_existing_asset_is_reverified(self):
         data = self.zip_bytes()
@@ -185,3 +251,4 @@ class FixedDeliveryTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

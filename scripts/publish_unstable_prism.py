@@ -15,7 +15,15 @@ import tempfile
 import time
 import zipfile
 
-REPO = "heatwaveqc/Too-Much-Magic-Modpack"
+import tmm_repository_identity as repository_identity
+
+REPOSITORY_ID = repository_identity.REPOSITORY_ID
+LAUNCHER_WORKFLOW_ID = 418560460
+PUBLISHER_WORKFLOW_ID = 421492760
+READ_ONLY_TEST_WORKFLOW_ID = 421491915
+ACTIONS_BOT_ID = 41898282
+RAW_GITHUB_CONTENTS = "https://raw.githubusercontent.com/"
+HISTORICAL_PERSONAL_SOURCE = (48126858751, 1, "db6fddb76207e89029bcde861042e2853af6cb4f")
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACT = "Too-Much-Magic-Full-Integration-Prism-UNSTABLE"
 FIXED = "Too-Much-Magic-Unstable.zip"
@@ -33,18 +41,61 @@ def gh(*args):
     result = subprocess.run(["gh", *args], check=True, stdout=subprocess.PIPE)
     return result.stdout
 
+def current_repo():
+    try:
+        return repository_identity.environment_repository(os.environ)
+    except ValueError as exc:
+        raise RuntimeError(str(exc)) from exc
+
 def api(path, *args):
-    return json.loads(gh("api", f"repos/{REPO}/{path}", *args))
+    return json.loads(gh("api", f"repos/{current_repo()}/{path}", *args))
+
+def canonical_launcher_run(run, run_id):
+    return (run.get("id") == int(run_id)
+            and run.get("workflow_id") == LAUNCHER_WORKFLOW_ID
+            and repository_identity.repository_matches(run.get("repository"))
+            and repository_identity.repository_matches(run.get("head_repository"))
+            and run.get("event") == "workflow_dispatch"
+            and run.get("head_branch") == "main"
+            and run.get("path", "").split("@")[0] == ".github/workflows/full-integration-launcher.yml"
+            and run.get("status") in ("in_progress", "completed")
+            and run.get("run_attempt", 0) >= 1
+            and run.get("actor", {}).get("id") in (repository_identity.HUMAN_ID, ACTIONS_BOT_ID)
+            and run.get("triggering_actor", {}).get("id") in (repository_identity.HUMAN_ID, ACTIONS_BOT_ID)
+            and re.fullmatch(r"QA Prism [0-9a-f]{40} [0-9a-f]{32}", run.get("display_title", "")) is not None)
+
+def expected_pack_url(snap, run_id, attempt):
+    repo = current_repo()
+    if (int(run_id), int(attempt), snap) == HISTORICAL_PERSONAL_SOURCE:
+        repo = repository_identity.PERSONAL_REPO
+    return RAW_GITHUB_CONTENTS + repo + "/" + snap + "/pack.toml"
+
+def verify_workflow_run(read_only_check=False):
+    repo = current_repo()
+    run_id = os.environ.get("GITHUB_RUN_ID", "")
+    require(re.fullmatch(r"[0-9]+", run_id), "Invalid workflow run identity")
+    run = api(f"actions/runs/{run_id}")
+    expected_id = READ_ONLY_TEST_WORKFLOW_ID if read_only_check else PUBLISHER_WORKFLOW_ID
+    expected_path = (".github/workflows/test-unstable-publication.yml" if read_only_check
+                     else ".github/workflows/publish-unstable-prism.yml")
+    require(run.get("id") == int(run_id)
+            and run.get("workflow_id") == expected_id
+            and run.get("path", "").split("@")[0] == expected_path
+            and (run.get("event") == "pull_request" if read_only_check
+                 else run.get("event") in ("workflow_run", "schedule", "push", "workflow_dispatch"))
+            and (run.get("head_branch") != "main" if read_only_check else run.get("head_branch") == "main")
+            and run.get("repository", {}).get("full_name") == repo
+            and repository_identity.repository_matches(run.get("repository"))
+            and run.get("run_attempt") == int(os.environ.get("GITHUB_RUN_ATTEMPT", "0"))
+            and run.get("actor", {}).get("id") in (repository_identity.HUMAN_ID, ACTIONS_BOT_ID),
+            "Workflow run identity mismatch")
 
 def wait_for_source(run_id, attempts=30, delay=10):
     """The dispatch job is part of the source run: wait for terminal status, never publish early."""
     require(re.fullmatch(r"[0-9]+", str(run_id)), "Invalid source run ID")
     for index in range(attempts):
         run = api(f"actions/runs/{run_id}")
-        require(run["id"] == int(run_id) and run["event"] == "workflow_dispatch"
-                and run["head_branch"] == "main"
-                and run["path"].split("@")[0] == ".github/workflows/full-integration-launcher.yml"
-                and run.get("display_title", "").startswith("QA Prism "),
+        require(canonical_launcher_run(run, run_id),
                 "Source is not the canonical Prism launcher")
         if run["status"] == "completed":
             require(run["conclusion"] == "success", "Source launcher did not succeed")
@@ -56,16 +107,16 @@ def wait_for_source(run_id, attempts=30, delay=10):
 def read_run(run_id):
     require(re.fullmatch(r"[0-9]+", str(run_id)), "Invalid source run ID")
     run = api(f"actions/runs/{run_id}")
-    require(run.get("display_title", "").startswith("QA Prism ") and run["id"] == int(run_id) and run["status"] == "completed" and run["conclusion"] == "success"
-            and run["event"] == "workflow_dispatch" and run["head_branch"] == "main"
-            and run["path"].split("@")[0] == ".github/workflows/full-integration-launcher.yml",
+    require(canonical_launcher_run(run, run_id) and run["status"] == "completed"
+            and run["conclusion"] == "success",
             "Source is not a successful authorized main launcher")
     attempt = run["run_attempt"]
     jobs = api(f"actions/runs/{run_id}/attempts/{attempt}/jobs?per_page=100")["jobs"]
     matches = [j for j in jobs if j["name"].endswith("integration-preflight-and-test") and j["conclusion"] == "success"]
     require(len(matches) == 1, "No unique passing integration job")
     steps = {s["name"]:s["conclusion"] for s in matches[0]["steps"]}
-    for name in ("Integration Assembly — explicitly authorized, never on automatic push",
+    for name in ("Verify authorized integration SHA and one-shot request",
+                 "Integration Assembly — explicitly authorized, never on automatic push",
                  "Full dedicated-server smoke with selected first-party runtime modules",
                  "Fail if standalone module is absent or retired modules leak",
                  "Freeze immutable, server-tested integration snapshot without moving rolling branch",
@@ -82,8 +133,11 @@ def read_run(run_id):
                if a["name"] == ARTIFACT and not a["expired"]]
     require(len(matches) == 1, "No unique unexpired Prism artifact")
     artifact = matches[0]
-    require(artifact["workflow_run"]["id"] == int(run_id) and
-            re.fullmatch(r"sha256:[a-f0-9]{64}", artifact.get("digest","") or ""),
+    require(artifact["workflow_run"]["id"] == int(run_id)
+            and artifact["workflow_run"].get("repository_id") == REPOSITORY_ID
+            and artifact["workflow_run"].get("head_repository_id") == REPOSITORY_ID
+            and artifact["workflow_run"].get("run_attempt", attempt) == attempt
+            and re.fullmatch(r"sha256:[a-f0-9]{64}", artifact.get("digest","") or ""),
             "Missing verified source artifact digest")
     return run, attempt, snap, artifact
 
@@ -93,7 +147,7 @@ def download(artifact, destination):
                     "--retry","2","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],
                     "--header","Accept: application/vnd.github+json",
                     "--output",str(destination),
-                    f"https://api.github.com/repos/{REPO}/actions/artifacts/{int(artifact['id'])}/zip"], check=True)
+                    f"https://api.github.com/repos/{current_repo()}/actions/artifacts/{int(artifact['id'])}/zip"], check=True)
     digest = hashlib.sha256(destination.read_bytes()).hexdigest()
     require("sha256:"+digest == artifact["digest"], "Artifact digest does not match GitHub")
     return digest
@@ -172,7 +226,7 @@ def validate_zip(path, snap, run_id, attempt):
                 and meta["stable_promoted"] is False and meta["client_tested"] is False
                 and meta["personal_settings"]["public_release"] is False, "Wrong build identity/channel")
         require(re.fullmatch(SHA, meta["baseline_sha"]), "Missing approved baseline")
-        require(f"https://raw.githubusercontent.com/{REPO}/{snap}/pack.toml".encode() in z.read("instance.cfg"), "Installer floats or uses wrong snapshot")
+        require(expected_pack_url(snap, run_id, attempt).encode() in z.read("instance.cfg"), "Installer floats or uses wrong snapshot")
         require(not any(line.startswith("key_") for line in z.read("minecraft/options.txt").decode().splitlines()), "Personal keybinds in QA seed")
         jars = validate_runtime(meta, z, snap)
         allowed = required | {"minecraft/mods/"+n for n in jars}
@@ -221,7 +275,7 @@ def validate_zip(path, snap, run_id, attempt):
     return meta
 
 def release_or_none():
-    result = subprocess.run(["gh","api",f"repos/{REPO}/releases/tags/{RELEASE}"],capture_output=True)
+    result = subprocess.run(["gh","api",f"repos/{current_repo()}/releases/tags/{RELEASE}"],capture_output=True)
     if result.returncode:
         require(b"HTTP 404" in result.stderr, "Cannot read rolling release")
         return None
@@ -253,7 +307,7 @@ def verify_fixed(run_id, attempt, snap, digest, size):
             and label_identity(fixed) == (int(run_id), int(attempt), snap)
             and fixed["state"] == "uploaded" and fixed["digest"] == "sha256:" + digest
             and fixed["size"] == size, "Fixed asset metadata mismatch")
-    url = "https://github.com/" + REPO + "/releases/download/unstable/" + FIXED
+    url = "https://github.com/" + current_repo() + "/releases/download/unstable/" + FIXED
     with tempfile.TemporaryDirectory(prefix="tmm-fixed-verify-") as tmp:
         path = Path(tmp) / FIXED
         subprocess.run(["curl", "--fail", "--silent", "--show-error", "--location",
@@ -280,14 +334,14 @@ def publish(run_id, attempt, snap, artifact, path, digest, meta):
             return
     notes = (f"**TEST WORLDS ONLY — UNSTABLE, NOT STABLE OR CLIENT-ACCEPTED.**\n\n"
              f"Personal Windows QA preference hooks are intentionally included, but no actual saved settings or worlds.\n\n"
-             f"Latest published source: [run {run_id}](https://github.com/{REPO}/actions/runs/{run_id}), "
-             f"frozen snapshot [{snap}](https://github.com/{REPO}/commit/{snap}).\n\n"
+             f"Latest published source: [run {run_id}](https://github.com/{current_repo()}/actions/runs/{run_id}), "
+             f"frozen snapshot [{snap}](https://github.com/{current_repo()}/commit/{snap}).\n\n"
              f"Prism ZIP SHA-256: \`{digest}\`.\n"
              f"Download {FIXED}; older named assets are retained. The release tag is a channel anchor, "
              "not the current pack commit; every ZIP pins its actual immutable packwiz source.\n"
              "This does not publish a stable release or certify gameplay. Scope omissions are recorded in the source QA ledger.\n")
     if rel is None:
-        gh("release","create",RELEASE,"--repo",REPO,"--target",snap,"--prerelease","--latest=false",
+        gh("release","create",RELEASE,"--repo",current_repo(),"--target",snap,"--prerelease","--latest=false",
            "--title",TITLE,"--notes",notes)
         rel = release_or_none()
     staged_name = f"Too-Much-Magic-Unstable-{run_id}-{attempt}.zip"
@@ -296,7 +350,7 @@ def publish(run_id, attempt, snap, artifact, path, digest, meta):
     matches = [a for a in rel["assets"] if a["name"] == staged_name]
     require(len(matches) <= 1, "Ambiguous staged asset")
     if not matches:
-        gh("release","upload",RELEASE,str(staged_file)+"#"+label,"--repo",REPO)
+        gh("release","upload",RELEASE,str(staged_file)+"#"+label,"--repo",current_repo())
         rel = release_or_none()
         matches = [a for a in rel["assets"] if a["name"] == staged_name]
     require(len(matches) == 1, "No unique staged asset")
@@ -322,9 +376,9 @@ def publish(run_id, attempt, snap, artifact, path, digest, meta):
         if archived and cur is None:
             patch_asset(archived,existing["name"],archived["label"])
         raise
-    gh("release","edit",RELEASE,"--repo",REPO,"--prerelease","--latest=false","--title",TITLE,"--notes",notes)
+    gh("release","edit",RELEASE,"--repo",current_repo(),"--prerelease","--latest=false","--title",TITLE,"--notes",notes)
     verify_fixed(run_id, attempt, snap, digest, staged_file.stat().st_size)
-    print("PUBLISHED https://github.com/"+REPO+"/releases/download/unstable/"+FIXED)
+    print("PUBLISHED https://github.com/"+current_repo()+"/releases/download/unstable/"+FIXED)
     print("SHA-256 "+digest)
 
 def latest_prism_run():
@@ -341,6 +395,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check",action="store_true")
     args = parser.parse_args()
+    verify_workflow_run(read_only_check=args.check)
     seed = json.loads((ROOT/"manifest/unstable-publication-seed.json").read_text())
     source_run = os.environ.get("SOURCE_RUN")
     reconcile = os.environ.get("RECONCILE_LATEST") == "1"
@@ -362,8 +417,9 @@ def main():
         path = Path(tmp)/FIXED
         digest = download(artifact,path)
         meta = validate_zip(path,snap,run_id,attempt)
-        title = run["display_title"].split()
-        require(len(title) >= 3 and title[2] == meta["baseline_sha"], "Artifact baseline differs from authorized launcher")
+        title = re.fullmatch(r"QA Prism ([0-9a-f]{40}) ([0-9a-f]{32})", run["display_title"])
+        require(title is not None and title[1] == meta["baseline_sha"],
+                "Artifact baseline differs from authorized launcher")
         print(f"VERIFIED run {run_id}, snapshot {snap}, artifact {artifact['id']}, {meta['pinned_mod_count']} pins, {len(meta['custom_jar_sha256'])} first-party JARs, sha256 {digest}")
         if not args.check:
             publish(run_id,attempt,snap,artifact,path,digest,meta)
@@ -371,3 +427,4 @@ def main():
             print("CHECK ONLY — no release or tag writes")
 if __name__ == "__main__":
     main()
+
