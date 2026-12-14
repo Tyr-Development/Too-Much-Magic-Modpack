@@ -11,12 +11,28 @@ import urllib.error
 from unittest.mock import patch
 
 import branch_lifecycle as lifecycle
+import tmm_repository_identity as identity
+
+
+def repository(repo):
+    login, uid, kind = identity.owner_tuple(repo)
+    return {"full_name": repo, "id": identity.REPOSITORY_ID, "owner": {"login": login, "id": uid, "type": kind}}
+
+
+def runner(repo=identity.PERSONAL_REPO):
+    login, uid, _ = identity.owner_tuple(repo)
+    return {"GITHUB_REPOSITORY": repo, "GITHUB_REPOSITORY_ID": str(identity.REPOSITORY_ID),
+            "GITHUB_REPOSITORY_OWNER": login, "GITHUB_REPOSITORY_OWNER_ID": str(uid),
+            "GITHUB_ACTOR": identity.HUMAN_LOGIN}
+
+
+HUMAN = {"login": identity.HUMAN_LOGIN, "id": identity.HUMAN_ID, "type": "User"}
 
 A = "a" * 40
 B = "b" * 40
 PATH = "maintenance/branch-retirement/example.json"
 ENTRY = {"name": "feature/example", "sha": A, "reason": "verified preserved",
-         "evidence": ["https://github.com/" + lifecycle.REPO + "/pull/1"]}
+         "evidence": ["https://github.com/" + identity.PERSONAL_REPO + "/pull/1"]}
 
 
 def manifest(*entries):
@@ -56,9 +72,9 @@ class LifecycleTests(unittest.TestCase):
 
     def test_local_pr_refs_include_stacked_bases(self):
         def ref(name, repo):
-            return {"ref": name, "repo": {"full_name": repo}}
-        prs = [{"head": ref("feature/a", lifecycle.REPO), "base": ref("feature/b", lifecycle.REPO)},
-               {"head": ref("fork-a", "other/repo"), "base": ref("main", lifecycle.REPO)}]
+            return {"ref": name, "repo": repository(repo) if repo in identity.OWNERS else {"full_name": repo, "id": 9}}
+        prs = [{"head": ref("feature/a", identity.PERSONAL_REPO), "base": ref("feature/b", identity.PERSONAL_REPO)},
+               {"head": ref("fork-a", "other/repo"), "base": ref("main", identity.PERSONAL_REPO)}]
         self.assertEqual(lifecycle.local_pr_refs(prs), {"feature/a", "feature/b", "main"})
 
     def test_dry_run_never_pushes_and_execute_requires_authorization(self):
@@ -112,17 +128,17 @@ class ConsoleTests(unittest.TestCase):
     nonce = "d" * 32
 
     def setUp(self):
-        self.env = {"GITHUB_REPOSITORY": lifecycle.REPO, "GITHUB_REF": "refs/heads/main",
+        self.env = {**runner(), "GITHUB_REF": "refs/heads/main",
                     "GITHUB_EVENT_NAME": "issue_comment", "GITHUB_ACTOR_ID": lifecycle.OWNER_ID,
                     "GITHUB_RUN_ATTEMPT": "1", "GITHUB_SHA": A, "GITHUB_EVENT_PATH": "event.json"}
         self.issue = {"number": lifecycle.RETIRE_CONSOLE, "state": "open"}
         stamp = dt.datetime.now(dt.timezone.utc).isoformat()
-        self.comment = {"id": 10, "user": {"id": int(lifecycle.OWNER_ID)},
+        self.comment = {"id": 10, "user": dict(HUMAN),
                         "author_association": "OWNER", "created_at": stamp, "updated_at": stamp,
-                        "issue_url": "https://api.github.com/repos/" + lifecycle.REPO + "/issues/" + str(lifecycle.RETIRE_CONSOLE),
+                        "issue_url": "https://api.github.com/repos/" + identity.PERSONAL_REPO + "/issues/" + str(lifecycle.RETIRE_CONSOLE),
                         "body": f"/tmm retire {PATH} {self.digest} {self.nonce}"}
-        self.event = {"action": "created", "repository": {"full_name": lifecycle.REPO, "default_branch": "main"},
-                      "issue": self.issue, "sender": {"id": int(lifecycle.OWNER_ID)}, "comment": dict(self.comment)}
+        self.event = {"action": "created", "repository": {**repository(identity.PERSONAL_REPO), "default_branch": "main"},
+                      "issue": self.issue, "sender": dict(HUMAN), "comment": dict(self.comment)}
         self.responses = {f"/issues/{lifecycle.RETIRE_CONSOLE}": self.issue,
                           "/issues/comments/10": self.comment,
                           "/git/ref/heads/main": {"object": {"sha": A}}}
@@ -146,6 +162,29 @@ class ConsoleTests(unittest.TestCase):
                     "/tmm retire-check " + PATH + " " + self.digest + " ; rm"):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
                 lifecycle.parse_console(bad)
+
+    def test_org_console_and_historical_evidence(self):
+        self.env.update(runner(identity.ORG_REPO))
+        self.event["repository"] = {**repository(identity.ORG_REPO), "default_branch": "main"}
+        self.event["comment"]["author_association"] = "MEMBER"
+        self.comment["author_association"] = "COLLABORATOR"
+        self.comment["issue_url"] = identity.api_root(identity.ORG_REPO) + "/issues/359"
+        self.assertEqual(self.request(), (PATH, self.digest, self.nonce, A))
+        self.event["comment"]["author_association"] = "COLLABORATOR"
+        with self.assertRaises(ValueError):
+            self.request()
+        self.event["comment"]["author_association"] = "MEMBER"
+        self.event["repository"]["id"] = 1
+        with self.assertRaises(ValueError):
+            self.request()
+        self.assertEqual(lifecycle.validate_manifest(PATH, manifest(ENTRY)), [ENTRY])
+        org = dict(ENTRY, evidence=["https://github.com/"+identity.ORG_REPO+"/pull/1"])
+        self.assertEqual(lifecycle.validate_manifest(PATH, manifest(org)), [org])
+        self.assertEqual(lifecycle.local_pr_refs([{"head":{"ref":"feature/a","repo":repository(identity.ORG_REPO)},"base":{"ref":"main","repo":repository(identity.ORG_REPO)}}]), {"feature/a","main"})
+        self.event["repository"] = {**repository(identity.ORG_REPO), "default_branch": "main"}
+        self.event["sender"] = dict(HUMAN, id=1)
+        with self.assertRaises(ValueError):
+            self.request()
 
     def test_reject_wrong_owner_issue_rerun_and_main(self):
         for key, value in (("GITHUB_ACTOR_ID", "5"), ("GITHUB_RUN_ATTEMPT", "2"),
@@ -244,7 +283,7 @@ class ArchiveTests(unittest.TestCase):
         row = self.entry()
         raw = manifest(row)
         digest = hashlib.sha256(raw).hexdigest()
-        env = {"GITHUB_REPOSITORY": lifecycle.REPO, "GITHUB_REF": "refs/heads/main",
+        env = {**runner(), "GITHUB_REF": "refs/heads/main",
                "GITHUB_EVENT_NAME": "workflow_dispatch", "GITHUB_ACTOR_ID": lifecycle.OWNER_ID,
                "GITHUB_RUN_ATTEMPT": "1", "RETIRE_AUTHORIZED": "true"}
         state = ({row["name"]: {"commit": {"sha": A}}}, set(), set())
@@ -265,7 +304,7 @@ class ArchiveTests(unittest.TestCase):
         row = self.entry()
         raw = manifest(row)
         digest = hashlib.sha256(raw).hexdigest()
-        env = {"GITHUB_REPOSITORY": lifecycle.REPO, "GITHUB_REF": "refs/heads/main",
+        env = {**runner(), "GITHUB_REF": "refs/heads/main",
                "GITHUB_EVENT_NAME": "workflow_dispatch", "GITHUB_ACTOR_ID": lifecycle.OWNER_ID,
                "GITHUB_RUN_ATTEMPT": "1", "RETIRE_AUTHORIZED": "true"}
         branches = {row["name"]: {"commit": {"sha": A}}}

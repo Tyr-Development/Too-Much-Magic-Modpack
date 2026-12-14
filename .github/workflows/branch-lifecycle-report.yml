@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   donors:
-    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    if: ${{ github.repository_id == '1457296889' && github.event.repository.id == 1457296889 && github.event.repository.full_name == github.repository && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785' && github.event.repository.owner.login == 'heatwaveqc' && github.event.repository.owner.id == 22598785 && github.event.repository.owner.type == 'User') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652' && github.event.repository.owner.login == 'Tyr-Development' && github.event.repository.owner.id == 365746652 && github.event.repository.owner.type == 'Organization')) && (github.event_name == 'pull_request' || github.ref == 'refs/heads/main') }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
@@ -47,7 +47,7 @@ jobs:
                   raise ValueError("missing PR number")
               changed = bl.pages(f"/pulls/{pr}/files")
               relevant = {".github/workflows/branch-lifecycle-report.yml",
-                          "scripts/branch_lifecycle.py", "docs/BRANCH-LIFECYCLE.md"}
+                          "scripts/branch_lifecycle.py", "scripts/tmm_repository_identity.py", "docs/BRANCH-LIFECYCLE.md"}
               validate_inventory = len(changed) >= 3000 or any(
                   row.get(key) in relevant for row in changed
                   for key in ("filename", "previous_filename"))
@@ -69,7 +69,7 @@ jobs:
               out.write("validate_inventory=" + str(validate_inventory).lower() + "\n")
           PY
   inventory:
-    if: ${{ (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || (github.event_name == 'pull_request' && needs.donors.outputs.validate_inventory == 'true') }}
+    if: ${{ github.repository_id == '1457296889' && github.event.repository.id == 1457296889 && github.event.repository.full_name == github.repository && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785' && github.event.repository.owner.login == 'heatwaveqc' && github.event.repository.owner.id == 22598785 && github.event.repository.owner.type == 'User') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652' && github.event.repository.owner.login == 'Tyr-Development' && github.event.repository.owner.id == 365746652 && github.event.repository.owner.type == 'Organization')) && ((github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || (github.event_name == 'pull_request' && needs.donors.outputs.validate_inventory == 'true')) }}
     needs: donors
     uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
     with:
@@ -78,7 +78,7 @@ jobs:
       permanent-branches: 'main,test/full-integration,dev/progression,dev/art'
       protected-donors: ${{ needs.donors.outputs.protected }}
   collisions:
-    if: github.event_name == 'pull_request'
+    if: ${{ github.repository_id == '1457296889' && github.event.repository.id == 1457296889 && github.event.repository.full_name == github.repository && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785' && github.event.repository.owner.login == 'heatwaveqc' && github.event.repository.owner.id == 22598785 && github.event.repository.owner.type == 'User') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652' && github.event.repository.owner.login == 'Tyr-Development' && github.event.repository.owner.id == 365746652 && github.event.repository.owner.type == 'Organization')) && github.event_name == 'pull_request' }}
     needs: donors
     uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
     with:

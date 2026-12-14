@@ -4,6 +4,7 @@ import re
 import subprocess
 from urllib.parse import quote
 import report_integration_status as status
+import tmm_repository_identity as identity
 
 TARGET="dev/progression"
 MONK_PATHS={
@@ -40,7 +41,7 @@ def exact_candidate(pr,bases,api):
     if pr.get("state")!="open" or pr.get("draft") or pr.get("mergeable") is not True:
         raise ValueError("PR not currently reviewable")
     target=pr["base"]["ref"]
-    if target!=TARGET or (pr["head"].get("repo") or {}).get("full_name")!=status.REPO:
+    if target!=TARGET or not identity.repository_matches(pr["head"].get("repo")):
         raise ValueError("unsupported PR")
     n=status.integer(pr["number"])
     base=status.sha(bases[target]); head=status.sha(pr["head"]["sha"]); candidate=status.sha(pr["merge_commit_sha"])
@@ -81,7 +82,7 @@ def observe(pr,bases,api=status.api):
     for run in sorted(runs,key=lambda x:status.integer(x["id"]),reverse=True):
         path=(run.get("path") or "").split("@")[0]
         if not re.fullmatch(r"\.github/workflows/[a-zA-Z0-9_.-]+\.ya?ml",path): continue
-        if run.get("event")!="pull_request" or run.get("head_sha")!=head or (run.get("head_repository") or {}).get("full_name")!=status.REPO: continue
+        if run.get("event")!="pull_request" or run.get("head_sha")!=head or not identity.repository_matches(run.get("head_repository")): continue
         latest.setdefault(path.rsplit("/",1)[1],run)
     observations={}
     # Limit log requests; unknown workflows are not inferred successful.

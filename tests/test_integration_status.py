@@ -8,16 +8,31 @@ import zipfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import report_integration_status as m
+import tmm_repository_identity as identity
+
+
+def repository(repo):
+    login, uid, kind = identity.owner_tuple(repo)
+    return {"full_name":repo,"id":identity.REPOSITORY_ID,"owner":{"login":login,"id":uid,"type":kind}}
 
 class StatusTests(unittest.TestCase):
     def setUp(self):
         self.base="a"*40; self.head="b"*40; self.merge="c"*40; self.tree="d"*40
         self.bases={t:self.base for t in m.TARGETS}
-        self.run={"id":12,"run_attempt":2,"conclusion":"success","status":"completed"}
+        self.run={"head_repository":repository(identity.PERSONAL_REPO),"id":12,"run_attempt":2,"conclusion":"success","status":"completed"}
         self.data={"schema":1,"run_id":"12","run_attempt":"2","target":"dev/progression","pr":"973",
                    "base":self.base,"head":self.head,"candidate":self.merge,"tree":self.tree,
                    "result":"success","identity":"success","metadata":"success","freshness":"success","progression":"success"}
         self.artifact={"id":13,"name":"candidate-dev-progression-"+self.base+"-"+self.head}
+    def test_historical_and_current_same_id_runs(self):
+        old = dict(self.run, head_branch="main", path=".github/workflows/"+m.QUEUE)
+        new = dict(old, id=13, head_repository=repository(identity.ORG_REPO))
+        spoof = dict(new, id=14, head_repository=dict(repository(identity.ORG_REPO), id=1))
+        with patch.object(m,"api",return_value={"workflow_runs":[old,new,spoof]}):
+            self.assertEqual(m.runs(m.QUEUE),[new,old])
+        self.assertIn(identity.PERSONAL_REPO,m.run_line(old))
+        self.assertIn(identity.ORG_REPO,m.run_line(new))
+
     def test_zip_strict(self):
         def zipped(name):
             buf=io.BytesIO()
