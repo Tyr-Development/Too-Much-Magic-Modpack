@@ -164,3 +164,8 @@ Owner-requested existing PR #708 continuation, frozen `721ea058294f838b9d7f145af
 ## 2026-11-26 — current food/EMC reports and saved Trader blacklist
 
 [Existing #796 evidence packet](qa/census-2026-11-26-20729a36/README.md), installed 20729a36: 27,125 IDs / 2,634 default foods; 11,410 positive EMC / 15,715 unmapped, structurally validated against all four native reports. 258 installed JAR hashes match. Saved blacklist contains the privately matched owner-supplied player; no live command or pardon executed and no identifier uploaded. Data collection only, no gameplay changes/build.
+
+
+## 2026-12-07 — installed Type A audit
+
+[Evidence](qa/installed-2026-12-07-29028fcc/README.md), frozen `29028fcccd2c78cbcf744cfd04609f7148b4df68`, baseline `1b0b51b5691b065fecc138ad7446ed530ba8ae51`. Installed bytes/quest identities PASS; observed runtime resource and Reactive/tooltip/Safe Spawn defects retained. Portable Python 305/306 PASS with explicit platform exclusions. No new Minecraft/server/build or gameplay test.

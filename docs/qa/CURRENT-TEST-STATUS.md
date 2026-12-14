@@ -1,4 +1,8 @@
 # Current test status — active QA handoff
+## December 7 installed build — A checks
+
+Frozen `29028fcc` / baseline `1b0b51b5`: [build-scoped A results](installed-2026-12-07-29028fcc/README.md). 265 exact client JAR hashes and seven first-party releases PASS; all 330 installed quest IDs preserved. Reactive Rhino chest-filter failure, Curios/Malum/Primal tooltip exception, Safe Spawn uncertified timeout, five zero-byte upstream cleaver JSONs and 14 rejected loot tables observed. Portable regression 305/306 PASS; generated feature Markdown stale, Windows-only limitations separated. Current registry/EMC captures and manual B/C remain pending. No build/reload/world mutation.
+
 
 ## Next authorized QA — Aurorian native port checks (2026-11-28)
 
