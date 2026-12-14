@@ -3,6 +3,7 @@
 from __future__ import annotations
 import hashlib
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -13,7 +14,16 @@ import first_party_runtime
 from first_party_runtime import verify_packaging_inputs
 from verify_qa_inventory import inventory, for_side
 
-REPO = "heatwaveqc/Too-Much-Magic-Modpack"
+TMM_REPOSITORY_ID = 1457296889
+AUTHORIZED_REPOSITORIES = {
+    "heatwaveqc/Too-Much-Magic-Modpack": {
+        "owner": {"login": "heatwaveqc", "id": 22598785, "type": "User"},
+    },
+    "Tyr-Development/Too-Much-Magic-Modpack": {
+        "owner": {"login": "Tyr-Development", "id": 365746652, "type": "Organization"},
+    },
+}
+RAW_GITHUB_CONTENTS = "https://raw.githubusercontent.com/"
 OUTPUT = "Too-Much-Magic-Full-Integration-Prism.zip"
 
 def build_approved_housing_previews(root: pathlib.Path) -> dict[str, bytes]:
@@ -55,6 +65,57 @@ def build_approved_housing_previews(root: pathlib.Path) -> dict[str, bytes]:
             result["minecraft/prefab-extension/server-cache/" + name] = server
         return result
 
+def verified_repository_slug(repository: object) -> str:
+    """Accept only TMM's stable ID and an exact authorized personal/org owner tuple."""
+    if not isinstance(repository, dict):
+        raise RuntimeError("Verified GitHub repository context is missing")
+    if type(repository.get("id")) is not int or repository["id"] != TMM_REPOSITORY_ID:
+        raise RuntimeError("Unexpected GitHub repository ID")
+    full_name = repository.get("full_name")
+    if not isinstance(full_name, str):
+        raise RuntimeError("Unexpected GitHub repository owner or slug")
+    expected = AUTHORIZED_REPOSITORIES.get(full_name)
+    owner = repository.get("owner")
+    if expected is None or not isinstance(owner, dict):
+        raise RuntimeError("Unexpected GitHub repository owner or slug")
+    if any(owner.get(key) != value for key, value in expected["owner"].items()):
+        raise RuntimeError("GitHub repository owner identity does not match its authorized tuple")
+    return full_name
+
+
+def packwiz_url(repository: object, commit: str) -> str:
+    """Build the fixed raw.githubusercontent.com URL from verified TMM context."""
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise RuntimeError("Packwiz source must be an immutable commit")
+    slug = verified_repository_slug(repository)
+    return f"{RAW_GITHUB_CONTENTS}{slug}/{commit}/pack.toml"
+
+
+def current_github_repository(event_path: str | None = None, environ=None) -> dict:
+    """Cross-check the GitHub event repository against the runner's repository identity."""
+    environment = os.environ if environ is None else environ
+    path = event_path or environment.get("GITHUB_EVENT_PATH")
+    slug = environment.get("GITHUB_REPOSITORY")
+    repository_id = environment.get("GITHUB_REPOSITORY_ID")
+    if not path or not slug or not repository_id or not re.fullmatch(r"[0-9]+", repository_id):
+        raise RuntimeError("GitHub repository event and runner identity are required")
+    try:
+        event = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError("Unable to read verified GitHub event repository context") from exc
+    repository = event.get("repository") if isinstance(event, dict) else None
+    if not isinstance(repository, dict):
+        raise RuntimeError("GitHub event has no repository context")
+    if repository.get("full_name") != slug or str(repository.get("id")) != repository_id:
+        raise RuntimeError("GitHub event and runner repository identities do not match")
+    verified_repository_slug(repository)
+    expected_owner = AUTHORIZED_REPOSITORIES[slug]["owner"]
+    if (environment.get("GITHUB_REPOSITORY_OWNER") != expected_owner["login"]
+            or environment.get("GITHUB_REPOSITORY_OWNER_ID") != str(expected_owner["id"])):
+        raise RuntimeError("GitHub runner owner identity does not match the repository event")
+    return repository
+
+
 def main(bootstrap: str, output_dir: str, commit: str, *runtime_jars: str) -> None:
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise RuntimeError("Packwiz source must be an immutable commit")
@@ -86,7 +147,7 @@ def main(bootstrap: str, output_dir: str, commit: str, *runtime_jars: str) -> No
     addons = [pathlib.Path(p) for p in runtime_jars]
     verify_packaging_inputs(addons, root)
     housing = build_approved_housing_previews(root)
-    pack = f"https://raw.githubusercontent.com/{REPO}/{commit}/pack.toml"
+    pack = packwiz_url(current_github_repository(), commit)
     addons_sha = {jar.name: hashlib.sha256(jar.read_bytes()).hexdigest() for jar in addons}
     expected = {"schema": 1, "source_commit": commit, "mods": for_side(inventory(root), "client", addons)}
     meta["expected_client_mod_count"] = len(expected["mods"])
