@@ -6,17 +6,18 @@ import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import qa_dispatch_bridge as b
+import tmm_repository_identity as identity
 NOW=dt.datetime(2026,11,17,4,0,tzinfo=dt.timezone.utc)
 SHA="a"*40
 NONCE="b"*32
-OWNER={"login":b.OWNER,"id":b.OWNER_ID,"type":"User"}
+OWNER={"login":identity.HUMAN_LOGIN,"id":identity.HUMAN_ID,"type":"User"}
 def event(mode="smoke"):
     body=f"/tmm {mode} {SHA}"+("" if mode=="check" else " "+NONCE)
-    return {"action":"created","repository":{"full_name":b.REPO,"owner":{"id":b.OWNER_ID}},
+    return {"action":"created","repository":{"id":identity.REPOSITORY_ID,"full_name":identity.PERSONAL_REPO,"owner":OWNER.copy()},
             "issue":{"number":b.ISSUE,"state":"open"},"sender":OWNER.copy(),
             "comment":{"id":100,"author_association":"OWNER","user":OWNER.copy(),"body":body,
                        "created_at":"2026-11-17T03:59:00Z","updated_at":"2026-11-17T03:59:00Z",
-                       "issue_url":f"https://api.github.com/repos/{b.REPO}/issues/{b.ISSUE}"}}
+                       "issue_url":f"{identity.api_root(identity.PERSONAL_REPO)}/issues/{b.ISSUE}"}}
 class Fake:
     def __init__(self,ev):
         self.ev=ev;self.writes=[];self.sha=SHA;self.green=True;self.active=False;self.claimed=False;self.edited=False

@@ -75,7 +75,8 @@ jobs:
           PYTHONPATH=scripts python - <<'PY'
           import json, os
           from worldgen_dispatch_diagnostics import registration, DiagnosticAPI
-          print("WORKFLOW_REGISTRATION "+json.dumps(registration(DiagnosticAPI(os.environ["GH_TOKEN"])),sort_keys=True))
+          from tmm_repository_identity import environment_repository
+          print("WORKFLOW_REGISTRATION "+json.dumps(registration(DiagnosticAPI(os.environ["GH_TOKEN"], environment_repository(os.environ))),sort_keys=True))
           PY
       - name: Validate actual Actions workflow syntax
         run: |
