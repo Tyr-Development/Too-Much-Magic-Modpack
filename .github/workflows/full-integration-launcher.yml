@@ -29,7 +29,7 @@ jobs:
   run-current-workstreams:
     permissions:
       contents: write
-    uses: heatwaveqc/Too-Much-Magic-Modpack/.github/workflows/full-integration.yml@test/full-integration
+    uses: Tyr-Development/Too-Much-Magic-Modpack/.github/workflows/full-integration.yml@test/full-integration
     with:
       full_smoke: ${{ inputs.full_smoke == true }}
       package_prism: ${{ inputs.package_prism == true }}
