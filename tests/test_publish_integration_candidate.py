@@ -63,12 +63,52 @@ class PublicationTests(unittest.TestCase):
         self.assertTrue(p.check_live("dev/progression",self.b,self.pairs,self.api,repo=identity.PERSONAL_REPO))
         self.pr["draft"]=True
         with self.assertRaises(ValueError):p.check_live("dev/progression",self.b,self.pairs,self.api,repo=identity.PERSONAL_REPO)
-        self.assertTrue(p.check_live("dev/progression",self.b,self.pairs,self.api,rehearsal=True,repo=identity.PERSONAL_REPO))
         self.pr["draft"]=False
         self.pr["labels"]=[]
         with self.assertRaises(ValueError):p.check_live("dev/progression",self.b,self.pairs,self.api,repo=identity.PERSONAL_REPO)
+        self.pr["labels"]=[{"name":p.READY}]
         self.pr["head"]["sha"]="e"*40
-        with self.assertRaises(ValueError):p.check_live("dev/progression",self.b,self.pairs,self.api,rehearsal=True,repo=identity.PERSONAL_REPO)
+        with self.assertRaises(ValueError):p.check_live("dev/progression",self.b,self.pairs,self.api,repo=identity.PERSONAL_REPO)
+        self.pr["head"]["sha"]=self.h
+        with self.assertRaisesRegex(ValueError,"target advanced"):p.check_live("dev/progression","c"*40,self.pairs,self.api,repo=identity.PERSONAL_REPO)
+    def test_preview_is_real_native_fixture_without_live_api_or_push(self):
+        import os
+        from unittest.mock import patch
+        cwd=os.getcwd()
+        real_git=p.helper.git
+        def git(*args,**kwargs):
+            self.assertNotEqual(args[0],"push")
+            self.assertNotEqual(os.getcwd(),cwd)
+            return real_git(*args,**kwargs)
+        with patch.object(p,"api",side_effect=AssertionError("live API in preview")),patch.object(p.helper,"git",side_effect=git):
+            first=p.preview_fixture(identity.PERSONAL_REPO)
+            second=p.preview_fixture(identity.ORG_REPO)
+        self.assertEqual(os.getcwd(),cwd)
+        for result in (first,second):
+            self.assertTrue(result["fixture"])
+            self.assertFalse(result["published"])
+            self.assertIn("packwiz",result["members"][0])
+            self.assertEqual(result["members"][0]["parents"],[result["members"][0]["head"],result["base"]])
+        self.assertEqual(first["base"],second["base"])
+        self.assertEqual(first["tree"],second["tree"])
+
+    def test_preview_flag_is_pr_only_and_production_uses_live_adapter(self):
+        import os
+        from unittest.mock import patch
+        repo=identity.PERSONAL_REPO
+        env={"GITHUB_REPOSITORY":repo,"GITHUB_REPOSITORY_ID":str(identity.REPOSITORY_ID),
+             "GITHUB_REPOSITORY_OWNER":identity.HUMAN_LOGIN,"GITHUB_REPOSITORY_OWNER_ID":str(identity.HUMAN_ID),
+             "GITHUB_EVENT_NAME":"issue_comment","GITHUB_EVENT_PATH":"event.json"}
+        with patch.dict(os.environ,env,clear=True),patch.object(sys,"argv",["publish","--preview"]),patch.object(p,"preview_fixture") as fixture:
+            with self.assertRaisesRegex(ValueError,"preview event required"):p.main()
+            fixture.assert_not_called()
+        command=f"/integration-publish dev/progression {self.b} 972:{self.h}"
+        with patch.dict(os.environ,env,clear=True),patch.object(sys,"argv",["publish"]),patch.object(Path,"read_text",return_value="{}"),patch.object(p,"publication_command",return_value=command),patch.object(p,"preview_fixture") as fixture,patch.object(p,"prepare_verified",side_effect=ValueError("target advanced")) as verified,patch.object(p.helper,"git") as git:
+            with self.assertRaisesRegex(ValueError,"target advanced"):p.main()
+            verified.assert_called_once_with(command,repo,p.api)
+            fixture.assert_not_called()
+            git.assert_not_called()
+
     def test_dependency(self):
         def api(path):
             return {"merged":False} if path=="/pulls/1" else self.api(path)

@@ -23,13 +23,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
           persist-credentials: false
       - run: python3 -B -m unittest discover -s tests -p test_publish_integration_candidate.py -v
       - run: python3 -B -m unittest discover -s tests -p test_native_packwiz_merge.py -v
-      - name: Preview native candidate on real repository
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Preview native candidate in disposable offline fixture
         run: python3 -B scripts/publish_integration_candidate.py --preview
       - uses: actions/upload-artifact@v4
         with:
