@@ -4,6 +4,9 @@ on:
     branches: ['dev/art', 'feature/art-**']
   pull_request:
     branches: ['dev/art']
+  merge_group:
+    types: [checks_requested]
+    branches: ['dev/art']
 permissions:
   contents: read
 jobs:
