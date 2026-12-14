@@ -25,6 +25,14 @@ def event():
             "body":f"/tmm worldgen {bridge.TOOLS} {NONCE}"}}
 
 class DispatchTests(unittest.TestCase):
+    def test_pilot_guard_preserves_manual_and_receipt_boundary(self):
+        text = (Path(__file__).resolve().parents[1]/".github/workflows/worldgen-audit-pilot.yml").read_text()
+        guard = next(line.strip() for line in text.splitlines() if line.strip().startswith("if: ${{ github.event_name"))
+        expected = "if: ${{ github.event_name == 'workflow_dispatch' && inputs.authorized_build == true && github.repository_id == '1457296889' && github.event.repository.id == 1457296889 && github.event.repository.full_name == github.repository && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785' && github.event.repository.owner.login == 'heatwaveqc' && github.event.repository.owner.id == 22598785 && github.event.repository.owner.type == 'User') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652' && github.event.repository.owner.login == 'Tyr-Development' && github.event.repository.owner.id == 365746652 && github.event.repository.owner.type == 'Organization')) && github.ref == 'refs/heads/main' && ((github.actor_id == '22598785' && github.actor == 'heatwaveqc') || (github.actor == 'github-actions[bot]' && github.actor_id == '41898282' && inputs.expected_launcher_sha != '' && inputs.request_nonce != '')) && github.run_attempt == 1 }}"
+        self.assertEqual(guard, expected)
+        self.assertIn('[[ "$APPROVED_SHA" == "$GITHUB_SHA" ]]',text)
+        self.assertIn('len(receipts)==1 and receipts[0][1]["object"]["sha"]==sha and receipts[0][1]["object"]["type"]=="commit"',text)
+
     def test_only_exact_request(self):
         self.assertEqual(bridge.validate(event()), NONCE)
         for mutate in (

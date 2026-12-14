@@ -4,8 +4,15 @@ from __future__ import annotations
 import datetime as dt
 import importlib.util
 import sys
+import tempfile
+import json
+import os
 import unittest
+from unittest.mock import patch
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import tmm_repository_identity as identity
 
 SPEC = importlib.util.spec_from_file_location("package_frozen_control", Path(__file__).resolve().parents[1] / "scripts/package_frozen_control.py")
 pkg = importlib.util.module_from_spec(SPEC)
@@ -14,27 +21,34 @@ SPEC.loader.exec_module(pkg)
 
 NONCE = "0123456789abcdef0123456789abcdef"
 COMMAND = "/tmm-frozen-prism 44980284571 " + pkg.SNAPSHOT + " " + NONCE
-USER = {"id": pkg.OWNER_ID, "login": "heatwaveqc", "type": "User"}
+USER = {"id": identity.HUMAN_ID, "login": "heatwaveqc", "type": "User"}
 NOW = dt.datetime(2026, 11, 22, 6, 0, tzinfo=dt.timezone.utc)
 
 
-def sample_event():
-    created = (NOW - dt.timedelta(minutes=1)).isoformat().replace("+00:00", "Z")
+def repository(repo):
+    login, owner_id, kind = identity.owner_tuple(repo)
+    return {"id": identity.REPOSITORY_ID, "full_name": repo,
+            "owner": {"id": owner_id, "login": login, "type": kind}}
+
+
+def sample_event(repo=identity.PERSONAL_REPO, now=NOW):
+    created = (now - dt.timedelta(minutes=1)).isoformat().replace("+00:00", "Z")
+    association = "OWNER" if repo == identity.PERSONAL_REPO else "MEMBER"
     event = {
         "action": "created",
-        "repository": {"full_name": pkg.REPO, "owner": {"id": pkg.OWNER_ID}},
+        "repository": repository(repo),
         "issue": {"number": 291, "state": "open"},
         "sender": dict(USER),
-        "comment": {"id": 1234, "body": COMMAND, "author_association": "OWNER", "user": dict(USER)},
+        "comment": {"id": 1234, "body": COMMAND, "author_association": association, "user": dict(USER), "created_at": created},
     }
-    live = {"id": 1234, "body": COMMAND, "author_association": "OWNER",
+    live = {"id": 1234, "body": COMMAND, "author_association": association,
             "user": dict(USER), "created_at": created, "updated_at": created,
-            "issue_url": "https://api.github.com/repos/" + pkg.REPO + "/issues/291"}
+            "issue_url": identity.api_root(repo) + "/issues/291"}
     return event, live
 
 
 def sample_smoke():
-    run = {"id": pkg.SMOKE_RUN, "status": "completed", "conclusion": "success",
+    run = {"repository": repository(identity.PERSONAL_REPO), "id": pkg.SMOKE_RUN, "status": "completed", "conclusion": "success",
            "event": "workflow_dispatch", "head_branch": "main", "run_attempt": 1,
            "path": ".github/workflows/full-integration-launcher.yml@main"}
     needed = (
@@ -72,13 +86,80 @@ class FrozenPackageGuardTests(unittest.TestCase):
                 c["updated_at"] = NOW.isoformat().replace("+00:00", "Z")
             elif change == "expired":
                 date = (NOW - dt.timedelta(minutes=31)).isoformat().replace("+00:00", "Z")
-                c["created_at"] = c["updated_at"] = date
+                c["created_at"] = c["updated_at"] = e["comment"]["created_at"] = date
             elif change == "wrongissue":
                 e["issue"]["number"] = 476
             else:
                 c["body"] = "/tmm-frozen-prism changed"
             with self.subTest(change=change), self.assertRaises(pkg.Refused):
                 pkg.verify_event(e, NOW, c)
+
+    def test_exact_org_human_and_live_comment(self):
+        e, c = sample_event(identity.ORG_REPO)
+        c["author_association"] = "COLLABORATOR"
+        self.assertEqual(pkg.verify_event(e, NOW, c).nonce, NONCE)
+        for mutate in (
+            lambda e, c: e["repository"].update(id=1),
+            lambda e, c: e["repository"]["owner"].update(id=identity.HUMAN_ID),
+            lambda e, c: e["repository"]["owner"].update(type="User"),
+            lambda e, c: e["repository"].update(full_name="Tyr-Development/Other"),
+            lambda e, c: e["comment"].update(author_association="COLLABORATOR"),
+            lambda e, c: e["comment"]["user"].update(id=1),
+            lambda e, c: e["sender"].update(id=1),
+            lambda e, c: c["user"].update(id=1),
+            lambda e, c: c.update(issue_url=identity.api_root(identity.PERSONAL_REPO)+"/issues/291"),
+            lambda e, c: e["comment"].update(created_at=NOW.isoformat()),
+        ):
+            e, c = sample_event(identity.ORG_REPO)
+            c["author_association"] = "COLLABORATOR"
+            mutate(e, c)
+            with self.assertRaises(pkg.Refused):
+                pkg.verify_event(e, NOW, c)
+        e, c = sample_event()
+        c["author_association"] = "COLLABORATOR"
+        with self.assertRaises(pkg.Refused):
+            pkg.verify_event(e, NOW, c)
+
+    def test_historical_smoke_identity_separate_from_current_destination(self):
+        run, jobs, ref, tag = sample_smoke()
+        pkg.verify_prior_smoke(run, jobs, ref, tag)
+        run["repository"] = repository(identity.ORG_REPO)
+        pkg.verify_prior_smoke(run, jobs, ref, tag)
+        run["repository"]["id"] = 1
+        with self.assertRaises(pkg.Refused):
+            pkg.verify_prior_smoke(run, jobs, ref, tag)
+
+    def test_current_destination_and_atomic_receipt(self):
+        for repo in (identity.PERSONAL_REPO, identity.ORG_REPO):
+            with self.subTest(repo=repo), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                e, live = sample_event(repo, dt.datetime.now(dt.timezone.utc))
+                (root/"event.json").write_text(json.dumps(e))
+                login, owner_id, _ = identity.owner_tuple(repo)
+                env = {"GITHUB_REPOSITORY":repo,"GITHUB_REPOSITORY_ID":str(identity.REPOSITORY_ID),
+                       "GITHUB_REPOSITORY_OWNER":login,"GITHUB_REPOSITORY_OWNER_ID":str(owner_id),
+                       "GITHUB_EVENT_NAME":"issue_comment","GITHUB_REF":"refs/heads/main",
+                       "GITHUB_RUN_ATTEMPT":"1","GITHUB_EVENT_PATH":str(root/"event.json"),
+                       "GITHUB_OUTPUT":str(root/"output"),"GH_TOKEN":"fixture"}
+                run, jobs, ref, tag = sample_smoke()
+                run["referenced_workflows"] = [{"sha":pkg.SMOKE_SOURCE}]
+                responses = [live, run, {"jobs":jobs,"total_count":len(jobs)}, ref, tag]
+                with patch.dict(os.environ, env, clear=True), patch.object(pkg,"api",side_effect=responses+[{}]) as api:
+                    pkg.authorize()
+                    self.assertTrue(all(call.args[:2]==("fixture",repo) for call in api.call_args_list))
+                    self.assertEqual(api.call_args_list[-1].kwargs, {"method":"POST","data":{"ref":"refs/tags/qa-frozen-prism/"+NONCE,"sha":pkg.SNAPSHOT}})
+                self.assertIn("snapshot="+pkg.SNAPSHOT,(root/"output").read_text())
+                (root/"output").unlink()
+                with patch.dict(os.environ,env,clear=True), patch.object(pkg,"api",side_effect=responses+[pkg.Refused("duplicate receipt")]) as api:
+                    with self.assertRaises(pkg.Refused):
+                        pkg.authorize()
+                    self.assertEqual(api.call_count,6)
+                self.assertFalse((root/"output").exists())
+                for override in ({"GITHUB_RUN_ATTEMPT":"2"},{"GITHUB_REPOSITORY_ID":"1"},{"GITHUB_REPOSITORY_OWNER_ID":"1"}):
+                    with patch.dict(os.environ,{**env,**override},clear=True), patch.object(pkg,"api") as api:
+                        with self.assertRaises(ValueError):
+                            pkg.authorize()
+                        api.assert_not_called()
 
     def test_prior_successful_smoke_required(self):
         run, jobs, ref, tag = sample_smoke()
