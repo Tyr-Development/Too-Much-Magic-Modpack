@@ -58,6 +58,18 @@ class LifecycleTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             lifecycle.validate_manifest("../example.json", manifest(ENTRY))
 
+    def test_current_api_and_ambiguous_dependency_fail_closed(self):
+        from unittest.mock import MagicMock
+        reply=MagicMock()
+        reply.__enter__.return_value.read.return_value=b"{}"
+        env={**runner(identity.ORG_REPO),"GITHUB_TOKEN":"fixture"}
+        with patch.dict(os.environ,env,clear=True),patch.object(lifecycle.urllib.request,"urlopen",return_value=reply) as read:
+            self.assertEqual(lifecycle.api("/branches"),{})
+            self.assertEqual(read.call_args.args[0].full_url,identity.api_root(identity.ORG_REPO)+"/branches")
+        wrong=dict(repository(identity.ORG_REPO),id=1)
+        prs=[{"head":{"ref":"feature/a","repo":wrong},"base":{"ref":"main","repo":repository(identity.ORG_REPO)}}]
+        with self.assertRaises(ValueError):lifecycle.local_pr_refs(prs)
+
     def test_hold_reasons(self):
         name = ENTRY["name"]
         branches = {name: {"commit": {"sha": A}, "protected": False}}

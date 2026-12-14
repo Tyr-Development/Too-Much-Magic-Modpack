@@ -33,6 +33,21 @@ class StatusTests(unittest.TestCase):
         self.assertIn(identity.PERSONAL_REPO,m.run_line(old))
         self.assertIn(identity.ORG_REPO,m.run_line(new))
 
+    def test_status_uses_current_api_not_historical_run_namespace(self):
+        import os
+        import subprocess
+        env={"GITHUB_REPOSITORY":identity.ORG_REPO,"GITHUB_REPOSITORY_ID":str(identity.REPOSITORY_ID),
+             "GITHUB_REPOSITORY_OWNER":identity.ORG_LOGIN,"GITHUB_REPOSITORY_OWNER_ID":str(identity.ORG_ID)}
+        response=subprocess.CompletedProcess([],0,stdout=b"{}",stderr=b"")
+        with patch.dict(os.environ,env,clear=True),patch.object(m.subprocess,"run",return_value=response) as call:
+            self.assertEqual(m.api("/issues/975"),{})
+            self.assertEqual(call.call_args.args[0],["gh","api","repos/"+identity.ORG_REPO+"/issues/975"])
+            self.assertEqual(m.api("/issues/975",body={"body":"fixture"}),{})
+            self.assertEqual(call.call_args.args[0],["gh","api","repos/"+identity.ORG_REPO+"/issues/975","--method","PATCH","--input","-"])
+        with patch.dict(os.environ,{**env,"GITHUB_REPOSITORY_ID":"1"},clear=True),patch.object(m.subprocess,"run") as call:
+            with self.assertRaises(ValueError):m.api("/issues/975")
+            call.assert_not_called()
+
     def test_zip_strict(self):
         def zipped(name):
             buf=io.BytesIO()

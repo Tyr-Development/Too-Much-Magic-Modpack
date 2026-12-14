@@ -93,6 +93,32 @@ class CandidateTests(unittest.TestCase):
             self.pr["head"]["repo"]["id"]=1
             with self.assertRaises(ValueError):c.snapshot("dev/progression",12)
 
+    def test_consumer_workflow_permissions_and_event_guards(self):
+        workflows=Path(__file__).resolve().parents[1]/".github/workflows"
+        reconciliation=(workflows/"feature-reconciliation.yml").read_text()
+        guards=[line.strip() for line in reconciliation.splitlines() if line.strip().startswith("if:")]
+        self.assertEqual(len(guards),2)
+        for guard in guards:
+            for clause in ("github.event_name == 'issue_comment'", "github.event.action == 'created'",
+                           "github.repository_id == '1457296889'", "github.event.repository.id == 1457296889",
+                           "github.event.repository.full_name == github.repository",
+                           "github.event.repository.owner.id == 22598785", "github.event.repository.owner.id == 365746652",
+                           "github.event.comment.user.id == 22598785", "github.event.sender.id == 22598785",
+                           "github.event.comment.user.type == 'User'", "github.event.sender.type == 'User'",
+                           "github.actor_id == '22598785'", "github.ref == 'refs/heads/main'",
+                           "github.event.issue.pull_request"):
+                self.assertIn(clause,guard)
+            self.assertNotIn("COLLABORATOR",guard)
+        self.assertIn("github.run_attempt == 1",guards[1])
+        self.assertEqual(reconciliation.count("60caafbc7fdedb3538ae3d78a7e4edf813e8958e"),4)
+        self.assertEqual(reconciliation.count("writers: '[\"heatwaveqc\"]'"),2)
+        self.assertEqual(reconciliation.count("contents: write"),1)
+        queue=(workflows/"integration-queue.yml").read_text()
+        self.assertNotIn("contents: write",queue)
+        self.assertIn("github.event.comment.body == '/integration-refresh'",queue)
+        for role in ("OWNER","MEMBER","COLLABORATOR"):
+            self.assertIn("github.event.comment.author_association == '"+role+"'",queue)
+
     def test_comment_authentication(self):
         from copy import deepcopy
         event,env=self.comment_fixture()

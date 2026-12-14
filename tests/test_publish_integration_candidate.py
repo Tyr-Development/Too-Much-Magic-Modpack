@@ -50,6 +50,8 @@ class PublicationTests(unittest.TestCase):
             self.assertTrue(p.check_live("dev/progression",self.b,self.pairs,self.api,repo=repo))
             self.pr["head"]["repo"]["id"]=1
             with self.assertRaises(ValueError):p.check_live("dev/progression",self.b,self.pairs,self.api,repo=repo)
+            self.pr["head"]["repo"]=repository(identity.ORG_REPO if repo==identity.PERSONAL_REPO else identity.PERSONAL_REPO)
+            with self.assertRaises(ValueError):p.check_live("dev/progression",self.b,self.pairs,self.api,repo=repo)
 
     def test_parse(self):
         cmd="/integration-publish dev/progression "+self.b+" 972:"+self.h
