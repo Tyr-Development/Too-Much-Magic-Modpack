@@ -18,7 +18,77 @@ import zipfile
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BUILDER = ROOT / "scripts/build_full_integration_prism.py"
 
+def test_verified_repository_context() -> None:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build_full_integration_prism as builder
+
+    commit = "a" * 40
+    personal = {
+        "id": 1457296889,
+        "full_name": "heatwaveqc/Too-Much-Magic-Modpack",
+        "owner": {"id": 22598785, "login": "heatwaveqc", "type": "User"},
+    }
+    organization = {
+        "id": 1457296889,
+        "full_name": "Tyr-Development/Too-Much-Magic-Modpack",
+        "owner": {"id": 365746652, "login": "Tyr-Development", "type": "Organization"},
+    }
+    assert builder.packwiz_url(personal, commit) == (
+        "https://raw.githubusercontent.com/heatwaveqc/Too-Much-Magic-Modpack/"
+        + commit + "/pack.toml"
+    )
+    assert builder.packwiz_url(organization, commit) == (
+        "https://raw.githubusercontent.com/Tyr-Development/Too-Much-Magic-Modpack/"
+        + commit + "/pack.toml"
+    )
+    assert builder.RAW_GITHUB_CONTENTS == "https://raw.githubusercontent.com/"
+
+    invalid = []
+    for key, value in (
+        ("id", 1),
+        ("full_name", "attacker/Too-Much-Magic-Modpack"),
+    ):
+        candidate = dict(personal)
+        candidate[key] = value
+        invalid.append(candidate)
+    for key, value in (("id", 365746652), ("login", "Tyr-Development"), ("type", "Organization")):
+        candidate = {**personal, "owner": {**personal["owner"], key: value}}
+        invalid.append(candidate)
+    for candidate in invalid:
+        try:
+            builder.packwiz_url(candidate, commit)
+        except RuntimeError:
+            pass
+        else:
+            raise AssertionError("Mismatched repository identity was accepted")
+
+    with tempfile.TemporaryDirectory(prefix="tmm-repository-context-") as temp:
+        event_path = pathlib.Path(temp) / "event.json"
+        event_path.write_text(json.dumps({"repository": organization}), encoding="utf-8")
+        environment = {
+            "GITHUB_REPOSITORY": organization["full_name"],
+            "GITHUB_REPOSITORY_ID": str(organization["id"]),
+            "GITHUB_REPOSITORY_OWNER": organization["owner"]["login"],
+            "GITHUB_REPOSITORY_OWNER_ID": str(organization["owner"]["id"]),
+        }
+        assert builder.current_github_repository(str(event_path), environment) == organization
+        environment["GITHUB_REPOSITORY_ID"] = "22598785"
+        try:
+            builder.current_github_repository(str(event_path), environment)
+        except RuntimeError:
+            pass
+        else:
+            raise AssertionError("Event/repository runner identity mismatch was accepted")
+    try:
+        builder.packwiz_url(personal, "not-an-immutable-sha")
+    except RuntimeError:
+        pass
+    else:
+        raise AssertionError("Mutable Packwiz source reference was accepted")
+
+
 def main() -> None:
+    test_verified_repository_context()
     # Do not let personal files migrate into packwiz or a normal client builder.
     index = (ROOT / "index.toml").read_text(encoding="utf-8")
     for name in ("options.txt", "tmm-qa-preferences.ps1", "IMPORT-OLD-TMM-PREFERENCES.cmd"):
@@ -154,9 +224,16 @@ def main() -> None:
             # Execute the production builder in-process so the synthetic pin
             # fixture remains local to this test, never a CLI or environment bypass.
             import build_full_integration_prism
+            personal_context = {
+                "id": 1457296889,
+                "full_name": "heatwaveqc/Too-Much-Magic-Modpack",
+                "owner": {"id": 22598785, "login": "heatwaveqc", "type": "User"},
+            }
             with patch("first_party_runtime.release_pins", return_value=fixture_pins):
-                build_full_integration_prism.main(
-                    str(bootstrap), str(folder), commit, *(str(jar) for jar in addons))
+                with patch("build_full_integration_prism.current_github_repository",
+                           return_value=personal_context):
+                    build_full_integration_prism.main(
+                        str(bootstrap), str(folder), commit, *(str(jar) for jar in addons))
             # The builder intentionally stages a DIRECTORY at this .zip-named
             # upload path. GitHub Actions wraps its contents in one ZIP. Previous
             # tests tried opening the staging directory as a ZIP and incorrectly
