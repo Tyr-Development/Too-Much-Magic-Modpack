@@ -28,6 +28,6 @@ jobs:
     concurrency:
       group: integration-queue
       cancel-in-progress: false
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/integration-inventory.yml@a3d02b950e4a28458d606fdf96c8640b732ff215
+    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/integration-inventory.yml@a3d02b950e4a28458d606fdf96c8640b732ff215
     with:
       targets: 'dev/progression,test/full-integration,main,dev/art'
