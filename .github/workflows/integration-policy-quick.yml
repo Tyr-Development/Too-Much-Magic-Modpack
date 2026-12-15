@@ -22,14 +22,14 @@ jobs:
       - name: Checkout pinned Standards tooling
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          repository: heatwaveqc/Tyr-Development-Standards
+          repository: Tyr-Development/Tyr-Standards-Transition
           ref: a00a43feebb70cbabb9a544fbe4663f147b72efe
           path: .tyr-standards
           persist-credentials: false
       - name: Checkout organization-aware settings validator
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          repository: heatwaveqc/Tyr-Development-Standards
+          repository: Tyr-Development/Tyr-Standards-Transition
           ref: 7300e0fb1f0bf760331278e9ef9bc32e6b0c82ad
           path: .tyr-mirror
           persist-credentials: false
