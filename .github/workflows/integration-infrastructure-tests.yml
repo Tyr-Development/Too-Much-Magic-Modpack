@@ -57,6 +57,6 @@ jobs:
       contents: read
       pull-requests: read
       checks: read
-    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/integration-inventory.yml@a21ae409b7e61e744640e8686ee9e1baf2289473
+    uses: Tyr-Development/Tyr-Development-Standards/.github/workflows/integration-inventory.yml@a21ae409b7e61e744640e8686ee9e1baf2289473
     with:
       targets: 'dev/progression,test/full-integration,main,dev/art'
