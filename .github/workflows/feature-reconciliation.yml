@@ -12,9 +12,9 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/feature-reconciliation.yml@1662f85e1bae1b08418b07d862566e85a39cb024
+    uses: Tyr-Development/Tyr-Development-Standards/.github/workflows/feature-reconciliation.yml@2ce66915368eacdab8ebecce854a71e1188350fd
     with:
-      tooling_ref: 1662f85e1bae1b08418b07d862566e85a39cb024
+      tooling_ref: 2ce66915368eacdab8ebecce854a71e1188350fd
       targets: '["test/full-integration"]'
       packwiz_targets: '["test/full-integration"]'
       writers: '["heatwaveqc"]'
@@ -25,9 +25,9 @@ jobs:
     permissions:
       contents: write
       pull-requests: read
-    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/feature-reconciliation.yml@1662f85e1bae1b08418b07d862566e85a39cb024
+    uses: Tyr-Development/Tyr-Development-Standards/.github/workflows/feature-reconciliation.yml@2ce66915368eacdab8ebecce854a71e1188350fd
     with:
-      tooling_ref: 1662f85e1bae1b08418b07d862566e85a39cb024
+      tooling_ref: 2ce66915368eacdab8ebecce854a71e1188350fd
       targets: '["test/full-integration"]'
       packwiz_targets: '["test/full-integration"]'
       writers: '["heatwaveqc"]'
