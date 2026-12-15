@@ -71,7 +71,7 @@ jobs:
   inventory:
     if: ${{ github.repository_id == '1457296889' && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652')) && ((github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || (github.event_name == 'pull_request' && needs.donors.outputs.validate_inventory == 'true')) }}
     needs: donors
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
+    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
     with:
       mode: inventory
       branch-budget: 20
@@ -80,7 +80,7 @@ jobs:
   collisions:
     if: ${{ github.repository_id == '1457296889' && ((github.repository == 'heatwaveqc/Too-Much-Magic-Modpack' && github.repository_owner == 'heatwaveqc' && github.repository_owner_id == '22598785') || (github.repository == 'Tyr-Development/Too-Much-Magic-Modpack' && github.repository_owner == 'Tyr-Development' && github.repository_owner_id == '365746652')) && github.event_name == 'pull_request' }}
     needs: donors
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
+    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
     with:
       mode: collision
       pr-number: ${{ github.event.pull_request.number }}
