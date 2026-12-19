@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare existing FTB quest positions with a read-only Graphviz layout proposal."""
+"""Compare existing FTB quest positions with a Graphviz or authored lane proposal."""
 from __future__ import annotations
 
 import argparse
@@ -75,6 +75,33 @@ def valid_position(xy):
             and all(type(v) in (int, float) and math.isfinite(v) for v in xy))
 
 
+def lane_positions(nodes, lanes, pins):
+    """Expand ordered columns in FTB units, keeping shared hubs outside sections."""
+    if not isinstance(lanes, dict) or not lanes:
+        raise ValueError("Expected named lanes")
+    groups, positions = {}, dict(pins)
+    for label, columns in lanes.items():
+        if not isinstance(label, str) or not label.strip() or not isinstance(columns, list) or not columns:
+            raise ValueError(f"Expected a named lane with columns: {label!r}")
+        for col in columns:
+            if not isinstance(col, dict) or set(col) - {"center", "step", "ids"}:
+                raise ValueError(f"Invalid column in {label}")
+            ids, center, step = col.get("ids"), col.get("center"), col.get("step", 2)
+            if (not isinstance(ids, list) or not ids or not valid_position(center)
+                    or type(step) not in (float, int) or not math.isfinite(step) or step <= 0):
+                raise ValueError(f"Invalid IDs, center or step in {label}")
+            x, y = center
+            for j, qid in enumerate(ids):
+                if not isinstance(qid, str) or qid not in nodes or qid in positions:
+                    raise ValueError(f"Unknown or repeated quest in {label}: {qid}")
+                groups[qid] = label
+                positions[qid] = [x, y + (j - (len(ids) - 1) / 2) * step]
+    if positions.keys() != nodes.keys():
+        raise ValueError(f"Unplaced quests: {sorted(nodes.keys() - positions.keys())}, "
+                         f"unknown pins: {sorted(positions.keys() - nodes.keys())}")
+    return groups, positions
+
+
 def apply_positions(chapter, positions):
     """Return a copy; only the existing x and y fields may change."""
     ids = {str(q["id"]) for q in chapter["quests"]}
@@ -124,8 +151,15 @@ def proper_crossing(a, b, c, d):
     return side(a,b,c)*side(a,b,d) < 0 and side(c,d,a)*side(c,d,b) < 0
 
 
-def score(chapter):
-    nodes, images = geometry(chapter)
+def crossing_pairs(nodes, edges):
+    """Identify the two visible connections at each proper crossing for review."""
+    def point(qid):
+        return nodes[qid]["x"], nodes[qid]["y"]
+    return [[[a, b], [c, d]] for (a, b), (c, d) in itertools.combinations(edges, 2)
+            if len({a, b, c, d}) == 4 and proper_crossing(point(a), point(b), point(c), point(d))]
+
+
+def evaluate(nodes, images):
     edges = visible_edges(nodes)
     report = diagnostics(nodes, images)
     def point(qid):
@@ -133,26 +167,28 @@ def score(chapter):
     bounds = [box(n) for n in nodes.values()]
     width = max(b[2] for b in bounds) - min(b[0] for b in bounds)
     height = max(b[3] for b in bounds) - min(b[1] for b in bounds)
-    crossings = sum(proper_crossing(point(a), point(b), point(c), point(d))
-                    for (a,b),(c,d) in itertools.combinations(edges,2)
-                    if len({a,b,c,d}) == 4)
+    report["crossing_pairs"] = crossing_pairs(nodes, edges)
     lengths = [math.dist(point(a), point(b)) for a,b in edges]
     return {
         "quests": len(nodes), "visible_local_edges": len(edges),
         "node_overlaps": len(report["node_overlaps"]),
         "image_node_bounds_overlaps": len(report["image_node_bounds_overlaps"]),
         "edge_through_node_bounds": len(report["edge_through_node_bounds"]),
-        "proper_edge_crossings": crossings,
+        "proper_edge_crossings": len(report["crossing_pairs"]),
         "backward_or_vertical_visible_edges": sum(nodes[b]["x"] <= nodes[a]["x"] for a,b in edges),
         "total_visible_edge_length": round(sum(lengths), 3),
         "max_visible_edge_length": round(max(lengths, default=0), 3),
         "node_bounds_width": round(width, 3), "node_bounds_height": round(height, 3),
         "node_bounds_area": round(width*height, 3),
-    }
+    }, report
+
+
+def score(chapter):
+    return evaluate(*geometry(chapter))[0]
 
 
 def propose(chapter, groups=None, pins=None, executable="dot", reserve_images=(),
-            ranksep=1.25, nodesep=0.65, image_pins=None):
+            ranksep=1.25, nodesep=0.65, image_pins=None, lanes=None):
     nodes, images = geometry(chapter)
     if not nodes:
         raise ValueError("Cannot lay out an empty chapter")
@@ -171,29 +207,33 @@ def propose(chapter, groups=None, pins=None, executable="dot", reserve_images=()
         raise ValueError("Image pins must map existing string image indices to finite [x, y]")
     target_images = [dict(image, x=image_pins[str(i)][0], y=image_pins[str(i)][1])
                      if str(i) in image_pins else image for i, image in enumerate(images)]
-    positions = graphviz_positions(nodes, groups, executable, ranksep, nodesep)
-    for qid, xy in pins.items():
-        if qid not in positions:
-            raise ValueError(f"Unknown pinned quest ID: {qid}")
-        positions[qid] = xy
-    # Validate exact pins before any geometric processing.
-    apply_positions(chapter, positions)
-    if pins or reserve_images:
-        avoid_obstacles(nodes, positions, pins, [box(target_images[i]) for i in reserve_images])
+    if lanes is not None:
+        if groups or (ranksep, nodesep) != (1.25, 0.65):
+            raise ValueError("Authored lanes replace Graphviz groups and spacing")
+        groups, positions = lane_positions(nodes, lanes, pins)
+    else:
+        positions = graphviz_positions(nodes, groups, executable, ranksep, nodesep)
+        for qid, xy in pins.items():
+            if qid not in positions or not valid_position(xy):
+                raise ValueError(f"Unknown quest or invalid pin: {qid}")
+            positions[qid] = xy
+        if pins or reserve_images:
+            avoid_obstacles(nodes, positions, pins, [box(target_images[i]) for i in reserve_images])
     candidate = apply_positions(chapter, positions)
     for i, xy in image_pins.items():
         candidate["images"][int(i)]["x"], candidate["images"][int(i)]["y"] = xy
     candidate_nodes, _ = geometry(candidate)
-    before_diagnostics = diagnostics(nodes, images)
-    after_diagnostics = diagnostics(candidate_nodes, target_images)
+    before, before_diagnostics = evaluate(nodes, images)
+    after, after_diagnostics = evaluate(candidate_nodes, target_images)
     def art_conflicts(report):
         return [pair for pair in report["image_node_bounds_overlaps"] if pair[0] in reserve_images]
     def art_edge_conflicts(layout, artwork):
         return [[i, a, b] for i in reserve_images for a, b in visible_edges(layout)
                 if line_hits((layout[a]["x"], layout[a]["y"]),
                              (layout[b]["x"], layout[b]["y"]), box(artwork[i]))]
-    return candidate, {"positions": positions, "before": score(chapter),
-                       "after": score(candidate),
+    return candidate, {"positions": positions, "before": before, "after": after,
+                       "crossing_pairs": {"before": before_diagnostics["crossing_pairs"],
+                                          "after": after_diagnostics["crossing_pairs"]},
                        "image_position_overrides": image_pins,
                        "sections": {"before": section_bounds(nodes, groups),
                                     "after": section_bounds(candidate_nodes, groups)},
@@ -210,7 +250,7 @@ def main():
     cli.add_argument("--output", type=Path, required=True, help="Proposal JSON; never SNBT")
     cli.add_argument("--svg", type=Path, help="Optional proposed SVG preview")
     cli.add_argument("--before-svg", type=Path, help="Optional original SVG with the same section annotations")
-    cli.add_argument("--hints", type=Path, help="JSON with groups, pins, image pins/reservations or Graphviz spacing")
+    cli.add_argument("--hints", type=Path, help="JSON with authored lanes or Graphviz groups, pins and art")
     cli.add_argument("--dot", default="dot", help="Locally installed Graphviz executable")
     cli.add_argument("--root", type=Path, default=ROOT)
     cli.add_argument("--jar-dir", type=Path)
@@ -222,21 +262,27 @@ def main():
         cli.error("Use .json for proposals and .svg for previews")
     if args.svg and args.before_svg and args.svg.resolve() == args.before_svg.resolve():
         cli.error("Before and after SVGs must have separate paths")
+    if args.hints and args.hints.resolve() == args.output.resolve():
+        cli.error("Write the proposal separately from the hints")
     raw = args.chapter.read_bytes()
     chapter = parse(raw.decode("utf-8"))
     hints = json.loads(args.hints.read_text(encoding="utf-8")) if args.hints else {}
-    if not isinstance(hints, dict) or set(hints) - {"groups", "pins", "reserve_images", "ranksep", "nodesep", "image_pins"}:
-        cli.error("Unknown layout hint; allowed: groups, pins, reserve_images, ranksep, nodesep, image_pins")
+    if not isinstance(hints, dict) or set(hints) - {"groups", "pins", "reserve_images", "ranksep", "nodesep", "image_pins", "lanes"}:
+        cli.error("Unknown layout hint. Use groups, pins, reserve_images, ranksep, nodesep, image_pins or lanes")
+    if "lanes" in hints and (not isinstance(hints["lanes"], dict) or {"groups", "ranksep", "nodesep"} & hints.keys()):
+        cli.error("Use named lanes without Graphviz groups or spacing")
     if any(key in hints and not isinstance(hints[key], dict) for key in ("groups", "pins", "image_pins")):
         cli.error("groups, pins and image_pins must be objects")
     reserved = hints.get("reserve_images", [])
-    candidate, report = propose(chapter, hints.get("groups"), hints.get("pins"), args.dot,
-                                reserved, hints.get("ranksep", 1.25), hints.get("nodesep", 0.65),
-                                hints.get("image_pins"))
-    version = subprocess.run([args.dot, "-V"], text=True, capture_output=True, check=True, timeout=10)
+    candidate, report = propose(chapter, executable=args.dot, **hints)
+    if "lanes" in hints:
+        engine = "authored-lanes-v1"
+    else:
+        version = subprocess.run([args.dot, "-V"], text=True, capture_output=True, check=True, timeout=10)
+        engine = (version.stderr or version.stdout).strip()
     report.update(schema_version=2, source_sha256=hashlib.sha256(raw).hexdigest(),
-                  engine=(version.stderr or version.stdout).strip(),
-                  artwork_policy="explicit center overrides only; selected bounds reserved for unpinned nodes",
+                  engine=engine,
+                  artwork_policy="explicit center overrides only. Authored positions stay fixed during review",
                   hints=hints)
     if args.svg or args.before_svg:
         titles = {}
@@ -245,9 +291,11 @@ def main():
             for match in re.finditer(r'^\s*quest\.([0-9A-Fa-f]+)\.title:\s*("(?:\\.|[^"\\])*")\s*$', locale.read_text(encoding="utf-8"), re.M):
                 titles[match[1]] = json.loads(match[2]).replace(r"\&", "&")
         assets = Assets(args.root, args.jar_dir)
+        groups = {qid: name for name, section in report["sections"]["after"].items()
+                  for qid in section["members"]}
         for path, data in ((args.before_svg, chapter), (args.svg, candidate)):
             if path:
-                svg, _ = svg_preview(data, titles, assets, args.labels, hints.get("groups"), reserved)
+                svg, _ = svg_preview(data, titles, assets, args.labels, groups, reserved)
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(svg, encoding="utf-8")
     args.output.parent.mkdir(parents=True, exist_ok=True)

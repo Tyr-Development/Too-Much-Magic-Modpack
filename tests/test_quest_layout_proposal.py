@@ -29,6 +29,63 @@ FIXTURE = {
 
 
 class LayoutProposalTests(unittest.TestCase):
+    def test_lane_cli_is_deterministic_without_graphviz(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            chapter, hints = root / "chapter.snbt", root / "hints.json"
+            report, svg = root / "report.json", root / "after.svg"
+            chapter.write_text(json.dumps(FIXTURE))
+            hints.write_text(json.dumps({"lanes": {"Two paths": [{"center": [4, 0], "ids": ["B", "C"]}]},
+                                        "pins": {"A": [0, 0], "D": [8, 0]}}))
+            inputs = chapter.read_bytes(), hints.read_bytes()
+            cmd = [sys.executable, str(ROOT / "scripts/propose_quest_layout.py"), str(chapter),
+                   "--root", temp, "--hints", str(hints), "--output", str(report), "--svg", str(svg),
+                   "--dot", str(root / "does-not-exist")]
+            subprocess.run(cmd, check=True, capture_output=True)
+            first = report.read_bytes(), svg.read_bytes()
+            self.assertEqual(json.loads(first[0])["engine"], "authored-lanes-v1")
+            self.assertIn("Two paths", "".join(ElementTree.parse(svg).getroot().itertext()))
+            subprocess.run(cmd, check=True, capture_output=True)
+            self.assertEqual(first, (report.read_bytes(), svg.read_bytes()))
+            self.assertEqual(inputs, (chapter.read_bytes(), hints.read_bytes()))
+
+    def test_authored_lanes_preserve_convergence_and_hidden_prerequisites(self):
+        lanes = {"Options": [{"center": [4, 0], "step": 4, "ids": ["B", "C"]}]}
+        pins = {"A": [0, 0], "D": [8, 0]}
+        with patch("scripts.propose_quest_layout.graphviz_positions") as dot:
+            candidate, report = propose(FIXTURE, lanes=lanes, pins=pins)
+            dot.assert_not_called()
+        self.assertEqual(report["positions"], {**pins, "B": [4, -2], "C": [4, 2]})
+        self.assertEqual(report["sections"]["after"]["Options"]["intruding_nodes"], [])
+        self.assertEqual(report["after"]["visible_local_edges"], 3)
+        self.assertEqual(report["crossing_pairs"]["after"], [])
+        self.assertEqual(candidate, apply_positions(FIXTURE, report["positions"]))
+        self.assertEqual(candidate["quests"][-1]["dependencies"], ["B", "C"])
+        self.assertEqual(candidate["quests"][1]["dependencies"], ["A", "external"])
+        self.assertEqual(pins, {"A": [0, 0], "D": [8, 0]})
+
+    def test_lane_membership_and_geometry_are_explicit(self):
+        col = {"center": [3, 0], "ids": ["B", "C"]}
+        for faulty in (dict(col, ids=["B"]), dict(col, ids=["B", "X"]),
+                       dict(col, ids=["B", "C", "B"]), dict(col, ids=["A", "B", "C"]),
+                       dict(col, center=[0, float("nan")]), dict(col, step=False),
+                       dict(col, step=-1), dict(col, spacing=1), {}):
+            with self.subTest(column=faulty), self.assertRaises(ValueError):
+                propose(FIXTURE, pins={"A": [0, 0], "D": [8, 0]}, lanes={"Options": [faulty]})
+        with self.assertRaises(ValueError):
+            propose(FIXTURE, groups={"A": "Entry"}, lanes={"Options": [col]})
+
+    def test_exact_lane_conflicts_and_crossing_identities_remain_visible(self):
+        trial = {"quests": [{"id": "A", "x": 0, "y": 0}, {"id": "B", "x": 0, "y": 4},
+                            {"id": "C", "x": 4, "y": 0, "dependencies": ["A"]},
+                            {"id": "D", "x": 4, "y": 4, "dependencies": ["B"]}],
+                 "images": [{"image": "tmm:test.png", "x": 4, "y": 0, "width": 2, "height": 2}]}
+        lanes = {"Test": [{"center": [0, 2], "step": 4, "ids": ["A", "B"]},
+                          {"center": [4, 2], "step": 4, "ids": ["D", "C"]}]}
+        _, report = propose(trial, lanes=lanes, reserve_images=[0])
+        self.assertEqual(report["reserved_image_conflicts"]["after"], [[0, "D"]])
+        self.assertEqual(report["crossing_pairs"], {"before": [], "after": [[["A", "C"], ["B", "D"]]]})
+
     def test_dot_aliases_local_edges_groups_and_hidden_prerequisites(self):
         nodes, _ = geometry(FIXTURE)
         dot, names = dot_source(nodes, {"B": "workshop", "C": "workshop"})

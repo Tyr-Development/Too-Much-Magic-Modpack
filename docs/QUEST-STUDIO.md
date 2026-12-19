@@ -75,3 +75,35 @@ python scripts/propose_quest_layout.py config/ftbquests/quests/chapters/ars_nouv
 | Node extent (FTB units) | 102.6 × 45 | 33.878 × 88.194 | 42.766 × 62.166 |
 
 Holding original art centers fixed instead produced zero art/node overlaps but three visible edges crossing reserved art with the tighter spacing and Source group. Explicit art relocation eliminates those intersections in this experiment. The rerendered schematic SVG is clearer, but the graph still has a tall apparatus fan-out and only one trial semantic group; real assets were not loaded in this experiment. Additional authored sections, archetypes, ELK comparison and actual FTB client calibration remain outstanding. Do not promote any of these coordinates as production artwork/layout without that review and separate compiler adoption.
+
+## Eight lanes in Ars Nouveau and convergent paths in Theurgy
+
+Run these from the repository root. Both recipes read the generated chapter and write proposals outside the source tree. The Ars recipe works with Python alone. The Theurgy comparison also uses a local Graphviz installation.
+
+```sh
+python scripts/propose_quest_layout.py config/ftbquests/quests/chapters/ars_nouveau.snbt --hints docs/examples/ars-nouveau-lanes.json --output /tmp/ars-lanes.json --svg /tmp/ars-lanes.svg
+python scripts/propose_quest_layout.py config/ftbquests/quests/chapters/theurgy.snbt --hints docs/examples/theurgy-groups.json --output /tmp/theurgy-groups.json --svg /tmp/theurgy-groups.svg
+```
+
+### Authoring a lane
+
+Use [the Ars example](examples/ars-nouveau-lanes.json) when the author already knows where branches should sit. Each named lane has one or more columns. Each column has a `center` in FTB units and a top-to-bottom list of stable quest `ids`. The optional positive `step` is center spacing in FTB units and defaults to 2. A column centered at [4, 0] with two quests and a step of 4 places them at [4, -2] and [4, 2].
+
+List shared quests separately under `pins`. Every quest must occur exactly once across columns and pins. Adding or removing a quest requires revisiting the example. Keep each image index aligned with the input chapter and review the recorded source hash before using a proposal. Authored coordinates stay fixed even when they conflict with reserved artwork. Inspect the report for overlaps, outside quests inside a section, reserved image contacts, backward edges and `crossing_pairs`. Each crossing identifies two [parent ID, child ID] pairs. Shared endpoints and collinear lines are excluded. The tool does not route lines or calculate the space taken by text labels.
+
+Use `groups`, `ranksep` and `nodesep` only for automatic placement. In that mode Graphviz chooses positions before the existing pin and collision pass. A complete `lanes` recipe bypasses Graphviz, including its version check.
+
+### Measured results
+
+Trial inputs came from TMM integration commit `11047879ac8c4af10214d4b4269ad88026382ba3`. Automatic comparisons used Graphviz 2.42.4. Width and height cover quest bounds only.
+
+| Ars layout | Proper crossings | Lines through unrelated quests | Total line length | Width × height |
+| --- | ---: | ---: | ---: | ---: |
+| Chapter as shipped in source | 96 | 72 | 1622.434 | 102.6 × 45 |
+| Previous one-group experiment | 0 | 8 | 604.598 | 42.766 × 62.166 |
+| Eight Graphviz groups | 0 | 6 | 647.153 | 42.766 × 71.89 |
+| Eight authored lanes | 0 | 0 | 587.421 | 44.3 × 45.425 |
+
+For the eight-group baseline, use the previous one-group hints and replace only `groups` with the ID-to-lane mapping from the Ars example, in the order Spellcraft, Source & control, Elements, Storage & logistics, Equipment & travel, Spell gear, Helpers & spirits, Rituals. The six shared quests stay outside groups. The authored version also moves the four images to frame the new layout. All 82 quest IDs and 81 edges survive. Zero quests overlap or intrude into another section, and zero nodes or visible edges touch the interiors of reserved image bounds. The Enchanting Apparatus still has 19 direct successors. Check this fan of lines at normal and reduced zoom in a future authorized client test.
+
+Every non-root Ars quest in this snapshot has a single recorded parent. [Theurgy](examples/theurgy-groups.json) exercises four joins with 20 quests and 24 edges. The incubator has three incoming lines. Grouping shortens total line length from 138.394 to 87.645 with no node collisions or lines through unrelated nodes. One crossing remains between sulfur → incubator and salt → digestion. Review that pair before accepting a layout. Theurgy image positions stayed fixed. Neither experiment changes prerequisites, unlock logic, task or reward data. The runtime compiler has not adopted either proposal.
