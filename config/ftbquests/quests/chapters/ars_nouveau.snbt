@@ -8,32 +8,32 @@
 	images: [
 		{
 			image: "tmm:textures/questpics/ars_nouveau/title.png"
-			x: 21.00d
-			y: -31.00d
+			x: 36.00d
+			y: -34.00d
 			width: 44.0000d
 			height: 7.5625d
 			rotation: 0.0d
 		},
 		{
 			image: "tmm:textures/questpics/ars_nouveau/workshop.png"
-			x: 50.00d
-			y: -33.00d
+			x: 60.00d
+			y: -19.00d
 			width: 12.0000d
 			height: 12.0000d
 			rotation: 0.0d
 		},
 		{
 			image: "tmm:textures/questpics/ars_nouveau/grove.png"
-			x: 72.00d
-			y: 29.00d
+			x: 58.00d
+			y: 36.00d
 			width: 12.0000d
 			height: 12.0000d
 			rotation: 0.0d
 		},
 		{
 			image: "tmm:textures/questpics/ars_nouveau/elemental.png"
-			x: 90.00d
-			y: -33.00d
+			x: 58.00d
+			y: -3.00d
 			width: 12.0000d
 			height: 12.0000d
 			rotation: 0.0d
@@ -71,8 +71,8 @@
 			tasks: [
 				{ id: "544DB23000010000", type: "advancement", advancement: "ars_nouveau:novice_spell_book", criterion: "" }
 			]
-			x: 11.00d
-			y: 0.00d
+			x: 7.08d
+			y: -16.74d
 		}
 		{
 			id: "544DB13000020000"
@@ -86,8 +86,8 @@
 			tasks: [
 				{ id: "544DB23000020000", type: "item", item: { id: "ars_nouveau:imbuement_chamber", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 11.00d
-			y: -4.00d
+			x: 5.90d
+			y: 0.00d
 		}
 		{
 			id: "544DB13000030000"
@@ -101,8 +101,8 @@
 			tasks: [
 				{ id: "544DB23000030000", type: "item", item: { id: "ars_nouveau:scribes_table", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 22.00d
-			y: 4.00d
+			x: 15.34d
+			y: -19.53d
 		}
 		{
 			id: "544DB13000040000"
@@ -116,13 +116,13 @@
 			tasks: [
 				{ id: "544DB23000040000", type: "item", item: { id: "ars_nouveau:source_jar", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 11.00d
-			y: -16.00d
+			x: 11.80d
+			y: 36.27d
 		}
 		{
 			id: "544DB13000050000"
 			icon: { id: "ars_nouveau:agronomic_sourcelink" }
-			dependencies: ["544DB13000310000"]
+			dependencies: ["544DB13000040000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000050000", type: "xp", xp: 35, team_reward: false }
@@ -131,13 +131,13 @@
 			tasks: [
 				{ id: "544DB23000050000", type: "item", item: { id: "ars_nouveau:agronomic_sourcelink", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 34.00d
-			y: -16.00d
+			x: 18.88d
+			y: 36.92d
 		}
 		{
 			id: "544DB13000060000"
 			icon: { id: "ars_nouveau:relay" }
-			dependencies: ["544DB13000310000"]
+			dependencies: ["544DB13000040000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000060000", type: "xp", xp: 30, team_reward: false }
@@ -146,8 +146,8 @@
 			tasks: [
 				{ id: "544DB23000060000", type: "item", item: { id: "ars_nouveau:relay", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 39.00d
-			y: -16.00d
+			x: 29.50d
+			y: 46.50d
 		}
 		{
 			id: "544DB13000070000"
@@ -162,8 +162,8 @@
 			tasks: [
 				{ id: "544DB23000070000", type: "item", item: { id: "ars_nouveau:enchanting_apparatus", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 34.00d
-			y: -4.00d
+			x: 20.06d
+			y: 26.97d
 		}
 		{
 			id: "544DB13000080000"
@@ -177,8 +177,8 @@
 			tasks: [
 				{ id: "544DB23000080000", type: "item", item: { id: "ars_nouveau:magebloom_crop", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 45.00d
-			y: -4.00d
+			x: 30.68d
+			y: 17.67d
 		}
 		{
 			id: "544DB13000090000"
@@ -193,8 +193,8 @@
 			tasks: [
 				{ id: "544DB23000090000", type: "advancement", advancement: "ars_nouveau:apprentice_spell_book", criterion: "" }
 			]
-			x: 22.00d
-			y: 0.00d
+			x: 16.52d
+			y: -12.65d
 		}
 		{
 			id: "544DB130000A0000"
@@ -208,8 +208,8 @@
 			tasks: [
 				{ id: "544DB230000A0000", type: "item", item: { id: "ars_nouveau:ritual_brazier", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 34.00d
-			y: 8.00d
+			x: 20.06d
+			y: -3.26d
 		}
 		{
 			id: "544DB130000B0000"
@@ -223,8 +223,8 @@
 			tasks: [
 				{ id: "544DB230000B0000", type: "item", item: { id: "ars_nouveau:ritual_wilden_summon", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 45.00d
-			y: 8.00d
+			x: 29.50d
+			y: -6.51d
 		}
 		{
 			id: "544DB130000C0000"
@@ -239,8 +239,8 @@
 			tasks: [
 				{ id: "544DB230000C0000", type: "advancement", advancement: "tmm:ars_pilot/chimera", criterion: "" }
 			]
-			x: 65.00d
-			y: 8.00d
+			x: 37.76d
+			y: -6.51d
 		}
 		{
 			id: "544DB130000D0000"
@@ -255,8 +255,8 @@
 			tasks: [
 				{ id: "544DB230000D0000", type: "advancement", advancement: "ars_nouveau:archmage_spell_book", criterion: "" }
 			]
-			x: 70.00d
-			y: 0.00d
+			x: 40.12d
+			y: -10.97d
 		}
 		{
 			id: "544DB130000E0000"
@@ -270,8 +270,8 @@
 			tasks: [
 				{ id: "544DB230000E0000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_nouveau:arcanist_boots)ftbfiltersystem:item(ars_nouveau:arcanist_hood)ftbfiltersystem:item(ars_nouveau:arcanist_leggings)ftbfiltersystem:item(ars_nouveau:arcanist_robes)ftbfiltersystem:item(ars_nouveau:battlemage_boots)ftbfiltersystem:item(ars_nouveau:battlemage_hood)ftbfiltersystem:item(ars_nouveau:battlemage_leggings)ftbfiltersystem:item(ars_nouveau:battlemage_robes)ftbfiltersystem:item(ars_nouveau:sorcerer_boots)ftbfiltersystem:item(ars_nouveau:sorcerer_hood)ftbfiltersystem:item(ars_nouveau:sorcerer_leggings)ftbfiltersystem:item(ars_nouveau:sorcerer_robes))" } }, count: 1L, consume_items: false }
 			]
-			x: 56.00d
-			y: -24.00d
+			x: 38.94d
+			y: 14.88d
 		}
 		{
 			id: "544DB130000F0000"
@@ -285,8 +285,8 @@
 			tasks: [
 				{ id: "544DB230000F0000", type: "item", item: { id: "ars_nouveau:alteration_table", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 67.00d
-			y: -24.00d
+			x: 46.02d
+			y: 17.21d
 		}
 		{
 			id: "544DB13000100000"
@@ -300,8 +300,8 @@
 			tasks: [
 				{ id: "544DB23000100000", type: "advancement", advancement: "ars_nouveau:starby_charm", criterion: "" }
 			]
-			x: 45.00d
-			y: 12.00d
+			x: 30.68d
+			y: 19.53d
 		}
 		{
 			id: "544DB13000110000"
@@ -315,8 +315,8 @@
 			tasks: [
 				{ id: "544DB23000110000", type: "advancement", advancement: "ars_nouveau:whirlisprig_charm", criterion: "" }
 			]
-			x: 80.00d
-			y: 12.00d
+			x: 38.94d
+			y: 18.60d
 		}
 		{
 			id: "544DB13000120000"
@@ -330,8 +330,8 @@
 			tasks: [
 				{ id: "544DB23000120000", type: "advancement", advancement: "ars_nouveau:drygmy_charm", criterion: "" }
 			]
-			x: 50.00d
-			y: 12.00d
+			x: 30.68d
+			y: 21.39d
 		}
 		{
 			id: "544DB13000130000"
@@ -345,8 +345,8 @@
 			tasks: [
 				{ id: "544DB23000130000", type: "advancement", advancement: "ars_nouveau:wixie_charm", criterion: "" }
 			]
-			x: 55.00d
-			y: 12.00d
+			x: 30.68d
+			y: 23.25d
 		}
 		{
 			id: "544DB13000140000"
@@ -360,8 +360,8 @@
 			tasks: [
 				{ id: "544DB23000140000", type: "advancement", advancement: "ars_nouveau:familiar", criterion: "" }
 			]
-			x: 60.00d
-			y: 12.00d
+			x: 42.48d
+			y: -0.09d
 		}
 		{
 			id: "544DB13000150000"
@@ -375,8 +375,8 @@
 			tasks: [
 				{ id: "544DB23000150000", type: "advancement", advancement: "ars_nouveau:basic_spell_turret", criterion: "" }
 			]
-			x: 34.00d
-			y: 4.00d
+			x: 25.96d
+			y: -8.65d
 		}
 		{
 			id: "544DB13000160000"
@@ -390,8 +390,8 @@
 			tasks: [
 				{ id: "544DB23000160000", type: "item", item: { id: "ars_nouveau:storage_lectern", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 45.00d
-			y: -12.00d
+			x: 30.68d
+			y: 30.69d
 		}
 		{
 			id: "544DB13000170000"
@@ -405,8 +405,8 @@
 			tasks: [
 				{ id: "544DB23000170000", type: "item", item: { id: "ars_nouveau:repository", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 70.00d
-			y: -12.00d
+			x: 37.76d
+			y: 29.76d
 		}
 		{
 			id: "544DB13000180000"
@@ -420,8 +420,8 @@
 			tasks: [
 				{ id: "544DB23000180000", type: "advancement", advancement: "ars_nouveau:warp_scroll", criterion: "" }
 			]
-			x: 56.00d
-			y: -8.00d
+			x: 38.94d
+			y: 22.32d
 		}
 		{
 			id: "544DB13000190000"
@@ -435,13 +435,13 @@
 			tasks: [
 				{ id: "544DB23000190000", type: "item", item: { id: "ars_nouveau:ritual_flight", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 50.00d
-			y: 8.00d
+			x: 30.68d
+			y: 6.79d
 		}
 		{
 			id: "544DB130001A0000"
 			icon: { id: "ars_nouveau:enchanters_mirror" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB13000030000"]
 			optional: true
 			rewards: [
 				{ id: "544DB330001A0000", type: "xp", xp: 45, team_reward: false }
@@ -450,8 +450,8 @@
 			tasks: [
 				{ id: "544DB230001A0000", type: "item", item: { id: "ars_nouveau:enchanters_mirror", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 49.00d
-			y: 4.00d
+			x: 25.96d
+			y: -20.46d
 		}
 		{
 			id: "544DB130001B0000"
@@ -465,8 +465,8 @@
 			tasks: [
 				{ id: "544DB230001B0000", type: "advancement", advancement: "ars_nouveau:potion_flask", criterion: "" }
 			]
-			x: 54.00d
-			y: 4.00d
+			x: 30.68d
+			y: 35.80d
 		}
 		{
 			id: "544DB130001C0000"
@@ -480,13 +480,13 @@
 			tasks: [
 				{ id: "544DB230001C0000", type: "advancement", advancement: "ars_nouveau:amethyst_golem_charm", criterion: "" }
 			]
-			x: 65.00d
-			y: 12.00d
+			x: 30.68d
+			y: -2.79d
 		}
 		{
 			id: "544DB130001D0000"
 			icon: { id: "ars_additions:advanced_dominion_wand" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB13000060000"]
 			optional: true
 			rewards: [
 				{ id: "544DB330001D0000", type: "xp", xp: 45, team_reward: false }
@@ -495,8 +495,8 @@
 			tasks: [
 				{ id: "544DB230001D0000", type: "item", item: { id: "ars_additions:advanced_dominion_wand", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 50.00d
-			y: -12.00d
+			x: 37.76d
+			y: 45.57d
 		}
 		{
 			id: "544DB130001E0000"
@@ -510,13 +510,13 @@
 			tasks: [
 				{ id: "544DB230001E0000", type: "item", item: { id: "ars_additions:warp_index", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 75.00d
-			y: -12.00d
+			x: 37.76d
+			y: 31.62d
 		}
 		{
 			id: "544DB130001F0000"
 			icon: { id: "ars_additions:ender_source_jar" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB13000040000"]
 			optional: true
 			rewards: [
 				{ id: "544DB330001F0000", type: "xp", xp: 75, team_reward: false }
@@ -525,13 +525,13 @@
 			tasks: [
 				{ id: "544DB230001F0000", type: "item", item: { id: "ars_additions:ender_source_jar", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 49.00d
-			y: -16.00d
+			x: 29.50d
+			y: 43.25d
 		}
 		{
 			id: "544DB13000200000"
 			icon: { id: "ars_controle:remote" }
-			dependencies: ["544DB13000060000"]
+			dependencies: ["544DB13000070000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000200000", type: "xp", xp: 40, team_reward: false }
@@ -540,8 +540,8 @@
 			tasks: [
 				{ id: "544DB23000200000", type: "item", item: { id: "ars_controle:remote", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 54.00d
-			y: -16.00d
+			x: 30.68d
+			y: 39.06d
 		}
 		{
 			id: "544DB13000210000"
@@ -555,13 +555,13 @@
 			tasks: [
 				{ id: "544DB23000210000", type: "item", item: { id: "ars_controle:temporal_stability_sensor", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 64.00d
-			y: -16.00d
+			x: 38.94d
+			y: 39.06d
 		}
 		{
 			id: "544DB13000220000"
 			icon: { id: "ars_controle:portable_brazier_relay" }
-			dependencies: ["544DB13000200000"]
+			dependencies: ["544DB130000A0000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000220000", type: "xp", xp: 65, team_reward: false }
@@ -570,8 +570,8 @@
 			tasks: [
 				{ id: "544DB23000220000", type: "item", item: { id: "ars_controle:portable_brazier_relay", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 69.00d
-			y: -16.00d
+			x: 40.12d
+			y: 5.44d
 		}
 		{
 			id: "544DB13000230000"
@@ -584,13 +584,13 @@
 			tasks: [
 				{ id: "544DB23000230000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemental:lesser_fire_focus)ftbfiltersystem:item(ars_elemental:lesser_water_focus)ftbfiltersystem:item(ars_elemental:lesser_air_focus)ftbfiltersystem:item(ars_elemental:lesser_earth_focus))" } }, count: 1L, consume_items: false }
 			]
-			x: 45.00d
-			y: -20.00d
+			x: 29.50d
+			y: 11.81d
 		}
 		{
 			id: "544DB13000240000"
 			icon: { id: "ars_elemental:everfull_urn" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB130004D0000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000240000", type: "xp", xp: 55, team_reward: false }
@@ -599,8 +599,8 @@
 			tasks: [
 				{ id: "544DB23000240000", type: "item", item: { id: "ars_elemental:everfull_urn", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 59.00d
-			y: -16.00d
+			x: 30.68d
+			y: 15.81d
 		}
 		{
 			id: "544DB13000250000"
@@ -612,15 +612,15 @@
 				{ id: "544DB43000250000", type: "item", item: { id: "ars_elemental:thread_shock", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
-				{ id: "544DB23000250000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemental:fire_hood)ftbfiltersystem:item(ars_elemental:fire_tunic)ftbfiltersystem:item(ars_elemental:fire_pants)ftbfiltersystem:item(ars_elemental:fire_shoes)ftbfiltersystem:item(ars_elemental:fire_hat)ftbfiltersystem:item(ars_elemental:fire_robes)ftbfiltersystem:item(ars_elemental:fire_leggings)ftbfiltersystem:item(ars_elemental:fire_boots)ftbfiltersystem:item(ars_elemental:fire_leggings_heavy)ftbfiltersystem:item(ars_elemental:fire_boots_heavy)ftbfiltersystem:item(ars_elemental:aqua_hood)ftbfiltersystem:item(ars_elemental:aqua_tunic)ftbfiltersystem:item(ars_elemental:aqua_pants)ftbfiltersystem:item(ars_elemental:aqua_shoes)ftbfiltersystem:item(ars_elemental:aqua_hat)ftbfiltersystem:item(ars_elemental:aqua_robes)ftbfiltersystem:item(ars_elemental:aqua_leggings)ftbfiltersystem:item(ars_elemental:aqua_boots)ftbfiltersystem:item(ars_elemental:aqua_leggings_heavy)ftbfiltersystem:item(ars_elemental:aqua_boots_heavy)ftbfiltersystem:item(ars_elemental:air_hood)ftbfiltersystem:item(ars_elemental:air_tunic)ftbfiltersystem:item(ars_elemental:air_pants)ftbfiltersystem:item(ars_elemental:air_shoes)ftbfiltersystem:item(ars_elemental:air_hat)ftbfiltersystem:item(ars_elemental:air_robes)ftbfiltersystem:item(ars_elemental:air_leggings)ftbfiltersystem:item(ars_elemental:air_boots)ftbfiltersystem:item(ars_elemental:air_leggings_heavy)ftbfiltersystem:item(ars_elemental:air_boots_heavy)ftbfiltersystem:item(ars_elemental:earth_hood)ftbfiltersystem:item(ars_elemental:earth_tunic)ftbfiltersystem:item(ars_elemental:earth_pants)ftbfiltersystem:item(ars_elemental:earth_shoes)ftbfiltersystem:item(ars_elemental:earth_hat)ftbfiltersystem:item(ars_elemental:earth_robes)ftbfiltersystem:item(ars_elemental:earth_leggings)ftbfiltersystem:item(ars_elemental:earth_boots)ftbfiltersystem:item(ars_elemental:earth_leggings_heavy)ftbfiltersystem:item(ars_elemental:earth_boots_heavy))" } }, count: 1L, consume_items: false }
+				{ id: "544DB23000250000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemental:fire_hood)ftbfiltersystem:item(ars_elemental:fire_tunic)ftbfiltersystem:item(ars_elemental:fire_pants)ftbfiltersystem:item(ars_elemental:fire_shoes)ftbfiltersystem:item(ars_elemental:fire_hat)ftbfiltersystem:item(ars_elemental:fire_robes)ftbfiltersystem:item(ars_elemental:fire_leggings)ftbfiltersystem:item(ars_elemental:fire_boots)ftbfiltersystem:item(ars_elemental:fire_helmet)ftbfiltersystem:item(ars_elemental:fire_chestplate)ftbfiltersystem:item(ars_elemental:fire_leggings_heavy)ftbfiltersystem:item(ars_elemental:fire_boots_heavy)ftbfiltersystem:item(ars_elemental:aqua_hood)ftbfiltersystem:item(ars_elemental:aqua_tunic)ftbfiltersystem:item(ars_elemental:aqua_pants)ftbfiltersystem:item(ars_elemental:aqua_shoes)ftbfiltersystem:item(ars_elemental:aqua_hat)ftbfiltersystem:item(ars_elemental:aqua_robes)ftbfiltersystem:item(ars_elemental:aqua_leggings)ftbfiltersystem:item(ars_elemental:aqua_boots)ftbfiltersystem:item(ars_elemental:aqua_helmet)ftbfiltersystem:item(ars_elemental:aqua_chestplate)ftbfiltersystem:item(ars_elemental:aqua_leggings_heavy)ftbfiltersystem:item(ars_elemental:aqua_boots_heavy)ftbfiltersystem:item(ars_elemental:air_hood)ftbfiltersystem:item(ars_elemental:air_tunic)ftbfiltersystem:item(ars_elemental:air_pants)ftbfiltersystem:item(ars_elemental:air_shoes)ftbfiltersystem:item(ars_elemental:air_hat)ftbfiltersystem:item(ars_elemental:air_robes)ftbfiltersystem:item(ars_elemental:air_leggings)ftbfiltersystem:item(ars_elemental:air_boots)ftbfiltersystem:item(ars_elemental:air_helmet)ftbfiltersystem:item(ars_elemental:air_chestplate)ftbfiltersystem:item(ars_elemental:air_leggings_heavy)ftbfiltersystem:item(ars_elemental:air_boots_heavy)ftbfiltersystem:item(ars_elemental:earth_hood)ftbfiltersystem:item(ars_elemental:earth_tunic)ftbfiltersystem:item(ars_elemental:earth_pants)ftbfiltersystem:item(ars_elemental:earth_shoes)ftbfiltersystem:item(ars_elemental:earth_hat)ftbfiltersystem:item(ars_elemental:earth_robes)ftbfiltersystem:item(ars_elemental:earth_leggings)ftbfiltersystem:item(ars_elemental:earth_boots)ftbfiltersystem:item(ars_elemental:earth_helmet)ftbfiltersystem:item(ars_elemental:earth_chestplate)ftbfiltersystem:item(ars_elemental:earth_leggings_heavy)ftbfiltersystem:item(ars_elemental:earth_boots_heavy))" } }, count: 1L, consume_items: false }
 			]
-			x: 78.00d
-			y: -24.00d
+			x: 53.10d
+			y: 14.88d
 		}
 		{
 			id: "544DB13000260000"
 			icon: { id: "ars_elemancy:cinder_essence" }
-			dependencies: ["544DB13000230000"]
+			dependencies: ["544DB130004D0000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000260000", type: "xp", xp: 60, team_reward: false }
@@ -629,8 +629,8 @@
 			tasks: [
 				{ id: "544DB23000260000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemancy:cinder_essence)ftbfiltersystem:item(ars_elemancy:tempest_essence)ftbfiltersystem:item(ars_elemancy:silt_essence)ftbfiltersystem:item(ars_elemancy:mire_essence)ftbfiltersystem:item(ars_elemancy:vapor_essence)ftbfiltersystem:item(ars_elemancy:lava_essence))" } }, count: 1L, consume_items: false }
 			]
-			x: 56.00d
-			y: -20.00d
+			x: 30.68d
+			y: 13.95d
 		}
 		{
 			id: "544DB13000270000"
@@ -642,10 +642,10 @@
 				{ id: "544DB43000270000", type: "item", item: { id: "ars_elemental:thread_spore", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
-				{ id: "544DB23000270000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemancy:cinder_hat)ftbfiltersystem:item(ars_elemancy:tempest_hat)ftbfiltersystem:item(ars_elemancy:silt_hat)ftbfiltersystem:item(ars_elemancy:mire_hat)ftbfiltersystem:item(ars_elemancy:vapor_hat)ftbfiltersystem:item(ars_elemancy:lava_hat))" } }, count: 1L, consume_items: false }
+				{ id: "544DB23000270000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemancy:cinder_hood)ftbfiltersystem:item(ars_elemancy:cinder_tunic)ftbfiltersystem:item(ars_elemancy:cinder_pants)ftbfiltersystem:item(ars_elemancy:cinder_shoes)ftbfiltersystem:item(ars_elemancy:cinder_hat)ftbfiltersystem:item(ars_elemancy:cinder_robes)ftbfiltersystem:item(ars_elemancy:cinder_leggings)ftbfiltersystem:item(ars_elemancy:cinder_boots)ftbfiltersystem:item(ars_elemancy:cinder_helmet)ftbfiltersystem:item(ars_elemancy:cinder_chestplate)ftbfiltersystem:item(ars_elemancy:cinder_leggings_heavy)ftbfiltersystem:item(ars_elemancy:cinder_boots_heavy)ftbfiltersystem:item(ars_elemancy:tempest_hood)ftbfiltersystem:item(ars_elemancy:tempest_tunic)ftbfiltersystem:item(ars_elemancy:tempest_pants)ftbfiltersystem:item(ars_elemancy:tempest_shoes)ftbfiltersystem:item(ars_elemancy:tempest_hat)ftbfiltersystem:item(ars_elemancy:tempest_robes)ftbfiltersystem:item(ars_elemancy:tempest_leggings)ftbfiltersystem:item(ars_elemancy:tempest_boots)ftbfiltersystem:item(ars_elemancy:tempest_helmet)ftbfiltersystem:item(ars_elemancy:tempest_chestplate)ftbfiltersystem:item(ars_elemancy:tempest_leggings_heavy)ftbfiltersystem:item(ars_elemancy:tempest_boots_heavy)ftbfiltersystem:item(ars_elemancy:silt_hood)ftbfiltersystem:item(ars_elemancy:silt_tunic)ftbfiltersystem:item(ars_elemancy:silt_pants)ftbfiltersystem:item(ars_elemancy:silt_shoes)ftbfiltersystem:item(ars_elemancy:silt_hat)ftbfiltersystem:item(ars_elemancy:silt_robes)ftbfiltersystem:item(ars_elemancy:silt_leggings)ftbfiltersystem:item(ars_elemancy:silt_boots)ftbfiltersystem:item(ars_elemancy:silt_helmet)ftbfiltersystem:item(ars_elemancy:silt_chestplate)ftbfiltersystem:item(ars_elemancy:silt_leggings_heavy)ftbfiltersystem:item(ars_elemancy:silt_boots_heavy)ftbfiltersystem:item(ars_elemancy:mire_hood)ftbfiltersystem:item(ars_elemancy:mire_tunic)ftbfiltersystem:item(ars_elemancy:mire_pants)ftbfiltersystem:item(ars_elemancy:mire_shoes)ftbfiltersystem:item(ars_elemancy:mire_hat)ftbfiltersystem:item(ars_elemancy:mire_robes)ftbfiltersystem:item(ars_elemancy:mire_leggings)ftbfiltersystem:item(ars_elemancy:mire_boots)ftbfiltersystem:item(ars_elemancy:mire_helmet)ftbfiltersystem:item(ars_elemancy:mire_chestplate)ftbfiltersystem:item(ars_elemancy:mire_leggings_heavy)ftbfiltersystem:item(ars_elemancy:mire_boots_heavy)ftbfiltersystem:item(ars_elemancy:vapor_hood)ftbfiltersystem:item(ars_elemancy:vapor_tunic)ftbfiltersystem:item(ars_elemancy:vapor_pants)ftbfiltersystem:item(ars_elemancy:vapor_shoes)ftbfiltersystem:item(ars_elemancy:vapor_hat)ftbfiltersystem:item(ars_elemancy:vapor_robes)ftbfiltersystem:item(ars_elemancy:vapor_leggings)ftbfiltersystem:item(ars_elemancy:vapor_boots)ftbfiltersystem:item(ars_elemancy:vapor_helmet)ftbfiltersystem:item(ars_elemancy:vapor_chestplate)ftbfiltersystem:item(ars_elemancy:vapor_leggings_heavy)ftbfiltersystem:item(ars_elemancy:vapor_boots_heavy)ftbfiltersystem:item(ars_elemancy:lava_hood)ftbfiltersystem:item(ars_elemancy:lava_tunic)ftbfiltersystem:item(ars_elemancy:lava_pants)ftbfiltersystem:item(ars_elemancy:lava_shoes)ftbfiltersystem:item(ars_elemancy:lava_hat)ftbfiltersystem:item(ars_elemancy:lava_robes)ftbfiltersystem:item(ars_elemancy:lava_leggings)ftbfiltersystem:item(ars_elemancy:lava_boots)ftbfiltersystem:item(ars_elemancy:lava_helmet)ftbfiltersystem:item(ars_elemancy:lava_chestplate)ftbfiltersystem:item(ars_elemancy:lava_leggings_heavy)ftbfiltersystem:item(ars_elemancy:lava_boots_heavy))" } }, count: 1L, consume_items: false }
 			]
-			x: 90.00d
-			y: -24.00d
+			x: 60.18d
+			y: 14.88d
 		}
 		{
 			id: "544DB13000280000"
@@ -659,8 +659,8 @@
 			tasks: [
 				{ id: "544DB23000280000", type: "item", item: { id: "occultism:spirit_attuned_gem", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 45.00d
-			y: 16.00d
+			x: 30.68d
+			y: 32.55d
 		}
 		{
 			id: "544DB13000290000"
@@ -674,13 +674,13 @@
 			tasks: [
 				{ id: "544DB23000290000", type: "item", item: { id: "ars_nouveau:mob_jar", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 50.00d
-			y: 16.00d
+			x: 30.68d
+			y: 8.65d
 		}
 		{
 			id: "544DB130002A0000"
 			icon: { id: "ars_ocultas:altar" }
-			dependencies: ["544DB13000290000"]
+			dependencies: ["544DB13000280000"]
 			optional: true
 			rewards: [
 				{ id: "544DB330002A0000", type: "xp", xp: 80, team_reward: false }
@@ -689,8 +689,8 @@
 			tasks: [
 				{ id: "544DB230002A0000", type: "item", item: { id: "ars_ocultas:altar", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 65.00d
-			y: 16.00d
+			x: 38.94d
+			y: 33.48d
 		}
 		{
 			id: "544DB130002B0000"
@@ -704,8 +704,8 @@
 			tasks: [
 				{ id: "544DB230002B0000", type: "advancement", advancement: "ars_n_spells:craft_spell_loom", criterion: "" }
 			]
-			x: 22.00d
-			y: 16.00d
+			x: 15.34d
+			y: -26.97d
 		}
 		{
 			id: "544DB130002C0000"
@@ -719,8 +719,8 @@
 			tasks: [
 				{ id: "544DB230002C0000", type: "advancement", advancement: "ars_n_spells:transcribe_spell", criterion: "" }
 			]
-			x: 34.00d
-			y: 16.00d
+			x: 23.60d
+			y: -26.97d
 		}
 		{
 			id: "544DB130002D0000"
@@ -734,8 +734,8 @@
 			tasks: [
 				{ id: "544DB230002D0000", type: "advancement", advancement: "ars_n_spells:bind_spell", criterion: "" }
 			]
-			x: 55.00d
-			y: 16.00d
+			x: 31.86d
+			y: -26.97d
 		}
 		{
 			id: "544DB130002E0000"
@@ -749,8 +749,8 @@
 			tasks: [
 				{ id: "544DB230002E0000", type: "advancement", advancement: "ars_n_spells:first_cross_cast", criterion: "" }
 			]
-			x: 70.00d
-			y: 16.00d
+			x: 40.12d
+			y: -26.97d
 		}
 		{
 			id: "544DB130002F0000"
@@ -764,8 +764,8 @@
 			tasks: [
 				{ id: "544DB230002F0000", type: "item", item: { id: "farmersdelight:pumpkin_slice", count: 1 }, count: 4L, consume_items: false }
 			]
-			x: 34.00d
-			y: 20.00d
+			x: 25.96d
+			y: -18.60d
 		}
 		{
 			id: "544DB13000300000"
@@ -779,8 +779,8 @@
 			tasks: [
 				{ id: "544DB23000300000", type: "item", item: { id: "farmersdelight:cabbage_leaf", count: 1 }, count: 8L, consume_items: false }
 			]
-			x: 45.00d
-			y: 20.00d
+			x: 34.22d
+			y: -18.60d
 		}
 		{
 			id: "544DB13000310000"
@@ -795,13 +795,13 @@
 			tasks: [
 				{ id: "544DB23000310000", type: "item", item: { id: "ars_nouveau:source_gem", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 22.00d
-			y: -4.00d
+			x: 12.98d
+			y: 0.00d
 		}
 		{
 			id: "544DB13000320000"
 			icon: { id: "ars_nouveau:mycelial_sourcelink" }
-			dependencies: ["544DB13000310000"]
+			dependencies: ["544DB13000040000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000320000", type: "xp", xp: 35, team_reward: false }
@@ -810,8 +810,8 @@
 			tasks: [
 				{ id: "544DB23000320000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_nouveau:mycelial_sourcelink)ftbfiltersystem:item(ars_nouveau:alchemical_sourcelink)ftbfiltersystem:item(ars_nouveau:vitalic_sourcelink))" } }, count: 1L, consume_items: false }
 			]
-			x: 44.00d
-			y: -16.00d
+			x: 17.70d
+			y: 44.18d
 		}
 		{
 			id: "544DB13000330000"
@@ -825,8 +825,8 @@
 			tasks: [
 				{ id: "544DB23000330000", type: "checkmark" }
 			]
-			x: 39.00d
-			y: 4.00d
+			x: 25.96d
+			y: -14.88d
 		}
 		{
 			id: "544DB13000340000"
@@ -840,8 +840,8 @@
 			tasks: [
 				{ id: "544DB23000340000", type: "checkmark" }
 			]
-			x: 78.00d
-			y: 0.00d
+			x: 49.56d
+			y: -10.23d
 		}
 		{
 			id: "544DB13000350000"
@@ -855,8 +855,8 @@
 			tasks: [
 				{ id: "544DB23000350000", type: "item", item: { id: "ars_nouveau:ritual_harvest", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 55.00d
-			y: 8.00d
+			x: 30.68d
+			y: 3.07d
 		}
 		{
 			id: "544DB13000360000"
@@ -870,8 +870,8 @@
 			tasks: [
 				{ id: "544DB23000360000", type: "item", item: { id: "ars_nouveau:stable_warp_scroll", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 67.00d
-			y: -8.00d
+			x: 46.02d
+			y: 20.93d
 		}
 		{
 			id: "544DB13000370000"
@@ -885,8 +885,8 @@
 			tasks: [
 				{ id: "544DB23000370000", type: "item", item: { id: "ars_additions:xp_jar", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 55.00d
-			y: -12.00d
+			x: 30.68d
+			y: 34.41d
 		}
 		{
 			id: "544DB13000380000"
@@ -900,8 +900,8 @@
 			tasks: [
 				{ id: "544DB23000380000", type: "checkmark" }
 			]
-			x: 44.00d
-			y: 4.00d
+			x: 25.96d
+			y: -17.02d
 		}
 		{
 			id: "544DB13000390000"
@@ -915,8 +915,8 @@
 			tasks: [
 				{ id: "544DB23000390000", type: "item", item: { id: "ars_additions:source_spawner", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 90.00d
-			y: 12.00d
+			x: 40.12d
+			y: 24.18d
 		}
 		{
 			id: "544DB130003A0000"
@@ -930,13 +930,13 @@
 			tasks: [
 				{ id: "544DB230003A0000", type: "item", item: { id: "ars_additions:handy_haversack", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 11.00d
-			y: -12.00d
+			x: 4.72d
+			y: -17.67d
 		}
 		{
 			id: "544DB130003B0000"
 			icon: { id: "ars_controle:scryers_linkage" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB13000060000"]
 			optional: true
 			rewards: [
 				{ id: "544DB330003B0000", type: "xp", xp: 60, team_reward: false }
@@ -945,8 +945,8 @@
 			tasks: [
 				{ id: "544DB230003B0000", type: "item", item: { id: "ars_controle:scryers_linkage", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 60.00d
-			y: -12.00d
+			x: 37.76d
+			y: 47.43d
 		}
 		{
 			id: "544DB130003C0000"
@@ -960,8 +960,8 @@
 			tasks: [
 				{ id: "544DB230003C0000", type: "item", item: { id: "ars_additions:wayfinder", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 45.00d
-			y: -8.00d
+			x: 30.68d
+			y: -4.65d
 		}
 		{
 			id: "544DB130003D0000"
@@ -975,8 +975,8 @@
 			tasks: [
 				{ id: "544DB230003D0000", type: "item", item: { id: "ars_controle:warping_spell_prism", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 78.00d
-			y: -8.00d
+			x: 54.28d
+			y: 19.53d
 		}
 		{
 			id: "544DB130003E0000"
@@ -990,8 +990,8 @@
 			tasks: [
 				{ id: "544DB230003E0000", type: "item", item: { id: "ars_elemental:siren_charm", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 70.00d
-			y: 12.00d
+			x: 30.68d
+			y: 25.11d
 		}
 		{
 			id: "544DB130003F0000"
@@ -1005,13 +1005,13 @@
 			tasks: [
 				{ id: "544DB230003F0000", type: "item", item: { id: "ars_elemental:ritual_attraction", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 60.00d
-			y: 8.00d
+			x: 30.68d
+			y: 4.93d
 		}
 		{
 			id: "544DB13000400000"
 			icon: { id: "ars_elemental:mark_of_mastery" }
-			dependencies: ["544DB13000230000"]
+			dependencies: ["544DB130004D0000"]
 			optional: true
 			size: 1.6d
 			rewards: [
@@ -1021,8 +1021,8 @@
 			tasks: [
 				{ id: "544DB23000400000", type: "item", item: { id: "ars_elemental:mark_of_mastery", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 70.00d
-			y: -20.00d
+			x: 41.30d
+			y: 11.07d
 		}
 		{
 			id: "544DB13000410000"
@@ -1036,8 +1036,8 @@
 			tasks: [
 				{ id: "544DB23000410000", type: "item", item: { id: "ars_elemancy:elemancer_focus", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 101.00d
-			y: -20.00d
+			x: 63.72d
+			y: 11.16d
 		}
 		{
 			id: "544DB13000420000"
@@ -1051,13 +1051,13 @@
 			tasks: [
 				{ id: "544DB23000420000", type: "checkmark" }
 			]
-			x: 75.00d
-			y: 16.00d
+			x: 38.94d
+			y: 35.34d
 		}
 		{
 			id: "544DB13000430000"
 			icon: { id: "ars_n_spells:spell_transcription" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB130002B0000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000430000", type: "xp", xp: 65, team_reward: false }
@@ -1066,13 +1066,13 @@
 			tasks: [
 				{ id: "544DB23000430000", type: "item", item: { id: "ars_n_spells:spell_transcription", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 60.00d
-			y: 16.00d
+			x: 36.58d
+			y: -25.11d
 		}
 		{
 			id: "544DB13000440000"
 			icon: { id: "ars_nouveau:glyph_crush" }
-			dependencies: ["544DB13000030000"]
+			dependencies: ["544DB13000090000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000440000", type: "xp", xp: 35, team_reward: false }
@@ -1081,8 +1081,8 @@
 			tasks: [
 				{ id: "544DB23000440000", type: "checkmark" }
 			]
-			x: 39.00d
-			y: 20.00d
+			x: 25.96d
+			y: -13.02d
 		}
 		{
 			id: "544DB13000450000"
@@ -1096,13 +1096,13 @@
 			tasks: [
 				{ id: "544DB23000450000", type: "checkmark" }
 			]
-			x: 72.00d
-			y: -24.00d
+			x: 46.02d
+			y: 14.88d
 		}
 		{
 			id: "544DB13000460000"
 			icon: { id: "ars_nouveau:spell_bow" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB13000030000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000460000", type: "xp", xp: 40, team_reward: false }
@@ -1111,13 +1111,13 @@
 			tasks: [
 				{ id: "544DB23000460000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_nouveau:spell_bow)ftbfiltersystem:item(ars_nouveau:spell_crossbow))" } }, count: 1L, consume_items: false }
 			]
-			x: 59.00d
-			y: 4.00d
+			x: 25.96d
+			y: -24.18d
 		}
 		{
 			id: "544DB13000470000"
 			icon: { id: "ars_nouveau:enchanters_gauntlet" }
-			dependencies: ["544DB13000070000"]
+			dependencies: ["544DB13000030000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000470000", type: "xp", xp: 45, team_reward: false }
@@ -1126,8 +1126,8 @@
 			tasks: [
 				{ id: "544DB23000470000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_nouveau:enchanters_sword)ftbfiltersystem:item(ars_nouveau:enchanters_shield)ftbfiltersystem:item(ars_nouveau:enchanters_gauntlet)ftbfiltersystem:item(ars_nouveau:enchanters_fishing_rod))" } }, count: 1L, consume_items: false }
 			]
-			x: 64.00d
-			y: 4.00d
+			x: 25.96d
+			y: -22.32d
 		}
 		{
 			id: "544DB13000480000"
@@ -1141,8 +1141,8 @@
 			tasks: [
 				{ id: "544DB23000480000", type: "item", item: { id: "ars_nouveau:scryers_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 61.00d
-			y: -8.00d
+			x: 38.94d
+			y: 20.46d
 		}
 		{
 			id: "544DB13000490000"
@@ -1155,8 +1155,8 @@
 			tasks: [
 				{ id: "544DB23000490000", type: "checkmark" }
 			]
-			x: 65.00d
-			y: -12.00d
+			x: 30.68d
+			y: 37.20d
 		}
 		{
 			id: "544DB130004A0000"
@@ -1170,8 +1170,8 @@
 			tasks: [
 				{ id: "544DB230004A0000", type: "item", item: { id: "ars_nouveau:runic_chalk", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 69.00d
-			y: 4.00d
+			x: 40.12d
+			y: 16.74d
 		}
 		{
 			id: "544DB130004B0000"
@@ -1185,8 +1185,8 @@
 			tasks: [
 				{ id: "544DB230004B0000", type: "item", item: { id: "ars_nouveau:planarium", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 83.00d
-			y: -8.00d
+			x: 54.28d
+			y: 22.32d
 		}
 		{
 			id: "544DB130004C0000"
@@ -1200,12 +1200,12 @@
 			tasks: [
 				{ id: "544DB230004C0000", type: "item", item: { id: "ars_nouveau:alakarkinos_charm", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 75.00d
-			y: 12.00d
+			x: 30.68d
+			y: 26.97d
 		}
 		{
 			id: "544DB130004D0000"
-			icon: { id: "ars_nouveau:conjuration_essence" }
+			icon: { id: "ars_nouveau:manipulation_essence" }
 			dependencies: ["544DB13000310000"]
 			optional: true
 			rewards: [
@@ -1215,8 +1215,8 @@
 			tasks: [
 				{ id: "544DB230004D0000", type: "checkmark" }
 			]
-			x: 34.00d
-			y: -20.00d
+			x: 20.06d
+			y: 9.77d
 		}
 		{
 			id: "544DB130004E0000"
@@ -1230,8 +1230,8 @@
 			tasks: [
 				{ id: "544DB230004E0000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemental:fire_focus)ftbfiltersystem:item(ars_elemental:water_focus)ftbfiltersystem:item(ars_elemental:air_focus)ftbfiltersystem:item(ars_elemental:earth_focus))" } }, count: 1L, consume_items: false }
 			]
-			x: 78.00d
-			y: -20.00d
+			x: 49.56d
+			y: 11.16d
 		}
 		{
 			id: "544DB130004F0000"
@@ -1246,8 +1246,8 @@
 			tasks: [
 				{ id: "544DB230004F0000", type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: { "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(ars_elemancy:cinder_focus)ftbfiltersystem:item(ars_elemancy:tempest_focus)ftbfiltersystem:item(ars_elemancy:silt_focus)ftbfiltersystem:item(ars_elemancy:mire_focus)ftbfiltersystem:item(ars_elemancy:vapor_focus)ftbfiltersystem:item(ars_elemancy:lava_focus))" } }, count: 1L, consume_items: false }
 			]
-			x: 90.00d
-			y: -20.00d
+			x: 56.64d
+			y: 11.16d
 		}
 		{
 			id: "544DB13000500000"
@@ -1261,13 +1261,13 @@
 			tasks: [
 				{ id: "544DB23000500000", type: "checkmark" }
 			]
-			x: 95.00d
-			y: -20.00d
+			x: 56.64d
+			y: 8.37d
 		}
 		{
 			id: "544DB13000510000"
 			icon: { id: "ars_elemental:flashjack_charm" }
-			dependencies: ["544DB13000230000"]
+			dependencies: ["544DB13000070000"]
 			optional: true
 			rewards: [
 				{ id: "544DB33000510000", type: "xp", xp: 50, team_reward: false }
@@ -1276,8 +1276,8 @@
 			tasks: [
 				{ id: "544DB23000510000", type: "checkmark" }
 			]
-			x: 85.00d
-			y: 12.00d
+			x: 31.15d
+			y: 28.83d
 		}
 	]
 }

@@ -2,17 +2,17 @@
   "schema_version": "authoring-v2",
   "chapter": "Ars Nouveau",
   "group": "Major Magic Mods",
-  "status": "Ars runtime source projection staged on reconciled feature branch; CI/live registry/client acceptance pending",
+  "status": "Survival rewrite draft. Exact build registry, reward claims and client walkthrough pending.",
   "story": "The guardian goddess speaks to summoned champions to help stop the Invasion. She encourages practical magic, allies and refuge-building as well as combat; no invented lore, deity name or boss allegiance. #900.",
   "source_files": [
     {
       "path": "manifest/quest_drafts/ars_nouveau_walkthrough_core.json",
-      "blob": "754b747d98c09d1a1133ef6257bd16d1cc945818",
+      "blob": "eeadc31880839aec10751236194f9df8572d331f",
       "count": 50
     },
     {
       "path": "manifest/quest_drafts/ars_nouveau_walkthrough_extensions.json",
-      "blob": "c3b6aede2a1eac8899557b3eee33d68b9fc21cc2",
+      "blob": "e8e115c93f4ca793a2870402de3f9bbe70aed67d",
       "count": 32
     }
   ],
@@ -24,13 +24,13 @@
   },
   "chapter_id": "544D203000100000",
   "presentation": {
-    "archetype": "horizontal progression; twelve thematic parallel lanes",
+    "archetype": "Horizontal teaching branches with shared ingredients explained at the point of use",
     "primary_entry": "orientation",
     "positions": {
       "orientation": {
         "position": [
-          0,
-          0
+          0.0,
+          0.0
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -38,8 +38,8 @@
       },
       "novice": {
         "position": [
-          11,
-          0
+          7.08,
+          -16.74
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -47,8 +47,8 @@
       },
       "chamber": {
         "position": [
-          11,
-          -4
+          5.9,
+          0.0
         ],
         "role": "lesson",
         "size": 1,
@@ -56,8 +56,8 @@
       },
       "scribe": {
         "position": [
-          22,
-          4
+          15.34,
+          -19.53
         ],
         "role": "lesson",
         "size": 1,
@@ -65,8 +65,8 @@
       },
       "jar": {
         "position": [
-          11,
-          -16
+          11.8,
+          36.27
         ],
         "role": "lesson",
         "size": 1,
@@ -74,8 +74,8 @@
       },
       "agro": {
         "position": [
-          34,
-          -16
+          18.88,
+          36.92
         ],
         "role": "lesson",
         "size": 1,
@@ -83,8 +83,8 @@
       },
       "relay": {
         "position": [
-          39,
-          -16
+          29.5,
+          46.5
         ],
         "role": "lesson",
         "size": 1,
@@ -92,8 +92,8 @@
       },
       "apparatus": {
         "position": [
-          34,
-          -4
+          20.06,
+          26.97
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -101,8 +101,8 @@
       },
       "magebloom": {
         "position": [
-          45,
-          -4
+          30.68,
+          17.67
         ],
         "role": "lesson",
         "size": 1,
@@ -110,8 +110,8 @@
       },
       "mage": {
         "position": [
-          22,
-          0
+          16.52,
+          -12.65
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -119,8 +119,8 @@
       },
       "brazier": {
         "position": [
-          34,
-          8
+          20.06,
+          -3.26
         ],
         "role": "lesson",
         "size": 1,
@@ -128,8 +128,8 @@
       },
       "summon": {
         "position": [
-          45,
-          8
+          29.5,
+          -6.51
         ],
         "role": "lesson",
         "size": 1,
@@ -137,8 +137,8 @@
       },
       "chimera": {
         "position": [
-          65,
-          8
+          37.76,
+          -6.51
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -146,8 +146,8 @@
       },
       "archmage": {
         "position": [
-          70,
-          0
+          40.12,
+          -10.97
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -155,8 +155,8 @@
       },
       "robes": {
         "position": [
-          56,
-          -24
+          38.94,
+          14.88
         ],
         "role": "lesson",
         "size": 1,
@@ -164,8 +164,8 @@
       },
       "alteration": {
         "position": [
-          67,
-          -24
+          46.02,
+          17.21
         ],
         "role": "lesson",
         "size": 1,
@@ -173,8 +173,8 @@
       },
       "starby": {
         "position": [
-          45,
-          12
+          30.68,
+          19.53
         ],
         "role": "lesson",
         "size": 1,
@@ -182,8 +182,8 @@
       },
       "whirl": {
         "position": [
-          80,
-          12
+          38.94,
+          18.6
         ],
         "role": "lesson",
         "size": 1,
@@ -191,8 +191,8 @@
       },
       "drygmy": {
         "position": [
-          50,
-          12
+          30.68,
+          21.39
         ],
         "role": "lesson",
         "size": 1,
@@ -200,8 +200,8 @@
       },
       "wixie": {
         "position": [
-          55,
-          12
+          30.68,
+          23.25
         ],
         "role": "lesson",
         "size": 1,
@@ -209,8 +209,8 @@
       },
       "familiar": {
         "position": [
-          60,
-          12
+          42.48,
+          -0.09
         ],
         "role": "lesson",
         "size": 1,
@@ -218,8 +218,8 @@
       },
       "turret": {
         "position": [
-          34,
-          4
+          25.96,
+          -8.65
         ],
         "role": "lesson",
         "size": 1,
@@ -227,8 +227,8 @@
       },
       "lectern": {
         "position": [
-          45,
-          -12
+          30.68,
+          30.69
         ],
         "role": "lesson",
         "size": 1,
@@ -236,8 +236,8 @@
       },
       "repository": {
         "position": [
-          70,
-          -12
+          37.76,
+          29.76
         ],
         "role": "lesson",
         "size": 1,
@@ -245,8 +245,8 @@
       },
       "warp": {
         "position": [
-          56,
-          -8
+          38.94,
+          22.32
         ],
         "role": "lesson",
         "size": 1,
@@ -254,8 +254,8 @@
       },
       "flight": {
         "position": [
-          50,
-          8
+          30.68,
+          6.79
         ],
         "role": "lesson",
         "size": 1,
@@ -263,8 +263,8 @@
       },
       "mirror": {
         "position": [
-          49,
-          4
+          25.96,
+          -20.46
         ],
         "role": "lesson",
         "size": 1,
@@ -272,8 +272,8 @@
       },
       "flask": {
         "position": [
-          54,
-          4
+          30.68,
+          35.8
         ],
         "role": "lesson",
         "size": 1,
@@ -281,8 +281,8 @@
       },
       "golem": {
         "position": [
-          65,
-          12
+          30.68,
+          -2.79
         ],
         "role": "lesson",
         "size": 1,
@@ -290,8 +290,8 @@
       },
       "add_wand": {
         "position": [
-          50,
-          -12
+          37.76,
+          45.57
         ],
         "role": "lesson",
         "size": 1,
@@ -299,8 +299,8 @@
       },
       "add_index": {
         "position": [
-          75,
-          -12
+          37.76,
+          31.62
         ],
         "role": "lesson",
         "size": 1,
@@ -308,8 +308,8 @@
       },
       "add_ender": {
         "position": [
-          49,
-          -16
+          29.5,
+          43.25
         ],
         "role": "lesson",
         "size": 1,
@@ -317,8 +317,8 @@
       },
       "control_remote": {
         "position": [
-          54,
-          -16
+          30.68,
+          39.06
         ],
         "role": "lesson",
         "size": 1,
@@ -326,8 +326,8 @@
       },
       "control_sensor": {
         "position": [
-          64,
-          -16
+          38.94,
+          39.06
         ],
         "role": "lesson",
         "size": 1,
@@ -335,8 +335,8 @@
       },
       "control_brazier": {
         "position": [
-          69,
-          -16
+          40.12,
+          5.44
         ],
         "role": "lesson",
         "size": 1,
@@ -344,8 +344,8 @@
       },
       "element_focus": {
         "position": [
-          45,
-          -20
+          29.5,
+          11.81
         ],
         "role": "lesson",
         "size": 1,
@@ -353,8 +353,8 @@
       },
       "element_urn": {
         "position": [
-          59,
-          -16
+          30.68,
+          15.81
         ],
         "role": "lesson",
         "size": 1,
@@ -362,8 +362,8 @@
       },
       "element_hat": {
         "position": [
-          78,
-          -24
+          53.1,
+          14.88
         ],
         "role": "lesson",
         "size": 1,
@@ -371,8 +371,8 @@
       },
       "elemancy_essence": {
         "position": [
-          56,
-          -20
+          30.68,
+          13.95
         ],
         "role": "lesson",
         "size": 1,
@@ -380,8 +380,8 @@
       },
       "elemancy_hat": {
         "position": [
-          90,
-          -24
+          60.18,
+          14.88
         ],
         "role": "lesson",
         "size": 1,
@@ -389,8 +389,8 @@
       },
       "ocultas_gem": {
         "position": [
-          45,
-          16
+          30.68,
+          32.55
         ],
         "role": "lesson",
         "size": 1,
@@ -398,8 +398,8 @@
       },
       "ocultas_jar": {
         "position": [
-          50,
-          16
+          30.68,
+          8.65
         ],
         "role": "lesson",
         "size": 1,
@@ -407,8 +407,8 @@
       },
       "ocultas_altar": {
         "position": [
-          65,
-          16
+          38.94,
+          33.48
         ],
         "role": "lesson",
         "size": 1,
@@ -416,8 +416,8 @@
       },
       "ans_loom": {
         "position": [
-          22,
-          16
+          15.34,
+          -26.97
         ],
         "role": "lesson",
         "size": 1,
@@ -425,8 +425,8 @@
       },
       "ans_transcribe": {
         "position": [
-          34,
-          16
+          23.6,
+          -26.97
         ],
         "role": "lesson",
         "size": 1,
@@ -434,8 +434,8 @@
       },
       "ans_bind": {
         "position": [
-          55,
-          16
+          31.86,
+          -26.97
         ],
         "role": "lesson",
         "size": 1,
@@ -443,8 +443,8 @@
       },
       "ans_cast": {
         "position": [
-          70,
-          16
+          40.12,
+          -26.97
         ],
         "role": "lesson",
         "size": 1,
@@ -452,8 +452,8 @@
       },
       "unify_pumpkin": {
         "position": [
-          34,
-          20
+          25.96,
+          -18.6
         ],
         "role": "lesson",
         "size": 1,
@@ -461,8 +461,8 @@
       },
       "unify_cabbage": {
         "position": [
-          45,
-          20
+          34.22,
+          -18.6
         ],
         "role": "lesson",
         "size": 1,
@@ -470,8 +470,8 @@
       },
       "source-gem": {
         "position": [
-          22,
-          -4
+          12.98,
+          0.0
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -479,8 +479,8 @@
       },
       "source-alternatives": {
         "position": [
-          44,
-          -16
+          17.7,
+          44.18
         ],
         "role": "lesson",
         "size": 1,
@@ -488,8 +488,8 @@
       },
       "spell-utilities": {
         "position": [
-          39,
-          4
+          25.96,
+          -14.88
         ],
         "role": "lesson",
         "size": 1,
@@ -497,8 +497,8 @@
       },
       "advanced-spells": {
         "position": [
-          78,
-          0
+          49.56,
+          -10.23
         ],
         "role": "lesson",
         "size": 1,
@@ -506,8 +506,8 @@
       },
       "ritual-operations": {
         "position": [
-          55,
-          8
+          30.68,
+          3.07
         ],
         "role": "lesson",
         "size": 1,
@@ -515,8 +515,8 @@
       },
       "warp-portal": {
         "position": [
-          67,
-          -8
+          46.02,
+          20.93
         ],
         "role": "lesson",
         "size": 1,
@@ -524,8 +524,8 @@
       },
       "xp-jar": {
         "position": [
-          55,
-          -12
+          30.68,
+          34.41
         ],
         "role": "lesson",
         "size": 1,
@@ -533,8 +533,8 @@
       },
       "bulk-scribing": {
         "position": [
-          44,
-          4
+          25.96,
+          -17.02
         ],
         "role": "lesson",
         "size": 1,
@@ -542,8 +542,8 @@
       },
       "source-spawner": {
         "position": [
-          90,
-          12
+          40.12,
+          24.18
         ],
         "role": "lesson",
         "size": 1,
@@ -551,8 +551,8 @@
       },
       "haversack": {
         "position": [
-          11,
-          -12
+          4.72,
+          -17.67
         ],
         "role": "lesson",
         "size": 1,
@@ -560,8 +560,8 @@
       },
       "linkage": {
         "position": [
-          60,
-          -12
+          37.76,
+          47.43
         ],
         "role": "lesson",
         "size": 1,
@@ -569,8 +569,8 @@
       },
       "wayfinder": {
         "position": [
-          45,
-          -8
+          30.68,
+          -4.65
         ],
         "role": "lesson",
         "size": 1,
@@ -578,8 +578,8 @@
       },
       "scroll-prism": {
         "position": [
-          78,
-          -8
+          54.28,
+          19.53
         ],
         "role": "lesson",
         "size": 1,
@@ -587,8 +587,8 @@
       },
       "siren": {
         "position": [
-          70,
-          12
+          30.68,
+          25.11
         ],
         "role": "lesson",
         "size": 1,
@@ -596,8 +596,8 @@
       },
       "elemental-rituals": {
         "position": [
-          60,
-          8
+          30.68,
+          4.93
         ],
         "role": "lesson",
         "size": 1,
@@ -605,8 +605,8 @@
       },
       "elemental-mastery": {
         "position": [
-          70,
-          -20
+          41.3,
+          11.07
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -614,8 +614,8 @@
       },
       "elemancy-capstone": {
         "position": [
-          101,
-          -20
+          63.72,
+          11.16
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -623,8 +623,8 @@
       },
       "silver-gold": {
         "position": [
-          75,
-          16
+          38.94,
+          35.34
         ],
         "role": "lesson",
         "size": 1,
@@ -632,8 +632,8 @@
       },
       "transcription": {
         "position": [
-          60,
-          16
+          36.58,
+          -25.11
         ],
         "role": "lesson",
         "size": 1,
@@ -641,8 +641,8 @@
       },
       "crush-bridge": {
         "position": [
-          39,
-          20
+          25.96,
+          -13.02
         ],
         "role": "lesson",
         "size": 1,
@@ -650,8 +650,8 @@
       },
       "armor-upgrades": {
         "position": [
-          72,
-          -24
+          46.02,
+          14.88
         ],
         "role": "lesson",
         "size": 1,
@@ -659,8 +659,8 @@
       },
       "spell-bow": {
         "position": [
-          59,
-          4
+          25.96,
+          -24.18
         ],
         "role": "lesson",
         "size": 1,
@@ -668,8 +668,8 @@
       },
       "enchanter-tools": {
         "position": [
-          64,
-          4
+          25.96,
+          -22.32
         ],
         "role": "lesson",
         "size": 1,
@@ -677,8 +677,8 @@
       },
       "scrying": {
         "position": [
-          61,
-          -8
+          38.94,
+          20.46
         ],
         "role": "lesson",
         "size": 1,
@@ -686,8 +686,8 @@
       },
       "utility-jars": {
         "position": [
-          65,
-          -12
+          30.68,
+          37.2
         ],
         "role": "lesson",
         "size": 1,
@@ -695,8 +695,8 @@
       },
       "field-tools": {
         "position": [
-          69,
-          4
+          40.12,
+          16.74
         ],
         "role": "lesson",
         "size": 1,
@@ -704,8 +704,8 @@
       },
       "planarium": {
         "position": [
-          83,
-          -8
+          54.28,
+          22.32
         ],
         "role": "lesson",
         "size": 1,
@@ -713,8 +713,8 @@
       },
       "alakarkinos": {
         "position": [
-          75,
-          12
+          30.68,
+          26.97
         ],
         "role": "lesson",
         "size": 1,
@@ -722,17 +722,17 @@
       },
       "essences": {
         "position": [
-          34,
-          -20
+          20.06,
+          9.77
         ],
         "role": "lesson",
         "size": 1,
-        "icon": "ars_nouveau:conjuration_essence"
+        "icon": "ars_nouveau:manipulation_essence"
       },
       "greater-focus": {
         "position": [
-          78,
-          -20
+          49.56,
+          11.16
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -740,8 +740,8 @@
       },
       "dual-focus": {
         "position": [
-          90,
-          -20
+          56.64,
+          11.16
         ],
         "role": "milestone/entry",
         "size": 1.6,
@@ -749,8 +749,8 @@
       },
       "elemental-devices": {
         "position": [
-          95,
-          -20
+          56.64,
+          8.37
         ],
         "role": "lesson",
         "size": 1,
@@ -758,8 +758,8 @@
       },
       "elemental-companions": {
         "position": [
-          85,
-          12
+          31.15,
+          28.83
         ],
         "role": "lesson",
         "size": 1,
@@ -770,937 +770,937 @@
       {
         "from": "orientation",
         "to": "novice",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "orientation",
         "to": "chamber",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "novice",
         "to": "scribe",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "orientation",
         "to": "jar",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "source-gem",
-        "to": "agro",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "agro",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "source-gem",
-        "to": "relay",
-        "kind": "acquisition/operation teaching",
+        "to": "agro",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "relay",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "source-gem",
+        "to": "relay",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "apparatus",
+        "to": "relay",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "source-gem",
         "to": "apparatus",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "magebloom",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "novice",
         "to": "mage",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "source-gem",
         "to": "brazier",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "summon",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "summon",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "summon",
         "to": "chimera",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "mage",
         "to": "archmage",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "chimera",
+        "to": "archmage",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "magebloom",
         "to": "robes",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "robes",
         "to": "alteration",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "starby",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "magebloom",
         "to": "whirl",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "whirl",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "drygmy",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "drygmy",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "summon",
+        "to": "drygmy",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "wixie",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "wixie",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "wixie",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "wixie",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "familiar",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
-        "from": "novice",
-        "to": "turret",
-        "kind": "acquisition/operation teaching",
+        "from": "magebloom",
+        "to": "familiar",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "source-gem",
         "to": "turret",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "novice",
+        "to": "turret",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "turret",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "lectern",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "lectern",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "lectern",
         "to": "repository",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "magebloom",
         "to": "warp",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "source-gem",
         "to": "warp",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "flight",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "flight",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "summon",
+        "to": "flight",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "mirror",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "mirror",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "mirror",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "flask",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "flask",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "golem",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "golem",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "apparatus",
-        "to": "add_wand",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "relay",
         "to": "add_wand",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "apparatus",
+        "to": "add_wand",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "lectern",
         "to": "add_index",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "add_index",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "brazier",
+        "to": "add_index",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "add_ender",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "add_ender",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "relay",
-        "to": "control_remote",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "control_remote",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "control_remote",
         "to": "control_sensor",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "control_brazier",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
-        "from": "control_remote",
+        "from": "essences",
         "to": "control_brazier",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "chimera",
+        "to": "control_brazier",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "essences",
         "to": "element_focus",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "element_urn",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "element_urn",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "jar",
-        "to": "element_urn",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "armor-upgrades",
         "to": "element_hat",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "elemental-mastery",
         "to": "element_hat",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "apparatus",
-        "to": "element_hat",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "essences",
         "to": "elemancy_essence",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "element_focus",
-        "to": "elemancy_essence",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "elemancy_essence",
-        "to": "elemancy_hat",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "element_hat",
         "to": "elemancy_hat",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "elemancy_essence",
+        "to": "elemancy_hat",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "elemental-mastery",
         "to": "elemancy_hat",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "ocultas_gem",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
-        "from": "jar",
+        "from": "essences",
         "to": "ocultas_gem",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "summon",
+        "to": "ocultas_gem",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "ocultas_jar",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "source-gem",
-        "to": "ocultas_jar",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "essences",
         "to": "ocultas_jar",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "ocultas_jar",
-        "to": "ocultas_altar",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "ocultas_gem",
         "to": "ocultas_altar",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "ocultas_jar",
+        "to": "ocultas_altar",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "ocultas_altar",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "ocultas_altar",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "novice",
         "to": "ans_loom",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "ans_loom",
         "to": "ans_transcribe",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "ans_transcribe",
         "to": "ans_bind",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "ans_bind",
         "to": "ans_cast",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "novice",
-        "to": "unify_pumpkin",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "unify_pumpkin",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "unify_pumpkin",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "unify_pumpkin",
         "to": "unify_cabbage",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "chamber",
         "to": "source-gem",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "source-gem",
-        "to": "source-alternatives",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "source-alternatives",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "source-gem",
+        "to": "source-alternatives",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "spell-utilities",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "mage",
         "to": "spell-utilities",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "archmage",
         "to": "advanced-spells",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "advanced-spells",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "ritual-operations",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "ritual-operations",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "essences",
+        "to": "ritual-operations",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "warp",
         "to": "warp-portal",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "warp-portal",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "warp-portal",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "xp-jar",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "bulk-scribing",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "chamber",
         "to": "bulk-scribing",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "bulk-scribing",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "drygmy",
         "to": "source-spawner",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
-        "from": "apparatus",
+        "from": "ocultas_jar",
         "to": "source-spawner",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "chimera",
+        "to": "source-spawner",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "source-spawner",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "essences",
-        "to": "source-spawner",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "orientation",
         "to": "haversack",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "apparatus",
-        "to": "linkage",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "relay",
         "to": "linkage",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "apparatus",
+        "to": "linkage",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "wayfinder",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "source-gem",
-        "to": "wayfinder",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "warp-portal",
         "to": "scroll-prism",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "scroll-prism",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "control_remote",
         "to": "scroll-prism",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "siren",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "siren",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "elemental-rituals",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
-        "from": "jar",
+        "from": "essences",
         "to": "elemental-rituals",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "source-gem",
-        "to": "elemental-rituals",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "essences",
         "to": "elemental-mastery",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
-        "from": "element_focus",
+        "from": "chimera",
         "to": "elemental-mastery",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "dual-focus",
         "to": "elemancy-capstone",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "ocultas_gem",
         "to": "silver-gold",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "chamber",
-        "to": "silver-gold",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "magebloom",
         "to": "silver-gold",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "jar",
-        "to": "silver-gold",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "ans_loom",
         "to": "transcription",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "transcription",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "brazier",
         "to": "transcription",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "scribe",
-        "to": "crush-bridge",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "mage",
         "to": "crush-bridge",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "scribe",
+        "to": "crush-bridge",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "robes",
         "to": "armor-upgrades",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "armor-upgrades",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "armor-upgrades",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "apparatus",
-        "to": "spell-bow",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "spell-bow",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
-        "to": "enchanter-tools",
-        "kind": "acquisition/operation teaching",
+        "to": "spell-bow",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "scribe",
         "to": "enchanter-tools",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
-        "to": "scrying",
-        "kind": "acquisition/operation teaching",
+        "to": "enchanter-tools",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "magebloom",
         "to": "scrying",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "apparatus",
+        "to": "scrying",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "utility-jars",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "scribe",
-        "to": "field-tools",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "magebloom",
         "to": "field-tools",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "scribe",
+        "to": "field-tools",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "field-tools",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "warp-portal",
         "to": "planarium",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "ocultas_jar",
         "to": "planarium",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "apparatus",
-        "to": "planarium",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "alakarkinos",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "jar",
         "to": "alakarkinos",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "source-gem",
         "to": "essences",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "jar",
-        "to": "essences",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "elemental-mastery",
         "to": "greater-focus",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
+        "hard_task_gate": false
+      },
+      {
+        "from": "element_focus",
+        "to": "greater-focus",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "greater-focus",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
+        "hard_task_gate": false
+      },
+      {
+        "from": "greater-focus",
+        "to": "dual-focus",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "elemancy_essence",
         "to": "dual-focus",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "greater-focus",
-        "to": "dual-focus",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "greater-focus",
         "to": "elemental-devices",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "turret",
         "to": "elemental-devices",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "relay",
-        "to": "elemental-devices",
-        "kind": "acquisition/operation teaching",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       },
       {
         "from": "apparatus",
         "to": "elemental-companions",
-        "kind": "acquisition/operation teaching",
+        "kind": "primary teaching order",
         "hard_task_gate": false
       },
       {
         "from": "element_focus",
         "to": "elemental-companions",
-        "kind": "acquisition/operation teaching",
-        "hard_task_gate": false
-      },
-      {
-        "from": "chimera",
-        "to": "archmage",
-        "kind": "alternate native acquisition route / advisory",
-        "hard_task_gate": false
-      },
-      {
-        "from": "chimera",
-        "to": "elemental-mastery",
-        "kind": "alternate native acquisition route / advisory",
-        "hard_task_gate": false
-      },
-      {
-        "from": "chimera",
-        "to": "source-spawner",
-        "kind": "alternate native acquisition route / advisory",
+        "kind": "related lesson / advisory",
         "hard_task_gate": false
       }
     ],
@@ -1717,7 +1717,7 @@
       "apparatus",
       "magebloom"
     ],
-    "role_note": "Positions are in draft quest coordinate units. Every child is right of every parent. Edges are teaching order and actual material routes, not synthetic compulsory quest gates; FTB encoding/visibility must be verified. Boss credited-kill independent from Tribute acquisition.",
+    "role_note": "One primary FTB edge per child. Other references are explanatory and do not require a second quest completion or a personal kill. See the player text for alternative inputs.",
     "art": {
       "source": "manifest/quest_drafts/art/ars_nouveau.svg",
       "blob": "1988172ed3391123f06bccf94710e2b61f21e326",
@@ -1732,8 +1732,8 @@
             176
           ],
           "position": [
-            21,
-            -31
+            36,
+            -34
           ],
           "width": 44,
           "height": 7.5625,
@@ -1753,8 +1753,8 @@
             320
           ],
           "position": [
-            50,
-            -33
+            60,
+            -19
           ],
           "width": 12,
           "height": 12,
@@ -1774,8 +1774,8 @@
             320
           ],
           "position": [
-            72,
-            29
+            58,
+            36
           ],
           "width": 12,
           "height": 12,
@@ -1795,8 +1795,8 @@
             320
           ],
           "position": [
-            90,
-            -33
+            58,
+            -3
           ],
           "width": 12,
           "height": 12,
@@ -2259,7 +2259,7 @@
       "positive_xp_fixed_reward": 78,
       "connected_nodes": 82,
       "forward_edges": 156,
-      "min_center_distance": 2.8,
+      "min_center_distance": 1.39,
       "old_atlas_labels": 52,
       "known_item_reward_task_collisions": 0,
       "known_item_criterion_collisions": 0,
@@ -2267,15 +2267,13 @@
       "scope": "compared actual item IDs in authored Ars, resolved other chapters, and Vanilla explicit criteria; tag membership/other pending drafts/actual registry and migration still require review",
       "positive_xp": 82,
       "owner_approved_xp_only": 4,
-      "elemental_armor_filter_count": 40
+      "elemental_armor_filter_count": 48,
+      "dual_armor_filter_count": 72
     },
     "pending": [
-      "Current nine-family exact pin/delta especially Elemental 0.7.11.3, Elemancy and Additions/Conflux effective config; no full claim of current research coverage",
-      "Choice item task, exact advancement, guide/localization, all tags and reward audit across final chapter roster; no reward replay on changed legacy claims",
-      "Native Source Spawner tag parity, actual dimension policy, cross-mana, all TMM recipes/overrides",
-      "Original SVG raster export/package, actual FTB navigation and presentation generator, serialized SNBT, exact head CI, client walkthrough/claim acceptance",
-      "Owner-approved XP-only interim exceptions on element_focus, greater-focus, elemancy-capstone, utility-jars. Preserve reserved old receipt IDs; Volcanic gift excluded from alternative Source producer criterion. Verify actual filters/registry/claims before integration.",
-      "2026-12-02: actual runtime source projection, generator, validators and scoped lock digest updates prepared on feature branch; CI unavailable, full source/preflight tests and review pending."
+      "Verify both expanded OR filters in the same-build registry and FTB UI. Verify transfer of existing claims.",
+      "Check guide names, bindings, generated bridges, rewards, effective consumption and optional branches in a fresh world.",
+      "Check four PNGs, primary arrows, long lesson wrapping, icons and selection at two zoom levels."
     ],
     "runtime_changed": true,
     "reward_review": {
