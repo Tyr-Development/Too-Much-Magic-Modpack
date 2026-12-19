@@ -28,6 +28,50 @@ python -m unittest discover -s tests -p 'test_quest_layout_proposal.py'
 
 The tool uses a left-to-right layered Graphviz graph and converts node centers from plain-output inches to FTB layout units. It deliberately discards Graphviz's routed spline edges: FTB renders its own lines. Report includes exact source SHA-256, observed engine version, ID-keyed positions, before/after node bounds, overlaps, proper straight-line crossings, edge/node intersections, backward edges and total/max straight-line length. All local prerequisites inform ranking, including hidden dependency lines; scores consider only visible local arrows. External dependencies are not added as fictitious nodes. The candidate is an in-memory copy, not an SNBT writer; original tasks, rewards, dependencies, art and IDs remain untouched.
 
-Optional `--hints` accepts JSON such as `{"groups":{"544D303000100001":"orientation"},"pins":{"544D303000100001":[0,0]}}`. Groups become Graphviz clusters; exact pins override centers after automatic arrangement and can introduce collisions or backwards edges. Treat the report as review feedback, not automatic acceptance. Existing artwork is deliberately left in place, so art may need rearrangement. Grouping is experimental; no cluster panel artwork or ELK engine integration yet. The engine executable is user-supplied and version-reported, not a new repository dependency or CI pin. Ordinary tests mock the engine; a real-Ars test runs where Graphviz is installed and explicitly skips otherwise.
+Optional `--hints` accepts a JSON object:
+
+- `groups`: persistent quest ID → human-readable section name. Groups become Graphviz clusters; both preview SVGs draw dashed section envelopes with labels. The report identifies unrelated nodes intruding into each rectangle. These are author-supplied semantic groups, not inferred gameplay lanes or new dependencies.
+- `pins`: quest ID → exact center `[x,y]` in FTB units. These override automatic positions and are never moved by collision repair.
+- `reserve_images`: zero-based chapter image indices to keep clear of quest nodes. Select illustrations, headers and section art; omit intentional backdrop images. Rotated images reserve their conservative axis-aligned bounds.
+- `image_pins`: string image index → exact proposed center `[x,y]` (optional). Other image fields never change. Indices refer to the exact source chapter hash recorded in the report, not a persistent artwork identity. If omitted, all image centers stay unchanged.
+- `ranksep` and `nodesep`: positive Graphviz spacing in inches (default 1.25 and 0.65); use these to experiment with aspect ratio and density without changing quest sizes.
+
+After applying pins, this pass shifts only colliding unpinned nodes to the nearest clear axis-aligned alternative, preferring to preserve the left-to-right rank on tied distances. It is deterministic, but not a globally optimal layout. Conflicting exact pins remain visible in diagnostics rather than being overridden. Reserved image/node and straight-line/image intersections are reported by index and quest ID; lines through art are **not** automatically rerouted, and labels, group envelopes and actual FTB hitboxes still require review. Proposal schema version 2 includes the explicit image position overrides, before/after section bounds and intrusions, unresolved reserved-art contacts and remaining node overlaps. Version 1 is the original position-only proposal.
+
+Supply `--before-svg /tmp/ars-before.svg --svg /tmp/ars-after.svg` for original and proposed views with the same group and reservation annotations. No image or quest positions are written to runtime source; previews and JSON are the entire deliverable. Grouping remains experimental; no ELK or center-out engine yet. The engine executable is user-supplied and version-reported, not a new repository dependency or CI pin. Ordinary tests mock the engine; a real-Ars test runs where Graphviz is installed and explicitly skips otherwise.
 
 **Initial comparison (Dec 14, integrated chapter blob `057f3a26371cd85180890f99362dfeacef5a4b0d`, Graphviz 2.42.4):** independent local geometry experiment using the actual 82 quest positions, sizes, 81 local edges and four image rectangles, and the same DOT/score parameters. Original versus unconstrained proposal: 96 → 0 proper edge crossings, 72 → 18 edge-through-node bounds intersections, 1622.434 → 672.231 total visible edge length, 102.6 × 45 → 33.878 × 88.194 node extent; zero node overlaps in both; unchanged image rectangles intersect 12 proposed nodes. Schematic raster inspection shows the graph becomes too tall, with large unstructured fan-outs from high-degree hubs. This is an algorithmic baseline, **not** an accepted layout or an exact execution of the repo CLI. Need semantic groups and deliberate artwork placement, better aspect ratio and a comparison with ELK layered before choosing a production layout. No runtime chapter edits.
+
+## QS-03 author-assisted layout experiment (Dec 19)
+
+Reproduced the baseline using the actual proposal code and the same Ars chapter blob and Graphviz 2.42.4. The following is **experimental guidance, not an approved Ars layout**. Save as an external hints JSON file:
+
+```json
+{
+  "groups": {
+    "544DB13000040000": "Source",
+    "544DB13000050000": "Source",
+    "544DB13000320000": "Source"
+  },
+  "pins": {"544D303000100001": [0, 0]},
+  "reserve_images": [0, 1, 2, 3],
+  "image_pins": {"0": [20, -40], "1": [50, -15], "2": [50, 0], "3": [50, 15]},
+  "ranksep": 1.8,
+  "nodesep": 0.3
+}
+```
+
+```sh
+python scripts/propose_quest_layout.py config/ftbquests/quests/chapters/ars_nouveau.snbt --hints /tmp/ars-hints.json --output /tmp/ars-proposal.json --before-svg /tmp/ars-before.svg --svg /tmp/ars-after.svg
+```
+
+| Geometry metric (82 nodes, 81 visible edges) | Original | Unconstrained dot | Group, reserved art, tighter spacing, explicit art centers |
+| --- | ---: | ---: | ---: |
+| Node overlaps | 0 | 0 | 0 |
+| Image/node overlaps | 0 | 12 | 0 |
+| Proper straight-line crossings | 96 | 0 | 0 |
+| Edge-through-node intersections | 72 | 18 | 8 |
+| Total edge length (FTB units) | 1622.434 | 672.231 | 604.598 |
+| Node extent (FTB units) | 102.6 × 45 | 33.878 × 88.194 | 42.766 × 62.166 |
+
+Holding original art centers fixed instead produced zero art/node overlaps but three visible edges crossing reserved art with the tighter spacing and Source group. Explicit art relocation eliminates those intersections in this experiment. The rerendered schematic SVG is clearer, but the graph still has a tall apparatus fan-out and only one trial semantic group; real assets were not loaded in this experiment. Additional authored sections, archetypes, ELK comparison and actual FTB client calibration remain outstanding. Do not promote any of these coordinates as production artwork/layout without that review and separate compiler adoption.

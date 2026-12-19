@@ -143,6 +143,27 @@ def overlap(a, b):
     return max(a[0], b[0]) < min(a[2], b[2]) and max(a[1], b[1]) < min(a[3], b[3])
 
 
+def section_bounds(nodes, groups):
+    """Review-only envelopes around explicit semantic groups, not gameplay gates."""
+    sections = {}
+    for qid, label in groups.items():
+        if qid not in nodes or not isinstance(label, str) or not label.strip():
+            raise ValueError(f"Invalid section assignment: {qid}")
+        sections.setdefault(label, []).append(qid)
+    result = {}
+    for label, members in sections.items():
+        bounds = [box(nodes[qid]) for qid in members]
+        rect = [min(b[0] for b in bounds), min(b[1] for b in bounds),
+                max(b[2] for b in bounds), max(b[3] for b in bounds)]
+        result[label] = {
+            "members": members,
+            "bounds": rect,
+            "intruding_nodes": [qid for qid, node in nodes.items()
+                                if qid not in members and overlap(rect, box(node))],
+        }
+    return result
+
+
 def line_hits(a, b, rect):
     """Open-interior segment/rectangle intersection (boundary touches excluded)."""
     lo, hi = 0., 1.
@@ -222,7 +243,7 @@ def texture(data, x, y, w, h):
             f'href="data:image/png;base64,{uri}" style="image-rendering:pixelated"/>')
 
 
-def svg_preview(chapter, titles, assets, labels=False):
+def svg_preview(chapter, titles, assets, labels=False, groups=None, reserve_images=()):
     nodes, images = geometry(chapter)
     if not nodes and not images:
         raise ValueError("Empty chapter")
@@ -239,6 +260,13 @@ def svg_preview(chapter, titles, assets, labels=False):
              f'width="{math.ceil(width)}" height="{math.ceil(height)}">',
              f'<rect x="{left}" y="{top}" width="{width}" height="{height}" fill="#191a22"/>',
              '<g font-family="sans-serif" text-anchor="middle">']
+    for label, section in section_bounds(nodes, groups or {}).items():
+        x1, y1, x2, y2 = [v*SCALE for v in section["bounds"]]
+        parts.append(f'<g><title>{esc(label)}</title>'
+                     f'<rect x="{x1-8}" y="{y1-8}" width="{x2-x1+16}" height="{y2-y1+16}" '
+                     'rx="8" fill="none" stroke="#809ac5" stroke-dasharray="5 4"/>'
+                     f'<text x="{x1}" y="{y1-12}" text-anchor="start" font-size="12" fill="#b5c9eb">'
+                     f'{esc(label)}</text></g>')
     for i, image in enumerate(images):
         x, y, w, h = (image[k]*SCALE for k in ("x", "y", "w", "h"))
         parts.append(f'<g transform="rotate({image["angle"]} {x} {y})"><title>{esc(image["icon"])}</title>')
@@ -250,6 +278,11 @@ def svg_preview(chapter, titles, assets, labels=False):
             parts.append(f'<rect x="{x-w/2}" y="{y-h/2}" width="{w}" height="{h}" fill="#332d42" stroke="#ab8ed0" stroke-dasharray="5 4"/>')
             parts.append(f'<text x="{x}" y="{y}" font-size="12" fill="#e3d8ff">{esc(image["icon"].split("/")[-1])}</text>')
         parts.append("</g>")
+        if i in reserve_images:
+            x1, y1, x2, y2 = [v*SCALE for v in box(image)]
+            parts.append(f'<g><title>Reserved artwork: {esc(image["icon"])}</title>'
+                         f'<rect x="{x1}" y="{y1}" width="{x2-x1}" height="{y2-y1}" '
+                         'fill="none" stroke="#e2ab78" stroke-dasharray="8 4"/></g>')
     for p, q in visible_edges(nodes):
         a, b = nodes[p], nodes[q]
         parts.append(f'<line x1="{a["x"]*SCALE}" y1="{a["y"]*SCALE}" x2="{b["x"]*SCALE}" y2="{b["y"]*SCALE}" stroke="#a8a1be" stroke-width="2"/>')
