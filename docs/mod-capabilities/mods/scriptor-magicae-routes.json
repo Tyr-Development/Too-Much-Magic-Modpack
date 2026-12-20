@@ -1,0 +1,2167 @@
+{
+  "snapshot": "2f1b81f22eea271845cb2956702fbba1e87977f1",
+  "pin": "32fece570d3f1086cc59229b1b861fd277da41e8",
+  "sha256": "d71e9fa69c012c126390a3cd89287185a4ae9eb03c6916bc16cb8d05e0f1b31d",
+  "scope": "Native static item acquisition. See scriptor-magicae-survival.md for vanilla roots, setup, costs, tests and exclusions. Namespace omitted from recipe paths is scriptor. Meanings are not literal world words.",
+  "methods": {
+    "craft": "Craft at the grid. Inputs are spent. Station retained after placement.",
+    "loot1": "Open plains/snowy village house, temple, mineshaft, dungeon, portal or shipwreck treasure chests. Retry new unopened caches. Worn Tomes can also be traded.",
+    "loot2": "Search shipwreck treasure, underwater ruins, stronghold corridors or crossings, or a mansion. Repeat in fresh structures.",
+    "loot3": "Stronghold library or Nether fortress. Also ancient city, mansion or Wither table. Enter after obtaining travel access for that branch.",
+    "loot4": "Search End City treasure. Native Dragon injection is an alternate table only. Never rely on a modified boss reward.",
+    "relic": "Search desert pyramid, mansion, stronghold library, End City, ancient city, fortress or bastion bridge. Four shells, six independent spells. No selection guaranteed.",
+    "scrap": "Restore one tiered scrap without a Scriptionary in inventory. Add the resulting named, component-bearing page at the desk. Carrying the book may record it directly.",
+    "sign": "Scriptionary plus Writing Desk retained. Write world words into the blank, sign once. Blank is replaced. Written scroll is consumed on use.",
+    "bound": "Reveal the matching tier II tome, cast its self spell with inventory room. Book stays, result expires. Recast after cooldown.",
+    "fig": "Use Hunger Not on its artifact. Self + saturation calls FoodAction. Keep inventory space, eat before expiry, recast after cooldown.",
+    "none": "No ordinary output, trade, injected loot or awarding class found. Keep outside objectives."
+  },
+  "vanilla": [
+    "#minecraft:planks",
+    "#minecraft:wooden_slabs",
+    "minecraft:amethyst_shard",
+    "minecraft:black_dye",
+    "minecraft:blue_dye",
+    "minecraft:blue_wool",
+    "minecraft:bone_meal",
+    "minecraft:bookshelf",
+    "minecraft:brown_dye",
+    "minecraft:calcite",
+    "minecraft:cobblestone",
+    "minecraft:copper_ingot",
+    "minecraft:cyan_dye",
+    "minecraft:cyan_wool",
+    "minecraft:egg",
+    "minecraft:feather",
+    "minecraft:glass",
+    "minecraft:glass_bottle",
+    "minecraft:glow_ink_sac",
+    "minecraft:gold_ingot",
+    "minecraft:gray_dye",
+    "minecraft:green_dye",
+    "minecraft:ink_sac",
+    "minecraft:leather",
+    "minecraft:light_blue_dye",
+    "minecraft:light_gray_dye",
+    "minecraft:lime_dye",
+    "minecraft:magenta_dye",
+    "minecraft:orange_dye",
+    "minecraft:paper",
+    "minecraft:pink_dye",
+    "minecraft:purple_dye",
+    "minecraft:purple_wool",
+    "minecraft:red_dye",
+    "minecraft:redstone",
+    "minecraft:rotten_flesh",
+    "minecraft:sand",
+    "minecraft:stick",
+    "minecraft:string",
+    "minecraft:white_dye",
+    "minecraft:written_book",
+    "minecraft:yellow_dye"
+  ],
+  "items": {
+    "scriptor:animal_casting_crystal": {
+      "via": "craft",
+      "lesson": 23,
+      "evidence": "misc/crystals/animal_casting_crystal"
+    },
+    "scriptor:animal_tag": {
+      "via": "craft",
+      "lesson": 23,
+      "evidence": "misc/crystals/animal_tag"
+    },
+    "scriptor:artifact_1": {
+      "via": "relic",
+      "lesson": 8,
+      "evidence": "AddLootEvent / ArtifactItemFunction / Artifact.use"
+    },
+    "scriptor:artifact_2": {
+      "via": "relic",
+      "lesson": 8,
+      "evidence": "AddLootEvent / ArtifactItemFunction / Artifact.use"
+    },
+    "scriptor:artifact_3": {
+      "via": "relic",
+      "lesson": 8,
+      "evidence": "AddLootEvent / ArtifactItemFunction / Artifact.use"
+    },
+    "scriptor:artifact_4": {
+      "via": "relic",
+      "lesson": 8,
+      "evidence": "AddLootEvent / ArtifactItemFunction / Artifact.use"
+    },
+    "scriptor:book_of_books": {
+      "via": "craft",
+      "lesson": 15,
+      "evidence": "spellbooks/book_of_books"
+    },
+    "scriptor:bound_axe": {
+      "via": "bound",
+      "lesson": 18,
+      "evidence": "tomes/tier2/bound_axe / Actions",
+      "requires": [
+        "scriptor:tome_tier2"
+      ]
+    },
+    "scriptor:bound_pickaxe": {
+      "via": "bound",
+      "lesson": 18,
+      "evidence": "tomes/tier2/bound_pickaxe / Actions",
+      "requires": [
+        "scriptor:tome_tier2"
+      ]
+    },
+    "scriptor:bound_shovel": {
+      "via": "bound",
+      "lesson": 18,
+      "evidence": "tomes/tier2/bound_shovel / Actions",
+      "requires": [
+        "scriptor:tome_tier2"
+      ]
+    },
+    "scriptor:bound_sword": {
+      "via": "bound",
+      "lesson": 18,
+      "evidence": "tomes/tier2/bound_sword / Actions",
+      "requires": [
+        "scriptor:tome_tier2"
+      ]
+    },
+    "scriptor:casting_crystal": {
+      "via": "craft",
+      "lesson": 22,
+      "evidence": "misc/crystals/casting_crystal"
+    },
+    "scriptor:casting_lectern": {
+      "via": "craft",
+      "lesson": 21,
+      "evidence": "stations/casting_lectern"
+    },
+    "scriptor:chalk": {
+      "via": "craft",
+      "lesson": 19,
+      "evidence": "misc/chalk"
+    },
+    "scriptor:coordinate_casting_crystal": {
+      "via": "craft",
+      "lesson": 24,
+      "evidence": "misc/crystals/coordinate_casting_crystal"
+    },
+    "scriptor:coordinate_tag": {
+      "via": "craft",
+      "lesson": 24,
+      "evidence": "misc/crystals/coordinate_tag"
+    },
+    "scriptor:dictionary": {
+      "via": "craft",
+      "lesson": 2,
+      "evidence": "misc/dictionary"
+    },
+    "scriptor:empty_casting_crystal": {
+      "via": "none",
+      "lesson": null,
+      "evidence": "Ingredient-tagged registration. All four conversions start with casting_crystal. Only the defining class references its getter."
+    },
+    "scriptor:engraving_tool": {
+      "via": "none",
+      "lesson": null,
+      "evidence": "English creative designation and TMM creative census."
+    },
+    "scriptor:ethereal_fig": {
+      "via": "fig",
+      "lesson": 8,
+      "evidence": "artifacts/hunger_not / Actions / FoodAction.apply",
+      "requires": [
+        "scriptor:artifact_1"
+      ]
+    },
+    "scriptor:identify_scroll": {
+      "via": "none",
+      "lesson": null,
+      "evidence": "English label Unobtainable. Ignore the guide stub."
+    },
+    "scriptor:leather_binder": {
+      "via": "craft",
+      "lesson": 13,
+      "evidence": "spellbooks/leather_binder"
+    },
+    "scriptor:mob_casting_crystal": {
+      "via": "craft",
+      "lesson": 26,
+      "evidence": "misc/crystals/mob_casting_crystal"
+    },
+    "scriptor:mob_tag": {
+      "via": "craft",
+      "lesson": 26,
+      "evidence": "misc/crystals/mob_tag"
+    },
+    "scriptor:note_tier1": {
+      "via": "loot1",
+      "lesson": 5,
+      "evidence": "AddLootEvent / AncientNote.use"
+    },
+    "scriptor:note_tier2": {
+      "via": "loot2",
+      "lesson": 5,
+      "evidence": "AddLootEvent / AncientNote.use"
+    },
+    "scriptor:obfuscated_spellbook": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/spellbook_obfuscation"
+    },
+    "scriptor:obfuscated_spellbook_black": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_black"
+    },
+    "scriptor:obfuscated_spellbook_blue": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_blue"
+    },
+    "scriptor:obfuscated_spellbook_brown": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_brown"
+    },
+    "scriptor:obfuscated_spellbook_cyan": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_cyan"
+    },
+    "scriptor:obfuscated_spellbook_gray": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_gray"
+    },
+    "scriptor:obfuscated_spellbook_green": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_green"
+    },
+    "scriptor:obfuscated_spellbook_light_blue": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_light_blue"
+    },
+    "scriptor:obfuscated_spellbook_light_gray": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_light_gray"
+    },
+    "scriptor:obfuscated_spellbook_lime": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_lime"
+    },
+    "scriptor:obfuscated_spellbook_magenta": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_magenta"
+    },
+    "scriptor:obfuscated_spellbook_orange": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_orange"
+    },
+    "scriptor:obfuscated_spellbook_pink": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_pink"
+    },
+    "scriptor:obfuscated_spellbook_red": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_red"
+    },
+    "scriptor:obfuscated_spellbook_white": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_white"
+    },
+    "scriptor:obfuscated_spellbook_yellow": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/spellbook_obfuscation_yellow"
+    },
+    "scriptor:player_casting_crystal": {
+      "via": "craft",
+      "lesson": 25,
+      "evidence": "misc/crystals/player_casting_crystal"
+    },
+    "scriptor:player_tag": {
+      "via": "craft",
+      "lesson": 25,
+      "evidence": "misc/crystals/player_tag"
+    },
+    "scriptor:redirect_crystal": {
+      "via": "craft",
+      "lesson": 20,
+      "evidence": "misc/redirect_crystal"
+    },
+    "scriptor:scrap": {
+      "via": "scrap",
+      "lesson": 5,
+      "evidence": "Scraps.getRandomScrapItem / AncientScrap.use",
+      "requires": [
+        "scriptor:scrap_tier1"
+      ]
+    },
+    "scriptor:scrap_tier1": {
+      "via": "loot1",
+      "lesson": 5,
+      "evidence": "AddLootEvent / AncientScrap.use"
+    },
+    "scriptor:scrap_tier2": {
+      "via": "loot2",
+      "lesson": 5,
+      "evidence": "AddLootEvent / AncientScrap.use"
+    },
+    "scriptor:scrap_tier3": {
+      "via": "loot3",
+      "lesson": 5,
+      "evidence": "AddLootEvent / AncientScrap.use"
+    },
+    "scriptor:spell_scroll": {
+      "via": "sign",
+      "lesson": 16,
+      "evidence": "WritingTableNetwork / SpellScroll.use",
+      "requires": [
+        "scriptor:unwritten_scroll",
+        "scriptor:dictionary",
+        "scriptor:writing_table"
+      ]
+    },
+    "scriptor:spellbook": {
+      "via": "craft",
+      "lesson": 12,
+      "evidence": "spellbooks/spellbook"
+    },
+    "scriptor:spellbook_binder": {
+      "via": "craft",
+      "lesson": 10,
+      "evidence": "spellbooks/spellbook_binder"
+    },
+    "scriptor:spellbook_black": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_black"
+    },
+    "scriptor:spellbook_blue": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_blue"
+    },
+    "scriptor:spellbook_brown": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_brown"
+    },
+    "scriptor:spellbook_cyan": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_cyan"
+    },
+    "scriptor:spellbook_gray": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_gray"
+    },
+    "scriptor:spellbook_green": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_green"
+    },
+    "scriptor:spellbook_light_blue": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_light_blue"
+    },
+    "scriptor:spellbook_light_gray": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_light_gray"
+    },
+    "scriptor:spellbook_lime": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_lime"
+    },
+    "scriptor:spellbook_magenta": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_magenta"
+    },
+    "scriptor:spellbook_orange": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_orange"
+    },
+    "scriptor:spellbook_pink": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_pink"
+    },
+    "scriptor:spellbook_red": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_red"
+    },
+    "scriptor:spellbook_white": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_white"
+    },
+    "scriptor:spellbook_yellow": {
+      "via": "craft",
+      "lesson": 14,
+      "evidence": "spellbooks/dye/dye_spellbook_yellow"
+    },
+    "scriptor:tome_tier1": {
+      "via": "loot1",
+      "lesson": 3,
+      "evidence": "AddLootEvent / Tomes / AncientSpellbook.use"
+    },
+    "scriptor:tome_tier2": {
+      "via": "loot2",
+      "lesson": 6,
+      "evidence": "AddLootEvent / Tomes / AncientSpellbook.use"
+    },
+    "scriptor:tome_tier3": {
+      "via": "loot3",
+      "lesson": 6,
+      "evidence": "AddLootEvent / Tomes / AncientSpellbook.use"
+    },
+    "scriptor:tome_tier4": {
+      "via": "loot4",
+      "lesson": 7,
+      "evidence": "AddLootEvent / Tomes / AncientSpellbook.use"
+    },
+    "scriptor:unwritten_scroll": {
+      "via": "craft",
+      "lesson": 16,
+      "evidence": "spellbooks/unwritten_scroll"
+    },
+    "scriptor:writable_spellbook": {
+      "via": "craft",
+      "lesson": 11,
+      "evidence": "spellbooks/writable_spellbook"
+    },
+    "scriptor:writing_table": {
+      "via": "craft",
+      "lesson": 9,
+      "evidence": "stations/writing_table"
+    }
+  },
+  "alternatives": {
+    "scriptor:spellbook": [
+      "Write and sign a Spellbook and Quill at the desk.",
+      "Reveal a tome such as Magelight, or dye a readable cover purple."
+    ],
+    "scriptor:spellbook_binder": [
+      "Salvage a readable book at the cost of the book."
+    ],
+    "scriptor:scrap": [
+      "Any tier. Inspect the inventory, community setting and existing entries."
+    ],
+    "scriptor:ethereal_fig": [
+      "Any of four shells holding Hunger Not can supply the same effect."
+    ]
+  },
+  "recipes": [
+    {
+      "recipe": "misc/calcite",
+      "input": {
+        "minecraft:cobblestone": 1,
+        "minecraft:bone_meal": 2,
+        "minecraft:sand": 1
+      },
+      "output": "minecraft:calcite",
+      "count": 2
+    },
+    {
+      "recipe": "misc/chalk",
+      "input": {
+        "minecraft:calcite": 2
+      },
+      "output": "scriptor:chalk",
+      "count": 1,
+      "grid": [
+        [
+          "minecraft:calcite"
+        ],
+        [
+          "minecraft:calcite"
+        ]
+      ]
+    },
+    {
+      "recipe": "misc/crystals/animal_casting_crystal",
+      "input": {
+        "scriptor:casting_crystal": 1,
+        "scriptor:animal_tag": 1
+      },
+      "output": "scriptor:animal_casting_crystal",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/animal_tag",
+      "input": {
+        "minecraft:paper": 1,
+        "minecraft:egg": 1,
+        "minecraft:ink_sac": 1
+      },
+      "output": "scriptor:animal_tag",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/casting_crystal",
+      "input": {
+        "minecraft:redstone": 8,
+        "minecraft:amethyst_shard": 1
+      },
+      "output": "scriptor:casting_crystal",
+      "count": 1,
+      "grid": [
+        [
+          "minecraft:redstone",
+          "minecraft:redstone",
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:redstone",
+          "minecraft:amethyst_shard",
+          "minecraft:redstone"
+        ],
+        [
+          "minecraft:redstone",
+          "minecraft:redstone",
+          "minecraft:redstone"
+        ]
+      ]
+    },
+    {
+      "recipe": "misc/crystals/coordinate_casting_crystal",
+      "input": {
+        "scriptor:casting_crystal": 1,
+        "scriptor:coordinate_tag": 1
+      },
+      "output": "scriptor:coordinate_casting_crystal",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/coordinate_casting_crystal_reset",
+      "input": {
+        "scriptor:coordinate_casting_crystal": 1
+      },
+      "output": "scriptor:coordinate_casting_crystal",
+      "count": 1,
+      "change": "bound to unbound, recraft alone, no duplication"
+    },
+    {
+      "recipe": "misc/crystals/coordinate_tag",
+      "input": {
+        "minecraft:paper": 1,
+        "minecraft:blue_wool": 1,
+        "minecraft:ink_sac": 1
+      },
+      "output": "scriptor:coordinate_tag",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/mob_casting_crystal",
+      "input": {
+        "scriptor:casting_crystal": 1,
+        "scriptor:mob_tag": 1
+      },
+      "output": "scriptor:mob_casting_crystal",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/mob_tag",
+      "input": {
+        "minecraft:paper": 1,
+        "minecraft:rotten_flesh": 1,
+        "minecraft:ink_sac": 1
+      },
+      "output": "scriptor:mob_tag",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/player_casting_crystal",
+      "input": {
+        "scriptor:casting_crystal": 1,
+        "scriptor:player_tag": 1
+      },
+      "output": "scriptor:player_casting_crystal",
+      "count": 1
+    },
+    {
+      "recipe": "misc/crystals/player_casting_crystal_reset",
+      "input": {
+        "scriptor:player_casting_crystal": 1
+      },
+      "output": "scriptor:player_casting_crystal",
+      "count": 1,
+      "change": "bound to unbound, recraft alone, no duplication"
+    },
+    {
+      "recipe": "misc/crystals/player_tag",
+      "input": {
+        "minecraft:paper": 1,
+        "minecraft:cyan_wool": 1,
+        "minecraft:ink_sac": 1
+      },
+      "output": "scriptor:player_tag",
+      "count": 1
+    },
+    {
+      "recipe": "misc/dictionary",
+      "input": {
+        "minecraft:leather": 3,
+        "minecraft:paper": 3,
+        "minecraft:ink_sac": 1,
+        "minecraft:gold_ingot": 1,
+        "minecraft:feather": 1
+      },
+      "output": "scriptor:dictionary",
+      "count": 1,
+      "grid": [
+        [
+          "minecraft:leather",
+          "minecraft:leather",
+          "minecraft:leather"
+        ],
+        [
+          "minecraft:paper",
+          "minecraft:paper",
+          "minecraft:paper"
+        ],
+        [
+          "minecraft:ink_sac",
+          "minecraft:gold_ingot",
+          "minecraft:feather"
+        ]
+      ]
+    },
+    {
+      "recipe": "misc/redirect_crystal",
+      "input": {
+        "#minecraft:planks": 7,
+        "minecraft:amethyst_shard": 1,
+        "minecraft:glass": 1
+      },
+      "output": "scriptor:redirect_crystal",
+      "count": 8,
+      "grid": [
+        [
+          "#minecraft:planks",
+          "minecraft:amethyst_shard",
+          "#minecraft:planks"
+        ],
+        [
+          "#minecraft:planks",
+          "minecraft:glass",
+          "#minecraft:planks"
+        ],
+        [
+          "#minecraft:planks",
+          "#minecraft:planks",
+          "#minecraft:planks"
+        ]
+      ]
+    },
+    {
+      "recipe": "spellbooks/book",
+      "input": {
+        "#scriptor:readable_spellbooks": 1,
+        "scriptor:leather_binder": 1
+      },
+      "output": "minecraft:written_book",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/book_of_books",
+      "input": {
+        "minecraft:leather": 6,
+        "minecraft:string": 2,
+        "scriptor:spellbook_binder": 1
+      },
+      "output": "scriptor:book_of_books",
+      "count": 1,
+      "grid": [
+        [
+          "minecraft:leather",
+          "minecraft:string",
+          "minecraft:leather"
+        ],
+        [
+          "minecraft:leather",
+          "scriptor:spellbook_binder",
+          "minecraft:leather"
+        ],
+        [
+          "minecraft:leather",
+          "minecraft:string",
+          "minecraft:leather"
+        ]
+      ]
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_black",
+      "input": {
+        "minecraft:black_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_black",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_blue",
+      "input": {
+        "minecraft:blue_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_blue",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_brown",
+      "input": {
+        "minecraft:brown_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_brown",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_cyan",
+      "input": {
+        "minecraft:cyan_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_cyan",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_gray",
+      "input": {
+        "minecraft:gray_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_gray",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_green",
+      "input": {
+        "minecraft:green_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_green",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_light_blue",
+      "input": {
+        "minecraft:light_blue_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_light_blue",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_light_gray",
+      "input": {
+        "minecraft:light_gray_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_light_gray",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_lime",
+      "input": {
+        "minecraft:lime_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_lime",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_magenta",
+      "input": {
+        "minecraft:magenta_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_magenta",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_orange",
+      "input": {
+        "minecraft:orange_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_orange",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_pink",
+      "input": {
+        "minecraft:pink_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_pink",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_purple",
+      "input": {
+        "minecraft:purple_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_red",
+      "input": {
+        "minecraft:red_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_red",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_white",
+      "input": {
+        "minecraft:white_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_white",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/dye_spellbook_yellow",
+      "input": {
+        "minecraft:yellow_dye": 1,
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_yellow",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_black",
+      "input": {
+        "scriptor:spellbook_black": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_black",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_blue",
+      "input": {
+        "scriptor:spellbook_blue": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_blue",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_brown",
+      "input": {
+        "scriptor:spellbook_brown": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_brown",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_cyan",
+      "input": {
+        "scriptor:spellbook_cyan": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_cyan",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_gray",
+      "input": {
+        "scriptor:spellbook_gray": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_gray",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_green",
+      "input": {
+        "scriptor:spellbook_green": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_green",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_light_blue",
+      "input": {
+        "scriptor:spellbook_light_blue": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_light_blue",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_light_gray",
+      "input": {
+        "scriptor:spellbook_light_gray": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_light_gray",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_lime",
+      "input": {
+        "scriptor:spellbook_lime": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_lime",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_magenta",
+      "input": {
+        "scriptor:spellbook_magenta": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_magenta",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_orange",
+      "input": {
+        "scriptor:spellbook_orange": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_orange",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_pink",
+      "input": {
+        "scriptor:spellbook_pink": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_pink",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_red",
+      "input": {
+        "scriptor:spellbook_red": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_red",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_white",
+      "input": {
+        "scriptor:spellbook_white": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_white",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/dye/spellbook_obfuscation_yellow",
+      "input": {
+        "scriptor:spellbook_yellow": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook_yellow",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/leather_binder",
+      "input": {
+        "minecraft:leather": 1,
+        "minecraft:string": 1,
+        "minecraft:stick": 1
+      },
+      "output": "scriptor:leather_binder",
+      "count": 2
+    },
+    {
+      "recipe": "spellbooks/scrap_spellbook",
+      "input": {
+        "#scriptor:readable_spellbooks": 1
+      },
+      "output": "scriptor:spellbook_binder",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/spellbook",
+      "input": {
+        "minecraft:written_book": 1,
+        "scriptor:spellbook_binder": 1
+      },
+      "output": "scriptor:spellbook",
+      "count": 1
+    },
+    {
+      "recipe": "spellbooks/spellbook_binder",
+      "input": {
+        "minecraft:leather": 1,
+        "minecraft:purple_wool": 1,
+        "minecraft:gold_ingot": 1,
+        "minecraft:string": 1
+      },
+      "output": "scriptor:spellbook_binder",
+      "count": 2
+    },
+    {
+      "recipe": "spellbooks/spellbook_cloning",
+      "input": {
+        "scriptor:spellbook_binder": 1,
+        "minecraft:paper": 3
+      },
+      "output": "same book, copied",
+      "count": 1,
+      "keep": "one spellbook with written pages, generation < 2. Three separate paper slots. SpellbookCloningRecipe.matches/getRemainingItems"
+    },
+    {
+      "recipe": "spellbooks/spellbook_obfuscation",
+      "input": {
+        "scriptor:spellbook": 1,
+        "minecraft:glow_ink_sac": 1
+      },
+      "output": "scriptor:obfuscated_spellbook",
+      "count": 1,
+      "change": "conceals pages, keep a separate copy"
+    },
+    {
+      "recipe": "spellbooks/unwritten_scroll",
+      "input": {
+        "minecraft:copper_ingot": 1,
+        "minecraft:paper": 1,
+        "minecraft:string": 1
+      },
+      "output": "scriptor:unwritten_scroll",
+      "count": 2
+    },
+    {
+      "recipe": "spellbooks/writable_spellbook",
+      "input": {
+        "scriptor:spellbook_binder": 1,
+        "minecraft:paper": 3,
+        "minecraft:feather": 1,
+        "minecraft:ink_sac": 1
+      },
+      "output": "scriptor:writable_spellbook",
+      "count": 1
+    },
+    {
+      "recipe": "stations/casting_lectern",
+      "input": {
+        "#minecraft:wooden_slabs": 5,
+        "minecraft:bookshelf": 1,
+        "minecraft:purple_wool": 1
+      },
+      "output": "scriptor:casting_lectern",
+      "count": 1,
+      "grid": [
+        [
+          "#minecraft:wooden_slabs",
+          "#minecraft:wooden_slabs",
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          null,
+          "minecraft:bookshelf",
+          null
+        ],
+        [
+          "#minecraft:wooden_slabs",
+          "minecraft:purple_wool",
+          "#minecraft:wooden_slabs"
+        ]
+      ]
+    },
+    {
+      "recipe": "stations/writing_table",
+      "input": {
+        "minecraft:glass_bottle": 1,
+        "minecraft:paper": 1,
+        "#minecraft:wooden_slabs": 5,
+        "minecraft:purple_wool": 1
+      },
+      "output": "scriptor:writing_table",
+      "count": 1,
+      "grid": [
+        [
+          "minecraft:glass_bottle",
+          "minecraft:paper",
+          null
+        ],
+        [
+          "#minecraft:wooden_slabs",
+          "#minecraft:wooden_slabs",
+          "#minecraft:wooden_slabs"
+        ],
+        [
+          "#minecraft:wooden_slabs",
+          "minecraft:purple_wool",
+          "#minecraft:wooden_slabs"
+        ]
+      ]
+    }
+  ],
+  "cast": [
+    [
+      "light",
+      "minecraft:ink_sac",
+      "minecraft:glow_ink_sac",
+      {}
+    ],
+    [
+      "poison",
+      "minecraft:arrow",
+      "minecraft:tipped_arrow",
+      {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:poison"
+        }
+      }
+    ],
+    [
+      "light",
+      "minecraft:arrow",
+      "minecraft:spectral_arrow",
+      {}
+    ]
+  ],
+  "tomes": [
+    {
+      "path": "tomes/tier1/bring",
+      "name": "Bring Animal",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "projectile",
+        {
+          "action": "bring",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/escape_route",
+      "name": "Escape Route",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "meteor",
+        {
+          "action": "goto",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/fetch_item",
+      "name": "Fetch Item",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "projectile",
+        {
+          "action": "bring",
+          "modifiers": [
+            "nearby_item",
+            "fast",
+            "caster_inventory",
+            "caster_first_matching"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/goto",
+      "name": "Reposition",
+      "cover": "scriptor:spellbook_black",
+      "meaning": [
+        "projectile",
+        {
+          "action": "goto",
+          "modifiers": [
+            "black"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/haste",
+      "name": "Hasten Mining",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "self",
+        {
+          "action": "haste",
+          "modifiers": [
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/night_vision",
+      "name": "Night Vision",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "self",
+        {
+          "action": "night_vision",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/portable_bucket",
+      "name": "Bottomless Bucket",
+      "cover": "scriptor:spellbook_blue",
+      "meaning": [
+        "touch",
+        {
+          "action": "conjure_water",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/repair_tool",
+      "name": "Repair Tool",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "self",
+        {
+          "action": "heal",
+          "modifiers": [
+            "inventory",
+            "first_matching"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/touch_break",
+      "name": "Break Block",
+      "cover": "scriptor:spellbook_brown",
+      "meaning": [
+        "touch",
+        {
+          "action": "break",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/touch_light",
+      "name": "Magelight",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "touch",
+        {
+          "action": "light",
+          "modifiers": [
+            "orange"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/travel",
+      "name": "Expedite Travel",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "self",
+        {
+          "action": "speed",
+          "modifiers": [
+            "strong"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier1/underwater_build",
+      "name": "Underwater Build Prep",
+      "cover": "scriptor:spellbook_blue",
+      "meaning": [
+        "self",
+        {
+          "action": "water_breathing",
+          "modifiers": [
+            "reagent.scriptor.redstone",
+            "longer"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/blindness",
+      "name": "Blindness",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "projectile",
+        {
+          "action": "blindness",
+          "modifiers": [
+            "slow"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/bound_axe",
+      "name": "Bound Axe",
+      "cover": "scriptor:spellbook_yellow",
+      "meaning": [
+        "self",
+        {
+          "action": "bound_axe",
+          "modifiers": [
+            "strong",
+            "dark_gray"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/bound_pickaxe",
+      "name": "Bound Pickaxe",
+      "cover": "scriptor:spellbook_gray",
+      "meaning": [
+        "self",
+        {
+          "action": "bound_pickaxe",
+          "modifiers": [
+            "strong",
+            "red"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/bound_shovel",
+      "name": "Bound Shovel",
+      "cover": "scriptor:spellbook_yellow",
+      "meaning": [
+        "self",
+        {
+          "action": "bound_shovel",
+          "modifiers": [
+            "strong",
+            "blue"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/bound_sword",
+      "name": "Bound Blade",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "self",
+        {
+          "action": "bound_sword",
+          "modifiers": [
+            "stacking_strong",
+            "stacking_strong",
+            "stacking_long"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/break_vein",
+      "name": "Mine Vein",
+      "cover": "scriptor:spellbook_yellow",
+      "meaning": [
+        "touch",
+        {
+          "action": "break",
+          "modifiers": [
+            "strong",
+            "chain",
+            "chain",
+            "chain",
+            "chain",
+            "chain",
+            "chain"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/enby_sheep",
+      "name": "Dye of Shifting Hues",
+      "cover": "scriptor:spellbook_light_blue",
+      "meaning": [
+        "touch",
+        {
+          "action": "color",
+          "modifiers": [
+            "color.scriptor.enby"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/graffiti",
+      "name": "Arcane Graffito",
+      "cover": "scriptor:spellbook_light_blue",
+      "meaning": [
+        "touch",
+        {
+          "action": "write",
+          "modifiers": []
+        },
+        {
+          "action": "write",
+          "modifiers": [
+            "move_right"
+          ]
+        },
+        {
+          "action": "write",
+          "modifiers": [
+            "move_right",
+            "move_right"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/jump_boost",
+      "name": "Jump Boost",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "self",
+        {
+          "action": "jump_boost",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/poison_self",
+      "name": "Poison Self",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "self",
+        {
+          "action": "poison",
+          "modifiers": [
+            "longer"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/poisoned_strengthen",
+      "name": "Strength of the Envenomed",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "self",
+        {
+          "action": "strength",
+          "modifiers": [
+            "long",
+            "stacking_strong",
+            "stacking_strong",
+            "stacking_strong",
+            "stacking_strong",
+            "poisoned"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/rapid_recovery",
+      "name": "Rapid Recovery",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "self",
+        {
+          "action": "heal",
+          "modifiers": [
+            "strong"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/recovery",
+      "name": "Recovery",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "self",
+        {
+          "action": "regeneration",
+          "modifiers": [
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/slow_bolt",
+      "name": "Slow Bolt",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "projectile",
+        {
+          "action": "slow",
+          "modifiers": [
+            "slow"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/trans_sheep",
+      "name": "Dye of 100 Colors",
+      "cover": "scriptor:spellbook_light_blue",
+      "meaning": [
+        "touch",
+        {
+          "action": "color",
+          "modifiers": [
+            "color.scriptor.trans"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier2/weakness",
+      "name": "Silver Apple",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "touch",
+        {
+          "action": "weakness",
+          "modifiers": [
+            "longer"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/charge_weapon",
+      "name": "Charge Weapon",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "enchant",
+        {
+          "action": "smite",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/emergency_heal",
+      "name": "Emergency Heal",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "self",
+        {
+          "action": "heal",
+          "modifiers": [
+            "critical",
+            "stacking_strong",
+            "stacking_strong",
+            "stacking_strong",
+            "stacking_strong",
+            "stacking_strong"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/heal_at_risk",
+      "name": "Heal at Risk",
+      "cover": "scriptor:spellbook_green",
+      "meaning": [
+        "touch",
+        {
+          "action": "heal",
+          "modifiers": [
+            "blood_power",
+            "blood_power",
+            "blood_power",
+            "blood_power",
+            "blood_cost"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/infiltrate",
+      "name": "Infiltrate",
+      "cover": "scriptor:spellbook_black",
+      "meaning": [
+        "self",
+        {
+          "action": "invisibility",
+          "modifiers": [
+            "blood_cost",
+            "blood_cost"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/leverage_advantage",
+      "name": "Leverage Advantage",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "projectile",
+        {
+          "action": "slow",
+          "modifiers": [
+            "fast",
+            "healthy"
+          ]
+        },
+        {
+          "action": "harm",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/nether_build",
+      "name": "Nether Build Prep",
+      "cover": "scriptor:spellbook_blue",
+      "meaning": [
+        "self",
+        {
+          "action": "fire_resistance",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/place_wall",
+      "name": "Place Wall",
+      "cover": "scriptor:spellbook_blue",
+      "meaning": [
+        "self",
+        {
+          "action": "place",
+          "modifiers": [
+            "copy_backwards",
+            "copy_backwards",
+            "copy_right",
+            "copy_left",
+            "reagent.scriptor.redstone"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/portable_smelter",
+      "name": "Portable Smelter",
+      "cover": "scriptor:spellbook_brown",
+      "meaning": [
+        "enchant",
+        {
+          "action": "inflame",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/portable_sponge",
+      "name": "Portable Sponge",
+      "cover": "scriptor:spellbook_brown",
+      "meaning": [
+        "touch",
+        {
+          "action": "dry",
+          "modifiers": [
+            "collide_with_water",
+            "move_right",
+            "move_up",
+            "copy_down",
+            "copy_down",
+            "copy_left",
+            "copy_left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/risky_smite",
+      "name": "Gambler's Bolt",
+      "cover": "scriptor:spellbook_yellow",
+      "meaning": [
+        "hitscan",
+        {
+          "action": "smite",
+          "modifiers": [
+            "unreliable",
+            "overwhelming"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/set_mine",
+      "name": "Lay Trap",
+      "cover": "scriptor:spellbook",
+      "meaning": [
+        "rune",
+        {
+          "action": "explosion",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/sink_stone",
+      "name": "Sink Through Stone",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "touch",
+        {
+          "action": "wild_phasing",
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/summer_lightning",
+      "name": "Summer Lightning",
+      "cover": "scriptor:spellbook_yellow",
+      "meaning": [
+        "self",
+        {
+          "action": "smite",
+          "modifiers": [
+            "random_nearby",
+            "solar_power"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier3/wall_walker",
+      "name": "Backdoor-in-a-book",
+      "cover": "scriptor:spellbook_black",
+      "meaning": [
+        "touch",
+        {
+          "action": "phasing",
+          "modifiers": [
+            "move_left",
+            "move_down",
+            "copy_up",
+            "copy_up",
+            "copy_right",
+            "copy_right",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier4/advance_time",
+      "name": "Sunset by Gold",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "self",
+        {
+          "action": "time",
+          "modifiers": [
+            "reagent.scriptor.gold"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier4/amethyst_bullet",
+      "name": "Amethyst Bullet",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "hitscan",
+        {
+          "action": "harm",
+          "modifiers": [
+            "reagent.scriptor.amethyst",
+            "massive_strong"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier4/cheap_trick",
+      "name": "Cheap Trick",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "touch",
+        {
+          "action": "inflame",
+          "modifiers": [
+            "cheap"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier4/conjure_rain",
+      "name": "Day Off",
+      "cover": "scriptor:spellbook_blue",
+      "meaning": [
+        "self",
+        {
+          "action": "rain",
+          "modifiers": [
+            "reagent.scriptor.redstone",
+            "clear_skies",
+            "strong"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tomes/tier4/harm_other",
+      "name": "Harm Other",
+      "cover": "scriptor:spellbook_red",
+      "meaning": [
+        "touch",
+        {
+          "action": "harm",
+          "modifiers": [
+            "overwhelming",
+            "powerful"
+          ]
+        }
+      ]
+    }
+  ],
+  "scrap_pools": {
+    "tier1": [
+      "descriptor:black",
+      "descriptor:blue",
+      "descriptor:white",
+      "descriptor:green",
+      "descriptor:orange",
+      "descriptor:light_blue",
+      "descriptor:yellow",
+      "descriptor:red",
+      "descriptor:pink",
+      "descriptor:lime_green",
+      "descriptor:light_gray",
+      "descriptor:cyan",
+      "descriptor:magenta",
+      "descriptor:purple",
+      "descriptor:brown",
+      "descriptor:dark_gray",
+      "action:write"
+    ],
+    "tier2": [
+      "descriptor:color.scriptor.ace",
+      "descriptor:color.scriptor.genderqueer",
+      "descriptor:color.scriptor.lesbian",
+      "descriptor:color.scriptor.poly",
+      "descriptor:color.scriptor.trans",
+      "descriptor:color.scriptor.aro",
+      "descriptor:color.scriptor.enby",
+      "descriptor:color.scriptor.pan",
+      "descriptor:color.scriptor.intersex",
+      "descriptor:color.scriptor.agender",
+      "descriptor:color.scriptor.bi",
+      "descriptor:rainbow",
+      "action:bound_shovel",
+      "action:bound_pickaxe",
+      "action:write",
+      "descriptor:move_up",
+      "descriptor:copy_down",
+      "descriptor:copy_left",
+      "descriptor:move_right",
+      "descriptor:weakened",
+      "descriptor:move_forwards",
+      "descriptor:move_backwards"
+    ],
+    "tier3": [
+      "descriptor:caster_first_empty",
+      "descriptor:caster_first_filled",
+      "descriptor:first_empty",
+      "descriptor:on_fire",
+      "action:bound_axe",
+      "action:bound_pickaxe",
+      "action:write"
+    ]
+  },
+  "note_pools": {
+    "tier1": [
+      "scriptor:casting/item_inscription",
+      "scriptor:casting/engravings",
+      "scriptor:casting/scrolls",
+      "scriptor:casting/verbal_casting",
+      "scriptor:oddities/entity_casting",
+      "scriptor:oddities/obfuscation"
+    ],
+    "tier2": [
+      "scriptor:casting/artifacts",
+      "scriptor:tools/redirect_crystal",
+      "scriptor:tools/book_of_books",
+      "scriptor:tools/writing_desk"
+    ]
+  },
+  "artifact_spells": {
+    "banish_me": [
+      "self",
+      {
+        "action": "goto",
+        "modifiers": [
+          "nether"
+        ]
+      }
+    ],
+    "disappear": [
+      "projectile",
+      {
+        "action": "explosion",
+        "modifiers": [
+          "massive_strong"
+        ]
+      }
+    ],
+    "exalt_me": [
+      "self",
+      {
+        "action": "hero",
+        "modifiers": [
+          "longer"
+        ]
+      }
+    ],
+    "hunger_not": [
+      "self",
+      {
+        "action": "saturation",
+        "modifiers": [
+          "very_long"
+        ]
+      }
+    ],
+    "storm": [
+      "self",
+      {
+        "action": "rain",
+        "modifiers": [
+          "massive_strong"
+        ]
+      }
+    ],
+    "waste": [
+      "touch",
+      {
+        "action": "wither",
+        "modifiers": [
+          "massive_strong",
+          "long"
+        ]
+      }
+    ]
+  },
+  "world_inscriptions": {
+    "call_lightning": [
+      "self",
+      {
+        "action": "smite",
+        "modifiers": [
+          "copy_left",
+          "copy_right",
+          "copy_forwards",
+          "copy_backwards"
+        ]
+      }
+    ],
+    "clear_weather": [
+      "self",
+      {
+        "action": "clear_weather",
+        "modifiers": [
+          "stacking_strong",
+          "strong",
+          "rain"
+        ]
+      }
+    ],
+    "day": [
+      "self",
+      {
+        "action": "time",
+        "modifiers": [
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "strong",
+          "night"
+        ]
+      }
+    ],
+    "village_day": [
+      "self",
+      {
+        "action": "time",
+        "modifiers": [
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "stacking_strong",
+          "strong",
+          "night"
+        ]
+      }
+    ]
+  },
+  "equipment_spawn_candidates": {
+    "pillager_fang_crossbow": {
+      "mob": "minecraft:pillager",
+      "item": "minecraft:crossbow",
+      "slot": "MAINHAND",
+      "chance": 0.05,
+      "meaning": [
+        "on_hit",
+        {
+          "action": "fangs",
+          "modifiers": [
+            "strong"
+          ]
+        }
+      ]
+    },
+    "pillager_flame_crossbow": {
+      "mob": "minecraft:pillager",
+      "item": "minecraft:crossbow",
+      "slot": "MAINHAND",
+      "chance": 0.2,
+      "meaning": [
+        "on_hit",
+        {
+          "action": "inflame",
+          "modifiers": []
+        },
+        {
+          "action": "harm",
+          "modifiers": []
+        }
+      ]
+    },
+    "skeleton_swap_bow": {
+      "mob": "minecraft:skeleton",
+      "item": "minecraft:bow",
+      "slot": "MAINHAND",
+      "chance": 0.005,
+      "meaning": [
+        "on_hit",
+        {
+          "action": "swap",
+          "modifiers": []
+        }
+      ]
+    },
+    "vindicator_flame_axe": {
+      "mob": "minecraft:vindicator",
+      "item": "minecraft:stone_axe",
+      "slot": "MAINHAND",
+      "chance": 0.2,
+      "meaning": [
+        "on_hit",
+        {
+          "action": "inflame",
+          "modifiers": []
+        },
+        {
+          "action": "harm",
+          "modifiers": []
+        }
+      ]
+    },
+    "wither_skeleton_wither_sword": {
+      "mob": "minecraft:pillager",
+      "item": "minecraft:stone_sword",
+      "slot": "MAINHAND",
+      "chance": 0.1,
+      "meaning": [
+        "on_hit",
+        {
+          "action": "wither",
+          "modifiers": []
+        }
+      ]
+    },
+    "zombie_resistance_chestplate": {
+      "mob": "minecraft:zombie",
+      "item": "minecraft:iron_chestplate",
+      "slot": "CHEST",
+      "chance": 0.005,
+      "meaning": [
+        "on_damaged",
+        {
+          "action": "resistance",
+          "modifiers": [
+            "recenter"
+          ]
+        }
+      ]
+    },
+    "zombie_thorn_hat": {
+      "mob": "minecraft:zombie",
+      "item": "minecraft:iron_helmet",
+      "slot": "HEAD",
+      "chance": 0.005,
+      "meaning": [
+        "on_damaged",
+        {
+          "action": "harm",
+          "modifiers": []
+        }
+      ]
+    }
+  }
+}

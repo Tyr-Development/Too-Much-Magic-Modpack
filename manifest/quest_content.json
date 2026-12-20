@@ -2364,7 +2364,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Smelt Without Fuel: Scriptor Lectern",
-      "description": "Scriptor Magicae's Casting Lectern (scriptor:casting_lectern) casts a written Inflame spell automatically. Upstream recipe: three wooden slabs, one bookshelf, purple wool. Inflame consumes smeltable ingredients and creates normal furnace outputs without coal, FE or player mana. Total spell cost limits cadence and complexity (default maximum 25) rather than consuming a resource. You must learn this world's magic vocabulary and prepare a book. Our pinned 2.0.14 build still needs an actual adjacent-chest input/output test; do not promise fully unattended chest smelting until verified.",
+      "description": "A spell can smelt raw iron without coal. Learn the fire action from Portable Smelter or Cheap Trick. Repair Tool supplies the inventory and first matching words. Try touch, fire and those modifiers in your world’s language on an isolated chest with one raw iron. Check the chest and ground for an ingot. Clear nearby flammables first.\n\nFor repeated casts, see The Night Shift. The Casting Lectern takes five wooden slabs, a bookshelf and purple wool. Keep the cost at or below 25 and stop it with redstone. Don’t rely on a chest beside the lectern. Test an inventory spell on a bound coordinate before you build a whole workshop around it.",
       "criterion": {
         "type": "checkmark"
       },
@@ -6611,6 +6611,577 @@
       "icon": "unicornacademy:magical_ferry",
       "overview": false,
       "first_log": false
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Words We Lost",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:paper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "I know every lullaby my people sang before the Shattering. I opened a book this morning and couldn’t read the word for light. Champion, will you help me get it back?\n\nStart with a log, planks, a crafting table, sticks and a wooden pick. Mine eleven cobblestone for a stone pick and furnace. Smelt three raw iron for an iron pick. You can now mine gold and lapis.\n\nChoose a Scriptionary for instructions, a found tome for a spell, or a binder for your own writing. Check this page when you know where you’ll begin. Your words belong to this world. Copy them from its books.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "minecraft:writable_book"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Place for Every Word",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:dictionary",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:feather",
+        "count": 2
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "description": "Lay three leather across the top, three paper across the middle, then an ink sac, gold ingot and feather along the bottom. Cows, three sugar cane, a squid, smelted raw gold and a chicken will do.\n\nRight-click your Scriptionary and choose View Nominomist’s Handbook. Read Casting from Tomes, then Writing Tomes. View Entries is where your definitions go. Keep looking for notes if a later page is missing. The physical Scriptionary earns credit.\n\nRecipes · Scriptionary",
+      "position": [
+        -3.7,
+        2.7
+      ],
+      "icon": "scriptor:dictionary"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Book in an Unknown Hand",
+      "criterion": {
+        "type": "advancement",
+        "id": "scriptor:tome"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:candle",
+        "count": 3
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "description": "Search plains village houses, ruined portals and mineshaft chests for a Worn Tome. The Village Linguist offers another route. Right-click a tome with room in your pack. You’ll trade it for a spellbook. See A Desk for Two to read it safely.\n\nIf you find Magelight, use the book on a bare wall. Look for orange light. Look at that! I knew I’d recognize it when I saw it.\n\nCredit comes from the discovery advancement. Restoring a scrap can trigger it too. If one brought you here, keep looking for a book to cast.\n\nHandbook · Casting from Tomes",
+      "position": [
+        3.7,
+        2.7
+      ],
+      "icon": "scriptor:tome_tier1"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Village Linguist",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:ink_sac",
+        "count": 3
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "description": "Set a Writing Desk where an unemployed adult villager can reach it during working hours. A Desk for Two has the recipe. You can trade before finding any tome. Check for the Nominomist profession. Trade the offered materials to reach level two. A fletcher can buy your sticks for emeralds.\n\nLook for a Worn Tome at a base price of three emeralds. Later offers can take one higher tome and return two of the tier below. Read the arrow before you part with a treasure. Check this lesson after a trade.\n\nHandbook · Nominomist Villagers",
+      "position": [
+        7.4,
+        1.8
+      ],
+      "icon": "minecraft:emerald"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Marginalia",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "A Book in an Unknown Hand",
+      "optional": true,
+      "description": "Right-click a Ragged Spell Scrap to restore a word. Carry your Scriptionary and check View Entries. If a restored page lands in your pack, place it below the Scriptionary in the Writing Desk. Try Run-Down and Intact scraps from richer caches too.\n\nRagged Notes and a Pile of Papers work differently. Use one for a Handbook entry. You can also listen near a casting Evoker from cover and look for an observation. Check this lesson after you’ve found a new word or page. An Identify Scroll has no ordinary recipe.\n\nHandbook · Writing Desk",
+      "position": [
+        3.0,
+        5.3
+      ],
+      "icon": "scriptor:scrap_tier1"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Library Under Siege",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:torch",
+        "count": 16
+      },
+      "depends": "A Book in an Unknown Hand",
+      "optional": true,
+      "description": "Try shipwreck treasure or underwater ruins for an Ancient Tome. The Bound Pickaxe is one possible find. For a Well-Preserved Tome, follow Eyes of Ender to a stronghold library. Combine a pearl with blaze powder for each Eye. Bring spares for the portal. Check your Newbie travel limits before hunting Blazes in a Nether fortress.\n\nLook for Portable Smelter. Its action is the fire word used in Smelt Without Fuel. Check this lesson after opening a tier II or III tome. You can use higher finds immediately.\n\nHandbook · Casting from Tomes",
+      "position": [
+        5.9,
+        7.1
+      ],
+      "icon": "scriptor:tome_tier2"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Last Shelf",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 50,
+        "item": "minecraft:chorus_fruit",
+        "count": 1
+      },
+      "depends": "A Library Under Siege",
+      "optional": true,
+      "description": "Once regular travel is open, fill the empty End Portal frames with Eyes. Take blocks, a bow, a water bucket and food. Shoot the crystals and save your sword for the perch. After the Dragon, use a pearl through an outer gateway. Search End City treasure for an Exquisite Tome. Don’t count on a particular Dragon drop.\n\nCheap Trick carries a fire word. Other finds can teach you about weather, time or combat. Check this lesson after opening a tier IV tome. The four collection advancements track whole sets. You can finish your own project much earlier.\n\nHandbook · Casting from Tomes",
+      "position": [
+        7.4,
+        9.8
+      ],
+      "icon": "scriptor:tome_tier4"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Six Dangerous Titles",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 40,
+        "item": "minecraft:golden_carrot",
+        "count": 1
+      },
+      "depends": "A Library Under Siege",
+      "optional": true,
+      "description": "Desert pyramids, mansions, stronghold libraries and End Cities can hide an Artifact. Approach pyramid treasure from the side and disarm the pressure plate. Inspect the find before using it.\n\nHunger Not offers food. Exalt Me grants village favor. Despair calls rain, Banish Me targets the Nether, Waste Away inflicts Wither and Disappear fires an explosion. Please don’t find out what disappears by pointing it at my village.\n\nCheck this after identifying a find. A safe test can wait for open ground and a clear return route.\n\nHandbook · Artifacts",
+      "position": [
+        5.2,
+        9.8
+      ],
+      "icon": "scriptor:artifact_1"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Desk for Two",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:writing_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:ink_sac",
+        "count": 2
+      },
+      "depends": "A Place for Every Word",
+      "optional": true,
+      "description": "Smelt three sand for glass. Shape three glass into bottles and keep two. Make six wooden slabs from three planks. Dye white wool purple with poppy red and lapis blue.\n\nBottle and paper go at top left and middle. Fill the middle row with slabs. Place purple wool between two more slabs below. The desk earns credit.\n\nOpen it. Put your Scriptionary above a readable book. Right-click a word, describe its effect and check View Entries. Compare books before trusting a guess. I once translated a request for rain as a wedding proposal.\n\nRecipes · Writing Desk",
+      "position": [
+        -3.7,
+        5.3
+      ],
+      "icon": "scriptor:writing_table"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Two Spines, One Stitch",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:spellbook_binder",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "description": "Craft leather, purple wool, a gold ingot and string together. Hunt spiders for string and shear a sheep with two iron made into shears. Mix red and blue dye for purple. This makes two Spellbook Binders. Keep the second for copying or An Entire Shelf in One Hand.\n\nOne binder earns credit. The Mundane Leather Binder in The Lending Library does the opposite job.\n\nRecipes · Spellbook Binder",
+      "position": [
+        0.0,
+        4.5
+      ],
+      "icon": "scriptor:spellbook_binder"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Room for a Sentence",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:writable_spellbook",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:feather",
+        "count": 2
+      },
+      "depends": "Two Spines, One Stitch",
+      "optional": true,
+      "description": "Combine a Spellbook Binder, three paper, a feather and an ink sac. Hold on to the Spellbook and Quill until you get credit. Signing changes the item.\n\nUse the desk from A Desk for Two. Put the Scriptionary on top and the blank book underneath. Click known words to insert them at the cursor. Another route is to sign a vanilla Book and Quill and craft that Written Book with a Spellbook Binder.\n\nHandbook · Writing Tomes",
+      "position": [
+        0.0,
+        7.1
+      ],
+      "icon": "scriptor:writable_spellbook"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "In Your Own Hand",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 35,
+        "item": "minecraft:glow_ink_sac",
+        "count": 1
+      },
+      "depends": "Room for a Sentence",
+      "optional": true,
+      "description": "Start with a safe book you understand. Repeat its subject, action and any modifiers in the same order. For Magelight that means touch, light and orange in your own world’s words. Click Sign. Use the new book and watch the result. Try changing only the color. For movement instead, try Expedite Travel on level ground. Multiple actions need the joining word. Look for the repeated writing in Arcane Graffito.\n\nYou wrote that. Somewhere a child will learn a spell from a book with your name on it.\n\nCheck this after a successful cast. To try a short phrase in chat, stand alone and well fed. Verbal casting can cost hunger and health. Let cooldowns clear and check conditions such as night or rain if a spell fails.\n\nHandbook · Writing Tomes and Verbal Casting",
+      "position": [
+        0.0,
+        10.7
+      ],
+      "icon": "scriptor:spellbook"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Lending Library",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:leather_binder",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "A Desk for Two",
+      "optional": true,
+      "description": "Combine leather, string and a stick for two Mundane Leather Binders. One earns credit. Use one with a readable spellbook to turn it into a Written Book.\n\nMake a backup first. Try a signed original with a Spellbook Binder and three separate pieces of paper in the crafting grid. Inspect the copy and collect the original too. Use an original or a first-generation copy. Crafting a readable spellbook alone salvages only its magical binder. Mind the result slot.\n\nRecipes · Mundane Leather Binder and Spellbook Cloning",
+      "position": [
+        -5.9,
+        8.0
+      ],
+      "icon": "scriptor:leather_binder"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "For Your Eyes Only",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:purple_dye",
+        "count": 2
+      },
+      "depends": "The Lending Library",
+      "optional": true,
+      "description": "Dye a readable copy. Purple restores the ordinary cover. A glow ink sac from a glow squid turns it into an obfuscated book and conceals the writing on the desk. Use the spare from In Your Own Hand if you have it.\n\nTest your hidden book with a harmless spell. Keep your readable original somewhere safe. Check this after comparing the two on the desk. A secret is terribly difficult to teach twice.\n\nHandbook · Spellbook Obfuscation",
+      "position": [
+        -7.4,
+        10.7
+      ],
+      "icon": "scriptor:obfuscated_spellbook"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "An Entire Shelf in One Hand",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:book_of_books",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:item_frame",
+        "count": 2
+      },
+      "depends": "Two Spines, One Stitch",
+      "optional": true,
+      "description": "Fill the outer columns with six leather. Put a Spellbook Binder between two string in the middle column. The Book of Books earns credit.\n\nIn inventory, pick up a spellbook and right-click it onto the collection. Add another. Hold the collection and sneak while scrolling to change spells. Try a safe one. Right-click with an empty cursor in inventory to remove a book.\n\nHandbook · Book of Books",
+      "position": [
+        -2.2,
+        8.0
+      ],
+      "icon": "scriptor:book_of_books"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "One Good Turn",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:unwritten_scroll",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:string",
+        "count": 3
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "description": "Smelt raw copper. Combine one ingot with paper and string for two blank Spell Scrolls. The blank earns credit. The written version has the same name, so check before signing both.\n\nPut the Scriptionary above a blank scroll at the Writing Desk. Insert a familiar short spell and sign it. Use it once and watch it disappear. Save the other for a friend who hasn’t learned your words yet.\n\nHandbook · Scrolls",
+      "position": [
+        -3.7,
+        11.6
+      ],
+      "icon": "scriptor:unwritten_scroll"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Spell in the Steel",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:iron_nugget",
+        "count": 2
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "description": "Make an anvil from three iron blocks and four ingots. Put a spare uninscribed item on the left and a written spellbook on the right. Budget five levels beyond any other charge. Read the result before taking it. Start with a harmless use spell on a spare tool.\n\nA weapon can carry a spell triggered by a hit. Armor can respond when you take damage. Match the subject to the event and test away from friends. Check this after you’ve seen your inscription work. A second book won’t overwrite the first.\n\nHandbook · Inscribing Items",
+      "position": [
+        -4.4,
+        15.1
+      ],
+      "icon": "minecraft:anvil"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Borrowed Time",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:bread",
+        "count": 4
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "description": "Tier II can teach Bound Blade, Bound Axe, Bound Shovel or Bound Pickaxe. Use the book with room in your pack. Try the tool on an ordinary target and watch it fade. Compare a longer spell with a stronger one. Duration buys time and strength affects what you can harvest.\n\nCheck after using a temporary tool. Take a real pick underground too. I’d prefer your last few seconds of magic didn’t have to get you home.\n\nHandbook · Casting from Tomes",
+      "position": [
+        2.2,
+        9.8
+      ],
+      "icon": "scriptor:bound_pickaxe"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Where the Path Divides",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:chalk",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:calcite",
+        "count": 6
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "description": "Stack two calcite to make Chalk. No geode nearby? Combine cobblestone, sand and two bone meal for two calcite. The Chalk earns credit.\n\nName chalk at an anvil for each world word. Write a safe spell on flat ground, one word per block, edge to edge. Use the first word. Watch the last block for the effect. Branch after a shared subject into two separate actions and check both ends. Keep the arms apart. Use a Scriptionary on a chalk word for a rubbing.\n\nHandbook · Chalk and Engravings",
+      "position": [
+        4.4,
+        15.1
+      ],
+      "icon": "scriptor:chalk"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Around the Corner",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:redirect_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:target",
+        "count": 1
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "description": "Pack seven planks around central glass with an amethyst shard at top middle. Mine a mature cluster in a geode and leave the budding block intact. You get eight redirection blocks. One earns credit.\n\nAim the bright face at a safe backstop. Send a harmless projectile spell into the crystal from the side. It should leave along the bright face. Try a second turn. Keep people clear until you know where both shots go.\n\nHandbook · Crystal of Redirection",
+      "position": [
+        7.4,
+        14.2
+      ],
+      "icon": "scriptor:redirect_crystal"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Night Shift",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:casting_lectern",
+        "count": 1
+      },
+      "reward": {
+        "xp": 35,
+        "item": "minecraft:lever",
+        "count": 1
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "description": "Sandwich three books between six planks for a bookshelf. Put three wooden slabs across the top, the shelf at center and purple wool between two slabs below. The Casting Lectern earns credit.\n\nPower it with a lever to pause. Insert a simple book such as Self with Haste. Switch off power. A directed spell aims behind the book. For a self spell, add the focus in Within Earshot so it can reach you. Power it again to stop. Empty-hand use retrieves the book.\n\nA spell above the usual cost of 25 stalls and retries. Remove modifiers. No fuel is needed. For smelting see Smelt Without Fuel in Tips.\n\nHandbook · Casting Lecterns",
+      "position": [
+        0.0,
+        16.0
+      ],
+      "icon": "scriptor:casting_lectern"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Choose a Listener",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": "The Night Shift",
+      "optional": true,
+      "description": "Surround an amethyst shard with eight redstone dust. Mine the ore with an iron pick. The plain Casting Crystal earns credit. Choose one of the four branches before spending it. You need a separate crystal for each focus you keep.\n\nUse a finished crystal on the paused lectern. It changes what self means and which inventory a spell can reach. Empty-hand use can recover the book and then the focus. Check both before switching.\n\nRecipes · Casting Crystal and the four tags",
+      "position": [
+        0.0,
+        18.7
+      ],
+      "icon": "scriptor:casting_crystal"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Quiet Pasture",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:animal_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:carrot",
+        "count": 6
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "description": "Craft a piece of paper, ink sac and egg into an Animal Tag. Combine it with a Casting Crystal. The Animal-Focused Crystal earns credit.\n\nFence off one pasture and lure a pig with a carrot. Pause the lectern, apply the crystal and give it a harmless self spell with a visible effect. Restart it. Watch the cow and compare one well outside sixteen blocks. This focus follows nearby animals automatically. There’s no individual binding to reset.\n\nHandbook · Casting Crystals",
+      "position": [
+        -6.7,
+        21.4
+      ],
+      "icon": "scriptor:animal_casting_crystal"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Other Side of the Block",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:coordinate_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:barrel",
+        "count": 2
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "description": "Use paper, an ink sac and blue wool for a Coordinate Tag. Combine it with a Casting Crystal. The finished crystal earns credit.\n\nUse the crystal on top of a support block to aim at the underside of the space above it. Begin with just one position within sixteen blocks of the lectern. Apply the focus, then try a simple self spell. Check the targeted space. A focus holds up to four positions. Craft it alone to clear them.\n\nHandbook · Casting Crystals",
+      "position": [
+        -3.0,
+        22.2
+      ],
+      "icon": "scriptor:coordinate_casting_crystal"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Within Earshot",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:player_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "description": "Smelt cactus for green dye and mix it with blue. Dye white wool cyan. Craft that wool with paper and an ink sac for a Player Tag. Add a Casting Crystal. The Player-Focused Crystal earns credit.\n\nUse the unbound crystal on yourself, then on the paused lectern. Try Hasten Mining from a Worn Tome, or write its self and haste words without the extra duration. Look for Haste while nearby. Step well beyond sixteen blocks and let it wear off, then come back. Craft the crystal alone to clear its binding.\n\nHandbook · Casting Crystals",
+      "position": [
+        3.0,
+        22.2
+      ],
+      "icon": "scriptor:player_casting_crystal"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Everyone in the Room",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:mob_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:oak_fence",
+        "count": 8
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "description": "Combine rotten flesh, paper and an ink sac for a Mob Tag. Add a Casting Crystal. The Mob-Focused Crystal earns credit.\n\nThis one can reach every mob within sixteen blocks. Fence the test area, pause the lectern and choose a harmless, visible self effect. Apply the focus. Restart briefly and compare with The Quiet Pasture. Power down before removing the book. Keep your friends and pets outside the test area.\n\nHandbook · Casting Crystals",
+      "position": [
+        6.7,
+        21.4
+      ],
+      "icon": "scriptor:mob_casting_crystal"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Light Left On",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 60,
+        "item": "minecraft:soul_lantern",
+        "count": 2
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "description": "After the Shattering I used to count the lit windows on the way home. Tonight there’s one more.\n\nBuild a working station of your own. Try the setup from Within Earshot and a short self spell such as Haste. Watch it return after a cooldown. Stop it with redstone, wait for the effect to expire and start it again.\n\nFor a harder trial, look for Underwater Build Prep in a Worn Tome. It uses redstone. Try the book on dry land with one dust. Compare the stack before and after. Try a missing ingredient, then restore it. If the focus can’t reach your supplies, make the comparison by hand. A chest beside a bare lectern is unreliable.\n\nCheck this when your station works twice. Leave the light on for me, champion.\n\nHandbook · Casting Lecterns and Writing Tomes",
+      "position": [
+        0.0,
+        24.9
+      ],
+      "icon": "minecraft:lantern"
     }
   ]
 }
