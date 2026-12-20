@@ -1,0 +1,106 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+hexcasting:abacus	minecraft:crafting_shaped	hexcasting:abacus*1	3×(minecraft:amethyst_shard) + 2×(minecraft:stick) + 4×(#minecraft:planks)	-
+hexcasting:ageing_scroll_paper_lantern	minecraft:crafting_shapeless	hexcasting:ancient_scroll_paper_lantern*8	ingredients=#c:dyes/brown + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern + ingredients=hexcasting:scroll_paper_lantern	-
+hexcasting:akashic_bookshelf	minecraft:crafting_shaped	hexcasting:akashic_bookshelf*1	3×(minecraft:book) + 4×(#hexcasting:edified_logs) + 2×(#hexcasting:edified_planks)	-
+hexcasting:akashic_connector	minecraft:crafting_shaped	hexcasting:akashic_connector*4	1×(hexcasting:amethyst_dust) + 1×(minecraft:amethyst_shard) + 1×(hexcasting:charged_amethyst) + 4×(#hexcasting:edified_logs) + 2×(#hexcasting:edified_planks)	-
+hexcasting:amethyst_dust_from_shard	minecraft:crafting_shapeless	hexcasting:amethyst_dust*4	ingredients=minecraft:amethyst_shard	-
+hexcasting:amethyst_dust_packing	minecraft:crafting_shaped	hexcasting:amethyst_dust_block*1	4×(hexcasting:amethyst_dust)	-
+hexcasting:amethyst_dust_unpacking	minecraft:crafting_shapeless	hexcasting:amethyst_dust*4	ingredients=hexcasting:amethyst_dust_block	-
+hexcasting:amethyst_sconce	minecraft:crafting_shaped	hexcasting:amethyst_sconce*4	1×(#c:ingots/copper) + 1×(hexcasting:charged_amethyst)	-
+hexcasting:amethyst_tiles	minecraft:crafting_shaped	hexcasting:amethyst_tiles*8	4×(minecraft:amethyst_block) + 4×(minecraft:amethyst_block) + 1×(hexcasting:amethyst_dust)	-
+hexcasting:ancient_scroll_paper	minecraft:crafting_shapeless	hexcasting:ancient_scroll_paper*8	ingredients=#c:dyes/brown + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper + ingredients=hexcasting:scroll_paper	-
+hexcasting:ancient_scroll_paper_lantern	minecraft:crafting_shaped	hexcasting:ancient_scroll_paper_lantern*1	1×(minecraft:torch) + 1×(hexcasting:ancient_scroll_paper)	-
+hexcasting:artifact	minecraft:crafting_shaped	hexcasting:artifact*1	1×(hexcasting:charged_amethyst) + 1×(#minecraft:creeper_drop_music_discs) + 3×(#c:ingots/gold)	-
+hexcasting:brainsweep/akashic_record	hexcasting:brainsweep	hexcasting:akashic_record*1	blockIn=hexcasting:akashic_connector	-
+hexcasting:brainsweep/budding_amethyst	hexcasting:brainsweep	minecraft:budding_amethyst*1	blockIn=minecraft:amethyst_block	-
+hexcasting:brainsweep/directrix_redstone	hexcasting:brainsweep	hexcasting:directrix/redstone*1	blockIn=hexcasting:directrix/empty	-
+hexcasting:brainsweep/impetus_look	hexcasting:brainsweep	hexcasting:impetus/look*1	blockIn=hexcasting:impetus/empty	-
+hexcasting:brainsweep/impetus_rightclick	hexcasting:brainsweep	hexcasting:impetus/rightclick*1	blockIn=hexcasting:impetus/empty	-
+hexcasting:brainsweep/impetus_storedplayer	hexcasting:brainsweep	hexcasting:impetus/redstone*1	blockIn=hexcasting:impetus/empty	-
+hexcasting:brainsweep/quench_allay	hexcasting:brainsweep	hexcasting:quenched_allay*1	blockIn=minecraft:amethyst_block	-
+hexcasting:cypher	minecraft:crafting_shaped	hexcasting:cypher*1	4×(#c:ingots/copper) + 1×(hexcasting:amethyst_dust)	-
+hexcasting:decompose_quenched_shard/charged	minecraft:crafting_shapeless	hexcasting:charged_amethyst*4	ingredients=hexcasting:quenched_allay_shard + ingredients=hexcasting:charged_amethyst	-
+hexcasting:decompose_quenched_shard/dust	minecraft:crafting_shapeless	hexcasting:amethyst_dust*31	ingredients=hexcasting:quenched_allay_shard + ingredients=hexcasting:amethyst_dust	-
+hexcasting:decompose_quenched_shard/shard	minecraft:crafting_shapeless	minecraft:amethyst_shard*7	ingredients=hexcasting:quenched_allay_shard + ingredients=minecraft:amethyst_shard	-
+hexcasting:default_colorizer	minecraft:crafting_shaped	hexcasting:default_colorizer*1	4×(hexcasting:amethyst_dust) + 4×(hexcasting:amethyst_dust) + 1×(minecraft:copper_ingot)	-
+hexcasting:directrix/empty	minecraft:crafting_shaped	hexcasting:directrix/empty*1	1×(hexcasting:charged_amethyst) + 2×(minecraft:comparator) + 2×(minecraft:observer) + 4×(hexcasting:slate_block)	-
+hexcasting:dye_colorizer_black	minecraft:crafting_shaped	hexcasting:dye_colorizer_black*1	1×(minecraft:black_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_blue	minecraft:crafting_shaped	hexcasting:dye_colorizer_blue*1	1×(minecraft:blue_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_brown	minecraft:crafting_shaped	hexcasting:dye_colorizer_brown*1	1×(minecraft:brown_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_cyan	minecraft:crafting_shaped	hexcasting:dye_colorizer_cyan*1	1×(minecraft:cyan_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_gray	minecraft:crafting_shaped	hexcasting:dye_colorizer_gray*1	1×(minecraft:gray_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_green	minecraft:crafting_shaped	hexcasting:dye_colorizer_green*1	1×(minecraft:green_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_light_blue	minecraft:crafting_shaped	hexcasting:dye_colorizer_light_blue*1	1×(minecraft:light_blue_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_light_gray	minecraft:crafting_shaped	hexcasting:dye_colorizer_light_gray*1	1×(minecraft:light_gray_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_lime	minecraft:crafting_shaped	hexcasting:dye_colorizer_lime*1	1×(minecraft:lime_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_magenta	minecraft:crafting_shaped	hexcasting:dye_colorizer_magenta*1	1×(minecraft:magenta_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_orange	minecraft:crafting_shaped	hexcasting:dye_colorizer_orange*1	1×(minecraft:orange_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_pink	minecraft:crafting_shaped	hexcasting:dye_colorizer_pink*1	1×(minecraft:pink_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_purple	minecraft:crafting_shaped	hexcasting:dye_colorizer_purple*1	1×(minecraft:purple_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_red	minecraft:crafting_shaped	hexcasting:dye_colorizer_red*1	1×(minecraft:red_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_white	minecraft:crafting_shaped	hexcasting:dye_colorizer_white*1	1×(minecraft:white_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dye_colorizer_yellow	minecraft:crafting_shaped	hexcasting:dye_colorizer_yellow*1	1×(minecraft:yellow_dye) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:dynamicseal_focus	hexcasting:seal_focus	-	-	-
+hexcasting:dynamicseal_spellbook	hexcasting:seal_spellbook	-	-	-
+hexcasting:edified_button	minecraft:crafting_shapeless	hexcasting:edified_button*1	ingredients=#hexcasting:edified_planks	-
+hexcasting:edified_door	minecraft:crafting_shaped	hexcasting:edified_door*3	6×(#hexcasting:edified_planks)	-
+hexcasting:edified_fence	minecraft:crafting_shaped	hexcasting:edified_fence*3	2×(minecraft:stick) + 4×(#hexcasting:edified_planks)	-
+hexcasting:edified_fence_gate	minecraft:crafting_shaped	hexcasting:edified_fence_gate*1	4×(minecraft:stick) + 2×(#hexcasting:edified_planks)	-
+hexcasting:edified_panel	minecraft:crafting_shaped	hexcasting:edified_panel*8	4×(#hexcasting:edified_planks) + 4×(#hexcasting:edified_planks)	-
+hexcasting:edified_planks	minecraft:crafting_shapeless	hexcasting:edified_planks*4	ingredients=#hexcasting:edified_logs	-
+hexcasting:edified_pressure_plate	minecraft:crafting_shaped	hexcasting:edified_pressure_plate*1	2×(#hexcasting:edified_planks)	-
+hexcasting:edified_slab	minecraft:crafting_shaped	hexcasting:edified_slab*6	3×(#hexcasting:edified_planks)	-
+hexcasting:edified_stairs	minecraft:crafting_shaped	hexcasting:edified_stairs*4	6×(#hexcasting:edified_planks)	-
+hexcasting:edified_tile	minecraft:crafting_shaped	hexcasting:edified_tile*6	6×(#hexcasting:edified_planks)	-
+hexcasting:edified_trapdoor	minecraft:crafting_shaped	hexcasting:edified_trapdoor*2	6×(#hexcasting:edified_planks)	-
+hexcasting:edified_wood	minecraft:crafting_shaped	hexcasting:edified_wood*3	4×(hexcasting:edified_log)	-
+hexcasting:focus	minecraft:crafting_shaped	hexcasting:focus*1	1×(hexcasting:charged_amethyst) + 4×(#c:dusts/glowstone) + 2×(#c:leathers) + 2×(minecraft:paper)	-
+hexcasting:focus_rotated	minecraft:crafting_shaped	hexcasting:focus*1	1×(hexcasting:charged_amethyst) + 4×(#c:dusts/glowstone) + 2×(#c:leathers) + 2×(minecraft:paper)	-
+hexcasting:impetus/empty	minecraft:crafting_shaped	hexcasting:impetus/empty*1	1×(hexcasting:charged_amethyst) + 2×(minecraft:iron_bars) + 2×(minecraft:purpur_block) + 4×(hexcasting:slate_block)	-
+hexcasting:jeweler_hammer	minecraft:crafting_shaped	hexcasting:jeweler_hammer*1	1×(minecraft:amethyst_shard) + 1×(#c:ingots/iron) + 1×(#c:nuggets/iron) + 2×(minecraft:stick | #c:rods/wooden)	-
+hexcasting:lens	minecraft:crafting_shaped	hexcasting:lens*1	4×(minecraft:glass) + 1×(hexcasting:amethyst_dust)	-
+hexcasting:patchi_book	minecraft:crafting_shapeless	patchouli:guide_book*1	ingredients=minecraft:book + ingredients=hexcasting:amethyst_dust	-
+hexcasting:pride_colorizer_agender	minecraft:crafting_shaped	hexcasting:pride_colorizer_agender*1	1×(minecraft:glass) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_aroace	minecraft:crafting_shaped	hexcasting:pride_colorizer_aroace*1	1×(minecraft:wheat_seeds) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_aromantic	minecraft:crafting_shaped	hexcasting:pride_colorizer_aromantic*1	1×(minecraft:arrow) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_asexual	minecraft:crafting_shaped	hexcasting:pride_colorizer_asexual*1	1×(minecraft:bread) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_bisexual	minecraft:crafting_shaped	hexcasting:pride_colorizer_bisexual*1	1×(minecraft:wheat) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_demiboy	minecraft:crafting_shaped	hexcasting:pride_colorizer_demiboy*1	1×(minecraft:raw_iron) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_demigirl	minecraft:crafting_shaped	hexcasting:pride_colorizer_demigirl*1	1×(minecraft:raw_copper) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_gay	minecraft:crafting_shaped	hexcasting:pride_colorizer_gay*1	1×(minecraft:stone_brick_wall) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_genderfluid	minecraft:crafting_shaped	hexcasting:pride_colorizer_genderfluid*1	1×(minecraft:water_bucket) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_genderqueer	minecraft:crafting_shaped	hexcasting:pride_colorizer_genderqueer*1	1×(minecraft:glass_bottle) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_intersex	minecraft:crafting_shaped	hexcasting:pride_colorizer_intersex*1	1×(minecraft:azalea) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_lesbian	minecraft:crafting_shaped	hexcasting:pride_colorizer_lesbian*1	1×(minecraft:honeycomb) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_nonbinary	minecraft:crafting_shaped	hexcasting:pride_colorizer_nonbinary*1	1×(minecraft:moss_block) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_plural	minecraft:crafting_shaped	hexcasting:pride_colorizer_plural*1	1×(minecraft:repeater) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:pride_colorizer_transgender	minecraft:crafting_shaped	hexcasting:pride_colorizer_transgender*1	1×(minecraft:egg) + 4×(hexcasting:amethyst_dust)	-
+hexcasting:scroll	minecraft:crafting_shaped	hexcasting:scroll*1	1×(hexcasting:amethyst_dust) + 8×(minecraft:paper)	-
+hexcasting:scroll_medium	minecraft:crafting_shaped	hexcasting:scroll_medium*1	1×(hexcasting:amethyst_dust) + 4×(minecraft:paper)	-
+hexcasting:scroll_paper	minecraft:crafting_shaped	hexcasting:scroll_paper*8	4×(minecraft:paper) + 4×(minecraft:paper) + 1×(minecraft:amethyst_shard)	-
+hexcasting:scroll_paper_lantern	minecraft:crafting_shaped	hexcasting:scroll_paper_lantern*1	1×(minecraft:torch) + 1×(hexcasting:scroll_paper)	-
+hexcasting:scroll_small	minecraft:crafting_shaped	hexcasting:scroll_small*1	1×(hexcasting:amethyst_dust) + 1×(minecraft:paper)	-
+hexcasting:slate	minecraft:crafting_shaped	hexcasting:slate*6	1×(hexcasting:amethyst_dust) + 3×(minecraft:deepslate)	-
+hexcasting:slate_block	minecraft:crafting_shaped	hexcasting:slate_block*8	4×(minecraft:deepslate) + 4×(minecraft:deepslate) + 1×(hexcasting:amethyst_dust)	-
+hexcasting:slate_block_from_slates	minecraft:crafting_shaped	hexcasting:slate_block*1	2×(hexcasting:slate)	-
+hexcasting:spellbook	minecraft:crafting_shaped	hexcasting:spellbook*1	3×(hexcasting:charged_amethyst) + 2×(minecraft:writable_book) + 1×(minecraft:chorus_fruit) + 3×(#c:nuggets/gold)	-
+hexcasting:staff/acacia	minecraft:crafting_shaped	hexcasting:staff/acacia*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:acacia_planks)	-
+hexcasting:staff/bamboo	minecraft:crafting_shaped	hexcasting:staff/bamboo*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:bamboo_planks)	-
+hexcasting:staff/birch	minecraft:crafting_shaped	hexcasting:staff/birch*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:birch_planks)	-
+hexcasting:staff/cherry	minecraft:crafting_shaped	hexcasting:staff/cherry*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:cherry_planks)	-
+hexcasting:staff/crimson	minecraft:crafting_shaped	hexcasting:staff/crimson*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:crimson_planks)	-
+hexcasting:staff/dark_oak	minecraft:crafting_shaped	hexcasting:staff/dark_oak*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:dark_oak_planks)	-
+hexcasting:staff/edified	minecraft:crafting_shaped	hexcasting:staff/edified*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(hexcasting:edified_planks)	-
+hexcasting:staff/jungle	minecraft:crafting_shaped	hexcasting:staff/jungle*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:jungle_planks)	-
+hexcasting:staff/mangrove	minecraft:crafting_shaped	hexcasting:staff/mangrove*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:mangrove_planks)	-
+hexcasting:staff/mindsplice	minecraft:crafting_shaped	hexcasting:staff/mindsplice*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(#hexcasting:brainswept_circle_components)	-
+hexcasting:staff/oak	minecraft:crafting_shaped	hexcasting:staff/oak*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:oak_planks)	-
+hexcasting:staff/quenched	minecraft:crafting_shaped	hexcasting:staff/quenched*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(hexcasting:quenched_allay_shard)	-
+hexcasting:staff/spruce	minecraft:crafting_shaped	hexcasting:staff/spruce*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:spruce_planks)	-
+hexcasting:staff/warped	minecraft:crafting_shaped	hexcasting:staff/warped*1	1×(hexcasting:charged_amethyst) + 3×(minecraft:stick) + 1×(minecraft:warped_planks)	-
+hexcasting:stonecutting/amethyst_tiles	minecraft:stonecutting	hexcasting:amethyst_tiles*1	ingredient=minecraft:amethyst_block	-
+hexcasting:stripped_edified_wood	minecraft:crafting_shaped	hexcasting:stripped_edified_wood*3	4×(hexcasting:stripped_edified_log)	-
+hexcasting:sub_sandwich	minecraft:crafting_shaped	hexcasting:sub_sandwich*1	1×(minecraft:amethyst_shard) + 1×(minecraft:bread) + 1×(minecraft:cooked_beef) + 1×(minecraft:stick)	-
+hexcasting:thought_knot	minecraft:crafting_shapeless	hexcasting:thought_knot*1	ingredients=hexcasting:amethyst_dust + ingredients=minecraft:string	-
+hexcasting:trinket	minecraft:crafting_shaped	hexcasting:trinket*1	4×(#c:ingots/iron) + 1×(minecraft:amethyst_shard)	-
+hexcasting:uuid_colorizer	minecraft:crafting_shaped	hexcasting:uuid_colorizer*1	4×(hexcasting:amethyst_dust) + 4×(hexcasting:amethyst_dust) + 1×(minecraft:amethyst_shard)	-

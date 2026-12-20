@@ -5,25 +5,292 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:pink_tulip" }
 	id: "544D203000300000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0203000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 13.0d
+			width: 42.0d
+			height: 42.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000300001"
-			icon: { id: "minecraft:pink_tulip" }
+			icon: { id: "botania:lexicon" }
 			optional: true
 			rewards: [
 				{ id: "544D903000300001", type: "xp", xp: 2 }
-				{ id: "544DA03000300002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000300002", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403000300001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: 2.2d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0203000002"
+			icon: { id: "botania:pure_daisy" }
+			dependencies: ["544D303000300001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000002", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000002", type: "item", item: { id: "botania:pure_daisy", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 2.6d
+		}
+		{
+			id: "544D7C0203000003"
+			icon: { id: "botania:endoflame" }
+			dependencies: ["544D7C0203000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000003", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000003", type: "item", item: { id: "botania:endoflame", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 5.2d
+		}
+		{
+			id: "544D7C0203000004"
+			icon: { id: "botania:mana_pool" }
+			dependencies: ["544D7C0203000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000004", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000004", type: "item", item: { id: "botania:mana_pool", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 7.8d
+		}
+		{
+			id: "544D7C0203000005"
+			icon: { id: "botania:runic_altar" }
+			dependencies: ["544D7C0203000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000005", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000005", type: "item", item: { id: "botania:runic_altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -9.0d
+			y: 10.4d
+		}
+		{
+			id: "544D7C0203000006"
+			icon: { id: "botania:mana_tablet" }
+			dependencies: ["544D7C0203000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000006", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000006", type: "checkmark" }
+			]
+			x: 4.5d
+			y: 10.4d
+		}
+		{
+			id: "544D7C0203000007"
+			icon: { id: "botania:hopperhock" }
+			dependencies: ["544D7C0203000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000007", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000007", type: "checkmark" }
+			]
+			x: -13.5d
+			y: 13.0d
+		}
+		{
+			id: "544D7C0203000008"
+			icon: { id: "botania:terrasteel_ingot" }
+			dependencies: ["544D7C0203000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000008", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000008", type: "item", item: { id: "botania:terrasteel_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -4.5d
+			y: 13.0d
+		}
+		{
+			id: "544D7C0203000009"
+			icon: { id: "botania:elementium_ingot" }
+			dependencies: ["544D7C0203000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000009", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000009", type: "item", item: { id: "botania:elementium_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -4.5d
+			y: 15.6d
+		}
+		{
+			id: "544D7C020300000A"
+			icon: { id: "botania:corporea_spark" }
+			dependencies: ["544D7C0203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C020500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C020600000A", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C020400000A", type: "checkmark" }
+			]
+			x: -9.0d
+			y: 18.2d
+		}
+		{
+			id: "544D7C020300000B"
+			icon: { id: "botania:life_essence" }
+			dependencies: ["544D7C0203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C020500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C020600000B", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C020400000B", type: "checkmark" }
+			]
+			x: -4.5d
+			y: 18.2d
+		}
+		{
+			id: "544D7C020300000C"
+			icon: { id: "botania:gaia_ingot" }
+			dependencies: ["544D7C020300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D7C020500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C020600000C", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C020400000C", type: "checkmark" }
+			]
+			x: -4.5d
+			y: 20.8d
+		}
+		{
+			id: "544D7C020300000D"
+			icon: { id: "extrabotany:bellflower" }
+			dependencies: ["544D7C0203000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C020500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C020600000D", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C020400000D", type: "checkmark" }
+			]
+			x: 9.0d
+			y: 11.4d
+		}
+		{
+			id: "544D7C020300000E"
+			icon: { id: "extrabotany:challenge_ticket" }
+			dependencies: ["544D7C020300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C020500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C020600000E", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C020400000E", type: "checkmark" }
+			]
+			x: -4.5d
+			y: 23.4d
+		}
+		{
+			id: "544D7C020300000F"
+			icon: { id: "extrabotany:nature_orb" }
+			dependencies: ["544D7C0203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C020500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C020600000F", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C020400000F", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 18.2d
+		}
+		{
+			id: "544D7C0203000010"
+			icon: { id: "extrabotany:voidcaller" }
+			dependencies: ["544D7C020300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000010", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0206000010", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0204000010", type: "checkmark" }
+			]
+			x: -4.5d
+			y: 26.0d
+		}
+		{
+			id: "544D7C0203000011"
+			icon: { id: "botania:mana_fluxfield" }
+			dependencies: ["544D7C0203000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0205000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0206000011", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0204000011", type: "item", item: { id: "botania:mana_fluxfield", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 13.5d
+			y: 10.4d
 		}
 	]
 }

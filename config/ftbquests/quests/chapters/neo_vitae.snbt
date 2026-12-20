@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:redstone" }
 	id: "544D203000E00000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0D03000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 13.0d
+			width: 42.0d
+			height: 42.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 13
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000E00001"
-			icon: { id: "minecraft:redstone" }
+			icon: { id: "neovitae:guide_book" }
 			optional: true
 			rewards: [
 				{ id: "544D903000E00001", type: "xp", xp: 2 }
-				{ id: "544DA03000E00002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000E00002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,342 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0D03000002"
+			icon: { id: "neovitae:ara_vitae" }
+			dependencies: ["544D303000E00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000002", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000002", type: "item", item: { id: "neovitae:ara_vitae", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.6d
+		}
+		{
+			id: "544D7C0D03000003"
+			icon: { id: "neovitae:blood_orb_weak" }
+			dependencies: ["544D7C0D03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000003", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000003", type: "item", item: { id: "neovitae:blood_orb_weak", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 5.2d
+		}
+		{
+			id: "544D7C0D03000004"
+			icon: { id: "neovitae:tabula_vitae" }
+			dependencies: ["544D7C0D03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000004", type: "item", item: { id: "minecraft:cobbled_deepslate", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000004", type: "item", item: { id: "neovitae:tabula_vitae", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 7.8d
+		}
+		{
+			id: "544D7C0D03000005"
+			icon: { id: "neovitae:blood_orb_apprentice" }
+			dependencies: ["544D7C0D03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000005", type: "item", item: { id: "minecraft:white_dye", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000005", type: "item", item: { id: "neovitae:blood_orb_apprentice", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 10.4d
+		}
+		{
+			id: "544D7C0D03000006"
+			icon: { id: "neovitae:arcane_scribe_tool" }
+			dependencies: ["544D7C0D03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000006", type: "item", item: { id: "minecraft:gunpowder", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000006", type: "item", item: { id: "neovitae:arcane_scribe_tool", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -14.5d
+			y: 12.4d
+		}
+		{
+			id: "544D7C0D03000007"
+			icon: { id: "neovitae:raw_spiritus" }
+			dependencies: ["544D7C0D03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000007", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000007", type: "item", item: { id: "neovitae:raw_spiritus", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -10.0d
+			y: 14.2d
+		}
+		{
+			id: "544D7C0D03000008"
+			icon: { id: "neovitae:hellfire_forge" }
+			dependencies: ["544D7C0D03000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000008", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000008", type: "item", item: { id: "neovitae:hellfire_forge", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -10.0d
+			y: 17.2d
+		}
+		{
+			id: "544D7C0D03000009"
+			icon: { id: "neovitae:master_ritual_stone" }
+			dependencies: ["544D7C0D03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000009", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000009", type: "checkmark" }
+			]
+			x: -2.6d
+			y: 13.0d
+		}
+		{
+			id: "544D7C0D0300000A"
+			icon: { id: "minecraft:hopper" }
+			dependencies: ["544D7C0D03000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D0600000A", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D0400000A", type: "checkmark" }
+			]
+			x: -5.0d
+			y: 16.3d
+		}
+		{
+			id: "544D7C0D0300000B"
+			icon: { id: "neovitae:weak_tau" }
+			dependencies: ["544D7C0D03000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D0600000B", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D0400000B", type: "checkmark" }
+			]
+			x: 3.5d
+			y: 15.6d
+		}
+		{
+			id: "544D7C0D0300000C"
+			icon: { id: "neovitae:weak_blood_shard" }
+			dependencies: ["544D7C0D0300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D0600000C", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D0400000C", type: "item", item: { id: "neovitae:weak_blood_shard", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 3.5d
+			y: 18.2d
+		}
+		{
+			id: "544D7C0D0300000D"
+			icon: { id: "neovitae:sentient_sword" }
+			dependencies: ["544D7C0D0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D0600000D", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D0400000D", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 20.4d
+		}
+		{
+			id: "544D7C0D0300000E"
+			icon: { id: "neovitae:vitae_link" }
+			dependencies: ["544D7C0D0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D0600000E", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D0400000E", type: "checkmark" }
+			]
+			x: -1.0d
+			y: 22.4d
+		}
+		{
+			id: "544D7C0D0300000F"
+			icon: { id: "neovitae:simple_key" }
+			dependencies: ["544D7C0D0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D0600000F", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D0400000F", type: "checkmark" }
+			]
+			x: 3.5d
+			y: 20.8d
+		}
+		{
+			id: "544D7C0D03000010"
+			icon: { id: "neovitae:ingot_hellforged" }
+			dependencies: ["544D7C0D0300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000010", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000010", type: "checkmark" }
+			]
+			x: 3.5d
+			y: 23.4d
+		}
+		{
+			id: "544D7C0D03000011"
+			icon: { id: "neovitae:blood_orb_transcendent" }
+			dependencies: ["544D7C0D03000010"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000011", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0D06000011", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0D04000011", type: "item", item: { id: "neovitae:blood_orb_transcendent", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 1.8d
+			y: 26.0d
+		}
+		{
+			id: "544D7C0D03000012"
+			icon: { id: "neovitae:alchemy_flask" }
+			dependencies: ["544D7C0D03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000012", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000012", type: "checkmark" }
+			]
+			x: 15.8d
+			y: 13.0d
+		}
+		{
+			id: "544D7C0D03000013"
+			icon: { id: "neovitae:athanor" }
+			dependencies: ["544D7C0D0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000013", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000013", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000013", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 22.4d
+		}
+		{
+			id: "544D7C0D03000014"
+			icon: { id: "minecraft:nether_star" }
+			dependencies: ["544D7C0D03000010"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000014", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0D06000014", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0D04000014", type: "checkmark" }
+			]
+			x: 5.2d
+			y: 26.0d
+		}
+		{
+			id: "544D7C0D03000015"
+			icon: { id: "neovitae:teleposer" }
+			dependencies: ["544D7C0D0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000015", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000015", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000015", type: "checkmark" }
+			]
+			x: 11.0d
+			y: 20.4d
+		}
+		{
+			id: "544D7C0D03000016"
+			icon: { id: "neovitae:crystallarium_maleficum" }
+			dependencies: ["544D7C0D03000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0D05000016", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0D06000016", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0D04000016", type: "checkmark" }
+			]
+			x: -10.0d
+			y: 20.4d
 		}
 	]
 }

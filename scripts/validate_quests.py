@@ -118,9 +118,16 @@ def main() -> None:
     ensure(len(ars_rows) in (49, 82), "Unexpected Ars chapter size")
     ars_v5 = len(ars_rows) == 82
     ars_delta = len(ars_rows) - 49
+    magic = json.loads((ROOT / "manifest/magic_walkthroughs.json").read_text(encoding="utf-8"))
+    magic_counts = {name: spec["count"] for name, spec in magic.items()}
+    ensure(set(magic) == {c["name"] for c in chapters_spec["chapters"] if c["category"] == "Magic"}
+           - {"Ars Nouveau", "Theurgy", "Scriptor Magicae"}, "Missing Magic walkthrough")
+    image = "textures/questpics/magic/background.png"
+    ensure((ROOT / "kubejs/assets/tmm" / image).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
+           "Missing Magic map artwork")
     scriptor_count = 27
     # The original overview is now authored, with both reward receipts retained.
-    quest_count = 297 + ars_delta + scriptor_count - 1
+    quest_count = 297 + ars_delta + scriptor_count - 1 + sum(magic_counts.values()) - len(magic)
     ars_xp_only = ({"544DB13000230000", "544DB13000410000", "544DB13000490000", "544DB130004E0000"}
                    if ars_v5 else {"544D303000100001"})
     if ars_v5:
@@ -149,7 +156,7 @@ def main() -> None:
     ensure(scriptor.count('image: "') == 1 and f'image: "tmm:{background}"' in scriptor
            and (ROOT / "kubejs/assets/tmm" / background).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Scriptor requires one installed chapter illustration")
-    ensure(len(authored["quests"]) == len(resolved["quests"]) == 259 + ars_delta + scriptor_count, "Unexpected authored quest count")
+    ensure(len(authored["quests"]) == len(resolved["quests"]) == 259 + ars_delta + scriptor_count + sum(magic_counts.values()), "Unexpected authored quest count")
     ensure([q["title"] for q in authored["quests"]] == [q["title"] for q in resolved["quests"]], "Authored/resolved quest order differs")
     names = {c["name"] for c in chapters}
     ensure({"Getting Started", "Tips & Tricks", "Food & Fishing"} <= names, "Intro chapter missing")
@@ -211,7 +218,13 @@ def main() -> None:
             global_ids.add(ident)
         blocks = quest_blocks(text, path.name)
         ensure(blocks, f"Empty quest chapter: {path.name}")
-        expected = {"Getting Started": 20, "Tips & Tricks": 34, "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
+        if c["name"] in magic:
+            ensure(text.count("image: ") == 1 and f'image: "tmm:{image}"' in text,
+                   f"Expected one Magic map in {path.name}")
+            subtitle = quote_quest_text(magic[c["name"]]["subtitle"])
+            ensure(f'chapter.{c["chapter_id"]}.chapter_subtitle: [{subtitle}]' in lang_text,
+                   f"Magic subtitle drift in {path.name}")
+        expected = {**magic_counts, "Getting Started": 20, "Tips & Tricks": 34, "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
                     "Basic Progression": 27, "Advanced Progression": 10, "Endgame Roadmap": 7,
                     "Skills & Factions": 18, "Scriptor Magicae": scriptor_count, "Theurgy": 20, "Friendship is Magic": 21, "Artifacts": 3, "ProjectE": 2, "A Sufficiently Advanced Magic": 14}.get(c["name"], 1)
         ensure(len(blocks) == expected, f"Wrong quest count in {path.name}: got {len(blocks)} expected {expected}")
@@ -236,7 +249,7 @@ def main() -> None:
                 desc = authored_record["description"]
                 ensure(isinstance(desc, str) and bool(desc.strip()), f"Empty authoring description for {qid}")
                 wanted_desc = f'quest.{qid}.quest_desc: [{quote_quest_text(desc)}]'
-                if c["name"] in {"Friendship is Magic", "Scriptor Magicae"}:
+                if c["name"] in magic or c["name"] in {"Friendship is Magic", "Scriptor Magicae"}:
                     wanted_desc = f'quest.{qid}.quest_desc: [' + ", ".join(quote_quest_text(x) for x in desc.split("\n\n")) + "]"
                 ensure(wanted_desc in lang_text, f"Quest description differs from its authoring source: {qid}")
             ensure(qid not in all_blocks, f"Duplicate quest ID: {qid}")
@@ -323,7 +336,7 @@ def main() -> None:
             for advance in re.findall(r'advancement: "([^"]+)"', tasks):
                 ensure(advance not in advancement_tasks, f"Accidental repeated advancement criterion {advance}")
                 advancement_tasks[advance] = qid
-            if c["name"] not in {"Getting Started", "Tips & Tricks", "Food & Fishing", "Alcohol is Magic", "Basic Progression",
+            if c["name"] not in magic and c["name"] not in {"Getting Started", "Tips & Tricks", "Food & Fishing", "Alcohol is Magic", "Basic Progression",
                                  "Advanced Progression", "Endgame Roadmap", "Skills & Factions", "Artifacts", "ProjectE", "A Sufficiently Advanced Magic", "Ars Nouveau", "Theurgy", "Friendship is Magic", "Scriptor Magicae"}:
                 ensure(qid == c["overview_quest_id"], f"Unexpected nonintro quest in {path.name}")
                 ensure("optional: true" in block and 'type: "checkmark"' in tasks, f"Unapproved placeholder objective in {path.name}")
@@ -355,6 +368,18 @@ def main() -> None:
             info_xp_only = q["chapter"] == "Tips & Tricks" and qid.startswith("544D50200") and int(qid[9:11], 16) in range(0x16, 0x23)
             ensure((qid in ars_xp_only and q["chapter"] == "Ars Nouveau" and set(q["reward"]) == {"xp"}) or info_xp_only,
                    "Unexpected XP-only quest reward")
+        if q["chapter"] in magic:
+            titles = q.get("prerequisites", [q["depends"]] if q.get("depends") else [])
+            deps = [x["quest_id"] for title in titles for x in resolved["quests"]
+                    if x["chapter"] == q["chapter"] and x["title"] == title]
+            ensure(len(deps) == len(titles) and len(set(deps)) == len(titles),
+                   f"Ambiguous Magic prerequisite for {qid}")
+            ensure((f"dependencies: {json.dumps(deps)}" in block if deps else "dependencies:" not in block),
+                   f"Magic prerequisites changed for {qid}")
+            ensure(q["criterion"]["type"] != "item" or "consume_items: false" in block,
+                   f"Consuming lesson in Magic for {qid}")
+            ensure('icon: { id: "' + authored_by_key[q["chapter"], q["title"]]["icon"] + '" }' in block,
+                   f"Magic icon drift for {qid}")
         if q.get("depends"):
             match = next((x for x in resolved["quests"] if x["chapter"] == q["chapter"] and x["title"] == q["depends"]), None)
             ensure(match is not None and f'dependencies: ["{match["quest_id"]}"]' in block, f"Broken prerequisite {q['title']}")

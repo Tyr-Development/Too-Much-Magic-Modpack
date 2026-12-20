@@ -1,0 +1,298 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+extrabotany:aerialite_block	minecraft:crafting_shaped	extrabotany:aerialite_block*1	9×(#extrabotany:aerialite_ingots)	-
+extrabotany:aerialite_hammer	minecraft:crafting_shaped	extrabotany:aerialite_hammer*1	6×(#extrabotany:aerialite_ingots) + 1×(botania:dreamwood_twig)	-
+extrabotany:binder	minecraft:crafting_shaped	extrabotany:binder*1	2×(#c:dusts/mana) + 1×(#c:gems/dragonstone) + 2×(botania:livingwood_twig)	-
+extrabotany:black_glasses	minecraft:crafting_shaped	extrabotany:black_glasses*1	8×(#botania:petals/black) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:boat_elementium	minecraft:crafting_shaped	extrabotany:boat_elementium*1	5×(#botania:elementium_ingots) + 1×(extrabotany:boat_manasteel)	-
+extrabotany:boat_manasteel	minecraft:crafting_shaped	extrabotany:boat_manasteel*1	5×(#botania:manasteel_ingots) + 1×(botania:mana_tablet) + 2×(minecraft:dragon_breath)	-
+extrabotany:boat_terrasteel	minecraft:crafting_shaped	extrabotany:boat_terrasteel*1	5×(#botania:terrasteel_ingots) + 1×(extrabotany:boat_elementium)	-
+extrabotany:bottled_flame	minecraft:crafting_shaped	extrabotany:bottled_flame*1	3×(#botania:petals/red) + 1×(minecraft:torch) + 5×(botania:mana_glass)	-
+extrabotany:bottled_pixie	minecraft:crafting_shaped	extrabotany:bottled_pixie*1	3×(#botania:petals/lime) + 1×(botania:pixie_dust) + 5×(botania:mana_glass)	-
+extrabotany:bottled_star	minecraft:crafting_shaped	extrabotany:bottled_star*1	3×(#botania:petals/yellow) + 1×(extrabotany:spirit_fragment) + 5×(botania:mana_glass)	-
+extrabotany:brew/all_in_one	botania:brew	-	brew=extrabotany:all_in_one + ingredients=minecraft:nether_wart + ingredients=minecraft:golden_carrot + ingredients=minecraft:ghast_tear + ingredients=minecraft:glowstone_dust	-
+extrabotany:brew/deadpool	botania:brew	-	brew=extrabotany:deadpool + ingredients=minecraft:nether_wart + ingredients=minecraft:rotten_flesh + ingredients=minecraft:bone + ingredients=minecraft:blaze_powder	-
+extrabotany:brew/floating	botania:brew	-	brew=extrabotany:floating + ingredients=minecraft:nether_wart + ingredients=minecraft:chorus_fruit + ingredients=minecraft:sugar	-
+extrabotany:brew/revolution	botania:brew	-	brew=extrabotany:revolution + ingredients=minecraft:nether_wart + ingredients=minecraft:iron_pickaxe + ingredients=minecraft:sugar	-
+extrabotany:brew/shield	botania:brew	-	brew=extrabotany:shield + ingredients=minecraft:nether_wart + ingredients=minecraft:golden_apple + ingredients=minecraft:bucket + ingredients=minecraft:obsidian	-
+extrabotany:camera	minecraft:crafting_shaped	extrabotany:camera*1	5×(#extrabotany:shadowium_ingots) + 3×(botania:gaia_ingot) + 1×(minecraft:spyglass)	-
+extrabotany:candy_bag	minecraft:crafting_shapeless	extrabotany:candy_bag*1	ingredients=minecraft:leather + ingredients=extrabotany:candy_eins + ingredients=extrabotany:candy_zwei + ingredients=extrabotany:candy_drei	-
+extrabotany:candy_drei	minecraft:crafting_shapeless	extrabotany:candy_drei*3	ingredients=minecraft:paper + ingredients=minecraft:sugar + ingredients=minecraft:sugar + ingredients=minecraft:sugar + ingredients=minecraft:pumpkin + ingredients=minecraft:redstone	-
+extrabotany:candy_eins	minecraft:crafting_shapeless	extrabotany:candy_eins*3	ingredients=minecraft:paper + ingredients=minecraft:sugar + ingredients=minecraft:sugar + ingredients=minecraft:sugar + ingredients=minecraft:pumpkin + ingredients=minecraft:glowstone_dust	-
+extrabotany:candy_zwei	minecraft:crafting_shapeless	extrabotany:candy_zwei*3	ingredients=minecraft:paper + ingredients=minecraft:sugar + ingredients=minecraft:sugar + ingredients=minecraft:sugar + ingredients=minecraft:pumpkin + ingredients=minecraft:green_dye	-
+extrabotany:challenge_ticket	minecraft:crafting_shaped	extrabotany:challenge_ticket*1	4×(botania:life_essence) + 2×(#extrabotany:photonium_ingots) + 1×(botania:gaia_ingot) + 2×(#extrabotany:shadowium_ingots)	-
+extrabotany:chiseled_elementium_quartz_block	minecraft:crafting_shaped	extrabotany:chiseled_elementium_quartz_block*1	2×(extrabotany:elementium_quartz_slab)	-
+extrabotany:chiseled_gaia_quartz_block	minecraft:crafting_shaped	extrabotany:chiseled_gaia_quartz_block*1	2×(extrabotany:gaia_quartz_slab)	-
+extrabotany:cocoondesire	minecraft:crafting_shaped	extrabotany:cocoondesire*1	4×(#c:ingots/terrasteel) + 4×(extrabotany:spirit_fuel) + 1×(extrabotany:hero_medal)	-
+extrabotany:conversions/aerialite_block_deconstruct	minecraft:crafting_shapeless	extrabotany:aerialite_ingot*9	ingredients=#extrabotany:aerialite_blocks	-
+extrabotany:conversions/aerialite_from_nuggets	minecraft:crafting_shaped	extrabotany:aerialite_ingot*1	9×(#extrabotany:aerialite_nuggets)	-
+extrabotany:conversions/aerialite_to_nuggets	minecraft:crafting_shapeless	extrabotany:aerialite_nugget*9	ingredients=#extrabotany:aerialite_ingots	-
+extrabotany:conversions/orichalcos_block_deconstruct	minecraft:crafting_shapeless	extrabotany:orichalcos_ingot*9	ingredients=#extrabotany:orichalcos_blocks	-
+extrabotany:conversions/orichalcos_from_nuggets	minecraft:crafting_shaped	extrabotany:orichalcos_ingot*1	9×(#extrabotany:orichalcos_nuggets)	-
+extrabotany:conversions/orichalcos_to_nuggets	minecraft:crafting_shapeless	extrabotany:orichalcos_nugget*9	ingredients=#extrabotany:orichalcos_ingots	-
+extrabotany:conversions/photonium_block_deconstruct	minecraft:crafting_shapeless	extrabotany:photonium_ingot*9	ingredients=#extrabotany:photonium_blocks	-
+extrabotany:conversions/photonium_from_nuggets	minecraft:crafting_shaped	extrabotany:photonium_ingot*1	9×(#extrabotany:photonium_nuggets)	-
+extrabotany:conversions/photonium_to_nuggets	minecraft:crafting_shapeless	extrabotany:photonium_nugget*9	ingredients=#extrabotany:photonium_ingots	-
+extrabotany:conversions/shadowium_block_deconstruct	minecraft:crafting_shapeless	extrabotany:shadowium_ingot*9	ingredients=#extrabotany:shadowium_blocks	-
+extrabotany:conversions/shadowium_from_nuggets	minecraft:crafting_shaped	extrabotany:shadowium_ingot*1	9×(#extrabotany:shadowium_nuggets)	-
+extrabotany:conversions/shadowium_to_nuggets	minecraft:crafting_shapeless	extrabotany:shadowium_nugget*9	ingredients=#extrabotany:shadowium_ingots	-
+extrabotany:core_of_the_void	minecraft:crafting_shaped	extrabotany:core_of_the_void*1	1×(#extrabotany:orichalcos_ingots) + 7×(botania:sunny_quartz) + 1×(extrabotany:empty_core_of_the_void)	-
+extrabotany:core_of_the_void_flandre	minecraft:crafting_shapeless	extrabotany:core_of_the_void*1	ingredients=extrabotany:core_of_the_void + ingredients=extrabotany:candy_bag	-
+extrabotany:core_of_the_void_jim	minecraft:crafting_shapeless	extrabotany:core_of_the_void*1	ingredients=extrabotany:core_of_the_void + ingredients=extrabotany:mana_cocktail	-
+extrabotany:core_of_the_void_rainbow	minecraft:crafting_shapeless	extrabotany:core_of_the_void*1	ingredients=extrabotany:core_of_the_void + ingredients=botania:pixie_dust	-
+extrabotany:core_of_the_void_reset	minecraft:crafting_shapeless	extrabotany:core_of_the_void*1	ingredients=extrabotany:core_of_the_void	-
+extrabotany:core_of_the_void_steampunk	minecraft:crafting_shapeless	extrabotany:core_of_the_void*1	ingredients=extrabotany:core_of_the_void + ingredients=extrabotany:gilded_potato	-
+extrabotany:cosmic_car_key	minecraft:crafting_shaped	extrabotany:cosmic_car_key*1	2×(botania:ender_air_bottle) + 5×(#c:ingots/manasteel) + 1×(minecraft:ender_eye) + 1×(extrabotany:the_origin)	-
+extrabotany:cosmic_car_key_accessory	minecraft:crafting_shapeless	extrabotany:cosmic_car_key_accessory*1	ingredients=extrabotany:cosmic_car_key	-
+extrabotany:cosmic_car_key_from_accessory	minecraft:crafting_shapeless	extrabotany:cosmic_car_key*1	ingredients=extrabotany:cosmic_car_key_accessory	-
+extrabotany:curse_ring	minecraft:crafting_shaped	extrabotany:curse_ring*1	4×(#botania:manasteel_ingots) + 1×(minecraft:wither_skeleton_skull)	-
+extrabotany:das_rheingold	minecraft:crafting_shaped	extrabotany:das_rheingold*1	4×(botania:life_essence) + 1×(minecraft:gold_ingot) + 4×(botania:manaweave_cloth)	-
+extrabotany:das_rheingold_change_bind	extrabotany:das_rheingold_change_bind	-	-	-
+extrabotany:dimension_catalyst	minecraft:crafting_shaped	extrabotany:dimension_catalyst*1	1×(botania:alchemy_catalyst) + 1×(minecraft:ender_pearl) + 2×(extrabotany:elementium_quartz) + 4×(botania:livingrock) + 1×(extrabotany:the_chaos)	-
+extrabotany:dispersive_ring	minecraft:crafting_shapeless	extrabotany:dispersive_ring*1	ingredients=botania:mana_ring + ingredients=botania:rune_mana	-
+extrabotany:edelweiss/snow_golem	extrabotany:edelweiss	-	input=minecraft:snow_golem	-
+extrabotany:element_rune	minecraft:crafting_shapeless	extrabotany:element_rune*8	ingredients=botania:life_essence + ingredients=botania:rune_air + ingredients=botania:rune_earth + ingredients=botania:rune_water + ingredients=botania:rune_fire + ingredients=botania:rune_spring + ingredients=botania:rune_summer + ingredients=botania:rune_autumn + ingredients=botania:rune_winter	-
+extrabotany:elementium_hammer	minecraft:crafting_shaped	extrabotany:elementium_hammer*1	6×(#botania:elementium_ingots) + 1×(botania:dreamwood_twig)	-
+extrabotany:elementium_quartz_block	minecraft:crafting_shaped	extrabotany:elementium_quartz_block*1	4×(extrabotany:elementium_quartz)	-
+extrabotany:elementium_quartz_bricks	minecraft:crafting_shaped	extrabotany:elementium_quartz_bricks*4	4×(extrabotany:elementium_quartz_block)	-
+extrabotany:elementium_quartz_pillar	minecraft:crafting_shaped	extrabotany:elementium_quartz_pillar*2	2×(extrabotany:elementium_quartz_block)	-
+extrabotany:elementium_quartz_slab	minecraft:crafting_shaped	extrabotany:elementium_quartz_slab*6	3×(extrabotany:elementium_quartz_block)	-
+extrabotany:elementium_quartz_stairs	minecraft:crafting_shaped	extrabotany:elementium_quartz_stairs*4	6×(extrabotany:elementium_quartz_block)	-
+extrabotany:elementium_shield	minecraft:crafting_shaped	extrabotany:elementium_shield*1	5×(#botania:elementium_ingots) + 1×(minecraft:shield)	-
+extrabotany:elfjar	minecraft:crafting_shaped	extrabotany:elfjar*1	7×(botania:livingrock)	-
+extrabotany:elven_trade/elementium_quartz	botania:elven_trade	extrabotany:elementium_quartz*1	ingredients=botania:quartz_mana + ingredients=botania:quartz_mana	-
+extrabotany:failnaught	minecraft:crafting_shaped	extrabotany:failnaught*1	3×(botania:gaia_ingot) + 1×(#extrabotany:orichalcos_ingots) + 3×(botania:mana_string)	-
+extrabotany:feather_of_jingwei	minecraft:crafting_shaped	extrabotany:feather_of_jingwei*1	6×(minecraft:blaze_powder) + 1×(minecraft:feather) + 1×(extrabotany:hero_medal) + 1×(minecraft:lava_bucket)	-
+extrabotany:flamescion_weapon	minecraft:crafting_shaped	extrabotany:flamescion_weapon*1	2×(minecraft:blaze_rod) + 1×(extrabotany:the_end) + 1×(botania:life_essence) + 2×(#extrabotany:orichalcos_ingots) + 1×(botania:terra_sword) + 1×(extrabotany:the_universe)	-
+extrabotany:floating_annoyingflower	minecraft:crafting_shapeless	extrabotany:floating_annoyingflower*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:annoyingflower	-
+extrabotany:floating_bellflower	minecraft:crafting_shapeless	extrabotany:floating_bellflower*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:bellflower	-
+extrabotany:floating_blood_enchantress	minecraft:crafting_shapeless	extrabotany:floating_blood_enchantress*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:blood_enchantress	-
+extrabotany:floating_edelweiss	minecraft:crafting_shapeless	extrabotany:floating_edelweiss*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:edelweiss	-
+extrabotany:floating_enchanter	minecraft:crafting_shapeless	extrabotany:floating_enchanter*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:enchanter	-
+extrabotany:floating_manalink	minecraft:crafting_shapeless	extrabotany:floating_manalink*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:manalink	-
+extrabotany:floating_mirrowtunia	minecraft:crafting_shapeless	extrabotany:floating_mirrowtunia*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:mirrowtunia	-
+extrabotany:floating_moonlight_lily	minecraft:crafting_shapeless	extrabotany:floating_moonlight_lily*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:moonlight_lily	-
+extrabotany:floating_necrofleur	minecraft:crafting_shapeless	extrabotany:floating_necrofleur*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:necrofleur	-
+extrabotany:floating_necrofleur_chibi	minecraft:crafting_shapeless	extrabotany:floating_necrofleur_chibi*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:necrofleur_chibi	-
+extrabotany:floating_omniviolet	minecraft:crafting_shapeless	extrabotany:floating_omniviolet*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:omniviolet	-
+extrabotany:floating_reikarlily	minecraft:crafting_shapeless	extrabotany:floating_reikarlily*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:reikarlily	-
+extrabotany:floating_resoncund	minecraft:crafting_shapeless	extrabotany:floating_resoncund*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:resoncund	-
+extrabotany:floating_serenitian	minecraft:crafting_shapeless	extrabotany:floating_serenitian*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:serenitian	-
+extrabotany:floating_stardustlotus	minecraft:crafting_shapeless	extrabotany:floating_stardustlotus*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:stardustlotus	-
+extrabotany:floating_stonesia	minecraft:crafting_shapeless	extrabotany:floating_stonesia*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:stonesia	-
+extrabotany:floating_sunshine_lily	minecraft:crafting_shapeless	extrabotany:floating_sunshine_lily*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:sunshine_lily	-
+extrabotany:floating_tinkle	minecraft:crafting_shapeless	extrabotany:floating_tinkle*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:tinkle	-
+extrabotany:floating_trade_orchid	minecraft:crafting_shapeless	extrabotany:floating_trade_orchid*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:trade_orchid	-
+extrabotany:floating_twinstar	minecraft:crafting_shapeless	extrabotany:floating_twinstar*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:twinstar	-
+extrabotany:floating_woodienia	minecraft:crafting_shapeless	extrabotany:floating_woodienia*1	ingredients=#botania:floating_flowers + ingredients=extrabotany:woodienia	-
+extrabotany:fox_ear	minecraft:crafting_shaped	extrabotany:fox_ear*1	8×(#botania:petals/pink) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:fox_mask	minecraft:crafting_shaped	extrabotany:fox_mask*1	8×(#botania:petals/white) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:frost_ring	minecraft:crafting_shaped	extrabotany:frost_ring*1	1×(minecraft:ice) + 4×(#botania:manasteel_ingots)	-
+extrabotany:gaia_quartz	minecraft:crafting_shaped	extrabotany:gaia_quartz*1	8×(minecraft:quartz) + 1×(botania:terrasteel_nugget)	-
+extrabotany:gaia_quartz_block	minecraft:crafting_shaped	extrabotany:gaia_quartz_block*1	4×(extrabotany:gaia_quartz)	-
+extrabotany:gaia_quartz_bricks	minecraft:crafting_shaped	extrabotany:gaia_quartz_bricks*4	4×(extrabotany:gaia_quartz_block)	-
+extrabotany:gaia_quartz_pillar	minecraft:crafting_shaped	extrabotany:gaia_quartz_pillar*2	2×(extrabotany:gaia_quartz_block)	-
+extrabotany:gaia_quartz_slab	minecraft:crafting_shaped	extrabotany:gaia_quartz_slab*6	3×(extrabotany:gaia_quartz_block)	-
+extrabotany:gaia_quartz_stairs	minecraft:crafting_shaped	extrabotany:gaia_quartz_stairs*4	6×(extrabotany:gaia_quartz_block)	-
+extrabotany:gem_of_conquest	minecraft:crafting_shaped	extrabotany:gem_of_conquest*1	2×(extrabotany:the_end) + 4×(botania:gaia_ingot) + 1×(extrabotany:hero_medal) + 2×(extrabotany:sin_rune)	-
+extrabotany:goblin_slayer_boots	minecraft:crafting_shaped	extrabotany:goblin_slayer_boots*1	4×(extrabotany:photonium_ingot)	-
+extrabotany:goblin_slayer_chestplate	minecraft:crafting_shaped	extrabotany:goblin_slayer_chestplate*1	8×(extrabotany:photonium_ingot)	-
+extrabotany:goblin_slayer_helmet	minecraft:crafting_shaped	extrabotany:goblin_slayer_helmet*1	5×(extrabotany:photonium_ingot)	-
+extrabotany:goblin_slayer_leggings	minecraft:crafting_shaped	extrabotany:goblin_slayer_leggings*1	7×(extrabotany:photonium_ingot)	-
+extrabotany:goggle_jungle	minecraft:crafting_shaped	extrabotany:goggle_jungle*1	8×(#botania:petals/lime) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:goggle_ocean	minecraft:crafting_shaped	extrabotany:goggle_ocean*1	8×(#botania:petals/cyan) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:goggle_snowfield	minecraft:crafting_shaped	extrabotany:goggle_snowfield*1	8×(#botania:petals/white) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:goggle_standard	minecraft:crafting_shaped	extrabotany:goggle_standard*1	8×(#botania:petals/light_gray) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:holy_water_grenade	extrabotany:copy_brew_from_mana_cocktail	extrabotany:holy_water_grenade*1	ingredients=extrabotany:mana_cocktail + ingredients=minecraft:popped_chorus_fruit	-
+extrabotany:infinite_wine	extrabotany:copy_brew_from_mana_cocktail	extrabotany:infinite_wine*1	ingredients=extrabotany:mana_cocktail + ingredients=extrabotany:hero_medal	-
+extrabotany:infinite_wine_change_brew	extrabotany:copy_brew_from_mana_cocktail	extrabotany:infinite_wine*1	ingredients=extrabotany:mana_cocktail + ingredients=extrabotany:infinite_wine	-
+extrabotany:influx_waver	minecraft:crafting_shaped	extrabotany:influx_waver*1	1×(extrabotany:aerialite_ingot) + 2×(botania:life_essence) + 1×(extrabotany:the_origin) + 1×(botania:thunder_sword)	-
+extrabotany:jackie_chan_ring	minecraft:crafting_shaped	extrabotany:jackie_chan_ring*1	4×(#botania:manasteel_ingots) + 1×(minecraft:sticky_piston)	-
+extrabotany:judah_oath	minecraft:crafting_shaped	extrabotany:judah_oath*1	7×(botania:life_essence) + 1×(#extrabotany:orichalcos_ingots) + 1×(extrabotany:spirit_fuel)	-
+extrabotany:judah_oath_kira	minecraft:crafting_shapeless	extrabotany:judah_oath_kira*1	ingredients=extrabotany:judah_oath + ingredients=extrabotany:mana_drink	-
+extrabotany:judah_oath_sakura	minecraft:crafting_shapeless	extrabotany:judah_oath_sakura*1	ingredients=extrabotany:judah_oath + ingredients=extrabotany:sin_rune	-
+extrabotany:king_garden	minecraft:crafting_shaped	extrabotany:king_garden*1	1×(minecraft:chest) + 6×(extrabotany:the_origin) + 1×(#c:ingots/terrasteel) + 1×(#minecraft:wool)	-
+extrabotany:king_garden_clear	minecraft:crafting_shapeless	extrabotany:king_garden*1	ingredients=extrabotany:king_garden	-
+extrabotany:lens_cloud	minecraft:crafting_shapeless	extrabotany:lens_cloud*1	ingredients=botania:lens_normal + ingredients=botania:rune_autumn + ingredients=#botania:mana_dusts + ingredients=#botania:dragonstone_gems + ingredients=botania:ender_air_bottle	-
+extrabotany:lens_mana	minecraft:crafting_shapeless	extrabotany:lens_mana*1	ingredients=botania:lens_normal + ingredients=botania:rune_mana + ingredients=#botania:mana_dusts	-
+extrabotany:lens_potion	minecraft:crafting_shapeless	extrabotany:lens_potion*1	ingredients=botania:lens_normal + ingredients=botania:rune_spring + ingredients=#botania:mana_dusts	-
+extrabotany:lens_push	minecraft:crafting_shapeless	extrabotany:lens_push*1	ingredients=botania:lens_normal + ingredients=botania:rune_earth + ingredients=#botania:mana_dusts	-
+extrabotany:lens_smelt	minecraft:crafting_shapeless	extrabotany:lens_smelt*1	ingredients=botania:lens_normal + ingredients=botania:rune_fire + ingredients=#botania:mana_dusts	-
+extrabotany:lens_trace	minecraft:crafting_shapeless	extrabotany:lens_trace*1	ingredients=botania:lens_normal + ingredients=botania:rune_greed + ingredients=#botania:mana_dusts	-
+extrabotany:magic_finger	minecraft:crafting_shaped	extrabotany:magic_finger*1	1×(minecraft:carrot) + 1×(extrabotany:hero_medal) + 3×(botania:mana_powder)	-
+extrabotany:mana_charger	minecraft:crafting_shaped	extrabotany:mana_charger*1	1×(botania:livingrock_slab) + 2×(botania:livingwood_twig)	-
+extrabotany:mana_cocktail_change_brew	extrabotany:copy_brew_from_flask	extrabotany:mana_cocktail*1	ingredients=extrabotany:mana_cocktail + ingredients=botania:brew_flask	-
+extrabotany:mana_driver_ring	minecraft:crafting_shapeless	extrabotany:mana_driver_ring*1	ingredients=botania:mana_ring + ingredients=extrabotany:hero_medal + ingredients=botania:pixie_dust	-
+extrabotany:mana_glass_bottle	minecraft:crafting_shaped	extrabotany:mana_glass_bottle*3	5×(botania:mana_glass)	-
+extrabotany:mana_infusion/apple_to_chorus_fruit	botania:mana_infusion	minecraft:chorus_fruit*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:apple	{"mana":500}
+extrabotany:mana_infusion/blaze_rod_dupe	botania:mana_infusion	minecraft:blaze_rod*2	catalyst=extrabotany:dimension_catalyst + input=minecraft:blaze_rod	{"mana":2000}
+extrabotany:mana_infusion/cobblestone_to_nether_rack	botania:mana_infusion	minecraft:netherrack*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:cobblestone	{"mana":500}
+extrabotany:mana_infusion/diamond_horse_armor_to_shulker_shell	botania:mana_infusion	minecraft:shulker_shell*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:diamond_horse_armor	{"mana":20000}
+extrabotany:mana_infusion/fried_chicken	botania:mana_infusion	extrabotany:fried_chicken*1	input=minecraft:cooked_chicken	{"mana":600}
+extrabotany:mana_infusion/iron_ore_to_quartz_ore	botania:mana_infusion	minecraft:nether_quartz_ore*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:iron_ore	{"mana":2000}
+extrabotany:mana_infusion/necrofleur_chibi	botania:mana_infusion	extrabotany:necrofleur_chibi*1	catalyst=botania:alchemy_catalyst + input=extrabotany:necrofleur	{"mana":2500}
+extrabotany:mana_infusion/nether_star_to_totem_of_undying	botania:mana_infusion	minecraft:totem_of_undying*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:nether_star	{"mana":50000}
+extrabotany:mana_infusion/nightmare_fuel	botania:mana_infusion	extrabotany:nightmare_fuel*1	input=minecraft:coal	{"mana":2000}
+extrabotany:mana_infusion/sand_to_soul_sand	botania:mana_infusion	minecraft:soul_sand*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:sand	{"mana":500}
+extrabotany:mana_infusion/snowball_to_ender_pearl	botania:mana_infusion	minecraft:ender_pearl*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:snowball	{"mana":2000}
+extrabotany:mana_infusion/stone_to_end_stone	botania:mana_infusion	minecraft:end_stone*1	catalyst=extrabotany:dimension_catalyst + input=minecraft:stone	{"mana":500}
+extrabotany:mana_infusion/the_origin_to_elytra	botania:mana_infusion	minecraft:elytra*1	catalyst=extrabotany:dimension_catalyst + input=extrabotany:the_origin	{"mana":50000}
+extrabotany:mana_reader	minecraft:crafting_shaped	extrabotany:mana_reader*1	1×(#botania:mana_diamond_gems) + 2×(#botania:mana_dusts) + 2×(botania:livingwood_twig)	-
+extrabotany:mana_ring_master	botania:mana_upgrade	extrabotany:mana_ring_master*1	1×(extrabotany:the_chaos) + 1×(extrabotany:the_end) + 1×(extrabotany:hero_medal) + 4×(#extrabotany:orichalcos_ingots) + 1×(botania:mana_ring_greater) + 1×(extrabotany:the_origin)	-
+extrabotany:manabuffer	minecraft:crafting_shaped	extrabotany:manabuffer*1	1×(botania:gaia_ingot) + 6×(botania:fabulous_pool) + 2×(botania:lens_normal)	-
+extrabotany:managenerator	minecraft:crafting_shaped	extrabotany:managenerator*1	4×(botania:livingrock) + 4×(minecraft:lapis_block) + 1×(extrabotany:hero_medal)	-
+extrabotany:manaliquefaction	minecraft:crafting_shaped	extrabotany:manaliquefaction*1	4×(botania:livingrock) + 4×(minecraft:lapis_block) + 1×(botania:mana_pool)	-
+extrabotany:manasteel_hammer	minecraft:crafting_shaped	extrabotany:manasteel_hammer*1	6×(#botania:manasteel_ingots) + 1×(botania:livingwood_twig)	-
+extrabotany:manasteel_shield	minecraft:crafting_shaped	extrabotany:manasteel_shield*1	5×(#botania:manasteel_ingots) + 1×(minecraft:shield)	-
+extrabotany:mask	minecraft:crafting_shaped	extrabotany:mask*1	8×(#botania:petals/gray) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:miku_boots	botania:mana_upgrade	extrabotany:miku_boots*1	1×(botania:manasteel_boots) + 8×(botania:manaweave_cloth)	-
+extrabotany:miku_chest	botania:mana_upgrade	extrabotany:miku_chest*1	1×(botania:manasteel_chestplate) + 8×(botania:manaweave_cloth)	-
+extrabotany:miku_helm	botania:mana_upgrade	extrabotany:miku_helm*1	1×(botania:manasteel_helmet) + 8×(botania:manaweave_cloth)	-
+extrabotany:miku_legs	botania:mana_upgrade	extrabotany:miku_legs*1	1×(botania:manasteel_leggings) + 8×(botania:manaweave_cloth)	-
+extrabotany:mini_handbag	minecraft:crafting_shaped	extrabotany:mini_handbag*1	7×(minecraft:leather) + 1×(extrabotany:spirit_fragment) + 1×(minecraft:chest)	-
+extrabotany:motor	minecraft:crafting_shaped	extrabotany:motor*1	2×(#extrabotany:aerialite_ingots) + 1×(extrabotany:hero_medal) + 6×(#extrabotany:photonium_ingots)	-
+extrabotany:motor_accessory	minecraft:crafting_shapeless	extrabotany:motor_accessory*1	ingredients=extrabotany:motor	-
+extrabotany:motor_from_accessory	minecraft:crafting_shapeless	extrabotany:motor*1	ingredients=extrabotany:motor_accessory	-
+extrabotany:nature_orb	minecraft:crafting_shaped	extrabotany:nature_orb*1	4×(#botania:terrasteel_ingots) + 1×(botania:mana_pearl) + 4×(#botania:dragonstone_gems)	-
+extrabotany:nine_and_three_quarters_reward_bag	minecraft:crafting_shapeless	extrabotany:nine_and_three_quarters_reward_bag*3	ingredients=botania:dice	-
+extrabotany:omniviolet/book	extrabotany:omniviolet	-	input=minecraft:book	-
+extrabotany:omniviolet/written_book	extrabotany:omniviolet	-	input=minecraft:written_book	-
+extrabotany:orichalcos_block	minecraft:crafting_shaped	extrabotany:orichalcos_block*1	9×(#extrabotany:orichalcos_ingots)	-
+extrabotany:parkour_ring	minecraft:crafting_shapeless	extrabotany:parkour_ring*1	ingredients=extrabotany:spider_ring + ingredients=extrabotany:jackie_chan_ring	-
+extrabotany:peace_amulet	minecraft:crafting_shaped	extrabotany:peace_amulet*1	1×(botania:livingrock) + 4×(botania:livingwood)	-
+extrabotany:pedestal_calcite	minecraft:crafting_shaped	extrabotany:pedestal_calcite*1	6×(minecraft:calcite) + 1×(minecraft:gold_nugget)	-
+extrabotany:pedestal_livingrock	minecraft:crafting_shaped	extrabotany:pedestal_livingrock*1	6×(botania:livingrock) + 1×(minecraft:gold_nugget)	-
+extrabotany:pedestal_smash/gilded_potato_mashed	extrabotany:pedestal_smash	extrabotany:gilded_potato_mashed*1	input=extrabotany:gilded_potato + smash_tools=#extrabotany:hammers	-
+extrabotany:pedestal_smash/spirit_fragment	extrabotany:pedestal_smash	extrabotany:spirit_fragment*1	input=extrabotany:spirit_fuel + smash_tools=#extrabotany:hammers	-
+extrabotany:petal_apothecary/annoyingflower	botania:petal_apothecary	extrabotany:annoyingflower*1	ingredients=#botania:petals/white + ingredients=#botania:petals/white + ingredients=#botania:petals/pink + ingredients=#botania:petals/pink + ingredients=#botania:petals/green + ingredients=botania:rune_mana + ingredients=extrabotany:spirit_fragment + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/bellflower	botania:petal_apothecary	extrabotany:bellflower*1	ingredients=#botania:petals/yellow + ingredients=#botania:petals/yellow + ingredients=#botania:petals/lime + ingredients=#botania:petals/lime + ingredients=extrabotany:spirit_fragment + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/blood_enchantress	botania:petal_apothecary	extrabotany:blood_enchantress*1	ingredients=#botania:petals/red + ingredients=#botania:petals/red + ingredients=#botania:petals/red + ingredients=#botania:petals/red + ingredients=botania:rune_fire + ingredients=botania:rune_summer + ingredients=botania:rune_wrath + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/edelweiss	botania:petal_apothecary	extrabotany:edelweiss*1	ingredients=#botania:petals/white + ingredients=#botania:petals/white + ingredients=#botania:petals/white + ingredients=#botania:petals/light_blue + ingredients=#botania:petals/light_blue + ingredients=botania:mana_powder + ingredients=botania:rune_mana + ingredients=botania:rune_winter + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/enchanter	botania:petal_apothecary	extrabotany:enchanter*1	ingredients=#botania:petals/purple + ingredients=#botania:petals/purple + ingredients=#botania:petals/magenta + ingredients=#botania:petals/lime + ingredients=#botania:petals/lime + ingredients=botania:rune_pride + ingredients=botania:rune_greed + ingredients=botania:rune_gluttony + ingredients=botania:life_essence + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/manalink	botania:petal_apothecary	extrabotany:manalink*1	ingredients=#botania:petals/cyan + ingredients=#botania:petals/cyan + ingredients=#botania:petals/cyan + ingredients=#botania:petals/light_blue + ingredients=#botania:petals/light_blue + ingredients=botania:rune_sloth + ingredients=botania:rune_lust + ingredients=botania:life_essence + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/mirrowtunia	botania:petal_apothecary	extrabotany:mirrowtunia*1	ingredients=#botania:petals/cyan + ingredients=#botania:petals/cyan + ingredients=#botania:petals/light_blue + ingredients=#botania:petals/blue + ingredients=botania:rune_wrath + ingredients=botania:rune_pride + ingredients=botania:rune_air + ingredients=botania:mana_powder + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/moonlight_lily	botania:petal_apothecary	extrabotany:moonlight_lily*1	ingredients=#botania:petals/black + ingredients=#botania:petals/black + ingredients=#botania:petals/purple + ingredients=#botania:petals/gray + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/necrofleur	botania:petal_apothecary	extrabotany:necrofleur*1	ingredients=#botania:petals/gray + ingredients=#botania:petals/gray + ingredients=#botania:petals/pink + ingredients=#botania:petals/pink + ingredients=#botania:petals/red + ingredients=botania:rune_wrath + ingredients=botania:mana_powder + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/omniviolet	botania:petal_apothecary	extrabotany:omniviolet*1	ingredients=#botania:petals/purple + ingredients=#botania:petals/purple + ingredients=#botania:petals/blue + ingredients=#botania:petals/blue + ingredients=botania:rune_spring + ingredients=botania:rune_mana + ingredients=botania:rune_lust + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/reikarlily	botania:petal_apothecary	extrabotany:reikarlily*1	ingredients=#botania:petals/light_blue + ingredients=#botania:petals/light_blue + ingredients=#botania:petals/cyan + ingredients=#botania:petals/cyan + ingredients=#botania:petals/blue + ingredients=botania:rune_pride + ingredients=botania:rune_envy + ingredients=botania:rune_sloth + ingredients=botania:life_essence + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/resoncund	botania:petal_apothecary	extrabotany:resoncund*1	ingredients=#botania:petals/magenta + ingredients=#botania:petals/magenta + ingredients=#botania:petals/orange + ingredients=#botania:petals/orange + ingredients=botania:rune_lust + ingredients=botania:rune_gluttony + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/serenitian	botania:petal_apothecary	extrabotany:serenitian*1	ingredients=#botania:petals/purple + ingredients=#botania:petals/purple + ingredients=#botania:petals/blue + ingredients=#botania:petals/blue + ingredients=botania:rune_mana + ingredients=botania:rune_sloth + ingredients=botania:rune_greed + ingredients=botania:life_essence + ingredients=minecraft:wither_rose + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/stardustlotus	botania:petal_apothecary	extrabotany:stardustlotus*1	ingredients=#botania:petals/purple + ingredients=#botania:petals/purple + ingredients=#botania:petals/purple + ingredients=#botania:petals/magenta + ingredients=#botania:petals/magenta + ingredients=botania:rune_envy + ingredients=botania:rune_pride + ingredients=botania:life_essence + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/stonesia	botania:petal_apothecary	extrabotany:stonesia*1	ingredients=#botania:petals/gray + ingredients=#botania:petals/gray + ingredients=#botania:petals/black + ingredients=botania:life_essence + ingredients=botania:rune_autumn + ingredients=botania:rune_gluttony + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/sunshine_lily	botania:petal_apothecary	extrabotany:sunshine_lily*1	ingredients=#botania:petals/yellow + ingredients=#botania:petals/yellow + ingredients=#botania:petals/yellow + ingredients=#botania:petals/orange + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/tinkle	botania:petal_apothecary	extrabotany:tinkle*1	ingredients=#botania:petals/yellow + ingredients=#botania:petals/yellow + ingredients=#botania:petals/green + ingredients=#botania:petals/lime + ingredients=botania:rune_water + ingredients=botania:rune_earth + ingredients=botania:mana_powder + ingredients=extrabotany:spirit_fragment + ingredients=extrabotany:spirit_fragment + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/trade_orchid	botania:petal_apothecary	extrabotany:trade_orchid*1	ingredients=#botania:petals/lime + ingredients=#botania:petals/lime + ingredients=#botania:petals/green + ingredients=#botania:petals/brown + ingredients=botania:rune_greed + ingredients=botania:rune_lust + ingredients=botania:redstone_root + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/twinstar	botania:petal_apothecary	extrabotany:twinstar*1	ingredients=#botania:petals/yellow + ingredients=#botania:petals/yellow + ingredients=#botania:petals/yellow + ingredients=#botania:petals/orange + ingredients=#botania:petals/orange + ingredients=#botania:petals/orange + ingredients=botania:mana_powder + ingredients=botania:mana_powder + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:petal_apothecary/woodienia	botania:petal_apothecary	extrabotany:woodienia*1	ingredients=#botania:petals/brown + ingredients=#botania:petals/brown + ingredients=#botania:petals/brown + ingredients=#botania:petals/gray + ingredients=extrabotany:elementium_quartz + ingredients=botania:rune_gluttony + ingredients=botania:redstone_root + reagent=#botania:seed_apothecary_reagent	-
+extrabotany:photon_shotgun	minecraft:crafting_shaped	extrabotany:photon_shotgun*1	2×(#c:gems/mana_diamond) + 1×(botania:mana_gun) + 4×(#extrabotany:photonium_ingots) + 1×(#c:ingots/manasteel)	-
+extrabotany:photonium_block	minecraft:crafting_shaped	extrabotany:photonium_block*1	9×(#extrabotany:photonium_ingots)	-
+extrabotany:photonium_hammer	minecraft:crafting_shaped	extrabotany:photonium_hammer*1	6×(#extrabotany:photonium_ingots) + 1×(botania:livingwood_twig)	-
+extrabotany:pleiades_combat_maid_boots	minecraft:crafting_shaped	extrabotany:pleiades_combat_maid_boots*1	2×(extrabotany:das_rheingold) + 3×(botania:gaia_ingot) + 1×(botania:terrasteel_boots)	-
+extrabotany:pleiades_combat_maid_headgear	minecraft:crafting_shaped	extrabotany:pleiades_combat_maid_headgear*1	2×(extrabotany:das_rheingold) + 3×(botania:gaia_ingot) + 1×(botania:terrasteel_helmet)	-
+extrabotany:pleiades_combat_maid_skirt	minecraft:crafting_shaped	extrabotany:pleiades_combat_maid_skirt*1	4×(extrabotany:das_rheingold) + 3×(botania:gaia_ingot) + 1×(botania:terrasteel_leggings)	-
+extrabotany:pleiades_combat_maid_suit	minecraft:crafting_shaped	extrabotany:pleiades_combat_maid_suit*1	4×(extrabotany:das_rheingold) + 3×(botania:gaia_ingot) + 1×(botania:terrasteel_chestplate)	-
+extrabotany:potion_lens_change_potion	extrabotany:potion_lens_change_potion	-	-	-
+extrabotany:pure_daisy_pendant	minecraft:crafting_shaped	extrabotany:pure_daisy_pendant*1	1×(#botania:elementium_nuggets) + 3×(botania:pure_daisy)	-
+extrabotany:pylon	minecraft:crafting_shaped	extrabotany:pylon*1	8×(#botania:petals/green) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:quantummanabuffer	minecraft:crafting_shaped	extrabotany:quantummanabuffer*1	8×(extrabotany:manabuffer) + 1×(#c:ingots/orichalcos)	-
+extrabotany:red_scarf	minecraft:crafting_shaped	extrabotany:red_scarf*1	8×(#botania:petals/red) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:rod_of_discord	minecraft:crafting_shaped	extrabotany:rod_of_discord*1	1×(extrabotany:the_chaos) + 2×(botania:pixie_dust) + 2×(botania:livingwood_twig)	-
+extrabotany:runic_altar/aero_stone	botania:runic_altar	extrabotany:aero_stone*1	ingredients=botania:rune_air + ingredients=botania:rune_air + ingredients=botania:mana_diamond + ingredients=minecraft:lapis_lazuli + ingredients=minecraft:quartz + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/all_for_one	botania:runic_altar	extrabotany:all_for_one*1	ingredients=extrabotany:elven_king + ingredients=extrabotany:hero_medal + ingredients=botania:rune_lust + ingredients=botania:rune_gluttony + ingredients=botania:rune_greed + ingredients=botania:rune_sloth + ingredients=botania:rune_wrath + ingredients=botania:rune_envy + ingredients=botania:rune_pride + reagent=botania:livingrock	{"mana":50000}
+extrabotany:runic_altar/aqua_stone	botania:runic_altar	extrabotany:aqua_stone*1	ingredients=botania:rune_water + ingredients=botania:rune_water + ingredients=botania:mana_diamond + ingredients=minecraft:lapis_lazuli + ingredients=minecraft:quartz + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/death_ring	botania:runic_altar	extrabotany:death_ring*1	ingredients=botania:rune_envy + ingredients=botania:manasteel_ingot + ingredients=botania:manasteel_ingot + ingredients=botania:mana_diamond + ingredients=minecraft:wither_skeleton_skull + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/earth_stone	botania:runic_altar	extrabotany:earth_stone*1	ingredients=botania:rune_earth + ingredients=botania:rune_earth + ingredients=botania:mana_diamond + ingredients=minecraft:lapis_lazuli + ingredients=minecraft:quartz + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/elven_king	botania:runic_altar	extrabotany:elven_king*1	ingredients=botania:elementium_ingot + ingredients=botania:elementium_ingot + ingredients=botania:quartz_elven + ingredients=botania:quartz_elven + ingredients=botania:rune_spring + reagent=botania:livingrock	{"mana":4000}
+extrabotany:runic_altar/first_fractal	botania:runic_altar	extrabotany:first_fractal*1	ingredients=extrabotany:true_shadow_katana + ingredients=extrabotany:true_terrablade + ingredients=extrabotany:influx_waver + ingredients=extrabotany:star_wrath + ingredients=extrabotany:excalibur + ingredients=minecraft:wooden_sword + ingredients=minecraft:diamond_sword + ingredients=minecraft:netherite_sword + ingredients=botania:manasteel_sword + ingredients=botania:elementium_sword + ingredients=extrabotany:gilded_potato_mashed + ingredients=extrabotany:the_universe + reagent=botania:livingrock	{"mana":500000}
+extrabotany:runic_altar/frost_star	botania:runic_altar	extrabotany:frost_star*1	ingredients=botania:rune_mana + ingredients=botania:manasteel_ingot + ingredients=botania:manasteel_ingot + ingredients=minecraft:ice + ingredients=minecraft:ice + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/gilded_potato	botania:runic_altar	extrabotany:gilded_potato*1	ingredients=minecraft:potato + ingredients=minecraft:gold_nugget	{"mana":800}
+extrabotany:runic_altar/ignis_stone	botania:runic_altar	extrabotany:ignis_stone*1	ingredients=botania:rune_fire + ingredients=botania:rune_fire + ingredients=botania:mana_diamond + ingredients=minecraft:lapis_lazuli + ingredients=minecraft:quartz + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/moon_pendant	botania:runic_altar	extrabotany:moon_pendant*1	ingredients=extrabotany:the_origin + ingredients=botania:knockback_belt + ingredients=botania:cloud_pendant + ingredients=botania:blood_pendant + ingredients=botania:ice_pendant + ingredients=botania:third_eye + reagent=botania:livingrock	{"mana":500000}
+extrabotany:runic_altar/orichalcos_hammer	botania:runic_altar	extrabotany:orichalcos_hammer*1	ingredients=extrabotany:orichalcos_ingot + ingredients=extrabotany:gilded_potato_mashed + ingredients=extrabotany:the_chaos + ingredients=extrabotany:the_origin + ingredients=extrabotany:the_end	{"mana":1000000}
+extrabotany:runic_altar/orichalcos_ingot	botania:runic_altar	extrabotany:orichalcos_ingot*1	ingredients=extrabotany:hero_medal + ingredients=extrabotany:gilded_potato_mashed + ingredients=botania:gaia_ingot + ingredients=botania:gaia_ingot + ingredients=botania:life_essence + ingredients=botania:life_essence + ingredients=botania:life_essence + ingredients=botania:life_essence	{"mana":150000}
+extrabotany:runic_altar/photonium_ingot	botania:runic_altar	extrabotany:photonium_ingot*1	ingredients=botania:elementium_ingot + ingredients=extrabotany:gilded_potato_mashed + ingredients=extrabotany:spirit_fragment + ingredients=extrabotany:spirit_fragment + ingredients=extrabotany:spirit_fragment	{"mana":4200}
+extrabotany:runic_altar/potato_chips	botania:runic_altar	extrabotany:potato_chips*1	ingredients=extrabotany:gilded_potato + ingredients=botania:cosmetic_tiny_potato_mask + ingredients=botania:tiny_potato + ingredients=botania:rune_mana + ingredients=minecraft:totem_of_undying + ingredients=minecraft:totem_of_undying + ingredients=minecraft:totem_of_undying + ingredients=minecraft:campfire + ingredients=minecraft:blast_furnace + reagent=botania:livingrock	{"mana":50000}
+extrabotany:runic_altar/power_glove	botania:runic_altar	extrabotany:power_glove*1	ingredients=botania:rune_wrath + ingredients=botania:mana_diamond + ingredients=botania:manaweave_cloth + ingredients=botania:manaweave_cloth + ingredients=botania:manaweave_cloth + reagent=botania:livingrock	{"mana":2000}
+extrabotany:runic_altar/shadowium_ingot	botania:runic_altar	extrabotany:shadowium_ingot*1	ingredients=botania:elementium_ingot + ingredients=extrabotany:gilded_potato_mashed + ingredients=extrabotany:nightmare_fuel + ingredients=extrabotany:nightmare_fuel + ingredients=extrabotany:nightmare_fuel	{"mana":4200}
+extrabotany:runic_altar/sun_ring	botania:runic_altar	extrabotany:sun_ring*1	ingredients=extrabotany:the_end + ingredients=extrabotany:frost_star + ingredients=extrabotany:death_ring + ingredients=botania:aura_ring_greater + ingredients=botania:mining_ring + ingredients=botania:pixie_ring + ingredients=botania:swap_ring + ingredients=botania:water_ring + ingredients=extrabotany:dispersive_ring + ingredients=botania:reach_ring + reagent=botania:livingrock	{"mana":500000}
+extrabotany:runic_altar/the_community	botania:runic_altar	extrabotany:the_community*1	ingredients=extrabotany:the_chaos + ingredients=extrabotany:aero_stone + ingredients=extrabotany:aqua_stone + ingredients=extrabotany:earth_stone + ingredients=extrabotany:ignis_stone + reagent=botania:livingrock	{"mana":10000}
+extrabotany:runic_altar/zadkiel	botania:runic_altar	extrabotany:zadkiel*1	ingredients=minecraft:ice + ingredients=minecraft:blue_ice + ingredients=minecraft:packed_ice + ingredients=minecraft:snow_block + ingredients=minecraft:powder_snow_bucket + ingredients=minecraft:totem_of_undying	{"mana":500000}
+extrabotany:shadow_katana	minecraft:crafting_shaped	extrabotany:shadow_katana*1	2×(#extrabotany:shadowium_ingots) + 1×(botania:livingwood_twig)	-
+extrabotany:shadow_warrior_boots	minecraft:crafting_shaped	extrabotany:shadow_warrior_boots*1	4×(extrabotany:shadowium_ingot)	-
+extrabotany:shadow_warrior_chestplate	minecraft:crafting_shaped	extrabotany:shadow_warrior_chestplate*1	8×(extrabotany:shadowium_ingot)	-
+extrabotany:shadow_warrior_helmet	minecraft:crafting_shaped	extrabotany:shadow_warrior_helmet*1	5×(extrabotany:shadowium_ingot)	-
+extrabotany:shadow_warrior_leggings	minecraft:crafting_shaped	extrabotany:shadow_warrior_leggings*1	7×(extrabotany:shadowium_ingot)	-
+extrabotany:shadowium_block	minecraft:crafting_shaped	extrabotany:shadowium_block*1	9×(#extrabotany:shadowium_ingots)	-
+extrabotany:shadowium_hammer	minecraft:crafting_shaped	extrabotany:shadowium_hammer*1	6×(#extrabotany:shadowium_ingots) + 1×(botania:livingwood_twig)	-
+extrabotany:shootingguardian_boots	botania:mana_upgrade	extrabotany:shootingguardian_boots*1	1×(botania:manasteel_boots) + 1×(botania:rune_winter) + 3×(#extrabotany:aerialite_ingots) + 2×(botania:livingwood_twig)	-
+extrabotany:shootingguardian_chest	botania:mana_upgrade	extrabotany:shootingguardian_chest*1	1×(botania:manasteel_chestplate) + 1×(botania:rune_summer) + 3×(#extrabotany:aerialite_ingots) + 2×(botania:livingwood_twig)	-
+extrabotany:shootingguardian_helm	botania:mana_upgrade	extrabotany:shootingguardian_helm*1	1×(botania:manasteel_helmet) + 1×(botania:rune_spring) + 3×(#extrabotany:aerialite_ingots) + 2×(botania:livingwood_twig)	-
+extrabotany:shootingguardian_legs	botania:mana_upgrade	extrabotany:shootingguardian_legs*1	1×(botania:manasteel_leggings) + 1×(botania:rune_autumn) + 3×(#extrabotany:aerialite_ingots) + 2×(botania:livingwood_twig)	-
+extrabotany:silentsages_boots	botania:mana_upgrade	extrabotany:silentsages_boots*1	1×(extrabotany:miku_boots) + 2×(botania:gaia_ingot) + 2×(botania:mana_tablet) + 4×(#extrabotany:orichalcos_ingots)	-
+extrabotany:silentsages_chest	botania:mana_upgrade	extrabotany:silentsages_chest*1	1×(extrabotany:miku_chest) + 2×(botania:gaia_ingot) + 2×(botania:mana_tablet) + 4×(#extrabotany:orichalcos_ingots)	-
+extrabotany:silentsages_helm	botania:mana_upgrade	extrabotany:silentsages_helm*1	1×(extrabotany:miku_helm) + 2×(botania:gaia_ingot) + 2×(botania:mana_tablet) + 4×(#extrabotany:orichalcos_ingots)	-
+extrabotany:silentsages_legs	botania:mana_upgrade	extrabotany:silentsages_legs*1	1×(extrabotany:miku_legs) + 2×(botania:gaia_ingot) + 2×(botania:mana_tablet) + 4×(#extrabotany:orichalcos_ingots)	-
+extrabotany:silver_bullet	minecraft:crafting_shaped	extrabotany:silver_bullet*1	1×(extrabotany:the_chaos) + 1×(botania:mana_gun) + 3×(#c:ingots/photonium) + 1×(#c:ingots/manasteel)	-
+extrabotany:sin_rune	minecraft:crafting_shapeless	extrabotany:sin_rune*8	ingredients=botania:life_essence + ingredients=botania:rune_mana + ingredients=botania:rune_pride + ingredients=botania:rune_gluttony + ingredients=botania:rune_wrath + ingredients=botania:rune_greed + ingredients=botania:rune_envy + ingredients=botania:rune_lust + ingredients=botania:rune_sloth	-
+extrabotany:smelting/smooth_elementium_quartz	minecraft:smelting	extrabotany:smooth_elementium_quartz*1	ingredient=extrabotany:elementium_quartz_block	{"experience":0.1}
+extrabotany:smelting/smooth_gaia_quartz	minecraft:smelting	extrabotany:smooth_gaia_quartz*1	ingredient=extrabotany:gaia_quartz_block	{"experience":0.1}
+extrabotany:smithing/achilles_shield	minecraft:smithing_transform	extrabotany:achilles_shield*1	addition=extrabotany:hero_medal + base=extrabotany:terrasteel_shield + template=#extrabotany:orichalcos_ingots	-
+extrabotany:smithing/excalibur	minecraft:smithing_transform	extrabotany:excalibur*1	addition=extrabotany:hero_medal + base=botania:terra_sword + template=botania:dreamwood_twig	-
+extrabotany:smithing/gaia_hammer	minecraft:smithing_transform	extrabotany:gaia_hammer*1	addition=extrabotany:hero_medal + base=extrabotany:terrasteel_hammer + template=botania:gaia_ingot	-
+extrabotany:smooth_elementium_quartz_slab	minecraft:crafting_shaped	extrabotany:smooth_elementium_quartz_slab*6	3×(extrabotany:smooth_elementium_quartz)	-
+extrabotany:smooth_elementium_quartz_stairs	minecraft:crafting_shaped	extrabotany:smooth_elementium_quartz_stairs*4	6×(extrabotany:smooth_elementium_quartz)	-
+extrabotany:smooth_gaia_quartz_slab	minecraft:crafting_shaped	extrabotany:smooth_gaia_quartz_slab*6	3×(extrabotany:smooth_gaia_quartz)	-
+extrabotany:smooth_gaia_quartz_stairs	minecraft:crafting_shaped	extrabotany:smooth_gaia_quartz_stairs*4	6×(extrabotany:smooth_gaia_quartz)	-
+extrabotany:spear_of_subspace	minecraft:crafting_shaped	extrabotany:spear_of_subspace*1	2×(#extrabotany:orichalcos_ingots) + 1×(extrabotany:shadow_katana)	-
+extrabotany:spider_ring	minecraft:crafting_shaped	extrabotany:spider_ring*1	4×(#botania:manasteel_ingots) + 1×(minecraft:spider_eye)	-
+extrabotany:star_wrath	minecraft:crafting_shaped	extrabotany:star_wrath*1	1×(extrabotany:aerialite_ingot) + 2×(botania:life_essence) + 1×(extrabotany:the_origin) + 1×(botania:star_sword)	-
+extrabotany:starry_idol_boots	minecraft:crafting_shaped	extrabotany:starry_idol_boots*1	1×(botania:manasteel_boots) + 8×(botania:manaweave_cloth)	-
+extrabotany:starry_idol_headgear	minecraft:crafting_shaped	extrabotany:starry_idol_headgear*1	1×(botania:manasteel_helmet) + 8×(botania:manaweave_cloth)	-
+extrabotany:starry_idol_skirt	minecraft:crafting_shaped	extrabotany:starry_idol_skirt*1	1×(botania:manasteel_leggings) + 8×(botania:manaweave_cloth)	-
+extrabotany:starry_idol_suit	minecraft:crafting_shaped	extrabotany:starry_idol_suit*1	1×(botania:manasteel_chestplate) + 8×(botania:manaweave_cloth)	-
+extrabotany:stonesia/aluminum_ore	extrabotany:stonesia	-	input=#c:ores/aluminum	-
+extrabotany:stonesia/apatite_ore	extrabotany:stonesia	-	input=#c:ores/apatite	-
+extrabotany:stonesia/cinnabar_ore	extrabotany:stonesia	-	input=#c:ores/cinnabar	-
+extrabotany:stonesia/coal_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/cobblestone	extrabotany:stonesia	-	input=#c:cobblestones	-
+extrabotany:stonesia/copper_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/diamond_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/emerald_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/gold_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/iridium_ore	extrabotany:stonesia	-	input=#c:ores/iridium	-
+extrabotany:stonesia/iron_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/lapis_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/lead_ore	extrabotany:stonesia	-	input=#c:ores/lead	-
+extrabotany:stonesia/nickel_ore	extrabotany:stonesia	-	input=#c:ores/nickel	-
+extrabotany:stonesia/niter_ore	extrabotany:stonesia	-	input=#c:ores/niter	-
+extrabotany:stonesia/osmium_ore	extrabotany:stonesia	-	input=#c:ores/osmium	-
+extrabotany:stonesia/platinum_ore	extrabotany:stonesia	-	input=#c:ores/platinum	-
+extrabotany:stonesia/quartz_ore	extrabotany:stonesia	-	input=#c:ores/quartz	-
+extrabotany:stonesia/redstone_ore	extrabotany:stonesia	-	-	-
+extrabotany:stonesia/ruby_ore	extrabotany:stonesia	-	input=#c:ores/ruby	-
+extrabotany:stonesia/sapphire_ore	extrabotany:stonesia	-	input=#c:ores/sapphire	-
+extrabotany:stonesia/silver_ore	extrabotany:stonesia	-	input=#c:ores/silver	-
+extrabotany:stonesia/stone	extrabotany:stonesia	-	input=#minecraft:base_stone_overworld	-
+extrabotany:stonesia/sulfur_ore	extrabotany:stonesia	-	input=#c:ores/sulfur	-
+extrabotany:stonesia/tin_ore	extrabotany:stonesia	-	input=#c:ores/tin	-
+extrabotany:stonesia/tungsten_ore	extrabotany:stonesia	-	input=#c:ores/tungsten	-
+extrabotany:stonesia/uranium_ore	extrabotany:stonesia	-	input=#c:ores/uranium	-
+extrabotany:stonesia/zinc_ore	extrabotany:stonesia	-	input=#c:ores/zinc	-
+extrabotany:super_crown	minecraft:crafting_shaped	extrabotany:super_crown*1	8×(#botania:petals/yellow) + 1×(extrabotany:spirit_fragment)	-
+extrabotany:terra_plate/aerialite_ingot	botania:terra_plate	extrabotany:aerialite_ingot*1	ingredients=botania:ender_air_bottle + ingredients=botania:dragonstone + ingredients=minecraft:phantom_membrane	{"mana":500000}
+extrabotany:terra_plate/orichalcos_ingot	botania:terra_plate	extrabotany:orichalcos_ingot*1	ingredients=botania:gaia_ingot + ingredients=extrabotany:gilded_potato_mashed + ingredients=extrabotany:hero_medal	{"mana":500000}
+extrabotany:terra_plate/rhein_hammer	botania:terra_plate	extrabotany:rhein_hammer*1	ingredients=extrabotany:manasteel_hammer + ingredients=extrabotany:elementium_hammer + ingredients=extrabotany:terrasteel_hammer + ingredients=extrabotany:gaia_hammer + ingredients=extrabotany:photonium_hammer + ingredients=extrabotany:shadowium_hammer + ingredients=extrabotany:aerialite_hammer + ingredients=extrabotany:orichalcos_hammer + ingredients=extrabotany:das_rheingold + ingredients=extrabotany:the_universe	{"mana":4000000}
+extrabotany:terra_plate/the_universe	botania:terra_plate	extrabotany:the_universe*1	ingredients=extrabotany:the_chaos + ingredients=extrabotany:the_origin + ingredients=extrabotany:the_end	{"mana":1000000}
+extrabotany:terrasteel_hammer	minecraft:crafting_shaped	extrabotany:terrasteel_hammer*1	6×(#botania:terrasteel_ingots) + 1×(botania:livingwood_twig)	-
+extrabotany:terrasteel_shield	minecraft:crafting_shaped	extrabotany:terrasteel_shield*1	5×(#botania:terrasteel_ingots) + 1×(minecraft:shield)	-
+extrabotany:the_chaos	minecraft:crafting_shaped	extrabotany:the_chaos*1	1×(extrabotany:spirit_fragment) + 2×(#extrabotany:photonium_ingots) + 2×(#extrabotany:shadowium_ingots)	-
+extrabotany:the_end	minecraft:crafting_shaped	extrabotany:the_end*1	1×(extrabotany:spirit_fragment) + 2×(botania:gaia_ingot) + 2×(#extrabotany:orichalcos_ingots)	-
+extrabotany:the_origin	minecraft:crafting_shaped	extrabotany:the_origin*1	1×(extrabotany:spirit_fragment) + 2×(#extrabotany:aerialite_ingots) + 2×(#botania:terrasteel_ingots)	-
+extrabotany:thug_life	minecraft:crafting_shaped	extrabotany:thug_life*1	1×(extrabotany:black_glasses) + 4×(#botania:petals/black) + 2×(minecraft:paper)	-
+extrabotany:tri_bloodstone	minecraft:crafting_shaped	extrabotany:tri_bloodstone*1	3×(#botania:dragonstone_gems) + 1×(botania:dragonstone_block)	-
+extrabotany:true_shadow_katana	minecraft:crafting_shaped	extrabotany:true_shadow_katana*1	1×(#c:ingots/terrasteel) + 2×(botania:life_essence) + 1×(extrabotany:the_origin) + 1×(extrabotany:shadow_katana)	-
+extrabotany:true_terrablade	minecraft:crafting_shaped	extrabotany:true_terrablade*1	1×(#c:ingots/terrasteel) + 2×(botania:life_essence) + 1×(extrabotany:the_origin) + 1×(botania:terra_sword)	-
+extrabotany:universal_petal	minecraft:crafting_shaped	extrabotany:universal_petal*8	1×(botania:life_essence) + 8×(#botania:petals)	-
+extrabotany:uuz_fan	minecraft:crafting_shaped	extrabotany:uuz_fan*1	1×(#c:ingots/elementium) + 1×(extrabotany:the_origin) + 2×(botania:pixie_dust) + 3×(botania:manaweave_cloth)	-
+extrabotany:voidcaller	minecraft:crafting_shaped	extrabotany:voidcaller*3	4×(botania:life_essence) + 1×(extrabotany:hero_medal) + 2×(#extrabotany:photonium_ingots) + 2×(#extrabotany:shadowium_ingots)	-
+extrabotany:walking_cane	minecraft:crafting_shaped	extrabotany:walking_cane*1	2×(minecraft:gold_block) + 1×(minecraft:prismarine_crystals) + 4×(botania:livingwood_twig)	-
+extrabotany:wand_of_the_forest_extension	extrabotany:wand_of_the_forest_extension	-	-	-

@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:ghast_tear" }
 	id: "544D203001900000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C1803000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 7.0d
+			width: 38.1d
+			height: 38.1d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 24
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303001900001"
-			icon: { id: "minecraft:ghast_tear" }
+			icon: { id: "reliquary:zombie_heart" }
 			optional: true
 			rewards: [
 				{ id: "544D903001900001", type: "xp", xp: 2 }
-				{ id: "544DA03001900002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03001900002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,246 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C1803000002"
+			icon: { id: "reliquary:fertile_lily_pad" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1806000002", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1804000002", type: "item", item: { id: "reliquary:fertile_lily_pad", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -13.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C1803000003"
+			icon: { id: "reliquary:harvest_rod" }
+			dependencies: ["544D7C1803000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C1806000003", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C1804000003", type: "item", item: { id: "reliquary:harvest_rod", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -13.0d
+			y: 7.0d
+		}
+		{
+			id: "544D7C1803000004"
+			icon: { id: "reliquary:fortune_coin" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1806000004", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1804000004", type: "item", item: { id: "reliquary:fortune_coin", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D7C1803000005"
+			icon: { id: "reliquary:empty_void_tear" }
+			dependencies: ["544D7C1803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000005", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C1806000005", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C1804000005", type: "checkmark" }
+			]
+			x: -11.0d
+			y: 10.0d
+		}
+		{
+			id: "544D7C1803000006"
+			icon: { id: "reliquary:hero_medallion" }
+			dependencies: ["544D7C1803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000006", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C1806000006", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C1804000006", type: "item", item: { id: "reliquary:hero_medallion", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 10.0d
+		}
+		{
+			id: "544D7C1803000007"
+			icon: { id: "reliquary:kraken_shell" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1806000007", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1804000007", type: "checkmark" }
+			]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			id: "544D7C1803000008"
+			icon: { id: "reliquary:mob_charm_fragment" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1806000008", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1804000008", type: "item", item: { id: "reliquary:mob_charm_fragment", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "544D7C1803000009"
+			icon: { id: "reliquary:apothecary_mortar" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1806000009", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1804000009", type: "item", item: { id: "reliquary:apothecary_mortar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			id: "544D7C180300000A"
+			icon: { id: "reliquary:apothecary_cauldron" }
+			dependencies: ["544D7C1803000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C180500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C180600000A", type: "item", item: { id: "minecraft:nether_wart", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C180400000A", type: "item", item: { id: "reliquary:apothecary_cauldron", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			id: "544D7C180300000B"
+			icon: { id: "reliquary:pedestals/white_pedestal" }
+			dependencies: ["544D7C1803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C180500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C180600000B", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C180400000B", type: "checkmark" }
+			]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			id: "544D7C180300000C"
+			icon: { id: "minecraft:experience_bottle" }
+			dependencies: ["544D7C180300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D7C180500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C180600000C", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C180400000C", type: "checkmark" }
+			]
+			x: -5.0d
+			y: 14.0d
+		}
+		{
+			id: "544D7C180300000D"
+			icon: { id: "reliquary:ender_staff" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C180500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C180600000D", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C180400000D", type: "checkmark" }
+			]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			id: "544D7C180300000E"
+			icon: { id: "reliquary:magicbane" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C180500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C180600000E", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C180400000E", type: "item", item: { id: "reliquary:magicbane", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			id: "544D7C180300000F"
+			icon: { id: "reliquary:alkahestry_altar" }
+			dependencies: ["544D303001900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C180500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C180600000F", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C180400000F", type: "item", item: { id: "reliquary:alkahestry_altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			id: "544D7C1803000010"
+			icon: { id: "reliquary:alkahestry_tome" }
+			dependencies: ["544D7C180300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1805000010", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C1806000010", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C1804000010", type: "item", item: { id: "reliquary:alkahestry_tome", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 14.0d
+			y: 10.0d
 		}
 	]
 }
