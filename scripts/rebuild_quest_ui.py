@@ -268,10 +268,14 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     companion, _, _ = load_friendship()
     for node in companion["quests"]:
         put(companion["chapter"], node["title"], *node["position"])
+    for row in AUTHOR["quests"]:
+        if row["chapter"] == "Scriptor Magicae":
+            put(row["chapter"], row["title"], *row["position"])
     return result
 
 
 SUBTITLE = {
+    "Scriptor Magicae": "Recover a language, write a spell and put it to work.",
     "Friendship is Magic": "Unicorn Academy - a guide to bonded magic",
     "Theurgy": "Hermetica, alchemical vessels, Niter, Reformation, and mercurial logistics.",
     "Goety": "Dark arts, soul rituals and summoning; see Skills & Factions for lichdom.",
@@ -327,7 +331,7 @@ def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tup
         item = BY_AUTHOR.get((chapter, title))
         if item is None or not isinstance(item.get("description"), str):
             raise ValueError(f"Missing authored quest description: {chapter} / {title}")
-        description = item["description"].split("\n\n") if chapter == "Friendship is Magic" else [item["description"]]
+        description = item["description"].split("\n\n") if chapter in {"Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
     else:
         title = "Chapter Overview"
         description = [
@@ -406,7 +410,8 @@ def main() -> None:
         chapter_path = QUESTDIR / "chapters" / chapter["filename"]
         original = (render_friendship(companion, companion_ids, companion_meta)
                     if chapter["name"] == companion["chapter"] else chapter_path.read_text(encoding="utf-8"))
-        matches = list(BLOCK.finditer(original))
+        # Positioned images can have IDs too. Only quest blocks have localized lessons.
+        matches = list(BLOCK.finditer(original, original.index("\n\tquests: [")))
         if not matches:
             raise ValueError(f"No quest objects in {chapter['name']}")
         translations = []
@@ -446,9 +451,11 @@ def main() -> None:
     ars_count = sum(q["chapter"] == "Ars Nouveau" for q in RESOLVED["quests"])
     if ars_count not in (49, 82):
         raise ValueError(f"Unexpected Ars chapter count {ars_count}")
-    delta = ars_count - 49
-    if len(seen) != 277 + delta + len(companion["quests"]) or intro_count != 239 + delta + len(companion["quests"]):
-        raise ValueError(f"Expected 277 objects / 239 authored, got {len(seen)} / {intro_count}")
+    # Each unauthored chapter contributes one overview. The validator pins roster counts.
+    expected_authored = len(RESOLVED["quests"])
+    expected = expected_authored + sum(c["overview_quest_id"] not in BY_ID for c in SPEC["chapters"])
+    if len(seen) != expected or intro_count != expected_authored:
+        raise ValueError(f"Expected {expected} objects / {expected_authored} authored, got {len(seen)} / {intro_count}")
     chapter_translations = []
     group_translations = []
     for chapter in SPEC["chapters"]:

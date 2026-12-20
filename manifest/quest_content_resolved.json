@@ -7054,6 +7054,523 @@
       "task_id": "544D7A0400000015",
       "xp_reward_id": "544D7A0500000015",
       "item_reward_id": "544D7A0600000015"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Words We Lost",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:paper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D303001400001",
+      "task_id": "544D403001400001",
+      "xp_reward_id": "544D903001400001",
+      "item_reward_id": "544DA03001400002"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Place for Every Word",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:dictionary",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:feather",
+        "count": 2
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "quest_id": "544D7B0300000002",
+      "task_id": "544D7B0400000002",
+      "xp_reward_id": "544D7B0500000002",
+      "item_reward_id": "544D7B0600000002"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Book in an Unknown Hand",
+      "criterion": {
+        "type": "advancement",
+        "id": "scriptor:tome"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:candle",
+        "count": 3
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "quest_id": "544D7B0300000003",
+      "task_id": "544D7B0400000003",
+      "xp_reward_id": "544D7B0500000003",
+      "item_reward_id": "544D7B0600000003"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Village Linguist",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:ink_sac",
+        "count": 3
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "quest_id": "544D7B0300000004",
+      "task_id": "544D7B0400000004",
+      "xp_reward_id": "544D7B0500000004",
+      "item_reward_id": "544D7B0600000004"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Marginalia",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "A Book in an Unknown Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000005",
+      "task_id": "544D7B0400000005",
+      "xp_reward_id": "544D7B0500000005",
+      "item_reward_id": "544D7B0600000005"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Library Under Siege",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:torch",
+        "count": 16
+      },
+      "depends": "A Book in an Unknown Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000006",
+      "task_id": "544D7B0400000006",
+      "xp_reward_id": "544D7B0500000006",
+      "item_reward_id": "544D7B0600000006"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Last Shelf",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 50,
+        "item": "minecraft:chorus_fruit",
+        "count": 1
+      },
+      "depends": "A Library Under Siege",
+      "optional": true,
+      "quest_id": "544D7B0300000007",
+      "task_id": "544D7B0400000007",
+      "xp_reward_id": "544D7B0500000007",
+      "item_reward_id": "544D7B0600000007"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Six Dangerous Titles",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 40,
+        "item": "minecraft:golden_carrot",
+        "count": 1
+      },
+      "depends": "A Library Under Siege",
+      "optional": true,
+      "quest_id": "544D7B0300000008",
+      "task_id": "544D7B0400000008",
+      "xp_reward_id": "544D7B0500000008",
+      "item_reward_id": "544D7B0600000008"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Desk for Two",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:writing_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:ink_sac",
+        "count": 2
+      },
+      "depends": "A Place for Every Word",
+      "optional": true,
+      "quest_id": "544D7B0300000009",
+      "task_id": "544D7B0400000009",
+      "xp_reward_id": "544D7B0500000009",
+      "item_reward_id": "544D7B0600000009"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Two Spines, One Stitch",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:spellbook_binder",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "The Words We Lost",
+      "optional": true,
+      "quest_id": "544D7B030000000A",
+      "task_id": "544D7B040000000A",
+      "xp_reward_id": "544D7B050000000A",
+      "item_reward_id": "544D7B060000000A"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Room for a Sentence",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:writable_spellbook",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:feather",
+        "count": 2
+      },
+      "depends": "Two Spines, One Stitch",
+      "optional": true,
+      "quest_id": "544D7B030000000B",
+      "task_id": "544D7B040000000B",
+      "xp_reward_id": "544D7B050000000B",
+      "item_reward_id": "544D7B060000000B"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "In Your Own Hand",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 35,
+        "item": "minecraft:glow_ink_sac",
+        "count": 1
+      },
+      "depends": "Room for a Sentence",
+      "optional": true,
+      "quest_id": "544D7B030000000C",
+      "task_id": "544D7B040000000C",
+      "xp_reward_id": "544D7B050000000C",
+      "item_reward_id": "544D7B060000000C"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Lending Library",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:leather_binder",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "A Desk for Two",
+      "optional": true,
+      "quest_id": "544D7B030000000D",
+      "task_id": "544D7B040000000D",
+      "xp_reward_id": "544D7B050000000D",
+      "item_reward_id": "544D7B060000000D"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "For Your Eyes Only",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:purple_dye",
+        "count": 2
+      },
+      "depends": "The Lending Library",
+      "optional": true,
+      "quest_id": "544D7B030000000E",
+      "task_id": "544D7B040000000E",
+      "xp_reward_id": "544D7B050000000E",
+      "item_reward_id": "544D7B060000000E"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "An Entire Shelf in One Hand",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:book_of_books",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:item_frame",
+        "count": 2
+      },
+      "depends": "Two Spines, One Stitch",
+      "optional": true,
+      "quest_id": "544D7B030000000F",
+      "task_id": "544D7B040000000F",
+      "xp_reward_id": "544D7B050000000F",
+      "item_reward_id": "544D7B060000000F"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "One Good Turn",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:unwritten_scroll",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:string",
+        "count": 3
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000010",
+      "task_id": "544D7B0400000010",
+      "xp_reward_id": "544D7B0500000010",
+      "item_reward_id": "544D7B0600000010"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Spell in the Steel",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:iron_nugget",
+        "count": 2
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000011",
+      "task_id": "544D7B0400000011",
+      "xp_reward_id": "544D7B0500000011",
+      "item_reward_id": "544D7B0600000011"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Borrowed Time",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:bread",
+        "count": 4
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000012",
+      "task_id": "544D7B0400000012",
+      "xp_reward_id": "544D7B0500000012",
+      "item_reward_id": "544D7B0600000012"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Where the Path Divides",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:chalk",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:calcite",
+        "count": 6
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000013",
+      "task_id": "544D7B0400000013",
+      "xp_reward_id": "544D7B0500000013",
+      "item_reward_id": "544D7B0600000013"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Around the Corner",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:redirect_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:target",
+        "count": 1
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000014",
+      "task_id": "544D7B0400000014",
+      "xp_reward_id": "544D7B0500000014",
+      "item_reward_id": "544D7B0600000014"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Night Shift",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:casting_lectern",
+        "count": 1
+      },
+      "reward": {
+        "xp": 35,
+        "item": "minecraft:lever",
+        "count": 1
+      },
+      "depends": "In Your Own Hand",
+      "optional": true,
+      "quest_id": "544D7B0300000015",
+      "task_id": "544D7B0400000015",
+      "xp_reward_id": "544D7B0500000015",
+      "item_reward_id": "544D7B0600000015"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Choose a Listener",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": "The Night Shift",
+      "optional": true,
+      "quest_id": "544D7B0300000016",
+      "task_id": "544D7B0400000016",
+      "xp_reward_id": "544D7B0500000016",
+      "item_reward_id": "544D7B0600000016"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Quiet Pasture",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:animal_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:carrot",
+        "count": 6
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "quest_id": "544D7B0300000017",
+      "task_id": "544D7B0400000017",
+      "xp_reward_id": "544D7B0500000017",
+      "item_reward_id": "544D7B0600000017"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "The Other Side of the Block",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:coordinate_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:barrel",
+        "count": 2
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "quest_id": "544D7B0300000018",
+      "task_id": "544D7B0400000018",
+      "xp_reward_id": "544D7B0500000018",
+      "item_reward_id": "544D7B0600000018"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Within Earshot",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:player_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "quest_id": "544D7B0300000019",
+      "task_id": "544D7B0400000019",
+      "xp_reward_id": "544D7B0500000019",
+      "item_reward_id": "544D7B0600000019"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "Everyone in the Room",
+      "criterion": {
+        "type": "item",
+        "id": "scriptor:mob_casting_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:oak_fence",
+        "count": 8
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "quest_id": "544D7B030000001A",
+      "task_id": "544D7B040000001A",
+      "xp_reward_id": "544D7B050000001A",
+      "item_reward_id": "544D7B060000001A"
+    },
+    {
+      "chapter": "Scriptor Magicae",
+      "title": "A Light Left On",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 60,
+        "item": "minecraft:soul_lantern",
+        "count": 2
+      },
+      "depends": "Choose a Listener",
+      "optional": true,
+      "quest_id": "544D7B030000001B",
+      "task_id": "544D7B040000001B",
+      "xp_reward_id": "544D7B050000001B",
+      "item_reward_id": "544D7B060000001B"
     }
   ]
 }

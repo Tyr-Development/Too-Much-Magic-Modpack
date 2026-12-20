@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "scripts/rebuild_quest_ui.py",
   "source_of_titles": "manifest/quest_content.json and manifest/quest_content_resolved.json",
-  "notes": "Stable signed IDs and layouts: 259 quests / 221 authored; includes the 20-node Atlas-derived Theurgy branch and 5 original procedural quest backgrounds. Updated by scripts/rebuild_quest_ui.py; client rendering not yet tested. Four Iron sale tiers added (owner 2026-11-23).",
-  "quest_count": 330,
+  "notes": "Stable signed IDs and authored quest positions. Client rendering pending.",
+  "quest_count": 356,
   "chapters": 45,
   "positions": [
     {
@@ -1621,10 +1621,244 @@
       "quest_id": "544D303001400001",
       "chapter": "Scriptor Magicae",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000002",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.7,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000003",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        3.7,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000004",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        7.4,
+        1.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000005",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        3.0,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000006",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        5.9,
+        7.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000007",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        7.4,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000008",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        5.2,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000009",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.7,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000A",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        4.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000B",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        7.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000C",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000D",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -5.9,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000E",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -7.4,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000F",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -2.2,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000010",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.7,
+        11.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000011",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -4.4,
+        15.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000012",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        2.2,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000013",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        4.4,
+        15.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000014",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        7.4,
+        14.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000015",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000016",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        18.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000017",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -6.7,
+        21.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000018",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.0,
+        22.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000019",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        3.0,
+        22.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000001A",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        6.7,
+        21.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000001B",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        24.9
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001500001",
