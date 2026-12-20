@@ -101,7 +101,7 @@
       "id": "quests.categories",
       "area": "Introduction and quests",
       "title": "Five coherent categories and chapter navigation",
-      "state": "player_pass",
+      "state": "source_ready",
       "acceptance": "Introduction, Progression, Magic, Exploration & Combat, Endgame render and navigate properly; verify every chapter",
       "source": "docs/USER-TEST-LEDGER-2026-11-14.md",
       "evidence": "docs/USER-TEST-LEDGER-2026-11-14.md"
@@ -110,7 +110,7 @@
       "id": "quests.localization",
       "area": "Introduction and quests",
       "title": "Quest names, descriptions, localization and layouts",
-      "state": "player_pass",
+      "state": "source_ready",
       "acceptance": "Inspect title/description/icon/dependencies; no ERROR, undefined, untranslated text or overlap in sampled book",
       "source": "docs/QUEST-CLIENT-QA-FIX.md",
       "evidence": "docs/USER-TEST-LEDGER-2026-11-14.md"
@@ -155,10 +155,10 @@
       "id": "quests.magic",
       "area": "Introduction and quests",
       "title": "Complete original magic-school quest lines",
-      "state": "in_progress",
+      "state": "source_ready",
       "acceptance": "Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school",
       "source": "manifest/quest_chapters.json",
-      "evidence": ""
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1126"
     },
     {
       "id": "quests.evilcraft",
