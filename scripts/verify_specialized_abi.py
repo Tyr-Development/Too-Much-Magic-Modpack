@@ -25,7 +25,7 @@ from verify_extracted_products import mode, verify_receipts
 from verify_first_party_dependency_closure import pinned_paths
 
 PRODUCT = "tyr_progression"
-REPO = "heatwaveqc/Tyr-Progression"
+REPO = "Tyr-Development/Tyr-Progression"
 AUDITS = {
     "progression-e4-payment-abi": [
         "e4_payment_abi_ci",

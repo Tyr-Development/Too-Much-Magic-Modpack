@@ -3,7 +3,7 @@
 > Generated from [the machine-readable registry](../manifest/feature-checklist.json) by 
 > `python3 scripts/feature_checklist.py render`. Do not edit this Markdown by hand.
 
-**112 acceptance items** across **9 tracks**. **5** have bounded owner-reported player PASS evidence; **13** have partial player checks; **21** are server-smoked only. This is not a stable release.
+**112 acceptance items** across **9 tracks**. **3** have bounded owner-reported player PASS evidence; **13** have partial player checks; **21** are server-smoked only. This is not a stable release.
 
 ## Reading this checklist
 
@@ -19,11 +19,11 @@
 
 | State | Items |
 | --- | ---: |
-| Player-tested PASS | 5 |
+| Player-tested PASS | 3 |
 | Player test partial | 13 |
 | Server-booted; mechanics unverified | 21 |
-| Source ready; gameplay unverified | 20 |
-| In progress | 11 |
+| Source ready; gameplay unverified | 23 |
+| In progress | 10 |
 | Planned | 41 |
 | Blocked | 1 |
 | Deferred | 0 |
@@ -44,13 +44,13 @@
 
 ### Introduction and quests (14)
 
-- [x] **Five coherent categories and chapter navigation** (`quests.categories`) — *Player-tested PASS*. Introduction, Progression, Magic, Exploration & Combat, Endgame render and navigate properly; verify every chapter. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
-- [x] **Quest names, descriptions, localization and layouts** (`quests.localization`) — *Player-tested PASS*. Inspect title/description/icon/dependencies; no ERROR, undefined, untranslated text or overlap in sampled book. [source](../docs/QUEST-CLIENT-QA-FIX.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
+- [ ] **Five coherent categories and chapter navigation** (`quests.categories`) — *Source ready; gameplay unverified*. Introduction, Progression, Magic, Exploration & Combat, Endgame render and navigate properly; verify every chapter. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
+- [ ] **Quest names, descriptions, localization and layouts** (`quests.localization`) — *Source ready; gameplay unverified*. Inspect title/description/icon/dependencies; no ERROR, undefined, untranslated text or overlap in sampled book. [source](../docs/QUEST-CLIENT-QA-FIX.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **Starter choice branching and no duplicate claims** (`quests.starter_path`) — *Player test partial*. Choose each option, receive exactly one reward, persist across logout/death; test multiplayer and Claim All. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **Akashic Tome, 2 cooked beef and Improvable access** (`quests.starter_items`) — *Source ready; gameplay unverified*. Exactly once per player; survives relogs; no extra copies on old worlds, death or multiplayer join. [source](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **One-time first-log Trinkets Pouch** (`quests.pouch`) — *Player test partial*. One pouch per player on first true log; not awarded again by quest claim, relog, or new inventory code. [source](../docs/QUEST-DESIGN-RULES.md)
 - [x] **Getting Started beyond iron and optional first magic** (`quests.intro`) — *Player-tested PASS*. New player reaches magic/farming/exploration choices without forcing a particular magic school. [source](../docs/QUEST-CLIENT-QA-FIX.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
-- [ ] **Complete original magic-school quest lines** (`quests.magic`) — *In progress*. Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school. [source](../manifest/quest_chapters.json)
+- [ ] **Complete original magic-school quest lines** (`quests.magic`) — *Source ready; gameplay unverified*. Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school. [source](../manifest/quest_chapters.json) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1126)
 - [ ] **EvilCraft 9-node pilot and useful Crushed Dark Gem reward** (`quests.evilcraft`) — *Source ready; gameplay unverified*. Confirm registry IDs, quest trigger, reward and dark gem processing on a fresh client. [source](../manifest/integration-sources.json)
 - [ ] **A Sufficiently Advanced Magic — Draconic Evolution and CC: Tweaked** (`quests.tech`) — *Source ready; gameplay unverified*. Teach Draconic energy generation/storage/reactor and late-game CC: Tweaked monitor/control after Eldritch Miner; no Bigger Reactors or AE2. [source](../docs/POWER-TECH-QUEST-GUIDE.md)
 - [ ] **Exploration and Combat boss progression quests** (`quests.combat`) — *Planned*. Meaningful ordered navigation through structures and bosses; no quest grants gated materials on claim. [source](../docs/QUEST-ARCHITECTURE.md)

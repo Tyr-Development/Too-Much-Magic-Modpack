@@ -1,5 +1,13 @@
 # Next live-test inclusion register
 
+## December 20 Prism candidate (#431, #274)
+
+Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with the two release pins in this change. No other ready handoff appeared in #975. Preserve the existing roster, pack-owned Lich override and Apotheosis overlays. Check the packaged manifest and JAR hashes against `manifest/first-party-runtime.json` before client testing. Use a fresh disposable world.
+
+- **Magic quests** · #1126, 25 chapters and 475 quests. C-QA08 covers chapter visibility, names, prerequisites and rewards. The November 14 player passes for `quests.categories` and `quests.localization` remain in the [original ledger](../USER-TEST-LEDGER-2026-11-14.md). Revalidate both against the expanded book.
+- **Progression** · `v0.1.5-dev` at `b7d224603e40b4b91f6a1e3c9cfd0d64753156dc`. All nine Path definitions checked against source. Revalidate Classic challenge ranks, Unlimited advancement gates and Flying Kick, then verify Lich healing and Botania mana repair. Progression #178 and #179 postdate this release and cannot be certified here.
+- **Tyr Prefab** · `v0.1.1-dev` at `decedb6876a971f14263f7ae5b9d55c30c510a7e` with Prefab 1.0.9. Revalidate starter-house choice and placement with the #1080 bounds fix. Rotate a house containing beds and stairs through all four facings, check both bed halves and stair directions, then reload. Preserve the 18-house catalog. Server boot, client launch and gameplay are separate results.
+
 ## Dec 6 standalone release cutover — pack-only Lich and Monk overlays (#1036/#1045)
 
 Staged for next authorized candidate, not runtime accepted. Exact Progression release source `ab3236c7418f064bdd70696cf5ff625bbb420d70` / v0.1.0-dev: pack-owned Lich Path override changes only Arcane Reconstruction target from Iron's to Mahou personal mana (0.5 HP/s per rank, cost 10 per HP, max 5 HP/s unchanged); effective loaded definition and real healing/debit require B/C. Four native Apotheosis 8.9.0 advancement overlays copied from #1045 head `27de2ecee160dfa85498cf4a2eacd7bd01d51d59`; published Monk Path has four matching criterion grants for 125/300/550/800 ranks. Retain all graduation, invader, Wither and Dragon requirements and normal gear route. A: exact index membership, provider and archive/overlay parity. B/C: actual load, ranks, gate precedence, reload and both routes. No full build authorized.

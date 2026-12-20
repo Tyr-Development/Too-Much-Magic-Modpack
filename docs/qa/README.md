@@ -4,6 +4,8 @@
 
 ## Start here
 
+- [December 20 Prism candidate and fresh-world checks](LIVE-TEST-INCLUSION-REGISTER.md#december-20-prism-candidate-431-274) · [Feature checklist](../FEATURE-CHECKLIST.md) · [Build evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431) · [Regression results](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/274)
+
 - **[Reusable registry warehouse and agent indexes](../registry/README.md)**; [November 29 installed-build checkpoint](../registry/2026-11-29-2fb5d1cf/README.md) on `2fb5d1cf`, including EQUIP-A01/LUCK-A01 evidence and explicit unknowns. The full tick-stream follow-up completed (120,067 entries, 949 verified shards); the earlier failed-command checkpoint is preserved separately. No further capture requested.
 
 - **[Next unstable QA worksheet — November 25](NEXT-UNSTABLE-QA-2026-11-25.md)** and [new results ledger](NEXT-UNSTABLE-QA-RESULTS-2026-11-25.md); input `cc8bb188`, Prism dispatch accepted; installed SHA and downstream artifact pending. Use only after exact build identity verified. Thanksgiving remains the last recorded historical installed evidence.
