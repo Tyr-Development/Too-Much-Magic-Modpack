@@ -25,7 +25,7 @@ class SpecializedAuditTest(unittest.TestCase):
             source="b"*40
             key="progression-neo-well-damage-abi"
             record={"source_commit":source,"run":123,"job":456,"step":"Exact native audit",
-                    "review_evidence":"https://github.com/heatwaveqc/Tyr-Progression/pull/13#issuecomment-1",
+                    "review_evidence":"https://github.com/Tyr-Development/Tyr-Progression/pull/13#issuecomment-1",
                     "providers":{"neovitae":{"filename":"neo.jar","hash-format":"sha512","hash":"a"*128}}}
             path=root/"docs/qa/provider-refresh-20261204.json"
             def write(receipt):
@@ -65,7 +65,7 @@ class SpecializedAuditTest(unittest.TestCase):
                     v.replay_provider_bytes({"goety":pin},["goety"],record,"c"*40)
 class ApiTransportTest(unittest.TestCase):
     ROUTE = "actions/runs/123"
-    URL = "https://api.github.com/repos/heatwaveqc/Tyr-Progression/" + ROUTE
+    URL = "https://api.github.com/repos/Tyr-Development/Tyr-Progression/" + ROUTE
 
     def response(self, url=None):
         response = io.BytesIO(b'{"id":123}')
