@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:cauldron" }
 	id: "544D203000500000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0403000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 8.2d
+			width: 26.4d
+			height: 26.4d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000500001"
-			icon: { id: "minecraft:cauldron" }
+			icon: { id: "enchanted:belladonna_seeds" }
 			optional: true
 			rewards: [
 				{ id: "544D903000500001", type: "xp", xp: 2 }
-				{ id: "544DA03000500002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000500002", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,214 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0403000002"
+			icon: { id: "enchanted:witch_oven" }
+			dependencies: ["544D303000500001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0406000002", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0404000002", type: "item", item: { id: "enchanted:witch_oven", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C0403000003"
+			icon: { id: "enchanted:kettle" }
+			dependencies: ["544D7C0403000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0406000003", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0404000003", type: "item", item: { id: "enchanted:kettle", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "544D7C0403000004"
+			icon: { id: "enchanted:altar" }
+			dependencies: ["544D7C0403000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0406000004", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0404000004", type: "item", item: { id: "enchanted:altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 8.2d
+		}
+		{
+			id: "544D7C0403000005"
+			icon: { id: "enchanted:distillery" }
+			dependencies: ["544D7C0403000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0406000005", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0404000005", type: "item", item: { id: "enchanted:distillery", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 10.9d
+		}
+		{
+			id: "544D7C0403000006"
+			icon: { id: "enchanted:mutandis_extremis" }
+			dependencies: ["544D7C0403000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000006", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0406000006", type: "item", item: { id: "minecraft:red_mushroom", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0404000006", type: "checkmark" }
+			]
+			x: -9.9d
+			y: 13.6d
+		}
+		{
+			id: "544D7C0403000007"
+			icon: { id: "enchanted:golden_chalk" }
+			dependencies: ["544D7C0403000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0406000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0404000007", type: "item", item: { id: "enchanted:golden_chalk", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 13.6d
+		}
+		{
+			id: "544D7C0403000008"
+			icon: { id: "enchanted:broom" }
+			dependencies: ["544D7C0403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000008", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0406000008", type: "item", item: { id: "minecraft:hay_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0404000008", type: "checkmark" }
+			]
+			x: -6.6d
+			y: 16.4d
+		}
+		{
+			id: "544D7C0403000009"
+			icon: { id: "enchanted:circle_talisman" }
+			dependencies: ["544D7C0403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0405000009", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0406000009", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0404000009", type: "checkmark" }
+			]
+			x: -3.3d
+			y: 16.4d
+		}
+		{
+			id: "544D7C040300000A"
+			icon: { id: "enchanted:poppet" }
+			dependencies: ["544D7C0403000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C040500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C040600000A", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C040400000A", type: "item", item: { id: "enchanted:poppet", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 9.9d
+			y: 13.6d
+		}
+		{
+			id: "544D7C040300000B"
+			icon: { id: "enchanted:poppet_shelf" }
+			dependencies: ["544D7C040300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C040500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C040600000B", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C040400000B", type: "item", item: { id: "enchanted:poppet_shelf", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 9.9d
+			y: 16.4d
+		}
+		{
+			id: "544D7C040300000C"
+			icon: { id: "enchanted:waystone" }
+			dependencies: ["544D7C0403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C040500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C040600000C", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C040400000C", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 16.4d
+		}
+		{
+			id: "544D7C040300000D"
+			icon: { id: "enchanted:otherwhere_chalk" }
+			dependencies: ["544D7C0403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C040500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C040600000D", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C040400000D", type: "item", item: { id: "enchanted:otherwhere_chalk", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 3.3d
+			y: 16.4d
+		}
+		{
+			id: "544D7C040300000E"
+			icon: { id: "enchanted:nether_chalk" }
+			dependencies: ["544D7C0403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C040500000E", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C040600000E", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C040400000E", type: "checkmark" }
+			]
+			x: 6.6d
+			y: 16.4d
 		}
 	]
 }

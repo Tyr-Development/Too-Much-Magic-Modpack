@@ -1,0 +1,278 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+eidolon_repraised:angels_sight	eidolon_repraised:worktable	eidolon_repraised:angels_sight*1	1×(minecraft:arrow) + 3×(#c:ingots/pewter) + 1×(eidolon_repraised:basic_ring) + 1×(eidolon_repraised:shadow_gem) + 1×(#eidolon_repraised:patron_symbol) + 1×(minecraft:wither_skeleton_skull)	-
+eidolon_repraised:arcane_gold_block	minecraft:crafting_shaped	eidolon_repraised:arcane_gold_block*1	9×(#c:ingots/arcane_gold)	-
+eidolon_repraised:arcane_gold_ingot	minecraft:crafting_shaped	eidolon_repraised:arcane_gold_ingot*1	9×(#c:nuggets/arcane_gold)	-
+eidolon_repraised:arcane_gold_ingot_alchemy	eidolon_repraised:crucible	eidolon_repraised:arcane_gold_ingot*2	steps=#c:dusts/redstone | #c:dusts/redstone | eidolon_repraised:soul_shard + steps=#c:ingots/gold | #c:ingots/gold	-
+eidolon_repraised:arcane_seal	minecraft:crafting_shaped	eidolon_repraised:arcane_seal*2	5×(eidolon_repraised:magicians_wax)	-
+eidolon_repraised:athame	eidolon_repraised:worktable	eidolon_repraised:athame*1	1×(#c:nuggets/silver) + 1×(#c:ender_pearls) + 1×(#c:nuggets/gold) + 1×(#c:ingots/pewter) + 1×(eidolon_repraised:pewter_inlay)	-
+eidolon_repraised:basic_amulet	minecraft:crafting_shaped	eidolon_repraised:basic_amulet*1	3×(minecraft:string) + 1×(#c:ingots/arcane_gold)	-
+eidolon_repraised:basic_belt	minecraft:crafting_shaped	eidolon_repraised:basic_belt*1	4×(minecraft:leather)	-
+eidolon_repraised:basic_ring	minecraft:crafting_shaped	eidolon_repraised:basic_ring*1	3×(#c:ingots/arcane_gold) + 1×(eidolon_repraised:soul_shard)	-
+eidolon_repraised:blast_enchanted_ash	minecraft:blasting	eidolon_repraised:enchanted_ash*2	ingredient=minecraft:bone	{"experience":0.1}
+eidolon_repraised:blast_lead_dust	minecraft:blasting	eidolon_repraised:lead_ingot*1	ingredient=#c:dusts/lead	KubeJS removal {"conditions":[{"type":"neoforge:not","value":{"tag":"c:dusts/lead","type":"neoforge:tag_empty"}}],"experience":0.5}
+eidolon_repraised:blast_lead_ore	minecraft:blasting	eidolon_repraised:lead_ingot*1	ingredient=#c:ores/lead	{"experience":0.5}
+eidolon_repraised:blast_pewter_blend	minecraft:blasting	eidolon_repraised:pewter_ingot*1	ingredient=eidolon_repraised:pewter_blend	{"experience":0.5}
+eidolon_repraised:blast_raw_lead	minecraft:blasting	eidolon_repraised:lead_ingot*1	ingredient=#c:raw_materials/lead	{"experience":0.5}
+eidolon_repraised:blast_raw_silver	minecraft:blasting	eidolon_repraised:silver_ingot*1	ingredient=#c:raw_materials/silver	{"experience":0.5}
+eidolon_repraised:blast_silver_dust	minecraft:blasting	eidolon_repraised:silver_ingot*1	ingredient=#c:dusts/silver	KubeJS removal {"conditions":[{"type":"neoforge:not","value":{"tag":"c:dusts/silver","type":"neoforge:tag_empty"}}],"experience":0.5}
+eidolon_repraised:blast_silver_ore	minecraft:blasting	eidolon_repraised:silver_ingot*1	ingredient=#c:ores/silver	{"experience":0.5}
+eidolon_repraised:blasting_silver	minecraft:blasting	eidolon_repraised:silver_nugget*1	ingredient=eidolon_repraised:silver_helmet + ingredient=eidolon_repraised:silver_chestplate + ingredient=eidolon_repraised:silver_leggings + ingredient=eidolon_repraised:silver_boots + ingredient=eidolon_repraised:silver_sword + ingredient=eidolon_repraised:silver_pickaxe + ingredient=eidolon_repraised:silver_axe + ingredient=eidolon_repraised:silver_shovel + ingredient=eidolon_repraised:silver_hoe	{"experience":0.1}
+eidolon_repraised:bloodlust_incense	eidolon_repraised:crucible	eidolon_repraised:bloodlust_incense*1	steps=eidolon_repraised:sildrian_seed | minecraft:rotten_flesh + steps=eidolon_repraised:crimson_essence + steps=eidolon_repraised:merammer_resin	-
+eidolon_repraised:bone_pile	minecraft:crafting_shaped	eidolon_repraised:bone_pile*1	9×(minecraft:bone)	-
+eidolon_repraised:bone_pile_slab	minecraft:crafting_shaped	eidolon_repraised:bone_pile_slab*6	3×(eidolon_repraised:bone_pile)	-
+eidolon_repraised:bone_pile_stair	minecraft:crafting_shaped	eidolon_repraised:bone_pile_stairs*4	6×(eidolon_repraised:bone_pile)	-
+eidolon_repraised:bone_pile_stonecutter_0	minecraft:stonecutting	eidolon_repraised:bone_pile_slab*2	ingredient=eidolon_repraised:bone_pile	-
+eidolon_repraised:bone_pile_stonecutter_1	minecraft:stonecutting	eidolon_repraised:bone_pile_stairs*1	ingredient=eidolon_repraised:bone_pile	-
+eidolon_repraised:bonechill_wand	eidolon_repraised:worktable	eidolon_repraised:bonechill_wand*1	1×(minecraft:bone_meal) + 1×(eidolon_repraised:pewter_inlay) + 1×(eidolon_repraised:lesser_soul_gem) + 2×(#c:ingots/pewter) + 1×(#c:rods/wooden) + 1×(eidolon_repraised:wraith_heart)	-
+eidolon_repraised:bonelord_chestplate	eidolon_repraised:worktable	eidolon_repraised:bonelord_chestplate*1	3×(eidolon_repraised:imbued_bones) + 1×(eidolon_repraised:holy_symbol) + 1×(eidolon_repraised:lesser_soul_gem) + 4×(eidolon_repraised:silver_ingot) + 1×(eidolon_repraised:tattered_cloth) + 1×(eidolon_repraised:wraith_heart)	-
+eidolon_repraised:bonelord_greaves	eidolon_repraised:worktable	eidolon_repraised:bonelord_greaves*1	1×(eidolon_repraised:enchanted_ash) + 2×(eidolon_repraised:imbued_bones) + 1×(eidolon_repraised:holy_symbol) + 1×(eidolon_repraised:lesser_soul_gem) + 5×(eidolon_repraised:silver_ingot)	-
+eidolon_repraised:bonelord_helm	eidolon_repraised:worktable	eidolon_repraised:bonelord_helm*1	2×(eidolon_repraised:imbued_bones) + 1×(eidolon_repraised:holy_symbol) + 3×(eidolon_repraised:silver_ingot) + 1×(eidolon_repraised:tattered_cloth)	-
+eidolon_repraised:brazier	minecraft:crafting_shaped	eidolon_repraised:brazier*1	3×(#c:ingots/pewter) + 1×(#c:storage_blocks/coal) + 2×(#c:rods/wooden)	-
+eidolon_repraised:candle	minecraft:crafting_shaped	eidolon_repraised:candle*4	1×(#c:strings) + 1×(#c:tallow)	-
+eidolon_repraised:candlestick	minecraft:crafting_shaped	eidolon_repraised:candlestick*1	1×(eidolon_repraised:candle) + 2×(eidolon_repraised:arcane_gold_nugget)	-
+eidolon_repraised:censer	minecraft:crafting_shaped	eidolon_repraised:censer*1	1×(eidolon_repraised:pewter_ingot) + 2×(#c:ingots/silver) + 3×(#c:ingots/arcane_gold)	-
+eidolon_repraised:cleaving_axe	eidolon_repraised:worktable	eidolon_repraised:cleaving_axe*1	1×(eidolon_repraised:pewter_inlay) + 3×(#c:ingots/pewter) + 2×(#c:rods/wooden) + 1×(#eidolon_repraised:patron_symbol)	-
+eidolon_repraised:codex	minecraft:crafting_shapeless	eidolon_repraised:codex*1	ingredients=minecraft:book + ingredients=minecraft:rotten_flesh	-
+eidolon_repraised:convert_disc	eidolon_repraised:chant_conversion	eidolon_repraised:music_disc_parousia*1	input=#c:music_discs	-
+eidolon_repraised:convert_inlay_holy	eidolon_repraised:chant_conversion	eidolon_repraised:holy_symbol*1	deity=eidolon_repraised:light + input=eidolon_repraised:gold_inlay	-
+eidolon_repraised:convert_inlay_unholy	eidolon_repraised:chant_conversion	eidolon_repraised:unholy_symbol*1	deity=eidolon_repraised:dark + input=eidolon_repraised:pewter_inlay	-
+eidolon_repraised:convert_top_hat	eidolon_repraised:chant_conversion	eidolon_repraised:top_hat*1	input=minecraft:black_wool	-
+eidolon_repraised:create_water	eidolon_repraised:chant	-	id=eidolon_repraised:create_water	-
+eidolon_repraised:crimson_essence_fungus	eidolon_repraised:crucible	eidolon_repraised:crimson_essence*4	steps=minecraft:crimson_fungus | minecraft:nether_wart + steps=#c:dusts/sulfur	-
+eidolon_repraised:crimson_essence_roots	eidolon_repraised:crucible	eidolon_repraised:crimson_essence*2	steps=minecraft:crimson_roots | minecraft:nether_wart + steps=#c:dusts/sulfur	-
+eidolon_repraised:crimson_essence_vines	eidolon_repraised:crucible	eidolon_repraised:crimson_essence*2	steps=minecraft:weeping_vines | minecraft:nether_wart + steps=#c:dusts/sulfur	-
+eidolon_repraised:crimson_gem	eidolon_repraised:crucible	eidolon_repraised:crimson_gem*1	steps=minecraft:coal + steps=minecraft:ghast_tear | eidolon_repraised:crimson_essence + steps=eidolon_repraised:soul_shard | eidolon_repraised:soul_shard | eidolon_repraised:crimson_essence + steps=#c:gems/diamond	-
+eidolon_repraised:crucible	minecraft:crafting_shaped	eidolon_repraised:crucible*1	7×(eidolon_repraised:pewter_ingot)	-
+eidolon_repraised:cure_zombie	eidolon_repraised:chant	-	id=eidolon_repraised:cure_zombie	-
+eidolon_repraised:dark_animal_sacrifice	eidolon_repraised:chant	-	id=eidolon_repraised:dark_animal_sacrifice	-
+eidolon_repraised:dark_prayer	eidolon_repraised:chant	-	id=eidolon_repraised:dark_prayer	-
+eidolon_repraised:dark_touch	eidolon_repraised:chant	-	id=eidolon_repraised:dark_touch	-
+eidolon_repraised:dark_villager_sacrifice	eidolon_repraised:chant	-	id=eidolon_repraised:dark_villager_sacrifice	-
+eidolon_repraised:darklight_chant	eidolon_repraised:chant	-	id=eidolon_repraised:darklight_chant	-
+eidolon_repraised:death_essence	eidolon_repraised:crucible	eidolon_repraised:death_essence*4	steps=eidolon_repraised:zombie_heart | minecraft:rotten_flesh + steps=minecraft:bone_meal | minecraft:bone_meal + steps=minecraft:charcoal	-
+eidolon_repraised:death_essence_withered	eidolon_repraised:crucible	eidolon_repraised:death_essence*8	steps=eidolon_repraised:withered_heart | minecraft:rotten_flesh + steps=minecraft:bone_meal | minecraft:bone_meal + steps=minecraft:charcoal	-
+eidolon_repraised:deathbane_incense	minecraft:crafting_shapeless	eidolon_repraised:deathbane_incense*1	ingredients=eidolon_repraised:merammer_resin + ingredients=eidolon_repraised:oanna_bloom + ingredients=eidolon_repraised:holy_symbol + ingredients=eidolon_repraised:tattered_cloth	-
+eidolon_repraised:deathbringer_scythe	eidolon_repraised:worktable	eidolon_repraised:deathbringer_scythe*1	6×(#c:bones) + 1×(eidolon_repraised:death_essence) + 1×(eidolon_repraised:shadow_gem) + 1×(eidolon_repraised:reaper_scythe) + 1×(minecraft:skeleton_skull) + 1×(minecraft:wither_skeleton_skull)	-
+eidolon_repraised:decompress_arcane_gold_block	minecraft:crafting_shapeless	eidolon_repraised:arcane_gold_ingot*9	ingredients=#c:storage_blocks/arcane_gold	-
+eidolon_repraised:decompress_arcane_gold_ingot	minecraft:crafting_shapeless	eidolon_repraised:arcane_gold_nugget*9	ingredients=#c:ingots/arcane_gold	-
+eidolon_repraised:decompress_bone_pile	minecraft:crafting_shapeless	minecraft:bone*9	ingredients=eidolon_repraised:bone_pile	-
+eidolon_repraised:decompress_lead_block	minecraft:crafting_shapeless	eidolon_repraised:lead_ingot*9	ingredients=#c:storage_blocks/lead	-
+eidolon_repraised:decompress_lead_ingot	minecraft:crafting_shapeless	eidolon_repraised:lead_nugget*9	ingredients=#c:ingots/lead	-
+eidolon_repraised:decompress_pewter_block	minecraft:crafting_shapeless	eidolon_repraised:pewter_ingot*9	ingredients=#c:storage_blocks/pewter	-
+eidolon_repraised:decompress_pewter_ingot	minecraft:crafting_shapeless	eidolon_repraised:pewter_nugget*9	ingredients=#c:ingots/pewter	-
+eidolon_repraised:decompress_raw_lead_block	minecraft:crafting_shapeless	eidolon_repraised:raw_lead*9	ingredients=eidolon_repraised:raw_lead_block	-
+eidolon_repraised:decompress_raw_silver_block	minecraft:crafting_shapeless	eidolon_repraised:raw_silver*9	ingredients=eidolon_repraised:raw_silver_block	-
+eidolon_repraised:decompress_shadow_gem_block	minecraft:crafting_shapeless	eidolon_repraised:shadow_gem*9	ingredients=#c:storage_blocks/shadow_gem	-
+eidolon_repraised:decompress_silver_block	minecraft:crafting_shapeless	eidolon_repraised:silver_ingot*9	ingredients=#c:storage_blocks/silver	-
+eidolon_repraised:decompress_silver_ingot	minecraft:crafting_shapeless	eidolon_repraised:silver_nugget*9	ingredients=#c:ingots/silver	-
+eidolon_repraised:dye_warlock_boots	eidolon_repraised:dye	eidolon_repraised:warlock_boots*1	ingredients=#c:dyes + ingredients=eidolon_repraised:warlock_boots	-
+eidolon_repraised:dye_warlock_hat	eidolon_repraised:dye	eidolon_repraised:warlock_hat*1	ingredients=#c:dyes + ingredients=eidolon_repraised:warlock_hat	-
+eidolon_repraised:dye_warlock_robes	eidolon_repraised:dye	eidolon_repraised:warlock_cloak*1	ingredients=#c:dyes + ingredients=eidolon_repraised:warlock_cloak	-
+eidolon_repraised:elder_brick	eidolon_repraised:crucible	eidolon_repraised:elder_brick*16	steps=minecraft:packed_mud | minecraft:packed_mud | minecraft:packed_mud | minecraft:packed_mud + steps=eidolon_repraised:enchanted_ash | eidolon_repraised:soul_shard	-
+eidolon_repraised:elder_bricks	minecraft:crafting_shaped	eidolon_repraised:elder_bricks*4	4×(eidolon_repraised:elder_brick)	-
+eidolon_repraised:elder_bricks_pillar	minecraft:crafting_shaped	eidolon_repraised:elder_pillar*3	3×(eidolon_repraised:elder_bricks)	-
+eidolon_repraised:elder_bricks_slab	minecraft:crafting_shaped	eidolon_repraised:elder_bricks_slab*6	3×(eidolon_repraised:elder_bricks)	-
+eidolon_repraised:elder_bricks_stair	minecraft:crafting_shaped	eidolon_repraised:elder_bricks_stairs*4	6×(eidolon_repraised:elder_bricks)	-
+eidolon_repraised:elder_bricks_stonecutter_0	minecraft:stonecutting	eidolon_repraised:elder_bricks_slab*2	ingredient=eidolon_repraised:elder_bricks	-
+eidolon_repraised:elder_bricks_stonecutter_1	minecraft:stonecutting	eidolon_repraised:elder_bricks_stairs*1	ingredient=eidolon_repraised:elder_bricks	-
+eidolon_repraised:elder_bricks_stonecutter_2	minecraft:stonecutting	eidolon_repraised:elder_bricks_wall*1	ingredient=eidolon_repraised:elder_bricks	-
+eidolon_repraised:elder_bricks_stonecutter_3	minecraft:stonecutting	eidolon_repraised:elder_bricks_eye*1	ingredient=eidolon_repraised:elder_bricks	-
+eidolon_repraised:elder_bricks_stonecutter_4	minecraft:stonecutting	eidolon_repraised:elder_pillar*1	ingredient=eidolon_repraised:elder_bricks	-
+eidolon_repraised:elder_bricks_stonecutter_5	minecraft:stonecutting	eidolon_repraised:elder_masonry*1	ingredient=eidolon_repraised:elder_bricks	-
+eidolon_repraised:elder_bricks_wall	minecraft:crafting_shaped	eidolon_repraised:elder_bricks_wall*6	6×(eidolon_repraised:elder_bricks)	-
+eidolon_repraised:elder_masonry	minecraft:crafting_shaped	eidolon_repraised:elder_masonry*4	2×(eidolon_repraised:elder_brick) + 2×(minecraft:packed_mud)	-
+eidolon_repraised:elder_masonry_slab	minecraft:crafting_shaped	eidolon_repraised:elder_masonry_slab*6	3×(eidolon_repraised:elder_masonry)	-
+eidolon_repraised:elder_masonry_stair	minecraft:crafting_shaped	eidolon_repraised:elder_masonry_stairs*4	6×(eidolon_repraised:elder_masonry)	-
+eidolon_repraised:elder_masonry_stonecutter_0	minecraft:stonecutting	eidolon_repraised:elder_masonry_slab*2	ingredient=eidolon_repraised:elder_masonry	-
+eidolon_repraised:elder_masonry_stonecutter_1	minecraft:stonecutting	eidolon_repraised:elder_masonry_stairs*1	ingredient=eidolon_repraised:elder_masonry	-
+eidolon_repraised:enchanted_ash	minecraft:smelting	eidolon_repraised:enchanted_ash*2	ingredient=minecraft:bone	{"experience":0.1}
+eidolon_repraised:enchanted_ash_from_block	minecraft:smelting	eidolon_repraised:enchanted_ash*6	ingredient=minecraft:bone_block	{"experience":0.1}
+eidolon_repraised:ender_calx	eidolon_repraised:crucible	eidolon_repraised:ender_calx*2	steps=#c:ender_pearls | eidolon_repraised:enchanted_ash	-
+eidolon_repraised:enervating_ring	eidolon_repraised:worktable	eidolon_repraised:enervating_ring*1	1×(eidolon_repraised:basic_ring) + 1×(eidolon_repraised:crimson_gem) + 1×(eidolon_repraised:fungus_sprouts) + 3×(#c:dusts/redstone) + 1×(eidolon_repraised:sildrian_seed)	-
+eidolon_repraised:enthrall_spell	eidolon_repraised:chant	-	id=eidolon_repraised:enthrall_spell	-
+eidolon_repraised:fire_chant	eidolon_repraised:chant	-	id=eidolon_repraised:fire_chant	-
+eidolon_repraised:flesh_to_leather	eidolon_repraised:crucible	minecraft:leather*1	steps=eidolon_repraised:enchanted_ash | eidolon_repraised:enchanted_ash + steps=minecraft:rotten_flesh	-
+eidolon_repraised:forage_avennian_sprig	eidolon_repraised:athame_foraging	eidolon_repraised:avennian_sprig*1	block=minecraft:fern + block=minecraft:large_fern	-
+eidolon_repraised:forage_merammer_root	eidolon_repraised:athame_foraging	eidolon_repraised:merammer_root*1	block=minecraft:oxeye_daisy + block=minecraft:lily_of_the_valley + block=minecraft:white_tulip	-
+eidolon_repraised:forage_mirecap	eidolon_repraised:athame_foraging	eidolon_repraised:mirecap*1	block=minecraft:crimson_fungus + block=minecraft:warped_fungus	-
+eidolon_repraised:forage_oanna_bloom	eidolon_repraised:athame_foraging	eidolon_repraised:oanna_bloom*1	block=minecraft:lily_pad	-
+eidolon_repraised:forage_sildrian_seed	eidolon_repraised:athame_foraging	eidolon_repraised:sildrian_seed*1	block=minecraft:jungle_leaves	-
+eidolon_repraised:frail_incense	eidolon_repraised:crucible	eidolon_repraised:frail_incense*2	steps=minecraft:egg | eidolon_repraised:mirecap | minecraft:bone_meal + steps=eidolon_repraised:death_essence + steps=eidolon_repraised:merammer_resin	-
+eidolon_repraised:frost_touch	eidolon_repraised:chant	-	id=eidolon_repraised:frost_touch	-
+eidolon_repraised:frostbind_incense	eidolon_repraised:crucible	eidolon_repraised:frostbind_incense*4	steps=minecraft:packed_ice | eidolon_repraised:avennian_sprig | minecraft:bone_meal + steps=eidolon_repraised:wraith_heart + steps=eidolon_repraised:merammer_resin	-
+eidolon_repraised:fungus_sprouts	eidolon_repraised:crucible	eidolon_repraised:fungus_sprouts*2	steps=#c:mushrooms + steps=minecraft:bone_meal + steps=minecraft:wheat_seeds	-
+eidolon_repraised:gilding_apple	eidolon_repraised:crucible	minecraft:golden_apple*1	steps=#c:ingots/gold | #c:ingots/gold + steps=eidolon_repraised:enchanted_ash + steps=minecraft:apple	-
+eidolon_repraised:gilding_carrot	eidolon_repraised:crucible	minecraft:golden_carrot*1	steps=#c:nuggets/gold | #c:nuggets/gold + steps=eidolon_repraised:enchanted_ash + steps=minecraft:carrot	-
+eidolon_repraised:gilding_melon	eidolon_repraised:crucible	minecraft:glistering_melon_slice*1	steps=#c:nuggets/gold | #c:nuggets/gold + steps=eidolon_repraised:enchanted_ash + steps=minecraft:melon_slice	-
+eidolon_repraised:glass_hand	eidolon_repraised:worktable	eidolon_repraised:glass_hand*1	1×(eidolon_repraised:basic_amulet) + 1×(#c:storage_blocks/diamond) + 1×(minecraft:glass) + 1×(eidolon_repraised:zombie_heart) + 1×(eidolon_repraised:lesser_soul_gem) + 1×(eidolon_repraised:wraith_heart)	-
+eidolon_repraised:gloom_incense	eidolon_repraised:crucible	eidolon_repraised:gloom_incense*4	steps=minecraft:rotten_flesh | minecraft:bone | eidolon_repraised:mirecap + steps=eidolon_repraised:death_essence + steps=eidolon_repraised:merammer_resin	-
+eidolon_repraised:glowstone_dust	eidolon_repraised:crucible	minecraft:glowstone_dust*2	steps=minecraft:glow_berries | minecraft:glow_berries | minecraft:glow_berries | minecraft:glow_berries + steps=#c:dusts/sulfur	-
+eidolon_repraised:goblet	minecraft:crafting_shaped	eidolon_repraised:goblet*1	4×(#c:ingots/arcane_gold)	-
+eidolon_repraised:gold_inlay	minecraft:crafting_shaped	eidolon_repraised:gold_inlay*2	4×(#c:ingots/arcane_gold)	-
+eidolon_repraised:gravity_belt	eidolon_repraised:worktable	eidolon_repraised:gravity_belt*1	1×(eidolon_repraised:basic_belt) + 1×(eidolon_repraised:ender_calx) + 2×(#c:feathers) + 1×(eidolon_repraised:pewter_inlay) + 1×(eidolon_repraised:lesser_soul_gem) + 1×(#c:ender_pearls)	-
+eidolon_repraised:gunpowder_alchemy	eidolon_repraised:crucible	minecraft:gunpowder*4	steps=#c:dusts/sulfur | minecraft:bone_meal + steps=minecraft:charcoal	-
+eidolon_repraised:holy_touch	eidolon_repraised:chant	-	id=eidolon_repraised:holy_touch	-
+eidolon_repraised:illwood_bark	minecraft:crafting_shaped	eidolon_repraised:illwood_bark*3	4×(eidolon_repraised:illwood_log)	-
+eidolon_repraised:illwood_planks	minecraft:crafting_shapeless	eidolon_repraised:illwood_planks*4	ingredients=#eidolon_repraised:illwood_logs	-
+eidolon_repraised:illwood_planks_button	minecraft:crafting_shapeless	eidolon_repraised:illwood_button*1	ingredients=eidolon_repraised:illwood_planks	-
+eidolon_repraised:illwood_planks_fence	minecraft:crafting_shaped	eidolon_repraised:illwood_planks_fence*3	4×(eidolon_repraised:illwood_planks) + 2×(minecraft:stick)	-
+eidolon_repraised:illwood_planks_gate	minecraft:crafting_shaped	eidolon_repraised:illwood_planks_fence_gate*1	2×(eidolon_repraised:illwood_planks) + 4×(minecraft:stick)	-
+eidolon_repraised:illwood_planks_hanging_sign	minecraft:crafting_shaped	eidolon_repraised:illwood_hanging_sign*6	6×(eidolon_repraised:illwood_planks) + 2×(minecraft:chain)	-
+eidolon_repraised:illwood_planks_pressure_plate	minecraft:crafting_shaped	eidolon_repraised:illwood_pressure_plate*1	2×(eidolon_repraised:illwood_planks)	-
+eidolon_repraised:illwood_planks_sign	minecraft:crafting_shaped	eidolon_repraised:illwood_sign*3	6×(eidolon_repraised:illwood_planks) + 1×(minecraft:stick)	-
+eidolon_repraised:illwood_planks_slab	minecraft:crafting_shaped	eidolon_repraised:illwood_planks_slab*6	3×(eidolon_repraised:illwood_planks)	-
+eidolon_repraised:illwood_planks_stair	minecraft:crafting_shaped	eidolon_repraised:illwood_planks_stairs*4	6×(eidolon_repraised:illwood_planks)	-
+eidolon_repraised:illwood_planks_stonecutter_0	minecraft:stonecutting	eidolon_repraised:illwood_planks_slab*2	ingredient=eidolon_repraised:illwood_planks	-
+eidolon_repraised:illwood_planks_stonecutter_1	minecraft:stonecutting	eidolon_repraised:illwood_planks_stairs*1	ingredient=eidolon_repraised:illwood_planks	-
+eidolon_repraised:illwood_planks_stonecutter_2	minecraft:stonecutting	eidolon_repraised:illwood_planks_fence*1	ingredient=eidolon_repraised:illwood_planks	-
+eidolon_repraised:illwood_planks_stonecutter_3	minecraft:stonecutting	eidolon_repraised:illwood_planks_fence*1	ingredient=eidolon_repraised:illwood_planks	-
+eidolon_repraised:lay_on_hands	eidolon_repraised:chant	-	id=eidolon_repraised:lay_on_hands	-
+eidolon_repraised:lead_block	minecraft:crafting_shaped	eidolon_repraised:lead_block*1	9×(#c:ingots/lead)	-
+eidolon_repraised:lead_ingot	minecraft:crafting_shaped	eidolon_repraised:lead_ingot*1	9×(#c:nuggets/lead)	-
+eidolon_repraised:lesser_soul_gem	eidolon_repraised:crucible	eidolon_repraised:lesser_soul_gem*1	steps=#c:dusts/redstone | #c:dusts/redstone | minecraft:lapis_lazuli | minecraft:lapis_lazuli + steps=eidolon_repraised:soul_shard | eidolon_repraised:soul_shard | eidolon_repraised:soul_shard | eidolon_repraised:soul_shard + steps=#c:gems/quartz	-
+eidolon_repraised:light_chant	eidolon_repraised:chant	-	id=eidolon_repraised:light_chant	-
+eidolon_repraised:light_prayer	eidolon_repraised:chant	-	id=eidolon_repraised:light_prayer	-
+eidolon_repraised:magic_candle	minecraft:crafting_shaped	eidolon_repraised:magic_candle*4	1×(#c:strings) + 1×(eidolon_repraised:magicians_wax)	-
+eidolon_repraised:magic_candlestick	minecraft:crafting_shaped	eidolon_repraised:magic_candlestick*1	1×(eidolon_repraised:magic_candle) + 2×(eidolon_repraised:arcane_gold_nugget)	-
+eidolon_repraised:magic_ink	eidolon_repraised:crucible	eidolon_repraised:magic_ink*2	steps=#c:dyes/black | #c:dyes/black | minecraft:glow_ink_sac + steps=#c:dyes/blue + steps=#c:nuggets/silver | #c:nuggets/silver + steps=minecraft:glass_bottle	-
+eidolon_repraised:magicians_wax	eidolon_repraised:crucible	eidolon_repraised:magicians_wax*4	steps=eidolon_repraised:ender_calx + steps=#c:dusts/redstone | #c:dusts/redstone | #c:dusts/redstone | #c:dusts/redstone | #c:dyes/red | #c:dyes/red + steps=eidolon_repraised:tallow | eidolon_repraised:tallow	-
+eidolon_repraised:meat_to_flesh	eidolon_repraised:crucible	minecraft:rotten_flesh*1	steps=#c:mushrooms | minecraft:porkchop | minecraft:beef | minecraft:chicken | minecraft:rabbit | minecraft:mutton	-
+eidolon_repraised:merammer_resin	minecraft:crafting_shapeless	eidolon_repraised:merammer_resin*1	ingredients=eidolon_repraised:merammer_root	-
+eidolon_repraised:mind_shielding_plate	eidolon_repraised:worktable	eidolon_repraised:mind_shielding_plate*1	1×(#c:storage_blocks/lapis) + 2×(minecraft:leather) + 6×(#c:ingots/lead) + 1×(#c:gems/quartz)	-
+eidolon_repraised:mossy_smooth_stone_bricks	minecraft:crafting_shapeless	eidolon_repraised:mossy_smooth_stone_bricks*1	ingredients=eidolon_repraised:smooth_stone_bricks + ingredients=minecraft:vine	-
+eidolon_repraised:necrotic_focus	minecraft:crafting_shaped	eidolon_repraised:necrotic_focus*1	1×(eidolon_repraised:pewter_inlay) + 5×(minecraft:stone) + 2×(#c:ingots/pewter) + 1×(minecraft:bone)	-
+eidolon_repraised:notetaking_tools	minecraft:crafting_shapeless	eidolon_repraised:notetaking_tools*1	ingredients=eidolon_repraised:parchment + ingredients=eidolon_repraised:magic_ink + ingredients=#c:feathers + ingredients=#c:nuggets/arcane_gold	-
+eidolon_repraised:obelisk	minecraft:crafting_shaped	eidolon_repraised:obelisk*1	1×(minecraft:chiseled_stone_bricks) + 6×(minecraft:stone)	-
+eidolon_repraised:offering_incense	eidolon_repraised:crucible	eidolon_repraised:offering_incense*2	steps=eidolon_repraised:merammer_resin | eidolon_repraised:enchanted_ash + steps=eidolon_repraised:oanna_bloom*2	-
+eidolon_repraised:parchment	eidolon_repraised:crucible	eidolon_repraised:parchment*4	steps=minecraft:leather + steps=minecraft:paper | minecraft:paper | minecraft:paper | eidolon_repraised:enchanted_ash	-
+eidolon_repraised:pewter_blend	minecraft:crafting_shapeless	eidolon_repraised:pewter_blend*2	ingredients=#c:ingots/lead + ingredients=#c:ingots/iron	-
+eidolon_repraised:pewter_block	minecraft:crafting_shaped	eidolon_repraised:pewter_block*1	9×(#c:ingots/pewter)	-
+eidolon_repraised:pewter_ingot	minecraft:crafting_shaped	eidolon_repraised:pewter_ingot*1	9×(#c:nuggets/pewter)	-
+eidolon_repraised:pewter_inlay	minecraft:crafting_shaped	eidolon_repraised:pewter_inlay*2	4×(#c:ingots/pewter)	-
+eidolon_repraised:planter	eidolon_repraised:worktable	eidolon_repraised:planter*1	1×(eidolon_repraised:enchanted_ash) + 1×(eidolon_repraised:soul_shard) + 1×(minecraft:dirt) + 1×(eidolon_repraised:pewter_inlay) + 2×(#c:ingots/pewter) + 4×(#minecraft:planks)	-
+eidolon_repraised:plinth	minecraft:crafting_shaped	eidolon_repraised:plinth*1	1×(minecraft:chiseled_stone_bricks) + 2×(minecraft:stone)	-
+eidolon_repraised:polished_planks	eidolon_repraised:crucible	eidolon_repraised:polished_planks*32	steps=#minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks | #minecraft:planks + steps=eidolon_repraised:enchanted_ash | eidolon_repraised:soul_shard	-
+eidolon_repraised:polished_planks_button	minecraft:crafting_shapeless	eidolon_repraised:polished_button*1	ingredients=eidolon_repraised:polished_planks	-
+eidolon_repraised:polished_planks_fence	minecraft:crafting_shaped	eidolon_repraised:polished_planks_fence*3	4×(eidolon_repraised:polished_planks) + 2×(minecraft:stick)	-
+eidolon_repraised:polished_planks_gate	minecraft:crafting_shaped	eidolon_repraised:polished_planks_fence_gate*1	2×(eidolon_repraised:polished_planks) + 4×(minecraft:stick)	-
+eidolon_repraised:polished_planks_hanging_sign	minecraft:crafting_shaped	eidolon_repraised:polished_hanging_sign*6	6×(eidolon_repraised:polished_planks) + 2×(minecraft:chain)	-
+eidolon_repraised:polished_planks_pillar	minecraft:crafting_shaped	eidolon_repraised:polished_wood_pillar*3	3×(eidolon_repraised:polished_planks)	-
+eidolon_repraised:polished_planks_pressure_plate	minecraft:crafting_shaped	eidolon_repraised:polished_pressure_plate*1	2×(eidolon_repraised:polished_planks)	-
+eidolon_repraised:polished_planks_sign	minecraft:crafting_shaped	eidolon_repraised:polished_sign*3	6×(eidolon_repraised:polished_planks) + 1×(minecraft:stick)	-
+eidolon_repraised:polished_planks_slab	minecraft:crafting_shaped	eidolon_repraised:polished_planks_slab*6	3×(eidolon_repraised:polished_planks)	-
+eidolon_repraised:polished_planks_stair	minecraft:crafting_shaped	eidolon_repraised:polished_planks_stairs*4	6×(eidolon_repraised:polished_planks)	-
+eidolon_repraised:polished_planks_stonecutter_0	minecraft:stonecutting	eidolon_repraised:polished_planks_slab*2	ingredient=eidolon_repraised:polished_planks	-
+eidolon_repraised:polished_planks_stonecutter_1	minecraft:stonecutting	eidolon_repraised:polished_planks_stairs*1	ingredient=eidolon_repraised:polished_planks	-
+eidolon_repraised:polished_planks_stonecutter_2	minecraft:stonecutting	eidolon_repraised:polished_planks_fence*1	ingredient=eidolon_repraised:polished_planks	-
+eidolon_repraised:polished_planks_stonecutter_3	minecraft:stonecutting	eidolon_repraised:polished_planks_fence*1	ingredient=eidolon_repraised:polished_planks	-
+eidolon_repraised:prestigious_palm	eidolon_repraised:worktable	eidolon_repraised:prestigious_palm*1	1×(eidolon_repraised:soul_shard) + 1×(eidolon_repraised:ender_calx) + 1×(eidolon_repraised:lesser_soul_gem) + 1×(eidolon_repraised:warped_sprouts) + 4×(eidolon_repraised:wicked_weave)	-
+eidolon_repraised:purity_incense	minecraft:crafting_shapeless	eidolon_repraised:purity_incense*1	ingredients=eidolon_repraised:merammer_resin + ingredients=eidolon_repraised:oanna_bloom + ingredients=minecraft:milk_bucket + ingredients=minecraft:lily_of_the_valley	-
+eidolon_repraised:quicken_incense	minecraft:crafting_shapeless	eidolon_repraised:quicken_incense*1	ingredients=eidolon_repraised:merammer_resin + ingredients=eidolon_repraised:sildrian_seed + ingredients=minecraft:sugar + ingredients=eidolon_repraised:sulfur	-
+eidolon_repraised:raven_cloak	eidolon_repraised:worktable	eidolon_repraised:raven_cloak*1	1×(eidolon_repraised:gravity_belt) + 1×(minecraft:phantom_membrane) + 2×(eidolon_repraised:raven_feather) + 2×(eidolon_repraised:tattered_cloth) + 3×(eidolon_repraised:wicked_weave)	-
+eidolon_repraised:raven_feather_arrows	minecraft:crafting_shaped	minecraft:arrow*4	1×(minecraft:flint) + 1×(eidolon_repraised:raven_feather) + 1×(#c:rods/wooden)	-
+eidolon_repraised:raw_lead_block	minecraft:crafting_shaped	eidolon_repraised:raw_lead_block*1	9×(eidolon_repraised:raw_lead)	-
+eidolon_repraised:raw_silver_block	minecraft:crafting_shaped	eidolon_repraised:raw_silver_block*1	9×(eidolon_repraised:raw_silver)	-
+eidolon_repraised:reaper_scythe	eidolon_repraised:worktable	eidolon_repraised:reaper_scythe*1	1×(eidolon_repraised:soul_shard) + 3×(#c:ingots/pewter) + 2×(#c:rods/wooden) + 1×(eidolon_repraised:tattered_cloth) + 1×(#eidolon_repraised:patron_symbol)	-
+eidolon_repraised:reinforce_armor	eidolon_repraised:chant	-	id=eidolon_repraised:reinforce_armor	-
+eidolon_repraised:research_table	minecraft:crafting_shaped	eidolon_repraised:research_table*1	1×(eidolon_repraised:magic_candle) + 3×(minecraft:red_carpet) + 3×(#minecraft:planks)	-
+eidolon_repraised:resolute_belt	eidolon_repraised:worktable	eidolon_repraised:resolute_belt*1	1×(eidolon_repraised:enchanted_ash) + 1×(eidolon_repraised:basic_belt) + 1×(#c:gems/diamond) + 2×(#c:ingots/arcane_gold) + 1×(eidolon_repraised:gold_inlay) + 1×(minecraft:leather) + 1×(eidolon_repraised:soul_shard)	-
+eidolon_repraised:restoration_incense	minecraft:crafting_shapeless	eidolon_repraised:restoration_incense*1	ingredients=eidolon_repraised:merammer_resin + ingredients=eidolon_repraised:oanna_bloom + ingredients=minecraft:pink_petals + ingredients=minecraft:glistering_melon_slice	-
+eidolon_repraised:reversal_pick	eidolon_repraised:worktable	eidolon_repraised:reversal_pick*1	1×(minecraft:crying_obsidian) + 1×(#c:ender_pearls) + 1×(eidolon_repraised:lesser_soul_gem) + 1×(eidolon_repraised:pewter_inlay) + 2×(minecraft:obsidian) + 1×(#c:ingots/pewter) + 1×(eidolon_repraised:soul_shard)	-
+eidolon_repraised:rituals/absorption	eidolon_repraised:ritual_brazier	-	invariant_items=eidolon_repraised:summoning_staff + pedestal_items=eidolon_repraised:tattered_cloth + pedestal_items=eidolon_repraised:tattered_cloth + pedestal_items=minecraft:bone + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=eidolon_repraised:death_essence + ritual=eidolon_repraised:absorption	-
+eidolon_repraised:rituals/allure	eidolon_repraised:ritual_brazier	-	pedestal_items=minecraft:golden_apple + pedestal_items=minecraft:red_dye + pedestal_items=minecraft:red_dye + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=minecraft:rose_bush + ritual=eidolon_repraised:allure	-
+eidolon_repraised:rituals/brazier_craft_sanguine_amulet	eidolon_repraised:ritual_brazier_crafting	eidolon_repraised:sanguine_amulet*1	focus_items=minecraft:potion + pedestal_items=#c:gems/diamond + pedestal_items=#c:dusts/redstone + pedestal_items=#c:dusts/redstone + pedestal_items=#c:dusts/redstone + pedestal_items=#c:dusts/redstone + pedestal_items=eidolon_repraised:lesser_soul_gem + reagent=eidolon_repraised:basic_amulet	-
+eidolon_repraised:rituals/brazier_craft_sapping_sword	eidolon_repraised:ritual_brazier_crafting	eidolon_repraised:sapping_sword*1	focus_items=minecraft:potion + pedestal_items=eidolon_repraised:shadow_gem + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:nether_wart + pedestal_items=minecraft:nether_wart + pedestal_items=minecraft:ghast_tear + reagent=minecraft:iron_sword	-
+eidolon_repraised:rituals/crystal	eidolon_repraised:ritual_brazier	-	pedestal_items=#c:dusts/redstone + pedestal_items=#c:dusts/redstone + reagent=minecraft:bone_meal + ritual=eidolon_repraised:crystal	-
+eidolon_repraised:rituals/daylight	eidolon_repraised:ritual_brazier	-	pedestal_items=minecraft:charcoal + pedestal_items=minecraft:wheat_seeds + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=minecraft:sunflower + ritual=eidolon_repraised:daylight	-
+eidolon_repraised:rituals/deceit	eidolon_repraised:ritual_brazier	-	pedestal_items=#c:gems/emerald + pedestal_items=minecraft:fermented_spider_eye + pedestal_items=#c:mushrooms + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=#c:gems/emerald + ritual=eidolon_repraised:deceit	-
+eidolon_repraised:rituals/moonlight	eidolon_repraised:ritual_brazier	-	pedestal_items=minecraft:snowball + pedestal_items=minecraft:spider_eye + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=#c:dyes/black + ritual=eidolon_repraised:moonlight	-
+eidolon_repraised:rituals/purify	eidolon_repraised:ritual_brazier	-	pedestal_items=eidolon_repraised:enchanted_ash + pedestal_items=eidolon_repraised:enchanted_ash + pedestal_items=minecraft:potion + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=minecraft:glistering_melon_slice + ritual=eidolon_repraised:purify	-
+eidolon_repraised:rituals/recharging_chill	eidolon_repraised:ritual_brazier	-	invariant_items=eidolon_repraised:bonechill_wand + pedestal_items=minecraft:snowball + pedestal_items=minecraft:snowball + pedestal_items=#c:dusts/redstone + reagent=eidolon_repraised:lesser_soul_gem + ritual=eidolon_repraised:recharging_chill	-
+eidolon_repraised:rituals/recharging_soulfire	eidolon_repraised:ritual_brazier	-	invariant_items=eidolon_repraised:soulfire_wand + pedestal_items=minecraft:blaze_powder + pedestal_items=minecraft:blaze_powder + pedestal_items=#c:dusts/redstone + reagent=eidolon_repraised:lesser_soul_gem + ritual=eidolon_repraised:recharging_soulfire	-
+eidolon_repraised:rituals/repelling	eidolon_repraised:ritual_brazier	-	pedestal_items=#c:ingots/iron + pedestal_items=minecraft:leather + pedestal_items=#c:gems/quartz + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:soul_shard + reagent=minecraft:nautilus_shell + ritual=eidolon_repraised:repelling	-
+eidolon_repraised:rituals/ritual_locate_catacombs	eidolon_repraised:ritual_brazier_location	-	id=eidolon_repraised:ritual_locate_catacombs + pedestal_items=minecraft:compass + pedestal_items=eidolon_repraised:magic_ink + pedestal_items=eidolon_repraised:raven_feather + reagent=minecraft:map + structure=eidolon_repraised:catacombs	-
+eidolon_repraised:rituals/summon_creeper	eidolon_repraised:ritual_brazier_summoning	minecraft:creeper*1	focus_items=minecraft:gunpowder + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:gunpowder + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_drowned	eidolon_repraised:ritual_brazier_summoning	minecraft:drowned*1	focus_items=#c:gems/prismarine + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:rotten_flesh + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_husk	eidolon_repraised:ritual_brazier_summoning	minecraft:husk*1	focus_items=#c:sands + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:rotten_flesh + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_phantom	eidolon_repraised:ritual_brazier_summoning	minecraft:phantom*1	focus_items=minecraft:phantom_membrane + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:phantom_membrane + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_raven	eidolon_repraised:ritual_brazier_summoning	eidolon_repraised:raven*1	pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:feather + reagent=minecraft:beetroot_seeds	-
+eidolon_repraised:rituals/summon_skeleton	eidolon_repraised:ritual_brazier_summoning	minecraft:skeleton*1	focus_items=minecraft:bone + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:bone + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_slimy_slug	eidolon_repraised:ritual_brazier_summoning	eidolon_repraised:slimy_slug*1	pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:slime_ball + reagent=minecraft:pumpkin_seeds	-
+eidolon_repraised:rituals/summon_stray	eidolon_repraised:ritual_brazier_summoning	minecraft:stray*1	focus_items=minecraft:string + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:bone + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_wither_skeleton	eidolon_repraised:ritual_brazier_summoning	minecraft:wither_skeleton*1	focus_items=minecraft:soul_sand + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:bone + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_wraith	eidolon_repraised:ritual_brazier_summoning	eidolon_repraised:wraith*1	focus_items=eidolon_repraised:tattered_cloth + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=eidolon_repraised:tattered_cloth + reagent=minecraft:charcoal	-
+eidolon_repraised:rituals/summon_zombie	eidolon_repraised:ritual_brazier_summoning	minecraft:zombie*1	focus_items=minecraft:rotten_flesh + pedestal_items=eidolon_repraised:soul_shard + pedestal_items=minecraft:rotten_flesh + reagent=minecraft:charcoal	-
+eidolon_repraised:scriptorium	minecraft:crafting_shaped	eidolon_repraised:scriptorium*1	1×(minecraft:feather) + 1×(eidolon_repraised:magic_ink) + 2×(#minecraft:planks) + 4×(#minecraft:wooden_slabs)	-
+eidolon_repraised:shadow_gem	eidolon_repraised:crucible	eidolon_repraised:shadow_gem*1	steps=minecraft:coal + steps=minecraft:ghast_tear | eidolon_repraised:death_essence + steps=eidolon_repraised:soul_shard | eidolon_repraised:soul_shard | eidolon_repraised:death_essence + steps=#c:gems/diamond	-
+eidolon_repraised:shadow_gem_block	minecraft:crafting_shaped	eidolon_repraised:shadow_gem_block*1	9×(#c:gems/shadow_gem)	-
+eidolon_repraised:silver_axe	minecraft:crafting_shaped	eidolon_repraised:silver_axe*1	3×(#c:ingots/silver) + 2×(#c:rods/wooden)	-
+eidolon_repraised:silver_block	minecraft:crafting_shaped	eidolon_repraised:silver_block*1	9×(#c:ingots/silver)	-
+eidolon_repraised:silver_boots	minecraft:crafting_shaped	eidolon_repraised:silver_boots*1	4×(#c:ingots/silver)	-
+eidolon_repraised:silver_chestplate	minecraft:crafting_shaped	eidolon_repraised:silver_chestplate*1	8×(#c:ingots/silver)	-
+eidolon_repraised:silver_helmet	minecraft:crafting_shaped	eidolon_repraised:silver_helmet*1	5×(#c:ingots/silver)	-
+eidolon_repraised:silver_hoe	minecraft:crafting_shaped	eidolon_repraised:silver_hoe*1	2×(#c:ingots/silver) + 2×(#c:rods/wooden)	-
+eidolon_repraised:silver_ingot	minecraft:crafting_shaped	eidolon_repraised:silver_ingot*1	9×(#c:nuggets/silver)	-
+eidolon_repraised:silver_leggings	minecraft:crafting_shaped	eidolon_repraised:silver_leggings*1	7×(#c:ingots/silver)	-
+eidolon_repraised:silver_pickaxe	minecraft:crafting_shaped	eidolon_repraised:silver_pickaxe*1	3×(#c:ingots/silver) + 2×(#c:rods/wooden)	-
+eidolon_repraised:silver_shovel	minecraft:crafting_shaped	eidolon_repraised:silver_shovel*1	1×(#c:ingots/silver) + 2×(#c:rods/wooden)	-
+eidolon_repraised:silver_sword	minecraft:crafting_shaped	eidolon_repraised:silver_sword*1	2×(#c:ingots/silver) + 1×(#c:rods/wooden)	-
+eidolon_repraised:smelt_lead_dust	minecraft:smelting	eidolon_repraised:lead_ingot*1	ingredient=#c:dusts/lead	KubeJS removal {"experience":0.5,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:dusts/lead","type":"neoforge:tag_empty"}}]}
+eidolon_repraised:smelt_lead_dust_create	minecraft:smelting	eidolon_repraised:lead_ingot*1	ingredient=create:crushed_raw_lead	{"experience":0.5,"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+eidolon_repraised:smelt_lead_ore	minecraft:smelting	eidolon_repraised:lead_ingot*1	ingredient=#c:ores/lead	{"experience":0.5}
+eidolon_repraised:smelt_pewter_blend	minecraft:smelting	eidolon_repraised:pewter_ingot*1	ingredient=eidolon_repraised:pewter_blend	{"experience":0.5}
+eidolon_repraised:smelt_raw_lead	minecraft:smelting	eidolon_repraised:lead_ingot*1	ingredient=#c:raw_materials/lead	{"experience":0.5}
+eidolon_repraised:smelt_raw_silver	minecraft:smelting	eidolon_repraised:silver_ingot*1	ingredient=#c:raw_materials/silver	{"experience":0.5}
+eidolon_repraised:smelt_silver_dust	minecraft:smelting	eidolon_repraised:silver_ingot*1	ingredient=#c:dusts/silver	KubeJS removal {"experience":0.5,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:dusts/silver","type":"neoforge:tag_empty"}}]}
+eidolon_repraised:smelt_silver_dust_create	minecraft:smelting	eidolon_repraised:silver_ingot*1	ingredient=create:crushed_raw_silver	{"experience":0.5,"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+eidolon_repraised:smelt_silver_ore	minecraft:smelting	eidolon_repraised:silver_ingot*1	ingredient=#c:ores/silver	{"experience":0.5}
+eidolon_repraised:smite_chant	eidolon_repraised:chant	-	id=eidolon_repraised:smite_chant	-
+eidolon_repraised:smooth_stone_arch_stonecutter_0	minecraft:stonecutting	eidolon_repraised:smooth_stone_arch*1	ingredient=eidolon_repraised:smooth_stone_bricks	-
+eidolon_repraised:smooth_stone_bricks_slab	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_bricks_slab*6	3×(eidolon_repraised:smooth_stone_bricks)	-
+eidolon_repraised:smooth_stone_bricks_slab_stonecutting	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks_slab*2	ingredient=eidolon_repraised:smooth_stone_bricks	-
+eidolon_repraised:smooth_stone_bricks_slab_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks_slab*2	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_bricks_stairs	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_bricks_stairs*4	6×(eidolon_repraised:smooth_stone_bricks)	-
+eidolon_repraised:smooth_stone_bricks_stairs_stonecutting	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks_stairs*1	ingredient=eidolon_repraised:smooth_stone_bricks	-
+eidolon_repraised:smooth_stone_bricks_stairs_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks_stairs*1	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_bricks_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks*1	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_bricks_wall	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_bricks_wall*6	6×(eidolon_repraised:smooth_stone_bricks)	-
+eidolon_repraised:smooth_stone_bricks_wall_stonecutting	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks_wall*1	ingredient=eidolon_repraised:smooth_stone_bricks	-
+eidolon_repraised:smooth_stone_bricks_wall_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_bricks_wall*1	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_masonry_slab	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_masonry_slab*6	3×(eidolon_repraised:smooth_stone_masonry)	-
+eidolon_repraised:smooth_stone_masonry_stair	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_masonry_stairs*4	6×(eidolon_repraised:smooth_stone_masonry)	-
+eidolon_repraised:smooth_stone_masonry_stonecutter_0	minecraft:stonecutting	eidolon_repraised:smooth_stone_masonry*1	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_masonry_stonecutter_1	minecraft:stonecutting	eidolon_repraised:smooth_stone_masonry_slab*2	ingredient=eidolon_repraised:smooth_stone_masonry	-
+eidolon_repraised:smooth_stone_masonry_stonecutter_2	minecraft:stonecutting	eidolon_repraised:smooth_stone_masonry_stairs*1	ingredient=eidolon_repraised:smooth_stone_masonry	-
+eidolon_repraised:smooth_stone_tiles	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_tiles*4	4×(minecraft:smooth_stone)	-
+eidolon_repraised:smooth_stone_tiles_slab	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_tiles_slab*6	3×(eidolon_repraised:smooth_stone_tiles)	-
+eidolon_repraised:smooth_stone_tiles_slab_stonecutting	minecraft:stonecutting	eidolon_repraised:smooth_stone_tiles_slab*2	ingredient=eidolon_repraised:smooth_stone_tiles	-
+eidolon_repraised:smooth_stone_tiles_slab_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_tiles_slab*2	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_tiles_stairs	minecraft:crafting_shaped	eidolon_repraised:smooth_stone_tiles_stairs*4	6×(eidolon_repraised:smooth_stone_tiles)	-
+eidolon_repraised:smooth_stone_tiles_stairs_stonecutting	minecraft:stonecutting	eidolon_repraised:smooth_stone_tiles_stairs*1	ingredient=eidolon_repraised:smooth_stone_tiles	-
+eidolon_repraised:smooth_stone_tiles_stairs_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_tiles_stairs*1	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:smooth_stone_tiles_stonecutting_from_stone	minecraft:stonecutting	eidolon_repraised:smooth_stone_tiles*1	ingredient=minecraft:smooth_stone	-
+eidolon_repraised:soul_enchanter	eidolon_repraised:worktable	eidolon_repraised:soul_enchanter*1	1×(minecraft:book) + 1×(#c:gems/diamond) + 2×(#c:ingots/arcane_gold) + 1×(eidolon_repraised:gold_inlay) + 4×(minecraft:obsidian)	-
+eidolon_repraised:soul_harvest_incense	eidolon_repraised:crucible	eidolon_repraised:soul_harvest_incense*2	steps=eidolon_repraised:soul_shard | eidolon_repraised:mirecap + steps=eidolon_repraised:lesser_soul_gem + steps=eidolon_repraised:merammer_resin	-
+eidolon_repraised:soulbone_amulet	eidolon_repraised:worktable	eidolon_repraised:soulbone_amulet*1	1×(eidolon_repraised:basic_amulet) + 4×(#c:bones) + 1×(eidolon_repraised:ender_calx) + 1×(eidolon_repraised:death_essence) + 1×(eidolon_repraised:shadow_gem) + 1×(eidolon_repraised:wraith_heart)	-
+eidolon_repraised:soulfire_wand	eidolon_repraised:worktable	eidolon_repraised:soulfire_wand*1	1×(minecraft:blaze_powder) + 2×(#c:ingots/arcane_gold) + 1×(eidolon_repraised:gold_inlay) + 1×(eidolon_repraised:lesser_soul_gem) + 1×(#c:rods/wooden) + 1×(eidolon_repraised:shadow_gem)	-
+eidolon_repraised:stone_altar	eidolon_repraised:worktable	eidolon_repraised:stone_altar*3	5×(minecraft:stone) + 1×(eidolon_repraised:pewter_inlay) + 3×(minecraft:smooth_stone_slab) + 1×(eidolon_repraised:soul_shard)	-
+eidolon_repraised:stone_hand	minecraft:crafting_shaped	eidolon_repraised:stone_hand*1	3×(minecraft:stone_slab) + 2×(minecraft:stone)	-
+eidolon_repraised:straw_effigy	minecraft:crafting_shaped	eidolon_repraised:straw_effigy*1	5×(minecraft:wheat)	-
+eidolon_repraised:stripped_illwood_bark	minecraft:crafting_shaped	eidolon_repraised:stripped_illwood_bark*3	4×(eidolon_repraised:stripped_illwood_log)	-
+eidolon_repraised:sunder_armor	eidolon_repraised:chant	-	id=eidolon_repraised:sunder_armor	-
+eidolon_repraised:tallow	minecraft:blasting	eidolon_repraised:tallow*1	ingredient=minecraft:rotten_flesh	{"experience":0.5}
+eidolon_repraised:tether_incense	eidolon_repraised:crucible	eidolon_repraised:tether_incense*2	steps=minecraft:lead | eidolon_repraised:avennian_sprig | eidolon_repraised:soul_shard + steps=eidolon_repraised:warped_sprouts + steps=eidolon_repraised:merammer_resin*2	-
+eidolon_repraised:tough_incense	minecraft:crafting_shapeless	eidolon_repraised:tough_incense*1	ingredients=eidolon_repraised:merammer_resin + ingredients=eidolon_repraised:avennian_sprig + ingredients=eidolon_repraised:sildrian_seed + ingredients=minecraft:iron_nugget + ingredients=minecraft:amethyst_cluster	-
+eidolon_repraised:undeath_incense	eidolon_repraised:crucible	eidolon_repraised:undeath_incense*1	steps=eidolon_repraised:zombie_heart | eidolon_repraised:soul_shard | eidolon_repraised:death_essence + steps=eidolon_repraised:merammer_resin	-
+eidolon_repraised:unholy_effigy	eidolon_repraised:worktable	eidolon_repraised:unholy_effigy*1	1×(minecraft:smooth_stone) + 1×(eidolon_repraised:gold_inlay) + 4×(minecraft:stone) + 1×(#eidolon_repraised:patron_symbol)	-
+eidolon_repraised:void_amulet	eidolon_repraised:worktable	eidolon_repraised:void_amulet*1	1×(eidolon_repraised:basic_amulet) + 2×(eidolon_repraised:pewter_inlay) + 1×(minecraft:obsidian) + 1×(#c:ingots/pewter) + 1×(eidolon_repraised:soul_shard)	-
+eidolon_repraised:warded_mail	eidolon_repraised:worktable	eidolon_repraised:warded_mail*1	3×(eidolon_repraised:enchanted_ash) + 1×(minecraft:iron_chestplate) + 1×(eidolon_repraised:pewter_inlay) + 1×(eidolon_repraised:soul_shard)	-
+eidolon_repraised:warlock_boots	eidolon_repraised:worktable	eidolon_repraised:warlock_boots*1	1×(eidolon_repraised:soul_shard) + 4×(eidolon_repraised:wicked_weave)	-
+eidolon_repraised:warlock_cloak	eidolon_repraised:worktable	eidolon_repraised:warlock_cloak*1	1×(eidolon_repraised:soul_shard) + 8×(eidolon_repraised:wicked_weave)	-
+eidolon_repraised:warlock_hat	eidolon_repraised:worktable	eidolon_repraised:warlock_hat*1	1×(eidolon_repraised:soul_shard) + 4×(eidolon_repraised:wicked_weave)	-
+eidolon_repraised:warped_sprouts	eidolon_repraised:crucible	eidolon_repraised:warped_sprouts*2	steps=minecraft:warped_fungus + steps=eidolon_repraised:ender_calx + steps=minecraft:nether_wart	-
+eidolon_repraised:wicked_weave	eidolon_repraised:worktable	eidolon_repraised:wicked_weave*8	1×(#c:dyes/blue) + 1×(eidolon_repraised:shadow_gem) + 1×(eidolon_repraised:unholy_symbol) + 8×(minecraft:white_wool)	-
+eidolon_repraised:wooden_altar	minecraft:crafting_shaped	eidolon_repraised:wooden_altar*3	3×(#minecraft:wooden_slabs) + 4×(#minecraft:planks)	-
+eidolon_repraised:wooden_brewing_stand	minecraft:crafting_shaped	eidolon_repraised:wooden_brewing_stand*1	1×(#c:rods/wooden) + 3×(#c:ingots/pewter)	-
+eidolon_repraised:wool_from_tattered_cloth	minecraft:crafting_shaped	minecraft:gray_wool*2	4×(eidolon_repraised:tattered_cloth)	-
+eidolon_repraised:worktable	minecraft:crafting_shaped	eidolon_repraised:worktable*1	3×(minecraft:purple_carpet) + 1×(eidolon_repraised:pewter_inlay) + 3×(#minecraft:planks)	-
+eidolon_repraised:zombify_villager	eidolon_repraised:chant	-	id=eidolon_repraised:zombify_villager	-

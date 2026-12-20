@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:amethyst_cluster" }
 	id: "544D203000900000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0803000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 7.2d
+			width: 23.0d
+			height: 23.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000900001"
-			icon: { id: "minecraft:amethyst_cluster" }
+			icon: { id: "hexcasting:charged_amethyst" }
 			optional: true
 			rewards: [
 				{ id: "544D903000900001", type: "xp", xp: 2 }
-				{ id: "544DA03000900002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000900002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,198 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0803000002"
+			icon: { id: "hexcasting:staff/oak" }
+			dependencies: ["544D303000900001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.9d
+		}
+		{
+			id: "544D7C0803000003"
+			icon: { id: "hexcasting:amethyst_dust" }
+			dependencies: ["544D7C0803000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000003", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 5.7d
+		}
+		{
+			id: "544D7C0803000004"
+			icon: { id: "hexcasting:focus" }
+			dependencies: ["544D7C0803000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000004", type: "item", item: { id: "minecraft:honeycomb", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000004", type: "item", item: { id: "hexcasting:focus", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -6.5d
+			y: 8.6d
+		}
+		{
+			id: "544D7C0803000005"
+			icon: { id: "minecraft:compass" }
+			dependencies: ["544D7C0803000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000005", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000005", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 8.6d
+		}
+		{
+			id: "544D7C0803000006"
+			icon: { id: "hexcasting:cypher" }
+			dependencies: ["544D7C0803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000006", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000006", type: "item", item: { id: "hexcasting:cypher", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.6d
+			y: 11.4d
+		}
+		{
+			id: "544D7C0803000007"
+			icon: { id: "hexcasting:trinket" }
+			dependencies: ["544D7C0803000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000007", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0806000007", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0804000007", type: "item", item: { id: "hexcasting:trinket", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.6d
+			y: 14.3d
+		}
+		{
+			id: "544D7C0803000008"
+			icon: { id: "hexcasting:scroll" }
+			dependencies: ["544D7C0803000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000008", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000008", type: "checkmark" }
+			]
+			x: 6.5d
+			y: 8.6d
+		}
+		{
+			id: "544D7C0803000009"
+			icon: { id: "hexcasting:battery" }
+			dependencies: ["544D7C0803000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0805000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0806000009", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0804000009", type: "checkmark" }
+			]
+			x: 6.5d
+			y: 11.4d
+		}
+		{
+			id: "544D7C080300000A"
+			icon: { id: "hexcasting:scroll" }
+			dependencies: ["544D7C0803000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C080500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C080600000A", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C080400000A", type: "checkmark" }
+			]
+			x: 4.3d
+			y: 14.3d
+		}
+		{
+			id: "544D7C080300000B"
+			icon: { id: "hexcasting:impetus/empty" }
+			dependencies: ["544D7C0803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C080500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C080600000B", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C080400000B", type: "checkmark" }
+			]
+			x: -4.3d
+			y: 11.4d
+		}
+		{
+			id: "544D7C080300000C"
+			icon: { id: "hexcasting:impetus/redstone" }
+			dependencies: ["544D7C080300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D7C080500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C080600000C", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C080400000C", type: "checkmark" }
+			]
+			x: -4.3d
+			y: 14.3d
+		}
+		{
+			id: "544D7C080300000D"
+			icon: { id: "hexcasting:akashic_connector" }
+			dependencies: ["544D7C0803000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C080500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C080600000D", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C080400000D", type: "checkmark" }
+			]
+			x: 8.6d
+			y: 14.3d
 		}
 	]
 }

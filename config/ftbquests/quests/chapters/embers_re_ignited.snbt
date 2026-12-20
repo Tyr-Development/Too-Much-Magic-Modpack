@@ -5,25 +5,260 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:magma_cream" }
 	id: "544D203001800000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C1703000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 10.6d
+			width: 34.2d
+			height: 34.2d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 23
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303001800001"
-			icon: { id: "minecraft:magma_cream" }
+			icon: { id: "embers:ancient_codex" }
 			optional: true
 			rewards: [
 				{ id: "544D903001800001", type: "xp", xp: 2 }
-				{ id: "544DA03001800002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03001800002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403001800001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -1.7d
 			y: 0.0d
+		}
+		{
+			id: "544D7C1703000002"
+			icon: { id: "embers:atmospheric_gauge" }
+			dependencies: ["544D303001800001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000002", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000002", type: "item", item: { id: "embers:atmospheric_gauge", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.7d
+			y: 2.7d
+		}
+		{
+			id: "544D7C1703000003"
+			icon: { id: "embers:ember_bore" }
+			dependencies: ["544D7C1703000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000003", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000003", type: "item", item: { id: "embers:ember_bore", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.7d
+			y: 5.3d
+		}
+		{
+			id: "544D7C1703000004"
+			icon: { id: "embers:ember_activator" }
+			dependencies: ["544D7C1703000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000004", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000004", type: "item", item: { id: "embers:ember_activator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.7d
+			y: 8.0d
+		}
+		{
+			id: "544D7C1703000005"
+			icon: { id: "embers:copper_cell" }
+			dependencies: ["544D7C1703000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000005", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000005", type: "item", item: { id: "embers:copper_cell", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -6.8d
+			y: 10.6d
+		}
+		{
+			id: "544D7C1703000006"
+			icon: { id: "embers:stamper" }
+			dependencies: ["544D7C1703000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000006", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000006", type: "item", item: { id: "embers:stamper", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 3.4d
+			y: 10.6d
+		}
+		{
+			id: "544D7C1703000007"
+			icon: { id: "embers:dawnstone_ingot" }
+			dependencies: ["544D7C1703000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000007", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000007", type: "item", item: { id: "embers:dawnstone_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 3.4d
+			y: 13.3d
+		}
+		{
+			id: "544D7C1703000008"
+			icon: { id: "embers:pressure_refinery" }
+			dependencies: ["544D7C1703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000008", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000008", type: "item", item: { id: "embers:pressure_refinery", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -6.8d
+			y: 13.3d
+		}
+		{
+			id: "544D7C1703000009"
+			icon: { id: "embers:cinder_plinth" }
+			dependencies: ["544D7C1703000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1705000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1706000009", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1704000009", type: "item", item: { id: "embers:cinder_plinth", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 15.9d
+		}
+		{
+			id: "544D7C170300000A"
+			icon: { id: "embers:beam_cannon" }
+			dependencies: ["544D7C1703000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C170500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C170600000A", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C170400000A", type: "item", item: { id: "embers:beam_cannon", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 18.6d
+		}
+		{
+			id: "544D7C170300000B"
+			icon: { id: "embers:ignem_reactor" }
+			dependencies: ["544D7C170300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C170500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C170600000B", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C170400000B", type: "item", item: { id: "embers:ignem_reactor", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -2.2d
+			y: 21.2d
+		}
+		{
+			id: "544D7C170300000C"
+			icon: { id: "embers:dynamic_crystal_seed" }
+			dependencies: ["544D7C170300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C170500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C170600000C", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C170400000C", type: "checkmark" }
+			]
+			x: 2.2d
+			y: 21.2d
+		}
+		{
+			id: "544D7C170300000D"
+			icon: { id: "embers:dawnstone_anvil" }
+			dependencies: ["544D7C1703000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C170500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C170600000D", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C170400000D", type: "item", item: { id: "embers:dawnstone_anvil", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 6.8d
+			y: 15.9d
+		}
+		{
+			id: "544D7C170300000E"
+			icon: { id: "embers:inferno_forge" }
+			dependencies: ["544D7C170300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D7C170500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C170600000E", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C170400000E", type: "item", item: { id: "embers:inferno_forge", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 6.8d
+			y: 18.6d
+		}
+		{
+			id: "544D7C170300000F"
+			icon: { id: "embers:cinder_jet" }
+			dependencies: ["544D7C170300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D7C170500000F", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C170600000F", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C170400000F", type: "checkmark" }
+			]
+			x: 6.8d
+			y: 21.2d
 		}
 	]
 }

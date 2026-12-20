@@ -1,0 +1,32 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+minecraft:cooked_buffalo_meat_from_campfire_cooking	minecraft:campfire_cooking	totemic:cooked_buffalo_meat*1	ingredient=totemic:buffalo_meat	{"experience":0.35}
+minecraft:cooked_buffalo_meat_from_smelting	minecraft:smelting	totemic:cooked_buffalo_meat*1	ingredient=totemic:buffalo_meat	{"experience":0.35}
+minecraft:cooked_buffalo_meat_from_smoking	minecraft:smoking	totemic:cooked_buffalo_meat*1	ingredient=totemic:buffalo_meat	{"experience":0.35}
+totemic:cedar_button	minecraft:crafting_shapeless	totemic:cedar_button*1	ingredients=totemic:cedar_planks	-
+totemic:cedar_door	minecraft:crafting_shaped	totemic:cedar_door*3	6×(totemic:cedar_planks)	-
+totemic:cedar_fence	minecraft:crafting_shaped	totemic:cedar_fence*3	2×(minecraft:stick) + 4×(totemic:cedar_planks)	-
+totemic:cedar_fence_gate	minecraft:crafting_shaped	totemic:cedar_fence_gate*1	4×(minecraft:stick) + 2×(totemic:cedar_planks)	-
+totemic:cedar_hanging_sign	minecraft:crafting_shaped	totemic:cedar_hanging_sign*6	6×(totemic:stripped_cedar_log) + 2×(minecraft:chain)	-
+totemic:cedar_planks	minecraft:crafting_shapeless	totemic:cedar_planks*4	ingredients=#totemic:cedar_logs	-
+totemic:cedar_pressure_plate	minecraft:crafting_shaped	totemic:cedar_pressure_plate*1	2×(totemic:cedar_planks)	-
+totemic:cedar_sign	minecraft:crafting_shaped	totemic:cedar_sign*3	6×(totemic:cedar_planks) + 1×(minecraft:stick)	-
+totemic:cedar_slab	minecraft:crafting_shaped	totemic:cedar_slab*6	3×(totemic:cedar_planks)	-
+totemic:cedar_stairs	minecraft:crafting_shaped	totemic:cedar_stairs*4	6×(totemic:cedar_planks)	-
+totemic:cedar_trapdoor	minecraft:crafting_shaped	totemic:cedar_trapdoor*2	6×(totemic:cedar_planks)	-
+totemic:cedar_wood	minecraft:crafting_shaped	totemic:cedar_wood*3	4×(totemic:cedar_log)	-
+totemic:drum	minecraft:crafting_shaped	totemic:drum*1	3×(#c:leathers) + 3×(#minecraft:logs_that_burn) + 3×(#minecraft:wool)	-
+totemic:eagle_bone_whistle	minecraft:crafting_shaped	totemic:eagle_bone_whistle*1	1×(totemic:eagle_bone) + 1×(totemic:eagle_feather) + 1×(#c:strings)	-
+totemic:flute	minecraft:crafting_shaped	totemic:flute*1	1×(#minecraft:leaves) + 3×(#c:rods/wooden)	-
+totemic:iron_bells	minecraft:crafting_shaped	totemic:iron_bells*1	5×(#c:nuggets/iron)	-
+totemic:jingle_dress	minecraft:crafting_shaped	totemic:jingle_dress*1	3×(totemic:iron_bells) + 1×(#c:leathers) + 3×(totemic:cedar_leaves)	-
+totemic:leather_from_hide	minecraft:crafting_shapeless	minecraft:leather*1	ingredients=totemic:buffalo_hide	-
+totemic:medicine_bag	minecraft:crafting_shaped	totemic:medicine_bag*1	1×(#c:gems/diamond) + 3×(totemic:buffalo_hide) + 1×(totemic:cedar_planks) + 1×(#c:strings) + 1×(totemic:buffalo_tooth)	-
+totemic:rattle	minecraft:crafting_shaped	totemic:rattle*1	1×(totemic:buffalo_tooth) + 1×(#c:rods/wooden) + 3×(#minecraft:logs_that_burn)	-
+totemic:stripped_cedar_wood	minecraft:crafting_shaped	totemic:stripped_cedar_wood*3	4×(totemic:stripped_cedar_log)	-
+totemic:tipi_from_hide	minecraft:crafting_shaped	totemic:tipi*1	3×(#c:rods/wooden) + 3×(totemic:buffalo_hide)	-
+totemic:tipi_from_wool	minecraft:crafting_shaped	totemic:tipi*1	3×(#c:rods/wooden) + 3×(#minecraft:wool)	-
+totemic:totem_torch	minecraft:crafting_shaped	totemic:totem_torch*2	5×(#c:rods/wooden) + 1×(minecraft:torch) + 1×(#minecraft:logs_that_burn)	-
+totemic:totem_whittling_knife	minecraft:crafting_shaped	totemic:totem_whittling_knife*1	1×(minecraft:flint) + 1×(#c:ingots/iron) + 2×(#c:rods/wooden)	-
+totemic:totemic_staff	minecraft:crafting_shaped	totemic:totemic_staff*1	2×(#minecraft:leaves) + 3×(#c:rods/wooden)	-
+totemic:totempedia	minecraft:crafting_shaped	patchouli:guide_book*1	3×(minecraft:paper) + 6×(#minecraft:logs_that_burn)	{"neoforge:conditions":[{"modid":"patchouli","type":"neoforge:mod_loaded"}]}
+totemic:wind_chime	minecraft:crafting_shaped	totemic:wind_chime*1	2×(#c:ingots/copper) + 2×(#c:strings) + 3×(#totemic:cedar_logs)	-

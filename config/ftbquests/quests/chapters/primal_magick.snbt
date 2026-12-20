@@ -5,25 +5,324 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:lapis_lazuli" }
 	id: "544D203001100000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C1003000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 17.9d
+			width: 57.6d
+			height: 57.6d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 16
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303001100001"
-			icon: { id: "minecraft:lapis_lazuli" }
+			icon: { id: "minecraft:writable_book" }
 			optional: true
 			rewards: [
 				{ id: "544D903001100001", type: "xp", xp: 2 }
-				{ id: "544DA03001100002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03001100002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403001100001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -1.7d
 			y: 0.0d
+		}
+		{
+			id: "544D7C1003000002"
+			icon: { id: "primalmagick:mundane_wand" }
+			dependencies: ["544D303001100001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000002", type: "item", item: { id: "primalmagick:mundane_wand", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.7d
+			y: 2.6d
+		}
+		{
+			id: "544D7C1003000003"
+			icon: { id: "primalmagick:grimoire" }
+			dependencies: ["544D7C1003000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000003", type: "item", item: { id: "primalmagick:grimoire", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.7d
+			y: 5.1d
+		}
+		{
+			id: "544D7C1003000004"
+			icon: { id: "primalmagick:arcane_workbench" }
+			dependencies: ["544D7C1003000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000004", type: "checkmark" }
+			]
+			x: -1.7d
+			y: 7.7d
+		}
+		{
+			id: "544D7C1003000005"
+			icon: { id: "primalmagick:analysis_table" }
+			dependencies: ["544D7C1003000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000005", type: "item", item: { id: "minecraft:bamboo", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000005", type: "item", item: { id: "primalmagick:analysis_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.7d
+			y: 10.2d
+		}
+		{
+			id: "544D7C1003000006"
+			icon: { id: "primalmagick:research_table" }
+			dependencies: ["544D7C1003000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000006", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000006", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 12.8d
+		}
+		{
+			id: "544D7C1003000007"
+			icon: { id: "primalmagick:mana_prism" }
+			dependencies: ["544D7C1003000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000007", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000007", type: "item", item: { id: "primalmagick:mana_prism", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 3.4d
+			y: 12.8d
+		}
+		{
+			id: "544D7C1003000008"
+			icon: { id: "primalmagick:essence_furnace" }
+			dependencies: ["544D7C1003000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000008", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000008", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 15.3d
+		}
+		{
+			id: "544D7C1003000009"
+			icon: { id: "primalmagick:rune_project" }
+			dependencies: ["544D7C1003000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000009", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000009", type: "item", item: { id: "primalmagick:rune_project", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -2.0d
+			y: 18.0d
+		}
+		{
+			id: "544D7C100300000A"
+			icon: { id: "primalmagick:wand_charger" }
+			dependencies: ["544D7C1003000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C100500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C100600000A", type: "item", item: { id: "minecraft:bamboo", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C100400000A", type: "item", item: { id: "primalmagick:wand_charger", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 17.9d
+		}
+		{
+			id: "544D7C100300000B"
+			icon: { id: "primalmagick:spellcrafting_altar" }
+			dependencies: ["544D7C100300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C100500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C100600000B", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C100400000B", type: "item", item: { id: "primalmagick:spellcrafting_altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 20.4d
+		}
+		{
+			id: "544D7C100300000C"
+			icon: { id: "primalmagick:wand_assembly_table" }
+			dependencies: ["544D7C100300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D7C100500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C100600000C", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C100400000C", type: "item", item: { id: "primalmagick:wand_assembly_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 23.0d
+		}
+		{
+			id: "544D7C100300000D"
+			icon: { id: "primalmagick:wand_inscription_table" }
+			dependencies: ["544D7C100300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C100500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C100600000D", type: "item", item: { id: "minecraft:ink_sac", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C100400000D", type: "item", item: { id: "primalmagick:wand_inscription_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 25.5d
+		}
+		{
+			id: "544D7C100300000E"
+			icon: { id: "primalmagick:ritual_altar" }
+			dependencies: ["544D7C100300000D", "544D7C1003000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C100500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C100600000E", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C100400000E", type: "item", item: { id: "primalmagick:ritual_altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			id: "544D7C100300000F"
+			icon: { id: "primalmagick:mana_salts" }
+			dependencies: ["544D7C100300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D7C100500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C100600000F", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C100400000F", type: "item", item: { id: "primalmagick:mana_salts", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 30.5d
+		}
+		{
+			id: "544D7C1003000010"
+			icon: { id: "primalmagick:manafruit" }
+			dependencies: ["544D7C100300000F", "544D7C1003000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000010", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000010", type: "checkmark" }
+			]
+			x: -2.0d
+			y: 33.2d
+		}
+		{
+			id: "544D7C1003000011"
+			icon: { id: "primalmagick:mana_injector_basic" }
+			dependencies: ["544D7C1003000010"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000011", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C1006000011", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C1004000011", type: "checkmark" }
+			]
+			x: -2.0d
+			y: 35.7d
+		}
+		{
+			id: "544D7C1003000012"
+			icon: { id: "primalmagick:hallowed_orb" }
+			dependencies: ["544D7C1003000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000012", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000012", type: "checkmark" }
+			]
+			x: 6.8d
+			y: 15.3d
+		}
+		{
+			id: "544D7C1003000013"
+			icon: { id: "primalmagick:grimoire" }
+			dependencies: ["544D7C1003000012"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1005000013", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1006000013", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1004000013", type: "checkmark" }
+			]
+			x: 6.8d
+			y: 17.9d
 		}
 	]
 }

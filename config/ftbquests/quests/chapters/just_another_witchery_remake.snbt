@@ -5,25 +5,388 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:brewing_stand" }
 	id: "544D203001700000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C1603000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 13.0d
+			width: 42.0d
+			height: 42.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 22
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303001700001"
-			icon: { id: "minecraft:brewing_stand" }
+			icon: { id: "witchery:guidebook" }
 			optional: true
 			rewards: [
 				{ id: "544D903001700001", type: "xp", xp: 2 }
-				{ id: "544DA03001700002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03001700002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403001700001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: 7.1d
 			y: 0.0d
+		}
+		{
+			id: "544D7C1603000002"
+			icon: { id: "witchery:iron_witches_oven" }
+			dependencies: ["544D303001700001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000002", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000002", type: "checkmark" }
+			]
+			x: -1.6d
+			y: 3.3d
+		}
+		{
+			id: "544D7C1603000003"
+			icon: { id: "witchery:mutandis" }
+			dependencies: ["544D7C1603000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000003", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000003", type: "item", item: { id: "witchery:mutandis", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.6d
+			y: 6.5d
+		}
+		{
+			id: "544D7C1603000004"
+			icon: { id: "witchery:altar" }
+			dependencies: ["544D7C1603000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000004", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000004", type: "checkmark" }
+			]
+			x: -1.6d
+			y: 9.8d
+		}
+		{
+			id: "544D7C1603000005"
+			icon: { id: "witchery:ent_twig" }
+			dependencies: ["544D7C1603000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000005", type: "item", item: { id: "minecraft:crimson_fungus", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000005", type: "checkmark" }
+			]
+			x: -15.0d
+			y: 13.0d
+		}
+		{
+			id: "544D7C1603000006"
+			icon: { id: "witchery:golden_ritual_chalk" }
+			dependencies: ["544D7C1603000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000006", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000006", type: "item", item: { id: "witchery:golden_ritual_chalk", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -4.7d
+			y: 13.0d
+		}
+		{
+			id: "544D7C1603000007"
+			icon: { id: "witchery:poppet" }
+			dependencies: ["544D7C1603000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000007", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000007", type: "item", item: { id: "witchery:poppet", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 5.2d
+			y: 14.6d
+		}
+		{
+			id: "544D7C1603000008"
+			icon: { id: "witchery:brazier" }
+			dependencies: ["544D7C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000008", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000008", type: "checkmark" }
+			]
+			x: -13.0d
+			y: 16.0d
+		}
+		{
+			id: "544D7C1603000009"
+			icon: { id: "witchery:demon_heart" }
+			dependencies: ["544D7C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000009", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000009", type: "checkmark" }
+			]
+			x: -10.0d
+			y: 17.5d
+		}
+		{
+			id: "544D7C160300000A"
+			icon: { id: "witchery:crystal_ball" }
+			dependencies: ["544D7C1603000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C160500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C160600000A", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C160400000A", type: "checkmark" }
+			]
+			x: -9.4d
+			y: 19.5d
+		}
+		{
+			id: "544D7C160300000B"
+			icon: { id: "witchery:witches_hand" }
+			dependencies: ["544D7C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C160500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C160600000B", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C160400000B", type: "checkmark" }
+			]
+			x: -6.3d
+			y: 16.3d
+		}
+		{
+			id: "544D7C160300000C"
+			icon: { id: "witchery:waystone" }
+			dependencies: ["544D7C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C160500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C160600000C", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C160400000C", type: "checkmark" }
+			]
+			x: -3.1d
+			y: 16.3d
+		}
+		{
+			id: "544D7C160300000D"
+			icon: { id: "witchery:icy_needle" }
+			dependencies: ["544D7C1603000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C160500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C160600000D", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C160400000D", type: "checkmark" }
+			]
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			id: "544D7C160300000E"
+			icon: { id: "witchery:wispy_cotton" }
+			dependencies: ["544D7C160300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D7C160500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C160600000E", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C160400000E", type: "checkmark" }
+			]
+			x: 9.0d
+			y: 18.0d
+		}
+		{
+			id: "544D7C160300000F"
+			icon: { id: "witchery_forbidden_magic:phylactery" }
+			dependencies: ["544D7C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C160500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C160600000F", type: "item", item: { id: "minecraft:chain", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C160400000F", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 16.3d
+		}
+		{
+			id: "544D7C1603000010"
+			icon: { id: "witchery:torn_page" }
+			dependencies: ["544D7C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000010", type: "item", item: { id: "minecraft:brush", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000010", type: "checkmark" }
+			]
+			x: 3.5d
+			y: 16.0d
+		}
+		{
+			id: "544D7C1603000011"
+			icon: { id: "witchery:wine_glass" }
+			dependencies: ["544D7C1603000010"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000011", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000011", type: "checkmark" }
+			]
+			x: 3.1d
+			y: 19.5d
+		}
+		{
+			id: "544D7C1603000012"
+			icon: { id: "witchery:blood_crucible" }
+			dependencies: ["544D7C1603000011"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000012", type: "item", item: { id: "minecraft:poppy", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000012", type: "checkmark" }
+			]
+			x: 3.1d
+			y: 22.8d
+		}
+		{
+			id: "544D7C1603000013"
+			icon: { id: "witchery:bloodstone_pendant" }
+			dependencies: ["544D7C1603000012"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000013", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C1606000013", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C1604000013", type: "checkmark" }
+			]
+			x: 3.1d
+			y: 26.0d
+		}
+		{
+			id: "544D7C1603000014"
+			icon: { id: "witchery:werewolf_altar" }
+			dependencies: ["544D303001700001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000014", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000014", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000014", type: "checkmark" }
+			]
+			x: 15.8d
+			y: 3.3d
+		}
+		{
+			id: "544D7C1603000015"
+			icon: { id: "witchery:moon_charm" }
+			dependencies: ["544D7C1603000014"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000015", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000015", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000015", type: "checkmark" }
+			]
+			x: 15.8d
+			y: 6.5d
+		}
+		{
+			id: "544D7C1603000016"
+			icon: { id: "witchery:tongue_of_dog" }
+			dependencies: ["544D7C1603000015"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000016", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000016", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000016", type: "checkmark" }
+			]
+			x: 15.8d
+			y: 9.8d
+		}
+		{
+			id: "544D7C1603000017"
+			icon: { id: "minecraft:map" }
+			dependencies: ["544D7C1603000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1605000017", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1606000017", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1604000017", type: "checkmark" }
+			]
+			x: 13.0d
+			y: 12.2d
 		}
 	]
 }

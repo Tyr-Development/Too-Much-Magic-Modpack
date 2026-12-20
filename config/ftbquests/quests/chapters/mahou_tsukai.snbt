@@ -5,25 +5,260 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:end_crystal" }
 	id: "544D203000C00000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0B03000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 8.2d
+			width: 26.4d
+			height: 26.4d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 11
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000C00001"
-			icon: { id: "minecraft:end_crystal" }
+			icon: { id: "mahoutsukai:guidebook" }
 			optional: true
 			rewards: [
 				{ id: "544D903000C00001", type: "xp", xp: 2 }
-				{ id: "544DA03000C00002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000C00002", type: "item", item: { id: "minecraft:red_dye", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403000C00001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: 1.6d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0B03000002"
+			icon: { id: "mahoutsukai:dagger" }
+			dependencies: ["544D303000C00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000002", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000002", type: "checkmark" }
+			]
+			x: 1.6d
+			y: 2.7d
+		}
+		{
+			id: "544D7C0B03000003"
+			icon: { id: "mahoutsukai:powdered_iron" }
+			dependencies: ["544D7C0B03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000003", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000003", type: "checkmark" }
+			]
+			x: 1.6d
+			y: 5.5d
+		}
+		{
+			id: "544D7C0B03000004"
+			icon: { id: "mahoutsukai:spell_cloth" }
+			dependencies: ["544D7C0B03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000004", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000004", type: "checkmark" }
+			]
+			x: -6.6d
+			y: 8.2d
+		}
+		{
+			id: "544D7C0B03000005"
+			icon: { id: "mahoutsukai:fae_essence" }
+			dependencies: ["544D7C0B03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000005", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000005", type: "checkmark" }
+			]
+			x: -9.9d
+			y: 10.9d
+		}
+		{
+			id: "544D7C0B03000006"
+			icon: { id: "mahoutsukai:attuner" }
+			dependencies: ["544D7C0B03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000006", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000006", type: "item", item: { id: "mahoutsukai:attuner", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 8.2d
+		}
+		{
+			id: "544D7C0B03000007"
+			icon: { id: "mahoutsukai:mana_circuit_magitech" }
+			dependencies: ["544D7C0B03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000007", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000007", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 10.9d
+		}
+		{
+			id: "544D7C0B03000008"
+			icon: { id: "minecraft:iron_pickaxe" }
+			dependencies: ["544D7C0B03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000008", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000008", type: "checkmark" }
+			]
+			x: 3.3d
+			y: 8.2d
+		}
+		{
+			id: "544D7C0B03000009"
+			icon: { id: "minecraft:ender_pearl" }
+			dependencies: ["544D7C0B03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B06000009", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B04000009", type: "checkmark" }
+			]
+			x: 6.6d
+			y: 8.2d
+		}
+		{
+			id: "544D7C0B0300000A"
+			icon: { id: "minecraft:iron_sword" }
+			dependencies: ["544D7C0B03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B0600000A", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B0400000A", type: "checkmark" }
+			]
+			x: -6.6d
+			y: 10.9d
+		}
+		{
+			id: "544D7C0B0300000B"
+			icon: { id: "minecraft:spyglass" }
+			dependencies: ["544D7C0B03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B0600000B", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B0400000B", type: "checkmark" }
+			]
+			x: -3.3d
+			y: 10.9d
+		}
+		{
+			id: "544D7C0B0300000C"
+			icon: { id: "mahoutsukai:caliburn" }
+			dependencies: ["544D7C0B03000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B0600000C", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B0400000C", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 13.6d
+		}
+		{
+			id: "544D7C0B0300000D"
+			icon: { id: "mahoutsukai:morgan" }
+			dependencies: ["544D7C0B0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B0500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0B0600000D", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0B0400000D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 16.4d
+		}
+		{
+			id: "544D7C0B0300000E"
+			icon: { id: "mahoutsukai:clarent" }
+			dependencies: ["544D7C0B0300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B0500000E", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0B0600000E", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0B0400000E", type: "checkmark" }
+			]
+			x: -6.6d
+			y: 13.6d
+		}
+		{
+			id: "544D7C0B0300000F"
+			icon: { id: "neovitae:iron_dust" }
+			dependencies: ["544D7C0B03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0B0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0B0600000F", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0B0400000F", type: "checkmark" }
+			]
+			x: 9.9d
+			y: 8.2d
 		}
 	]
 }

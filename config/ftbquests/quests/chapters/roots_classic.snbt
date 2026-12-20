@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:oak_sapling" }
 	id: "544D203001300000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C1203000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 8.1d
+			width: 26.4d
+			height: 26.4d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 18
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303001300001"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "rootsclassic:runic_tablet" }
 			optional: true
 			rewards: [
 				{ id: "544D903001300001", type: "xp", xp: 2 }
-				{ id: "544DA03001300002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03001300002", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,198 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C1203000002"
+			icon: { id: "rootsclassic:bark_knife" }
+			dependencies: ["544D303001300001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000002", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000002", type: "item", item: { id: "rootsclassic:bark_knife", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -3.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C1203000003"
+			icon: { id: "rootsclassic:mortar" }
+			dependencies: ["544D303001300001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000003", type: "item", item: { id: "minecraft:lilac", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000003", type: "item", item: { id: "rootsclassic:mortar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C1203000004"
+			icon: { id: "rootsclassic:imbuer" }
+			dependencies: ["544D7C1203000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000004", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000004", type: "item", item: { id: "rootsclassic:imbuer", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 7.0d
+			y: 5.4d
+		}
+		{
+			id: "544D7C1203000005"
+			icon: { id: "rootsclassic:verdant_sprig" }
+			dependencies: ["544D7C1203000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000005", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000005", type: "checkmark" }
+			]
+			x: 7.0d
+			y: 8.1d
+		}
+		{
+			id: "544D7C1203000006"
+			icon: { id: "rootsclassic:altar" }
+			dependencies: ["544D7C1203000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000006", type: "item", item: { id: "minecraft:flint_and_steel", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000006", type: "item", item: { id: "rootsclassic:altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -3.0d
+			y: 5.4d
+		}
+		{
+			id: "544D7C1203000007"
+			icon: { id: "rootsclassic:living_pickaxe" }
+			dependencies: ["544D7C1203000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000007", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000007", type: "item", item: { id: "rootsclassic:living_pickaxe", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 8.1d
+		}
+		{
+			id: "544D7C1203000008"
+			icon: { id: "rootsclassic:mundane_standing_stone" }
+			dependencies: ["544D7C1203000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000008", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000008", type: "checkmark" }
+			]
+			x: -2.0d
+			y: 8.1d
+		}
+		{
+			id: "544D7C1203000009"
+			icon: { id: "rootsclassic:attuned_standing_stone" }
+			dependencies: ["544D7C1203000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1205000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1206000009", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1204000009", type: "checkmark" }
+			]
+			x: -2.0d
+			y: 10.8d
+		}
+		{
+			id: "544D7C120300000A"
+			icon: { id: "rootsclassic:crystal_staff" }
+			dependencies: ["544D7C1203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C120500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C120600000A", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C120400000A", type: "item", item: { id: "rootsclassic:crystal_staff", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			id: "544D7C120300000B"
+			icon: { id: "rootsclassic:crystal_staff" }
+			dependencies: ["544D7C120300000A", "544D7C1203000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C120500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C120600000B", type: "item", item: { id: "minecraft:lilac", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C120400000B", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 16.2d
+		}
+		{
+			id: "544D7C120300000C"
+			icon: { id: "rootsclassic:grower_standing_stone" }
+			dependencies: ["544D7C1203000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C120500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C120600000C", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C120400000C", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 11.0d
+		}
+		{
+			id: "544D7C120300000D"
+			icon: { id: "rootsclassic:mutating_powder" }
+			dependencies: ["544D7C1203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C120500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C120600000D", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C120400000D", type: "checkmark" }
+			]
+			x: -6.0d
+			y: 14.0d
 		}
 	]
 }

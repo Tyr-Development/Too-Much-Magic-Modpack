@@ -1,0 +1,191 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+forbidden_arcanus:apply_modifier_smithing_template	minecraft:crafting_shaped	forbidden_arcanus:apply_modifier_smithing_template*1	8×(forbidden_arcanus:darkstone) + 1×(minecraft:netherite_upgrade_smithing_template)	-
+forbidden_arcanus:aquatic_dragon_scale	minecraft:crafting_shapeless	forbidden_arcanus:aquatic_dragon_scale*1	ingredients=forbidden_arcanus:dragon_scale + ingredients=minecraft:prismarine_shard + ingredients=minecraft:prismarine_crystals + ingredients=forbidden_arcanus:arcane_crystal_dust	-
+forbidden_arcanus:arcane_bone_meal	minecraft:crafting_shaped	forbidden_arcanus:arcane_bone_meal*4	4×(minecraft:bone_meal) + 1×(forbidden_arcanus:arcane_crystal_dust)	-
+forbidden_arcanus:arcane_crystal_block_from_arcane_crystal	minecraft:crafting_shaped	forbidden_arcanus:arcane_crystal_block*1	9×(forbidden_arcanus:arcane_crystal)	-
+forbidden_arcanus:arcane_crystal_dust	minecraft:crafting_shaped	forbidden_arcanus:arcane_crystal_dust*1	9×(forbidden_arcanus:arcane_crystal_dust_speck)	-
+forbidden_arcanus:arcane_crystal_from_arcane_crystal_block	minecraft:crafting_shapeless	forbidden_arcanus:arcane_crystal*9	ingredients=forbidden_arcanus:arcane_crystal_block	-
+forbidden_arcanus:arcane_dragon_egg	minecraft:crafting_shaped	forbidden_arcanus:arcane_dragon_egg*1	6×(forbidden_arcanus:golden_dragon_scale) + 1×(minecraft:dragon_egg)	-
+forbidden_arcanus:arcane_edelwood_door	minecraft:crafting_shaped	forbidden_arcanus:arcane_edelwood_door*3	6×(forbidden_arcanus:arcane_edelwood_planks)	-
+forbidden_arcanus:arcane_edelwood_planks	minecraft:crafting_shaped	forbidden_arcanus:arcane_edelwood_planks*8	8×(forbidden_arcanus:edelwood_planks) + 1×(#c:ingots/deorum)	-
+forbidden_arcanus:arcane_edelwood_trapdoor	minecraft:crafting_shaped	forbidden_arcanus:arcane_edelwood_trapdoor*2	6×(forbidden_arcanus:arcane_edelwood_planks)	-
+forbidden_arcanus:arcane_polished_darkstone	minecraft:crafting_shaped	forbidden_arcanus:arcane_polished_darkstone*8	8×(forbidden_arcanus:polished_darkstone) + 1×(forbidden_arcanus:deorum_ingot)	-
+forbidden_arcanus:arcane_polished_darkstone_pillar	minecraft:crafting_shaped	forbidden_arcanus:arcane_polished_darkstone_pillar*1	2×(forbidden_arcanus:arcane_polished_darkstone)	-
+forbidden_arcanus:arcane_polished_darkstone_slab	minecraft:crafting_shaped	forbidden_arcanus:arcane_polished_darkstone_slab*6	3×(forbidden_arcanus:arcane_polished_darkstone)	-
+forbidden_arcanus:arcane_polished_darkstone_stairs	minecraft:crafting_shaped	forbidden_arcanus:arcane_polished_darkstone_stairs*4	6×(forbidden_arcanus:arcane_polished_darkstone)	-
+forbidden_arcanus:arcane_polished_darkstone_wall	minecraft:crafting_shaped	forbidden_arcanus:arcane_polished_darkstone_wall*6	6×(forbidden_arcanus:arcane_polished_darkstone)	-
+forbidden_arcanus:aureal_bottle	minecraft:crafting_shaped	forbidden_arcanus:aureal_bottle*1	8×(forbidden_arcanus:arcane_crystal_dust) + 1×(minecraft:potion)	-
+forbidden_arcanus:aurum_boat	minecraft:crafting_shaped	forbidden_arcanus:aurum_boat*1	5×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_button	minecraft:crafting_shapeless	forbidden_arcanus:aurum_button*1	ingredients=forbidden_arcanus:aurum_planks	-
+forbidden_arcanus:aurum_chest_boat	minecraft:crafting_shapeless	forbidden_arcanus:aurum_chest_boat*1	ingredients=forbidden_arcanus:aurum_boat + ingredients=#c:chests/wooden	-
+forbidden_arcanus:aurum_door	minecraft:crafting_shaped	forbidden_arcanus:aurum_door*3	6×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_fence	minecraft:crafting_shaped	forbidden_arcanus:aurum_fence*3	2×(minecraft:stick) + 4×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_fence_gate	minecraft:crafting_shaped	forbidden_arcanus:aurum_fence_gate*1	4×(minecraft:stick) + 2×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_planks	minecraft:crafting_shapeless	forbidden_arcanus:aurum_planks*4	ingredients=#forbidden_arcanus:mysterywood_logs	-
+forbidden_arcanus:aurum_pressure_plate	minecraft:crafting_shaped	forbidden_arcanus:aurum_pressure_plate*1	2×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_slab	minecraft:crafting_shaped	forbidden_arcanus:aurum_slab*6	3×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_stairs	minecraft:crafting_shaped	forbidden_arcanus:aurum_stairs*4	6×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_trapdoor	minecraft:crafting_shaped	forbidden_arcanus:aurum_trapdoor*2	6×(forbidden_arcanus:aurum_planks)	-
+forbidden_arcanus:aurum_wood	minecraft:crafting_shaped	forbidden_arcanus:aurum_wood*3	4×(forbidden_arcanus:aurum_log)	-
+forbidden_arcanus:bat_soup	minecraft:crafting_shapeless	forbidden_arcanus:bat_soup*1	ingredients=#c:mushrooms + ingredients=minecraft:nether_wart + ingredients=minecraft:bowl + ingredients=forbidden_arcanus:bat_wing	-
+forbidden_arcanus:black_dye	minecraft:crafting_shapeless	minecraft:black_dye*2	ingredients=forbidden_arcanus:edelwood_oil	-
+forbidden_arcanus:black_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:black_quantum_catcher*1	4×(#c:dyes/black) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:blacksmith_gavel_head	minecraft:crafting_shaped	forbidden_arcanus:blacksmith_gavel_head*1	6×(minecraft:clay_ball)	-
+forbidden_arcanus:blasting/arcane_crystal_dust_from_blasting	minecraft:blasting	forbidden_arcanus:arcane_crystal_dust*1	ingredient=forbidden_arcanus:arcane_crystal	{"experience":0.4}
+forbidden_arcanus:blasting/arcane_crystal_from_blasting	minecraft:blasting	forbidden_arcanus:arcane_crystal*1	ingredient=#forbidden_arcanus:arcane_crystal_ores	{"experience":1.0}
+forbidden_arcanus:blasting/rune_from_blasting	minecraft:blasting	forbidden_arcanus:rune*1	ingredient=#forbidden_arcanus:runic_stones	{"experience":1.0}
+forbidden_arcanus:blue_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:blue_quantum_catcher*1	4×(#c:dyes/blue) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:boom_arrow	minecraft:crafting_shaped	forbidden_arcanus:boom_arrow*4	4×(minecraft:arrow) + 1×(minecraft:tnt)	-
+forbidden_arcanus:brown_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:brown_quantum_catcher*1	4×(#c:dyes/brown) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:chiseled_arcane_polished_darkstone	minecraft:crafting_shaped	forbidden_arcanus:chiseled_arcane_polished_darkstone*1	2×(forbidden_arcanus:arcane_polished_darkstone_slab)	-
+forbidden_arcanus:chiseled_polished_darkstone	minecraft:crafting_shaped	forbidden_arcanus:chiseled_polished_darkstone*1	2×(forbidden_arcanus:polished_darkstone_slab)	-
+forbidden_arcanus:clibano_combustion/arcane_crystal_dust_from_clibano_combustion	forbidden_arcanus:clibano_combustion	forbidden_arcanus:arcane_crystal_dust*1	ingredients=forbidden_arcanus:arcane_crystal	{"experience":0.4,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/arcane_crystal_from_clibano_combustion	forbidden_arcanus:clibano_combustion	forbidden_arcanus:arcane_crystal*1	ingredients=#forbidden_arcanus:arcane_crystal_ores	{"experience":1.0,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/coal_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:coal*1	ingredients=#minecraft:coal_ores	{"experience":0.05,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/copper_ingot_from_clibano_combusting_raw_copper	forbidden_arcanus:clibano_combustion	minecraft:copper_ingot*1	ingredients=#c:raw_materials/copper	{"experience":0.35,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/copper_ingot_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:copper_ingot*1	ingredients=#minecraft:copper_ores	{"experience":0.35,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/diamond_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:diamond*1	ingredients=#minecraft:diamond_ores	{"experience":0.5,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/emerald_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:emerald*1	ingredients=#minecraft:emerald_ores	{"experience":0.5,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/gold_ingot_from_clibano_combusting_raw_gold	forbidden_arcanus:clibano_combustion	minecraft:gold_ingot*1	ingredients=#c:raw_materials/gold	{"experience":0.5,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/gold_ingot_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:gold_ingot*1	ingredients=#minecraft:gold_ores	{"experience":0.5,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/iron_ingot_from_clibano_combusting_raw_iron	forbidden_arcanus:clibano_combustion	minecraft:iron_ingot*1	ingredients=#c:raw_materials/iron	{"experience":0.35,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/iron_ingot_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:iron_ingot*1	ingredients=#minecraft:iron_ores	{"experience":0.35,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/lapis_lazuli_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:lapis_lazuli*1	ingredients=#minecraft:lapis_ores	{"experience":0.1,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/netherite_scrap_from_clibano_combustion	forbidden_arcanus:clibano_combustion	minecraft:netherite_scrap*1	ingredients=minecraft:ancient_debris	{"experience":1.0,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/obsidiansteel_ingot_from_clibano_combustion	forbidden_arcanus:clibano_combustion	forbidden_arcanus:obsidiansteel_ingot*1	enhancer=forbidden_arcanus:artisan_relic + ingredients=#c:raw_materials/iron + ingredients=minecraft:obsidian	{"experience":0.5,"fire_type":"fire"}
+forbidden_arcanus:clibano_combustion/rune_from_clibano_combustion	forbidden_arcanus:clibano_combustion	forbidden_arcanus:rune*1	ingredients=#forbidden_arcanus:runic_stones	{"experience":0.5,"fire_type":"fire"}
+forbidden_arcanus:clibano_core	minecraft:crafting_shaped	forbidden_arcanus:clibano_core*1	8×(forbidden_arcanus:darkstone) + 1×(minecraft:blast_furnace)	-
+forbidden_arcanus:corrupted_arcane_crystal_block_from_corrupted_arcane_crystal	minecraft:crafting_shaped	forbidden_arcanus:corrupted_arcane_crystal_block*1	9×(forbidden_arcanus:corrupted_arcane_crystal)	-
+forbidden_arcanus:corrupted_arcane_crystal_from_corrupted_arcane_crystal_block	minecraft:crafting_shapeless	forbidden_arcanus:corrupted_arcane_crystal*9	ingredients=forbidden_arcanus:corrupted_arcane_crystal_block	-
+forbidden_arcanus:corrupti_dust	minecraft:crafting_shapeless	forbidden_arcanus:corrupti_dust*4	ingredients=forbidden_arcanus:obsidiansteel_ingot + ingredients=minecraft:blaze_powder + ingredients=minecraft:nether_wart + ingredients=forbidden_arcanus:arcane_crystal_dust + ingredients=forbidden_arcanus:ender_pearl_fragment	-
+forbidden_arcanus:cracked_obsidian_skull	minecraft:crafting_shapeless	forbidden_arcanus:cracked_obsidian_skull*1	ingredients=forbidden_arcanus:fragmented_obsidian_skull + ingredients=forbidden_arcanus:obsidiansteel_ingot + ingredients=forbidden_arcanus:obsidiansteel_ingot	-
+forbidden_arcanus:cracked_polished_darkstone_bricks	minecraft:smelting	forbidden_arcanus:cracked_polished_darkstone_bricks*1	ingredient=forbidden_arcanus:polished_darkstone_bricks	{"experience":0.1}
+forbidden_arcanus:cut_soulless_sandstone_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:cut_soulless_sandstone*1	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:cut_soulless_sandstone_slab	minecraft:crafting_shaped	forbidden_arcanus:cut_soulless_sandstone_slab*6	3×(forbidden_arcanus:cut_soulless_sandstone)	-
+forbidden_arcanus:cut_soulless_sandstone_slab_from_cut_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:cut_soulless_sandstone_slab*2	ingredient=forbidden_arcanus:cut_soulless_sandstone	-
+forbidden_arcanus:cut_soulless_sandstone_slab_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:cut_soulless_sandstone_slab*2	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:cyan_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:cyan_quantum_catcher*1	4×(#c:dyes/cyan) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:dark_nether_star	minecraft:crafting_shaped	forbidden_arcanus:dark_nether_star*1	4×(forbidden_arcanus:obsidiansteel_ingot) + 1×(minecraft:nether_star)	-
+forbidden_arcanus:darkstone_pedestal	minecraft:crafting_shaped	forbidden_arcanus:darkstone_pedestal*1	3×(forbidden_arcanus:arcane_polished_darkstone_slab) + 1×(forbidden_arcanus:arcane_polished_darkstone_pillar) + 3×(forbidden_arcanus:polished_darkstone)	-
+forbidden_arcanus:darkstone_slab	minecraft:crafting_shaped	forbidden_arcanus:darkstone_slab*6	3×(forbidden_arcanus:darkstone)	-
+forbidden_arcanus:darkstone_stairs	minecraft:crafting_shaped	forbidden_arcanus:darkstone_stairs*4	6×(forbidden_arcanus:darkstone)	-
+forbidden_arcanus:darkstone_wall	minecraft:crafting_shaped	forbidden_arcanus:darkstone_wall*6	6×(forbidden_arcanus:darkstone)	-
+forbidden_arcanus:deorum_block_from_deorum_ingot	minecraft:crafting_shaped	forbidden_arcanus:deorum_block*1	9×(forbidden_arcanus:deorum_ingot)	-
+forbidden_arcanus:deorum_chain	minecraft:crafting_shaped	forbidden_arcanus:deorum_chain*1	2×(#c:nuggets/deorum) + 1×(#c:ingots/deorum)	-
+forbidden_arcanus:deorum_door	minecraft:crafting_shaped	forbidden_arcanus:deorum_door*3	6×(#c:ingots/deorum)	-
+forbidden_arcanus:deorum_glass	minecraft:crafting_shaped	forbidden_arcanus:deorum_glass*8	8×(minecraft:glass) + 1×(#c:ingots/deorum)	-
+forbidden_arcanus:deorum_glass_pane	minecraft:crafting_shaped	forbidden_arcanus:deorum_glass_pane*16	6×(forbidden_arcanus:deorum_glass)	-
+forbidden_arcanus:deorum_ingot	minecraft:crafting_shaped	forbidden_arcanus:deorum_ingot*1	4×(minecraft:charcoal) + 2×(forbidden_arcanus:arcane_crystal_dust) + 2×(forbidden_arcanus:mundabitur_dust) + 1×(minecraft:gold_ingot)	-
+forbidden_arcanus:deorum_ingot_from_deorum_block	minecraft:crafting_shapeless	forbidden_arcanus:deorum_ingot*9	ingredients=forbidden_arcanus:deorum_block	-
+forbidden_arcanus:deorum_ingot_from_deorum_nugget	minecraft:crafting_shaped	forbidden_arcanus:deorum_ingot*1	9×(forbidden_arcanus:deorum_nugget)	-
+forbidden_arcanus:deorum_lantern	minecraft:crafting_shaped	forbidden_arcanus:deorum_lantern*1	1×(minecraft:torch) + 8×(#c:nuggets/deorum)	-
+forbidden_arcanus:deorum_nugget_from_deorum_ingot	minecraft:crafting_shapeless	forbidden_arcanus:deorum_nugget*9	ingredients=forbidden_arcanus:deorum_ingot	-
+forbidden_arcanus:deorum_soul_lantern	minecraft:crafting_shaped	forbidden_arcanus:deorum_soul_lantern*1	1×(minecraft:soul_torch) + 8×(#c:nuggets/deorum)	-
+forbidden_arcanus:deorum_trapdoor	minecraft:crafting_shaped	forbidden_arcanus:deorum_trapdoor*2	6×(#c:ingots/deorum)	-
+forbidden_arcanus:diamond_blacksmith_gavel	minecraft:crafting_shaped	forbidden_arcanus:diamond_blacksmith_gavel*1	4×(#c:gems/diamond) + 2×(#c:rods/wooden) + 1×(forbidden_arcanus:blacksmith_gavel_head)	-
+forbidden_arcanus:draco_arcanus_arrow	minecraft:crafting_shaped	forbidden_arcanus:draco_arcanus_arrow*1	4×(minecraft:arrow) + 1×(minecraft:dragon_breath)	-
+forbidden_arcanus:edelwood_boat	minecraft:crafting_shaped	forbidden_arcanus:edelwood_boat*1	5×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_bucket	minecraft:crafting_shaped	forbidden_arcanus:edelwood_bucket*1	5×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_button	minecraft:crafting_shapeless	forbidden_arcanus:edelwood_button*1	ingredients=forbidden_arcanus:edelwood_planks	-
+forbidden_arcanus:edelwood_chest_boat	minecraft:crafting_shapeless	forbidden_arcanus:edelwood_chest_boat*1	ingredients=forbidden_arcanus:edelwood_boat + ingredients=#c:chests/wooden	-
+forbidden_arcanus:edelwood_door	minecraft:crafting_shaped	forbidden_arcanus:edelwood_door*3	6×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_fence	minecraft:crafting_shaped	forbidden_arcanus:edelwood_fence*3	2×(minecraft:stick) + 4×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_fence_gate	minecraft:crafting_shaped	forbidden_arcanus:edelwood_fence_gate*1	4×(minecraft:stick) + 2×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_ladder	minecraft:crafting_shaped	forbidden_arcanus:edelwood_ladder*3	6×(#c:rods/wooden) + 1×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_planks	minecraft:crafting_shapeless	forbidden_arcanus:edelwood_planks*2	ingredients=#forbidden_arcanus:edelwood_logs	-
+forbidden_arcanus:edelwood_pressure_plate	minecraft:crafting_shaped	forbidden_arcanus:edelwood_pressure_plate*1	2×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_slab	minecraft:crafting_shaped	forbidden_arcanus:edelwood_slab*6	3×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_stairs	minecraft:crafting_shaped	forbidden_arcanus:edelwood_stairs*4	6×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:edelwood_trapdoor	minecraft:crafting_shaped	forbidden_arcanus:edelwood_trapdoor*2	6×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:ender_pearl_fragment	minecraft:crafting_shapeless	forbidden_arcanus:ender_pearl_fragment*4	ingredients=minecraft:ender_pearl	-
+forbidden_arcanus:fragmented_obsidian_skull	minecraft:crafting_shapeless	forbidden_arcanus:fragmented_obsidian_skull*1	ingredients=forbidden_arcanus:fading_obsidian_skull + ingredients=forbidden_arcanus:obsidiansteel_ingot + ingredients=forbidden_arcanus:obsidiansteel_ingot	-
+forbidden_arcanus:fungyss_button	minecraft:crafting_shapeless	forbidden_arcanus:fungyss_button*1	ingredients=forbidden_arcanus:fungyss_planks	-
+forbidden_arcanus:fungyss_door	minecraft:crafting_shaped	forbidden_arcanus:fungyss_door*3	6×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:fungyss_fence	minecraft:crafting_shaped	forbidden_arcanus:fungyss_fence*3	2×(minecraft:stick) + 4×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:fungyss_fence_gate	minecraft:crafting_shaped	forbidden_arcanus:fungyss_fence_gate*1	4×(minecraft:stick) + 2×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:fungyss_hyphae	minecraft:crafting_shaped	forbidden_arcanus:fungyss_hyphae*3	4×(forbidden_arcanus:fungyss_stem)	-
+forbidden_arcanus:fungyss_planks	minecraft:crafting_shapeless	forbidden_arcanus:fungyss_planks*4	ingredients=#forbidden_arcanus:fungyss_stems	-
+forbidden_arcanus:fungyss_pressure_plate	minecraft:crafting_shaped	forbidden_arcanus:fungyss_pressure_plate*1	2×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:fungyss_slab	minecraft:crafting_shaped	forbidden_arcanus:fungyss_slab*6	3×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:fungyss_stairs	minecraft:crafting_shaped	forbidden_arcanus:fungyss_stairs*4	6×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:fungyss_trapdoor	minecraft:crafting_shaped	forbidden_arcanus:fungyss_trapdoor*2	6×(forbidden_arcanus:fungyss_planks)	-
+forbidden_arcanus:gilded_chiseled_polished_darkstone	minecraft:crafting_shapeless	forbidden_arcanus:gilded_chiseled_polished_darkstone*1	ingredients=forbidden_arcanus:chiseled_polished_darkstone + ingredients=forbidden_arcanus:deorum_nugget	-
+forbidden_arcanus:golden_blacksmith_gavel	minecraft:crafting_shaped	forbidden_arcanus:golden_blacksmith_gavel*1	4×(#c:ingots/gold) + 2×(#c:rods/wooden) + 1×(forbidden_arcanus:blacksmith_gavel_head)	-
+forbidden_arcanus:golden_dragon_scale	minecraft:crafting_shaped	forbidden_arcanus:golden_dragon_scale*1	4×(forbidden_arcanus:deorum_ingot) + 1×(forbidden_arcanus:dragon_scale)	-
+forbidden_arcanus:gray_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:gray_quantum_catcher*1	4×(#c:dyes/gray) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:green_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:green_quantum_catcher*1	4×(#c:dyes/green) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:iron_blacksmith_gavel	minecraft:crafting_shaped	forbidden_arcanus:iron_blacksmith_gavel*1	4×(#c:ingots/iron) + 2×(#c:rods/wooden) + 1×(forbidden_arcanus:blacksmith_gavel_head)	-
+forbidden_arcanus:light_blue_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:light_blue_quantum_catcher*1	4×(#c:dyes/light_blue) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:light_gray_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:light_gray_quantum_catcher*1	4×(#c:dyes/light_gray) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:lime_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:lime_quantum_catcher*1	4×(#c:dyes/lime) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:magenta_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:magenta_quantum_catcher*1	4×(#c:dyes/magenta) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:magic_wand	minecraft:crafting_shaped	forbidden_arcanus:magic_wand*1	1×(forbidden_arcanus:arcane_crystal) + 1×(forbidden_arcanus:deorum_ingot) + 1×(forbidden_arcanus:edelwood_stick)	-
+forbidden_arcanus:mundabitur_dust	minecraft:crafting_shapeless	forbidden_arcanus:mundabitur_dust*4	ingredients=forbidden_arcanus:arcane_crystal_dust + ingredients=minecraft:redstone + ingredients=minecraft:blaze_powder + ingredients=minecraft:bone_meal + ingredients=minecraft:phantom_membrane + ingredients=minecraft:gunpowder	-
+forbidden_arcanus:obsidian_skull	minecraft:crafting_shaped	forbidden_arcanus:obsidian_skull*1	8×(forbidden_arcanus:obsidiansteel_ingot) + 1×(minecraft:skeleton_skull)	-
+forbidden_arcanus:obsidian_skull_from_cracked_obsidian_skull	minecraft:crafting_shapeless	forbidden_arcanus:obsidian_skull*1	ingredients=forbidden_arcanus:cracked_obsidian_skull + ingredients=forbidden_arcanus:obsidiansteel_ingot + ingredients=forbidden_arcanus:obsidiansteel_ingot	-
+forbidden_arcanus:obsidiansteel_block_from_obsidiansteel_ingot	minecraft:crafting_shaped	forbidden_arcanus:obsidiansteel_block*1	9×(forbidden_arcanus:obsidiansteel_ingot)	-
+forbidden_arcanus:obsidiansteel_ingot_from_obsidiansteel_block	minecraft:crafting_shapeless	forbidden_arcanus:obsidiansteel_ingot*9	ingredients=forbidden_arcanus:obsidiansteel_block	-
+forbidden_arcanus:orange_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:orange_quantum_catcher*1	4×(#c:dyes/orange) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:pink_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:pink_quantum_catcher*1	4×(#c:dyes/pink) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:polished_darkstone	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone*4	4×(forbidden_arcanus:darkstone)	-
+forbidden_arcanus:polished_darkstone_brick_slab	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_brick_slab*6	3×(forbidden_arcanus:polished_darkstone_bricks)	-
+forbidden_arcanus:polished_darkstone_brick_stairs	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_brick_stairs*4	6×(forbidden_arcanus:polished_darkstone_bricks)	-
+forbidden_arcanus:polished_darkstone_brick_wall	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_brick_wall*6	6×(forbidden_arcanus:polished_darkstone_bricks)	-
+forbidden_arcanus:polished_darkstone_bricks	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_bricks*4	4×(forbidden_arcanus:polished_darkstone)	-
+forbidden_arcanus:polished_darkstone_button	minecraft:crafting_shapeless	forbidden_arcanus:polished_darkstone_button*1	ingredients=forbidden_arcanus:polished_darkstone	-
+forbidden_arcanus:polished_darkstone_pressure_plate	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_pressure_plate*1	2×(forbidden_arcanus:polished_darkstone)	-
+forbidden_arcanus:polished_darkstone_slab	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_slab*6	3×(forbidden_arcanus:polished_darkstone)	-
+forbidden_arcanus:polished_darkstone_stairs	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_stairs*4	6×(forbidden_arcanus:polished_darkstone)	-
+forbidden_arcanus:polished_darkstone_wall	minecraft:crafting_shaped	forbidden_arcanus:polished_darkstone_wall*6	6×(forbidden_arcanus:polished_darkstone)	-
+forbidden_arcanus:polished_soulless_sandstone	minecraft:crafting_shaped	forbidden_arcanus:polished_soulless_sandstone*4	4×(forbidden_arcanus:soulless_sandstone)	-
+forbidden_arcanus:polished_soulless_sandstone_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:polished_soulless_sandstone*1	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:polished_soulless_sandstone_slab	minecraft:crafting_shaped	forbidden_arcanus:polished_soulless_sandstone_slab*6	3×(forbidden_arcanus:polished_soulless_sandstone)	-
+forbidden_arcanus:polished_soulless_sandstone_slab_from_polished_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:polished_soulless_sandstone_slab*2	ingredient=forbidden_arcanus:polished_soulless_sandstone	-
+forbidden_arcanus:polished_soulless_sandstone_slab_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:polished_soulless_sandstone_slab*2	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:polished_soulless_sandstone_stairs	minecraft:crafting_shaped	forbidden_arcanus:polished_soulless_sandstone_stairs*4	6×(forbidden_arcanus:polished_soulless_sandstone)	-
+forbidden_arcanus:polished_soulless_sandstone_stairs_from_polished_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:polished_soulless_sandstone_stairs*1	ingredient=forbidden_arcanus:polished_soulless_sandstone	-
+forbidden_arcanus:polished_soulless_sandstone_stairs_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:polished_soulless_sandstone_stairs*1	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:purple_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:purple_quantum_catcher*1	4×(#c:dyes/purple) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:quantum_core	minecraft:crafting_shapeless	forbidden_arcanus:quantum_core*1	ingredients=forbidden_arcanus:rune + ingredients=minecraft:flint + ingredients=forbidden_arcanus:mundabitur_dust	-
+forbidden_arcanus:red_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:red_quantum_catcher*1	4×(#c:dyes/red) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:rune_block_from_rune	minecraft:crafting_shaped	forbidden_arcanus:rune_block*1	9×(forbidden_arcanus:rune)	-
+forbidden_arcanus:rune_from_rune_block	minecraft:crafting_shapeless	forbidden_arcanus:rune*9	ingredients=forbidden_arcanus:rune_block	-
+forbidden_arcanus:runic_glass	minecraft:crafting_shaped	forbidden_arcanus:runic_glass*8	8×(minecraft:glass) + 1×(forbidden_arcanus:rune)	-
+forbidden_arcanus:runic_glass_pane	minecraft:crafting_shaped	forbidden_arcanus:runic_glass_pane*16	6×(forbidden_arcanus:runic_glass)	-
+forbidden_arcanus:silver_dragon_scale	minecraft:crafting_shaped	forbidden_arcanus:silver_dragon_scale*1	4×(forbidden_arcanus:arcane_crystal_dust) + 1×(forbidden_arcanus:dragon_scale) + 4×(minecraft:iron_ingot)	-
+forbidden_arcanus:smelting/arcane_crystal_dust_from_smelting	minecraft:smelting	forbidden_arcanus:arcane_crystal_dust*1	ingredient=forbidden_arcanus:arcane_crystal	{"experience":0.4}
+forbidden_arcanus:smelting/arcane_crystal_from_smelting	minecraft:smelting	forbidden_arcanus:arcane_crystal*1	ingredient=#forbidden_arcanus:arcane_crystal_ores	{"experience":1.0}
+forbidden_arcanus:smelting/cooked_tentacle	minecraft:smelting	forbidden_arcanus:cooked_tentacle*1	ingredient=forbidden_arcanus:tentacle	{"experience":0.35}
+forbidden_arcanus:smelting/dark_matter	minecraft:smelting	forbidden_arcanus:dark_matter*1	ingredient=forbidden_arcanus:edelwood_log	{"experience":0.4}
+forbidden_arcanus:smelting/rune_from_smelting	minecraft:smelting	forbidden_arcanus:rune*1	ingredient=#forbidden_arcanus:runic_stones	{"experience":1.0}
+forbidden_arcanus:smithing/apply_aquatic_modifier	forbidden_arcanus:apply_modifier	-	addition=forbidden_arcanus:sea_prism + modifier=forbidden_arcanus:aquatic + template=forbidden_arcanus:apply_modifier_smithing_template	-
+forbidden_arcanus:smithing/apply_demolishing_modifier	forbidden_arcanus:apply_modifier	-	addition=forbidden_arcanus:terrastomp_prism + modifier=forbidden_arcanus:demolishing + template=forbidden_arcanus:apply_modifier_smithing_template	-
+forbidden_arcanus:smithing/apply_eternal_modifier	forbidden_arcanus:apply_modifier	-	addition=forbidden_arcanus:eternal_stella + modifier=forbidden_arcanus:eternal + template=forbidden_arcanus:apply_modifier_smithing_template	-
+forbidden_arcanus:smithing/apply_fiery_modifier	forbidden_arcanus:apply_modifier	-	addition=forbidden_arcanus:smelter_prism + modifier=forbidden_arcanus:fiery + template=forbidden_arcanus:apply_modifier_smithing_template	-
+forbidden_arcanus:smithing/apply_magnetized_modifier	forbidden_arcanus:apply_modifier	-	addition=forbidden_arcanus:ferrognetic_mixture + modifier=forbidden_arcanus:magnetized + template=forbidden_arcanus:apply_modifier_smithing_template	-
+forbidden_arcanus:smithing/apply_soulbound_modifier	forbidden_arcanus:apply_modifier	-	addition=forbidden_arcanus:soul_binding_crystal + modifier=forbidden_arcanus:soulbound + template=forbidden_arcanus:apply_modifier_smithing_template	-
+forbidden_arcanus:smithing/netherite_blacksmith_gavel	minecraft:smithing_transform	forbidden_arcanus:netherite_blacksmith_gavel*1	addition=minecraft:netherite_ingot + base=forbidden_arcanus:diamond_blacksmith_gavel + template=minecraft:netherite_upgrade_smithing_template	-
+forbidden_arcanus:soul_extractor	minecraft:crafting_shaped	forbidden_arcanus:soul_extractor*1	2×(minecraft:nether_bricks) + 1×(minecraft:quartz) + 1×(forbidden_arcanus:utrem_jar) + 1×(minecraft:quartz_block)	-
+forbidden_arcanus:soulless_sandstone	minecraft:crafting_shaped	forbidden_arcanus:soulless_sandstone*1	4×(forbidden_arcanus:soulless_sand)	-
+forbidden_arcanus:soulless_sandstone_slab	minecraft:crafting_shaped	forbidden_arcanus:soulless_sandstone_slab*6	3×(forbidden_arcanus:soulless_sandstone)	-
+forbidden_arcanus:soulless_sandstone_slab_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:soulless_sandstone_slab*2	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:soulless_sandstone_stairs	minecraft:crafting_shaped	forbidden_arcanus:soulless_sandstone_stairs*4	6×(forbidden_arcanus:soulless_sandstone)	-
+forbidden_arcanus:soulless_sandstone_stairs_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:soulless_sandstone_stairs*1	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:soulless_sandstone_wall	minecraft:crafting_shaped	forbidden_arcanus:soulless_sandstone_wall*6	6×(forbidden_arcanus:soulless_sandstone)	-
+forbidden_arcanus:soulless_sandstone_wall_from_soulless_sandstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:soulless_sandstone_wall*1	ingredient=forbidden_arcanus:soulless_sandstone	-
+forbidden_arcanus:spectral_eye_amulet	minecraft:crafting_shaped	forbidden_arcanus:spectral_eye_amulet*1	3×(minecraft:string) + 2×(forbidden_arcanus:deorum_ingot) + 1×(minecraft:ender_eye) + 1×(minecraft:nether_star)	-
+forbidden_arcanus:stellarite_block_from_stellarite_piece	minecraft:crafting_shaped	forbidden_arcanus:stellarite_block*1	9×(forbidden_arcanus:stellarite_piece)	-
+forbidden_arcanus:stellarite_piece_from_stellarite_block	minecraft:crafting_shapeless	forbidden_arcanus:stellarite_piece*9	ingredients=forbidden_arcanus:stellarite_block	-
+forbidden_arcanus:stone_blacksmith_gavel	minecraft:crafting_shaped	forbidden_arcanus:stone_blacksmith_gavel*1	4×(#minecraft:stone_tool_materials) + 2×(#c:rods/wooden) + 1×(forbidden_arcanus:blacksmith_gavel_head)	-
+forbidden_arcanus:stripped_aurum_wood	minecraft:crafting_shaped	forbidden_arcanus:stripped_aurum_wood*3	4×(forbidden_arcanus:stripped_aurum_log)	-
+forbidden_arcanus:test_tube	minecraft:crafting_shapeless	forbidden_arcanus:test_tube*1	ingredients=minecraft:glass_bottle + ingredients=forbidden_arcanus:rune	-
+forbidden_arcanus:tiled_polished_darkstone_bricks_from_darkstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:tiled_polished_darkstone_bricks*1	ingredient=forbidden_arcanus:darkstone	-
+forbidden_arcanus:tiled_polished_darkstone_bricks_from_polished_darkstone_bricks_stonecutting	minecraft:stonecutting	forbidden_arcanus:tiled_polished_darkstone_bricks*1	ingredient=forbidden_arcanus:polished_darkstone_bricks	-
+forbidden_arcanus:tiled_polished_darkstone_bricks_from_polished_darkstone_stonecutting	minecraft:stonecutting	forbidden_arcanus:tiled_polished_darkstone_bricks*1	ingredient=forbidden_arcanus:polished_darkstone	-
+forbidden_arcanus:utrem_jar	minecraft:crafting_shaped	forbidden_arcanus:utrem_jar*1	7×(#c:glass_blocks/colorless) + 1×(forbidden_arcanus:edelwood_planks)	-
+forbidden_arcanus:wax	minecraft:crafting_shapeless	forbidden_arcanus:wax*2	ingredients=minecraft:honey_bottle + ingredients=minecraft:slime_ball	-
+forbidden_arcanus:white_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:white_quantum_catcher*1	4×(#c:dyes/white) + 1×(forbidden_arcanus:quantum_catcher)	-
+forbidden_arcanus:wooden_blacksmith_gavel	minecraft:crafting_shaped	forbidden_arcanus:wooden_blacksmith_gavel*1	4×(#minecraft:planks) + 2×(#c:rods/wooden) + 1×(forbidden_arcanus:blacksmith_gavel_head)	-
+forbidden_arcanus:yellow_quantum_catcher	minecraft:crafting_shaped	forbidden_arcanus:yellow_quantum_catcher*1	4×(#c:dyes/yellow) + 1×(forbidden_arcanus:quantum_catcher)	-
+minecraft:combine_aureal_tank	forbidden_arcanus:combine_aureal_tank	-	-	-
+minecraft:ender_pearl	minecraft:crafting_shaped	minecraft:ender_pearl*1	4×(forbidden_arcanus:ender_pearl_fragment)	-

@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:nether_wart" }
 	id: "544D203000600000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0503000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 9.5d
+			width: 30.3d
+			height: 30.3d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000600001"
-			icon: { id: "minecraft:nether_wart" }
+			icon: { id: "evilcraft:origins_of_darkness" }
 			optional: true
 			rewards: [
 				{ id: "544D903000600001", type: "xp", xp: 2 }
-				{ id: "544DA03000600002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000600002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,214 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0503000002"
+			icon: { id: "evilcraft:blood_extractor" }
+			dependencies: ["544D303000600001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000002", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000002", type: "item", item: { id: "evilcraft:blood_extractor", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C0503000003"
+			icon: { id: "evilcraft:dark_power_gem" }
+			dependencies: ["544D7C0503000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000003", type: "item", item: { id: "evilcraft:dark_power_gem", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			id: "544D7C0503000004"
+			icon: { id: "evilcraft:hardened_blood_shard" }
+			dependencies: ["544D7C0503000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000004", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000004", type: "item", item: { id: "evilcraft:hardened_blood_shard", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 8.1d
+		}
+		{
+			id: "544D7C0503000005"
+			icon: { id: "evilcraft:blood_infuser" }
+			dependencies: ["544D7C0503000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000005", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000005", type: "item", item: { id: "evilcraft:blood_infuser", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 10.7d
+		}
+		{
+			id: "544D7C0503000006"
+			icon: { id: "evilcraft:promise_tier_1" }
+			dependencies: ["544D7C0503000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000006", type: "item", item: { id: "minecraft:spider_eye", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000006", type: "item", item: { id: "evilcraft:promise_tier_1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -9.0d
+			y: 13.4d
+		}
+		{
+			id: "544D7C0503000007"
+			icon: { id: "evilcraft:promise_tier_2" }
+			dependencies: ["544D7C0503000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000007", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000007", type: "item", item: { id: "evilcraft:promise_tier_2", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.5d
+			y: 16.0d
+		}
+		{
+			id: "544D7C0503000008"
+			icon: { id: "evilcraft:promise_tier_3" }
+			dependencies: ["544D7C0503000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000008", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0506000008", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0504000008", type: "item", item: { id: "evilcraft:promise_tier_3", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.5d
+			y: 19.0d
+		}
+		{
+			id: "544D7C0503000009"
+			icon: { id: "evilcraft:blood_chest" }
+			dependencies: ["544D7C0503000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0505000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0506000009", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0504000009", type: "item", item: { id: "evilcraft:blood_chest", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -2.2d
+			y: 13.4d
+		}
+		{
+			id: "544D7C050300000A"
+			icon: { id: "evilcraft:broom" }
+			dependencies: ["544D7C0503000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C050500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C050600000A", type: "item", item: { id: "minecraft:hay_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C050400000A", type: "checkmark" }
+			]
+			x: 2.2d
+			y: 13.4d
+		}
+		{
+			id: "544D7C050300000B"
+			icon: { id: "evilcraft:weather_container" }
+			dependencies: ["544D7C0503000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C050500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C050600000B", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C050400000B", type: "checkmark" }
+			]
+			x: -12.0d
+			y: 16.0d
+		}
+		{
+			id: "544D7C050300000C"
+			icon: { id: "evilcraft:vengeance_ring" }
+			dependencies: ["544D7C0503000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C050500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C050600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C050400000C", type: "item", item: { id: "evilcraft:vengeance_ring", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 9.0d
+			y: 13.4d
+		}
+		{
+			id: "544D7C050300000D"
+			icon: { id: "evilcraft:spirit_furnace" }
+			dependencies: ["544D7C050300000C", "544D7C0503000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C050500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C050600000D", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C050400000D", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 19.0d
+		}
+		{
+			id: "544D7C050300000E"
+			icon: { id: "evilcraft:vengeance_essence" }
+			dependencies: ["544D7C050300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C050500000E", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C050600000E", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C050400000E", type: "checkmark" }
+			]
+			x: 11.2d
+			y: 16.1d
 		}
 	]
 }

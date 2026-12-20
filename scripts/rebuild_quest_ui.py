@@ -34,6 +34,7 @@ SPEC = json.loads((ROOT / "manifest/quest_chapters.json").read_text(encoding="ut
 AUTHOR = json.loads((ROOT / "manifest/quest_content.json").read_text(encoding="utf-8"))
 RESOLVED = json.loads((ROOT / "manifest/quest_content_resolved.json").read_text(encoding="utf-8"))
 BY_AUTHOR = {(q["chapter"], q["title"]): q for q in AUTHOR["quests"]}
+MAGIC = json.loads((ROOT / "manifest/magic_walkthroughs.json").read_text(encoding="utf-8"))
 BY_ID = {q["quest_id"]: q for q in RESOLVED["quests"]}
 BLOCK = re.compile(r'\n\t\t\{\n\t\t\tid: "[0-9A-F]{16}".*?\n\t\t\}', flags=re.S)
 INLINE_TITLE = re.compile(r'\n\t\t\ttitle: "(?:\\.|[^"\\])*"')
@@ -269,7 +270,7 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     for node in companion["quests"]:
         put(companion["chapter"], node["title"], *node["position"])
     for row in AUTHOR["quests"]:
-        if row["chapter"] == "Scriptor Magicae":
+        if row["chapter"] in MAGIC or row["chapter"] == "Scriptor Magicae":
             put(row["chapter"], row["title"], *row["position"])
     return result
 
@@ -278,8 +279,7 @@ SUBTITLE = {
     "Scriptor Magicae": "Recover a language, write a spell and put it to work.",
     "Friendship is Magic": "Unicorn Academy - a guide to bonded magic",
     "Theurgy": "Hermetica, alchemical vessels, Niter, Reformation, and mercurial logistics.",
-    "Goety": "Dark arts, soul rituals and summoning; see Skills & Factions for lichdom.",
-    "Just Another Witchery Remake": "Witchcraft and Forbidden Magic rituals; see Skills & Factions for character transformations.",
+    **{name: spec["subtitle"] for name, spec in MAGIC.items()},
     "ProjectE": "EMC, Project Expansion and ProjectE Energy Converters.",
     "Artifacts": "Artifacts, Relics and Reliquified Artifacts: equipment, abilities and progression.",
     "Getting Started": "Start magic after basic crafting; optional survival, research, exploration and personal graduation.",
@@ -331,7 +331,7 @@ def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tup
         item = BY_AUTHOR.get((chapter, title))
         if item is None or not isinstance(item.get("description"), str):
             raise ValueError(f"Missing authored quest description: {chapter} / {title}")
-        description = item["description"].split("\n\n") if chapter in {"Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
+        description = item["description"].split("\n\n") if chapter in MAGIC or chapter in {"Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
     else:
         title = "Chapter Overview"
         description = [

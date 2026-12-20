@@ -5,25 +5,308 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:soul_campfire" }
 	id: "544D203000F00000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0E03000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 11.8d
+			width: 38.1d
+			height: 38.1d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 14
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000F00001"
-			icon: { id: "minecraft:soul_campfire" }
+			icon: { id: "occultism:dictionary_of_spirits" }
 			optional: true
 			rewards: [
 				{ id: "544D903000F00001", type: "xp", xp: 2 }
-				{ id: "544DA03000F00002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000F00002", type: "item", item: { id: "minecraft:flint_and_steel", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403000F00001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: 2.8d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0E03000002"
+			icon: { id: "occultism:otherworld_log" }
+			dependencies: ["544D303000F00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000002", type: "checkmark" }
+			]
+			x: 2.8d
+			y: 2.6d
+		}
+		{
+			id: "544D7C0E03000003"
+			icon: { id: "occultism:chalk_white" }
+			dependencies: ["544D7C0E03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000003", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000003", type: "item", item: { id: "occultism:chalk_white", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.8d
+			y: 5.2d
+		}
+		{
+			id: "544D7C0E03000004"
+			icon: { id: "occultism:book_of_binding_bound_foliot" }
+			dependencies: ["544D7C0E03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000004", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000004", type: "checkmark" }
+			]
+			x: 2.8d
+			y: 7.9d
+		}
+		{
+			id: "544D7C0E03000005"
+			icon: { id: "occultism:book_of_binding_foliot" }
+			dependencies: ["544D7C0E03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000005", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000005", type: "checkmark" }
+			]
+			x: 2.8d
+			y: 10.5d
+		}
+		{
+			id: "544D7C0E03000006"
+			icon: { id: "occultism:book_of_binding_djinni" }
+			dependencies: ["544D7C0E03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000006", type: "item", item: { id: "minecraft:purple_dye", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000006", type: "checkmark" }
+			]
+			x: 2.8d
+			y: 13.1d
+		}
+		{
+			id: "544D7C0E03000007"
+			icon: { id: "occultism:iesnium_ingot" }
+			dependencies: ["544D7C0E03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000007", type: "item", item: { id: "occultism:iesnium_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -5.6d
+			y: 15.7d
+		}
+		{
+			id: "544D7C0E03000008"
+			icon: { id: "occultism:chalk_red" }
+			dependencies: ["544D7C0E03000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000008", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000008", type: "item", item: { id: "occultism:chalk_red", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -9.0d
+			y: 18.4d
+		}
+		{
+			id: "544D7C0E03000009"
+			icon: { id: "occultism:chalk_blue" }
+			dependencies: ["544D7C0E03000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000009", type: "item", item: { id: "minecraft:prismarine_shard", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000009", type: "item", item: { id: "occultism:chalk_blue", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -11.2d
+			y: 21.0d
+		}
+		{
+			id: "544D7C0E0300000A"
+			icon: { id: "occultism:book_of_binding_marid" }
+			dependencies: ["544D7C0E03000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E0500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0E0600000A", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0E0400000A", type: "checkmark" }
+			]
+			x: -11.2d
+			y: 23.6d
+		}
+		{
+			id: "544D7C0E0300000B"
+			icon: { id: "occultism:storage_controller" }
+			dependencies: ["544D7C0E03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E0600000B", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E0400000B", type: "item", item: { id: "occultism:storage_controller", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 15.7d
+		}
+		{
+			id: "544D7C0E0300000C"
+			icon: { id: "occultism:storage_remote" }
+			dependencies: ["544D7C0E0300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E0600000C", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E0400000C", type: "item", item: { id: "occultism:storage_remote", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 18.4d
+		}
+		{
+			id: "544D7C0E0300000D"
+			icon: { id: "occultism:book_of_binding_djinni" }
+			dependencies: ["544D7C0E03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E0600000D", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E0400000D", type: "checkmark" }
+			]
+			x: 6.8d
+			y: 15.7d
+		}
+		{
+			id: "544D7C0E0300000E"
+			icon: { id: "occultism:dimensional_mineshaft" }
+			dependencies: ["544D7C0E03000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E0600000E", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E0400000E", type: "item", item: { id: "occultism:dimensional_mineshaft", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -2.2d
+			y: 18.4d
+		}
+		{
+			id: "544D7C0E0300000F"
+			icon: { id: "occultism:miner_foliot_unspecialized" }
+			dependencies: ["544D7C0E0300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E0500000F", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0E0600000F", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0E0400000F", type: "checkmark" }
+			]
+			x: -2.2d
+			y: 21.0d
+		}
+		{
+			id: "544D7C0E03000010"
+			icon: { id: "occultism:soul_gem" }
+			dependencies: ["544D7C0E03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0E06000010", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0E04000010", type: "checkmark" }
+			]
+			x: 11.2d
+			y: 15.7d
+		}
+		{
+			id: "544D7C0E03000011"
+			icon: { id: "occultism:dimensional_battlefield" }
+			dependencies: ["544D7C0E03000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000011", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0E06000011", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0E04000011", type: "checkmark" }
+			]
+			x: -6.8d
+			y: 21.0d
+		}
+		{
+			id: "544D7C0E03000012"
+			icon: { id: "occultism:storage_controller" }
+			dependencies: ["544D7C0E0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0E05000012", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0E06000012", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0E04000012", type: "checkmark" }
+			]
+			x: 2.2d
+			y: 21.0d
 		}
 	]
 }

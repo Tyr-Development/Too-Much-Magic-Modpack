@@ -5,25 +5,228 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:crying_obsidian" }
 	id: "544D203000700000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0603000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 9.4d
+			width: 30.3d
+			height: 30.3d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000700001"
-			icon: { id: "minecraft:crying_obsidian" }
+			icon: { id: "forbidden_arcanus:arcane_crystal" }
 			optional: true
 			rewards: [
 				{ id: "544D903000700001", type: "xp", xp: 2 }
-				{ id: "544DA03000700002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000700002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403000700001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: 3.9d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0603000002"
+			icon: { id: "forbidden_arcanus:edelwood_log" }
+			dependencies: ["544D303000700001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000002", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000002", type: "checkmark" }
+			]
+			x: -1.1d
+			y: 2.7d
+		}
+		{
+			id: "544D7C0603000003"
+			icon: { id: "forbidden_arcanus:clibano_core" }
+			dependencies: ["544D303000700001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000003", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000003", type: "item", item: { id: "forbidden_arcanus:clibano_core", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C0603000004"
+			icon: { id: "forbidden_arcanus:obsidiansteel_ingot" }
+			dependencies: ["544D7C0603000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000004", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000004", type: "item", item: { id: "forbidden_arcanus:obsidiansteel_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			id: "544D7C0603000005"
+			icon: { id: "forbidden_arcanus:soul_extractor" }
+			dependencies: ["544D7C0603000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000005", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000005", type: "item", item: { id: "forbidden_arcanus:soul_extractor", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.1d
+			y: 5.4d
+		}
+		{
+			id: "544D7C0603000006"
+			icon: { id: "forbidden_arcanus:darkstone_pedestal" }
+			dependencies: ["544D7C0603000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000006", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000006", type: "checkmark" }
+			]
+			x: -1.1d
+			y: 8.1d
+		}
+		{
+			id: "544D7C0603000007"
+			icon: { id: "forbidden_arcanus:iron_blacksmith_gavel" }
+			dependencies: ["544D7C0603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000007", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000007", type: "checkmark" }
+			]
+			x: -1.1d
+			y: 10.7d
+		}
+		{
+			id: "544D7C0603000008"
+			icon: { id: "forbidden_arcanus:deorum_ingot" }
+			dependencies: ["544D7C0603000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000008", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000008", type: "checkmark" }
+			]
+			x: -6.8d
+			y: 13.4d
+		}
+		{
+			id: "544D7C0603000009"
+			icon: { id: "forbidden_arcanus:stellarite_piece" }
+			dependencies: ["544D7C0603000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0605000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0606000009", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0604000009", type: "checkmark" }
+			]
+			x: -6.8d
+			y: 16.1d
+		}
+		{
+			id: "544D7C060300000A"
+			icon: { id: "forbidden_arcanus:stellarite_block" }
+			dependencies: ["544D7C0603000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C060500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C060600000A", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C060400000A", type: "checkmark" }
+			]
+			x: -9.0d
+			y: 18.8d
+		}
+		{
+			id: "544D7C060300000B"
+			icon: { id: "forbidden_arcanus:quantum_catcher" }
+			dependencies: ["544D7C0603000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C060500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C060600000B", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C060400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 13.4d
+		}
+		{
+			id: "544D7C060300000C"
+			icon: { id: "forbidden_arcanus:eternal_stella" }
+			dependencies: ["544D7C0603000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C060500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C060600000C", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C060400000C", type: "checkmark" }
+			]
+			x: 4.5d
+			y: 13.4d
+		}
+		{
+			id: "544D7C060300000D"
+			icon: { id: "forbidden_arcanus:draco_arcanus_chestplate" }
+			dependencies: ["544D7C0603000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C060500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C060600000D", type: "item", item: { id: "minecraft:prismarine_shard", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C060400000D", type: "checkmark" }
+			]
+			x: -4.5d
+			y: 18.8d
 		}
 	]
 }

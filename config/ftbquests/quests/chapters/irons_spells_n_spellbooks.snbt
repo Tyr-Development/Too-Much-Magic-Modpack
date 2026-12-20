@@ -5,25 +5,276 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:blaze_rod" }
 	id: "544D203000B00000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0A03000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 8.2d
+			width: 34.2d
+			height: 34.2d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 10
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000B00001"
-			icon: { id: "minecraft:blaze_rod" }
+			icon: { id: "irons_spellbooks:copper_spell_book" }
 			optional: true
 			rewards: [
 				{ id: "544D903000B00001", type: "xp", xp: 2 }
-				{ id: "544DA03000B00002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000B00002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403000B00001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: 2.4d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0A03000002"
+			icon: { id: "irons_spellbooks:scroll" }
+			dependencies: ["544D303000B00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000002", type: "item", item: { id: "minecraft:ink_sac", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000002", type: "item", item: { id: "irons_spellbooks:scroll", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -5.6d
+			y: 3.3d
+		}
+		{
+			id: "544D7C0A03000003"
+			icon: { id: "irons_spellbooks:inscription_table" }
+			dependencies: ["544D7C0A03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000003", type: "item", item: { id: "irons_spellbooks:inscription_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -5.6d
+			y: 6.6d
+		}
+		{
+			id: "544D7C0A03000004"
+			icon: { id: "irons_spellbooks:common_ink" }
+			dependencies: ["544D7C0A03000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000004", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000004", type: "checkmark" }
+			]
+			x: -5.6d
+			y: 9.9d
+		}
+		{
+			id: "544D7C0A03000005"
+			icon: { id: "irons_spellbooks:scroll_forge" }
+			dependencies: ["544D303000B00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000005", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000005", type: "item", item: { id: "irons_spellbooks:scroll_forge", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 10.4d
+			y: 3.3d
+		}
+		{
+			id: "544D7C0A03000006"
+			icon: { id: "irons_spellbooks:arcane_anvil" }
+			dependencies: ["544D7C0A03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000006", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000006", type: "item", item: { id: "irons_spellbooks:arcane_anvil", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 6.6d
+		}
+		{
+			id: "544D7C0A03000007"
+			icon: { id: "irons_spellbooks:affinity_ring" }
+			dependencies: ["544D7C0A03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000007", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000007", type: "checkmark" }
+			]
+			x: 6.4d
+			y: 9.9d
+		}
+		{
+			id: "544D7C0A03000008"
+			icon: { id: "minecraft:ice" }
+			dependencies: ["544D7C0A03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000008", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0A06000008", type: "item", item: { id: "minecraft:snowball", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0A04000008", type: "checkmark" }
+			]
+			x: -12.8d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0A03000009"
+			icon: { id: "minecraft:oak_sapling" }
+			dependencies: ["544D7C0A03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000009", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0A06000009", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0A04000009", type: "checkmark" }
+			]
+			x: -9.6d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0A0300000A"
+			icon: { id: "minecraft:ghast_tear" }
+			dependencies: ["544D7C0A03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A0500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0A0600000A", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0A0400000A", type: "checkmark" }
+			]
+			x: -6.4d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0A0300000B"
+			icon: { id: "minecraft:ender_eye" }
+			dependencies: ["544D7C0A03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A0500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0A0600000B", type: "item", item: { id: "minecraft:flint_and_steel", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0A0400000B", type: "checkmark" }
+			]
+			x: -3.2d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0A0300000C"
+			icon: { id: "irons_spellbooks:wayward_compass" }
+			dependencies: ["544D7C0A03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A0600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A0400000C", type: "checkmark" }
+			]
+			x: 1.6d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0A0300000D"
+			icon: { id: "irons_spellbooks:bone_key" }
+			dependencies: ["544D7C0A0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A0500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0A0600000D", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0A0400000D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			id: "544D7C0A0300000E"
+			icon: { id: "irons_spellbooks:cinderous_soulcaller" }
+			dependencies: ["544D7C0A0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A0500000E", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0A0600000E", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0A0400000E", type: "checkmark" }
+			]
+			x: 3.2d
+			y: 16.5d
+		}
+		{
+			id: "544D7C0A0300000F"
+			icon: { id: "irons_spellbooks:common_ink" }
+			dependencies: ["544D7C0A03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A0600000F", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A0400000F", type: "item", item: { id: "irons_spellbooks:common_ink", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.8d
+			y: 6.6d
+		}
+		{
+			id: "544D7C0A03000010"
+			icon: { id: "irons_spellbooks:netherite_spell_book" }
+			dependencies: ["544D7C0A03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0A05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0A06000010", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0A04000010", type: "checkmark" }
+			]
+			x: 9.6d
+			y: 9.9d
 		}
 	]
 }
