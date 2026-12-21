@@ -1,0 +1,327 @@
+{
+  "snapshot_sha": "29028fcccd2c78cbcf744cfd04609f7148b4df68",
+  "baseline_sha": "1b0b51b5691b065fecc138ad7446ed530ba8ae51",
+  "scope": "Type A offline/source and read-only current client-log observation; not new gameplay acceptance",
+  "installed_client_jars": 265,
+  "native_top_level_ids": 264,
+  "exact_first_party_releases": [
+    {
+      "mod_id": "tyr_library",
+      "repository": "heatwaveqc/Tyr-Library",
+      "tag": "v0.2.0",
+      "source_commit": "6dbd2a7bca4f67ca70c67070c1e9e5116b769674",
+      "filename": "tyr_library-0.2.0.jar",
+      "sha256": "f2f7d8d5a9d7a6a175090c70e74826ceec0f55e9197a5ee0178aecac5eed03b1",
+      "size": 100033,
+      "hash_match": true
+    },
+    {
+      "mod_id": "tyr_progression",
+      "repository": "heatwaveqc/Tyr-Progression",
+      "tag": "v0.1.3-dev",
+      "source_commit": "c0b5954900928a94734fe7c4030900b6ece67d27",
+      "filename": "tyr_progression-0.1.3-dev.jar",
+      "sha256": "8e4f315c60e0debd3bbe411b5e3d96aab0eaf3a62b917bc8cec4995cd25bc30b",
+      "size": 4437692,
+      "hash_match": true
+    },
+    {
+      "mod_id": "traders_vengeance",
+      "repository": "heatwaveqc/Traders-Vengeance",
+      "tag": "v0.1.1-dev",
+      "source_commit": "69f2f2465947c48405bc974891d866f3ca46483f",
+      "filename": "traders_vengeance-0.1.1-dev.jar",
+      "sha256": "0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209",
+      "size": 305586,
+      "hash_match": true
+    },
+    {
+      "mod_id": "tmm_economy",
+      "repository": "heatwaveqc/Tyr-Economy",
+      "tag": "v0.1.1-dev",
+      "source_commit": "2d9dc979d5017625cdab95d5370397e2f17a2281",
+      "filename": "tmm_economy-0.1.1-dev.jar",
+      "sha256": "6db248d99ba4081621c9e164b3a781478eac943bdca18051466054089950bc2d",
+      "size": 651522,
+      "hash_match": true
+    },
+    {
+      "mod_id": "tmm_friendship_garden",
+      "repository": "heatwaveqc/Garden-of-Friendship",
+      "tag": "v0.1.0-dev",
+      "source_commit": "b7d0c665abcd57fa0cf55939b7e15097674e706f",
+      "filename": "tmm_friendship_garden-0.1.0-dev.jar",
+      "sha256": "1ef42bd56c4ae1999d410fe179c743ec907dcef7c035fd3393195bdbcddf83fa",
+      "size": 51145,
+      "hash_match": true
+    },
+    {
+      "mod_id": "tmm_safe_spawn",
+      "repository": "heatwaveqc/Tyr-Utilities",
+      "tag": "v0.1.3-dev",
+      "source_commit": "efda2ed9b492c1434be417ecdc958a926c753dae",
+      "filename": "tmm_safe_spawn-0.1.3-dev.jar",
+      "sha256": "f9a7db595cc86cdfa35b8bd293115ab7633840ca4a0be8f12b0527711d8a7f65",
+      "size": 123596,
+      "hash_match": true
+    },
+    {
+      "mod_id": "tyr_prefab",
+      "repository": "heatwaveqc/Tyr-Prefab",
+      "tag": "v0.1.0-dev",
+      "source_commit": "691767f7a407fd32ca72c986c017e4a5d42d9959",
+      "filename": "tyr_prefab-0.1.0-dev.jar",
+      "sha256": "dca47c3f59cbfbd54d9d5c35b8dd0e7e3a5c25d9c23441bbafe9ff068feaad7e",
+      "size": 35972,
+      "hash_match": true
+    }
+  ],
+  "quest_chapters": 45,
+  "quest_ids": 330,
+  "quest_ids_preserved": true,
+  "source_check_attempts": [
+    {
+      "check": "validate",
+      "exit": 0,
+      "seconds": 1.67
+    },
+    {
+      "check": "validate_quests",
+      "exit": 0,
+      "seconds": 0.31
+    },
+    {
+      "check": "verify_retirement",
+      "exit": 0,
+      "seconds": 0.08
+    },
+    {
+      "check": "verify_unified_progression",
+      "exit": 0,
+      "seconds": 0.2
+    },
+    {
+      "check": "verify_silver_equipment",
+      "exit": 0,
+      "seconds": 0.03
+    },
+    {
+      "check": "verify_materials",
+      "exit": 0,
+      "seconds": 0.05
+    },
+    {
+      "check": "verify_dragon_diets",
+      "exit": 0,
+      "seconds": 0.05
+    },
+    {
+      "check": "validate_progression_gates",
+      "exit": 0,
+      "seconds": 0.11
+    },
+    {
+      "check": "verify_emc_coverage_audit",
+      "exit": 0,
+      "seconds": 0.08
+    },
+    {
+      "check": "verify_next_test_roster",
+      "exit": 0,
+      "seconds": 0.14
+    },
+    {
+      "check": "verify_tyz_migration",
+      "exit": 1,
+      "seconds": 0.05
+    },
+    {
+      "check": "validate_defaultoptions_keybindings",
+      "exit": 0,
+      "seconds": 0.06
+    },
+    {
+      "check": "validate_b20_trader_stock",
+      "exit": 0,
+      "seconds": 0.47
+    },
+    {
+      "check": "validate_b19_gateways",
+      "exit": 0,
+      "seconds": 0.16
+    },
+    {
+      "check": "verify_qa_inventory",
+      "exit": 0,
+      "seconds": 0.94
+    },
+    {
+      "check": "validate_newbie_integration",
+      "exit": 0,
+      "seconds": 0.11
+    },
+    {
+      "check": "verify_quick_repairs",
+      "exit": 0,
+      "seconds": 0.11
+    },
+    {
+      "check": "verify_client_download_links",
+      "exit": 0,
+      "seconds": 0.12
+    },
+    {
+      "check": "validate_cc_iesnium_pilot",
+      "exit": 0,
+      "seconds": 0.05
+    },
+    {
+      "check": "audit_smoke_workflows",
+      "exit": 0,
+      "seconds": 0.11
+    },
+    {
+      "check": "client-inventory",
+      "exit": 0,
+      "seconds": 1.03
+    },
+    {
+      "check": "installed-unique-native-providers",
+      "exit": 1,
+      "seconds": 0.19
+    },
+    {
+      "check": "client-log-matrix",
+      "exit": 0,
+      "seconds": 0.09
+    },
+    {
+      "check": "python-regression",
+      "exit": 1,
+      "seconds": 6.59
+    },
+    {
+      "check": "seasoned-fish",
+      "exit": 0,
+      "seconds": 0.03
+    },
+    {
+      "check": "reactive-loot",
+      "exit": 0,
+      "seconds": 0.05
+    },
+    {
+      "check": "qa-surveys",
+      "exit": 0,
+      "seconds": 0.11
+    }
+  ],
+  "portable_regression": {
+    "tests": 306,
+    "failures": [
+      "test_feature_checklist.FeatureChecklistTest.test_markdown_is_deterministically_generated"
+    ],
+    "errors": [],
+    "skipped": [],
+    "explicit_platform_exclusions": [
+      "test_bounded_diagnostics.BoundedDiagnosticsTest.test_tail_many_lines_and_control_characters",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_ambiguous_process_does_not_attach",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_deadlock_summary_is_explicit",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_diagnostic_output_is_hard_capped",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_private_session_selection",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_real_jdk_thread_print",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_samples_are_periodic_and_bounded",
+      "test_smoke_hang_diagnostics.StartupDiagnosticsTest.test_stuck_attach_is_killed_and_retained",
+      "test_supervise_smoke.SmokeSupervisorTest.test_actual_fatal_aborts_hung_server_and_preserves_log",
+      "test_supervise_smoke.SmokeSupervisorTest.test_clean_ready_warn_and_item_commands",
+      "test_supervise_smoke.SmokeSupervisorTest.test_explicit_terminal_messages_only",
+      "test_supervise_smoke.SmokeSupervisorTest.test_fatal_after_ready_is_failure_even_if_exit_zero",
+      "test_supervise_smoke.SmokeSupervisorTest.test_genuine_hang_retains_timeout",
+      "test_supervise_smoke.SmokeSupervisorTest.test_ready_but_shutdown_hangs",
+      "test_supervise_smoke.SmokeSupervisorTest.test_ready_without_clean_stop_does_not_pass",
+      "test_supervise_smoke.SmokeSupervisorTest.test_split_and_oversized_log_lines",
+      "test_supervise_smoke.SmokeSupervisorTest.test_stubborn_descendant_is_killed"
+    ]
+  },
+  "initial_full_python_discovery": {
+    "tests": 323,
+    "failures": 3,
+    "errors": 9,
+    "note": "Linux process/symlink/JDK fixtures are incompatible with this Windows host; bounded-console output also differs. Full attempt retained locally. Synthetic fatal fixture text is not a live crash."
+  },
+  "log": {
+    "scope": "READ_ONLY_LOG_SNAPSHOT_NOT_GAMEPLAY_ACCEPTANCE",
+    "log_sha256": "a282bf828bfb95de766cd89ea80a3ebaa112e722e3291c664d1620e8c15edbad",
+    "bytes": 2436274,
+    "lines": 12444,
+    "invalid_unbound_key_lines": 0,
+    "mixin_fatal_lines": 0,
+    "integrated_world_login_observed": true,
+    "loaded_recipe_counts": [
+      28357
+    ],
+    "server_script_loads": [
+      {
+        "loaded": 13,
+        "total": 13,
+        "errors": 0
+      },
+      {
+        "loaded": 13,
+        "total": 13,
+        "errors": 0
+      }
+    ],
+    "script_failures": [],
+    "recipe_failures": [],
+    "recipe_failure_namespaces": {},
+    "emi_plugin_failures": [],
+    "projecte_mapping_failures": {}
+  },
+  "expanded_log_findings": {
+    "reactive": [
+      "[TMM Reactive] Chest filter disabled until script reload; original loot preserved where not already processed: TypeError: Cannot find function equals in object primalmagick:static_book."
+    ],
+    "safe_spawn": [
+      "TMM safe spawn start: seed=8659807442289931023, generator=net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator, biomeSource=com.teamabnormals.blueprint.common.world.modification.ModdedBiomeSource, height=[-128,320), sea=63, mode=TERRAIN_SURFACE, exclusions={minecraft:deep_frozen_ocean=1500, minecraft:frozen_ocean=1500}, searchRadius=10000, step=256, maxProbes=8000000, maxSamples=60000000, maxColumns=700000, maxTerrain=32, maxSearchMillis=60000, strict=false",
+      "TMM safe spawn NOT CERTIFIED: search result=TIME_BUDGET_EXHAUSTED, tile probes=3159. Leaving vanilla initial spawn selection in place."
+    ],
+    "concurrent_tooltip": true,
+    "json_recipe_parse_failures": {
+      "oaksdelight:crafting/knives/diamond_cleaver": 2,
+      "oaksdelight:crafting/knives/flint_cleaver": 2,
+      "oaksdelight:crafting/knives/golden_cleaver": 2,
+      "oaksdelight:crafting/knives/iron_cleaver": 2,
+      "oaksdelight:crafting/knives/netherite_cleaver": 2
+    },
+    "loot_parse_failures": {
+      "cocktailsdelight:blocks/hops_upper": 1,
+      "oreganized:entities/extra_minds": 1,
+      "goety_cataclysm:inject/entities/ender_golem": 1,
+      "psitweaks:blocks/transcendent_universal_cable": 1,
+      "psitweaks:blocks/transcendent_energy_cube": 1,
+      "oreganized:entities/extra_machination": 1,
+      "hexerei:blocks/willow_vines": 1,
+      "caverns_and_chasms:entities/extra_sinister": 1,
+      "psitweaks:blocks/material_mutator": 1,
+      "psitweaks:blocks/psionic_generator": 1,
+      "goety_cataclysm:entities/draugr_necromancer": 1,
+      "psitweaks:blocks/sculk_eroder": 1,
+      "psitweaks:blocks/program_researcher": 1,
+      "oreganized:entities/extra_sinister": 1
+    },
+    "tag_failures": {
+      "minecraft:rabbit_food": 1,
+      "einsargen:enchantable/echo_strike": 2
+    }
+  },
+  "effective_toml_pack_values_overridden": [],
+  "limitations": [
+    "No current same-build food/EMC/effective-registry export found; these remain BLOCKED pending capture.",
+    "No new game launch, server boot, assembly, build, reload, survey helper installation, world mutation, publication or gameplay claim.",
+    "Legacy verify_tyz_migration fails because retired Tyz is absent; not a reason to reinstall it.",
+    "First invocation of installed inventory omitted --extra released first-party JARs; corrected invocation and independent packaged/first-party hash verification pass.",
+    "Full all-ready inclusion review and B/C live commands/mechanics are not completed by these static tests.",
+    "Byte differences in native-rewritten config/quest files are not automatically gameplay defects; all packaged TOML leaf values and quest identities checked separately."
+  ]
+}
