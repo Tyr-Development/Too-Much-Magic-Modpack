@@ -1,5 +1,12 @@
 # Next live-test inclusion register
 
+## KubeJS callback repairs for next authorized QA (#1129, #548, #911)
+
+Attempt both scripts from `qa/431-pinned-rhino-callbacks` at `d98ce150bba7fa5eea1b6233862ef38c57be9ec6`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.
+
+- **BUG-003 / A13, B07, R10** · Check fresh summoned and natural traders. Expect native offers plus six guaranteed and four distinct rotating offers, usable prices, no Seven Deadly Sins Ring and no duplicates after a reload. Check server logs for provider errors.
+- **BUG-073 / B18** · As an operator in a disposable test world, run `/tmm_structure_registry`. Check the server log for a single sorted, nonempty `TMM_STRUCTURE_REGISTRY_JSON=` result with vanilla and modded IDs and no export error. This command only reads the registry.
+
 ## December 20 Prism candidate (#431, #274)
 
 Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with the two release pins in this change. No other ready handoff appeared in #975. Preserve the existing roster, pack-owned Lich override and Apotheosis overlays. Check the packaged manifest and JAR hashes against `manifest/first-party-runtime.json` before client testing. Use a fresh disposable world.
