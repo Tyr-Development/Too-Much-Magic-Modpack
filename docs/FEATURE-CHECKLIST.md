@@ -3,7 +3,7 @@
 > Generated from [the machine-readable registry](../manifest/feature-checklist.json) by 
 > `python3 scripts/feature_checklist.py render`. Do not edit this Markdown by hand.
 
-**112 acceptance items** across **9 tracks**. **2** have bounded owner-reported player PASS evidence; **11** have partial player checks; **21** are server-smoked only. This is not a stable release.
+**112 acceptance items** across **9 tracks**. **2** have bounded owner-reported player PASS evidence; **11** have partial player checks; **20** are server-smoked only. This is not a stable release.
 
 ## Reading this checklist
 
@@ -21,8 +21,8 @@
 | --- | ---: |
 | Player-tested PASS | 2 |
 | Player test partial | 11 |
-| Server-booted; mechanics unverified | 21 |
-| Source ready; gameplay unverified | 26 |
+| Server-booted; mechanics unverified | 20 |
+| Source ready; gameplay unverified | 27 |
 | In progress | 10 |
 | Planned | 41 |
 | Blocked | 1 |
@@ -64,8 +64,8 @@
 - [x] **In-book Quest Shop button/coin balance** (`shop.button`) — *Player-tested PASS*. From FTB book see current coin balance and open shop. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **Copper/emerald/diamond consuming sales** (`shop.coin`) — *Player test partial*. Each of twelve contract tasks consumes correct quantity, awards 1 team coin and XP, never mints duplicate money. [source](../docs/QUEST-SHOP-ECONOMY.md) [evidence](../docs/COMBINED-QUEST-VAMPIRE-QA.md)
 - [ ] **Shop buy/claim and insufficient-funds behavior** (`shop.funds`) — *Player test partial*. Purchase common resource, decrement balance once, no purchase without money, reload UI accurately. [source](../docs/QUEST-SHOP-ECONOMY.md)
-- [ ] **Useful supplies, magic materials, artifacts and food** (`shop.catalog`) — *Server-booted; mechanics unverified*. All five categories and every entry use actual item IDs; prices and delivery verified in UI. [source](../manifest/quest_shop_catalog.json)
-- [ ] **Vanilla ore block market entries** (`shop.ores`) — *Source ready; gameplay unverified*. All 18 ore listings appear, deliver correct ore, prices cannot print net-positive currency with Fortune. [source](../manifest/integration-sources.json)
+- [ ] **Adventurers’ Shop tabs and wholesale lots** (`shop.catalog`) — *Source ready; gameplay unverified*. Buy gear and sell full raw stacks, including modded goods. Confirm fixed scrolls, component offers, day and week refresh, no ordinary artifact or relic trade. [source](../manifest/quest_shop_catalog.json)
+- [ ] **Prospector’s Supplies and gemstone returns** (`shop.ores`) — *Source ready; gameplay unverified*. Check actual ore charges and mineral payouts, End gate and mining yields. Standard single-drop gems first have positive expected shop returns at Fortune IX. [source](../manifest/adventurer-shop-policy.json)
 - [ ] **EMC-to-shop currency permitted, but without coin duplication** (`shop.loops`) — *Planned*. Test late-stage bulk sales and resale arbitrage, commodity pricing and no boss-critical item purchase. [source](../docs/QUEST-SHOP-ECONOMY.md)
 - [ ] **Team-shared currency and repeatable-quest safety** (`shop.multiplayer`) — *Planned*. Two teammates cannot claim duplicate coins; cooldown and team switching cannot create bonus money. [source](../docs/QUEST-SHOP-ECONOMY.md)
 
