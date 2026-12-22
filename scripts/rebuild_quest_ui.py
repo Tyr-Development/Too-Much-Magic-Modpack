@@ -490,10 +490,14 @@ def main() -> None:
         label = color.replace("_", " ").title() + " Sleeping Bag"
         task_translations.append(f'\treward.544D8207{i:08X}.title: {q(label)}')
     housing = json.loads((ROOT / "manifest/starter_home_choices.json").read_text(encoding="utf-8"))
+    # The reward is a native selector. Keep the short in-world names intact.
+    def house_title(entry):
+        return entry["title"] + (" · " + entry["focus"] if entry.get("focus") else "")
+
     housing_translations = [
         f'\treward_table.{housing["table_id"]}.title: {q(housing["title"])}',
         f'\treward.{housing["reward_id"]}.title: {q(housing["title"])}',
-        *[f'\treward.{entry["id"]}.title: {q(entry["title"])}' for entry in housing["choices"]],
+        *[f'\treward.{entry["id"]}.title: {q(house_title(entry))}' for entry in housing["choices"]],
     ]
     changes[QUESTDIR / "lang/en_us.snbt"] = "{\n" + "\n".join(group_translations + chapter_translations + all_quest_translations + task_translations + housing_translations) + "\n}\n"
 

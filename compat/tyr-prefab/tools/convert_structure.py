@@ -42,7 +42,7 @@ def geometry(size, grade, face):
            "startingPosition":offset(corner,anchor)}
     return anchor,clear
 
-def convert(path, name, grade, face):
+def convert(path, name, grade, face, *, kits=()):
     if path.stat().st_size > 8*1024*1024:
         raise ValueError("Compressed NBT exceeds 8 MiB")
     with gzip.open(path,"rb") as stream:
@@ -57,6 +57,9 @@ def convert(path, name, grade, face):
     if len(size)!=3 or any(x<1 or x>128 for x in size) or math.prod(size)>500000:
         raise ValueError("Invalid house volume")
     anchor,clear=geometry(size,grade,face)
+    if kits:
+        from starter_kits import stock
+        stock(root, kits)
     palette=root["palette"]
     blocks=[]; tiles=[]; seen=set(); nonair=0
     for b in root["blocks"]:
