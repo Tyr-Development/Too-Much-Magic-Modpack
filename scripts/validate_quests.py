@@ -30,7 +30,7 @@ except ModuleNotFoundError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTS = ROOT / "config" / "ftbquests" / "quests"
-EXPECTED = {"Introduction": 4, "Progression": 5, "Magic": 25, "Exploration & Combat": 8, "Endgame": 3}
+EXPECTED = {"Introduction": 4, "Progression": 6, "Magic": 25, "Exploration & Combat": 8, "Endgame": 3}
 ID_RE = re.compile(r"^[0-9A-F]{16}$")
 
 
@@ -126,8 +126,6 @@ def main() -> None:
     ensure((ROOT / "kubejs/assets/tmm" / image).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Missing Magic map artwork")
     scriptor_count = 27
-    # The original overview is now authored, with both reward receipts retained.
-    quest_count = 297 + ars_delta + scriptor_count - 1 + sum(magic_counts.values()) - len(magic)
     ars_xp_only = ({"544DB13000230000", "544DB13000410000", "544DB13000490000", "544DB130004E0000"}
                    if ars_v5 else {"544D303000100001"})
     if ars_v5:
@@ -136,7 +134,17 @@ def main() -> None:
     groups = chapters_spec["groups"]
     chapters = chapters_spec["chapters"]
     ensure({g["name"]: g["count"] for g in groups} == EXPECTED, "Wrong group counts")
-    ensure(len(groups) == 5 and len(chapters) == 45, "Expected five groups and 45 chapters")
+    ensure(len(groups) == 5 and len(chapters) == sum(EXPECTED.values()), "Chapter inventory mismatch")
+    # Count each chapter once. Unwritten chapters carry a single overview.
+    chapter_counts = {
+        **magic_counts, "Information": 23, "Vanilla": 13, "Tips & Tricks": 30,
+        "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
+        "Basic Progression": 26, "Advanced Progression": 10, "Endgame Roadmap": 7,
+        "Skills & Factions": 18, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
+        "Friendship is Magic": 21, "Artifacts": 3, "ProjectE": 2, "A Sufficiently Advanced Magic": 14,
+    }
+    ensure(chapter_counts.keys() <= {c["name"] for c in chapters}, "Missing authored chapter")
+    quest_count = sum(chapter_counts.get(c["name"], 1) for c in chapters)
     from build_theurgy_quest_pilot import check_spec as check_theurgy_spec, render as render_theurgy
     pilot = json.loads((ROOT / "manifest/theurgy_quest_pilot.json").read_text(encoding="utf-8"))
     check_theurgy_spec(pilot)
@@ -156,10 +164,12 @@ def main() -> None:
     ensure(scriptor.count('image: "') == 1 and f'image: "tmm:{background}"' in scriptor
            and (ROOT / "kubejs/assets/tmm" / background).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Scriptor requires one installed chapter illustration")
-    ensure(len(authored["quests"]) == len(resolved["quests"]) == 259 + ars_delta + scriptor_count + sum(magic_counts.values()), "Unexpected authored quest count")
+    # Seven partially authored chapters still have their original overview.
+    authored_count = sum(chapter_counts.values()) - 7
+    ensure(len(authored["quests"]) == len(resolved["quests"]) == authored_count, "Unexpected authored quest count")
     ensure([q["title"] for q in authored["quests"]] == [q["title"] for q in resolved["quests"]], "Authored/resolved quest order differs")
     names = {c["name"] for c in chapters}
-    ensure({"Getting Started", "Tips & Tricks", "Food & Fishing"} <= names, "Intro chapter missing")
+    ensure({"Information", "Vanilla", "Tips & Tricks", "Food & Fishing"} <= names, "Intro chapter missing")
 
     grptext = (QUESTS / "chapter_groups.snbt").read_text(encoding="utf-8")
     scan_snbt(grptext, "chapter_groups")
@@ -194,6 +204,12 @@ def main() -> None:
     reward_items: list[tuple[str, str, int]] = []
     coin_quests: set[str] = set()
     intentional_sale_ids = {"minecraft:copper_ingot", "minecraft:copper_block", "minecraft:iron_ingot", "minecraft:iron_block", "minecraft:emerald", "minecraft:emerald_block", "minecraft:diamond", "minecraft:diamond_block"}
+    skip_commands = {
+        "544D820100000009": "advancement grant @s only tmm:tutorial_skip coach",
+        "544D82010000000A": "advancement grant @s only tmm:tutorial_skip ready",
+    }
+    material_tags = {"544D4D1100000001": "minecraft:logs", "544D501000400000": "minecraft:planks",
+                     "544D501000600000": "minecraft:stone_tool_materials"}
     for c in chapters:
         path = QUESTS / "chapters" / c["filename"]
         text = path.read_text(encoding="utf-8")
@@ -224,9 +240,7 @@ def main() -> None:
             subtitle = quote_quest_text(magic[c["name"]]["subtitle"])
             ensure(f'chapter.{c["chapter_id"]}.chapter_subtitle: [{subtitle}]' in lang_text,
                    f"Magic subtitle drift in {path.name}")
-        expected = {**magic_counts, "Getting Started": 20, "Tips & Tricks": 34, "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
-                    "Basic Progression": 27, "Advanced Progression": 10, "Endgame Roadmap": 7,
-                    "Skills & Factions": 18, "Scriptor Magicae": scriptor_count, "Theurgy": 20, "Friendship is Magic": 21, "Artifacts": 3, "ProjectE": 2, "A Sufficiently Advanced Magic": 14}.get(c["name"], 1)
+        expected = chapter_counts.get(c["name"], 1)
         ensure(len(blocks) == expected, f"Wrong quest count in {path.name}: got {len(blocks)} expected {expected}")
         coords = set()
         for block in blocks:
@@ -249,7 +263,7 @@ def main() -> None:
                 desc = authored_record["description"]
                 ensure(isinstance(desc, str) and bool(desc.strip()), f"Empty authoring description for {qid}")
                 wanted_desc = f'quest.{qid}.quest_desc: [{quote_quest_text(desc)}]'
-                if c["name"] in magic or c["name"] in {"Friendship is Magic", "Scriptor Magicae"}:
+                if c["name"] in magic or c["name"] in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"}:
                     wanted_desc = f'quest.{qid}.quest_desc: [' + ", ".join(quote_quest_text(x) for x in desc.split("\n\n")) + "]"
                 ensure(wanted_desc in lang_text, f"Quest description differs from its authoring source: {qid}")
             ensure(qid not in all_blocks, f"Duplicate quest ID: {qid}")
@@ -271,29 +285,44 @@ def main() -> None:
             ensure(re.search(r'\bteam: true\b', rewards) is None, f"Legacy team key on {qid}; expected team_reward")
             newbie_graduation = qid == "544D309000100001" and (
                 'type: "command", command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false' in rewards
-                and 'type: "checkmark"' in tasks and c["name"] == "Getting Started"
+                and 'type: "checkmark"' in tasks and c["name"] == "Information"
             )
             starter_kit_claim = (
-                qid == "544D502001500000" and c["name"] == "Tips & Tricks"
+                qid == "544D502001500000" and c["name"] == "Information"
                 and 'type: "command", command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false' in rewards
                 and 'type: "checkmark"' in tasks
             )
+            skip = qid in skip_commands
+            sleep = qid == "544D82010000000B"
+            bag = qid == "544D820100000005"
+            if skip:
+                ensure(c["name"] == "Information" and 'type: "checkmark"' in tasks
+                       and "dependencies:" not in block and "dependency_requirement:" not in block
+                       and f'command: "{skip_commands[qid]}", permission_level: 2, team_reward: false, exclude_from_claim_all: true' in rewards
+                       and 'tags: ["tmm_skip"]' in rewards, f"Invalid personal skip: {qid}")
+            if newbie_graduation:
+                ensure('dependencies: ["544D820100000009", "544D82010000000A", "544D504001400000"]' in block
+                       and 'dependency_requirement: "one_completed"' in block
+                       and 'team_reward: false, exclude_from_claim_all: true' in rewards, "Graduation requires an explicit personal action")
+            if sleep:
+                ensure(f'type: "choice", table_id: {int("544D820600000002", 16)}L, team_reward: false' in rewards,
+                       "Sleeping bag choice must be personal")
             info_rewardless = (
                 c["name"] == "Tips & Tricks" and qid.startswith("544D50200")
                 and int(qid[9:11], 16) in range(0x16, 0x23)
                 and 'type: "checkmark"' in tasks and itm is None and coins is None
             )
             ensure((itm is not None and int(itm.group(2)) > 0) or (coins is not None and int(coins.group(1)) > 0)
-                   or qid in ars_xp_only or newbie_graduation or starter_kit_claim or info_rewardless,
+                   or qid in ars_xp_only or newbie_graduation or starter_kit_claim or info_rewardless or sleep or skip,
                    f"Missing fixed item or approved command reward on {qid}")
-            # Only the two existing Getting Started quests may carry an extra starter item.
+            # Welcome retains both existing items. The bag includes its Bundle slot budget.
             starter_rewards = {
                 "544D301000100001": {("enigmaticlegacyplus:unwitnessed_amulet", "1"),
                                      ("enigmaticlegacyplus:cursed_ring", "1")},
             }
-            expected_reward_count = (0 if qid in ars_xp_only or info_rewardless else (2 if qid in starter_rewards else 1))
-            ensure(rewards.count('type: "choice"') == (1 if newbie_graduation else 0),
-                   f"Only personal graduation may have a housing choice reward: {qid}")
+            expected_reward_count = (0 if qid in ars_xp_only or info_rewardless or sleep else (2 if qid in starter_rewards or bag else 1))
+            ensure(rewards.count('type: "choice"') == int(newbie_graduation or sleep),
+                   f"Unexpected choice reward: {qid}")
             ensure(rewards.count('type: "xp"') == 1 and
                    rewards.count('type: "item"') + rewards.count('type: "command"') == expected_reward_count,
                    f"Unexpected rewards on {qid}")
@@ -310,7 +339,7 @@ def main() -> None:
                 ensure("can_repeat: true" not in block or "repeat_cooldown: 2" in block, f"Sale cooldown missing on {qid}")
             else:
                 ensure((qid in ars_xp_only and c["name"] == "Ars Nouveau")
-                       or newbie_graduation or starter_kit_claim or info_rewardless, "Unapproved no-item quest reward")
+                       or newbie_graduation or starter_kit_claim or info_rewardless or sleep or skip, "Unapproved no-item quest reward")
             task_items = re.findall(r'item: \{ id: "([^"]+)", count: 1 \}(?:, count: (\d+)L)?', tasks)
             if record is not None and record["criterion"]["type"] == "item_any":
                 criterion = record["criterion"]
@@ -336,7 +365,7 @@ def main() -> None:
             for advance in re.findall(r'advancement: "([^"]+)"', tasks):
                 ensure(advance not in advancement_tasks, f"Accidental repeated advancement criterion {advance}")
                 advancement_tasks[advance] = qid
-            if c["name"] not in magic and c["name"] not in {"Getting Started", "Tips & Tricks", "Food & Fishing", "Alcohol is Magic", "Basic Progression",
+            if c["name"] not in magic and c["name"] not in {"Information", "Vanilla", "Tips & Tricks", "Food & Fishing", "Alcohol is Magic", "Basic Progression",
                                  "Advanced Progression", "Endgame Roadmap", "Skills & Factions", "Artifacts", "ProjectE", "A Sufficiently Advanced Magic", "Ars Nouveau", "Theurgy", "Friendship is Magic", "Scriptor Magicae"}:
                 ensure(qid == c["overview_quest_id"], f"Unexpected nonintro quest in {path.name}")
                 ensure("optional: true" in block and 'type: "checkmark"' in tasks, f"Unapproved placeholder objective in {path.name}")
@@ -359,11 +388,15 @@ def main() -> None:
             good_command = (
                 (qid == "544D309000100001"
                  and q["reward"]["command"] == "tmmnewbie admin graduate {p}")
+                or (qid in skip_commands and q["reward"]["command"] == skip_commands[qid])
                 or (qid == "544D502001500000"
                     and q["reward"]["command"] == "execute as {p} run function tmm:rewards/starter_kit")
             )
             ensure(good_command and 'team_reward: false' in block,
                    "Unexpected/nonpersonal quest command reward")
+        elif qid == "544D82010000000B":
+            ensure(q["reward"]["sleep_choice"] == "544D820600000002" and q["choice_reward_id"] in block,
+                   "Wrong sleeping bag receipt")
         else:
             info_xp_only = q["chapter"] == "Tips & Tricks" and qid.startswith("544D50200") and int(qid[9:11], 16) in range(0x16, 0x23)
             ensure((qid in ars_xp_only and q["chapter"] == "Ars Nouveau" and set(q["reward"]) == {"xp"}) or info_xp_only,
@@ -403,11 +436,11 @@ def main() -> None:
             if q.get("repeatable"):
                 ensure("can_repeat: true" in block, f"Missing repeatability in {q['title']}")
         if q["criterion"]["type"] == "item_tag":
-            ensure(qid == "544D4D1100000001" and q["criterion"] == {"type": "item_tag", "id": "minecraft:logs", "filter": "ftbfiltersystem"},
+            ensure(qid in material_tags and q["criterion"] == {"type": "item_tag", "id": material_tags[qid], "filter": "ftbfiltersystem"},
                    f"Unexpected tag-filter quest: {q['title']}")
-            native_filter = 'item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }'
+            native_filter = 'item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(' + material_tags[qid] + ')" }, count: 1, id: "ftbfiltersystem:smart_filter" }'
             ensure(native_filter in block and 'type: "item"' in block and "consume_items: true" not in block,
-                   "Punch a Tree must detect a non-consuming native item-tag filter")
+                   "Material milestone must detect a non-consuming native item-tag filter")
             ensure("advancement:" not in block, "Legacy first-log advancement task survived")
         if q["criterion"]["type"] == "advancement":
             ensure(advancement_tasks.get(q["criterion"]["id"]) == qid, f"Wrong advancement for {q['title']}")
@@ -426,10 +459,10 @@ def main() -> None:
         ensure(set(item_tasks) == expected_targets, "Resolved item/choice objectives differ from runtime tasks")
     else:
         ensure(len(item_tasks) == 121, f"Unexpected unique item-task count: {len(item_tasks)}")
-    ensure([q["quest_id"] for q in resolved["quests"] if q["criterion"]["type"] == "item_tag"] == ["544D4D1100000001"],
-           "Only Punch a Tree may use the native tag filter")
+    ensure([q["quest_id"] for q in resolved["quests"] if q["criterion"]["type"] == "item_tag"] == list(material_tags),
+           "Wrong native material tag filters")
     progression = json.loads((ROOT / "manifest" / "progression_quest_content.json").read_text(encoding="utf-8"))
-    planned = {"Basic Progression": 10, "Advanced Progression": 9, "Endgame Roadmap": 6,
+    planned = {"Vanilla": 1, "Basic Progression": 9, "Advanced Progression": 9, "Endgame Roadmap": 6,
                "Skills & Factions": 17, "A Sufficiently Advanced Magic": 13}
     ensure(len(progression["quests"]) == 55 and progression["counts"] == planned,
            "Full Progression source count or chapter distribution drift")
@@ -489,10 +522,8 @@ def main() -> None:
         shop_policy = json.loads((ROOT / "manifest/adventurer-shop-policy.json").read_text())
         for entry in all_entries:
             item = entry["item"]["item"]
-            theme = shop_policy["relic_theme_gates"].get(item)
-            if theme:
-                ensure(entry.get("requiredStages") == [shop_policy["dimensions"][theme]],
-                       "Relic merchant progression gate missing: " + item)
+            ensure(not item.startswith(("artifacts:", "relics:", "reliquified_artifacts:")),
+                   "Exploration equipment must stay out of the commodity shop: " + item)
             if entry["type"] == "BUY":
                 ns, path = item.split(":", 1)
                 ensure(not ns in ("projecte", "projectexpansion", "reavaritia", "extendedcrafting")
@@ -517,7 +548,7 @@ def main() -> None:
     exchange = qshop["tabs"][-1]
     ensure(exchange["uuid"] == "tmm-currency", "Missing coin exchange")
     ensure({(e["type"], e["item"]["item"], e["item"]["count"], e["price"], e["currency"]) for e in exchange["entries"]} == {("BUY", "tmm:coin", 1, 1, "coins"), ("SELL", "tmm:coin", 1, 1, "coins"), ("BUY", "tmm:penny", 16, 1, "coins"), ("SELL", "tmm:penny", 16, 1, "coins")}, "Coin exchange must match physical currency parity")
-    scroll_tab=qshop["tabs"][-2]
+    scroll_tab = next(tab for tab in qshop["tabs"] if tab["uuid"] == "tmm-curious-scrolls")
     policy=json.loads((ROOT/"manifest/emc-coverage-policy.json").read_text())
     expected_scrolls=set(policy["non_transmutable_entitlement_exceptions"])
     ensure(scroll_tab["uuid"]=="tmm-curious-scrolls" and len(scroll_tab["entries"])==21,"Missing exact entitlement tab")
@@ -529,10 +560,15 @@ def main() -> None:
            and not (ROOT / "kubejs/data/tmm/questshop").exists(), "Old shop config remains")
     ensure(not (ROOT / "kubejs/data/tmm/function/rewards/first_log.mcfunction").exists(),
            "Obsolete empty first-log reward function must not be shipped")
-    pouch = all_blocks["544D4D1100000001"]
+    pouch = all_blocks["544D820100000005"]
+    slot = next(e for e in scroll_tab["entries"] if e["item"]["item"] == "tyr_progression:curious_scroll_bundle")
+    ensure(f'command: "qshop currency give {{p}} coins {slot["price"]}", permission_level: 2, team_reward: false' in pouch
+           and resolved_by_id["544D820100000005"]["reward"]["slot_coins"] == slot["price"],
+           "Starter allowance must equal one Bundle scroll")
+    ensure("ars_elemental:curio_bag" not in all_blocks["544D4D1100000001"], "Duplicated pouch")
     ensure(pouch.count('id: "ars_elemental:curio_bag"') == 2 and 'id: "544D701000200003"' in pouch,
-           "Punch a Tree must grant the original once-claimable Curio Bag reward")
-    ensure('id: "minecraft:torch"' not in pouch, "Punch a Tree must not award torches")
+           "Your First Bag must grant the original once-claimable Curio Bag reward")
+
     ensure(not (ROOT / "kubejs/data/tmm/advancement/first_log.json").exists(),
            "Obsolete first-log advancement must be absent")
     ensure("tmm:first_log" not in "\n".join(all_blocks.values()),
@@ -601,7 +637,7 @@ def main() -> None:
            "Missing housing reward/table title")
     print("PASS: 19 personal graduation choices with stable IDs and trusted reward commands")
     print("PASS: Theurgy 20-node/5-panel layout and stable dependency/reward IDs validated")
-    print(f"PASS: five groups, 45 chapters, {len(all_blocks)} quests; all give XP; explicit XP-only exceptions; others grant fixed items or justified coin")
+    print(f"PASS: five groups, {len(chapters)} chapters, {len(all_blocks)} quests; all give XP; explicit XP-only exceptions; others grant fixed items or justified coin")
     print("PASS: shared item criteria restricted to intentional copper/iron/emerald/diamond sales; no item reward completes a task")
     print("NOT A GAME TEST: item registries, FTB GUI, reward claims, teams and server progression remain unverified")
 

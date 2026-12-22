@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Populate a REVIEW-ONLY offer list from the real archived Thanksgiving EMC census.
 
-Never fabricate a schema-2 shop snapshot or resolve unobserved runtime tags.
+Use historical stack evidence and the reviewed direct-ore mappings only.
 The review artifact now includes an owner-approved provisional stock proposal;
-explicit source IDs only, historical assumptions labeled, no live config write.
+unverified nested members stay out, historical assumptions labeled, no live config write.
 """
 from __future__ import annotations
 import argparse
@@ -19,19 +19,29 @@ from generate_adventurer_shop import ROOT, POLICY, generate, quote
 ARCHIVE = ROOT / "docs/qa/thanksgiving-2026-11-25/collection/emc"
 TAG_ROOT = ROOT / "kubejs/data/tmm/tags/item/shop"
 SINGLE = {"minecraft:mushroom_stew", "minecraft:beetroot_soup", "minecraft:rabbit_stew"}
-SIXTEEN = {"minecraft:egg", "minecraft:honey_bottle"}
+SIXTEEN = {"minecraft:egg", "minecraft:honey_bottle", "minecraft:ender_pearl"}
 
 def explicit_policy_facts(registry):
     if not TAG_ROOT.is_dir() or not any(TAG_ROOT.rglob("*.json")):
         raise ValueError("Missing active pack-owned shop policy tags")
     tags = collections.defaultdict(set)
+    observed = json.loads((ROOT / "docs/qa/donor-reconciliation-20261204/shop-stack-evidence.json").read_text())
+    nested = dict(observed["vanilla_tag_members"])
+    for name, members in observed["ordinary_tags"].items():
+        active = json.loads((TAG_ROOT.parent / "emc/ordinary" / (name + ".json")).read_text())
+        nested["tmm:emc/ordinary/" + name] = set(members).intersection(active["values"])
+    verified_bulk = {item for group in nested.values() for item in group}
     unresolved = []
     absent = []
     for path in sorted(TAG_ROOT.rglob("*.json")):
         relative = path.relative_to(TAG_ROOT).with_suffix("").as_posix()
         for value in json.loads(path.read_text())["values"]:
             item = value if isinstance(value, str) else value["id"]
-            if item.startswith("#"):
+            if item.startswith("#") and item[1:] in nested:
+                for member in nested[item[1:]]:
+                    if member in registry:
+                        tags[member].add("tmm:shop/" + relative)
+            elif item.startswith("#"):
                 unresolved.append({"policy_tag": relative, "reference": item})
             elif item in registry:
                 tags[item].add("tmm:shop/" + relative)
@@ -43,121 +53,47 @@ def explicit_policy_facts(registry):
         ore = "tmm:shop/buy/ores" in tag_set
         gear = "tmm:shop/buy/iron_gear" in tag_set
         # Review assumptions only, not actual runtime component/stack facts.
-        # Nonvanilla ordinary items conservatively quote single lots.
-        max_stack = (1 if relic or gear or item in SINGLE or not item.startswith("minecraft:")
+        if item in verified_bulk:
+            max_stack = observed["max_stack"]
+        elif item == "minecraft:arrow":
+            max_stack = 64
+        elif not item.startswith("minecraft:") and any(tag.startswith("tmm:shop/sell/") for tag in tag_set):
+            continue  # no guessed stack sizes for wholesale transactions
+        else:
+            max_stack = (1 if relic or gear or item in SINGLE or not item.startswith("minecraft:")
                      else 16 if item in SIXTEEN else 64)
         facts[item] = {"tags":sorted(tag_set),"max_stack":max_stack,"food":False,
                        "spawn_egg":False,"block_item":ore,"relic_template":relic}
     return facts, unresolved, absent
 
 def provisional_candidate(facts, values, policy, template):
-    """Owner-approved partial stock; never write to the live config.
-
-    The Thanksgiving archive predates the 100x runtime denomination. Require
-    its 64-EMC coin as unit evidence before using historical mapped values.
-    Fixed relic valuation and pre-approved existing stock are independent.
-    No fabricated schema-2 facts, nested tag expansion or component variants.
-    """
-    if policy["coin_emc"] != 16 or policy["penny_emc"] != 1:
-        raise ValueError("Provisional rollout requires the approved 16/1 base policy")
-    historical_units_verified = values.get("tmm:coin") == 64
-    provisional_values = dict(values) if historical_units_verified else {}
-    for item, row in facts.items():
-        if row.get("relic_template"):
-            provisional_values[item] = 1024  # approved fresh template base EMC
-    generated, audit = generate(facts, provisional_values, policy, template)
-    # Do not infer scroll registry or EMC evidence from an archive that
-    # predates scrolls. Carry forward the already-approved fixed tab exactly;
-    # current registry/EMC/Replication acceptance remains independently required.
-    legacy = {t["uuid"]: t for t in template["tabs"]}
-    new_tabs = []
-    generated_keys = set()
-    old_entries = {(e["type"], e["item"]["item"]): e
-                   for t in template["tabs"] for e in t["entries"]}
-    for tab in generated["tabs"]:
-        if tab["uuid"] in ("tmm-curious-scrolls", "tmm-currency"):
-            continue
-        entries = []
-        for entry in tab["entries"]:
-            key = (entry["type"], entry["item"]["item"])
-            if key in generated_keys:
-                raise ValueError("Duplicate provisional offer: " + str(key))
-            generated_keys.add(key)
-            # Keep established offer identity when replacing an old quote.
-            entries.append({**entry, "uuid": old_entries.get(key, entry)["uuid"]})
-        new_tabs.append({**tab, "entries": entries})
-    held = []
-    preserved = []
-    decisions = {(r["direction"], r["item"]): r for r in audit}
-    forbidden = {"excluded", "market_only", "progression_excluded",
-                 "raw_metal_excluded", "not_ore_block", "component_review",
-                 "acquisition_review", "ambiguous_dimension",
-                 "duplicate_ore_variant"}
-    for tab in template["tabs"]:
-        if tab["uuid"] in ("tmm-curious-scrolls", "tmm-currency"):
-            continue
-        keep = []
-        for entry in tab["entries"]:
-            key = (entry["type"], entry["item"]["item"])
-            if key in generated_keys:
-                continue
-            # Legacy ores/artifacts must satisfy the now-approved deduplication
-            # and thematic gates; don't reintroduce them as fallback stock.
-            decision = decisions.get(key, {})
-            reason = decision.get("status")
-            # A reviewed preferred ore already sold by the pack can retain
-            # its existing approved price when historical EMC is missing.
-            # No alternate ore family, raw metal or unverified gate fallback.
-            preferred_ore = (tab["uuid"] == "tmm-ores"
-                             and decision.get("category") == "ores"
-                             and decision.get("ore_family")
-                             and decision.get("dimension") in policy["dimensions"]
-                             and reason in ("missing_emc", "no_valid_lot"))
-            if preferred_ore:
-                dimension = decision["dimension"]
-                stage = policy["dimensions"][dimension]
-                entry = dict(entry)
-                entry.pop("requiredStages", None)
-                entry.pop("requiredStageDescriptions", None)
-                if stage:
-                    entry["requiredStages"] = [stage]
-                    entry["requiredStageDescriptions"] = [policy["dimension_labels"][dimension]]
-            if (tab["uuid"] == "tmm-artifacts"
-                    or (tab["uuid"] == "tmm-ores" and not preferred_ore)
-                    or reason in forbidden):
-                held.append({"item": key[1], "direction": key[0],
-                             "reason": reason or "legacy_ore_or_template_review"})
-                continue
-            keep.append(entry)
-            generated_keys.add(key)
-            preserved.append({"item": key[1], "direction": key[0],
-                              "price": entry["price"], "count": entry["item"]["count"]})
-        if keep:
-            new_tabs.append({**tab, "entries": keep})
-    for key in ("tmm-curious-scrolls", "tmm-currency"):
-        if key not in legacy:
-            raise ValueError("Missing approved fixed tab: " + key)
-        new_tabs.append(legacy[key])
-    candidate = {**template, "tabs": new_tabs}
-    ids = [e["uuid"] for t in new_tabs for e in t["entries"]]
-    if len(ids) != len(set(ids)):
-        raise ValueError("Duplicate provisional offer UUID")
-    return candidate, {
-        "historical_unit_anchor_verified": historical_units_verified,
+    """Reproduce the checked-in stock without carrying forward old commodity quotes."""
+    if (policy["coin_emc"], policy["penny_emc"]) != (16, 1):
+        raise ValueError("Expected the approved 16/1 base policy")
+    verified = values.get("tmm:coin") == 64
+    mapped = dict(values) if verified else {}
+    # The old census predates the reviewed direct-drop ore roots. Use the
+    # actual pack mappings and require the corresponding measured output.
+    roots = ROOT / "kubejs/data/projecte/pe_custom_conversions/defaults.json"
+    for value in json.loads(roots.read_text())["values"]["before"]:
+        item = value.get("id", "")
+        if item.endswith("_ore") and item in facts:
+            mapped[item] = value["emc_value"]
+    generated, audit = generate(facts, mapped, policy, template)
+    # Scrolls were added after the historical EMC export.
+    # Keep the approved exceptions separate from that export's commodity evidence.
+    fixed = next(t for t in template["tabs"] if t["uuid"] == "tmm-curious-scrolls")
+    if not any(t["uuid"] == fixed["uuid"] for t in generated["tabs"]):
+        generated["tabs"].insert(5, fixed)
+    return generated, {
+        "historical_unit_anchor_verified": verified,
         "historical_coin_emc": values.get("tmm:coin"),
-        "fixed_relic_template_emc": 1024,
-        "legacy_preserved": preserved,
-        "legacy_held": held,
-        "generated_quote_count": sum(r["status"] in ("quoted", "gated_quote") for r in audit),
-        "offer_count": len(ids),
-        "tabs": {t["name"]: len(t["entries"]) for t in new_tabs},
+        "offer_count": sum(len(t["entries"]) for t in generated["tabs"]),
+        "tabs": {t["name"]: len(t["entries"]) for t in generated["tabs"]},
         "offers": audit,
-        "remaining_gates": ["Verify current provider/registry and Packwiz lock parity",
-            "Verify scroll ownership and non-transmutability in the new product pair",
-            "Recalibrate historical prices after the next authorized census",
-            "Native gem variants remain held until exact component codec evidence",
-            "Diamond rotation is opt-in and requires native runtime valuation",
-            "Review active catalogue/quest parity before installing"]
+        "remaining_gates": ["Same-build #47 export, actual mapped values and caps",
+                            "Component evidence for gems, potions and Gateways",
+                            "Live stock, scrolling, stages and settlement"],
     }
 
 
@@ -206,8 +142,8 @@ def preview(archive, out):
             "registry_items":report["registry_items"],"positive_items":report["positive_items"],
             "snapshot_file_sha256":report["snapshot_file_sha256"],
             "assumptions":["Historical EMC values only; not current build",
-                "Explicit checked-in policy IDs only; nested/common tags unresolved",
-                "Vanilla stack caps assumed; nonvanilla singles; ore block and relic class inferred from explicit reviewed policy",
+                "Explicit policy IDs plus recorded ordinary and vanilla tag members only",
+                "Wholesale uses observed bulk members and known vanilla caps. Ore block identity follows reviewed policy.",
                 "No gem variants or actual enchanted stacks; no live shop deployment"],
             "status_counts":dict(sorted(status.items())),
             "quoted_by_category":dict(sorted(by_category.items())),

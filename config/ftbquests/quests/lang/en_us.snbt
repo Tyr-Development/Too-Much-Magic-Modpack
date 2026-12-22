@@ -4,14 +4,16 @@
 	chapter_group.544D103000000000.title: "Magic"
 	chapter_group.544D104000000000.title: "Exploration \\& Combat"
 	chapter_group.544D105000000000.title: "Endgame"
-	chapter.544D4D1000000001.title: "Getting Started"
-	chapter.544D4D1000000001.chapter_subtitle: ["First tools and shelter, then a practical magic path of your choosing."]
+	chapter.544D4D1000000001.title: "Information"
+	chapter.544D4D1000000001.chapter_subtitle: ["Getting Started • Supplies above, first magic below. Two optional checkmarks on the right end Newbie mode."]
 	chapter.544D201000200000.title: "Tips \\& Tricks"
-	chapter.544D201000200000.chapter_subtitle: ["Ore yield, fuel-free smelting, brooms, portable crafting, controls and storage."]
+	chapter.544D201000200000.chapter_subtitle: ["Guides, controls, crafting, survival comfort and useful magical shortcuts."]
 	chapter.544D201000300000.title: "Food \\& Fishing"
 	chapter.544D201000300000.chapter_subtitle: ["Farming, fishing, food preparation and modular kitchens."]
 	chapter.21C0000000000000.title: "Alcohol is Magic"
 	chapter.21C0000000000000.chapter_subtitle: ["Fermentation, cocktails, tropical bars and beverage effects."]
+	chapter.544D820000000001.title: "Vanilla"
+	chapter.544D820000000001.chapter_subtitle: ["Optional survival tutorial • Find one diamond to qualify for Graduation in Information."]
 	chapter.544D202000100000.title: "Basic Progression"
 	chapter.544D202000100000.chapter_subtitle: ["Shared resources and tools, plus separate player commodity-selling contracts."]
 	chapter.544D202000200000.title: "Advanced Progression"
@@ -86,6 +88,8 @@
 	chapter.544D204000600000.chapter_subtitle: ["Artifacts, Relics and Reliquified Artifacts: equipment, abilities and progression."]
 	chapter.544D204000700000.title: "Enigmatic Legacy+"
 	chapter.544D204000700000.chapter_subtitle: ["Explore Enigmatic Legacy+; more quests are being authored."]
+	chapter.544D7A0100000000.title: "Friendship is Magic"
+	chapter.544D7A0100000000.chapter_subtitle: ["Unicorn Academy - a guide to bonded magic"]
 	chapter.544D205000100000.title: "Draconic Evolution"
 	chapter.544D205000100000.chapter_subtitle: ["Explore Draconic Evolution; more quests are being authored."]
 	chapter.544D205000200000.title: "ProjectE"
@@ -93,45 +97,53 @@
 	chapter.544D205000300000.title: "Replication"
 	chapter.544D205000300000.chapter_subtitle: ["Explore Replication; more quests are being authored."]
 	quest.544D301000100001.title: "Welcome to Too Much Magic"
-	quest.544D301000100001.quest_desc: ["Too Much Magic puts magic first. Visit Tips \\& Tricks to claim your personal Akashic Tome, two steaks and a Comforts sleeping bag, then follow this chapter's short central path to early magic. You may also explore optional mining, storage and library branches. This Welcome reward gives an Unwitnessed Amulet and a cursed Enigmatic Legacy ring; inspect the ring before equipping it. Neither gift commits you to a specialty Path."]
-	quest.544D4D1100000001.title: "Punch a Tree"
-	quest.544D4D1100000001.quest_desc: ["Collect any qualifying log or stem to claim the separate 27-slot Curios pouch and 10 XP. This is an actual item-tag objective, not a fake first-log advancement. Avoid nesting portable bags. The Tome, two steaks and sleeping bag come from Tips \\& Tricks instead; completing this step does not force you to progress through every mining tier."]
-	quest.544D501000300000.title: "Make a Crafting Table"
-	quest.544D501000300000.quest_desc: ["Get a crafting table and keep it nearby. Its 3x3 grid is enough to begin exploring many magical recipes, so the center branch now leads toward your first magic immediately. Take the optional conventional survival routes if you need materials or equipment."]
-	quest.544D501000400000.title: "Make a Wooden Pickaxe"
-	quest.544D501000400000.quest_desc: ["Craft a wooden pickaxe if you want conventional Minecraft mining. This is a rewarded survival side quest, not an iron-tool requirement for unlocking the magical guide."]
-	quest.544D501000500000.title: "Gather Stone"
-	quest.544D501000500000.quest_desc: ["Collect sixteen cobblestone for tools, shelter or a furnace. This survival branch is optional; magical material processing can provide alternative approaches later."]
-	quest.544D501000600000.title: "Upgrade to Stone"
-	quest.544D501000600000.quest_desc: ["Make a stone pickaxe when conventional mining calls for it. You can begin learning magic without completing this entire tool ladder."]
-	quest.544D501000700000.title: "A Place for Your Things"
-	quest.544D501000700000.quest_desc: ["Craft a chest when you need basic local storage. Prefab may already provide an early house, and Occultism eventually supplies magical storage; neither requires a generic technology storage network."]
-	quest.544D501000800000.title: "Light the Furnace"
-	quest.544D501000800000.quest_desc: ["Craft a furnace to smelt ordinary materials. Smelting remains useful beside magic; Tips \\& Tricks also introduces Scriptor Magicae's fuel-free alternative."]
-	quest.544D501000900000.title: "Find Your First Iron"
-	quest.544D501000900000.quest_desc: ["Collect three raw iron when you decide to advance conventional tools. Iron is useful, but this objective no longer blocks your first spell, magical device or ritual."]
-	quest.544D501000A00000.title: "Iron Pickaxe"
-	quest.544D501000A00000.quest_desc: ["An iron pickaxe is a useful mining milestone, not a ticket into the magic chapters. Complete this optional survival route when it fits your play style."]
-	quest.544D501000B00000.title: "Begin a Library"
-	quest.544D501000B00000.quest_desc: ["Craft a separate book for research, spellwork or crafting materials. Your starter Akashic Tome organizes compatible guides, but it cannot replace every functional magic book or unlock."]
-	quest.544D501000C00000.title: "Build a Bookshelf"
-	quest.544D501000C00000.quest_desc: ["Craft a bookshelf when enchanting, Scriptor Magicae or your chosen magical study needs one. This is a research-side objective, not a prerequisite for choosing a magical school."]
+	quest.544D301000100001.quest_desc: ["I called you here to help me face the Invasion. I should probably have sent a picnic basket with you. Start at Claim Your Starter Supplies for food and your guides.", "A checkmark means you confirm the lesson yourself. An item task checks what you have, even if a friend made it. Claim each gift separately. Read the curse warning before equipping the optional ring.", "Pick Your First Magic is open now. To graduate, find one diamond or use both skip checkmarks on the right. Put me in Coach! and I'm ready to play! are available immediately. The second check ends Newbie mode. You can stay a Newbie while you explore."]
+	quest.544D502000200000.title: "Magic Instead • EMI"
+	quest.544D502000200000.quest_desc: ["Open your inventory and search EMI for Iron Ingot. Hover over the result and press R (Recipes). Find the furnace recipe that smelts Raw Iron. Return to the ingot and press U (Uses). Find the Iron Pickaxe. You can do all of this with empty hands.", "Those are the default keys. Check Controls if you rebound them. Try the same search with a magical tool. For a missing ritual or custom process, check the school’s quest and guide before giving up. Try an Occultism spirit for crushing ore."]
+	quest.544D820100000001.title: "Being a Newbie"
+	quest.544D820100000001.quest_desc: ["I can keep your belongings and experience safe when you die as a Newbie. Set a home with /sethome and return with /home. You also have /back and /rtp. The Nether and the End come after graduation.", "You can learn magic now. Path experience (MXP) waits until you graduate, when these protections and travel commands end."]
+	quest.544D820100000002.title: "Choose Your Destiny"
+	quest.544D820100000002.quest_desc: ["Open Progression → Skills \\& Factions and start with Read the Two Skill Systems. Search Controls for Tyr Progression to find your skill screen. Inspect a Path’s entry conditions before committing.", "Graduation starts you as a Normie with Core access. You can leave the choice of profession or transformation for later. Learning a spell from a book is a separate matter."]
+	quest.544D820100000003.title: "Making Money"
+	quest.544D820100000003.quest_desc: ["A sale spends the goods you submit. In Basic Progression, open Sell Copper I and check the quantity before offering anything. The coin reward goes to your own wallet. Keep the copper for your workshop if you need it.", "You can also sell eligible goods in the shop. Compare the count and the price there before making a trade."]
+	quest.544D502001000000.title: "The Magic Market"
+	quest.544D502001000000.quest_desc: ["Click the Adventurers’ Shop button in the questbook. Browse a tab and check the price and quantity on an offer. You can close it without buying anything.", "Physical coins and the balance shown here are different until you exchange them. Use the currency tab to move coins between the two."]
+	quest.544D820100000004.title: "Bounty Boards"
+	quest.544D820100000004.quest_desc: ["Look for a Bounty Board in a village. A decree sets the sorts of jobs on offer. Inspect the requested goods or kills, reward and time limit before taking a bounty. Carry the contract as you work, then use the completed bounty on the board to collect.", "Taking a hunting job won’t enroll you in the Hunter Path."]
+	quest.544D502000800000.title: "Curious Purchases"
+	quest.544D502000800000.quest_desc: ["Check the Curios panel beside your inventory. A Curious Scroll adds capacity for the slot named on it. In the shop, choose Curious Scrolls and read the slot name before buying. Hold the scroll and right-click to use it. A successful use consumes the scroll.", "Some equipment has its own requirements. Start with Your First Bag before spending your coins."]
+	quest.544D820100000005.title: "Your First Bag"
+	quest.544D820100000005.quest_desc: ["Claim your Curio Bag and the 16 coins for a Bundle scroll here. If you need the slot, open Adventurers’ Shop → Curious Scrolls, buy Bundle and right-click the scroll. Equip the bag in that slot. Keep other bags outside it.", "You may save the coins. Neither a purchase nor equipping the bag is required to graduate."]
+	quest.544D820100000006.title: "Playing Together"
+	quest.544D820100000006.quest_desc: ["A teammate can finish a shared task while you are away. You still decide when to graduate and collect your own supplies. A team checkmark never ends your Newbie protection by itself.", "Ask before claiming land around a shared base in FTB Chunks. When you find a Lootr chest, let each friend open it for their own loot. Use the sign to label a shared chest."]
+	quest.544D820100000007.title: "A Dangerous World"
+	quest.544D820100000007.quest_desc: ["I can return your gear. I can’t promise the cave is empty. Light a way out and keep blocks on hand to close a tunnel behind you. Check the world tier before taking on an Apotheosis challenge.", "After graduation, set a safe respawn and make a plan for recovering your gear before a dangerous trip."]
+	quest.544D820100000008.title: "Food and Physiology"
+	quest.544D820100000008.quest_desc: ["Steaks from Claim Your Starter Supplies make a good first meal. The hunger preview shows what a meal will restore. A new body can change your diet, so check the form’s rules and pack suitable food before transforming.", "Food \\& Fishing has a simple first farm. I’d start it before my last meal."]
+	quest.544D820100000009.title: "Put me in Coach!"
+	quest.544D820100000009.quest_desc: ["Skip the Vanilla tutorial? This and I'm ready to play! are the two confirmations. Check them in either order. The second ends Newbie mode immediately. You lose Newbie inventory, XP and travel protections. Skipped lessons give no free rewards.", "If a teammate already ticked this box, click Confirm for Myself here. Otherwise the checkmark is enough."]
+	quest.544D82010000000A.title: "I'm ready to play!"
+	quest.544D82010000000A.quest_desc: ["Warning! This skips the tutorial together with Put me in Coach! As soon as both are checked for you, your Newbie protections end. You can die and leave gear behind. You can still play Vanilla later to earn its rewards.", "A shared checkmark? Click Confirm for Myself. After graduation, collect your house at Graduation."]
+	quest.544D309000100001.title: "Graduation"
+	quest.544D309000100001.quest_desc: ["If you found a diamond, tick this task and click Graduate to Normie when you’re ready to lose Newbie protection. If you checked both skips yourself, you’ve already graduated. Core progression is open.", "Leave a slot free and choose your one Starter House. The house entries all give the native blueprint. Right-click it at a clear site, choose the design in Prefab and check the preview before you build.", "I’ll still be here when you need me."]
+	quest.544D502001500000.title: "Claim Your Starter Supplies"
+	quest.544D502001500000.quest_desc: ["A little late, but here’s that picnic. Tick the box and claim the supplies icon for two steaks and a filled Akashic Tome. Hold the Tome and right-click to choose a guide. Some schools still ask you to earn their books.", "Rest Easy offers a sleeping bag. Your First Bag has your pouch and slot money. Each is a separate personal choice."]
+	quest.544D82010000000B.title: "Rest Easy"
+	quest.544D82010000000B.quest_desc: ["Choose one sleeping bag in your favorite color. Place it and use it at night to sleep on the road without moving your respawn. Pick it up before you leave. If you already received the white bag in an older starter kit, that was your choice."]
+	quest.544D301000110001.title: "Choose Your Magic Controls"
+	quest.544D301000110001.quest_desc: ["Open Options → Controls → Key Binds. Search for the mod you want to try. Bind just the actions you need, then search by key for conflicts. Tips \\& Tricks covers profiles and controls you can keep across updates."]
 	quest.544D501000D00000.title: "Pick Your First Magic"
-	quest.544D501000D00000.quest_desc: ["Choose one magic tradition to investigate: Ars Nouveau spells, Occultism spirits, Theurgy alchemy, Roots nature magic, or another available school. Find its dedicated Magic chapter and in-game guide, then check its first ingredients in JEI. You can start before iron, and choosing a school does NOT enroll you into an exclusive Progression Path."]
+	quest.544D501000D00000.quest_desc: ["Want a spell you can shape yourself? Open Magic → Ars Nouveau → Three Ways to Begin. Prefer a helper? Open Magic → Occultism → What the Grass Conceals and choose the Dictionary of Spirits in your Akashic Tome. Or try Scriptor Magicae → The Words We Lost if you love the idea of speaking a spell aloud.", "Pick one lesson to try. You can come back and learn the others. For a character Path, start with Choose Your Destiny above."]
 	quest.544D501000E00000.title: "Find an Everyday Magical Shortcut"
-	quest.544D501000E00000.quest_desc: ["Try a magical convenience that interests you: Ars lighting or breaking, Scriptor smelting, Occultism processing, or a broom when it becomes available. Use Tips \\& Tricks and the relevant mod chapter for recipes and operating steps. This is a manual orientation check, not an automatic magic-use detector."]
+	quest.544D501000E00000.quest_desc: ["Pick a chore you would gladly hand to a spirit. Look up a Foliot Crusher in Occultism for ore processing or visit Scriptor Magicae for a smelting lectern. Tips \\& Tricks compares early options. Try one that fits your supplies."]
 	quest.544D501000F00000.title: "Try a First Spell or Ritual"
-	quest.544D501000F00000.quest_desc: ["Perform a real introductory magical action using the in-game guide for your chosen school. Cast a spell, complete a safe ritual or operate an early magical device; inspect its JEI recipe and tutorial beforehand. Since TMM has many unrelated schools, this quest is a manual checkmark rather than pretending one automatic task covers every mod. It does not grant or lock a specialist Path."]
-	quest.544D501001000000.title: "A Little Protection"
-	quest.544D501001000000.quest_desc: ["Craft an iron chestplate if your style uses armor and you want safer exploration. This branch is optional; Monk, Bare Zerker and other armor-restricted play styles should feel free to skip it without missing magical progression."]
-	quest.544D501001100000.title: "Take Your Magic Into the World"
-	quest.544D501001100000.quest_desc: ["Explore for magical materials, unusual biomes, structures or a first field adventure. Nature's Compass, FTB Chunks, and the exploration chapters help. You do not need an iron pickaxe or any specific specialty Path just to choose an exploratory route."]
+	quest.544D501000F00000.quest_desc: ["Follow the first casting or summoning lesson in the school you chose. Test a light spell in a dim room or summon a helper somewhere safe. Watch the result and check what the cast cost before repeating it."]
 	quest.544D501001200000.title: "The Rest of the Pack Is Yours"
-	quest.544D501001200000.quest_desc: ["Your opening route is complete. Claim supplies in Tips \\& Tricks, choose a magical school, and follow the relevant mod chapter; Basic Progression covers shared needs, while Food \\& Fishing and Exploration \\& Combat provide other directions. This orientation capstone does not finish the pack, require all side branches or force Normie graduation."]
+	quest.544D501001200000.quest_desc: ["I once asked a champion to save the world. She planted an orchard. It fed a village through the winter.", "Choose your next project. Food \\& Fishing can get a farm started, Skills \\& Factions explains Paths, and Magic has more schools whenever you’re curious."]
+	quest.544D501001100000.title: "Take Your Magic Into the World"
+	quest.544D501001100000.quest_desc: ["Mark your base on the map. Pack food, a light source and a way back. Take your new spell or helper into the field and find one use for it outside your workshop."]
 	quest.544D301000200001.title: "Tips \\& Tricks Index"
-	quest.544D301000200001.quest_desc: ["Welcome to the TMM starter and convenience hub. Start by claiming your personal supplies, then browse the independent groups: books and discovery, controls and interface, inventory/crafting, comfort and survival, and practical magic shortcuts. Nothing here is required for specialization or endgame progress."]
-	quest.544D502000200000.title: "Find Recipes with JEI"
-	quest.544D502000200000.quest_desc: ["Use Just Enough Items to explore recipes and item usages. Check both directions before assuming a resource has only one way to obtain it."]
+	quest.544D301000200001.quest_desc: ["Open Introduction → Information for starter supplies, the EMI exercise and graduation. Here you can jump straight to a useful trick. Try the ore comparison before smelting your first raw iron."]
 	quest.544D502000300000.title: "Identify Blocks with Jade"
 	quest.544D502000300000.quest_desc: ["Jade identifies blocks and creatures under your crosshair and can display useful supported-mod information."]
 	quest.544D502000400000.title: "Sort Your Inventory"
@@ -141,9 +153,7 @@
 	quest.544D502000600000.title: "Search the Controls Screen"
 	quest.544D502000600000.quest_desc: ["Open Options > Controls to search and resolve conflicting keys with Controlling. KeyBind Bundles and KeySets are available for deliberate grouping or switching where configured; the pack should not require all dozens of mod shortcuts to be assigned. Set spellcasting, skills, inventory and zoom keys you actually use."]
 	quest.544D502000700000.title: "Gather Your Guidebooks"
-	quest.544D502000700000.quest_desc: ["Your starting Akashic Tome is supplied by the personal Starter Supplies quest. TMM's separate guidebook integration is preparing a populated Tome with eligible introductory manuals, including Occultism and Roots Classic. Open the Tome's selector and switch among the books actually present. Some guides are gameplay tools or research-gated books rather than eligible starter manuals; don't assume every book is preloaded."]
-	quest.544D502000800000.title: "Curios and Portable Bags"
-	quest.544D502000800000.quest_desc: ["Curios provides extra equipment slots. Never nest portable bags: Ars Elemental has a partial blacklist, but Occultism and ProjectE require more complete safeguards before survival release."]
+	quest.544D502000700000.quest_desc: ["Open Information → Claim Your Starter Supplies. Right-click your filled Akashic Tome to choose a guide. Some books still require a discovery or a crafted item. Check the first quest of the school you want to learn."]
 	quest.544D502000900000.title: "Claim Your Base"
 	quest.544D502000900000.quest_desc: ["Use FTB Chunks to claim an area around your base. Chunk loading depends on server settings; protection and backups solve different problems."]
 	quest.544D502000A00000.title: "Understand Lootr Chests"
@@ -158,24 +168,20 @@
 	quest.544D502000E00000.quest_desc: ["New players begin in the Newbie baseline Path and graduate personally to Normie through the Introduction quest. Universal MXP and the shared Core progression are not tied to a specialty Path; Newbies do not earn MXP. Specialist Paths, compatible native transformations and their skill trees are coordinated by Tyr Progression. Improvable Skills uses its own progression. See Paths \\& Transformations for actual initiation and compatibility."]
 	quest.544D502000F00000.title: "Zoom and Overlay Controls"
 	quest.544D502000F00000.quest_desc: ["Just Zoom and More Overlays Updated offer visual aids. Adjust key bindings if they conflict with other mod controls."]
-	quest.544D502001000000.title: "Use the Quest Shop"
-	quest.544D502001000000.quest_desc: ["Use /qshop open tmm to browse the Too Much Magic shop. Choose a tab for supplies, magical materials, ores, exploration, artifacts or food. Shop coins belong to your personal Q Shop wallet, not your FTB Team; resource-sale quests grant coins and Bountiful contract payments are being integrated separately."]
 	quest.544D502001100000.title: "Smelt Without Fuel: Scriptor Lectern"
 	quest.544D502001100000.quest_desc: ["A spell can smelt raw iron without coal. Learn the fire action from Portable Smelter or Cheap Trick. Repair Tool supplies the inventory and first matching words. Try touch, fire and those modifiers in your world’s language on an isolated chest with one raw iron. Check the chest and ground for an ingot. Clear nearby flammables first.\n\nFor repeated casts, see The Night Shift. The Casting Lectern takes five wooden slabs, a bookshelf and purple wool. Keep the cost at or below 25 and stop it with redstone. Don’t rely on a chest beside the lectern. Test an inventory spell on a bound coordinate before you build a whole workshop around it."]
 	quest.544D502001200000.title: "Double Raw Ore: Occultism or Mahou?"
 	quest.544D502001200000.quest_desc: ["Occultism's early Foliot Crusher turns supported raw ores into two dusts after its first spirit ritual; confirm that these dusts smelt in our pack. Mahou Tsukai's Mortar and Pestle presently produces two catalyst powders from ingots/gems, NOT two smeltable ingots from one raw ore. Our planned ore/dust unification is separate unfinished compatibility work. The cursed EvilCraft Vengeance Pickaxe boosts mined drops through Fortune instead of doubling furnace input."]
 	quest.544D502001300000.title: "Need Early Flight? Compare Brooms"
-	quest.544D502001300000.quest_desc: ["EvilCraft has a modular blood-powered broom. Hexerei has a different witch's broom. Both offer mobility before finding an Elytra, but have distinct recipes, fuels and handling. Check JEI and the appropriate Magic chapter; don't assume unlimited fuel or identical controls."]
+	quest.544D502001300000.quest_desc: ["EvilCraft has a modular blood-powered broom. Hexerei has a different witch's broom. Both offer mobility before finding an Elytra, but have distinct recipes, fuels and handling. Check EMI and the appropriate Magic chapter; don't assume unlimited fuel or identical controls."]
 	quest.544D502001400000.title: "Vengeance Pickaxe: Fortune with a Price"
 	quest.544D502001400000.quest_desc: ["EvilCraft's Vengeance Pickaxe provides unusually high Fortune (often Fortune V) with a dangerous Vengeance curse. Upstream crafting uses diamonds, hardened blood and undead wood. It increases drops from ore mining; it does not automatically smelt ore or mine entire veins. Learn the curse before using it on dangerous expeditions."]
-	quest.544D502001500000.title: "Claim Your Starter Supplies"
-	quest.544D502001500000.quest_desc: ["This is TMM's one-time personal starting-kit claim. Claim it to receive one Akashic Tome, two ordinary steaks and one white Comforts sleeping bag. The Tome is being populated with all eligible introductory guidebooks through the separate source-verified starter-guide project; this quest uses that same starter-kit function. Your Prefab house and existing first-log Curios reward remain separate. Claim once per player; no Eternal Steak, boss resources or special powers are granted."]
 	quest.544D502001600000.title: "Comforts: Sleep Away from Home"
-	quest.544D502001600000.quest_desc: ["A Comforts sleeping bag lets you sleep while travelling without setting a new respawn location. Its hammocks serve a different purpose: using daytime rest to advance toward night, subject to the current config and time restrictions. Start with the free white sleeping bag from the Starter Supplies quest; keep a normal bed at home to control your spawn point."]
+	quest.544D502001600000.quest_desc: ["Choose your sleeping bag in Information → Rest Easy. Use it at night while traveling to keep your existing respawn point. A bed sets a new one."]
 	quest.544D502001700000.title: "AppleSkin: Know When to Eat"
 	quest.544D502001700000.quest_desc: ["AppleSkin adds hunger and saturation previews to food tooltips and the hunger HUD. Actual restoration can change under TMM's native-form dietary rules, so use the displayed information as guidance, not a promise that a Dragon or Vampire may eat every food."]
 	quest.544D502001800000.title: "Where Do Ores and Villager Trades Come From?"
-	quest.544D502001800000.quest_desc: ["Just Enough Resources (JER) complements JEI with world resources and mob-drop information, while Just Enough Professions (JEP) helps identify which villager profession can offer an item. Search an item and inspect the available usages/categories. Worldgen and trade displays are informational; TMM's actual datapacks and server gates determine obtainability."]
+	quest.544D502001800000.quest_desc: ["Start with the item in EMI. Check the available sources and uses, then consult the relevant quest or guide for world generation and special trades. Check the profession and trade level on the actual villager before you plan around an offer."]
 	quest.544D502001900000.title: "Read Enchantments and Detailed Tooltips"
 	quest.544D502001900000.quest_desc: ["Enchantment Descriptions and Better Advanced Tooltips help explain unusual enchantments and components before you spend rare materials. Advanced information appears through the applicable tooltip controls, including Minecraft's advanced tooltips where enabled. Apotheosis and other mods may add their own meanings; consult the relevant mod's chapter for the mechanics."]
 	quest.544D502001A00000.title: "Quiet the World with Extreme Sound Muffler"
@@ -183,7 +189,7 @@
 	quest.544D502001B00000.title: "Use KeySets and KeyBind Bundles"
 	quest.544D502001B00000.quest_desc: ["TMM includes Controlling, KeyBind Bundles and KeySets to make dozens of mod shortcuts manageable. Open the Controls screen, identify duplicate assignments and choose deliberate bindings for spellcasting, inventory, zoom and quest/navigation controls. Profile or bundle actions are not assumed to have a default key on every machine."]
 	quest.544D502001C00000.title: "TrashSlot: Delete Only What You Mean To"
-	quest.544D502001C00000.quest_desc: ["TrashSlot provides a convenient place to dispose of unwanted items. Keep rare magical reagents and items with components out of the trash until you've checked JEI; trashing an item is not the same as exchanging it for EMC, coins or mana. Verify the exact open/close and delete controls in-game."]
+	quest.544D502001C00000.quest_desc: ["TrashSlot provides a convenient place to dispose of unwanted items. Keep rare magical reagents and items with components out of the trash until you've checked EMI; trashing an item is not the same as exchanging it for EMC, coins or mana. Verify the exact open/close and delete controls in-game."]
 	quest.544D502001D00000.title: "Harvest with Ease"
 	quest.544D502001D00000.quest_desc: ["Harvest with Ease can simplify collecting mature crops while keeping farmland useful. Look for its supported harvesting interaction in the actual installed control settings. It does not mean every magical plant, crop, bee or modded block follows the same harvesting rules."]
 	quest.544D502001E00000.title: "TreeChop and Leaves Be Gone"
@@ -191,7 +197,7 @@
 	quest.544D502001F00000.title: "What Does Smart Keep Inventory Protect?"
 	quest.544D502001F00000.quest_desc: ["Smart Keep Inventory changes selected item-retention behavior, while Corail Tombstone and other magic can influence deaths or recovery. TMM intentionally distinguishes normal deaths from boss and transformation interactions. Read the current in-game behavior before risking unique equipment; this card is guidance, not a promise that every inventory item is safe."]
 	quest.544D502002000000.title: "Prefab: A Head Start on Housing"
-	quest.544D502002000000.quest_desc: ["Prefab provides prebuilt structures and an optional mining-shaft feature. TMM currently allows the native starter-house grant and its ordinary bonus resources; nothing in Tips \\& Tricks removes it. Check terrain and placement before consuming a house item. A free starter kit from this chapter does not confer a second free Prefab house."]
+	quest.544D502002000000.quest_desc: ["Graduation in Information grants one free Starter House. Leave a slot open, claim the house and right-click the blueprint at a clear building site. Check the preview, chest and optional mine shaft before confirming placement."]
 	quest.544D502002100000.title: "Browse Better Advancements"
 	quest.544D502002100000.quest_desc: ["Better Advancements improves the vanilla advancement interface and navigation. Advancements record their own progress; they are not the same as FTB Quest claims, Progression Paths or MXP. Use both interfaces as complementary ways to understand what you've discovered."]
 	quest.544D502002200000.title: "Keep Controls Across Updates"
@@ -278,6 +284,32 @@
 	quest.21C1000000000012.quest_desc: ["Beachparty cocktails are placeable drinks. Set a Coconut Cocktail on a table/counter and interact with it to sip servings; the upstream wiki describes three placed servings (30 seconds each), compared with consuming it directly. Other Palm Bar flavors have their own effects: Sweet Berries (Absorption), Cocoa (Regeneration), Pumpkin (Fire Resistance), Honey (Haste), Melon (Luck). Check the effects and durations in this pinned client. Task: manual check after placing a drink and taking a serving. Optional: do not require alcohol consumption to finish the book."]
 	quest.21C1000000000013.title: "Open the Beach Bungalow"
 	quest.21C1000000000013.quest_desc: ["Final open-ended build: set up a Palm Bar, Mini Fridge and a stocked Coconut Cocktail table at a coastal bungalow. Optionally include a Keg, Tankards, cheese and a Cocktails Delight mixing area; provide a lounge chair, fishing spot and a safe storage barrel. Aquaculture 2 supplies fishing, Farmer's Delight and Pam's provide food, and Let's Do Furniture supplies extra décor. You do NOT need to craft all 40+ Cocktails Delight recipes or obtain conditional missing ingredients. Task: manual check after your functioning beach bar is assembled; chapter complete!"]
+	quest.544D4D1100000001.title: "Punch a Tree"
+	quest.544D4D1100000001.quest_desc: ["Hold any log or stem. A log makes planks in the small crafting grid in your inventory. Save a few planks for sticks. Your Curio Bag is yours to collect in Information even if you skip this lesson."]
+	quest.544D501000300000.title: "Make a Crafting Table"
+	quest.544D501000300000.quest_desc: ["Fill the four squares of your inventory crafting grid with planks. Place the table and right-click it for a larger grid. Try two planks in a column to make sticks."]
+	quest.544D501000400000.title: "Wooden Materials"
+	quest.544D501000400000.quest_desc: ["Hold one plank of any wood. At a crafting table, put three planks across the top and two sticks down the middle for your first pickaxe. Use it to mine exposed stone."]
+	quest.544D501000500000.title: "Gather Stone"
+	quest.544D501000500000.quest_desc: ["Mine stone with a pickaxe and gather 16 cobblestone. The torches will help you mark a safe path. Put them on one side as you head in so you can follow the other side out."]
+	quest.544D501000600000.title: "Stone Materials"
+	quest.544D501000600000.quest_desc: ["Hold one cobblestone, cobbled deepslate or blackstone. Replace the three planks in a wooden pickaxe recipe with stone material. Take the stone pickaxe to mine iron."]
+	quest.544D501000700000.title: "A Place for Your Things"
+	quest.544D501000700000.quest_desc: ["Make a ring of eight planks around an empty center for a chest. Place it at your base and leave room for the lid. Store a spare light and food before going underground."]
+	quest.544D501000800000.title: "Light the Furnace"
+	quest.544D501000800000.quest_desc: ["Place eight cobblestone around an empty center. Set down the furnace. Put the material to smelt above the fuel and collect the result on the right."]
+	quest.544D501000900000.title: "Find Your First Iron"
+	quest.544D501000900000.quest_desc: ["Mine iron ore with a stone pickaxe or better. Collect three Raw Iron for this task. Before smelting, see Double Raw Ore in Tips \\& Tricks for crushing options. You can also just put Raw Iron in a furnace above coal."]
+	quest.544D501000A00000.title: "Iron Materials"
+	quest.544D501000A00000.quest_desc: ["Hold one Iron Ingot. Smelting Raw Iron makes one. Three ingots across the top of the crafting grid and two sticks down the middle make an iron pickaxe. Take one to mine diamonds."]
+	quest.544D501001000000.title: "A Little Protection"
+	quest.544D501001000000.quest_desc: ["Make an iron chestplate with eight ingots, leaving the top middle space empty. Equip it before the next trip. Keep food and a clear path back to daylight."]
+	quest.544D501000B00000.title: "Begin a Library"
+	quest.544D501000B00000.quest_desc: ["Grow sugar cane beside water. Make paper from a row of three cane, then combine three paper and leather to craft a book. Keep the Akashic Tome for reading."]
+	quest.544D501000C00000.title: "Build a Bookshelf"
+	quest.544D501000C00000.quest_desc: ["Place three books across the center of a crafting table with a row of planks above and below. Leave an air gap between bookshelves and a vanilla enchanting table."]
+	quest.544D504001400000.title: "Diamond"
+	quest.544D504001400000.quest_desc: ["Explore deep caves with an iron pickaxe or better. Mine diamond ore or find a loose diamond in loot. Get one diamond into your inventory for the Diamonds! advancement. A diamond pickaxe is optional.", "Return to Information → Graduation whenever you choose. Keeping the diamond is up to you. I won’t take it as tuition."]
 	quest.544D302000100001.title: "Chapter Overview"
 	quest.544D302000100001.quest_desc: ["An introduction to Basic Progression in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
 	quest.544D504000100000.title: "Sell Copper I — First Trade"
@@ -326,8 +358,6 @@
 	quest.544D504001200000.quest_desc: ["Keep water accessible for building, agriculture, and many magical structures. This milestone is separate from Food \\& Fishing's milk-bucket quest."]
 	quest.544D504001300000.title: "Defend Yourself"
 	quest.544D504001300000.quest_desc: ["Make a shield. Early defensive options make it easier to travel while discovering spells and supernatural equipment."]
-	quest.544D504001400000.title: "Upgrade to Diamond Mining"
-	quest.544D504001400000.quest_desc: ["Craft a diamond pickaxe when you are ready to move beyond iron. It is a practical exploration baseline, not a requirement to pursue all magic schools."]
 	quest.544D504001500000.title: "Reach the Nether for Ingredients"
 	quest.544D504001500000.quest_desc: ["Acquire a blaze rod in the Nether. The Nether is one of several routes toward stronger magical ingredients and more dangerous encounters; this objective does not duplicate a specialist chapter's spellcasting milestone."]
 	quest.544D504001600000.title: "Gather Ender Pearls"
@@ -382,6 +412,26 @@
 	quest.544D507000600000.quest_desc: ["Read the configured skill ranks and test actual effects. Individual attributes have their own limits, and cross-mod interactions may differ. This is a reference check, not an attribute grant."]
 	quest.544D507000700000.title: "Choose One Specialization"
 	quest.544D507000700000.quest_desc: ["Core Magic is available to everyone, with Improvable Skills 3 separate. You may remain unspecialized or choose ONE specialization from the same pool: Monk, Hunter, Gilded, Vampire, Werewolf, a Cave/Forest/Sea Dragon, or either Lich route. Human disciplines and supernatural forms are not independent slots. Only explicitly authorized combinations are exceptions: Archlich joins both lich routes; Dracolich joins a dragon and exactly one lich route. Vampire/Werewolf Abomination is an approved planned hybrid, not yet fully implemented. Monk plus any dragon is prohibited. Other planned exceptions are Revenant (Hunter first, then either or both lichdoms), Golden Dragon (Gilded and Cave Dragon, either order), and Blood Immortal (Monk first, then the actual Lilith ritual). Unlisted combinations are not allowed by default. Read freely; checkmarks never enroll you, and the native acquisition/Progression engine enforces eligibility. An additional owner-approved design exception is Piglich: a character must enroll as Gilded first, then obtain either or both lichdoms. A preexisting lich cannot join Gilded. This exception is planned, not currently implemented."]
+	quest.544DB10000000001.title: "The Monk Path"
+	quest.544DB10000000001.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Monks cultivate unarmed combat, movement and survival through class trials. Consult the Monk path in the skill interface and follow its current initiation requirements; the intended sunset initiation and reserved fist slot are subject to the integrated path data. Claiming this guide does not enroll you."]
+	quest.544DB10000000002.title: "The Hunter Path"
+	quest.544DB10000000002.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Hunters specialize against creature families and gain progression through qualifying kills. The intended initiation uses poison while regeneration is active; follow the current path requirements and then choose a specialization. Mutagenic Brews and permanent mutations are separate progression milestones; verify implemented recipes and effects in JEI. This guide does not enroll you."]
+	quest.544DB10000000003.title: "The Gilded Path"
+	quest.544DB10000000003.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Gilded is a planned TMM character path using the shared Progression engine. Inspect the available path definitions in your build. If no Gilded enrollment or tree is exposed, it is not yet available; this guide does not imply any implemented requirements or powers. Gilded-first lichdom (Piglich) is an approved future exception: enroll as Gilded before acquiring one or both native lich forms. Existing liches cannot enroll retroactively. Runtime implementation and testing are pending."]
+	quest.544DB10000000004.title: "Becoming a Vampire"
+	quest.544DB10000000004.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form."]
+	quest.544DB10000000005.title: "Becoming a Werewolf"
+	quest.544DB10000000005.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger."]
+	quest.544DB10000000006.title: "Becoming a Dragon"
+	quest.544DB10000000006.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter."]
+	quest.544DB10000000007.title: "Lichdom: Forbidden Magic"
+	quest.544DB10000000007.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Tyz category after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor."]
+	quest.544DB10000000008.title: "Lichdom: Goety"
+	quest.544DB10000000008.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest."]
+	quest.544DB10000000009.title: "The Archlich"
+	quest.544DB10000000009.quest_desc: ["This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Archlich combines the two distinct lich paths, with JAWR phylactery-first resurrection and Goety Arca fallback. This compatibility is experimental; do not treat it as a third independent lich source or assume untested death behavior. No transformation or resurrection is granted here. A Gilded-first character may also acquire both lich forms as a Piglich. That additional exception is approved design only; the runtime enrollment policy must be extended and tested."]
+	quest.544DB1000000000A.title: "The Dracolich"
+	quest.544DB1000000000A.quest_desc: ["This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Dracolich combines one Dragon Survival form with exactly one lich source, not both. Dragon growth and the chosen native resurrection anchor should be retained. The integration is experimental; confirm current build support before attempting it. This guide cannot change species or create an anchor."]
 	quest.544D302000500001.title: "Chapter Overview"
 	quest.544D302000500001.quest_desc: ["An introduction to A Sufficiently Advanced Magic in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
 	quest.544D508000100000.title: "Tech Overview: Energy Without a Tech Pack"
@@ -575,7 +625,7 @@
 	quest.544DB13000510000.title: "Friends of the Elements"
 	quest.544DB13000510000.quest_desc: ["In Archwood forests or high peaks give Flashpine to a wild Flashjack. Center its token with two Air Essences and two gold. Link the scout to an adjustable or elemental turret. Set exclusions with the Dominion Wand and watch its aim.\n\nFor a Flarecannon, center magma with two Fire Essences, a netherite scrap and two Nether Bricks. For a Weald Walker, activate Awakening beside a grown Archwood tree. Mark this lesson yourself. Choose a partner for the job you need.\n\nNotebook · Crafting / Flashjack Charm, Firenando Charm and Weald Walker · Glyph Index / relevant summons · Recipes · matching charm recipes"]
 	quest.544D303000200001.title: "A Map at Midnight"
-	quest.544D303000200001.quest_desc: ["I hung the stars quite high. I’m pleased you brought a ladder. Open the Astral Tome in your Akashic Tome (Tips \\& Tricks), or look up its replacement in EMI. Find Welcome and Ores. Dig Aquamarine Shale in waterways with a shovel and search deep stone for marble and Rock Crystal Ore with an iron pick. Stand close to catch the crystals.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
+	quest.544D303000200001.quest_desc: ["I hung the stars quite high. I’m pleased you brought a ladder. Open the Astral Tome in your Akashic Tome (Information), or look up its replacement in EMI. Find Welcome and Ores. Dig Aquamarine Shale in waterways with a shovel and search deep stone for marble and Rock Crystal Ore with an iron pick. Stand close to catch the crystals.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
 	quest.544D7C0103000002.title: "A Line Between Stars"
 	quest.544D7C0103000002.quest_desc: ["Find Constellation Paper and make an Astrolabe. Compare its figure with the night sky, sneak and trace the visible stars.", "Try another night if the moon hides your pattern. Follow the Astrolabe to a focal point under clear sky and mark it."]
 	quest.544D7C0103000003.title: "Where Light Falls"
@@ -643,7 +693,7 @@
 	quest.544D7C0203000011.title: "A Red Wire in the Garden"
 	quest.544D7C0203000011.quest_desc: ["Surround Manasteel with four Livingrock and four redstone blocks in the Mana Fluxfield recipe.", "Aim a spreader at it and put a machine that accepts energy beside it. Compare the machine’s buffer with the mana spent on each burst."]
 	quest.544D303000400001.title: "The Two Margins"
-	quest.544D303000400001.quest_desc: ["I left you space for a second opinion. Open Ars Ecclesia in your Akashic Tome (Tips \\& Tricks) or make the Codex through EMI. Find Nature and Artifice. Take an iron pick for lead and silver. Combine lead and iron into two Pewter Blend and smelt them.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
+	quest.544D303000400001.quest_desc: ["I left you space for a second opinion. Open Ars Ecclesia in your Akashic Tome (Information) or make the Codex through EMI. Find Nature and Artifice. Take an iron pick for lead and silver. Combine lead and iron into two Pewter Blend and smelt them.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
 	quest.544D7C0303000002.title: "A Place for Reagents"
 	quest.544D7C0303000002.quest_desc: ["Build the Worktable from the pewter branch. Open its EMI recipe for an Athame and distinguish the center from the reagent slots. Use the knife on the plants in Nature, then grow a gathered herb in a Planter."]
 	quest.544D7C0303000003.title: "Stir at the Comma"
@@ -699,7 +749,7 @@
 	quest.544D7C040300000E.title: "A Cure Prepared First"
 	quest.544D7C040300000E.quest_desc: ["Trace Grotesque and Nether Chalk in EMI. Read a curse and its removal together before setting any ingredients down. Prepare the countermeasure and compare the familiar variant. I will gladly count a cure kept in readiness."]
 	quest.544D303000600001.title: "A Book Through a Door"
-	quest.544D303000600001.quest_desc: ["Find Origins of Darkness in your Akashic Tome (Tips \\& Tricks) or dungeon loot. There’s another way. Mine Dark Ore with iron, craft a Darkened Apple with a Dark Gem, give it to an animal and throw a book through the brief portal when Paling kills it. I do prefer the library. Open First Age.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
+	quest.544D303000600001.quest_desc: ["Find Origins of Darkness in your Akashic Tome (Information) or dungeon loot. There’s another way. Mine Dark Ore with iron, craft a Darkened Apple with a Dark Gem, give it to an animal and throw a book through the brief portal when Paling kills it. I do prefer the library. Open First Age.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
 	quest.544D7C0503000002.title: "Five Buckets to Fill"
 	quest.544D7C0503000002.quest_desc: ["Follow Blood Extractor in EMI. Carry it when you make a kill and watch the meter climb toward 5,000 mB.", "Sneak-use it on a stain left by a fatal fall. Transfer blood to a Dark Tank and test the extractor’s switch before storing it."]
 	quest.544D7C0503000003.title: "A Pool of Your Own"
@@ -875,7 +925,7 @@
 	quest.544D7C0A03000010.title: "A Storm in the Binding"
 	quest.544D7C0A03000010.quest_desc: ["Take a Ruined Book, four Magic Cloth, one Netherite Ingot, two ordinary blood bottles and a Lightning Bottle to the Netherite Spell Book recipe.", "In an Alchemist Cauldron each Iron’s Blood Vial moves 250 mB of EvilCraft Blood. Check the preview before bottling."]
 	quest.544D303000C00001.title: "A Book in Red"
-	quest.544D303000C00001.quest_desc: ["Open the Knowledge Compendium in your Akashic Tome (Tips \\& Tricks) or craft it with red dye, leather and paper. Find Performing Magic and Catalysts. Make the Dagger with purple dye, iron, gold and a stick. Locate Draw Mahoujin in Controls, usually M.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
+	quest.544D303000C00001.quest_desc: ["Open the Knowledge Compendium in your Akashic Tome (Information) or craft it with red dye, leather and paper. Find Performing Magic and Catalysts. Make the Dagger with purple dye, iron, gold and a stick. Locate Draw Mahoujin in Controls, usually M.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
 	quest.544D7C0B03000002.title: "A Circle Before It Fades"
 	quest.544D7C0B03000002.quest_desc: ["Stand on a clear solid floor. Use the dagger and quickly press Draw Mahoujin while looking down. Check the circle and Mahou display. Recover before repeating. I had imagined a pen when you asked me for something sharp."]
 	quest.544D7C0B03000003.title: "A Bell at the Door"
@@ -905,7 +955,7 @@
 	quest.544D7C0B0300000F.title: "A Borrowed Catalyst"
 	quest.544D7C0B0300000F.quest_desc: ["Have a Neo Vitae workshop? Try its iron and quartz dust directly on an Alarm circle. Gold, emerald and diamond also stand in for matching powders here. Keep the Compendium’s counts. This substitution is for drawing circles."]
 	quest.544D303000D00001.title: "A Book That Found You"
-	quest.544D303000D00001.quest_desc: ["Open Encyclopedia Arcana in your Akashic Tome (Tips \\& Tricks) or an undead drop. You can also smelt Raw Soulstone and combine one Refined Soulstone with a book. Find Scythes, Spirit Altar and Rites. I’m going to ask you to pay attention to what survives a battle.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
+	quest.544D303000D00001.quest_desc: ["Open Encyclopedia Arcana in your Akashic Tome (Information) or an undead drop. You can also smelt Raw Soulstone and combine one Refined Soulstone with a book. Find Scythes, Spirit Altar and Rites. I’m going to ask you to pay attention to what survives a battle.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
 	quest.544D7C0C03000002.title: "The Moment Between"
 	quest.544D7C0C03000002.quest_desc: ["Make a Crude Scythe with three iron, two sticks and Refined Soulstone. Finish a spirit-bearing creature within ten seconds of exposing it.", "Already wielding Iron’s magic? A killing spell such as Magic Missile can also reap spirits. Gather a spirit by either route. The creature decides its kind."]
 	quest.544D7C0C03000003.title: "A Flame With No Heat"
@@ -929,7 +979,7 @@
 	quest.544D7C0C0300000C.title: "A Blade That Listens"
 	quest.544D7C0C0300000C.quest_desc: ["Trace Complete Design and Malignant Pewter in the Unveiled recipes. Reserve one Umbral and thirty-two of each regular spirit for the Spirit Saber.", "Try an offhand spirit. Follow Domain of Swords at the Brazier if you accept its Geas. Or channel your spirits through a pouch with six Hallowed Gold and eighteen Eldritch plus one Umbral."]
 	quest.544D303000E00001.title: "Where the Heart Goes"
-	quest.544D303000E00001.quest_desc: ["Open Scriptura Vitae in your Akashic Tome (Tips \\& Tricks) or look up its book recipe in EMI. Find Ara Vitae and the tier diagrams. Mine iron and deepslate, save a diamond and bring food. I would like you to finish this lesson with a pulse.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
+	quest.544D303000E00001.quest_desc: ["Open Scriptura Vitae in your Akashic Tome (Information) or look up its book recipe in EMI. Find Ara Vitae and the tier diagrams. Mine iron and deepslate, save a diamond and bring food. I would like you to finish this lesson with a pulse.", "Tick action lessons yourself. An item task only checks what you carry. You keep the item."]
 	quest.544D7C0D03000002.title: "A Bare Basin"
 	quest.544D7C0D03000002.quest_desc: ["Place the Ara Vitae without runes. Try putting a block in and taking it out.", "Insert a diamond and use the guide’s sacrifice method nearby in small payments. Recover between visits. Keep the basin supplied through the entire 2,000 EV transmutation."]
 	quest.544D7C0D03000003.title: "Three Places for Vitae"
@@ -1372,129 +1422,128 @@
 	quest.544D304000500001.quest_desc: ["An introduction to Apotheosis in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
 	quest.544D304000600001.title: "Chapter Overview"
 	quest.544D304000600001.quest_desc: ["An introduction to Artifacts in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
-	quest.544D304000700001.title: "Chapter Overview"
-	quest.544D304000700001.quest_desc: ["An introduction to Enigmatic Legacy+ in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
-	quest.544D305000100001.title: "Chapter Overview"
-	quest.544D305000100001.quest_desc: ["An introduction to Draconic Evolution in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
-	quest.544D305000200001.title: "Chapter Overview"
-	quest.544D305000200001.quest_desc: ["An introduction to ProjectE in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
-	quest.544D305000300001.title: "Chapter Overview"
-	quest.544D305000300001.quest_desc: ["An introduction to Replication in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
-	quest.544D301000110001.title: "Choose Your Magic Controls"
-	quest.544D301000110001.quest_desc: ["Open Options > Controls and use Controlling to find duplicate keybinds. Assign only the spells, inventory controls and other actions you want to use. KeySets and KeyBind Bundles may help manage alternatives; Tips \\& Tricks explains them in more detail. This is a personal convenience tip, not a required step or a reset of your controls."]
-	task.544D4D1200000001.title: "Any Log or Stem"
-	quest.544D309000100001.title: "I'm Ready for Regular Mode"
-	quest.544D309000100001.quest_desc: ["You begin in the Newbie baseline Path and cannot earn MXP while Newbie. When YOU want full survival progression, use this personal reward to graduate to Normie. Shared Core skills and MXP do not belong to a specialist Path; joining a specialty or acquiring a native transformation is separate. Graduation may change death and travel behavior and may be one-way without administrator assistance. Your teammates are not graduated by your choice. Choose one free home in the housing reward. Generic gives a native Prefab blueprint; custom homes give a personal paper blueprint. Find a suitable site and right-click the top of a block to build. You need not enter any commands. Choose carefully; lost items are not replaced automatically."]
-	quest.544DB10000000001.title: "The Monk Path"
-	quest.544DB10000000001.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Monks cultivate unarmed combat, movement and survival through class trials. Consult the Monk path in the skill interface and follow its current initiation requirements; the intended sunset initiation and reserved fist slot are subject to the integrated path data. Claiming this guide does not enroll you."]
-	quest.544DB10000000002.title: "The Hunter Path"
-	quest.544DB10000000002.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Hunters specialize against creature families and gain progression through qualifying kills. The intended initiation uses poison while regeneration is active; follow the current path requirements and then choose a specialization. Mutagenic Brews and permanent mutations are separate progression milestones; verify implemented recipes and effects in JEI. This guide does not enroll you."]
-	quest.544DB10000000003.title: "The Gilded Path"
-	quest.544DB10000000003.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Gilded is a planned TMM character path using the shared Progression engine. Inspect the available path definitions in your build. If no Gilded enrollment or tree is exposed, it is not yet available; this guide does not imply any implemented requirements or powers. Gilded-first lichdom (Piglich) is an approved future exception: enroll as Gilded before acquiring one or both native lich forms. Existing liches cannot enroll retroactively. Runtime implementation and testing are pending."]
-	quest.544DB10000000004.title: "Becoming a Vampire"
-	quest.544DB10000000004.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form."]
-	quest.544DB10000000005.title: "Becoming a Werewolf"
-	quest.544DB10000000005.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger."]
-	quest.544DB10000000006.title: "Becoming a Dragon"
-	quest.544DB10000000006.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter."]
-	quest.544DB10000000007.title: "Lichdom: Forbidden Magic"
-	quest.544DB10000000007.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Tyz category after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor."]
-	quest.544DB10000000008.title: "Lichdom: Goety"
-	quest.544DB10000000008.quest_desc: ["This is one of the mutually exclusive specialization choices, not a second class or species slot. Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest."]
-	quest.544DB10000000009.title: "The Archlich"
-	quest.544DB10000000009.quest_desc: ["This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Archlich combines the two distinct lich paths, with JAWR phylactery-first resurrection and Goety Arca fallback. This compatibility is experimental; do not treat it as a third independent lich source or assume untested death behavior. No transformation or resurrection is granted here. A Gilded-first character may also acquire both lich forms as a Piglich. That additional exception is approved design only; the runtime enrollment policy must be extended and tested."]
-	quest.544DB1000000000A.title: "The Dracolich"
-	quest.544DB1000000000A.quest_desc: ["This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Dracolich combines one Dragon Survival form with exactly one lich source, not both. Dragon growth and the chosen native resurrection anchor should be retained. The integration is experimental; confirm current build support before attempting it. This guide cannot change species or create an anchor."]
 	quest.544DB1000000000B.title: "Relics: Learn Your Relic"
 	quest.544DB1000000000B.quest_desc: ["Discover Relics equipment, read its ability and condition tooltips and equip it in the appropriate Curios slot. Inspect its own progression interface before spending upgrades. Relics belongs in this chapter alongside Artifacts; this checkmark does not grant equipment or rank."]
 	quest.544DB1000000000C.title: "Reliquified Artifacts"
 	quest.544DB1000000000C.quest_desc: ["Reliquified Artifacts integrates Artifacts equipment with Relics-style progression, including item-specific XP, ranks and durability where supported. Inspect the actual item tooltip and progression interface; do not assume all accessories use identical triggers. This is orientation, not an automatic rank or repair."]
+	quest.544D304000700001.title: "Chapter Overview"
+	quest.544D304000700001.quest_desc: ["An introduction to Enigmatic Legacy+ in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
+	quest.544D7A0300000001.title: "All Aboard!"
+	quest.544D7A0300000001.quest_desc: ["Look for a naturally generated Magical Ferry near Overworld beaches, rivers or oceans. Interact to board beneath open sky; wait for its wings and countdown. Sneak to dismount before departure. If it cannot find a safe dock, it refuses to fly. You do not need a crafted ferry. This is the optional travel lesson; entering the island another legitimate way can also start your adventure.", "Quest task: read this travel guide and acknowledge it. This does not verify boarding."]
+	quest.544D7A0300000002.title: "A Whole New Island"
+	quest.544D7A0300000002.quest_desc: ["Travel to Unicorn Island using a working native ferry, or another legitimate route. Record where you arrived and keep your return dock accessible. Find Academy Meadows, Skyberry Thickets or Unicorn Wildwood first. The island is intended to be accessible in Newbie, but a working return route must be confirmed before this chapter ships.", "Quest task: be present in Unicorn Island. The task does not distinguish travel methods."]
+	quest.544D7A0300000003.title: "Meet the Herd"
+	quest.544D7A0300000003.quest_desc: ["Explore Academy Meadows, Ember Highlands, Skyberry Thickets, Unicorn Wildwood or Whispering Willows for wild unicorns. Their magic is hidden until your personal bond awakens. Choose a companion you like; you do not need a unicorn of every element. Spawn eggs are not a survival requirement. Unicorns do not breed; return to the wild herds if you want another.", "Quest task: look directly at a unicorn so FTB can register an observation."]
+	quest.544D7A0300000004.title: "A Friend of My Own"
+	quest.544D7A0300000004.quest_desc: ["Approach a wild adult unicorn with an empty hand and mount it as with a SWEM horse; keep trying after being bucked off until it accepts you. Confirm tame status and ownership rather than assuming one ride is enough. From here, use the same unicorn for your bond milestones. Ordinary SWEM husbandry is covered in But I Want to Be a Horse Girl.", "Quest task: the tame-animal advancement for a unicorn; this uses the native SWEM tame trigger, not a manual check."]
+	quest.544D7A0300000005.title: "Open Your Heart"
+	quest.544D7A0300000005.quest_desc: ["Sneak-interact with your tamed unicorn to open its inherited SWEM inventory. Search SWEM in JEI for bridle, blanket, saddle and girth strap; fit them in that order for safe steering and riding. While riding, open the Unicorn Screen (default B; check Controls > Unicorn Academy). This is your in-game reference: bond, magic energy, hoverable Powers and the Fairy Gemstone slot. Use it throughout the chapter; do not confuse SWEM affinity with magical bond.", "Quest task: obtain the purple western saddle shown here (see its JEI recipe). Any compatible tack works for riding; the purple saddle is just the acquisition milestone. The task does not verify equipping."]
+	quest.544D7A0300000006.title: "Brushing Up"
+	quest.544D7A0300000006.quest_desc: ["Find the SWEM Brush recipe in JEI. Brush your unicorn while standing beside it; native bond gain is 10 with a 400-tick cooldown. SWEM grooming also has its own affinity limits. Care for your companion between rides; remove its bridle while it is resting so ordinary SWEM feeding is not blocked.", "Quest task: obtain a SWEM Brush, not proof of brushing."]
+	quest.544D7A0300000007.title: "A Berry Special Treat"
+	quest.544D7A0300000007.quest_desc: ["Find Sky Berry bushes in Academy Meadows, Skyberry Thickets and Unicorn Wildwood. Harvest mature bushes, replant berries and keep a renewable patch. Feed a berry to your unicorn: it heals 2 HP, restores a quarter of maximum magic energy and gives 16 bond XP when the feed cooldown permits. Ordinary feeding earns 8 bond XP per 200 ticks; berry restoration is separate from magical awakening. Keep ordinary SWEM food and water available too.", "Quest task: acquire Sky Berries, not proof of feeding."]
+	quest.544D7A0300000008.title: "Happy Trails"
+	quest.544D7A0300000008.quest_desc: ["Ride your equipped unicorn across safe terrain and explore new chunks. Native magical bond gains 2 XP per 16 ridden blocks and 5 for a newly ridden chunk. Ride, brush and feed over time; inspect your own bond in the Unicorn Screen. Native training and magical bond are separate systems.", "Quest task: mount a unicorn; the native started-riding advancement verifies the vehicle type. It does not measure distance or XP. Follow the riding instructions above to grow your bond."]
+	quest.544D7A0300000009.title: "The Magic Awakens"
+	quest.544D7A0300000009.quest_desc: ["Grow the bond with one unicorn to level 5. Each next level costs 50 times the next level; 750 total XP reaches awakening. The horn and bond markings reveal its element and powers. Energy is normally 100 maximum and regenerates 2 per second after awakening. The displayed unlock levels matter: wild unicorns receive their own random subset of abilities and schedules.", "Quest task: interact with a unicorn using a SWEM Brush and with a unicorn using Sky Berries. These two native interaction milestones teach ways to grow bond. They do not certify successful bond XP, the same unicorn, or level 5; check your own bond in the Unicorn Screen before attempting magic."]
+	quest.544D7A030000000A.title: "My First Magic"
+	quest.544D7A030000000A.quest_desc: ["Mount your awakened unicorn. In Controls > Unicorn Academy, bind Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V); B opens the Unicorn Screen. Cycle to a power listed as unlocked, aim at a suitable safe target, cast and watch the energy and cooldown. A refused cast is not success. Some sustained abilities toggle off with a second cast. Practice the power your unicorn actually knows; no specific element is required.", "Guide acknowledgement only; FTB does not verify a successful cast."]
+	quest.544D7A030000000B.title: "A Little Light"
+	quest.544D7A030000000B.quest_desc: ["Optional light route. Read Powers in the Unicorn Screen for your unicorn's actual unlocks. Use Guiding Light for temporary illumination, Light Flash or Focused Flash for hostile targets, and Rainbow Light Bridge to aim at a destination from above then ride the temporary arc. Light Shield absorbs a finite number of hits; Rainbow Vision reveals nearby treasures and tracks; Rainbow Starfall damages hostiles and gives nearby allies buffs. Try any one unlocked light spell; do not collect all seven. Longer bridges cost more and expire.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
+	quest.544D7A030000000C.title: "Green Magic"
+	quest.544D7A030000000C.quest_desc: ["Optional plant route. Use Plant Growth on a suitable crop or sapling to accelerate growth; Vine Manipulation can hold an enemy or move an eligible item or small animal. Plant Resizing grows selected plants or removes eligible obstacles, Vine Barrier makes a temporary wall, and All-Seeing Butterfly provides temporary remote scouting. Check Powers for the actual unlock schedule. Use one unlocked plant spell on your own land; temporary constructs are not harvested materials.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
+	quest.544D7A030000000D.title: "Let It Snow"
+	quest.544D7A030000000D.quest_desc: ["Optional ice route. Ground Freeze frosts water and ground, Ice and Snow Blast slows a target, Ice Wall creates temporary protection, and Ice Trail makes a temporary rideable path over gaps and water. Cold, rain and night affect the trail's lifespan. Time Freeze immobilizes eligible creatures, not global time or bosses. Read your Powers and try any one unlocked ice spell; keep clear of other players' structures.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
+	quest.544D7A030000000E.title: "Under the Sea"
+	quest.544D7A030000000E.quest_desc: ["Optional water route. Water Creation makes temporary terrain water and can fill an empty bucket or glass bottle held in hand; Water Manipulation gathers an orb, then throws it on another cast or attack. Water Shield absorbs limited hits. Air Bubble refills air and grants Water Breathing while active; look up or down to rise or dive. Read the Powers list and practice any one unlocked water spell safely, away from valuable builds.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
+	quest.544D7A030000000F.title: "Some Like It Hot"
+	quest.544D7A030000000F.quest_desc: ["Optional fire route. Fireball burns enemies, Red-Hot Hooves melts and scorches, Wall of Fire repels enemies, Pillar of Fire launches them, and Super Fiery Speed boosts movement while active. Read your unicorn's Powers for actual unlocks. Practice any one unlocked fire spell in a clear safe area; do not use destructive effects near friends or fragile buildings. Toggle sustained magic off when finished.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
+	quest.544D7A0300000010.title: "Riding the Storm"
+	quest.544D7A0300000010.quest_desc: ["Optional weather route. Thunder and Lightning strikes a target, Weather Manipulation summons a local cloud, Miniature Tornado moves enemies and items, and Thunder Shockwave stuns nearby hostiles. Flying Lightning gives temporary mounted flight; look up or down to climb or dive and land before the effect ends. This is not permanent weather control. Read Powers and try one unlocked weather spell in a safe space.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
+	quest.544D7A0300000011.title: "A Bond Beyond Words"
+	quest.544D7A0300000011.quest_desc: ["Keep riding, grooming and feeding until your own bond with a unicorn reaches level 8, normally 1800 total XP. Additional powers may unlock on the way; their cost falls by 4% per level beyond the assigned unlock up to a 25% discount, and power increases. This is the native Fairy Gemstone equipment threshold. You do not need all six elements.", "Guide acknowledgement only: the native gemstone slot enforces bond 8, not this quest."]
+	quest.544D7A0300000012.title: "A Spark of Fairy Magic"
+	quest.544D7A0300000012.quest_desc: ["The Fairy Gemstone belongs in the dedicated slot in the Unicorn Screen. It grants wings while equipped; it is recoverable equipment rather than a permanent consumed unlock. The pinned mod has no established survival recipe or loot route, so this optional acquisition quest is held until TMM establishes a legitimate source. Do not use Creative or commands to obtain it for progression.", "Quest task: obtain the actual gemstone. The acquisition route remains a tracked pack-design blocker; this branch is optional and does not gate the capstone."]
+	quest.544D7A0300000013.title: "Spread Your Wings"
+	quest.544D7A0300000013.quest_desc: ["At bond 8 or higher, open the Unicorn Screen and equip the Fairy Gemstone in its own slot. Bind Fairy Wings (default Y) to deploy or retract; bind SWEM Flight (default J) to take off, Space rises and Shift dives. Practice close to the ground, land safely, and keep your gemstone. Retracting wings in flight gives brief Slow Falling, not permanent immunity. Separate inherited SWEM armor-based flight is taught in the horse chapter; it does not prove fairy-wing flight.", "Quest task: mount a unicorn with its Fairy Wings deployed; the native player predicate checks the ridden unicorn's saved wings flag. It does not verify sustained flight. Practice taking off and landing using the controls above. Gemstone survival acquisition remains held."]
+	quest.544D7A0300000014.title: "Friends Forever"
+	quest.544D7A0300000014.quest_desc: ["Reach the maximum personal bond of 10 with a unicorn: normally 2750 total XP. Continue your care and exploration, use the Unicorn Screen to see every power your friend has unlocked, and enjoy its strongest abilities. Wild unicorns can have different power sets. Fairy wings and element demonstrations are optional branches, not requirements for this capstone. Your native bond grows even when global Newbie MXP stays zero.", "Guide acknowledgement only: read your own bond in the Unicorn Screen. FTB does not certify level 10."]
+	quest.544D7A0300000015.title: "Homeward Bound"
+	quest.544D7A0300000015.quest_desc: ["Return to the paired ferry dock you arrived at, board beneath open sky and wait for safe destination preparation. Record the route home. The island-side generation and safe return path require pack verification; do not assume a loose ferry item is obtainable. Before bringing your unicorn across dimensions, check the verified transport route in the next horse chapter. This optional lesson is held until the route works for Newbie players.", "Quest task: actually change dimensions from Unicorn Island to the Overworld, using any legal route. This does not verify travel aboard a ferry specifically. A working return route remains a pack QA requirement."]
+	quest.544D305000100001.title: "Chapter Overview"
+	quest.544D305000100001.quest_desc: ["An introduction to Draconic Evolution in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
+	quest.544D305000200001.title: "Chapter Overview"
+	quest.544D305000200001.quest_desc: ["An introduction to ProjectE in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
 	quest.544DB1000000000D.title: "ProjectE Energy Converters"
 	quest.544DB1000000000D.quest_desc: ["ProjectE Energy Converters bridges EMC with FE and supported energy systems. Find its conversion blocks through JEI when available; follow the actual ProjectE and Project Expansion recipe gates and check the configured conversion ratios before use. This guide grants no converter and does not bypass any gate."]
+	quest.544D305000300001.title: "Chapter Overview"
+	quest.544D305000300001.quest_desc: ["An introduction to Replication in Too Much Magic.", "This chapter's full questline is still being written. This optional overview does not unlock or gate any other chapter."]
+	task.544D4D1200000001.title: "Any Log or Stem"
+	task.544D7A0400000001.title: "Read the ferry travel guide"
+	task.544D7A0400000002.title: "Visit Unicorn Island"
+	task.544D7A0400000003.title: "Look directly at a unicorn"
+	task.544D7A0400000004.title: "Tame a unicorn"
+	task.544D7A0400000005.title: "Obtain a purple western saddle"
+	task.544D7A0400000006.title: "Obtain a brush"
+	task.544D7A0400000007.title: "Obtain Sky Berries"
+	task.544D7A0400000008.title: "Ride a unicorn"
+	task.544D7A0400000009.title: "Brush and feed Sky Berries to unicorns"
+	task.544D7A040000000A.title: "Read the casting controls and practice guide"
+	task.544D7A040000000B.title: "Read the light magic guide"
+	task.544D7A040000000C.title: "Read the plant magic guide"
+	task.544D7A040000000D.title: "Read the ice magic guide"
+	task.544D7A040000000E.title: "Read the water magic guide"
+	task.544D7A040000000F.title: "Read the fire magic guide"
+	task.544D7A0400000010.title: "Read the weather magic guide"
+	task.544D7A0400000011.title: "Read the bond level 8 guide"
+	task.544D7A0400000012.title: "Obtain a Fairy Gemstone (survival source pending)"
+	task.544D7A0400000013.title: "Ride a unicorn with deployed fairy wings"
+	task.544D7A0400000014.title: "Read the maximum bond guide"
+	task.544D7A0400000015.title: "Return from Unicorn Island to the Overworld"
+	task.544D801000400000.title: "Any Plank"
+	task.544D801000600000.title: "One Stone Tool Material"
+	reward.544D709000100001.title: "Graduate to Normie"
+	reward.544D702001500002.title: "Akashic Tome and Two Steaks"
+	reward.544D820500000005.title: "16 Coins for a Bundle Scroll"
+	reward.544D820600000001.title: "Choose a Sleeping Bag"
+	reward_table.544D820600000002.title: "Choose a Sleeping Bag"
+	reward.544D820500000009.title: "Confirm for Myself"
+	reward.544D82050000000A.title: "Confirm for Myself"
+	reward.544D820700000001.title: "White Sleeping Bag"
+	reward.544D820700000002.title: "Orange Sleeping Bag"
+	reward.544D820700000003.title: "Magenta Sleeping Bag"
+	reward.544D820700000004.title: "Light Blue Sleeping Bag"
+	reward.544D820700000005.title: "Yellow Sleeping Bag"
+	reward.544D820700000006.title: "Lime Sleeping Bag"
+	reward.544D820700000007.title: "Pink Sleeping Bag"
+	reward.544D820700000008.title: "Gray Sleeping Bag"
+	reward.544D820700000009.title: "Light Gray Sleeping Bag"
+	reward.544D82070000000A.title: "Cyan Sleeping Bag"
+	reward.544D82070000000B.title: "Purple Sleeping Bag"
+	reward.544D82070000000C.title: "Blue Sleeping Bag"
+	reward.544D82070000000D.title: "Brown Sleeping Bag"
+	reward.544D82070000000E.title: "Green Sleeping Bag"
+	reward.544D82070000000F.title: "Red Sleeping Bag"
+	reward.544D820700000010.title: "Black Sleeping Bag"
 	reward_table.544D7A0000000002.title: "Choose Your Home"
 	reward.544D7A0000000001.title: "Choose Your Home"
 	reward.544D7A1000000001.title: "Generic Starter House"
-	reward.544D7A1000000002.title: "Adventurer's Inn"
-	reward.544D7A1000000003.title: "Arcane Forge"
-	reward.544D7A1000000004.title: "Arcane Sanctum"
-	reward.544D7A1000000005.title: "Castaway's Retreat"
-	reward.544D7A1000000006.title: "Celestial Observatory"
-	reward.544D7A1000000007.title: "Chromatic Manor"
-	reward.544D7A1000000008.title: "Dark Citadel"
-	reward.544D7A1000000009.title: "Dwarven Foundry"
-	reward.544D7A100000000A.title: "Elven Garden"
-	reward.544D7A100000000B.title: "Farmer's Homestead"
-	reward.544D7A100000000C.title: "Hearthkeeper"
-	reward.544D7A100000000D.title: "Mage's Academy"
-	reward.544D7A100000000E.title: "Summoner's Lodge"
-	reward.544D7A100000000F.title: "Sanguine Temple"
-	reward.544D7A1000000010.title: "Spirit Shrine"
-	reward.544D7A1000000011.title: "Witch's Cottage"
-	reward.544D7A1000000012.title: "Witch's Manor"
-	reward.544D7A1000000013.title: "Wizard's Tower"
-	chapter.544D7A0100000000.title: "Friendship is Magic"
-	chapter.544D7A0100000000.chapter_subtitle: ["Unicorn Academy - a guide to bonded magic"]
-	quest.544D7A0300000001.title: "All Aboard!"
-	quest.544D7A0300000001.quest_desc: ["Look for a naturally generated Magical Ferry near Overworld beaches, rivers or oceans. Interact to board beneath open sky; wait for its wings and countdown. Sneak to dismount before departure. If it cannot find a safe dock, it refuses to fly. You do not need a crafted ferry. This is the optional travel lesson; entering the island another legitimate way can also start your adventure.", "Quest task: read this travel guide and acknowledge it. This does not verify boarding."]
-	task.544D7A0400000001.title: "Read the ferry travel guide"
-	quest.544D7A0300000002.title: "A Whole New Island"
-	quest.544D7A0300000002.quest_desc: ["Travel to Unicorn Island using a working native ferry, or another legitimate route. Record where you arrived and keep your return dock accessible. Find Academy Meadows, Skyberry Thickets or Unicorn Wildwood first. The island is intended to be accessible in Newbie, but a working return route must be confirmed before this chapter ships.", "Quest task: be present in Unicorn Island. The task does not distinguish travel methods."]
-	task.544D7A0400000002.title: "Visit Unicorn Island"
-	quest.544D7A0300000003.title: "Meet the Herd"
-	quest.544D7A0300000003.quest_desc: ["Explore Academy Meadows, Ember Highlands, Skyberry Thickets, Unicorn Wildwood or Whispering Willows for wild unicorns. Their magic is hidden until your personal bond awakens. Choose a companion you like; you do not need a unicorn of every element. Spawn eggs are not a survival requirement. Unicorns do not breed; return to the wild herds if you want another.", "Quest task: look directly at a unicorn so FTB can register an observation."]
-	task.544D7A0400000003.title: "Look directly at a unicorn"
-	quest.544D7A0300000004.title: "A Friend of My Own"
-	quest.544D7A0300000004.quest_desc: ["Approach a wild adult unicorn with an empty hand and mount it as with a SWEM horse; keep trying after being bucked off until it accepts you. Confirm tame status and ownership rather than assuming one ride is enough. From here, use the same unicorn for your bond milestones. Ordinary SWEM husbandry is covered in But I Want to Be a Horse Girl.", "Quest task: the tame-animal advancement for a unicorn; this uses the native SWEM tame trigger, not a manual check."]
-	task.544D7A0400000004.title: "Tame a unicorn"
-	quest.544D7A0300000005.title: "Open Your Heart"
-	quest.544D7A0300000005.quest_desc: ["Sneak-interact with your tamed unicorn to open its inherited SWEM inventory. Search SWEM in JEI for bridle, blanket, saddle and girth strap; fit them in that order for safe steering and riding. While riding, open the Unicorn Screen (default B; check Controls > Unicorn Academy). This is your in-game reference: bond, magic energy, hoverable Powers and the Fairy Gemstone slot. Use it throughout the chapter; do not confuse SWEM affinity with magical bond.", "Quest task: obtain the purple western saddle shown here (see its JEI recipe). Any compatible tack works for riding; the purple saddle is just the acquisition milestone. The task does not verify equipping."]
-	task.544D7A0400000005.title: "Obtain a purple western saddle"
-	quest.544D7A0300000006.title: "Brushing Up"
-	quest.544D7A0300000006.quest_desc: ["Find the SWEM Brush recipe in JEI. Brush your unicorn while standing beside it; native bond gain is 10 with a 400-tick cooldown. SWEM grooming also has its own affinity limits. Care for your companion between rides; remove its bridle while it is resting so ordinary SWEM feeding is not blocked.", "Quest task: obtain a SWEM Brush, not proof of brushing."]
-	task.544D7A0400000006.title: "Obtain a brush"
-	quest.544D7A0300000007.title: "A Berry Special Treat"
-	quest.544D7A0300000007.quest_desc: ["Find Sky Berry bushes in Academy Meadows, Skyberry Thickets and Unicorn Wildwood. Harvest mature bushes, replant berries and keep a renewable patch. Feed a berry to your unicorn: it heals 2 HP, restores a quarter of maximum magic energy and gives 16 bond XP when the feed cooldown permits. Ordinary feeding earns 8 bond XP per 200 ticks; berry restoration is separate from magical awakening. Keep ordinary SWEM food and water available too.", "Quest task: acquire Sky Berries, not proof of feeding."]
-	task.544D7A0400000007.title: "Obtain Sky Berries"
-	quest.544D7A0300000008.title: "Happy Trails"
-	quest.544D7A0300000008.quest_desc: ["Ride your equipped unicorn across safe terrain and explore new chunks. Native magical bond gains 2 XP per 16 ridden blocks and 5 for a newly ridden chunk. Ride, brush and feed over time; inspect your own bond in the Unicorn Screen. Native training and magical bond are separate systems.", "Quest task: mount a unicorn; the native started-riding advancement verifies the vehicle type. It does not measure distance or XP. Follow the riding instructions above to grow your bond."]
-	task.544D7A0400000008.title: "Ride a unicorn"
-	quest.544D7A0300000009.title: "The Magic Awakens"
-	quest.544D7A0300000009.quest_desc: ["Grow the bond with one unicorn to level 5. Each next level costs 50 times the next level; 750 total XP reaches awakening. The horn and bond markings reveal its element and powers. Energy is normally 100 maximum and regenerates 2 per second after awakening. The displayed unlock levels matter: wild unicorns receive their own random subset of abilities and schedules.", "Quest task: interact with a unicorn using a SWEM Brush and with a unicorn using Sky Berries. These two native interaction milestones teach ways to grow bond. They do not certify successful bond XP, the same unicorn, or level 5; check your own bond in the Unicorn Screen before attempting magic."]
-	task.544D7A0400000009.title: "Brush and feed Sky Berries to unicorns"
-	quest.544D7A030000000A.title: "My First Magic"
-	quest.544D7A030000000A.quest_desc: ["Mount your awakened unicorn. In Controls > Unicorn Academy, bind Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V); B opens the Unicorn Screen. Cycle to a power listed as unlocked, aim at a suitable safe target, cast and watch the energy and cooldown. A refused cast is not success. Some sustained abilities toggle off with a second cast. Practice the power your unicorn actually knows; no specific element is required.", "Guide acknowledgement only; FTB does not verify a successful cast."]
-	task.544D7A040000000A.title: "Read the casting controls and practice guide"
-	quest.544D7A030000000B.title: "A Little Light"
-	quest.544D7A030000000B.quest_desc: ["Optional light route. Read Powers in the Unicorn Screen for your unicorn's actual unlocks. Use Guiding Light for temporary illumination, Light Flash or Focused Flash for hostile targets, and Rainbow Light Bridge to aim at a destination from above then ride the temporary arc. Light Shield absorbs a finite number of hits; Rainbow Vision reveals nearby treasures and tracks; Rainbow Starfall damages hostiles and gives nearby allies buffs. Try any one unlocked light spell; do not collect all seven. Longer bridges cost more and expire.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
-	task.544D7A040000000B.title: "Read the light magic guide"
-	quest.544D7A030000000C.title: "Green Magic"
-	quest.544D7A030000000C.quest_desc: ["Optional plant route. Use Plant Growth on a suitable crop or sapling to accelerate growth; Vine Manipulation can hold an enemy or move an eligible item or small animal. Plant Resizing grows selected plants or removes eligible obstacles, Vine Barrier makes a temporary wall, and All-Seeing Butterfly provides temporary remote scouting. Check Powers for the actual unlock schedule. Use one unlocked plant spell on your own land; temporary constructs are not harvested materials.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
-	task.544D7A040000000C.title: "Read the plant magic guide"
-	quest.544D7A030000000D.title: "Let It Snow"
-	quest.544D7A030000000D.quest_desc: ["Optional ice route. Ground Freeze frosts water and ground, Ice and Snow Blast slows a target, Ice Wall creates temporary protection, and Ice Trail makes a temporary rideable path over gaps and water. Cold, rain and night affect the trail's lifespan. Time Freeze immobilizes eligible creatures, not global time or bosses. Read your Powers and try any one unlocked ice spell; keep clear of other players' structures.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
-	task.544D7A040000000D.title: "Read the ice magic guide"
-	quest.544D7A030000000E.title: "Under the Sea"
-	quest.544D7A030000000E.quest_desc: ["Optional water route. Water Creation makes temporary terrain water and can fill an empty bucket or glass bottle held in hand; Water Manipulation gathers an orb, then throws it on another cast or attack. Water Shield absorbs limited hits. Air Bubble refills air and grants Water Breathing while active; look up or down to rise or dive. Read the Powers list and practice any one unlocked water spell safely, away from valuable builds.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
-	task.544D7A040000000E.title: "Read the water magic guide"
-	quest.544D7A030000000F.title: "Some Like It Hot"
-	quest.544D7A030000000F.quest_desc: ["Optional fire route. Fireball burns enemies, Red-Hot Hooves melts and scorches, Wall of Fire repels enemies, Pillar of Fire launches them, and Super Fiery Speed boosts movement while active. Read your unicorn's Powers for actual unlocks. Practice any one unlocked fire spell in a clear safe area; do not use destructive effects near friends or fragile buildings. Toggle sustained magic off when finished.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
-	task.544D7A040000000F.title: "Read the fire magic guide"
-	quest.544D7A0300000010.title: "Riding the Storm"
-	quest.544D7A0300000010.quest_desc: ["Optional weather route. Thunder and Lightning strikes a target, Weather Manipulation summons a local cloud, Miniature Tornado moves enemies and items, and Thunder Shockwave stuns nearby hostiles. Flying Lightning gives temporary mounted flight; look up or down to climb or dive and land before the effect ends. This is not permanent weather control. Read Powers and try one unlocked weather spell in a safe space.", "Optional guide acknowledgement; no cast or specific unicorn element is verified."]
-	task.544D7A0400000010.title: "Read the weather magic guide"
-	quest.544D7A0300000011.title: "A Bond Beyond Words"
-	quest.544D7A0300000011.quest_desc: ["Keep riding, grooming and feeding until your own bond with a unicorn reaches level 8, normally 1800 total XP. Additional powers may unlock on the way; their cost falls by 4% per level beyond the assigned unlock up to a 25% discount, and power increases. This is the native Fairy Gemstone equipment threshold. You do not need all six elements.", "Guide acknowledgement only: the native gemstone slot enforces bond 8, not this quest."]
-	task.544D7A0400000011.title: "Read the bond level 8 guide"
-	quest.544D7A0300000012.title: "A Spark of Fairy Magic"
-	quest.544D7A0300000012.quest_desc: ["The Fairy Gemstone belongs in the dedicated slot in the Unicorn Screen. It grants wings while equipped; it is recoverable equipment rather than a permanent consumed unlock. The pinned mod has no established survival recipe or loot route, so this optional acquisition quest is held until TMM establishes a legitimate source. Do not use Creative or commands to obtain it for progression.", "Quest task: obtain the actual gemstone. The acquisition route remains a tracked pack-design blocker; this branch is optional and does not gate the capstone."]
-	task.544D7A0400000012.title: "Obtain a Fairy Gemstone (survival source pending)"
-	quest.544D7A0300000013.title: "Spread Your Wings"
-	quest.544D7A0300000013.quest_desc: ["At bond 8 or higher, open the Unicorn Screen and equip the Fairy Gemstone in its own slot. Bind Fairy Wings (default Y) to deploy or retract; bind SWEM Flight (default J) to take off, Space rises and Shift dives. Practice close to the ground, land safely, and keep your gemstone. Retracting wings in flight gives brief Slow Falling, not permanent immunity. Separate inherited SWEM armor-based flight is taught in the horse chapter; it does not prove fairy-wing flight.", "Quest task: mount a unicorn with its Fairy Wings deployed; the native player predicate checks the ridden unicorn's saved wings flag. It does not verify sustained flight. Practice taking off and landing using the controls above. Gemstone survival acquisition remains held."]
-	task.544D7A0400000013.title: "Ride a unicorn with deployed fairy wings"
-	quest.544D7A0300000014.title: "Friends Forever"
-	quest.544D7A0300000014.quest_desc: ["Reach the maximum personal bond of 10 with a unicorn: normally 2750 total XP. Continue your care and exploration, use the Unicorn Screen to see every power your friend has unlocked, and enjoy its strongest abilities. Wild unicorns can have different power sets. Fairy wings and element demonstrations are optional branches, not requirements for this capstone. Your native bond grows even when global Newbie MXP stays zero.", "Guide acknowledgement only: read your own bond in the Unicorn Screen. FTB does not certify level 10."]
-	task.544D7A0400000014.title: "Read the maximum bond guide"
-	quest.544D7A0300000015.title: "Homeward Bound"
-	quest.544D7A0300000015.quest_desc: ["Return to the paired ferry dock you arrived at, board beneath open sky and wait for safe destination preparation. Record the route home. The island-side generation and safe return path require pack verification; do not assume a loose ferry item is obtainable. Before bringing your unicorn across dimensions, check the verified transport route in the next horse chapter. This optional lesson is held until the route works for Newbie players.", "Quest task: actually change dimensions from Unicorn Island to the Overworld, using any legal route. This does not verify travel aboard a ferry specifically. A working return route remains a pack QA requirement."]
-	task.544D7A0400000015.title: "Return from Unicorn Island to the Overworld"
+	reward.544D7A1000000002.title: "Adventurer's Inn · Brewery, Sweet Cakes, Skills"
+	reward.544D7A1000000003.title: "Arcane Forge · Forbidden \\& Arcanus, Reliquary"
+	reward.544D7A1000000004.title: "Arcane Sanctum · Primal Magick, Totemic"
+	reward.544D7A1000000005.title: "Castaway's Retreat · Fishing, Beachparty"
+	reward.544D7A1000000006.title: "Celestial Observatory · Astral Sorcery, Aura Cascade"
+	reward.544D7A1000000007.title: "Chromatic Manor · Pastel, Hex Casting"
+	reward.544D7A1000000008.title: "Dark Citadel · Goety, Eidolon, Tombstone"
+	reward.544D7A1000000009.title: "Dwarven Foundry · Embers, Theurgy"
+	reward.544D7A100000000A.title: "Elven Garden · Botania, Feywild"
+	reward.544D7A100000000B.title: "Farmer's Homestead · Farm \\& Charm, Bakery, SWEM"
+	reward.544D7A100000000C.title: "Hearthkeeper · Roots, Furniture"
+	reward.544D7A100000000D.title: "Mage's Academy · Iron’s Spells, Scriptor, Inkbound"
+	reward.544D7A100000000E.title: "Summoner's Lodge · Occultism, Psi"
+	reward.544D7A100000000F.title: "Sanguine Temple · Neo Vitae, Mahou, EvilCraft"
+	reward.544D7A1000000010.title: "Spirit Shrine · Malum"
+	reward.544D7A1000000011.title: "Witch's Cottage · Enchanted, HerbalBrews"
+	reward.544D7A1000000012.title: "Witch's Manor · Witchery, Hexerei"
+	reward.544D7A1000000013.title: "Wizard's Tower · Ars Nouveau"
 }

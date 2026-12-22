@@ -54,44 +54,53 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
             raise ValueError(f"Duplicate layout title {ch} / {title}")
         result[ch][title] = (x, y)
 
-    # Six-node first-magic spine, optional vanilla survival/research branches,
-    # and an independent personal Newbie-to-Normie graduation choice.
-    intro = {
-        "Welcome to Too Much Magic": (-16, 0),
-        "Choose Your Magic Controls": (-16, -8),
-        "I'm Ready for Regular Mode": (12, -8),
-        "Punch a Tree": (-12, 0),
-        "Make a Crafting Table": (-8, 0),
-        "Make a Wooden Pickaxe": (-8, 8),
-        "Gather Stone": (-4, 8),
-        "Upgrade to Stone": (0, 8),
-        "A Place for Your Things": (-12, 12),
-        "Light the Furnace": (-4, 12),
-        "Find Your First Iron": (4, 8),
-        "Iron Pickaxe": (8, 8),
-        "Begin a Library": (-8, -8),
-        "Build a Bookshelf": (-4, -8),
-        "Pick Your First Magic": (-4, 0),
-        "Find an Everyday Magical Shortcut": (0, 0),
-        "Try a First Spell or Ritual": (4, 0),
-        "A Little Protection": (12, 12),
-        "Take Your Magic Into the World": (0, -8),
-        "The Rest of the Pack Is Yours": (8, 0),
-    }
-    for title, xy in intro.items():
-        put("Getting Started", title, *xy)
+    # Both skips are roots. Lines show access to the shared reward page only.
+    # The lower magic branch and the Vanilla material milestones are independent.
+    put("Information", "Welcome to Too Much Magic", -12, -6)
+    put("Information", "Magic Instead \u2022 EMI", -8, -6)
+    put("Information", "Being a Newbie", -4, -6)
+    put("Information", "Choose Your Destiny", 0, -6)
+    put("Information", "Making Money", -12, -2)
+    put("Information", "The Magic Market", -8, -2)
+    put("Information", "Bounty Boards", -4, -2)
+    put("Information", "Curious Purchases", 0, -2)
+    put("Information", "Your First Bag", -12, 2)
+    put("Information", "Playing Together", -8, 2)
+    put("Information", "A Dangerous World", -4, 2)
+    put("Information", "Food and Physiology", 0, 2)
+    put("Information", "Put me in Coach!", 6, -4)
+    put("Information", "I'm ready to play!", 6, 0)
+    put("Information", "Graduation", 11, -2)
+    put("Information", "Claim Your Starter Supplies", -12, -11)
+    put("Information", "Rest Easy", -8, -11)
+    put("Information", "Choose Your Magic Controls", -4, -11)
+    put("Information", "Pick Your First Magic", -12, 7)
+    put("Information", "Find an Everyday Magical Shortcut", -8, 7)
+    put("Information", "Try a First Spell or Ritual", -4, 7)
+    put("Information", "The Rest of the Pack Is Yours", 0, 7)
+    put("Information", "Take Your Magic Into the World", -8, 11)
+    put("Vanilla", "Punch a Tree", -12, 0)
+    put("Vanilla", "Make a Crafting Table", -8, 0)
+    put("Vanilla", "Wooden Materials", -12, -5)
+    put("Vanilla", "Gather Stone", -4, 0)
+    put("Vanilla", "Stone Materials", -8, -5)
+    put("Vanilla", "A Place for Your Things", -8, 5)
+    put("Vanilla", "Light the Furnace", 0, 5)
+    put("Vanilla", "Find Your First Iron", 0, 0)
+    put("Vanilla", "Iron Materials", 0, -5)
+    put("Vanilla", "A Little Protection", 4, 0)
+    put("Vanilla", "Begin a Library", -4, 5)
+    put("Vanilla", "Build a Bookshelf", -4, 9)
+    put("Vanilla", "Diamond", 5, -5)
 
-    # Five freely browsable Informational clusters: books, controls, inventory,
-    # comfort/survival and useful magic. The central starter claim is personal.
+    # The remaining tips are independent references.
     tips = [
         ("Tips & Tricks Index", 0, 0),
-        ("Find Recipes with JEI", -20, -10),
         ("Identify Blocks with Jade", -16, -10),
         ("Sort Your Inventory", -20, 6),
         ("Use Crafting Tweaks", -16, 6),
         ("Search the Controls Screen", 12, -10),
         ("Gather Your Guidebooks", -12, -10),
-        ("Curios and Portable Bags", -8, 6),
         ("Claim Your Base", 12, 6),
         ("Understand Lootr Chests", 16, 6),
         ("Plan for Death", 20, 6),
@@ -99,12 +108,10 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
         ("Resolve Recipe Conflicts", -12, 6),
         ("Understand Character Growth", -12, 19),
         ("Zoom and Overlay Controls", 16, -10),
-        ("Use the Quest Shop", -8, 19),
         ("Smelt Without Fuel: Scriptor Lectern", -4, 19),
         ("Double Raw Ore: Occultism or Mahou?", 0, 19),
         ("Need Early Flight? Compare Brooms", 4, 19),
         ("Vengeance Pickaxe: Fortune with a Price", 8, 19),
-        ("Claim Your Starter Supplies", 4, 0),
         ("Comforts: Sleep Away from Home", 12, 10),
         ("AppleSkin: Know When to Eat", -20, -6),
         ("Where Do Ores and Villager Trades Come From?", -16, -6),
@@ -182,7 +189,6 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
         ("Collect Amethyst", 9, 4),
         ("Bring a Water Bucket", 12, 4),
         ("Defend Yourself", 0, 8),
-        ("Upgrade to Diamond Mining", 3, 8),
         ("Reach the Nether for Ingredients", 6, 8),
         ("Gather Ender Pearls", 9, 8),
     ]
@@ -282,8 +288,9 @@ SUBTITLE = {
     **{name: spec["subtitle"] for name, spec in MAGIC.items()},
     "ProjectE": "EMC, Project Expansion and ProjectE Energy Converters.",
     "Artifacts": "Artifacts, Relics and Reliquified Artifacts: equipment, abilities and progression.",
-    "Getting Started": "Start magic after basic crafting; optional survival, research, exploration and personal graduation.",
-    "Tips & Tricks": "Personal starter kit, guides, controls, crafting, survival comfort and useful magical shortcuts.",
+    "Information": "Getting Started • Supplies above, first magic below. Two optional checkmarks on the right end Newbie mode.",
+    "Vanilla": "Optional survival tutorial • Find one diamond to qualify for Graduation in Information.",
+    "Tips & Tricks": "Guides, controls, crafting, survival comfort and useful magical shortcuts.",
     "Food & Fishing": "Farming, fishing, food preparation and modular kitchens.",
     "Alcohol is Magic": "Fermentation, cocktails, tropical bars and beverage effects.",
     "Basic Progression": "Shared resources and tools, plus separate player commodity-selling contracts.",
@@ -331,7 +338,7 @@ def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tup
         item = BY_AUTHOR.get((chapter, title))
         if item is None or not isinstance(item.get("description"), str):
             raise ValueError(f"Missing authored quest description: {chapter} / {title}")
-        description = item["description"].split("\n\n") if chapter in MAGIC or chapter in {"Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
+        description = item["description"].split("\n\n") if chapter in MAGIC or chapter in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
     else:
         title = "Chapter Overview"
         description = [
@@ -468,11 +475,29 @@ def main() -> None:
     # Custom task titles must be emitted into the FTB localization table.
     task_translations = ['\ttask.544D4D1200000001.title: "Any Log or Stem"']
     task_translations += [f'\ttask.{companion_ids["quests"][n["key"]]["task_id"]}.title: {q(n["task_label"])}' for n in companion["quests"]]
+    task_translations += [
+        '\ttask.544D801000400000.title: "Any Plank"',
+        '\ttask.544D801000600000.title: "One Stone Tool Material"',
+        '\treward.544D709000100001.title: "Graduate to Normie"',
+        '\treward.544D702001500002.title: "Akashic Tome and Two Steaks"',
+        '\treward.544D820500000005.title: "16 Coins for a Bundle Scroll"',
+        '\treward.544D820600000001.title: "Choose a Sleeping Bag"',
+        '\treward_table.544D820600000002.title: "Choose a Sleeping Bag"',
+    ]
+    for label_id in ("544D820500000009", "544D82050000000A"):
+        task_translations.append(f'\treward.{label_id}.title: {q("Confirm for Myself")}')
+    for i, color in enumerate("white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black".split(), 1):
+        label = color.replace("_", " ").title() + " Sleeping Bag"
+        task_translations.append(f'\treward.544D8207{i:08X}.title: {q(label)}')
     housing = json.loads((ROOT / "manifest/starter_home_choices.json").read_text(encoding="utf-8"))
+    # The reward is a native selector. Keep the short in-world names intact.
+    def house_title(entry):
+        return entry["title"] + (" · " + entry["focus"] if entry.get("focus") else "")
+
     housing_translations = [
         f'\treward_table.{housing["table_id"]}.title: {q(housing["title"])}',
         f'\treward.{housing["reward_id"]}.title: {q(housing["title"])}',
-        *[f'\treward.{entry["id"]}.title: {q(entry["title"])}' for entry in housing["choices"]],
+        *[f'\treward.{entry["id"]}.title: {q(house_title(entry))}' for entry in housing["choices"]],
     ]
     changes[QUESTDIR / "lang/en_us.snbt"] = "{\n" + "\n".join(group_translations + chapter_translations + all_quest_translations + task_translations + housing_translations) + "\n}\n"
 
@@ -487,7 +512,7 @@ def main() -> None:
         "schema_version": 1,
         "source": "scripts/rebuild_quest_ui.py",
         "source_of_titles": "manifest/quest_content.json and manifest/quest_content_resolved.json",
-        "notes": "Fixed IDs and unified FTB 2101.x locale translations; manual stage-based layouts. Not a Prism client rendering test.",
+        "notes": "Stable signed IDs and authored quest positions. Client rendering pending.",
         "quest_count": len(contents),
         "chapters": len(SPEC["chapters"]),
         "positions": contents,

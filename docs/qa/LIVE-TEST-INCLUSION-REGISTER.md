@@ -2,10 +2,38 @@
 
 ## KubeJS callback repairs for next authorized QA (#1129, #548, #911)
 
-Attempt both scripts from `qa/431-pinned-rhino-callbacks` at `d98ce150bba7fa5eea1b6233862ef38c57be9ec6`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.
+Attempt both scripts from `qa/431-pinned-rhino-callbacks`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.
 
 - **BUG-003 / A13, B07, R10** · Check fresh summoned and natural traders. Expect native offers plus six guaranteed and four distinct rotating offers, usable prices, no Seven Deadly Sins Ring and no duplicates after a reload. Check server logs for provider errors.
 - **BUG-073 / B18** · As an operator in a disposable test world, run `/tmm_structure_registry`. Check the server log for a single sorted, nonempty `TMM_STRUCTURE_REGISTRY_JSON=` result with vanilla and modded IDs and no export error. This command only reads the registry.
+
+## December 22 · Monk hostile practice (Tyr-Progression #185)
+
+Check the additive Classic tags from `fix/185-monk-hostile-tags`. Compare Corpse Fish with zombie after First Light and check a ranged Bonescaller, Jungle Creeper and Netherfish. Preserve the Mushroom Creeper and Spinefish negatives. Check neutral and summoned controls with two players. The relationship exclusions and unclassified thirds require updated Progression. After three eligible unclassified finishes expect three general and one of each base style, no paired or strict credit and no extra MXP. Test across a relog. No gameplay pass yet.
+
+## December 22 · Reactive chest loot (#710, C01/C22)
+
+Include the script from `fix/710-reactive-books`. Check installed hashes and fresh Primal and vanilla chests. An ordinary item first must leave the filter running for a second roll. Preserve configured books, unrelated components and compatible enchantments. Verify no recurring filter errors and no changes to existing inventories. Pinned Rhino and mock rolls passed offline. In-game checks pending.
+
+## December 22 · Adventurers’ Shop (#523, SHOP-QA-02)
+
+Include the catalogue on `fix/adventurers-shop-523`. Check `config/qshop/shops/tmm.json` against the receipt in `manifest/quest_shop_catalog.json`. The pack correction works with Q Shop 1.8.5. Online restocking, daily food and Gateway purchases additionally require a released and pinned Tyr Economy containing [#39](https://github.com/Tyr-Development/Tyr-Economy/pull/39). Do not infer those features from an older JAR. No pin or release is requested here.
+
+- **A** · Run the shop tests and historical preview, validate quests and check the actual installed file. Reconcile a matching #47 export with `scripts/generate_adventurer_shop.py` before accepting effective prices. Check component variants against the actual provider. The old server smoke for `shop.catalog` is historical.
+- **C** · Use a disposable fresh world and a copy of a pre-update world. Check `shop.funds`, `shop.catalog`, `shop.ores` and `shop.loops`. Compare diamond and emerald ore prices to actual stack payouts. Verify plain mining loses coins, the first positive expected standard gem return is Fortune IX, and advanced processing still works. Verify the End gate, insufficient funds, exact debit and delivery, personal wallets, Bundle scroll, 16-penny exchange, modded crops and fish, 16 eggs and rejection of a partial lot. Check vanilla and cooked-food exclusions and the absence of direct Artifact and Relic stock.
+- **C with the new module** · Two connected players must see the same 25 meals at sunrise, including sleep, and seven enchanted items every seven played days. Affected tabs stay visible and empty for 200 ticks. Attempt an old selection while empty, verify no debit, browse a fixed tab, then check live refresh and restart recovery. Verify each offered pearl opens the intended encounter, the 10× recipe charge, and the Nether and blaze-rod gates for blaze. Unpriced or mismatched components must stay off sale.
+
+Q Shop copies templates into the world's `serverconfig/qshop`. For an existing installation, stop the server, back up the world and work on a disposable copy. Run `python3 scripts/upgrade_adventurer_shop.py saved-tmm.json new-tmm.json` on a copy of the shop definition. Compare before replacing only `serverconfig/qshop/shops/tmm.json` in the copy. Keep balances and all other world files. A customized or provider-rewritten file can require manual reconciliation. Never overwrite the live world during testing.
+
+## December 22 · Intro quests (#820, #431, #274)
+
+**Required in the next authorized candidate.** Use the integrated `feature/820-getting-started` source recorded in #820. Verify Information (23), Vanilla (13), Tips & Tricks (30), both intro scripts, the personal advancement functions and the sleeping bag table against the Packwiz index. Uses existing FTB Quests, XMod Compat, KubeJS, Progression, Economy and Prefab pins. The starter home contents are a separate change.
+
+The [November 14 results](../USER-TEST-LEDGER-2026-11-14.md) remain historical. Recheck C-QA08 and `quests.intro`, `quests.starter_path`, `quests.starter_items`, `quests.pouch`. Server and player tests are pending.
+
+- **Server** · Inspect startup and reload logs for script, advancement, reward table and FTB errors. On two fresh players confirm the second personal skip or a personal Diamond graduation enables Regular mode and Core once. Check both orders, relog between checks, split the two checks across teammates, and test Claim All. Shared task progress alone must never change anyone’s mode. With a shared check already ticked, claim Confirm for Myself on its page.
+- **Vanilla save** · Look up Iron Ingot in EMI without owning one. Verify R shows Raw Iron smelting and U shows Iron Pickaxe. Try alternative plank and stone materials. Find a diamond without either skip, then use Graduation. Verify one house per player with a full-inventory retry. Check all titles, icons, lines and visible task names.
+- **Skip save** · Without claiming anything else, read each warning and tick both checks. Confirm immediate graduation and no free Vanilla completions or loot. Find a first magic lesson and the Path screen unaided. Claim the Tome and two steaks, one bag color, and a Curio Bag with the 16-coin Bundle budget. Repeat after death, relog and team join. On an upgraded copy check prior log, starter kit, white bag and house receipts for duplicates.
 
 ## December 20 Prism candidate (#431, #274)
 
@@ -14,6 +42,13 @@ Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with t
 - **Magic quests** · #1126, 25 chapters and 475 quests. C-QA08 covers chapter visibility, names, prerequisites and rewards. The November 14 player passes for `quests.categories` and `quests.localization` remain in the [original ledger](../USER-TEST-LEDGER-2026-11-14.md). Revalidate both against the expanded book.
 - **Progression** · `v0.1.5-dev` at `b7d224603e40b4b91f6a1e3c9cfd0d64753156dc`. All nine Path definitions checked against source. Revalidate Classic challenge ranks, Unlimited advancement gates and Flying Kick, then verify Lich healing and Botania mana repair. Progression #178 and #179 postdate this release and cannot be certified here.
 - **Tyr Prefab** · `v0.1.1-dev` at `decedb6876a971f14263f7ae5b9d55c30c510a7e` with Prefab 1.0.9. Revalidate starter-house choice and placement with the #1080 bounds fix. Rotate a house containing beds and stairs through all four facings, check both bed halves and stair directions, then reload. Preserve the 18-house catalog. Server boot, client launch and gameplay are separate results.
+
+## Inventory tooltip retest for the next Utilities update (#507, BUG-021)
+
+The owner [confirmed the standalone fix](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/507#issuecomment-7927640222) on Dec 21. Track the FTB hover portion of [Thanksgiving C02](THANKSGIVING-QA-2026-11-24.md) separately from EMI and icon rendering. [Tyr Utilities #46](https://github.com/Tyr-Development/Tyr-Utilities/pull/46) carries the change from `fix/45-inventory-book-draw` at `0e01d7356f836f8ce079697737678305b45dc747`. The December 20 pack selects `tmm_safe_spawn` v0.1.3-dev, which lacks this hook. Pack acceptance depends on a verified Utilities release containing that change.
+
+- **A · Integration** — Verify the selected JAR and its hash against the release and `manifest/first-party-runtime.json`. Check client-only registration against Improvable Skills 21.0.2. Enable `inventoryBookFix = true` in `config/tyr-utilities-compatibility.toml` for the candidate and verify its installed value. Remove the standalone fix and trace JARs and disable both tooltip test packs.
+- **C · Player inventory** — With Ctrl released, check the entire Night, Rain and Claim Manager labels and Shift help with FTB Library 2101.1.40. Compare an ordinary item tooltip. Reopen inventory and verify the Book of Skills icon and hover, locked state and unlocked click behavior. Record the exact build and outcome in #507 and #431. No command test is needed.
 
 ## Dec 6 standalone release cutover — pack-only Lich and Monk overlays (#1036/#1045)
 

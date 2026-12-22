@@ -53,7 +53,7 @@ def main():
     matches = [q for q in resolved if q.get("quest_id") == "544D309000100001"]
     assert len(matches) == 1
     newbie = matches[0]
-    assert newbie["title"] == "I'm Ready for Regular Mode"
+    assert newbie["title"] == "Graduation"
     assert newbie["reward"] == {"xp": 5, "command": "tmmnewbie admin graduate {p}", "housing_choice": "544D7A0000000002"}
     assert newbie["team_reward"] is False and newbie["criterion"]["type"] == "checkmark"
     layouts = data("manifest/quest_layouts.json")
@@ -65,7 +65,7 @@ def main():
     intro = read("config/ftbquests/quests/chapters/intro.snbt")
     assert intro.count('id: "544D309000100001"') == 1
     assert 'command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false' in intro
-    assert 'quest.544D309000100001.title: "I\x27m Ready for Regular Mode"' in read("config/ftbquests/quests/lang/en_us.snbt")
+    assert 'quest.544D309000100001.title: "Graduation"' in read("config/ftbquests/quests/lang/en_us.snbt")
 
     from verify_extracted_products import mode
     if mode(ROOT) == "legacy":

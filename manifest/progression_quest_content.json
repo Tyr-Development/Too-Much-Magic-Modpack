@@ -2,6 +2,7 @@
   "schema_version": 1,
   "source": "verified 1.21.1 item IDs and upstream guide descriptions",
   "chapters": [
+    "Vanilla",
     "Basic Progression",
     "Advanced Progression",
     "Endgame Roadmap",
@@ -10,11 +11,12 @@
   ],
   "quest_count": 55,
   "counts": {
-    "Basic Progression": 10,
+    "Basic Progression": 9,
     "Advanced Progression": 9,
     "Endgame Roadmap": 6,
     "A Sufficiently Advanced Magic": 13,
-    "Skills & Factions": 17
+    "Skills & Factions": 17,
+    "Vanilla": 1
   },
   "notes": [
     "Existing Basic Progression sale quests remain intact except repair of previously undefined descriptions.",
@@ -165,21 +167,20 @@
       "layout": null
     },
     {
-      "chapter": "Basic Progression",
-      "title": "Upgrade to Diamond Mining",
+      "chapter": "Vanilla",
+      "title": "Diamond",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:diamond_pickaxe",
-        "count": 1
+        "type": "advancement",
+        "id": "minecraft:story/mine_diamond"
       },
-      "description": "Craft a diamond pickaxe when you are ready to move beyond iron. It is a practical exploration baseline, not a requirement to pursue all magic schools.",
+      "description": "Explore deep caves with an iron pickaxe or better. Mine diamond ore or find a loose diamond in loot. Get one diamond into your inventory for the Diamonds! advancement. A diamond pickaxe is optional.\n\nReturn to Information → Graduation whenever you choose. Keeping the diamond is up to you. I won’t take it as tuition.",
       "reward": {
         "xp": 35,
         "item": "minecraft:golden_carrot",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "equipment",
       "stage": "",
       "layout": null

@@ -42,6 +42,27 @@ class ConversionTests(unittest.TestCase):
             else: candidate['tileEntities'].append(outside)
             with self.subTest(kind=kind),self.assertRaisesRegex(ValueError,kind):
                 validate_construction_bounds(candidate)
+    def test_house_glass_substitution_is_scoped(self):
+        import json
+        names = ["minecraft:glass", "minecraft:red_stained_glass", "minecraft:glass_pane",
+                 "minecraft:blue_stained_glass_pane", "minecraft:tinted_glass",
+                 "neovitae:blood_stained_glass"]
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "windows.nbt"
+            n.File({
+                "DataVersion": n.Int(3955), "size": n.List[n.Int]([len(names), 2, 2]),
+                "palette": n.List[n.Compound]([{"Name": n.String(name)} for name in names]),
+                "blocks": n.List[n.Compound]([
+                    {"pos": n.List[n.Int]([x, 0, 0]), "state": n.Int(x)} for x in range(len(names))
+                ]),
+            }).save(path, gzipped=True)
+            clear = "crystalix:clear_crystalix_glass"
+            for glass, expected in [(None, names), (clear, [clear, clear] + names[2:])]:
+                data, _ = convert(path, "Workshop", 0, "north", window_glass=glass)
+                house = json.loads(gzip.decompress(data))
+                self.assertEqual(house["name"], "Workshop")
+                self.assertEqual([b["blockDomain"] + ":" + b["blockName"] for b in house["blocks"]], expected)
+
     def test_sparse_furnished(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"test.nbt"
@@ -54,4 +75,75 @@ class ConversionTests(unittest.TestCase):
             data,report=convert(p,"Fixture",0,"north")
             self.assertEqual((report["nonair"],report["explicit_air"],report["omitted"],report["block_entities"]),(1,1,16,1))
             self.assertIn(b"Slot:0b",gzip.decompress(data))
+
+class StarterKitTests(unittest.TestCase):
+    def test_equipment_is_the_only_change_to_frozen_houses(self):
+        """Undo only the declared additions and recover the original BUG-059 digests."""
+        import json
+        import sys
+        from convert_structure import offset
+        root = Path(__file__).resolve().parents[3]
+        sys.path.insert(0, str(root / "scripts"))
+        from verify_prefab_catalog_bounds import preserved_content_digest
+
+        kits = json.loads((root / "research/prefab-donors/starter-kits.json").read_text())
+        catalog = root / "config/tyr_prefab"
+        frozen = json.loads((root / "docs/qa/bug059-native-house-bounds/preservation.json").read_text())["houses"]
+        self.assertEqual({"tmm:" + k for k in kits}, set(frozen))
+        for name, plans in kits.items():
+            with self.subTest(house=name):
+                asset = json.loads(gzip.decompress((catalog / (name + ".gz")).read_bytes()))
+                clear = asset["clearSpace"]
+                shape = clear["shape"]
+                size = (shape["width"], shape["height"] + 1, shape["length"])
+                if shape["direction"] in ("east", "west"):
+                    size = size[::-1]
+                anchor, _ = geometry(size, -clear["startingPosition"]["heightOffset"], shape["direction"])
+                blocks = {inverse(b["startingPosition"]): b["blockName"] for b in asset["blocks"]}
+                tiles = asset["tileEntities"]
+                for plan in plans:
+                    point = offset(plan["at"], anchor)
+                    tile, = [t for t in tiles if t["startingPosition"] == point]
+                    kind = "barrel" if "barrel" in plan else "chest"
+                    x, y, z = inverse(point)
+                    self.assertEqual(blocks[x, y, z], kind)
+                    if kind == "chest":
+                        self.assertEqual(blocks[x, y + 1, z], "air")
+                    self.assertTrue(any(
+                        blocks.get((x + dx, y - 1, z + dz), "air") != "air"
+                        and all(blocks.get((x + dx, y + h, z + dz)) == "air" for h in (0, 1))
+                        for dx, dz in ((1, 0), (-1, 0), (0, -1), (0, 1))
+                    ), f"No clear approach to {plan['at']}")
+                    self.assertEqual((tile["entityDomain"], tile["entityName"]), ("minecraft", kind))
+                    data = n.parse_nbt(tile["entityNBTData"])
+                    self.assertEqual([data[k] for k in "xyz"], plan["at"])
+                    self.assertEqual(data["id"], "minecraft:" + kind)
+                    self.assertNotIn("LootTable", data)
+                    items = data["Items"]
+                    slots = [stack["Slot"] for stack in items]
+                    self.assertEqual(len(set(slots)), len(items))
+                    self.assertTrue(all(isinstance(s, n.Byte) and 0 <= s < 27 for s in slots))
+                    for item, count in reversed(plan["items"].items()):
+                        stack = items.pop()
+                        self.assertEqual((str(stack["id"]), int(stack["count"])), (item, count))
+                        self.assertEqual(set(stack), {"Slot", "id", "count"})
+                    if kind == "barrel":
+                        self.assertEqual(json.loads(data["CustomName"]), {"text": plan["barrel"]})
+                        self.assertFalse(items)
+                        tiles.remove(tile)
+                    else:
+                        tile["entityNBTData"] = data.snbt(compact=True)
+                original = frozen["tmm:" + name]
+                self.assertEqual(preserved_content_digest(asset, original.get("original_windows")),
+                                 original["preserved_content_sha256"])
+
+    def test_missing_or_occupied_container_rejected(self):
+        from starter_kits import stock
+        plan = [{"at": [0, 0, 0], "barrel": "Test", "items": {"minecraft:stick": 1}}]
+        with self.assertRaisesRegex(ValueError, "Missing"):
+            stock({"blocks": []}, plan)
+        block = {"pos": [0, 0, 0], "state": 0, "nbt": {"LootTable": "old"}}
+        with self.assertRaisesRegex(ValueError, "Occupied"):
+            stock({"blocks": [block], "palette": [{"Name": "minecraft:barrel"}]}, plan)
+
 if __name__=="__main__": unittest.main()

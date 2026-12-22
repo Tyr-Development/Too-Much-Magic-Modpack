@@ -1,0 +1,23 @@
+{
+	id: "544D820600000002"
+	loot_size: 1
+	use_title: true
+	rewards: [
+		{ id: "544D820700000001", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_white 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_white" } }
+		{ id: "544D820700000002", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_orange 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_orange" } }
+		{ id: "544D820700000003", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_magenta 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_magenta" } }
+		{ id: "544D820700000004", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_light_blue 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_light_blue" } }
+		{ id: "544D820700000005", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_yellow 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_yellow" } }
+		{ id: "544D820700000006", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_lime 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_lime" } }
+		{ id: "544D820700000007", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_pink 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_pink" } }
+		{ id: "544D820700000008", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_gray 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_gray" } }
+		{ id: "544D820700000009", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_light_gray 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_light_gray" } }
+		{ id: "544D82070000000A", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_cyan 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_cyan" } }
+		{ id: "544D82070000000B", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_purple 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_purple" } }
+		{ id: "544D82070000000C", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_blue 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_blue" } }
+		{ id: "544D82070000000D", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_brown 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_brown" } }
+		{ id: "544D82070000000E", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_green 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_green" } }
+		{ id: "544D82070000000F", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_red 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_red" } }
+		{ id: "544D820700000010", type: "command", command: "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] run give @s comforts:sleeping_bag_black 1", permission_level: 2, team_reward: false, icon: { id: "comforts:sleeping_bag_black" } }
+	]
+}

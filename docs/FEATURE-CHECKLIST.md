@@ -3,7 +3,7 @@
 > Generated from [the machine-readable registry](../manifest/feature-checklist.json) by 
 > `python3 scripts/feature_checklist.py render`. Do not edit this Markdown by hand.
 
-**112 acceptance items** across **9 tracks**. **3** have bounded owner-reported player PASS evidence; **13** have partial player checks; **21** are server-smoked only. This is not a stable release.
+**112 acceptance items** across **9 tracks**. **2** have bounded owner-reported player PASS evidence; **11** have partial player checks; **20** are server-smoked only. This is not a stable release.
 
 ## Reading this checklist
 
@@ -19,10 +19,10 @@
 
 | State | Items |
 | --- | ---: |
-| Player-tested PASS | 3 |
-| Player test partial | 13 |
-| Server-booted; mechanics unverified | 21 |
-| Source ready; gameplay unverified | 23 |
+| Player-tested PASS | 2 |
+| Player test partial | 11 |
+| Server-booted; mechanics unverified | 20 |
+| Source ready; gameplay unverified | 27 |
 | In progress | 10 |
 | Planned | 41 |
 | Blocked | 1 |
@@ -46,10 +46,10 @@
 
 - [ ] **Five coherent categories and chapter navigation** (`quests.categories`) — *Source ready; gameplay unverified*. Introduction, Progression, Magic, Exploration & Combat, Endgame render and navigate properly; verify every chapter. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **Quest names, descriptions, localization and layouts** (`quests.localization`) — *Source ready; gameplay unverified*. Inspect title/description/icon/dependencies; no ERROR, undefined, untranslated text or overlap in sampled book. [source](../docs/QUEST-CLIENT-QA-FIX.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
-- [ ] **Starter choice branching and no duplicate claims** (`quests.starter_path`) — *Player test partial*. Choose each option, receive exactly one reward, persist across logout/death; test multiplayer and Claim All. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
-- [ ] **Akashic Tome, 2 cooked beef and Improvable access** (`quests.starter_items`) — *Source ready; gameplay unverified*. Exactly once per player; survives relogs; no extra copies on old worlds, death or multiplayer join. [source](../docs/USER-TEST-LEDGER-2026-11-14.md)
-- [ ] **One-time first-log Trinkets Pouch** (`quests.pouch`) — *Player test partial*. One pouch per player on first true log; not awarded again by quest claim, relog, or new inventory code. [source](../docs/QUEST-DESIGN-RULES.md)
-- [x] **Getting Started beyond iron and optional first magic** (`quests.intro`) — *Player-tested PASS*. New player reaches magic/farming/exploration choices without forcing a particular magic school. [source](../docs/QUEST-CLIENT-QA-FIX.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
+- [ ] **Starter choice branching and no duplicate claims** (`quests.starter_path`) — *Source ready; gameplay unverified*. Check personal Welcome choices and one home after graduation. Retry a full inventory. Test teammates, relog, death and Claim All. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
+- [ ] **Akashic Tome, two steaks, sleeping bag choice and Improvable access** (`quests.starter_items`) — *Source ready; gameplay unverified*. Claim supplies and choose a color independently. Preserve old food, Tome and white bag receipts across upgrades, multiplayer, relog and death. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
+- [ ] **Your First Bag and Bundle slot budget** (`quests.pouch`) — *Source ready; gameplay unverified*. One personal Curio Bag and 16 coins in Information. Old log reward receipts prevent a second bag. No repeat on relog or team join. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
+- [ ] **Information, optional Vanilla through Diamond and first magic** (`quests.intro`) — *Source ready; gameplay unverified*. Start magic independently. Either skip order ends Newbie on the second personal check. Diamond allows personal graduation without either skip. No tutorial reward windfall. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
 - [ ] **Complete original magic-school quest lines** (`quests.magic`) — *Source ready; gameplay unverified*. Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school. [source](../manifest/quest_chapters.json) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1126)
 - [ ] **EvilCraft 9-node pilot and useful Crushed Dark Gem reward** (`quests.evilcraft`) — *Source ready; gameplay unverified*. Confirm registry IDs, quest trigger, reward and dark gem processing on a fresh client. [source](../manifest/integration-sources.json)
 - [ ] **A Sufficiently Advanced Magic — Draconic Evolution and CC: Tweaked** (`quests.tech`) — *Source ready; gameplay unverified*. Teach Draconic energy generation/storage/reactor and late-game CC: Tweaked monitor/control after Eldritch Miner; no Bigger Reactors or AE2. [source](../docs/POWER-TECH-QUEST-GUIDE.md)
@@ -64,8 +64,8 @@
 - [x] **In-book Quest Shop button/coin balance** (`shop.button`) — *Player-tested PASS*. From FTB book see current coin balance and open shop. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **Copper/emerald/diamond consuming sales** (`shop.coin`) — *Player test partial*. Each of twelve contract tasks consumes correct quantity, awards 1 team coin and XP, never mints duplicate money. [source](../docs/QUEST-SHOP-ECONOMY.md) [evidence](../docs/COMBINED-QUEST-VAMPIRE-QA.md)
 - [ ] **Shop buy/claim and insufficient-funds behavior** (`shop.funds`) — *Player test partial*. Purchase common resource, decrement balance once, no purchase without money, reload UI accurately. [source](../docs/QUEST-SHOP-ECONOMY.md)
-- [ ] **Useful supplies, magic materials, artifacts and food** (`shop.catalog`) — *Server-booted; mechanics unverified*. All five categories and every entry use actual item IDs; prices and delivery verified in UI. [source](../manifest/quest_shop_catalog.json)
-- [ ] **Vanilla ore block market entries** (`shop.ores`) — *Source ready; gameplay unverified*. All 18 ore listings appear, deliver correct ore, prices cannot print net-positive currency with Fortune. [source](../manifest/integration-sources.json)
+- [ ] **Adventurers’ Shop tabs and wholesale lots** (`shop.catalog`) — *Source ready; gameplay unverified*. Buy gear and sell full raw stacks, including modded goods. Confirm fixed scrolls, component offers, day and week refresh, no ordinary artifact or relic trade. [source](../manifest/quest_shop_catalog.json)
+- [ ] **Prospector’s Supplies and gemstone returns** (`shop.ores`) — *Source ready; gameplay unverified*. Check actual ore charges and mineral payouts, End gate and mining yields. Standard single-drop gems first have positive expected shop returns at Fortune IX. [source](../manifest/adventurer-shop-policy.json)
 - [ ] **EMC-to-shop currency permitted, but without coin duplication** (`shop.loops`) — *Planned*. Test late-stage bulk sales and resale arbitrage, commodity pricing and no boss-critical item purchase. [source](../docs/QUEST-SHOP-ECONOMY.md)
 - [ ] **Team-shared currency and repeatable-quest safety** (`shop.multiplayer`) — *Planned*. Two teammates cannot claim duplicate coins; cooldown and team switching cannot create bonus money. [source](../docs/QUEST-SHOP-ECONOMY.md)
 

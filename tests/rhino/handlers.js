@@ -11,6 +11,7 @@ function capture(type) {
     handlers.push({path: fixturePath, type: type, run: callback || target, target: callback ? target : null})
   }
 }
+var FTBQuestsEvents = {completed: capture('completed')}
 var StartupEvents = {registry: capture('registry')}
 var ItemEvents = {modification: capture('modification')}
 var ServerEvents = {tags: capture('tags'), recipes: capture('recipes'), basicCommand: capture('basicCommand')}
@@ -67,6 +68,9 @@ function fixtureGlyph(tier) {
     isEnabled: () => true, getRegistryName: () => 'glyph' + tier, getConfigTier: () => ({value: tier})}})}
 }
 var fixtureClasses = {
+  'ClaimRewardEvent$Pre': {EVENT: {register: capture('claim')}},
+  EventResult: {pass: () => true, interruptFalse: () => false},
+  NewbieMode: {isNewbie: p => p.newbie},
   BuiltInRegistries: {
     ITEM: {get: id => id, getKey: item => item.id || item,
            entrySet: () => ({toArray: () => [{getValue: () => fixtureRelic}]})},
@@ -88,7 +92,7 @@ var fixtureClasses = {
   },
   Config: {isGlyphEnabled: () => true}, ItemRegistry: {INK_UNCOMMON: {get: () => 'ink'}}
 }
-var Java = {loadClass: name => {
+var Java = {cast: (type, fn) => fn, loadClass: name => {
   let value = fixtureClasses[name.split('.').pop()]
   if (!value) throw new Error('Missing fixture for ' + name)
   return value
@@ -117,16 +121,40 @@ function checkTrader(handler) {
   expect(list.length === 11 && original.every((offer, i) => offer === list[i]), 'rejoin changed stock or missed blacklist')
 }
 
+function checkIntroClaim(handler) {
+  let player = {newbie: true, isAdvancementDone: id => false, tell: msg => messages.push(msg),
+    isCreative: () => false, isSpectator: () => false, getInventory: () => ({getFreeSlot: () => 0})}
+  let claim = id => handler.run({getCodeString: () => id}, player)
+  expect(claim('other') && !claim('544D709000100001') && !claim('544D7A0000000001'), 'newbie claim gate')
+  player.isAdvancementDone = id => id === 'minecraft:story/mine_diamond'
+  expect(claim('544D709000100001') && !claim('544D7A1000000001'), 'diamond graduation')
+  player.newbie = false
+  expect(claim('544D7A1000000001'), 'graduated house claim')
+  player.getInventory = () => ({getFreeSlot: () => -1})
+  expect(!claim('544D7A1000000001'), 'full inventory')
+}
+
+function checkIntroSkip(handler) {
+  let player = {}, calls = 0
+  let skip = {hasTag: t => t === 'tmm_skip'}
+  handler.run({getPlayer: () => player, getObject: () => ({getRewards: () => [skip, {hasTag: t => false}]}),
+    event: {getData: () => ({claimReward: (p, r, bulk) => {
+      expect(p === player && r === skip && bulk === false, 'wrong personal reward')
+      calls++
+    }})}})
+  expect(calls === 1, 'personal skip confirmation')
+}
+
 function exerciseHandlers() {
   // Check the complete registration inventory so a silently skipped listener fails.
   let expected = {
     startup_scripts: {
-      adventurer_coin: 'registry', caerbannog_trophy: 'registry', eldritch_logic_core: 'registry',
+      intro_graduation: 'claim', adventurer_coin: 'registry', caerbannog_trophy: 'registry', eldritch_logic_core: 'registry',
       replica_nugget: 'registry', drinkable_blood_vial: 'modification',
       silver_equipment_stats: 'modification', vanilla_item_qol: 'modification'
     },
     server_scripts: {
-      ban_seven_sins_ring: 'tags', bootstrap: 'tags', caerbannog_boss: 'drops,beforeHurt,afterHurt',
+      intro_skip: 'completed,completed', ban_seven_sins_ring: 'tags', bootstrap: 'tags', caerbannog_boss: 'drops,beforeHurt,afterHurt',
       dragon_diets: 'tags', dragon_seasoned_fish: 'recipes', mahou_neo_vitae_circle_bridge: 'onEvent',
       material_processing_cleanup: 'recipes', material_unification: 'tags,recipes',
       parchment_fishing: 'lootTables', silver_equipment_unification: 'recipes',
@@ -145,6 +173,8 @@ function exerciseHandlers() {
     messages = []
     try {
       if (file === 'tmm_wandering_trader_magic_stock') checkTrader(h)
+      else if (file === 'intro_graduation') checkIntroClaim(h)
+      else if (file === 'intro_skip') checkIntroSkip(h)
       else h.run(sampleEvent())
       if (file === 'tmm_structure_registry_export') {
         expect(h.target === 'tmm_structure_registry', 'wrong command')
