@@ -17,6 +17,35 @@ AIR = {"minecraft:air", "minecraft:cave_air", "minecraft:void_air"}
 FORBIDDEN = {"minecraft:command_block", "minecraft:chain_command_block",
              "minecraft:repeating_command_block", "minecraft:structure_block", "minecraft:jigsaw"}
 
+# Minecraft 1.21.1 DyeColor texture diffuse colors, without the alpha byte.
+DYE_RGB = {
+    "white": 0xF9FFFE, "orange": 0xF9801D, "magenta": 0xC74EBD, "light_blue": 0x3AB3DA,
+    "yellow": 0xFED83D, "lime": 0x80C71F, "pink": 0xF38BAA, "gray": 0x474F52,
+    "light_gray": 0x9D9D97, "cyan": 0x169C9C, "purple": 0x8932B8, "blue": 0x3C44AA,
+    "brown": 0x835432, "green": 0x5E7C16, "red": 0xB02E26, "black": 0x1D1D21,
+}
+
+
+def apply_crystalix_windows(root):
+    # Crystalix 3.0.3 selects the translucent colored texture with transparent=false.
+    # Color is per block entity, even when many windows share one palette entry.
+    tints = {}
+    for index, state in enumerate(root["palette"]):
+        material = str(state["Name"])
+        if material.startswith("minecraft:") and material.endswith("_stained_glass"):
+            dye = material.removeprefix("minecraft:").removesuffix("_stained_glass")
+            tints[index] = DYE_RGB[dye]
+            state["Properties"] = nbtlib.Compound(transparent=nbtlib.String("false"))
+        elif material != "minecraft:glass":
+            continue
+        state["Name"] = nbtlib.String("crystalix:clear_crystalix_glass")
+    for block in root["blocks"]:
+        color = tints.get(int(block["state"]))
+        if color is not None:
+            block["nbt"] = nbtlib.Compound(id=nbtlib.String("crystalix:glass_tile"),
+                                           color=nbtlib.Int(color))
+
+
 def offset(pos, anchor):
     x, y, z = (int(p)-int(a) for p,a in zip(pos,anchor,strict=True))
     return dict(northOffset=max(z,0),southOffset=max(-z,0),
@@ -42,7 +71,7 @@ def geometry(size, grade, face):
            "startingPosition":offset(corner,anchor)}
     return anchor,clear
 
-def convert(path, name, grade, face, *, kits=(), window_glass=None):
+def convert(path, name, grade, face, *, kits=(), crystalix_windows=False):
     if path.stat().st_size > 8*1024*1024:
         raise ValueError("Compressed NBT exceeds 8 MiB")
     with gzip.open(path,"rb") as stream:
@@ -60,12 +89,9 @@ def convert(path, name, grade, face, *, kits=(), window_glass=None):
     if kits:
         from starter_kits import stock
         stock(root, kits)
+    if crystalix_windows:
+        apply_crystalix_windows(root)
     palette=root["palette"]
-    if window_glass:
-        for state in palette:
-            material = state["Name"]
-            if material == "minecraft:glass" or (material.startswith("minecraft:") and material.endswith("_stained_glass")):
-                state["Name"] = nbtlib.String(window_glass)
     blocks=[]; tiles=[]; seen=set(); nonair=0
     for b in root["blocks"]:
         p=tuple(int(x) for x in b["pos"])
