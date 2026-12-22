@@ -20,6 +20,8 @@ def run(output):
     _,houses=builder.load_catalog()
     meta=json.loads(Path(__file__).with_name("tmm-house-anchors.json").read_text())
     choices={x["house"]:x["title"] for x in json.loads((ROOT/"manifest/starter_home_choices.json").read_text())["choices"]}
+    kits=json.loads((DONORS/"starter-kits.json").read_text())
+    if set(kits)!=set(meta): raise ValueError("Starter kit inventory drift")
     if set(meta)!=set(h["id"] for h in houses): raise ValueError("Anchor inventory drift")
     with tempfile.TemporaryDirectory(prefix="tyr-prefab-convert-") as tmp:
         work=Path(tmp)/"donors"
@@ -29,7 +31,7 @@ def run(output):
         entries=[]; reports=[]
         for source in sources:
             key=source["id"]; anchor=meta[key]
-            data,report=convert(source["_nbt_path"],choices[key],anchor["grade"],anchor["front"])
+            data,report=convert(source["_nbt_path"],choices[key],anchor["grade"],anchor["front"],kits=kits[key])
             if report["raw_nbt_sha256"]!=source["raw_sha256"]: raise ValueError("Input changed")
             filename=key+".gz"; (config/filename).write_bytes(data)
             entries.append(dict(id="tmm:"+key,name=choices[key],file=filename,

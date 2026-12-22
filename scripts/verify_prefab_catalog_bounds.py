@@ -38,7 +38,7 @@ def verify(root=ROOT):
             raise ValueError('Catalog asset digest differs: '+row['id'])
         asset=json.loads(gzip.decompress(raw))
         frozen=baseline['houses'][row['id']]
-        if preserved_content_digest(asset)!=frozen['preserved_content_sha256']:
+        if preserved_content_digest(asset)!=frozen.get('equipped_content_sha256', frozen['preserved_content_sha256']):
             raise ValueError('BUG-059 authored content changed: '+row['id'])
         metadata={key:value for key,value in row.items() if key!='sha256'}
         if metadata!=frozen['metadata']:
