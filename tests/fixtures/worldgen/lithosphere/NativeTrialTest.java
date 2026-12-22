@@ -13,6 +13,12 @@ import net.minecraft.world.level.dimension.LevelStem;
 import net.minecraft.world.level.levelgen.*;
 import net.minecraft.world.level.validation.DirectoryValidator;
 import net.neoforged.fml.ModList;
+import net.neoforged.fml.config.ConfigTracker;
+import net.neoforged.fml.config.ModConfig;
+import net.neoforged.fml.loading.FMLPaths;
+import io.github.heatwaveqc.tyr.utilities.CompatibilityConfig;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.level.ChunkPos;
 import net.neoforged.neoforge.registries.DataPackRegistriesHooks;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -20,8 +26,6 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.Supplier;
 import static org.junit.jupiter.api.Assertions.*;
-
-import net.neoforged.fml.loading.FMLPaths;
 
 /** No server. Load the actual trial providers and the Utilities-generated pack twice. */
 public final class NativeTrialTest {
@@ -34,14 +38,35 @@ public final class NativeTrialTest {
             assertTrue(mods.isLoaded(id),id);
         assertFalse(mods.isLoaded("tectonic"));
         var pearl=Class.forName("com.blackgear.vanillabackport.common.api.modules.ender_pearl_persistance.EnderPearlLoaderModule");
-        assertTrue(Arrays.stream(pearl.getDeclaredMethods()).anyMatch(m->m.getName().contains("skipPearlTicket")),
-                "Expected Utilities ticket intervention on the loaded provider");
+        verifyTicketSwitch(pearl);
         Path config=FMLPaths.CONFIGDIR.get().resolve(InfinityRouterPack.CONFIG);
         Files.createDirectories(config.getParent());
         Files.copy(Path.of(System.getProperty("trial.contract")),config);
         try {
             for(int attempt=0;attempt<2;attempt++) verify();
         } finally { Files.delete(config); }
+    }
+
+    private void verifyTicketSwitch(Class<?> pearl) throws Exception {
+        var place=pearl.getMethod("placeEnderPearlTicket",ServerLevel.class,ChunkPos.class);
+        // A null level catches any attempt to touch the chunk source. The exact
+        // provider's first instruction sequence calls level.getChunkSource().
+        var chunk=new ChunkPos(3,7);
+        var folder=Files.createTempDirectory(packs,"config");
+        Files.writeString(folder.resolve("tyr-utilities-compatibility.toml"),
+                "disableBackportPearlTickets = true\ninventoryBookFix = true\n");
+        try {
+            ConfigTracker.INSTANCE.loadConfigs(ModConfig.Type.COMMON,folder);
+            assertTrue(CompatibilityConfig.inventoryBookFix());
+            assertTrue(CompatibilityConfig.disableBackportPearlTickets());
+            assertEquals(40L,place.invoke(null,null,chunk));
+        } finally {
+            ConfigTracker.INSTANCE.unloadConfigs(ModConfig.Type.COMMON);
+        }
+        assertFalse(CompatibilityConfig.disableBackportPearlTickets());
+        var original=assertThrows(java.lang.reflect.InvocationTargetException.class,()->place.invoke(null,null,chunk));
+        assertInstanceOf(NullPointerException.class,original.getCause());
+        System.out.println("PEARL_SWITCH_PASS enabled returns 40 without chunk access, unloaded reaches provider");
     }
 
     private void verify() throws Exception {
