@@ -1,5 +1,11 @@
 # Next live-test inclusion register
 
+## EMI recipe bridge · #1121 / C17 · next authorized build
+
+Include `feature/emi-jemi-1121` with EMI 1.1.24, EMIsemble, ExMI overrides and **JEI 19.64.0.455 on both sides** (Modrinth iv3KiVkE). Check installed hashes against the pin and preserve EMI as the single UI. The observer and research guard are opt-in diagnostics. Neither ships in the pack.
+
+**Type C revalidation pending** for `qol.overlays`, C17 and the recipe views in #1120, #1090, #823 and #713. Follow the [comparison guide](../../scripts/qa-surveys/EMI.md). Capture JEMI first, then swap JEI out for TMRV Updated 0.9.4 on a separate disposable copy. Use a third copy without either bridge. Verify locked and unlocked Recipes, Uses, tree, shaped and shapeless transfer, multiplayer isolation, costs, duplicates, reconnect and search. Keep the family matrix and results in #1121.
+
 ## KubeJS callback repairs for next authorized QA (#1129, #548, #911)
 
 Attempt both scripts from `qa/431-pinned-rhino-callbacks`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.

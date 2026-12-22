@@ -13,6 +13,16 @@ var TmmEmiTrial = (function () {
   const allowed = new Atomic()
   const baked = new Atomic()
   const guarded = String(config.profile) === 'guarded'
+  // A launcher can restore the default provider between staging and joining a world.
+  function verifyBridge() {
+    let profile = String(config.profile)
+    let tmrv = Platform.isLoaded('toomanyrecipeviewers')
+    let jei = Platform.isLoaded('jei') ? String(Platform.getInfo('jei').getVersion()) : null
+    let expected = profile === 'stock' ? null : (profile === 'tmrv' ? '19.70.0.469' : '19.64.0.455')
+    if (tmrv !== (profile === 'tmrv') || jei !== expected) {
+      throw Error('Wrong loaded bridge for ' + profile + ' (JEI ' + jei + ', TMRV ' + tmrv + ')')
+    }
+  }
   const ARC = 'primalmagick:arcane_crafting'
   const GEM = 'arcanearchives:gemcutting'
   const TABLE = 'arcanearchives:gemcutters_table'
@@ -275,6 +285,7 @@ var TmmEmiTrial = (function () {
   function tick(client) {
     if (failed || !client.player || !client.level || ++ticks % 10 !== 0) return
     try {
+      if (current == null) verifyBridge()
       let native = client.level.getRecipeManager()
       // Poll only on this temporary client. Keep per-tick UI observations cheap.
       if (current == null || ticks % 40 === 0 || !current.manager.equals(native)) {

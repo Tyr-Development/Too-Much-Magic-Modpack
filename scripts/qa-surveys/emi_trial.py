@@ -16,14 +16,11 @@ CONFIG = "config/tmm-emi-trial.json"
 EXPORT = "export/tmm-emi"
 PINS = ("emi", "emisemble", "extra-mod-integrations", "rhino", "kubejs",
         "primal-magick", "arcane-archives-reborn", "goety", "irons-spells-n-spellbooks")
-# #1121 disposable comparison, independent of production Packwiz membership.
+# The first run uses the same stable JEI pin as the pack. TMRV is a trial only.
+JEI = tomllib.loads((ROOT / "mods/jei.pw.toml").read_text("utf-8"))
 BRIDGES = {
-    "jemi": ("https://cdn.modrinth.com/data/u6dRKJwZ/versions/RI8WCow6/",
-             "jei-1.21.1-neoforge-19.57.0.451.jar",
-             "fe1f0d431135e91123e3b2acb33ff7d3e3690520c797fee5976d08f399052cba"
-             "35bc79b8a3f425e431b97a9651e160d8e22c9a2502d80730f28ba5ae5467b31c",
-             {"jei"}),
-    "tmrv": ("https://mediafilez.forgecdn.net/files/9600/357/",
+    "jemi": (JEI["download"]["url"], JEI["filename"], JEI["download"]["hash"], {"jei"}),
+    "tmrv": ("https://mediafilez.forgecdn.net/files/9600/357/toomanyrecipeviewers-0.9.4-mc.21.1.jar",
              "toomanyrecipeviewers-0.9.4-mc.21.1.jar",
              "09995f9397e03020ab8dcff47a907c6841af336f9889a851d2d15d72f901715e"
              "1eefe67b5b26f6c18100e09fa82940e3fb665ba378d0e4f9efb36386d4aeb2ab",
@@ -56,18 +53,22 @@ def baseline(mc):
     lock = tomllib.loads((ROOT / "pack.toml").read_text("utf-8"))
     index = verified((ROOT / "index.toml").read_bytes(), "sha256", lock["index"]["hash"], "index")
     files = {f["file"]: f["hash"] for f in tomllib.loads(index.decode())["files"]}
-    for slug in PINS:
+    for slug in (*PINS, "jei"):
         key = f"mods/{slug}.pw.toml"
         pin = tomllib.loads(verified((ROOT / key).read_bytes(), "sha256", files[key], key).decode())
         d = pin["download"]
+        if slug == "jei" and not (mods / pin["filename"]).exists():
+            continue  # Also support a clean pre-bridge control from #1149.
         verified((mods / pin["filename"]).read_bytes(), d["hash-format"], d["hash"], slug)
     exmi = "config/exmi/enable_config.json"
     if json.loads((mc / exmi).read_bytes()) != json.loads((ROOT / exmi).read_bytes()):
         raise ValueError("ExMI overrides differ from the control")
-    for jar in mods.glob("*.jar"):
+    for jar in mods.iterdir():
+        if jar.suffix.lower() != ".jar" or jar.name == JEI["filename"]:
+            continue
         if (re.match(r"(?i)(jei[-_.]|toomanyrecipeviewers|tmrv)", jar.name)
                 or mod_ids(jar) & {"jei", "tmrv", "toomanyrecipeviewers"}):
-            raise ValueError(f"Start from stock, found an installed bridge: {jar.name}")
+            raise ValueError(f"Unexpected installed bridge: {jar.name}")
     return {"source": source, "manifest": hashlib.sha256(build).hexdigest(),
             "lock": lock["index"]["hash"]}
 
@@ -81,7 +82,7 @@ def provider(profile, jar=None):
     if jar:
         data = jar.read_bytes()
     else:
-        with urllib.request.urlopen(url + name, timeout=45) as response:
+        with urllib.request.urlopen(url, timeout=45) as response:
             data = response.read(20 * 1024 * 1024)
     verified(data, "sha512", digest, name)
     if mod_ids(io.BytesIO(data)) != expected:
@@ -89,19 +90,35 @@ def provider(profile, jar=None):
     return name, data
 
 
-def stage(mc, profile, jar=None):
+def stage(mc, profile, jar=None, *, swap=False):
     root = mc / "kubejs"
     if any((root / name).exists() for name in (CONFIG, SCRIPT, EXPORT)):
         raise ValueError("Existing trial files or evidence. Use a fresh disposable copy.")
     config = baseline(mc)
-    name, data = provider(profile, jar)
+    installed = mc / "mods" / JEI["filename"]
+    reuse = installed.exists() and profile in ("jemi", "guarded")
+    park = installed.exists() and not reuse
+    disabled = installed.with_suffix(".jar.disabled")
+    if swap != park:
+        raise ValueError("Use --swap only to disable the installed JEI in a disposable stock or tmrv copy")
+    if park:
+        if installed.is_symlink() or disabled.exists() or disabled.is_symlink():
+            raise ValueError("Cannot park shared JEI or overwrite a disabled copy")
+        cfg = mc.parent / "instance.cfg"
+        if cfg.exists() and re.search(r"(?im)^PreLaunchCommand=.*packwiz", cfg.read_text("utf-8")):
+            raise ValueError("Clear the Packwiz prelaunch command on the disposable copy first")
+    if reuse and jar:
+        raise ValueError("JEI is already installed. Omit --jar")
+    name, data = provider(profile, installed if reuse else jar)
     script = (HERE / SCRIPT).read_bytes()
     config.update(schema=1, profile=profile, bridge=name, script=hashlib.sha256(script).hexdigest(),
                   sha512=hashlib.sha512(data).hexdigest() if data else None)
     files = {root / CONFIG: json.dumps(config, indent=2).encode(), root / SCRIPT: script}
-    if name:
+    if name and not reuse:
         files[mc / "mods" / name] = data
     written = []
+    if park:
+        installed.rename(disabled)
     try:
         for path, content in files.items():
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -111,6 +128,8 @@ def stage(mc, profile, jar=None):
     except Exception:
         for path in written:
             path.unlink()
+        if park:
+            disabled.rename(installed)
         raise
     print(f"Staged {profile}, {name or 'no bridge'}, source {config['source']}. Client not run.")
 
@@ -179,12 +198,13 @@ def main():
     s.add_argument("profile", choices=["stock", "jemi", "tmrv", "guarded"])
     s.add_argument("minecraft", type=Path)
     s.add_argument("--jar", type=Path)
+    s.add_argument("--swap", action="store_true", help="Park the pack's JEI in a disposable stock or tmrv copy")
     c = sub.add_parser("compare")
     c.add_argument("captures", nargs="+", type=Path)
     args = parser.parse_args()
     if args.command == "compare":
         return compare(args.captures)
-    stage(args.minecraft, args.profile, args.jar)
+    stage(args.minecraft, args.profile, args.jar, swap=args.swap)
 
 
 if __name__ == "__main__":

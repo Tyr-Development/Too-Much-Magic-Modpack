@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import tomllib
 import unittest
 from unittest.mock import patch
 import zipfile
@@ -37,6 +38,52 @@ class Trial(unittest.TestCase):
         for profile in ("jemi", "guarded", "tmrv"):
             with self.assertRaisesRegex(ValueError, "sha512 mismatch"):
                 trial.provider(profile, self.jar)
+
+    def test_pack_and_trial_agree(self):
+        pin = trial.JEI
+        self.assertEqual(pin["side"], "both")
+        self.assertEqual(pin["filename"], "jei-1.21.1-neoforge-19.64.0.455.jar")
+        self.assertEqual(pin["download"]["hash-format"], "sha512")
+        target = json.loads((trial.ROOT / "manifest/next-qa-target.json").read_bytes())
+        self.assertIn("jei", target["required_mod_ids"])
+        index = tomllib.loads((trial.ROOT / "index.toml").read_text("utf-8"))
+        paths = {r["file"] for r in index["files"]}
+        self.assertTrue({"mods/emi.pw.toml", "mods/jei.pw.toml"} <= paths)
+        self.assertFalse(any("tmrv" in p or "toomanyrecipeviewers" in p for p in paths))
+
+    def test_keep_or_swap_installed_jei(self):
+        installed = self.mc / "mods" / trial.JEI["filename"]
+        installed.write_bytes(self.jar.read_bytes())
+        digest = hashlib.sha512(installed.read_bytes()).hexdigest()
+        cfg = self.root / "instance.cfg"
+        with patch.object(trial, "baseline", return_value={"source": "a" * 40}), \
+                patch.dict(trial.BRIDGES, {"jemi": ("", installed.name, digest, {"jei"})}):
+            with self.assertRaisesRegex(ValueError, "--swap"):
+                trial.stage(self.mc, "tmrv")
+            cfg.write_text("PreLaunchCommand=java -jar packwiz-installer-bootstrap.jar")
+            with self.assertRaisesRegex(ValueError, "prelaunch"):
+                trial.stage(self.mc, "stock", swap=True)
+            trial.stage(self.mc, "jemi")
+            self.assertEqual(installed.read_bytes(), self.jar.read_bytes())
+
+    def test_swap_and_rollback(self):
+        installed = self.mc / "mods" / trial.JEI["filename"]
+        installed.write_bytes(self.jar.read_bytes())
+        parked = installed.with_suffix(".jar.disabled")
+        tmrv = self.mc / "mods" / "trial.jar"
+        data = archive("jei", "toomanyrecipeviewers")
+        with patch.object(trial, "baseline", return_value={"source": "a" * 40}), \
+                patch.object(trial, "provider", return_value=(tmrv.name, data)):
+            tmrv.write_bytes(b"collision")
+            with self.assertRaises(FileExistsError):
+                trial.stage(self.mc, "tmrv", swap=True)
+            self.assertEqual(installed.read_bytes(), self.jar.read_bytes())
+            self.assertFalse(parked.exists())
+            tmrv.unlink()
+            trial.stage(self.mc, "tmrv", swap=True)
+            self.assertFalse(installed.exists())
+            self.assertEqual(parked.read_bytes(), self.jar.read_bytes())
+            self.assertEqual(tmrv.read_bytes(), data)
 
     def test_real_and_stub_identities(self):
         for profile, ids in (("jemi", ("jei",)), ("tmrv", ("toomanyrecipeviewers", "jei"))):
