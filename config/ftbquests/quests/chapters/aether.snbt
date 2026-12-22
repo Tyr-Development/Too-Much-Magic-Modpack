@@ -1,0 +1,241 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "aether"
+	group: "544D104000000000"
+	icon: { id: "minecraft:glowstone" }
+	id: "544D8C1201000000"
+	images: [
+		{
+			id: "544D8C1202000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 15
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1203000001"
+			icon: { id: "minecraft:glowstone" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000001", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1204000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1203000002"
+			icon: { id: "aether:book_of_lore" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000002", type: "item", item: { id: "aether:book_of_lore", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1203000003"
+			icon: { id: "aether:ambrosium_shard" }
+			dependencies: ["544D8C1203000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000003", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000003", type: "item", item: { id: "aether:ambrosium_shard", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1203000004"
+			icon: { id: "aether:zanite_gemstone" }
+			dependencies: ["544D8C1203000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000004", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000004", type: "item", item: { id: "aether:zanite_gemstone", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1203000005"
+			icon: { id: "aether:altar" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000005", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000005", type: "item", item: { id: "aether:altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1203000006"
+			icon: { id: "aether:enchanted_gravitite" }
+			dependencies: ["544D8C1203000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000006", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000006", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1203000007"
+			icon: { id: "aether:freezer" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000007", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1204000007", type: "item", item: { id: "aether:freezer", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1203000008"
+			icon: { id: "aether:cold_parachute" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000008", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000008", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C1203000009"
+			icon: { id: "aether:incubator" }
+			dependencies: ["544D8C1203000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1205000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1206000009", type: "item", item: { id: "minecraft:hay_block", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1204000009", type: "item", item: { id: "aether:incubator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C120300000A"
+			icon: { id: "aether:aechor_petal" }
+			dependencies: ["544D8C1203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C120500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C120600000A", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C120400000A", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C120300000B"
+			icon: { id: "aether:bronze_dungeon_key" }
+			optional: true
+			rewards: [
+				{ id: "544D8C120500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C120600000B", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C120400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C120300000C"
+			icon: { id: "aether:victory_medal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C120500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C120600000C", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C120400000C", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C120300000D"
+			icon: { id: "aether:gold_dungeon_key" }
+			optional: true
+			rewards: [
+				{ id: "544D8C120500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C120600000D", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C120400000D", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C120300000E"
+			icon: { id: "aether:life_shard" }
+			dependencies: ["544D8C120300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C120500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C120600000E", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C120400000E", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+}

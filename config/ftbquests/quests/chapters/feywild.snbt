@@ -5,25 +5,235 @@
 	group: "544D104000000000"
 	icon: { id: "minecraft:allium" }
 	id: "544D204000400000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0502000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D304000400001"
-			icon: { id: "minecraft:allium" }
+			icon: { id: "feywild:feywild_lexicon" }
 			optional: true
 			rewards: [
-				{ id: "544D904000400001", type: "xp", xp: 2 }
-				{ id: "544DA04000400002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D904000400001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA04000400002", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D404000400001", type: "checkmark" }
 			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0503000002"
+			icon: { id: "feywild:fey_gem" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000002", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0504000002", type: "item", item: { id: "feywild:fey_gem", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0503000003"
+			icon: { id: "feywild:empty_summoning_scroll" }
+			dependencies: ["544D8C0503000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0504000003", type: "item", item: { id: "feywild:empty_summoning_scroll", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0503000004"
+			icon: { id: "feywild:fey_altar_queen_titania" }
+			dependencies: ["544D8C0503000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000004", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0504000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0503000005"
+			icon: { id: "feywild:pixie_orb" }
+			dependencies: ["544D8C0503000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000005", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0504000005", type: "item", item: { id: "feywild:pixie_orb", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0503000006"
+			icon: { id: "feywild:giant_sun_flower" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000006", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 5, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0504000006", type: "checkmark" }
+			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C0503000007"
+			icon: { id: "feywild:autumn_pixie_wing_tiara" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000007", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0504000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0503000008"
+			icon: { id: "feywild:winter_pixie_wing_tiara" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000008", type: "item", item: { id: "minecraft:oak_fence", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0504000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0503000009"
+			icon: { id: "feywild:mandrake" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0505000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0506000009", type: "item", item: { id: "minecraft:red_mushroom", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0504000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C050300000A"
+			icon: { id: "feywild:bee_knight_gold_spear" }
+			optional: true
+			rewards: [
+				{ id: "544D8C050500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C050600000A", type: "item", item: { id: "minecraft:honeycomb", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C050400000A", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C050300000B"
+			icon: { id: "feywild:fey_gem_ore" }
+			optional: true
+			rewards: [
+				{ id: "544D8C050500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C050600000B", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C050400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C050300000C"
+			icon: { id: "feywild:fey_altar_oberon" }
+			dependencies: ["544D8C050300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C050500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C050600000C", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C050400000C", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C050300000D"
+			icon: { id: "feywild:fey_altar_queen_mab" }
+			optional: true
+			rewards: [
+				{ id: "544D8C050500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C050600000D", type: "item", item: { id: "minecraft:snowball", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C050400000D", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C050300000E"
+			icon: { id: "feywild:pixie_wing_tiara" }
+			optional: true
+			rewards: [
+				{ id: "544D8C050500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C050600000E", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C050400000E", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 4.0d
 		}
 	]
 }

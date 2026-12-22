@@ -1,0 +1,301 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "aura_cascade"
+	group: "544D103000000000"
+	icon: { id: "aura:encyclopedia_aura" }
+	id: "544D8C0901000000"
+	images: [
+		{
+			id: "544D8C0902000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 25
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C0903000001"
+			icon: { id: "aura:encyclopedia_aura" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000001", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C0904000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0903000002"
+			icon: { id: "aura:aura_node" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000002", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000002", type: "item", item: { id: "aura:aura_node", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0903000003"
+			icon: { id: "aura:aura_node_pump" }
+			dependencies: ["544D8C0903000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000003", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000003", type: "item", item: { id: "aura:aura_node_pump", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0903000004"
+			icon: { id: "aura:aura_node_capacitor" }
+			dependencies: ["544D8C0903000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000004", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0903000005"
+			icon: { id: "aura:aura_crystal_blue" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000005", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0904000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0903000006"
+			icon: { id: "aura:consumer_block_ore" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000006", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000006", type: "item", item: { id: "aura:consumer_block_ore", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0903000007"
+			icon: { id: "aura:aura_node_crafting_center" }
+			dependencies: ["544D8C0903000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000007", type: "item", item: { id: "minecraft:yellow_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000007", type: "item", item: { id: "aura:aura_node_crafting_center", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0903000008"
+			icon: { id: "aura:arcane_prism" }
+			dependencies: ["544D8C0903000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000008", type: "item", item: { id: "minecraft:red_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000008", type: "item", item: { id: "aura:arcane_prism", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0903000009"
+			icon: { id: "aura:aura_node_flux" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000009", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0904000009", type: "item", item: { id: "aura:aura_node_flux", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C090300000A"
+			icon: { id: "aura:consumer_block_plant" }
+			optional: true
+			rewards: [
+				{ id: "544D8C090500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C090600000A", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C090400000A", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C090300000B"
+			icon: { id: "aura:basic_storage_book" }
+			optional: true
+			rewards: [
+				{ id: "544D8C090500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C090600000B", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C090400000B", type: "item", item: { id: "aura:basic_storage_book", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C090300000C"
+			icon: { id: "aura:bookshelf_coordinator" }
+			dependencies: ["544D8C090300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C090500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C090600000C", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C090400000C", type: "item", item: { id: "aura:bookshelf_coordinator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C090300000D"
+			icon: { id: "aura:ring_of_binding" }
+			optional: true
+			rewards: [
+				{ id: "544D8C090500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C090600000D", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C090400000D", type: "item", item: { id: "aura:ring_of_binding", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C090300000E"
+			icon: { id: "aura:angelsteel_ingot_1" }
+			optional: true
+			rewards: [
+				{ id: "544D8C090500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C090600000E", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C090400000E", type: "item", item: { id: "aura:angelsteel_ingot_1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C090300000F"
+			icon: { id: "aura:consumer_block_enchant" }
+			dependencies: ["544D8C090300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C090500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C090600000F", type: "item", item: { id: "minecraft:orange_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C090400000F", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0903000010"
+			icon: { id: "aura:prismatic_wand" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000010", type: "item", item: { id: "minecraft:oak_slab", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0904000010", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0903000011"
+			icon: { id: "aura:consumer_block_miner" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000011", type: "item", item: { id: "minecraft:white_concrete", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0904000011", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0903000012"
+			icon: { id: "aura:ritual_nether" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0905000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0906000012", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0904000012", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

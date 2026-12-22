@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "aquamirae"
+	group: "544D104000000000"
+	icon: { id: "aquamirae:logbook" }
+	id: "544D8C1301000000"
+	images: [
+		{
+			id: "544D8C1302000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 16
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1303000001"
+			icon: { id: "aquamirae:logbook" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000001", type: "item", item: { id: "minecraft:cooked_cod", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1304000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1303000002"
+			icon: { id: "aquamirae:terrible_fang" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1303000003"
+			icon: { id: "aquamirae:shell_horn" }
+			dependencies: ["544D8C1303000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000003", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000003", type: "item", item: { id: "aquamirae:shell_horn", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1303000004"
+			icon: { id: "aquamirae:frozen_key" }
+			dependencies: ["544D8C1303000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000004", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000004", type: "item", item: { id: "aquamirae:frozen_key", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1303000005"
+			icon: { id: "aquamirae:salvager_helmet" }
+			dependencies: ["544D8C1303000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000005", type: "item", item: { id: "minecraft:prismarine_crystals", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1303000006"
+			icon: { id: "aquamirae:jellyfish_jelly" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000006", type: "item", item: { id: "minecraft:dried_kelp", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000006", type: "item", item: { id: "aquamirae:jellyfish_jelly", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1303000007"
+			icon: { id: "minecraft:saddle" }
+			dependencies: ["544D8C1303000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000007", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1303000008"
+			icon: { id: "aquamirae:cooked_spinefish" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000008", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1304000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1303000009"
+			icon: { id: "aquamirae:terrible_upgrade_smithing_template" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1305000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1306000009", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1304000009", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C130300000A"
+			icon: { id: "aquamirae:abyssal_amethyst" }
+			dependencies: ["544D8C1303000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C130500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C130600000A", type: "item", item: { id: "minecraft:prismarine_shard", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C130400000A", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C130300000B"
+			icon: { id: "aquamirae:abyssal_tiara" }
+			dependencies: ["544D8C130300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C130500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C130600000B", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C130400000B", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C130300000C"
+			icon: { id: "aquamirae:terrible_chakram" }
+			optional: true
+			rewards: [
+				{ id: "544D8C130500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C130600000C", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C130400000C", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C130300000D"
+			icon: { id: "aquamirae:echo_compass" }
+			optional: true
+			rewards: [
+				{ id: "544D8C130500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C130600000D", type: "item", item: { id: "minecraft:oak_boat", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C130400000D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C130300000E"
+			icon: { id: "aquamirae:dreadwake" }
+			dependencies: ["544D8C130300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C130500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C130600000E", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C130400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+	]
+}
