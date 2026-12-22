@@ -23,22 +23,40 @@ POLICY = ROOT / "manifest/adventurer-shop-policy.json"
 NICE_COUNTS = (1, 2, 4, 8, 16, 32, 64)
 NICE_PRICE_STEPS = (100, 50, 25, 10, 5, 2, 1)
 UUID_NS = UUID("bf5bb0e1-0429-4a67-9630-4a14c928e6b2")
-LABELS = {
-    "ores": ("Ores", "minecraft:iron_ore"),
-    "raw_materials": ("Raw Materials", "minecraft:amethyst_shard"),
-    "food": ("Food & Drink", "minecraft:bread"),
-    "artifacts": ("Artifacts", "minecraft:emerald"),
-    "relics": ("Relics", "minecraft:ender_pearl"),
-    "iron_gear": ("Iron Gear", "minecraft:iron_sword"),
-    "ingots": ("Sell Ingots", "minecraft:iron_ingot"),
-    "gems": ("Sell Gems", "minecraft:diamond"),
-    "apotheosis_gems": ("Sell Apotheosis Gems", "minecraft:amethyst_shard"),
-    "animal_products": ("Sell Animal Products", "minecraft:cooked_beef"),
-    "plant_products": ("Sell Plant Products", "minecraft:wheat"),
-}
+def stock_tab(key, name, icon, entries=()):
+    tab = {"uuid": "tmm-" + key, "name": name, "icon": "minecraft:" + icon, "entries": list(entries or ())}
+    if not entries:
+        tab["hideWhenEmpty"] = True
+    return tab
 
 
-def quote(unit, max_stack, direction, policy):
+def catalogue(entries, diamond, entitlement, exchange):
+    """Keep stable tab identities, including hidden stock awaiting component evidence."""
+    tabs = [
+        stock_tab("generated-buy-iron_gear", "Adventuring Gear", "iron_sword", entries.get(("BUY", "iron_gear"))),
+        stock_tab(diamond["tab_uuid"].removeprefix("tmm-"), "Enchanted Equipment", "diamond_sword"),
+        stock_tab("rotating-food", "Food & Drink", "bread"),
+        stock_tab("generated-buy-ores", "Prospector's Supplies", "iron_ore", entries.get(("BUY", "ores"))),
+        stock_tab("gateways", "Gateways", "ender_pearl"),
+    ]
+    if entitlement is not None:
+        tabs.append(entitlement)
+    tabs += [
+        stock_tab("generated-sell-ingots", "Minerals", "diamond",
+                  entries.get(("SELL", "ingots"), []) + entries.get(("SELL", "gems"), [])),
+        stock_tab("generated-sell-plant_products", "Agriculture & Forestry", "wheat",
+                  entries.get(("SELL", "plant_products"))),
+        stock_tab("generated-sell-animal_products", "Animal Products", "leather",
+                  entries.get(("SELL", "animal_products"))),
+        stock_tab("monster-drops", "Monster Drops", "bone", entries.get(("SELL", "monster_drops"))),
+        stock_tab("generated-sell-apotheosis_gems", "Apotheosis Gems", "amethyst_shard",
+                  entries.get(("SELL", "apotheosis_gems"))),
+        exchange,
+    ]
+    return tabs
+
+
+def quote(unit, max_stack, direction, policy, *, wholesale=False):
     """Exact rational bounds, then choose a readable price near the target.
     Prefer smaller sensible lots when several options are similarly readable.
     Never exceed the actual default stack size or provider integer limit.
@@ -52,6 +70,8 @@ def quote(unit, max_stack, direction, policy):
     low = Fraction(policy["min_efficiency_pct"], 100)
     high = Fraction(policy["max_efficiency_pct"], 100)
     counts = sorted({n for n in (*NICE_COUNTS, max_stack) if n <= max_stack})
+    if wholesale:
+        counts = [max_stack]
     best = None
     for n in counts:
         total = n * unit
@@ -217,23 +237,16 @@ def generate(facts, values, policy, template, gem_variants=()):
     prefix = "tmm:shop/"
     blocked_namespaces = set(policy["component_sensitive_namespaces"])
     for item, row in sorted(facts.items()):
-        if item in policy.get("fixed_entitlement_prices", {}):
+        if item in ("tmm:coin", "tmm:penny") or item in policy.get("fixed_entitlement_prices", {}):
             continue  # shop-only entitlements never enter commodity buy/sell quoting
         tags = set(row["tags"])
         ns, path = item.split(":", 1)
         for direction, categories in policy["category_order"].items():
             matched = [cat for cat in categories
                        if prefix + direction.lower() + "/" + cat in tags]
-            # Namespace candidates are audited, never turned into plain stacks.
-            if direction == "BUY" and ns in ("artifacts", "relics", "reliquified_artifacts"):
-                matched = matched or ["artifacts" if ns == "artifacts" else "relics"]
-            if direction == "BUY" and row["food"] and not matched:
-                matched = ["food"]
             if not matched:
                 continue
-            # Fresh relic equipment is a category exception even if edible.
-            cat = next((c for c in ("artifacts", "relics") if c in matched), matched[0])
-            is_relic = direction == "BUY" and cat in ("artifacts", "relics") and row.get("relic_template", False)
+            cat = matched[0]
             record = {"item": item, "direction": direction, "category": cat,
                       "matched_categories": matched, "unit_emc": values.get(item)}
             reason = None
@@ -252,14 +265,19 @@ def generate(facts, values, policy, template, gem_variants=()):
                 reason = "raw_metal_excluded"
             elif direction == "BUY" and cat == "ores" and not row.get("block_item", False):
                 reason = "not_ore_block"
-            elif ns in blocked_namespaces and not is_relic:
+            elif ns in blocked_namespaces:
+                reason = "component_review"
+            elif direction == "SELL" and (is_raw_metal(item, tags, policy)
+                    or "c:ores" in tags or "c:foods/cooked_meat" in tags
+                    or "c:foods/cooked_fish" in tags or path.startswith("cooked_")):
+                reason = "excluded"
+            elif direction == "BUY" and item in ("forbidden_arcanus:stella_arcanum",
+                    "irons_spellbooks:deepslate_mithril_ore", "pastel:deepslate_azurite_ore"):
+                reason = "acquisition_review"
+            elif direction == "BUY" and cat == "iron_gear" and row["food"]:
                 reason = "component_review"
             elif direction == "BUY":
                 eligible = [d for d in policy["dimensions"] if prefix + "eligible/" + d in tags]
-                theme = policy["relic_theme_gates"].get(item) if is_relic else None
-                if theme:
-                    # Owner-approved merchant progression overrides early mimic/structure loot.
-                    eligible = [theme] if theme in eligible else []
                 if not eligible:
                     reason = "acquisition_review"
                 else:
@@ -281,8 +299,20 @@ def generate(facts, values, policy, template, gem_variants=()):
                 if family not in ore_choices or rank < ore_choices[family][0]:
                     ore_choices[family] = (rank, item)
             if reason is None:
-                result = quote(values.get(item, 0), 1 if is_relic else row["max_stack"], direction, policy)
-                if result is None:
+                unit = values.get(item, 0)
+                direct = policy["direct_ores"].get(record.get("ore_family"))
+                if direct and (not unit or 2 * unit != 3 * direct["base_yield_twice"] * values.get(direct["drop"], 0)):
+                    reason = "ore_appraisal_mismatch"
+                    result = None
+                elif direction == "BUY" and item == "minecraft:arrow":
+                    count = row["max_stack"]
+                    total = count * unit * policy["convenience_multiplier"]
+                    price = -(-total // policy["coin_emc"])
+                    result = ((count, price, Fraction(count * unit, price * policy["coin_emc"]))
+                              if 0 < price <= policy["max_price"] else None)
+                else:
+                    result = quote(unit, row["max_stack"], direction, policy, wholesale=direction == "SELL")
+                if result is None and not reason:
                     reason = "missing_emc" if not values.get(item) else "no_valid_lot"
             if reason:
                 audit.append({**record, "status": reason})
@@ -314,14 +344,6 @@ def generate(facts, values, policy, template, gem_variants=()):
     if gem_rows:
         entries[("SELL", "apotheosis_gems")] = gem_rows
     audit.extend(gem_audit)
-    tabs = []
-    for direction, categories in policy["category_order"].items():
-        for cat in categories:
-            group = entries.get((direction, cat), [])
-            if group:
-                name, icon = LABELS[cat]
-                tabs.append({"uuid": "tmm-generated-" + direction.lower() + "-" + cat,
-                             "name": name, "icon": icon, "entries": group})
     # Wallet remains coin-denominated; exchange physical pennies in exact lots.
     denominations = {"tmm:coin": (1, 1)}
     penny_emc = policy.get("penny_emc")
@@ -330,29 +352,26 @@ def generate(facts, values, policy, template, gem_variants=()):
             raise ValueError("Coin is not an integral number of pennies")
         denominations["tmm:penny"] = (policy["coin_emc"] // penny_emc, 1)
     exchange = [tab for tab in template["tabs"] if tab["entries"] and
-                all(e.get("item", {}).get("item") in denominations for e in tab["entries"])]
+                all(isinstance(e.get("item"), dict) and e["item"].get("item") in denominations for e in tab["entries"])]
     if len(exchange) != 1:
         raise ValueError("Expected one native denomination exchange tab")
-    entries = exchange[0]["entries"]
+    money = exchange[0]["entries"]
     expected = {(item, side) for item in denominations for side in ("BUY", "SELL")}
-    actual = {(e["item"]["item"], e["type"]) for e in entries}
-    if actual != expected or len(entries) != len(expected) or any(
+    actual = {(e["item"]["item"], e["type"]) for e in money}
+    if actual != expected or len(money) != len(expected) or any(
             (e["item"]["count"], e["price"]) != denominations[e["item"]["item"]] or
-            e["currency"] != "coins" for e in entries):
+            e["currency"] != "coins" for e in money):
         raise ValueError("Currency exchange is not exact parity")
     # Empty managed tab is opt-in for the runtime rotator. Nothing is
     # installed in the live shop by this offline generator.
     diamond = policy["diamond_stock"]
-    tabs.append({"uuid": diamond["tab_uuid"], "name": "Enchanted Diamond",
-                 "icon": "minecraft:diamond_sword", "entries": [], "hideWhenEmpty": True})
     for item in diamond["items"]:
         audit.append({"item": item, "direction": "BUY", "category": "enchanted_diamond",
                       "unit_emc": values.get(item), "status": "runtime_rotation_pending"})
     entitlement, entitlement_audit = fixed_entitlement_tab(facts, values, policy, template)
     audit.extend(entitlement_audit)
-    if entitlement is not None:
-        tabs.append(entitlement)
-    return {**template, "tabs": tabs + exchange}, audit
+    tabs = catalogue(entries, diamond, entitlement, exchange[0])
+    return {**template, "tabs": tabs}, audit
 
 
 def load_snapshot(path, expected_sha):
@@ -409,7 +428,7 @@ def main():
         "base_coin_emc": base_policy["coin_emc"], "runtime_coin_emc": policy["coin_emc"],
         "base_penny_emc": base_policy["penny_emc"], "runtime_penny_emc": policy["penny_emc"], "counts": counts,
         "legacy_entries_not_migrated": [e["uuid"] for t in template["tabs"] for e in t["entries"]
-                                         if e.get("item", {}).get("item") not in ("tmm:coin", "tmm:penny")
+                                         if (not isinstance(e["item"], dict) or e["item"]["item"] not in ("tmm:coin", "tmm:penny"))
                                          and e["uuid"] not in {a["uuid"] for a in audit if a["status"] == "fixed_entitlement"}],
         "offers": audit, "install_ready": False}, indent=2) + "\n")
     print(json.dumps(counts, indent=2))

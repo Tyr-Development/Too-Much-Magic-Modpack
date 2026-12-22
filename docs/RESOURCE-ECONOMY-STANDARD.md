@@ -2,6 +2,12 @@
 
 Status: owner approved the accounting rates and audit targets; implementation and final item map remain pending. Ore hierarchy and Fortune/Philosopher's Stone exceptions are owner-approved; the eight ordinary metal base values below are owner-approved accounting targets, not a final deployed map. Tracks #47 (EMC coverage), #44 (ProjectE gates), #318/#319 (parchment). Source baseline: integration 2f662b9e8b73cee47a1e23bf6d1f3510dd41d8ae.
 
+## Adventurers’ Shop ore values (December 2026, #523)
+
+Keep the established metal hierarchy of 6 refined units per raw item, 18 per ore and 54 per raw block. For ordinary direct drops, appraise an ore at three times its expected base yield times the output EMC. Coal, diamond and emerald use one. Lapis uses 6.5 and redstone uses 4.5. Redstone's additive Fortune bonus differs from the multiplicative gem roll.
+
+The shop charges about 125% and pays about 80% of appraised EMC at 16 base EMC per coin. Standard single-drop gemstones cross into expected profit at Fortune IX. Keep advanced harvesting profitable. Reject missing or contradictory direct-drop quotes and never reuse old ore prices. Check the current ProjectE map and both directions in the installed shop before gameplay acceptance.
+
 ## Locked accounting constants
 
 | Resource | Units per 1 EMC |

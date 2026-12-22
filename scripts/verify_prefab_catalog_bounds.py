@@ -12,9 +12,17 @@ sys.path.insert(0,str(ROOT/'compat/tyr-prefab/tools'))
 from native_geometry import validate_construction_bounds
 
 
-def preserved_content_digest(asset):
-    # Only the defective clear-space starting corner is allowed to change.
+def preserved_content_digest(asset, original_windows=()):
+    # Undo only the approved palette substitutions in original block order.
+    # Existing lit Crystalix (Summoner's Lodge) has its own authored properties.
     value=copy.deepcopy(asset)
+    if original_windows:
+        names = (name for name, count in original_windows for _ in range(count))
+        windows = (b for b in value["blocks"] if b["blockDomain"] == "crystalix"
+                   and b["blockName"] == "clear_crystalix_glass" and not b["properties"])
+        for block, name in zip(windows, names, strict=True):
+            block["blockDomain"] = "minecraft"
+            block["blockName"] = name
     del value['clearSpace']['startingPosition']
     return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 
@@ -39,7 +47,7 @@ def verify(root=ROOT):
             raise ValueError('Catalog asset digest differs: '+row['id'])
         asset=json.loads(gzip.decompress(raw))
         frozen=baseline['houses'][row['id']]
-        if preserved_content_digest(asset)!=frozen.get('equipped_content_sha256', frozen['preserved_content_sha256']):
+        if preserved_content_digest(asset, frozen.get("original_windows"))!=frozen.get('equipped_content_sha256', frozen['preserved_content_sha256']):
             raise ValueError('BUG-059 authored content changed: '+row['id'])
         metadata={key:value for key,value in row.items() if key!='sha256'}
         if metadata!=frozen['metadata']:

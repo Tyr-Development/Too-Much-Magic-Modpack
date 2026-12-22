@@ -522,10 +522,8 @@ def main() -> None:
         shop_policy = json.loads((ROOT / "manifest/adventurer-shop-policy.json").read_text())
         for entry in all_entries:
             item = entry["item"]["item"]
-            theme = shop_policy["relic_theme_gates"].get(item)
-            if theme:
-                ensure(entry.get("requiredStages") == [shop_policy["dimensions"][theme]],
-                       "Relic merchant progression gate missing: " + item)
+            ensure(not item.startswith(("artifacts:", "relics:", "reliquified_artifacts:")),
+                   "Exploration equipment must stay out of the commodity shop: " + item)
             if entry["type"] == "BUY":
                 ns, path = item.split(":", 1)
                 ensure(not ns in ("projecte", "projectexpansion", "reavaritia", "extendedcrafting")
@@ -550,7 +548,7 @@ def main() -> None:
     exchange = qshop["tabs"][-1]
     ensure(exchange["uuid"] == "tmm-currency", "Missing coin exchange")
     ensure({(e["type"], e["item"]["item"], e["item"]["count"], e["price"], e["currency"]) for e in exchange["entries"]} == {("BUY", "tmm:coin", 1, 1, "coins"), ("SELL", "tmm:coin", 1, 1, "coins"), ("BUY", "tmm:penny", 16, 1, "coins"), ("SELL", "tmm:penny", 16, 1, "coins")}, "Coin exchange must match physical currency parity")
-    scroll_tab=qshop["tabs"][-2]
+    scroll_tab = next(tab for tab in qshop["tabs"] if tab["uuid"] == "tmm-curious-scrolls")
     policy=json.loads((ROOT/"manifest/emc-coverage-policy.json").read_text())
     expected_scrolls=set(policy["non_transmutable_entitlement_exceptions"])
     ensure(scroll_tab["uuid"]=="tmm-curious-scrolls" and len(scroll_tab["entries"])==21,"Missing exact entitlement tab")

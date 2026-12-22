@@ -42,7 +42,7 @@ def geometry(size, grade, face):
            "startingPosition":offset(corner,anchor)}
     return anchor,clear
 
-def convert(path, name, grade, face, *, kits=()):
+def convert(path, name, grade, face, *, kits=(), window_glass=None):
     if path.stat().st_size > 8*1024*1024:
         raise ValueError("Compressed NBT exceeds 8 MiB")
     with gzip.open(path,"rb") as stream:
@@ -61,6 +61,11 @@ def convert(path, name, grade, face, *, kits=()):
         from starter_kits import stock
         stock(root, kits)
     palette=root["palette"]
+    if window_glass:
+        for state in palette:
+            material = state["Name"]
+            if material == "minecraft:glass" or (material.startswith("minecraft:") and material.endswith("_stained_glass")):
+                state["Name"] = nbtlib.String(window_glass)
     blocks=[]; tiles=[]; seen=set(); nonair=0
     for b in root["blocks"]:
         p=tuple(int(x) for x in b["pos"])

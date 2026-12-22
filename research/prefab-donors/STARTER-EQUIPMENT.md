@@ -4,6 +4,8 @@ A personal graduation grants one native blueprint. Read the focus labels in the 
 
 [Starter kits](starter-kits.json) specifies each addition by local XYZ, item ID and quantity. A named barrel uses an empty barrel block. The other entries extend authored chests. The empty list for Castaway’s Retreat preserves its stocked fishing kit byte for byte. Use the [current catalog](../../config/tyr_prefab/houses.json) for the installed names and the [choice manifest](../../manifest/starter_home_choices.json) for the quest labels.
 
+Full-block vanilla windows, including stained glass, use clear Crystalix in the native catalog. The [3.0.3 block defaults](https://github.com/SathLabs/Crystalix/blob/83caab31c9336fa2c5a3dd189b16ad0811a72be9/src/main/java/dev/satherov/crystalix/common/block/CrystalixGlass.java) give transparent, unlit glass with solid collision. Thin panes, Neo Vitae blood glass and the Lodge’s illuminated glass keep their original states. The preservation fixture records the original window materials in block order so the tests can recover the pre-refit digests. Check visibility, collision, night lighting and the Forge pane joins during C04.
+
 ## Coverage and first action
 
 | House | What to try and what to earn |
