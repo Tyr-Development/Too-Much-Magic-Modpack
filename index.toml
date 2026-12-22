@@ -106,11 +106,11 @@ hash = "36f0896102363a2b812c6bbdf59011866394867c0456e2951f6550aa552a9351"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_sufficiently_advanced_magic.snbt"
-hash = "1b25f9b82d8868ca29ca6b11270612165ee079a48b19d129553bce8b3feda385"
+hash = "a3f8835705938ae89bdf1aa6a67a9d5f64a4fbca5717ce04d0f20459b1edf4eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/advanced_progression.snbt"
-hash = "16e8e689ccf78952fdb853c0a1cd2ecd9894f6528a4d6b9a5daed5316debe551"
+hash = "62fe2019ba593877f563b87347e8ea5cefb6f66bb7becea571bf4da84141f071"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/alcohol_is_magic.snbt"
@@ -134,7 +134,7 @@ hash = "5a5a3ddb1353b6d82a0ecb23466518a33faed7f444dbde7c470aae5780c0825a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basic_progression.snbt"
-hash = "a430c26b91b68a744a5bad9502adc4143e3f84f9d221b1164d98df0e4a5a82e6"
+hash = "f88ba6baea73c4bfb240265a98ff06581cf40cc758b2e6ed472a2d19e87b3a22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania_revived.snbt"
@@ -162,7 +162,7 @@ hash = "a50843de61075b437e92434c53c582b4b51c6057575cb6ec9aee9241b65e15f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/endgame_roadmap.snbt"
-hash = "04442ac5eb44c9895750a077090e86bf09329ce037ecdadc392d03b9cc654521"
+hash = "8ee2bc32e9ee1e8913981dee5364dfffc61f4690e9cd17199b4c2195bff2e995"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enigmatic_legacy.snbt"
@@ -206,7 +206,7 @@ hash = "b594c40a854ab12fa20e7b83a0f25f7db85b461ec3e8fe89f8424b30ac3f510a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/intro.snbt"
-hash = "91356eea472972b2bb3dfbdd5b5068b76e4f4a5d7338a8ff39ffad2f4dac0f55"
+hash = "e7268671e86041a7282b037e8d4ebfd9e38d26c914baafcaf25b8b1295e3cf80"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells_n_spellbooks.snbt"
@@ -270,7 +270,7 @@ hash = "45123bda723ab84dad16be94dbf825074a69272b4e7d5431d4cb92766b7c56c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skills_advancement.snbt"
-hash = "a8e62cecde60a12153e8a5f6e03b61af7f0366c71da280a6198078accfb8c7ee"
+hash = "b1010f89656b96060afebf592b926612c7118743b8b5c1ae7f19bc398c62579f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.snbt"
@@ -278,11 +278,15 @@ hash = "ba023b8e2aa0f1f708bf39af7d1c972fafb3ada490ae24f7cb3faa4a0fc1c588"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_tricks.snbt"
-hash = "150ede6726dd9945d1f918eb79656555c8ab18fc9a534549afb0912708a74701"
+hash = "08f4eeaee53afca6a2c9c182949fc868c3a93a5a860ec1eca74d8aeaaf4ca623"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/totemic.snbt"
 hash = "16ee81925a5dfc518678a3344fcc9bf29af3fbfe9ca52b0c2cda25cad1c0a0b5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/vanilla.snbt"
+hash = "70cdeda6721c60dcca7c2bc77733b5387dc2a4b0d8429b1f60f916c0899a5cb3"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -290,7 +294,11 @@ hash = "33d8c6b1f48c0df711adf6fb53e7fa39ccaaa4c0f0218eb0fb31cdf58bfeded9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4990e6c3e0b7295fd759848fbdac440681211b1487c9094ab2a746ad61f62473"
+hash = "71d578b26987d6076f238fb50cd0de670270d1d881b8047486901fe237e65d36"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/sleeping_bags.snbt"
+hash = "9635f6a621567c8f38634c01d2405d723c3887edd90f0d0d30235387b71e62ba"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/starter_homes.snbt"
@@ -1869,6 +1877,14 @@ file = "kubejs/data/tmm/advancement/starter_kit_claimed.json"
 hash = "36125bb252999a147ca8469ee96bc7f714d8b36d2e82d636ea130959c86d716a"
 
 [[files]]
+file = "kubejs/data/tmm/advancement/starter_supplies.json"
+hash = "36125bb252999a147ca8469ee96bc7f714d8b36d2e82d636ea130959c86d716a"
+
+[[files]]
+file = "kubejs/data/tmm/advancement/tutorial_skip.json"
+hash = "f60b4db9c6b52096655361f3eec626ec8c14854bfe4b1b1c4fd05e4a460d81ec"
+
+[[files]]
 file = "kubejs/data/tmm/curios/entities/player.json"
 hash = "f9deb243e0f7737918c45cf68c9487e754dc503e771eecd1d02717f2da58ede0"
 
@@ -1886,7 +1902,11 @@ hash = "3f5b324642ee237cfc9f68ccd141a388a60fd8e6d1cf95527aa447729930e9fc"
 
 [[files]]
 file = "kubejs/data/tmm/function/rewards/starter_kit.mcfunction"
-hash = "1326605d2115269110db1639ec009e7182337aa1df1b5aa3521e9bf94ad33603"
+hash = "e1e76cffb699a40e10a864536484596a787cff8c63972e47b37d1fc5540b6a47"
+
+[[files]]
+file = "kubejs/data/tmm/function/rewards/tutorial_skip.mcfunction"
+hash = "7ab2d7574cee57ff45f6adf58b8bbe4f7b0c3b3beaea3e8f60773911abd7ff6f"
 
 [[files]]
 file = "kubejs/data/tmm/gateways/caerbannog.json"
@@ -2705,6 +2725,10 @@ file = "kubejs/server_scripts/dragon_seasoned_fish.js"
 hash = "a18b40bb1ee8b3f722f915424f725458766f5843400c367fa67b8581894f0fbc"
 
 [[files]]
+file = "kubejs/server_scripts/intro_skip.js"
+hash = "a8dabb00d3d49afa9729882517446c55ed1d6ecf25fd5d8a4f97a158abd14df8"
+
+[[files]]
 file = "kubejs/server_scripts/mahou_neo_vitae_circle_bridge.js"
 hash = "2aa462bc5211abace54271ad0ec84de5155b17f8a2f817002fb31210133bc103"
 
@@ -2755,6 +2779,10 @@ hash = "c6917b25e8d9f259f072cb180b1c63ed03f4d24e55a9c707806124da4e48eb84"
 [[files]]
 file = "kubejs/startup_scripts/eldritch_logic_core.js"
 hash = "fafa8bf582e64b7a2448a5163cd1aa85d5d595ccd092f3a8b68feed1e40dfe0c"
+
+[[files]]
+file = "kubejs/startup_scripts/intro_graduation.js"
+hash = "89b4fc02bbde701a59bb6d2d25112f5827095b70765f71c62d98e9aa590af83c"
 
 [[files]]
 file = "kubejs/startup_scripts/replica_nugget.js"

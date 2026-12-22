@@ -4,7 +4,7 @@
   "note": "Stable ID map for authored quests; generated at content revision",
   "quests": [
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Welcome to Too Much Magic",
       "quest_id": "544D301000100001",
       "task_id": "544D401000100001",
@@ -22,7 +22,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Choose Your Magic Controls",
       "quest_id": "544D301000110001",
       "task_id": "544D401000110001",
@@ -33,15 +33,15 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:paper",
-        "count": 1
+        "item": "minecraft:redstone",
+        "count": 2
       },
       "depends": null,
       "optional": true
     },
     {
-      "chapter": "Getting Started",
-      "title": "I'm Ready for Regular Mode",
+      "chapter": "Information",
+      "title": "Graduation",
       "quest_id": "544D309000100001",
       "task_id": "544D409000100001",
       "xp_reward_id": "544D609000100001",
@@ -57,15 +57,21 @@
       },
       "depends": null,
       "optional": true,
-      "team_reward": false
+      "team_reward": false,
+      "prerequisites": [
+        "Put me in Coach!",
+        "I'm ready to play!",
+        "Diamond"
+      ],
+      "dependency_requirement": "one_completed"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Punch a Tree",
       "quest_id": "544D4D1100000001",
       "task_id": "544D4D1200000001",
       "xp_reward_id": "544D601000200001",
-      "item_reward_id": "544D701000200003",
+      "item_reward_id": "544D82040000000C",
       "criterion": {
         "type": "item_tag",
         "id": "minecraft:logs",
@@ -73,14 +79,14 @@
       },
       "reward": {
         "xp": 10,
-        "item": "ars_elemental:curio_bag",
-        "count": 1
+        "item": "minecraft:stick",
+        "count": 2
       },
       "depends": null,
-      "optional": false
+      "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Make a Crafting Table",
       "quest_id": "544D501000300000",
       "task_id": "544D801000300000",
@@ -93,34 +99,34 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:bowl",
+        "item": "minecraft:charcoal",
         "count": 2
       },
       "depends": "Punch a Tree",
-      "optional": false
+      "optional": true
     },
     {
-      "chapter": "Getting Started",
-      "title": "Make a Wooden Pickaxe",
+      "chapter": "Vanilla",
+      "title": "Wooden Materials",
       "quest_id": "544D501000400000",
       "task_id": "544D801000400000",
       "xp_reward_id": "544D601000400001",
       "item_reward_id": "544D701000400002",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:wooden_pickaxe",
-        "count": 1
+        "type": "item_tag",
+        "id": "minecraft:planks",
+        "filter": "ftbfiltersystem"
       },
       "reward": {
         "xp": 10,
         "item": "minecraft:stick",
         "count": 2
       },
-      "depends": "Make a Crafting Table",
+      "depends": null,
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Gather Stone",
       "quest_id": "544D501000500000",
       "task_id": "544D801000500000",
@@ -136,31 +142,31 @@
         "item": "minecraft:torch",
         "count": 8
       },
-      "depends": "Make a Wooden Pickaxe",
+      "depends": "Make a Crafting Table",
       "optional": true
     },
     {
-      "chapter": "Getting Started",
-      "title": "Upgrade to Stone",
+      "chapter": "Vanilla",
+      "title": "Stone Materials",
       "quest_id": "544D501000600000",
       "task_id": "544D801000600000",
       "xp_reward_id": "544D601000600001",
       "item_reward_id": "544D701000600002",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:stone_pickaxe",
-        "count": 1
+        "type": "item_tag",
+        "id": "minecraft:stone_tool_materials",
+        "filter": "ftbfiltersystem"
       },
       "reward": {
         "xp": 15,
         "item": "minecraft:cooked_porkchop",
         "count": 2
       },
-      "depends": "Gather Stone",
+      "depends": null,
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "A Place for Your Things",
       "quest_id": "544D501000700000",
       "task_id": "544D801000700000",
@@ -180,7 +186,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Light the Furnace",
       "quest_id": "544D501000800000",
       "task_id": "544D801000800000",
@@ -200,7 +206,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Find Your First Iron",
       "quest_id": "544D501000900000",
       "task_id": "544D801000900000",
@@ -216,31 +222,30 @@
         "item": "minecraft:coal",
         "count": 3
       },
-      "depends": "Upgrade to Stone",
+      "depends": "Gather Stone",
       "optional": true
     },
     {
-      "chapter": "Getting Started",
-      "title": "Iron Pickaxe",
+      "chapter": "Vanilla",
+      "title": "Iron Materials",
       "quest_id": "544D501000A00000",
       "task_id": "544D801000A00000",
       "xp_reward_id": "544D601000A00001",
       "item_reward_id": "544D701000A00002",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:iron_pickaxe",
-        "count": 1
+        "type": "advancement",
+        "id": "minecraft:story/smelt_iron"
       },
       "reward": {
         "xp": 30,
         "item": "minecraft:baked_potato",
         "count": 2
       },
-      "depends": "Find Your First Iron",
+      "depends": null,
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Begin a Library",
       "quest_id": "544D501000B00000",
       "task_id": "544D801000B00000",
@@ -278,8 +283,8 @@
       "optional": true
     },
     {
-      "chapter": "Tips & Tricks",
-      "title": "Find Recipes with JEI",
+      "chapter": "Information",
+      "title": "Magic Instead • EMI",
       "quest_id": "544D502000200000",
       "task_id": "544D802000200000",
       "xp_reward_id": "544D602000200001",
@@ -289,8 +294,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:paper",
-        "count": 1
+        "item": "minecraft:charcoal",
+        "count": 2
       },
       "depends": null,
       "optional": true
@@ -386,8 +391,8 @@
       "optional": true
     },
     {
-      "chapter": "Tips & Tricks",
-      "title": "Curios and Portable Bags",
+      "chapter": "Information",
+      "title": "Curious Purchases",
       "quest_id": "544D502000800000",
       "task_id": "544D802000800000",
       "xp_reward_id": "544D602000800001",
@@ -928,8 +933,8 @@
       "optional": true
     },
     {
-      "chapter": "Tips & Tricks",
-      "title": "Use the Quest Shop",
+      "chapter": "Information",
+      "title": "The Magic Market",
       "quest_id": "544D502001000000",
       "task_id": "544D802001000000",
       "xp_reward_id": "544D602001000001",
@@ -1482,16 +1487,15 @@
       "stage": ""
     },
     {
-      "chapter": "Basic Progression",
-      "title": "Upgrade to Diamond Mining",
+      "chapter": "Vanilla",
+      "title": "Diamond",
       "quest_id": "544D504001400000",
       "task_id": "544D804001400000",
       "xp_reward_id": "544D604001400001",
       "item_reward_id": "544D704001400002",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:diamond_pickaxe",
-        "count": 1
+        "type": "advancement",
+        "id": "minecraft:story/mine_diamond"
       },
       "reward": {
         "xp": 35,
@@ -1499,7 +1503,7 @@
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "equipment",
       "stage": ""
     },
@@ -2280,7 +2284,7 @@
       "stage": "draconic-reactor"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Build a Bookshelf",
       "quest_id": "544D501000C00000",
       "task_id": "544D801000C00000",
@@ -2300,7 +2304,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Pick Your First Magic",
       "quest_id": "544D501000D00000",
       "task_id": "544D801000D00000",
@@ -2314,11 +2318,11 @@
         "item": "minecraft:experience_bottle",
         "count": 2
       },
-      "depends": "Make a Crafting Table",
+      "depends": null,
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Find an Everyday Magical Shortcut",
       "quest_id": "544D501000E00000",
       "task_id": "544D801000E00000",
@@ -2336,7 +2340,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Try a First Spell or Ritual",
       "quest_id": "544D501000F00000",
       "task_id": "544D801000F00000",
@@ -2354,7 +2358,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "A Little Protection",
       "quest_id": "544D501001000000",
       "task_id": "544D801001000000",
@@ -2370,11 +2374,11 @@
         "item": "minecraft:arrow",
         "count": 16
       },
-      "depends": "Iron Pickaxe",
+      "depends": "Find Your First Iron",
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Take Your Magic Into the World",
       "quest_id": "544D501001100000",
       "task_id": "544D801001100000",
@@ -2392,7 +2396,7 @@
       "optional": true
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "The Rest of the Pack Is Yours",
       "quest_id": "544D501001200000",
       "task_id": "544D801001200000",
@@ -2482,7 +2486,7 @@
       "optional": true
     },
     {
-      "chapter": "Tips & Tricks",
+      "chapter": "Information",
       "title": "Claim Your Starter Supplies",
       "quest_id": "544D502001500000",
       "task_id": "544D802001500000",
@@ -14116,6 +14120,203 @@
       "task_id": "544D7C1804000010",
       "xp_reward_id": "544D7C1805000010",
       "item_reward_id": "544D7C1806000010"
+    },
+    {
+      "chapter": "Information",
+      "title": "Being a Newbie",
+      "quest_id": "544D820100000001",
+      "task_id": "544D820200000001",
+      "xp_reward_id": "544D820300000001",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000001"
+    },
+    {
+      "chapter": "Information",
+      "title": "Choose Your Destiny",
+      "quest_id": "544D820100000002",
+      "task_id": "544D820200000002",
+      "xp_reward_id": "544D820300000002",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:experience_bottle",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000002"
+    },
+    {
+      "chapter": "Information",
+      "title": "Making Money",
+      "quest_id": "544D820100000003",
+      "task_id": "544D820200000003",
+      "xp_reward_id": "544D820300000003",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000003"
+    },
+    {
+      "chapter": "Information",
+      "title": "Bounty Boards",
+      "quest_id": "544D820100000004",
+      "task_id": "544D820200000004",
+      "xp_reward_id": "544D820300000004",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000004"
+    },
+    {
+      "chapter": "Information",
+      "title": "Your First Bag",
+      "quest_id": "544D820100000005",
+      "task_id": "544D820200000005",
+      "xp_reward_id": "544D820300000005",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "ars_elemental:curio_bag",
+        "count": 1,
+        "slot_coins": 16
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D701000200003",
+      "command_reward_id": "544D820500000005"
+    },
+    {
+      "chapter": "Information",
+      "title": "Playing Together",
+      "quest_id": "544D820100000006",
+      "task_id": "544D820200000006",
+      "xp_reward_id": "544D820300000006",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000006"
+    },
+    {
+      "chapter": "Information",
+      "title": "A Dangerous World",
+      "quest_id": "544D820100000007",
+      "task_id": "544D820200000007",
+      "xp_reward_id": "544D820300000007",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000007"
+    },
+    {
+      "chapter": "Information",
+      "title": "Food and Physiology",
+      "quest_id": "544D820100000008",
+      "task_id": "544D820200000008",
+      "xp_reward_id": "544D820300000008",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "item_reward_id": "544D820400000008"
+    },
+    {
+      "chapter": "Information",
+      "title": "Put me in Coach!",
+      "quest_id": "544D820100000009",
+      "task_id": "544D820200000009",
+      "xp_reward_id": "544D820300000009",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "command": "advancement grant @s only tmm:tutorial_skip coach"
+      },
+      "depends": null,
+      "optional": true,
+      "command_reward_id": "544D820500000009"
+    },
+    {
+      "chapter": "Information",
+      "title": "I'm ready to play!",
+      "quest_id": "544D82010000000A",
+      "task_id": "544D82020000000A",
+      "xp_reward_id": "544D82030000000A",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "command": "advancement grant @s only tmm:tutorial_skip ready"
+      },
+      "depends": null,
+      "optional": true,
+      "command_reward_id": "544D82050000000A"
+    },
+    {
+      "chapter": "Information",
+      "title": "Rest Easy",
+      "quest_id": "544D82010000000B",
+      "task_id": "544D82020000000B",
+      "xp_reward_id": "544D82030000000B",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "sleep_choice": "544D820600000002"
+      },
+      "depends": null,
+      "optional": true,
+      "choice_reward_id": "544D820600000001"
     }
   ]
 }

@@ -1,5 +1,15 @@
 # Next live-test inclusion register
 
+## December 22 · Intro quests (#820, #431, #274)
+
+**Required in the next authorized candidate.** Use the integrated `feature/820-getting-started` source recorded in #820. Verify Information (23), Vanilla (13), Tips & Tricks (30), both intro scripts, the personal advancement functions and the sleeping bag table against the Packwiz index. Uses existing FTB Quests, XMod Compat, KubeJS, Progression, Economy and Prefab pins. The starter home contents are a separate change.
+
+The [November 14 results](../USER-TEST-LEDGER-2026-11-14.md) remain historical. Recheck C-QA08 and `quests.intro`, `quests.starter_path`, `quests.starter_items`, `quests.pouch`. Server and player tests are pending.
+
+- **Server** · Inspect startup and reload logs for script, advancement, reward table and FTB errors. On two fresh players confirm the second personal skip or a personal Diamond graduation enables Regular mode and Core once. Check both orders, relog between checks, split the two checks across teammates, and test Claim All. Shared task progress alone must never change anyone’s mode. With a shared check already ticked, claim Confirm for Myself on its page.
+- **Vanilla save** · Look up Iron Ingot in EMI without owning one. Verify R shows Raw Iron smelting and U shows Iron Pickaxe. Try alternative plank and stone materials. Find a diamond without either skip, then use Graduation. Verify one house per player with a full-inventory retry. Check all titles, icons, lines and visible task names.
+- **Skip save** · Without claiming anything else, read each warning and tick both checks. Confirm immediate graduation and no free Vanilla completions or loot. Find a first magic lesson and the Path screen unaided. Claim the Tome and two steaks, one bag color, and a Curio Bag with the 16-coin Bundle budget. Repeat after death, relog and team join. On an upgraded copy check prior log, starter kit, white bag and house receipts for duplicates.
+
 ## December 20 Prism candidate (#431, #274)
 
 Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with the two release pins in this change. No other ready handoff appeared in #975. Preserve the existing roster, pack-owned Lich override and Apotheosis overlays. Check the packaged manifest and JAR hashes against `manifest/first-party-runtime.json` before client testing. Use a fresh disposable world.

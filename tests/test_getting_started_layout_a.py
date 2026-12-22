@@ -1,4 +1,4 @@
-"""Type-A contract for the Getting Started first-magic chapter (no Minecraft boot)."""
+"""Type-A contract for the Information and Vanilla onboarding (no Minecraft boot)."""
 from __future__ import annotations
 
 import hashlib
@@ -10,29 +10,14 @@ import re
 import tomllib
 import unittest
 
-from scripts.quest_text import quote_quest_text
+from scripts.quest_text import dump_quest_text_list, quote_quest_text
 
 ROOT = Path(__file__).resolve().parents[1]
 CHAPTER = ROOT / "config/ftbquests/quests/chapters/intro.snbt"
 LANG = ROOT / "config/ftbquests/quests/lang/en_us.snbt"
 FIRST_MAGIC = "Pick Your First Magic"
-READABLE_MAIN = (
-    "Punch a Tree", "Make a Crafting Table", FIRST_MAGIC,
-    "Find an Everyday Magical Shortcut", "Try a First Spell or Ritual",
-    "The Rest of the Pack Is Yours",
-)
-SURVIVAL = (
-    "Make a Wooden Pickaxe", "Gather Stone", "Upgrade to Stone",
-    "Find Your First Iron", "Iron Pickaxe",
-)
-BROWSE_SIDE = (
-    "A Place for Your Things", "Light the Furnace", "Begin a Library",
-    "Build a Bookshelf", "A Little Protection", "Take Your Magic Into the World",
-)
-ROOT_CHOICES = (
-    "Welcome to Too Much Magic", "Choose Your Magic Controls",
-    "I'm Ready for Regular Mode", "Punch a Tree",
-)
+SKIPS = {"Put me in Coach!": "coach", "I'm ready to play!": "ready"}
+CHAPTERS = {"Information": CHAPTER, "Vanilla": CHAPTER.with_name("vanilla.snbt")}
 
 def load(path: str) -> dict:
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
@@ -67,31 +52,31 @@ class GettingStartedA(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.authored=[x for x in load("manifest/quest_content.json")["quests"]
-                      if x["chapter"]=="Getting Started"]
+                      if x["chapter"] in CHAPTERS]
         cls.resolved=[x for x in load("manifest/quest_content_resolved.json")["quests"]
-                      if x["chapter"]=="Getting Started"]
+                      if x["chapter"] in CHAPTERS]
         cls.by_title={x["title"]:x for x in cls.resolved}
         cls.authored_by_title={x["title"]:x for x in cls.authored}
-        cls.text=CHAPTER.read_text(encoding="utf-8")
+        cls.text="\n".join(path.read_text(encoding="utf-8") for path in CHAPTERS.values())
         cls.blocks={}
         for match in re.finditer(r'\n\t\t\{\n\t\t\tid: "([0-9A-F]{16})"[\s\S]*?\n\t\t\}',cls.text):
             cls.blocks[match.group(1)]=match.group(0)
         cls.layout=load("manifest/quest_layouts.json")
         cls.positions={x["quest_id"]:tuple(x["position"]) for x in cls.layout["positions"]
-                       if x["chapter"]=="Getting Started"}
+                       if x["chapter"] in CHAPTERS}
 
     def test_stable_quest_ids_tasks_rewards_and_no_duplicate_starter_items(self):
         self.assertEqual(len(self.authored),len(self.resolved))
         self.assertEqual(len(self.resolved),len(self.blocks))
         self.assertEqual(len(self.resolved),len(self.positions))
-        self.assertEqual(len(self.resolved),20)
-        self.assertEqual(len({x["quest_id"] for x in self.resolved}),20)
-        self.assertEqual(len({x["task_id"] for x in self.resolved}),20)
+        self.assertEqual(len(self.resolved),36)
+        self.assertEqual(len({x["quest_id"] for x in self.resolved}),36)
+        self.assertEqual(len({x["task_id"] for x in self.resolved}),36)
         self.assertEqual(self.by_title["Welcome to Too Much Magic"]["quest_id"],
                          "544D301000100001")
         self.assertEqual(self.by_title[FIRST_MAGIC]["quest_id"],
                          "544D501000D00000")
-        self.assertEqual(self.by_title["I'm Ready for Regular Mode"]["quest_id"],
+        self.assertEqual(self.by_title["Graduation"]["quest_id"],
                          "544D309000100001")
         for q in self.resolved:
             b=self.blocks[q["quest_id"]]
@@ -103,31 +88,56 @@ class GettingStartedA(unittest.TestCase):
         welcome=self.blocks[self.by_title["Welcome to Too Much Magic"]["quest_id"]]
         self.assertIn("enigmaticlegacyplus:unwitnessed_amulet",welcome)
         self.assertIn("enigmaticlegacyplus:cursed_ring",welcome)
-        self.assertNotIn("akashictome:tome",self.text)
+        self.assertNotIn('item: { id: "akashictome:tome"',self.text)
         self.assertNotIn("minecraft:cooked_beef",self.text)
         self.assertNotIn("comforts:sleeping_bag_white",self.text)
-        self.assertIn('team_reward: false',self.blocks[self.by_title["I'm Ready for Regular Mode"]["quest_id"]])
+        self.assertIn('team_reward: false',self.blocks[self.by_title["Graduation"]["quest_id"]])
 
-    def test_first_magic_independent_of_vanilla_iron_and_graduation(self):
-        self.assertEqual(tuple(x["title"] for x in self.resolved if x["depends"] is None),
-                         ROOT_CHOICES)
-        for child,parent in zip(READABLE_MAIN[1:],READABLE_MAIN):
-            self.assertEqual(self.by_title[child]["depends"],parent,child)
-        self.assertEqual(self.by_title[FIRST_MAGIC]["depends"],"Make a Crafting Table")
-        self.assertEqual(self.by_title["Take Your Magic Into the World"]["depends"],FIRST_MAGIC)
-        for title in SURVIVAL+("A Place for Your Things","Light the Furnace","Begin a Library"):
-            self.assertTrue(self.by_title[title]["optional"],title)
-        self.assertEqual(self.by_title["A Little Protection"]["depends"],"Iron Pickaxe")
-        self.assertIsNone(self.by_title["I'm Ready for Regular Mode"]["depends"])
-        self.assertTrue(self.by_title["I'm Ready for Regular Mode"]["optional"])
-        ancestors=set()
-        stack=[self.by_title["The Rest of the Pack Is Yours"]["depends"]]
-        while stack:
-            step=stack.pop()
-            if step and step not in ancestors:
-                ancestors.add(step)
-                stack.append(self.by_title[step]["depends"])
-        self.assertFalse(ancestors.intersection(set(SURVIVAL)|{"I'm Ready for Regular Mode"}))
+    def test_start_anywhere_and_keep_diamond_independent(self):
+        for title in [FIRST_MAGIC, "Claim Your Starter Supplies", "Rest Easy", "Your First Bag",
+                      "Wooden Materials", "Stone Materials", "Iron Materials", "Diamond"]:
+            self.assertIsNone(self.by_title[title]["depends"],title)
+        self.assertEqual(self.by_title["Diamond"]["quest_id"],"544D504001400000")
+        self.assertTrue(all(q["optional"] for q in self.resolved))
+        self.assertEqual(self.by_title["Take Your Magic Into the World"]["depends"], FIRST_MAGIC)
+        for title,criterion in [("Wooden Materials","item_tag(minecraft:planks)"),
+                                ("Stone Materials","item_tag(minecraft:stone_tool_materials)"),
+                                ("Iron Materials","minecraft:story/smelt_iron"),
+                                ("Diamond","minecraft:story/mine_diamond")]:
+            block=self.blocks[self.by_title[title]["quest_id"]]
+            self.assertIn(criterion,block)
+            if "item_tag" in criterion:
+                self.assertIn("consume_items: false",block)
+        bag=self.blocks[self.by_title["Your First Bag"]["quest_id"]]
+        self.assertIn('544D701000200003', bag)
+        self.assertIn('ars_elemental:curio_bag', bag)
+        self.assertIn('qshop currency give {p} coins 16', bag)
+        self.assertEqual(self.text.count('item: { id: "ars_elemental:curio_bag"'),1)
+
+    def test_two_personal_confirmations_neither_gated_nor_bulk_claimed(self):
+        script=(ROOT/"kubejs/server_scripts/intro_skip.js").read_text()
+        for title,criterion in SKIPS.items():
+            quest=self.by_title[title]
+            self.assertIsNone(quest["depends"])
+            block=self.blocks[quest["quest_id"]]
+            self.assertIn('type: "checkmark"',block)
+            self.assertIn('skip',self.authored_by_title[title]["description"].lower())
+            self.assertIn("FTBQuestsEvents.completed('" + quest["quest_id"] + "', tmmConfirmSkip)",script)
+            command=next(line for line in block.splitlines() if 'type: "command"' in line)
+            self.assertIn("advancement grant @s only tmm:tutorial_skip "+criterion,command)
+            self.assertIn('team_reward: false, exclude_from_claim_all: true',command)
+            self.assertIn('tags: ["tmm_skip"]',command)
+        skip=load("kubejs/data/tmm/advancement/tutorial_skip.json")
+        self.assertEqual(skip["requirements"],[["coach"],["ready"]])
+        self.assertEqual(skip["criteria"],{key:{"trigger":"minecraft:impossible"} for key in SKIPS.values()})
+        self.assertEqual(skip["rewards"],{"function":"tmm:rewards/tutorial_skip"})
+        cmd=(ROOT/"kubejs/data/tmm/function/rewards/tutorial_skip.mcfunction").read_text()
+        self.assertEqual([l for l in cmd.splitlines() if l and not l.startswith("#")],
+                         ["tmmnewbie admin graduate @s"])
+        grad=self.blocks[self.by_title["Graduation"]["quest_id"]]
+        self.assertIn('dependency_requirement: "one_completed"',grad)
+        self.assertIn('dependencies: ["544D820100000009", "544D82010000000A", "544D504001400000"]',grad)
+        self.assertIn('tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false, exclude_from_claim_all: true',grad)
 
     def test_ftb_dependencies_icons_positions_and_localizations(self):
         loc=LANG.read_text(encoding="utf-8")
@@ -137,34 +147,41 @@ class GettingStartedA(unittest.TestCase):
             if p:
                 pid=self.by_title[p]["quest_id"]
                 self.assertIn('dependencies: ["'+pid+'"]',b)
-            else:
+            elif q["title"]!="Graduation":
                 self.assertNotIn("dependencies:",b)
             xy=self.positions[q["quest_id"]]
             self.assertIn(f"x: {xy[0]:.1f}d",b)
             self.assertIn(f"y: {xy[1]:.1f}d",b)
             a=self.authored_by_title[q["title"]]
             self.assertIn('quest.'+q["quest_id"]+'.title: '+quote_quest_text(q["title"]),loc)
-            self.assertIn('quest.'+q["quest_id"]+'.quest_desc: ['+
-                          quote_quest_text(a["description"])+']',loc)
+            self.assertIn('quest.'+q["quest_id"]+'.quest_desc: '+
+                          dump_quest_text_list(a["description"].split("\n\n")),loc)
         self.assertIn('shape: "hexagon"',self.blocks[self.by_title[FIRST_MAGIC]["quest_id"]])
-        self.assertIn('shape: "octagon"',self.blocks[self.by_title["I'm Ready for Regular Mode"]["quest_id"]])
+        self.assertIn('shape: "octagon"',self.blocks[self.by_title["Graduation"]["quest_id"]])
         src=importlib.util.spec_from_file_location("build_quest_ui",ROOT/"scripts/rebuild_quest_ui.py")
         self.assertIsNotNone(src)
         gen=importlib.util.module_from_spec(src)
         src.loader.exec_module(gen)
-        wanted=gen.layout()["Getting Started"]
-        self.assertEqual({q["title"]:self.positions[q["quest_id"]] for q in self.resolved},
-                         {k:tuple(v) for k,v in wanted.items()})
+        for chapter in CHAPTERS:
+            wanted=gen.layout()[chapter]
+            self.assertEqual({q["title"]:self.positions[q["quest_id"]] for q in self.resolved
+                              if q["chapter"]==chapter},{k:tuple(v) for k,v in wanted.items()})
 
     def test_no_visual_crossings_node_strikes_or_decorative_overlaps(self):
-        p={q["title"]:self.positions[q["quest_id"]] for q in self.resolved}
-        edges=[(q["depends"],q["title"]) for q in self.resolved if q["depends"]]
+        for chapter,path in CHAPTERS.items():
+            with self.subTest(chapter=chapter):
+                self.check_geometry(chapter,path.read_text())
+
+    def check_geometry(self,chapter,text):
+        quests=[q for q in self.resolved if q["chapter"]==chapter]
+        p={q["title"]:self.positions[q["quest_id"]] for q in quests}
+        edges=[(q["depends"],q["title"]) for q in quests if q["depends"]]
+        if chapter=="Information":
+            edges.extend((skip,"Graduation") for skip in SKIPS)
         # Straight connector lines must not cross or run through unrelated icons.
         for i,(a,b) in enumerate(edges):
             start,end=p[a],p[b]
             self.assertLessEqual(math.dist(start,end),13.0,(a,b))
-            if a in READABLE_MAIN and b in READABLE_MAIN:
-                self.assertGreaterEqual(end[0],start[0],(a,b))
             for k,xy in p.items():
                 if k not in (a,b):
                     self.assertGreaterEqual(distance_to_segment(xy,start,end),1.6,(a,b,k))
@@ -174,8 +191,8 @@ class GettingStartedA(unittest.TestCase):
         for i,(k,xy) in enumerate(p.items()):
             for k2,xy2 in list(p.items())[i+1:]:
                 self.assertGreaterEqual(math.dist(xy,xy2),3.2,(k,k2))
-        artwork=re.findall(r'image: "([^"]+)", x: (-?[\d.]+)d, y: (-?[\d.]+)d, width: ([\d.]+)d, height: ([\d.]+)d',self.text)
-        self.assertEqual(len(artwork),3)
+        artwork=re.findall(r'image: "([^"]+)", x: (-?[\d.]+)d, y: (-?[\d.]+)d, width: ([\d.]+)d, height: ([\d.]+)d',text)
+        self.assertEqual(len(artwork),4 if chapter=="Information" else 3)
         for img,x,y,w,h in artwork:
             self.assertTrue(img.startswith("minecraft:textures/item/"))
             x,y,w,h=map(float,(x,y,w,h))
@@ -191,6 +208,11 @@ class GettingStartedA(unittest.TestCase):
         ix=tomllib.loads(index_bytes.decode("utf-8"))
         selected={row["file"]:row["hash"] for row in ix["files"]}
         for path in ("config/ftbquests/quests/chapters/intro.snbt",
+                     "config/ftbquests/quests/chapters/vanilla.snbt",
+                     "kubejs/data/tmm/advancement/tutorial_skip.json",
+                     "kubejs/data/tmm/function/rewards/tutorial_skip.mcfunction",
+                     "kubejs/server_scripts/intro_skip.js",
+                     "kubejs/startup_scripts/intro_graduation.js",
                      "config/ftbquests/quests/lang/en_us.snbt"):
             self.assertEqual(selected[path],hashlib.sha256((ROOT/path).read_bytes()).hexdigest())
 
