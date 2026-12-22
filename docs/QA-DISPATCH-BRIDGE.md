@@ -2,6 +2,10 @@
 
 This is the preferred connector launch mechanism when direct workflow dispatch is unavailable. The owner explicitly authorizes **each specific run**, including its integration commit and any omitted ready work. The bridge cannot independently authenticate a ChatGPT conversation: it trusts the repository owner's GitHub account and command as the authorization record; agents must enforce the prior explicit consent rule. GitHub direct manual dispatch remains available.
 
+## Scheduled roster clearance (#431)
+
+Check, smoke and Prism require a successful **Verify scheduled QA roster** step on the latest integration push CI for the requested commit. A green quick run can still have a skipped roster step. Missing, failed or skipped clearance stops the bridge before reservation. Inspect the integration preflight report for the outstanding IDs, issues, owners and reasons. Resolve them under [QA policy](QA-POLICY.md#scheduled-mods-for-the-next-comprehensive-qa-build-431) and verify the new integration commit before seeking run authorization. Direct manual assembly also runs the strict check.
+
 ## Exact commands on [issue #291](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/291)
 
 - `/tmm check <full 40-hex SHA>` — checks identity, exact head, quick CI and in-flight full launchers; **no assembly, boot, package, receipt or dispatch**.
