@@ -3,24 +3,20 @@
   "source": "verified 1.21.1 item IDs and upstream guide descriptions",
   "chapters": [
     "Vanilla",
-    "Basic Progression",
-    "Advanced Progression",
-    "Endgame Roadmap",
+    "Road to the Endgame",
     "Skills & Factions",
     "A Sufficiently Advanced Magic"
   ],
   "quest_count": 55,
   "counts": {
-    "Basic Progression": 9,
-    "Advanced Progression": 9,
-    "Endgame Roadmap": 6,
-    "A Sufficiently Advanced Magic": 13,
+    "Road to the Endgame": 24,
+    "Vanilla": 1,
     "Skills & Factions": 17,
-    "Vanilla": 1
+    "A Sufficiently Advanced Magic": 13
   },
   "notes": [
-    "Existing Basic Progression sale quests remain intact except repair of previously undefined descriptions.",
-    "Endgame Roadmap is manual reference; no duplicate boss detection.",
+    "Road to the Endgame combines the 24 former lessons. The three orientation pages and 16 sale contracts live in quest_content.json.",
+    "Route advice is manual. No boss credit, new prerequisite or change to sales.",
     "Manual operating/safety checkmarks acknowledge player action but cannot verify a machine's actual state.",
     "Bigger Reactors has been removed; FE power is supplied by Draconic and magical generators. In-pack rates remain unverified.",
     "Skills & Factions combines character paths and native transformations; new checkmarks are orientation only and do not grant enrollment or form changes.",
@@ -29,25 +25,32 @@
   ],
   "quests": [
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Choose a Magical Tradition",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Pick one school of magic that interests you, then open its own chapter. Ars Nouveau, Occultism, Botania, Hex Casting, and the other traditions can be explored in parallel. This is a guide checkmark, not a mandatory choice or a gate on the other chapters.",
+      "description": "Tell me one thing you wish you could do. Light a cave without torches? Try Ars Nouveau. Turn a handful of ore into a serious supply? Read Occultism, One Ingot in Each Bowl. Grow materials instead? Start Botania Revived. Open one chapter and pick a first experiment. You may change your mind. Often, I hope.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lapis_lazuli",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:enchanted_book",
+      "position": [
+        -14,
+        0
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Secure Some Copper",
       "criterion": {
         "type": "item",
@@ -61,13 +64,20 @@
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:raw_copper",
+      "position": [
+        -14,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Prospect for Gold",
       "criterion": {
         "type": "item",
@@ -81,13 +91,20 @@
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:raw_gold",
+      "position": [
+        -10,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Learn to Recognize Lapis",
       "criterion": {
         "type": "item",
@@ -97,37 +114,51 @@
       "description": "Bring eight lapis lazuli. It supports enchantment and an assortment of magical recipes; JEI shows the exact uses in this pack.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:lapis_lazuli",
+      "position": [
+        -6,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Collect Amethyst",
       "criterion": {
         "type": "item",
         "id": "minecraft:amethyst_shard",
         "count": 8
       },
-      "description": "Collect eight amethyst shards, or buy them from Quest Shop if the geology refuses to cooperate. A purchased ingredient is an intentional anti-grind alternative, not a bypass of any late-game boss gate.",
+      "description": "Harvest eight shards from fully grown clusters in a geode. Leave budding amethyst in place so new clusters can grow. A shard works with two copper ingots for a spyglass.",
       "reward": {
         "xp": 20,
         "item": "minecraft:glass",
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:amethyst_shard",
+      "position": [
+        -2,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Bring a Water Bucket",
       "criterion": {
         "type": "item",
@@ -141,13 +172,20 @@
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:water_bucket",
+      "position": [
+        2,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Defend Yourself",
       "criterion": {
         "type": "item",
@@ -161,10 +199,460 @@
         "count": 16
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "equipment",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:shield",
+      "position": [
+        6,
+        -8
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Reach the Nether for Ingredients",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:blaze_rod",
+        "count": 1
+      },
+      "description": "After graduation, bring fire protection to a Nether fortress. Blazes can drop rods. Grind one into powder for Eyes of Ender or keep one whole for brewing. Carrying a rod from any source counts.",
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:nether_wart",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "role": "exploration",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:blaze_rod",
+      "position": [
+        10,
+        -8
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Gather Ender Pearls",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:ender_pearl",
+        "count": 4
+      },
+      "description": "Collect four ender pearls. They support teleportation, several magical recipes and preparation for eventual End exploration.",
+      "reward": {
+        "xp": 35,
+        "item": "minecraft:candle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "role": "exploration",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:ender_pearl",
+      "position": [
+        14,
+        -8
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Map Out Your Infrastructure",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Before building another machine, watch one stack travel. Where does it pile up? For storage see Occultism, An Entire Room in a Block. For hauling see The Workshop Has Opinions. Try a single transfer into an empty destination before leaving a worker unattended. Keep a manual way to recover the contents.",
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:hopper",
+      "position": [
+        -6,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Install an Enchanting Table",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:enchanting_table",
+        "count": 1
+      },
+      "description": "Craft an enchanting table, add bookshelves when convenient, and compare enchantments to spellcasting upgrades. Apotheosis has deeper enchantment mechanics in its own chapter.",
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:lapis_lazuli",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "role": "utility",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:enchanting_table",
+      "position": [
+        -14,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Bring an Anvil",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:anvil",
+        "count": 1
+      },
+      "description": "Craft an anvil for conventional repairs, naming, and combining compatible enchantments. This supplements magical equipment rather than replacing its unique upgrades.",
+      "reward": {
+        "xp": 25,
+        "item": "minecraft:candle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "role": "utility",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:anvil",
+      "position": [
+        -10,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Build a Brewing Stand",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:brewing_stand",
+        "count": 1
+      },
+      "description": "Craft a brewing stand and explore potion recipes. Potion and herb-based systems also have specialized paths in Witchcraft, Hexerei and other chapters.",
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:glass_bottle",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "role": "utility",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:brewing_stand",
+      "position": [
+        -6,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Build a Portal Reserve",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:obsidian",
+        "count": 10
+      },
+      "description": "Bring ten obsidian for a safe portal or important construction work. Consider well-lit, protected portal sites; dimensions remain separate exploration branches.",
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:flint_and_steel",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "role": "resource",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:obsidian",
+      "position": [
+        -2,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Keep an Ender Chest",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:ender_chest",
+        "count": 1
+      },
+      "description": "Craft an Ender Chest for vanilla portable access to a personal inventory. Occultism remains the pack's featured expandable magical storage path, and generic item logistics networks remain excluded.",
+      "reward": {
+        "xp": 45,
+        "item": "minecraft:ender_pearl",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "storage",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:ender_chest",
+      "position": [
+        2,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Recover Ancient Debris Products",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:netherite_scrap",
+        "count": 1
+      },
+      "description": "Acquire one Netherite Scrap to introduce late-game conventional material upgrades. This does not unlock boss-gated draconium or Replication materials.",
+      "reward": {
+        "xp": 40,
+        "item": "minecraft:magma_cream",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "role": "resource",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:netherite_scrap",
+      "position": [
+        6,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Construct a Lodestone",
+      "criterion": {
+        "type": "item",
+        "id": "minecraft:lodestone",
+        "count": 1
+      },
+      "description": "Craft a lodestone and use it with a compass as a reliable base or remote-site landmark. The pack deliberately does not include Waystones.",
+      "reward": {
+        "xp": 40,
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "role": "navigation",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:lodestone",
+      "position": [
+        10,
+        -4
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Leave Room for the Circle",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Set aside a level floor for the actual pentacle in the Dictionary of Spirits. Keep water, stray items and passing workers outside. Put power storage and fusion on a separate floor. Walk the whole perimeter before you commit a rare offering.",
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:lantern",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:golden_apple",
+      "position": [
+        2,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "What to Make Renewable",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "If your next spell keeps eating the same ingot, automate that ingredient first. Compare a summoned Crusher with a powered Botania Orechid and a Dimensional Mineshaft. Crushing stretches what you find. A flower or a miner can bring you new ore. Check the exact output in EMI before scaling up.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:map",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:diamond_pickaxe",
+      "position": [
+        6,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Beyond the Dragon",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Combine pearls with blaze powder. Follow the Eyes to a stronghold, fill the empty frames and bring a return plan. For Draconium, feed a Botania Orechid mana beside deepslate or consult the Eldritch miner recipes. Follow Draconic Evolution for fusion and A Sufficiently Advanced Magic for power. Save the Dragon Heart for awakening.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:firework_rocket",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:ender_eye",
+      "position": [
+        10,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Which Trophy Goes Where?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "cataclysm:abyssal_egg",
+      "position": [
+        14,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "The Long Shift",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "For the renewable mining route, see Occultism, A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back both ores and an Eldritch Logic Core. Those are separate draws. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:paper",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "occultism:miner_ancient_eldritch",
+      "position": [
+        18,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "What Chaos Actually Buys",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Use the Draconic Evolution chapter to prepare for a Chaos Island. Defeat the Guardian before breaking its protected crystal. Reserve a shard for a Red Power Flower or its Dark upgrade. The direct higher flower recipes need shards too. You can start transmuting without a Guardian kill.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "draconicevolution:chaos_shard",
+      "position": [
+        22,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "A World You Can Rebuild",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Open ProjectE. Prepare one offering from each of twelve groups and a bound Marid book for the Stone. Make the Table, teach it an inexpensive item and spend EMC to get one back. For a different kind of factory, Replication uses scanned patterns, specific kinds of matter and power. Choose what you want to spare yourself from gathering tomorrow.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:charcoal",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "projecte:transmutation_table",
+      "position": [
+        26,
+        0
+      ]
     },
     {
       "chapter": "Vanilla",
@@ -182,330 +670,6 @@
       "depends": null,
       "optional": true,
       "role": "equipment",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Basic Progression",
-      "title": "Reach the Nether for Ingredients",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:blaze_rod",
-        "count": 1
-      },
-      "description": "Acquire a blaze rod in the Nether. The Nether is one of several routes toward stronger magical ingredients and more dangerous encounters; this objective does not duplicate a specialist chapter's spellcasting milestone.",
-      "reward": {
-        "xp": 30,
-        "item": "minecraft:nether_wart",
-        "count": 4
-      },
-      "depends": null,
-      "optional": false,
-      "role": "exploration",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Basic Progression",
-      "title": "Gather Ender Pearls",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:ender_pearl",
-        "count": 4
-      },
-      "description": "Collect four ender pearls. They support teleportation, several magical recipes and preparation for eventual End exploration.",
-      "reward": {
-        "xp": 35,
-        "item": "minecraft:experience_bottle",
-        "count": 3
-      },
-      "depends": null,
-      "optional": false,
-      "role": "exploration",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Map Out Your Infrastructure",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "A developed magical base benefits from a few focused work areas: enchanting and potions, ritual floors, stable item storage, and safe power machinery. Many schools are independent; there is no mandatory universal industrial network.",
-      "reward": {
-        "xp": 15,
-        "item": "minecraft:compass",
-        "count": 1
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Install an Enchanting Table",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:enchanting_table",
-        "count": 1
-      },
-      "description": "Craft an enchanting table, add bookshelves when convenient, and compare enchantments to spellcasting upgrades. Apotheosis has deeper enchantment mechanics in its own chapter.",
-      "reward": {
-        "xp": 30,
-        "item": "minecraft:lapis_lazuli",
-        "count": 4
-      },
-      "depends": null,
-      "optional": false,
-      "role": "utility",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Bring an Anvil",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:anvil",
-        "count": 1
-      },
-      "description": "Craft an anvil for conventional repairs, naming, and combining compatible enchantments. This supplements magical equipment rather than replacing its unique upgrades.",
-      "reward": {
-        "xp": 25,
-        "item": "minecraft:experience_bottle",
-        "count": 3
-      },
-      "depends": null,
-      "optional": false,
-      "role": "utility",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Build a Brewing Stand",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:brewing_stand",
-        "count": 1
-      },
-      "description": "Craft a brewing stand and explore potion recipes. Potion and herb-based systems also have specialized paths in Witchcraft, Hexerei and other chapters.",
-      "reward": {
-        "xp": 30,
-        "item": "minecraft:glass_bottle",
-        "count": 8
-      },
-      "depends": null,
-      "optional": false,
-      "role": "utility",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Build a Portal Reserve",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:obsidian",
-        "count": 10
-      },
-      "description": "Bring ten obsidian for a safe portal or important construction work. Consider well-lit, protected portal sites; dimensions remain separate exploration branches.",
-      "reward": {
-        "xp": 20,
-        "item": "minecraft:flint_and_steel",
-        "count": 1
-      },
-      "depends": null,
-      "optional": false,
-      "role": "resource",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Keep an Ender Chest",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:ender_chest",
-        "count": 1
-      },
-      "description": "Craft an Ender Chest for vanilla portable access to a personal inventory. Occultism remains the pack's featured expandable magical storage path, and generic item logistics networks remain excluded.",
-      "reward": {
-        "xp": 45,
-        "item": "minecraft:ender_pearl",
-        "count": 2
-      },
-      "depends": null,
-      "optional": false,
-      "role": "storage",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Recover Ancient Debris Products",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:netherite_scrap",
-        "count": 1
-      },
-      "description": "Acquire one Netherite Scrap to introduce late-game conventional material upgrades. This does not unlock boss-gated draconium or Replication materials.",
-      "reward": {
-        "xp": 40,
-        "item": "minecraft:magma_cream",
-        "count": 1
-      },
-      "depends": null,
-      "optional": true,
-      "role": "resource",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Construct a Lodestone",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:lodestone",
-        "count": 1
-      },
-      "description": "Craft a lodestone and use it with a compass as a reliable base or remote-site landmark. The pack deliberately does not include Waystones.",
-      "reward": {
-        "xp": 40,
-        "item": "minecraft:compass",
-        "count": 1
-      },
-      "depends": null,
-      "optional": true,
-      "role": "navigation",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Prepare a Protected Ritual Chamber",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "Reserve sufficient space for multiblocks, separate hazardous machinery, and keep vulnerable farms and storage away from explosive experiments. This is a planning checkmark, not an automated claim that a structure exists.",
-      "reward": {
-        "xp": 20,
-        "item": "minecraft:lantern",
-        "count": 4
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Read Before the Endgame",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "This is a reference page, not another boss checklist. The Endgame category owns the actual Draconic Evolution, ProjectE and Replication quests, while Cataclysm and Occultism own their own unique milestones. Mark this read when you understand the links.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:map",
-        "count": 1
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: The End and Draconic Materials",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "The End is a major progression junction: dragon encounters, dangerous exploration and draconium resources. The precise uranium and draconic-dust generation restrictions are still under design; the questbook cannot enforce a pending ore-generation rule.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:firework_rocket",
-        "count": 4
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Cataclysm Boss Resources",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "The Harbinger and Ignis are proposed sources for late Eldritch Ancient Miner requirements. Their exact rewards and material keys must be verified in the installed Cataclysm version; this page does not grant boss loot or mark either boss defeated.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:golden_carrot",
-        "count": 2
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Occultism's Final Miner",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "The Eldritch Ancient Miner is intended to offer a difficult renewable Replication ore route. The proposed cost is two to four Marid-tier components plus high-level boss materials, possibly late Botania; none of these recipe changes is assumed implemented.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:paper",
-        "count": 2
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Chaos Guardian as the Gate",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "Defeating the Chaos Guardian must precede every usable ProjectE and Project Expansion acquisition or function. This is a rule for actual gameplay enforcement, not something a checked roadmap page can unlock. The boss objective belongs to Draconic Evolution's Endgame chapter.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:compass",
-        "count": 1
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: What Unlocks Afterwards",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "After verified Chaos Guardian completion, pursue the ProjectE and Project Expansion progression, Gem Armor and other genuinely late options. Replication and its miner route remain a separate arc. Re:Avaritia, Extended Crafting and the Ring of the Seven Deadly Sins are excluded.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:experience_bottle",
-        "count": 2
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
       "stage": "",
       "layout": null
     },
@@ -641,7 +805,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Too Much Magic relies on magical FE sources, not a nuclear tech stack. Draconic Evolution provides an early fuel generator, crystals, storage in its Energy Core, and the high-risk endgame Reactor. Botania Revived's Mana Fluxfield converts mana into FE. Psi and Hex Casting are further candidates pending exact-version verification. No Bigger Reactors, Create, AE2 or general industrial logistics mod is selected.",
+      "description": "Start small with a fuel generator or feed Botania’s Mana Fluxfield. Test one machine, then use crystals and a storage core as your demand grows. Draconic Evolution teaches fusion and equipment. Come back here for the reactor only when you have a separate supply for containment.",
       "reward": {
         "xp": 20,
         "item": "minecraft:redstone",
@@ -799,7 +963,7 @@
         "id": "draconicevolution:reactor_core",
         "count": 1
       },
-      "description": "Craft the Draconic Reactor Core—the high-output, high-risk FE generator. Inspect its *exact installed recipe*: it may require Chaos Shards or other resources that can only be acquired after the Guardian, and this quest does not grant or bypass those materials.",
+      "description": "Prepare Chaotic injectors and 64 million OP. In EMI open Reactor Core under Fusion Crafting. Use a Chaos Shard in the center, four Awakened Ingots, three Draconium Ingots and two large Chaos Fragments around it. Keep the finished core unfueled until the entire containment system is ready.",
       "reward": {
         "xp": 100,
         "item": "minecraft:crying_obsidian",

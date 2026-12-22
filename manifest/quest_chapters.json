@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "docs/QUEST-CHAPTER-INVENTORY.md",
-  "status": "scaffold_unverified",
+  "status": "authored_with_remaining_overviews",
   "groups": [
     {
       "name": "Introduction",
@@ -11,7 +11,7 @@
     {
       "name": "Progression",
       "id": "544D102000000000",
-      "count": 6
+      "count": 4
     },
     {
       "name": "Magic",
@@ -143,34 +143,10 @@
     {
       "category": "Progression",
       "group_id": "544D102000000000",
-      "chapter_id": "544D202000100000",
-      "name": "Basic Progression",
-      "filename": "basic_progression.snbt",
-      "order_index": 1,
-      "icon": "minecraft:crafting_table",
-      "mod_ids": [],
-      "overview_quest_id": "544D302000100001",
-      "overview_task_id": "544D402000100001"
-    },
-    {
-      "category": "Progression",
-      "group_id": "544D102000000000",
-      "chapter_id": "544D202000200000",
-      "name": "Advanced Progression",
-      "filename": "advanced_progression.snbt",
-      "order_index": 2,
-      "icon": "minecraft:enchanting_table",
-      "mod_ids": [],
-      "overview_quest_id": "544D302000200001",
-      "overview_task_id": "544D402000200001"
-    },
-    {
-      "category": "Progression",
-      "group_id": "544D102000000000",
       "chapter_id": "544D202000300000",
-      "name": "Endgame Roadmap",
+      "name": "Road to the Endgame",
       "filename": "endgame_roadmap.snbt",
-      "order_index": 3,
+      "order_index": 1,
       "icon": "minecraft:ender_eye",
       "mod_ids": [],
       "overview_quest_id": "544D302000300001",
@@ -182,7 +158,7 @@
       "chapter_id": "544D202000400000",
       "name": "Skills & Factions",
       "filename": "skills_advancement.snbt",
-      "order_index": 4,
+      "order_index": 2,
       "icon": "minecraft:experience_bottle",
       "mod_ids": [
         "tyzs-skills",
@@ -202,7 +178,7 @@
       "chapter_id": "544D202000500000",
       "name": "A Sufficiently Advanced Magic",
       "filename": "a_sufficiently_advanced_magic.snbt",
-      "order_index": 5,
+      "order_index": 3,
       "icon": "draconicevolution:generator",
       "mod_ids": [
         "draconic-evolution",
@@ -736,5 +712,39 @@
       "overview_quest_id": "544D305000300001",
       "overview_task_id": "544D405000300001"
     }
-  ]
+  ],
+  "walkthroughs": {
+    "Road to the Endgame": {
+      "count": 43,
+      "subtitle": "Follow the central route. Supplies above, optional sales below. Pick the magic that suits you."
+    },
+    "Replication": {
+      "count": 16,
+      "subtitle": "Turn spare materials into a pattern library and print your first order."
+    },
+    "Draconic Evolution": {
+      "count": 22,
+      "subtitle": "Power the injectors, build a loadout and bring something back from Chaos Island."
+    },
+    "ProjectE": {
+      "count": 27,
+      "subtitle": "Gather twelve offerings, make a Stone and learn where your EMC goes."
+    },
+    "Feywild": {
+      "count": 14,
+      "subtitle": "Meet the four courts, give a pixie a job and follow a seasonal story."
+    },
+    "Apotheosis": {
+      "count": 16,
+      "subtitle": "Set your World Tier, turn spare gear into upgrades and tune an enchanting room."
+    },
+    "Artifacts": {
+      "count": 13,
+      "subtitle": "Find a relic, read its constellation and develop the abilities you actually use."
+    },
+    "Enigmatic Legacy+": {
+      "count": 17,
+      "subtitle": "Explore the ordinary relics first. The Seven Curses are entirely optional."
+    }
+  }
 }

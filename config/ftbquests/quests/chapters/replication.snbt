@@ -5,25 +5,270 @@
 	group: "544D105000000000"
 	icon: { id: "minecraft:diamond_block" }
 	id: "544D205000300000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0202000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D305000300001"
-			icon: { id: "minecraft:diamond_block" }
+			icon: { id: "replication:deepslate_replica_ore" }
 			optional: true
 			rewards: [
-				{ id: "544D905000300001", type: "xp", xp: 2 }
-				{ id: "544DA05000300002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D905000300001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA05000300002", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D405000300001", type: "checkmark" }
 			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0203000002"
+			icon: { id: "replication:replica_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000002", type: "item", item: { id: "minecraft:glass_pane", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000002", type: "item", item: { id: "replication:replica_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0203000003"
+			icon: { id: "replication:matter_network_pipe" }
+			dependencies: ["544D8C0203000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000003", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000003", type: "item", item: { id: "replication:matter_network_pipe", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0203000004"
+			icon: { id: "replication:matter_tank" }
+			dependencies: ["544D8C0203000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000004", type: "item", item: { id: "replication:matter_tank", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0203000005"
+			icon: { id: "replication:disintegrator" }
+			dependencies: ["544D8C0203000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000005", type: "item", item: { id: "minecraft:dirt", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000005", type: "item", item: { id: "replication:disintegrator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0203000006"
+			icon: { id: "replication:replication_terminal" }
+			dependencies: ["544D8C0203000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000006", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000006", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0203000007"
+			icon: { id: "replication:identification_chamber" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000007", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000007", type: "item", item: { id: "replication:identification_chamber", count: 1 }, count: 1L, consume_items: false }
+			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C0203000008"
+			icon: { id: "replication:memory_chip" }
+			dependencies: ["544D8C0203000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000008", type: "item", item: { id: "minecraft:dirt", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000008", type: "item", item: { id: "replication:memory_chip", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0203000009"
+			icon: { id: "replication:chip_storage" }
+			dependencies: ["544D8C0203000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000009", type: "item", item: { id: "minecraft:iron_trapdoor", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0204000009", type: "item", item: { id: "replication:chip_storage", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C020300000A"
+			icon: { id: "replication:replicator" }
+			dependencies: ["544D8C0203000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C020500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C020600000A", type: "item", item: { id: "minecraft:piston", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C020400000A", type: "item", item: { id: "replication:replicator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C020300000B"
+			icon: { id: "replication:raw_replica" }
+			dependencies: ["544D8C020300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C020500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C020600000B", type: "item", item: { id: "minecraft:moss_block", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C020400000B", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C020300000C"
+			icon: { id: "replication:matter_network_pipe" }
+			optional: true
+			rewards: [
+				{ id: "544D8C020500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C020600000C", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C020400000C", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C020300000D"
+			icon: { id: "replication:replicator_enclosure" }
+			optional: true
+			rewards: [
+				{ id: "544D8C020500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C020600000D", type: "item", item: { id: "minecraft:purple_stained_glass_pane", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C020400000D", type: "item", item: { id: "replication:replicator_enclosure", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C020300000E"
+			icon: { id: "replication:matter_blueprint" }
+			optional: true
+			rewards: [
+				{ id: "544D8C020500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C020600000E", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C020400000E", type: "item", item: { id: "replication:matter_blueprint", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C020300000F"
+			icon: { id: "replication:replicator_motor" }
+			dependencies: ["544D8C020300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C020500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C020600000F", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C020400000F", type: "item", item: { id: "replication:replicator_motor", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C0203000010"
+			icon: { id: "replication:replica_block" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0205000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0206000010", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0204000010", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 4.0d
 		}
 	]
 }

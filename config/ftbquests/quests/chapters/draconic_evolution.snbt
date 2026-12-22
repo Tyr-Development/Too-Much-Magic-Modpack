@@ -5,25 +5,362 @@
 	group: "544D105000000000"
 	icon: { id: "minecraft:dragon_head" }
 	id: "544D205000100000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0302000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 10.0d
+			y: 0.0d
+			width: 34.0d
+			height: 34.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D305000100001"
-			icon: { id: "minecraft:dragon_head" }
+			icon: { id: "draconicevolution:draconium_dust" }
 			optional: true
 			rewards: [
-				{ id: "544D905000100001", type: "xp", xp: 2 }
-				{ id: "544DA05000100002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D905000100001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA05000100002", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D405000100001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -4.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C0303000002"
+			icon: { id: "draconicevolution:draconium_core" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000002", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 10, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000002", type: "item", item: { id: "draconicevolution:draconium_core", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000003"
+			icon: { id: "draconicevolution:crafting_core" }
+			dependencies: ["544D8C0303000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000003", type: "item", item: { id: "draconicevolution:crafting_core", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000004"
+			icon: { id: "draconicevolution:basic_crafting_injector" }
+			dependencies: ["544D8C0303000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000004", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000004", type: "item", item: { id: "draconicevolution:basic_crafting_injector", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000005"
+			icon: { id: "draconicevolution:wyvern_crafting_injector" }
+			dependencies: ["544D8C0303000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000005", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000005", type: "item", item: { id: "draconicevolution:wyvern_crafting_injector", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000006"
+			icon: { id: "draconicevolution:dragon_heart" }
+			dependencies: ["544D8C0303000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000006", type: "item", item: { id: "minecraft:end_stone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000006", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000007"
+			icon: { id: "draconicevolution:awakened_core" }
+			dependencies: ["544D8C0303000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000007", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000007", type: "item", item: { id: "draconicevolution:awakened_core", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000008"
+			icon: { id: "draconicevolution:awakened_crafting_injector" }
+			dependencies: ["544D8C0303000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000008", type: "item", item: { id: "minecraft:redstone_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000008", type: "item", item: { id: "draconicevolution:awakened_crafting_injector", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 24.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0303000009"
+			icon: { id: "draconicevolution:energy_transfuser" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000009", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000009", type: "item", item: { id: "draconicevolution:energy_transfuser", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C030300000A"
+			icon: { id: "draconicevolution:wyvern_pickaxe" }
+			dependencies: ["544D8C0303000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C030500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C030600000A", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C030400000A", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C030300000B"
+			icon: { id: "draconicevolution:module_core" }
+			dependencies: ["544D8C030300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C030500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C030600000B", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C030400000B", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C030300000C"
+			icon: { id: "draconicevolution:wyvern_bow" }
+			optional: true
+			rewards: [
+				{ id: "544D8C030500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C030600000C", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C030400000C", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C030300000D"
+			icon: { id: "draconicevolution:wyvern_chestpiece" }
+			optional: true
+			rewards: [
+				{ id: "544D8C030500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C030600000D", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C030400000D", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C030300000E"
+			icon: { id: "draconicevolution:dislocator" }
+			optional: true
+			rewards: [
+				{ id: "544D8C030500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C030600000E", type: "item", item: { id: "minecraft:chorus_fruit", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C030400000E", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C030300000F"
+			icon: { id: "draconicevolution:draconium_chest" }
+			optional: true
+			rewards: [
+				{ id: "544D8C030500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C030600000F", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C030400000F", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0303000010"
+			icon: { id: "draconicevolution:mob_soul" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000010", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0304000010", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0303000011"
+			icon: { id: "draconicevolution:draconic_staff" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000011", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000011", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0303000012"
+			icon: { id: "draconicevolution:chaotic_chestpiece" }
+			dependencies: ["544D8C0303000011"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000012", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000012", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0303000013"
+			icon: { id: "draconicevolution:chaos_shard" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000013", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000013", type: "item", item: { id: "minecraft:end_stone", count: 1 }, count: 16, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0304000013", type: "item", item: { id: "draconicevolution:chaos_shard", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0303000014"
+			icon: { id: "draconicevolution:chaotic_core" }
+			dependencies: ["544D8C0303000013"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000014", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000014", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000014", type: "item", item: { id: "draconicevolution:chaotic_core", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0303000015"
+			icon: { id: "draconicevolution:chaotic_crafting_injector" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000015", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000015", type: "item", item: { id: "minecraft:redstone_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0304000015", type: "item", item: { id: "draconicevolution:chaotic_crafting_injector", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0303000016"
+			icon: { id: "draconicevolution:reactor_core" }
+			dependencies: ["544D8C0303000015"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0305000016", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0306000016", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0304000016", type: "checkmark" }
+			]
+			x: 20.0d
+			y: 6.0d
 		}
 	]
 }

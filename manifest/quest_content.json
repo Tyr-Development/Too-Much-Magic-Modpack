@@ -6,7 +6,7 @@
     "reward_shortcuts": "no fixed item reward equals another authored item criterion; shop purchases intentionally bypass bad-luck but cannot bypass progression locks",
     "criteria_reuse": "Eight commodity IDs have consuming sale tiers. Material lessons use non-consuming filters or personal vanilla advancements.",
     "overview_placeholders": "until authored, minimal paper + XP checkmark rewards",
-    "progression_chapters": "56 authored progression quests; Skills & Factions replaces stale Pufferfish skill guidance and owns class and transformation orientation.",
+    "progression_chapters": "Road to the Endgame collects the shared lessons and retains all sixteen separate sale contracts.",
     "onboarding": "Information owns the personal supplies and graduation. Vanilla is optional. First magic has no survival prerequisite.",
     "new_tips": "Four optional practical Tips: Scriptor fuel-free automatic smelting, Occultism/Mahou ore processing, broom alternatives, and Vengeance Pickaxe.",
     "ars_pilot": "82-node Ars v5 runtime source: manifest/quest_drafts/runtime/ars_nouveau_runtime.json. Four owner-approved XP-only exceptions; all other fixed item rewards personal. Historical 49-node pilot retained as evidence."
@@ -966,7 +966,7 @@
       "purpose": "cooking-kitchen"
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Copper I — First Trade",
       "description": "Submit 8 copper ingots for 40 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -984,10 +984,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -15,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Copper II — Regular Buyer",
       "description": "Submit 32 copper ingots for 140 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1005,10 +1009,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -11,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Copper III — Packed Shipment",
       "description": "Submit 16 copper blocks for 420 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1026,10 +1034,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -7,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Copper IV — Industrial Exchange",
       "description": "Submit 256 copper blocks for 1,620 coins in your personal Q Shop wallet. Repeatable bulk sale; the materials are consumed.",
       "criterion": {
@@ -1049,10 +1061,14 @@
       "repeat_cooldown": 2,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -3,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Emeralds I — First Trade",
       "description": "Submit 2 emeralds for 20,000 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1070,10 +1086,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -15,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Emeralds II — Regular Buyer",
       "description": "Submit 8 emeralds for 60,000 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1091,10 +1111,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -11,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Emeralds III — Packed Shipment",
       "description": "Submit 16 emerald blocks for 740,000 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1112,10 +1136,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -7,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Emeralds IV — Industrial Exchange",
       "description": "Submit 128 emerald blocks for 1,480,000 coins in your personal Q Shop wallet. Repeatable bulk sale; the materials are consumed.",
       "criterion": {
@@ -1135,10 +1163,14 @@
       "repeat_cooldown": 2,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        -3,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Diamonds I — First Trade",
       "description": "Submit 1 diamond for 5,000 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1156,10 +1188,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        3,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Diamonds II — Regular Buyer",
       "description": "Submit 4 diamonds for 15,400 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1177,10 +1213,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        7,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Diamonds III — Packed Shipment",
       "description": "Submit 8 diamond blocks for 186,000 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1198,10 +1238,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        11,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Diamonds IV — Industrial Exchange",
       "description": "Submit 64 diamond blocks for 368,000 coins in your personal Q Shop wallet. Repeatable bulk sale; the materials are consumed.",
       "criterion": {
@@ -1221,10 +1265,14 @@
       "repeat_cooldown": 2,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        15,
+        5
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Iron I — First Trade",
       "description": "Submit 8 iron ingots for 80 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1242,10 +1290,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        3,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Iron II — Regular Buyer",
       "description": "Submit 32 iron ingots for 280 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1263,10 +1315,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        7,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Iron III — Packed Shipment",
       "description": "Submit 16 iron blocks for 840 coins in your personal Q Shop wallet. One-time trade bonus; the materials are consumed.",
       "criterion": {
@@ -1284,10 +1340,14 @@
       "first_log": false,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        11,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Sell Iron IV — Industrial Exchange",
       "description": "Submit 256 iron blocks for 3,240 coins in your personal Q Shop wallet. Repeatable bulk sale; the materials are consumed.",
       "criterion": {
@@ -1307,15 +1367,19 @@
       "repeat_cooldown": 2,
       "consume_items": true,
       "team_reward": true,
-      "purpose": "intentional-tiered-resource-sale"
+      "purpose": "intentional-tiered-resource-sale",
+      "position": [
+        15,
+        9
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Choose a Magical Tradition",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Pick one school of magic that interests you, then open its own chapter. Ars Nouveau, Occultism, Botania, Hex Casting, and the other traditions can be explored in parallel. This is a guide checkmark, not a mandatory choice or a gate on the other chapters.",
+      "description": "Tell me one thing you wish you could do. Light a cave without torches? Try Ars Nouveau. Turn a handful of ore into a serious supply? Read Occultism, One Ingot in Each Bowl. Grow materials instead? Start Botania Revived. Open one chapter and pick a first experiment. You may change your mind. Often, I hope.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lapis_lazuli",
@@ -1327,10 +1391,15 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:enchanted_book",
+      "position": [
+        -14,
+        0
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Secure Some Copper",
       "criterion": {
         "type": "item",
@@ -1344,15 +1413,20 @@
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:raw_copper",
+      "position": [
+        -14,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Prospect for Gold",
       "criterion": {
         "type": "item",
@@ -1366,15 +1440,20 @@
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:raw_gold",
+      "position": [
+        -10,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Learn to Recognize Lapis",
       "criterion": {
         "type": "item",
@@ -1384,41 +1463,51 @@
       "description": "Bring eight lapis lazuli. It supports enchantment and an assortment of magical recipes; JEI shows the exact uses in this pack.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:lapis_lazuli",
+      "position": [
+        -6,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Collect Amethyst",
       "criterion": {
         "type": "item",
         "id": "minecraft:amethyst_shard",
         "count": 8
       },
-      "description": "Collect eight amethyst shards, or buy them from Quest Shop if the geology refuses to cooperate. A purchased ingredient is an intentional anti-grind alternative, not a bypass of any late-game boss gate.",
+      "description": "Harvest eight shards from fully grown clusters in a geode. Leave budding amethyst in place so new clusters can grow. A shard works with two copper ingots for a spyglass.",
       "reward": {
         "xp": 20,
         "item": "minecraft:glass",
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:amethyst_shard",
+      "position": [
+        -2,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Bring a Water Bucket",
       "criterion": {
         "type": "item",
@@ -1432,15 +1521,20 @@
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:water_bucket",
+      "position": [
+        2,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Defend Yourself",
       "criterion": {
         "type": "item",
@@ -1454,12 +1548,17 @@
         "count": 16
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "equipment",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:shield",
+      "position": [
+        6,
+        -8
+      ]
     },
     {
       "chapter": "Vanilla",
@@ -1484,29 +1583,34 @@
       "icon": "minecraft:diamond"
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Reach the Nether for Ingredients",
       "criterion": {
         "type": "item",
         "id": "minecraft:blaze_rod",
         "count": 1
       },
-      "description": "Acquire a blaze rod in the Nether. The Nether is one of several routes toward stronger magical ingredients and more dangerous encounters; this objective does not duplicate a specialist chapter's spellcasting milestone.",
+      "description": "After graduation, bring fire protection to a Nether fortress. Blazes can drop rods. Grind one into powder for Eyes of Ender or keep one whole for brewing. Carrying a rod from any source counts.",
       "reward": {
         "xp": 30,
         "item": "minecraft:nether_wart",
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "exploration",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:blaze_rod",
+      "position": [
+        10,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Gather Ender Pearls",
       "criterion": {
         "type": "item",
@@ -1516,24 +1620,29 @@
       "description": "Collect four ender pearls. They support teleportation, several magical recipes and preparation for eventual End exploration.",
       "reward": {
         "xp": 35,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 3
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "exploration",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:ender_pearl",
+      "position": [
+        14,
+        -8
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Map Out Your Infrastructure",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "A developed magical base benefits from a few focused work areas: enchanting and potions, ritual floors, stable item storage, and safe power machinery. Many schools are independent; there is no mandatory universal industrial network.",
+      "description": "Before building another machine, watch one stack travel. Where does it pile up? For storage see Occultism, An Entire Room in a Block. For hauling see The Workshop Has Opinions. Try a single transfer into an empty destination before leaving a worker unattended. Keep a manual way to recover the contents.",
       "reward": {
         "xp": 15,
         "item": "minecraft:compass",
@@ -1545,10 +1654,15 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:hopper",
+      "position": [
+        -6,
+        0
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Install an Enchanting Table",
       "criterion": {
         "type": "item",
@@ -1562,15 +1676,20 @@
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "utility",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:enchanting_table",
+      "position": [
+        -14,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Bring an Anvil",
       "criterion": {
         "type": "item",
@@ -1580,19 +1699,24 @@
       "description": "Craft an anvil for conventional repairs, naming, and combining compatible enchantments. This supplements magical equipment rather than replacing its unique upgrades.",
       "reward": {
         "xp": 25,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 3
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "utility",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:anvil",
+      "position": [
+        -10,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Build a Brewing Stand",
       "criterion": {
         "type": "item",
@@ -1606,15 +1730,20 @@
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "utility",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:brewing_stand",
+      "position": [
+        -6,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Build a Portal Reserve",
       "criterion": {
         "type": "item",
@@ -1628,15 +1757,20 @@
         "count": 1
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:obsidian",
+      "position": [
+        -2,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Keep an Ender Chest",
       "criterion": {
         "type": "item",
@@ -1650,15 +1784,20 @@
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "storage",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:ender_chest",
+      "position": [
+        2,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Recover Ancient Debris Products",
       "criterion": {
         "type": "item",
@@ -1677,10 +1816,15 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:netherite_scrap",
+      "position": [
+        6,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Construct a Lodestone",
       "criterion": {
         "type": "item",
@@ -1699,15 +1843,20 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:lodestone",
+      "position": [
+        10,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
-      "title": "Prepare a Protected Ritual Chamber",
+      "chapter": "Road to the Endgame",
+      "title": "Leave Room for the Circle",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Reserve sufficient space for multiblocks, separate hazardous machinery, and keep vulnerable farms and storage away from explosive experiments. This is a planning checkmark, not an automated claim that a structure exists.",
+      "description": "Set aside a level floor for the actual pentacle in the Dictionary of Spirits. Keep water, stray items and passing workers outside. Put power storage and fusion on a separate floor. Walk the whole perimeter before you commit a rare offering.",
       "reward": {
         "xp": 20,
         "item": "minecraft:lantern",
@@ -1719,15 +1868,20 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:golden_apple",
+      "position": [
+        2,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Read Before the Endgame",
+      "chapter": "Road to the Endgame",
+      "title": "What to Make Renewable",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is a reference page, not another boss checklist. The Endgame category owns the actual Draconic Evolution, ProjectE and Replication quests, while Cataclysm and Occultism own their own unique milestones. Mark this read when you understand the links.",
+      "description": "If your next spell keeps eating the same ingot, automate that ingredient first. Compare a summoned Crusher with a powered Botania Orechid and a Dimensional Mineshaft. Crushing stretches what you find. A flower or a miner can bring you new ore. Check the exact output in EMI before scaling up.",
       "reward": {
         "xp": 10,
         "item": "minecraft:map",
@@ -1739,15 +1893,20 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:diamond_pickaxe",
+      "position": [
+        6,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: The End and Draconic Materials",
+      "chapter": "Road to the Endgame",
+      "title": "Beyond the Dragon",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "The End is a major progression junction: dragon encounters, dangerous exploration and draconium resources. The precise uranium and draconic-dust generation restrictions are still under design; the questbook cannot enforce a pending ore-generation rule.",
+      "description": "Combine pearls with blaze powder. Follow the Eyes to a stronghold, fill the empty frames and bring a return plan. For Draconium, feed a Botania Orechid mana beside deepslate or consult the Eldritch miner recipes. Follow Draconic Evolution for fusion and A Sufficiently Advanced Magic for power. Save the Dragon Heart for awakening.",
       "reward": {
         "xp": 10,
         "item": "minecraft:firework_rocket",
@@ -1759,15 +1918,20 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:ender_eye",
+      "position": [
+        10,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Cataclysm Boss Resources",
+      "chapter": "Road to the Endgame",
+      "title": "Which Trophy Goes Where?",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "The Harbinger and Ignis are proposed sources for late Eldritch Ancient Miner requirements. Their exact rewards and material keys must be verified in the installed Cataclysm version; this page does not grant boss loot or mark either boss defeated.",
+      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.",
       "reward": {
         "xp": 10,
         "item": "minecraft:golden_carrot",
@@ -1779,15 +1943,20 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "cataclysm:abyssal_egg",
+      "position": [
+        14,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Occultism's Final Miner",
+      "chapter": "Road to the Endgame",
+      "title": "The Long Shift",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "The Eldritch Ancient Miner is intended to offer a difficult renewable Replication ore route. The proposed cost is two to four Marid-tier components plus high-level boss materials, possibly late Botania; none of these recipe changes is assumed implemented.",
+      "description": "For the renewable mining route, see Occultism, A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back both ores and an Eldritch Logic Core. Those are separate draws. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -1799,15 +1968,20 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "occultism:miner_ancient_eldritch",
+      "position": [
+        18,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Chaos Guardian as the Gate",
+      "chapter": "Road to the Endgame",
+      "title": "What Chaos Actually Buys",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Defeating the Chaos Guardian must precede every usable ProjectE and Project Expansion acquisition or function. This is a rule for actual gameplay enforcement, not something a checked roadmap page can unlock. The boss objective belongs to Draconic Evolution's Endgame chapter.",
+      "description": "Use the Draconic Evolution chapter to prepare for a Chaos Island. Defeat the Guardian before breaking its protected crystal. Reserve a shard for a Red Power Flower or its Dark upgrade. The direct higher flower recipes need shards too. You can start transmuting without a Guardian kill.",
       "reward": {
         "xp": 10,
         "item": "minecraft:compass",
@@ -1819,18 +1993,23 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:chaos_shard",
+      "position": [
+        22,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: What Unlocks Afterwards",
+      "chapter": "Road to the Endgame",
+      "title": "A World You Can Rebuild",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "After verified Chaos Guardian completion, pursue the ProjectE and Project Expansion progression, Gem Armor and other genuinely late options. Replication and its miner route remain a separate arc. Re:Avaritia, Extended Crafting and the Ring of the Seven Deadly Sins are excluded.",
+      "description": "Open ProjectE. Prepare one offering from each of twelve groups and a bound Marid book for the Stone. Make the Table, teach it an inexpensive item and spend EMC to get one back. For a different kind of factory, Replication uses scanned patterns, specific kinds of matter and power. Choose what you want to spare yourself from gathering tomorrow.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:charcoal",
         "count": 2
       },
       "depends": null,
@@ -1839,7 +2018,12 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "projecte:transmutation_table",
+      "position": [
+        26,
+        0
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -1987,7 +2171,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Too Much Magic relies on magical FE sources, not a nuclear tech stack. Draconic Evolution provides an early fuel generator, crystals, storage in its Energy Core, and the high-risk endgame Reactor. Botania Revived's Mana Fluxfield converts mana into FE. Psi and Hex Casting are further candidates pending exact-version verification. No Bigger Reactors, Create, AE2 or general industrial logistics mod is selected.",
+      "description": "Start small with a fuel generator or feed Botania’s Mana Fluxfield. Test one machine, then use crystals and a storage core as your demand grows. Draconic Evolution teaches fusion and equipment. Come back here for the reactor only when you have a separate supply for containment.",
       "reward": {
         "xp": 20,
         "item": "minecraft:redstone",
@@ -2161,7 +2345,7 @@
         "id": "draconicevolution:reactor_core",
         "count": 1
       },
-      "description": "Craft the Draconic Reactor Core—the high-output, high-risk FE generator. Inspect its *exact installed recipe*: it may require Chaos Shards or other resources that can only be acquired after the Guardian, and this quest does not grant or bypass those materials.",
+      "description": "Prepare Chaotic injectors and 64 million OP. In EMI open Reactor Core under Fusion Crafting. Use a Chaos Shard in the center, four Awakened Ingots, three Draconium Ingots and two large Chaos Fragments around it. Keep the finished core unfueled until the entire containment system is ready.",
       "reward": {
         "xp": 100,
         "item": "minecraft:crying_obsidian",
@@ -5414,19 +5598,19 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Discover Relics equipment, read its ability and condition tooltips and equip it in the appropriate Curios slot. Inspect its own progression interface before spending upgrades. Relics belongs in this chapter alongside Artifacts; this checkmark does not grant equipment or rank.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:experience_bottle",
-        "count": 2
+        "item": "minecraft:spyglass",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "role": "guide",
-      "stage": "",
-      "layout": null,
-      "overview": false,
-      "first_log": false
+      "description": "Inspect one ability’s unlock conditions and experience source. Open its research constellation and connect stars to satisfy the required number of lines at each symbol. Then perform the named activity with the item in the correct slot. Check its experience bar before and after. A level on the item earns points for that item.",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "icon": "relics:springy_boot"
     },
     {
       "chapter": "Artifacts",
@@ -5434,7 +5618,6 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Reliquified Artifacts integrates Artifacts equipment with Relics-style progression, including item-specific XP, ranks and durability where supported. Inspect the actual item tooltip and progression interface; do not assume all accessories use identical triggers. This is orientation, not an automatic rank or repair.",
       "reward": {
         "xp": 10,
         "item": "minecraft:gold_nugget",
@@ -5442,11 +5625,12 @@
       },
       "depends": null,
       "optional": true,
-      "role": "guide",
-      "stage": "",
-      "layout": null,
-      "overview": false,
-      "first_log": false
+      "description": "Inspect an Artifact such as the Crystal Heart for relic abilities and its actual slot. Use the same research interface. The Heart and Cloud in a Bottle fit charms. The Onion Ring and Withered Bracelet use bracelets. A renamed ability or new slot does not create a second copy in every dungeon.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "artifacts:crystal_heart"
     },
     {
       "chapter": "ProjectE",
@@ -5454,19 +5638,19 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "ProjectE Energy Converters bridges EMC with FE and supported energy systems. Find its conversion blocks through JEI when available; follow the actual ProjectE and Project Expansion recipe gates and check the configured conversion ratios before use. This guide grants no converter and does not bypass any gate.",
       "reward": {
         "xp": 10,
         "item": "minecraft:redstone",
         "count": 2
       },
-      "depends": null,
+      "depends": "A Link to Your Account",
       "optional": true,
-      "role": "guide",
-      "stage": "",
-      "layout": null,
-      "overview": false,
-      "first_log": false
+      "description": "Choose the direction in EMI. Put a charged star in EMC to Energy and attach a compatible battery. Use a redstone signal to pause it. For Energy to EMC feed power and leave room in the star. Compare both readings. A round trip costs energy. Never connect the two in a loop or try to drain an EMC Link directly.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "projecte_energy:emc_to_energy_basic"
     },
     {
       "chapter": "Theurgy",
@@ -14498,7 +14682,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "A sale spends the goods you submit. In Basic Progression, open Sell Copper I and check the quantity before offering anything. The coin reward goes to your own wallet. Keep the copper for your workshop if you need it.\n\nYou can also sell eligible goods in the shop. Compare the count and the price there before making a trade.",
+      "description": "A sale spends the goods you submit. In Road to the Endgame, open Sell Copper I and check the quantity before offering anything. The coin reward goes to your own wallet. Keep the copper for your workshop if you need it.\n\nYou can also sell eligible goods in the shop. Compare the count and the price there before making a trade.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:copper_ingot"
@@ -14644,6 +14828,2608 @@
       "first_log": false,
       "overview": false,
       "icon": "comforts:sleeping_bag_blue"
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Start With a Problem",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Welcome, champion. Read the middle row from left to right or jump straight to the problem in front of you. The two rows above are supplies. Below are optional trades that consume what you hand in. The checkmarks are yours to tick. Ordinary item checks only look in your inventory. No chapter here locks a school of magic.",
+      "icon": "minecraft:compass",
+      "position": [
+        -18,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Equip the Expedition",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Choose equipment your Path permits. See Skills & Factions before investing in a suit of armor. Bring food, light and a way home. Mark both ends of a portal. A lodestone compass can guide you within its dimension, but cannot carry you there. My champions have occasionally tested this distinction.",
+      "icon": "minecraft:lantern",
+      "position": [
+        -10,
+        0
+      ]
+    },
+    {
+      "chapter": "Road to the Endgame",
+      "title": "Two Ways to Make More",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:glass_pane",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up a product you need in EMI. For ProjectE look for its EMC value and whether it can be learned. For Replication check the Terminal’s MatterOpedia and scan eligibility. A price in one system tells you nothing about the other.",
+      "icon": "replication:matter_tank",
+      "position": [
+        -2,
+        0
+      ]
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Copy Needs an Original",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:glass",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Both draw from a pool. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "replication:deepslate_replica_ore"
+    },
+    {
+      "chapter": "Replication",
+      "title": "Save Every Ingot",
+      "criterion": {
+        "type": "item",
+        "id": "replication:replica_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_pane",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start with a Replica Ingot. Nine of our little nuggets also make one. Set aside enough metal for the entire circuit before expanding it. Search EMI for the Network Pipe, Tank, Disintegrator, Chamber, Chip, Chip Storage, Replicator and Terminal.",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "icon": "replication:replica_ingot"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Circuit for Matter",
+      "criterion": {
+        "type": "item",
+        "id": "replication:matter_network_pipe",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": "Save Every Ingot",
+      "optional": true,
+      "description": "Six panes, two ingots and redstone give eight pipes. Lay a short backbone. Branch to a powered Disintegrator, a Matter Tank and the printing machines. Leave space over the Chamber for Chip Storage. Feed FE from a generator and check that machine buffers rise.",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "icon": "replication:matter_network_pipe"
+    },
+    {
+      "chapter": "Replication",
+      "title": "One Kind per Tank",
+      "criterion": {
+        "type": "item",
+        "id": "replication:matter_tank",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 8
+      },
+      "depends": "A Circuit for Matter",
+      "optional": true,
+      "description": "Surround the center with four glass and four Replica Ingots as shown in EMI. Attach a tank to the pipes. Each holds 256,000 units of one type. Start with Earth. Add the other seven as you need them. Leave Void Excess off. I cannot put discarded matter back.",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "icon": "replication:matter_tank"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Spoonful of Earth",
+      "criterion": {
+        "type": "item",
+        "id": "replication:disintegrator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dirt",
+        "count": 8
+      },
+      "depends": "One Kind per Tank",
+      "optional": true,
+      "description": "Combine two tanks, five Replica Ingots and two glass. Connect the machine and feed it one dirt. Look for Earth in the tank. Each processed item costs 1,500 FE. If work stalls, clear trapped matter by attaching a matching or empty tank before adding more inputs.",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "icon": "replication:disintegrator"
+    },
+    {
+      "chapter": "Replication",
+      "title": "Read the MatterOpedia",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "A Spoonful of Earth",
+      "optional": true,
+      "description": "Craft a Terminal with six ingots, two diamonds and a pane. Connect and open it. Use the button left of search to inspect dirt. Compare its Earth cost with your stock. Search earth>10 for rich donors or *metallic for pure metal. Also look up Nether, Organic, Ender, Metallic, Precious, Living and Quantum. A huge pile of Earth still makes a very poor diamond.",
+      "position": [
+        16.0,
+        -4.0
+      ],
+      "icon": "replication:replication_terminal"
+    },
+    {
+      "chapter": "Replication",
+      "title": "The Pattern Desk",
+      "criterion": {
+        "type": "item",
+        "id": "replication:identification_chamber",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use five Replica Ingots, two diamonds and a glass pane. Connect the Chamber to power. Prepare a blank Memory Chip with three Replica Ingots, two redstone and two gold. Leave its output clear. Select ordinary dirt for your first pattern, well away from anything you care about.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "replication:identification_chamber"
+    },
+    {
+      "chapter": "Replication",
+      "title": "The Second Half",
+      "criterion": {
+        "type": "item",
+        "id": "replication:memory_chip",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dirt",
+        "count": 4
+      },
+      "depends": "The Pattern Desk",
+      "optional": true,
+      "description": "Put a chip and one dirt into the Chamber. Supply more than 5,000 FE before each pass. A fresh pattern takes two half scans and 10,000 FE in total. The sample goes away at completion. Look for 100% before moving the chip. Never risk named or enchanted equipment as a test.",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "icon": "replication:memory_chip"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Library on the Pipe",
+      "criterion": {
+        "type": "item",
+        "id": "replication:chip_storage",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:iron_trapdoor",
+        "count": 1
+      },
+      "depends": "The Second Half",
+      "optional": true,
+      "description": "Connect Chip Storage and insert the written chip. Check the Terminal for the pattern. Each chip has sixteen entries and the case takes eight chips. Put the case immediately above the Chamber with spare chips inside to write directly into it.",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "icon": "replication:chip_storage"
+    },
+    {
+      "chapter": "Replication",
+      "title": "One Worker",
+      "criterion": {
+        "type": "item",
+        "id": "replication:replicator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:piston",
+        "count": 1
+      },
+      "depends": "A Library on the Pipe",
+      "optional": true,
+      "description": "Use a piston, redstone, iron and five Replica Ingots. Put the worker on the same powered network as the Terminal, chip and matter. Make room in its seven output slots. The moving bar alone does not mean you placed an order.",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "icon": "replication:replicator"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Very Expensive Clod",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:moss_block",
+        "count": 2
+      },
+      "depends": "One Worker",
+      "optional": true,
+      "description": "Request one dirt in the Terminal. Watch Earth move into the reservation, then collect the dirt from the Terminal or the worker. You just turned a room full of machinery into a shovel. I am absurdly proud of you. Tick once the order really arrives.",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "icon": "replication:raw_replica"
+    },
+    {
+      "chapter": "Replication",
+      "title": "Why Is It Waiting?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Check pattern completion, each matter type, reservations, power, redstone mode and output room in that order. A missing pattern and an unaffordable one have different solutions. Excluded stonecutting products may refuse scanning or disintegration. Test a plain input before rebuilding the pipes.",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "icon": "replication:matter_network_pipe"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Purple Jacket",
+      "criterion": {
+        "type": "item",
+        "id": "replication:replicator_enclosure",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:purple_stained_glass_pane",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Frame one Replica Ingot in eight purple stained glass panes. Sneak and use the enclosure on the worker. Run a familiar order again. It takes four fifths of the usual time, drawing 88 FE per working tick instead of 80. This enclosure also fits one of the Stone ritual’s offering groups.",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "icon": "replication:replicator_enclosure"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Pattern You Cannot Guess",
+      "criterion": {
+        "type": "item",
+        "id": "replication:matter_blueprint",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blaze_powder",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up the Motor blueprint in EMI. Gather six Replica Ingots, blaze powder, paper and a piston. Sneak and use a single blueprint on Chip Storage with room on a chip. Check for a complete Motor pattern in the Terminal. The drawing is spent in teaching it.",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "icon": "replication:matter_blueprint"
+    },
+    {
+      "chapter": "Replication",
+      "title": "Print the Upgrade",
+      "criterion": {
+        "type": "item",
+        "id": "replication:replicator_motor",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "A Pattern You Cannot Guess",
+      "optional": true,
+      "description": "Stock 162 Metallic, 48 Precious, one Quantum and 22 Nether for the Motor. Use MatterOpedia to choose donors. Print it and fit it to a worker. Start the slider at 100. At 20 a cycle is short but the failure chance reaches half. Time several successful deliveries before choosing.",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "icon": "replication:replicator_motor"
+    },
+    {
+      "chapter": "Replication",
+      "title": "A Factory With an Off Switch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lever",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Add a second powered worker. Compare single and parallel requests, then sneak-click a small unwanted task to cancel it. Try Infinite Mode with a cheap filter, storage room and a tested redstone stop. It keeps ordering one at a time and spends real matter. Stop it before you leave.",
+      "position": [
+        16.0,
+        4.0
+      ],
+      "icon": "replication:replica_block"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "The Purple Thread",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:coal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up Draconium Dust in EMI. At night four Elder Dragon Dust can become one on the Astral altar. Or use a powered Botania Orechid on deepslate or an Ancient Eldritch miner for ore. The normal veins and End comets are disabled. Smelt dust or ore into ingots. Keep EMI’s Fusion Crafting page open while you build.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "draconicevolution:draconium_dust"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Gold Around a Diamond",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:draconium_core",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stone",
+        "count": 10
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Four Draconium Ingots, four gold and a diamond make the Core. Make several. Combine four Cores with four more ingots and a Nether Star for a Wyvern Core. Keep a few basic ones for the workshop. For a fuel generator, energy crystals and the large battery, see A Sufficiently Advanced Magic.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:draconium_core"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "An Empty Center",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:crafting_core",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 8
+      },
+      "depends": "Gold Around a Diamond",
+      "optional": true,
+      "description": "Craft the Fusion Crafting Core with four lapis blocks, four diamonds and a Draconium Core. Leave open lines along its axes. Place each Basic Crafting Injector facing the center, two to sixteen blocks away. Supply power to the injectors. Start with eight working places and a spare injector.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:crafting_core"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Where the Ninth One Goes",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:basic_crafting_injector",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "An Empty Center",
+      "optional": true,
+      "description": "Feed each injector separately. For a Wyvern injector put the spare Basic injector in the center. Around it put a Wyvern Core, two Draconium Cores, a Draconium Block and four diamonds, one ingredient per injector. Open the core and start the matched 32,000 OP recipe.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:basic_crafting_injector"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "A Circle of Wyverns",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:wyvern_crafting_injector",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_nugget",
+        "count": 8
+      },
+      "depends": "Where the Ninth One Goes",
+      "optional": true,
+      "description": "Take the output and repeat until you can supply a whole Wyvern recipe. Replace the working injectors and aim them back at the core. Check the tier on every occupied position. A single old injector can stop a match. Keep the charging buffers full.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:wyvern_crafting_injector"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Four Blocks Awaken",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 8
+      },
+      "depends": "A Circle of Wyverns",
+      "optional": true,
+      "description": "Recover a Dragon Heart from a dragon encounter. Keep it for this fusion. Put four Draconium Blocks together in the core. Place the Heart and six Draconium Cores on seven Wyvern injectors. Supply 50 million OP. Confirm when four Awakened Draconium Blocks come out.",
+      "position": [
+        16.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:dragon_heart"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "One Star in the Middle",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:awakened_core",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": "Four Blocks Awaken",
+      "optional": true,
+      "description": "Use four Awakened Ingots and four Wyvern Cores around a Nether Star at Wyvern tier. The Core costs a million OP. Keep one for the next tier or the Ritual of Equivalent Exchange. Spending the only one on the ritual may make tomorrow a very long day.",
+      "position": [
+        20.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:awakened_core"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Draconic at Last",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:awakened_crafting_injector",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_block",
+        "count": 1
+      },
+      "depends": "One Star in the Middle",
+      "optional": true,
+      "description": "Upgrade a Wyvern injector in the center with an awakened block, two Wyvern Cores and four diamonds. Budget 256,000 OP per upgrade. For gear, follow the Draconic fusion tab at 32 million OP apiece. The Staff of Power combines tools at 256 million. Charge it before setting its area.",
+      "position": [
+        24.0,
+        -6.0
+      ],
+      "icon": "draconicevolution:awakened_crafting_injector"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Charge Before Testing",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:energy_transfuser",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft the Energy Transfuser from its EMI recipe. Connect power and insert a compatible capacitor or tool. Watch stored OP change. Check the transfer direction if the tool is draining. A portable capacitor can keep equipment running away from home.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "draconicevolution:energy_transfuser"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "The First Module",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "Charge Before Testing",
+      "optional": true,
+      "description": "Fuse a Wyvern tool using its 8 million OP recipe. Search Controls for Draconic Evolution’s module and equipment screens. Fit a compatible Energy module into free grid space, charge again, then try Speed or increased mining area on one marked patch. Check the boundary before working near storage.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "draconicevolution:wyvern_pickaxe"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Keep the Ore",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:barrel",
+        "count": 1
+      },
+      "depends": "The First Module",
+      "optional": true,
+      "description": "Look up the Module Core and compare Tree Harvest, Mining Stability, Junk Filter and Ender Collection in EMI. Check the host’s grid before crafting. Test a single unwanted block alongside one valuable drop, with the collection destination linked and room to spare. Inspect both results before trusting a filter.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "draconicevolution:module_core"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "A Range of Your Own",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:arrow",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Charge a modular bow. Place a target away from the house and shoot once. Change velocity, accuracy or gravity one at a time. Compare damage and penetration before enabling automatic fire. More shots also means a faster drain on the same battery.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "draconicevolution:wyvern_bow"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Leave Room for Recovery",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use armor your Path allows. Start with a Shield Controller, then add capacity and recovery. Charge it and watch both numbers. Fit feeding and movement modules only if space and your abilities permit. Undying must recharge. Check its indicator somewhere calm. I do not want a demonstration.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "draconicevolution:wyvern_chestpiece"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "A Door in Your Pocket",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:chorus_fruit",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bind the basic Dislocator at a safe landing and test it nearby. It has limited uses. Fuse the Advanced version at Wyvern tier for named destinations and pearl fuel. Test a return trip before relying on Blink. Use a pedestal for a shared stop or pair receptacles in infused obsidian frames for a fixed route.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "draconicevolution:dislocator"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "The Chest That Cooks",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use EMI’s basic Fusion Crafting recipe for the Draconium Chest and supply two million OP. Set aside smelting inputs and watch one ordinary furnace recipe finish. Configure side access, then feed from storage. Check output room before giving it a whole mine.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "draconicevolution:draconium_chest"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "An Empty Spawner",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try Reaper on eligible ordinary creatures. A soul is a rare drop. In EMI follow Stabilized Spawner from a compatible spawner, bind an allowed soul and compare core upgrades. Enclose the area first. A powered Grinder needs its working face toward the chamber and a separate collection system.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "draconicevolution:mob_soul"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Ten Thousand Blocks Out",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:firework_rocket",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Prepare charged gear, a shield you can replenish, a return point well clear of the fight and a legal way across the void. Start from the End’s center and search along the 10,000-block island grid. Mark a retreat before approaching the ring of crystals.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "draconicevolution:draconic_staff"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Bring Down the Shield",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Ten Thousand Blocks Out",
+      "optional": true,
+      "description": "Watch the perimeter crystals. Hit them through their unstable windows and bring the network down. Focus on the Guardian’s shield, then its body. Withdraw to recover when needed. Tick this yourself after the encounter succeeds. A shard handed to you cannot answer that question.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "draconicevolution:chaotic_chestpiece"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "The Crystal Left Behind",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:chaos_shard",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 16
+      },
+      "depends": null,
+      "optional": true,
+      "description": "The Heart at the podium and the core crystal are different prizes. Only break the protected crystal after victory. Prepare to leave the island immediately. Keep some shards whole for the reactor and Project Expansion flowers. Each split gives nine large fragments, each large nine medium, each medium nine small.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "draconicevolution:chaos_shard"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Twelve Injectors",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:chaotic_core",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 8
+      },
+      "depends": "The Crystal Left Behind",
+      "optional": true,
+      "description": "At Draconic tier put one large Chaos Fragment in the center, then four more, four Awakened Ingots and four Awakened Cores on twelve injectors. Charge 100 million OP. Leave space for the extra injectors before laying out the power lines.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "draconicevolution:chaotic_core"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "An Egg and Four Fragments",
+      "criterion": {
+        "type": "item",
+        "id": "draconicevolution:chaotic_crafting_injector",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_block",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Upgrade a Draconic injector with four large fragments, a Dragon Egg and four diamonds for eight million OP. Check that you can spare the egg. For Chaotic equipment budget 128 million OP each. Both Chaotic Staff recipes need 1.024 billion. Revisit the module grid and rebalance shield recovery against capacity.",
+      "position": [
+        16.0,
+        6.0
+      ],
+      "icon": "draconicevolution:chaotic_crafting_injector"
+    },
+    {
+      "chapter": "Draconic Evolution",
+      "title": "Before Lighting a Star",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lever",
+        "count": 2
+      },
+      "depends": "An Egg and Four Fragments",
+      "optional": true,
+      "description": "For the reactor core use a whole shard, four Awakened Ingots, three Draconium Ingots and two large fragments in Chaotic fusion. Budget 64 million OP. Before fueling, read the separate reactor sequence in A Sufficiently Advanced Magic, from the four stabilizers through containment and shutdown. A storage core and ordinary generators are a perfectly good choice.",
+      "position": [
+        20.0,
+        6.0
+      ],
+      "icon": "draconicevolution:reactor_core"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Price in Twelve Parts",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read the Marid crafting pentacle in the Dictionary of Spirits, then Crafting Rituals → Ritual of Equivalent Exchange. Follow Occultism through A Name in Green. Make a fresh bound Marid book. Both ordinary Stone recipes are disabled. Set out twelve labeled spaces, one per offering group. Each group needs just one of its alternatives.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "occultism:book_of_binding_bound_marid"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Three Kinds of Power",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start with Primordial Powers, Masters of Magic and Ancient Horrors. One possible set is a Nether Star, Wilden Tribute and Pure Darkness. You could substitute a Dragon Heart for the star or a Gaia Spirit for the tribute. Compare the cycling slots in the ritual. Three items from one group still leave two bowls empty.",
+      "position": [
+        0.0,
+        -10.0
+      ],
+      "icon": "minecraft:nether_star"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "On Other Shores",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "Three Kinds of Power",
+      "optional": true,
+      "description": "Gather one Titan of Destruction prize such as an Ignitium Ingot or Infernal Forge. For Fallen Sovereigns you could use a Cursium Ingot or Bone Key. For Conquerors of Other Worlds try a Moon Queen trophy or Crescent Pendant. The Aurorian and Eternal Starlight explain those expeditions. Save separate copies for any equipment you still need.",
+      "position": [
+        4.0,
+        -10.0
+      ],
+      "icon": "cataclysm:ignitium_ingot"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Metals, Stars and Witchcraft",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 6
+      },
+      "depends": "On Other Shores",
+      "optional": true,
+      "description": "For Arcane Metallurgy compare Hallowsteel, Malignant Lead and a Dark Metal Block. For Celestial Artifacts choose an Eternal Stella, Akashic Singularity or Moonstone Core. For Forbidden Witchcraft bring Refined Evil or a Demon Heart. Follow the matching school’s chapter. I promised you a choice of teachers, even for this.",
+      "position": [
+        8.0,
+        -10.0
+      ],
+      "icon": "forbidden_arcanus:eternal_stella"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "The Last Three Bowls",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:purple_stained_glass_pane",
+        "count": 8
+      },
+      "depends": "Metals, Stars and Witchcraft",
+      "optional": true,
+      "description": "For Blood and Spirit choose a Piercing Vengeance Focus or Hellforged Block. For Magical Artifice try a Soulbone Amulet, Eldritch Insignia or Ebony or Ivory Psimetal. For Sufficiently Advanced Magic choose an Awakened Core, Replicator Enclosure or Eldritch Logic Core. Check all twelve slots before the ritual takes anything.",
+      "position": [
+        12.0,
+        -10.0
+      ],
+      "icon": "replication:replicator_enclosure"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "The Marid’s Bargain",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:philosophers_stone",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stone",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Copy the Marid crafting pentacle from the Dictionary. Put the twelve offerings in separate sacrifice bowls within reach, then use the bound Marid book on the golden bowl. Give it about thirty seconds. If it refuses to start, check chalk, book and each offering group. Take the Stone. Try its portable crafting control and test world transmutation on spare stone outside.",
+      "position": [
+        16.0,
+        -10.0
+      ],
+      "icon": "projecte:philosophers_stone"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Teach the Table",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:transmutation_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft with four obsidian, four stone and the Philosopher’s Stone. Open the Table. Use its learn slot with one inexpensive valued item. Watch the knowledge list and EMC balance change. Search for the item and withdraw one. The Table remembers the pattern for you. It cannot spend a pattern in place of EMC.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "projecte:transmutation_table"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Carry Your Knowledge",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": "Teach the Table",
+      "optional": true,
+      "description": "Upgrade a Table with four Dark Matter Blocks and four stone. Open the Tablet away from home. Find the same learned item, lock the display to its value and compare your balance. Use the unlearn slot only on a pattern you can easily replace. Keep Curio scrolls, modified gear and filled containers out of your experiments.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "projecte:transmutation_tablet"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Chest and a Color",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:alchemical_chest",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up the three Covalence Dusts in EMI and combine them in the Alchemical Chest recipe. Use it for bulk storage or craft a colored Alchemical Bag. Put a flower in one bag and check a second bag of the same color. Change colors to separate your kits. Keep containers out of one another.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "projecte:alchemical_chest"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Set the Target First",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:condenser_mk1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_log",
+        "count": 4
+      },
+      "depends": "A Chest and a Color",
+      "optional": true,
+      "description": "Use four diamonds, four obsidian and an Alchemical Chest. Put an eligible valued item in the target slot before feeding expendable inputs. Watch EMC accumulate until the first copy appears. Keep input separate from output. MK2 separates them for you, and Expansion’s MK3 has five working sides with shared output below.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "projecte:condenser_mk1"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Sunlight in a Box",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:collector_mk1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read the pack recipe in EMI. Surround a Stone above a Diamond Block and furnace with six glowstone blocks. Leave strong light over the Collector. Compare its buffer in light and shade. Insert ordinary fuel and watch it upgrade or place an empty Klein Star inside to charge it.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "projecte:collector_mk1"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Follow the Charge",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:relay_mk1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Place the Stone above a Diamond Block with seven obsidian around them as EMI shows. Put the Relay between a Collector and your Condenser. Give the Condenser a target and check its buffer. A relay moves EMC and rewards connected collectors. An isolated empty one will wait all day.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "projecte:relay_mk1"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Fuel Becomes Matter",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:dark_matter",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal_block",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Follow the Stone’s fuel upgrades in EMI from coal through Alchemical Coal, Mobius and Aeternalis. Surround a Diamond Block with eight Aeternalis Fuel for Dark Matter. Combine three Dark Matter with six more fuel for Red. Reserve some for the next Collector and Relay tiers.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "projecte:dark_matter"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Choose a Working Set",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:raw_iron_block",
+        "count": 1
+      },
+      "depends": "Fuel Becomes Matter",
+      "optional": true,
+      "description": "Compare the Dark and Red Matter furnaces on a small batch. Check extra output before budgeting a factory. For fieldwork compare the pick, hammer, Katar and Morning Star. Search ProjectE controls for Charge and Mode. Test the lowest setting well away from your floor. My last champion was very quick with the hammer.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "projecte:rm_furnace"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Pocket of EMC",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:klein_star_ein",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use EMI’s Klein Star Ein recipe. Charge it in a Collector and watch a powered item draw from it. Combine four empty stars per tier through Omega. Project Expansion continues with Magnum, Colossal and Gargantuan families. Empty them before upgrading. The Final Star is a crafting material.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "projecte:klein_star_ein"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Little Prospecting",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:divining_rod_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Wrap a stick in eight Neo Vitae Iron Dust. Try your rod against a known seam before using it underground. Check EMI for the next two shells. Diamond Dust surrounds the first rod, then Occultism Netherite Dust surrounds the second. Use the reading to decide where to dig. It cannot put a disabled vein back in the world.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "projecte:divining_rod_1"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Stitch in Time",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": "A Little Prospecting",
+      "optional": true,
+      "description": "The Repair Talisman here takes an Eternal Stella and an Iesnium Anvil. Look up both first. Compare the durability of one eligible tool before and after carrying the talisman. Check Alchemical Chest and Bag contents separately. It cannot promise a second life for every trinket.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "projecte:repair_talisman"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "The Garden Tends Itself",
+      "criterion": {
+        "type": "item",
+        "id": "projecte:dm_pedestal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make a Dark Matter Pedestal and insert a Harvest Goddess Band beside a small plot. Toggle it with an empty hand and compare nearby growth. Switch it off before swapping items. Try a Repair Talisman or collection band next. Check the Watch of Flowing Time on one machine before leaving it running.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "projecte:dm_pedestal"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Dress for the Job",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Compare Red Matter armor with the four Gem recipes in EMI. Check your Path before committing the parts. Search Controls for armor modes and try movement on level ground. For utility compare the Mind Stone for experience, Life Stone for health and hunger, and the Ring of Arcana for selectable effects. Carry a charged reserve.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "projecte:gem_chestplate"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Link to Your Account",
+      "criterion": {
+        "type": "item",
+        "id": "projectexpansion:basic_emc_link",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hopper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft a Basic Link from two Tablets, a Condenser and Covalence Dust as shown in EMI. Set one cheap learned export, cap the receiving chest and watch the owner’s balance. Try one import separately. An offline owner can stop account access. Test before routing a valuable inventory.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "projectexpansion:basic_emc_link"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Magical Refill",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "botania:livingrock",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up the EMC Catalyst made with a Conjuration Catalyst and Basic Link. Put it under an ordinary Mana Pool. For Ars, combine a Source Jar and Basic Link into an EMC Source Jar. Test with the placer online, spare capacity and no redstone signal. Watch the account debit and pause the refill before walking away.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "botania:mana_pool"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "The First Flower",
+      "criterion": {
+        "type": "item",
+        "id": "projectexpansion:basic_power_flower",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:yellow_dye",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Follow EMI through compressed collectors, relays and a link into a Basic Power Flower. Place it yourself. Watch your balance with the area loaded. Compare the Dark recipe before upgrading. If the owner leaves, a loaded flower can bank its output locally. It does not keep the chunk loaded for you.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "projectexpansion:basic_power_flower"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Red Petal Costs Chaos",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:red_dye",
+        "count": 4
+      },
+      "depends": "The First Flower",
+      "optional": true,
+      "description": "Both direct Red crafting and the upgrade from a Dark flower need a Chaos Shard. Compare the recipes before spending it. The higher direct recipes keep that cost. Read Draconic Evolution, The Crystal Left Behind. For the Matter Upgrader check knowledge of the next machine and the EMC difference before using it.",
+      "position": [
+        16.0,
+        6.0
+      ],
+      "icon": "projectexpansion:red_power_flower"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Sun for the Workshop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sunflower",
+        "count": 2
+      },
+      "depends": "A Red Petal Costs Chaos",
+      "optional": true,
+      "description": "Compare the colored tiers through Fading and Final. Eight Final Flowers around a Dragon Egg make a Final Star. A separate Final Star Shard uses eight Colossal Omega stars and a Nether Star. Combine four of each with Yellow Matter for the Compact Sun. Measure the change in nearby production before building another.",
+      "position": [
+        20.0,
+        6.0
+      ],
+      "icon": "projectexpansion:final_star"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "A Wider Desk",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_log",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find the Arcane Transmutation Tablet in EMI. Reserve four Tablets and a Magnum Ein. Use the crafting grid to make a cheap recipe from learned materials, then test refill. Compare the Transmutation Interface and a colored Advanced Alchemical Chest with a matching bag while its owner is online.",
+      "position": [
+        0.0,
+        10.0
+      ],
+      "icon": "projectexpansion:arcane_transmutation_tablet"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "Teach Another Champion",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make the Knowledge Sharing Book with six Violet Matter, two Nether Stars and a book. Have both players online and compare a cheap missing pattern before and after sharing. Each pays from their own account. For journeys, use an Alchemical Book’s destination list and compare distance cost between tiers before committing.",
+      "position": [
+        4.0,
+        10.0
+      ],
+      "icon": "projectexpansion:knowledge_sharing_book"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "A Book With Wings",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:cookie",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look in your Tome for the Feywild Lexicon. To replace it, combine a book with Fey Dust. Talk to a Sprite and listen for the court stories. A cookie offered to a wild fey can help you get Dust. You can also mine Fey Gem Ore and smelt a gem. Read Fey Gems before trading your last one.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "feywild:feywild_lexicon"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "A Little Stardust",
+      "criterion": {
+        "type": "item",
+        "id": "feywild:fey_gem",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Keep whole gems for offerings. Four Dust make one gem, but smelting a gem only gives one Dust. Combine Dust with a poisonous potato to start Mandrake Root. Plant it on farmland and wait for a harvest.",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "icon": "feywild:fey_gem"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Writing to the Courts",
+      "criterion": {
+        "type": "item",
+        "id": "feywild:empty_summoning_scroll",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "A Little Stardust",
+      "optional": true,
+      "description": "Read Summoning Fey. Combine a harvested root, ink sac and glass bottle for Fey Ink. Add a feather and paper for a blank scroll. Prepare one blank and a gem per invitation. Keep a spare. The invitation disappears when you summon its guest.",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "icon": "feywild:empty_summoning_scroll"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Five Offerings",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 2
+      },
+      "depends": "Writing to the Courts",
+      "optional": true,
+      "description": "Follow either Titania’s or Mab’s Fey Altar recipe in EMI using smooth stone, a slab and a gem. Put one blank, one gem, a flower, cake and wool into its five inputs. Leave output clear and collect the Spring scroll. Use it near a safe spot you can find again.",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "icon": "feywild:fey_altar_queen_titania"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Please Stay Close",
+      "criterion": {
+        "type": "item",
+        "id": "feywild:pixie_orb",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cookie",
+        "count": 8
+      },
+      "depends": "Five Offerings",
+      "optional": true,
+      "description": "Use the altar with Dust, two gems and two pearls for the Orb. Read Handling Fey. Try Follow and Stay, then switch the ability on near two compatible adult animals. Keep the area active and stay in the dimension. Spring can raise a family without feed. Heal with a cookie. Empty any inventory before dismissing a friend.",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "icon": "feywild:pixie_orb"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Summer Grows the Wheat",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 5
+      },
+      "depends": null,
+      "optional": true,
+      "description": "On the altar add honeycomb, a golden sword and melon to a gem and blank scroll. Summon Summer beside an ordinary planted field. Enable the ability with the Orb. Watch a young crop advance. Wild plants and decorative flowers need different care.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "feywild:giant_sun_flower"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Autumn Brings It In",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hopper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "For Autumn use a mushroom, hoe and pumpkin with the gem and blank. Set Stay and enable the ability at ripe crops. Look for reset plants and dropped produce. Assign an item collector nearby. The pixie harvests, but somebody still has to fetch the groceries.",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "icon": "feywild:autumn_pixie_wing_tiara"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "A Sharp Little Winter",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_fence",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use a snowball, rotten flesh and bone with the gem and blank. Read Winter Pixie before switching the ability on. It can hurt adult livestock and produce animal loot. Keep valuable animals well away. Choose a separate pen or leave the ability off. You have my blessing either way.",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "icon": "feywild:winter_pixie_wing_tiara"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Flowers and Mushrooms",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:red_mushroom",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the Lexicon’s Mandragora and Shroomling entries for their scrolls. Choose the Mandragora’s flower and grow a giant garden from altar seeds. A Shroomling can replace a cow with a mushroom cow. Only offer an ordinary animal you can spare. Drop a Fey Gem near either friend and collect the barter result.",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "icon": "feywild:mandrake"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "The Mounted Guard",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honeycomb",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Summon a Bee Knight using the matching altar recipe. Compare Guard Owner and Guard Area. Open the mount inventory for the two armor slots and spear. Offer a loose gem nearby. Try the same exchange with Bellsnickel, then inspect the book-copy options before spending a valuable enchantment.",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "icon": "feywild:bee_knight_gold_spear"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "When a Tree Wakes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sapling",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for a cracked log and observe an Ent through a change of daylight. Use the court sapling recipe at the altar, grow the tree in open space and follow the corresponding Ent scroll in EMI. Summon in a clearing. Try riding and watch for the blessing before following the court story.",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "icon": "feywild:fey_gem_ore"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Spring and Ash",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "When a Tree Wakes",
+      "optional": true,
+      "description": "Return to the Sprite’s dialogue. Follow Spring’s own requests for Oberon or Autumn’s for the Ashen Lord. Check the sovereign scroll and altar named in that story. Prepare a clear arena before summoning. Finish the native encounter and return to the quest giver. Choose either route.",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "icon": "feywild:fey_altar_oberon"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "The Opposite Season",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:snowball",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Summer’s story leads to Queen Mab using Winter ingredients. Winter’s leads to Titania using Summer ingredients. Compare both scrolls before planting a second garden. Finish the court requests, then summon the rival sovereign away from your workers and resolve the encounter.",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "icon": "feywild:fey_altar_queen_mab"
+    },
+    {
+      "chapter": "Feywild",
+      "title": "Wings of the Court",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:firework_rocket",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Keep the base Tiara you earned. Read Pixie Wings and inspect the six variants in EMI. Match your choice to the scroll, Elytra, Nether Star and Dust requirements. Check your Path’s flight rules before committing the wings. One season is plenty for a crown.",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "icon": "feywild:pixie_wing_tiara"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "A Name in Color",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:torch",
+        "count": 10
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Inspect your first affixed find. Look for the Chronicle of Shadows in your Tome or its recipe in EMI. Read World Tiers, then search Controls for World Tier. Start in Haven. Rarity describes the affix budget. The actual lines, slot and sockets decide whether a piece helps you.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "apotheosis:gem"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Out of Haven",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Graduate from Newbie and equip common or better affixed head, chest, legs, feet and a qualifying held item. Inspect the five checks in Frontier, then select the tier in the World Tier menu. Monk mastery has a separate route through the equipment checks. It does not satisfy graduation or boss kills.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "minecraft:iron_helmet"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "The First Invader",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "Out of Haven",
+      "optional": true,
+      "description": "Watch for an announced Apothic Invader. Clear nearby enemies, read its effects and defeat it. Inspect the named drop. Caged encounters, elites and ordinary spawner mobs are different. Check the Invader criterion and uncommon or better gear for Ascent, then activate it.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "apotheosis:timeworn_fabric"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Summit and Pinnacle",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": "The First Invader",
+      "optional": true,
+      "description": "For Summit check rare or better equipment and the Wither kill. For Pinnacle check epic or better and the Ender Dragon. Inspect the actual advancement before changing tiers. Compare a new drop and the enchanting ceiling afterward. Traders can help with missing equipment, but inspect the offer before paying.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "apotheosis:godforged_pearl"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Take It Apart",
+      "criterion": {
+        "type": "item",
+        "id": "apotheosis:salvaging_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 5
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read Salvaging in the Chronicle. Drop a spare gem under a falling anvil for dust, keeping yourself well clear. Use EMI for the Salvaging Table. Put one unwanted affixed item in first and inspect the rarity material. Save a sample for Occultism’s book bindings before spending it all.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "apotheosis:salvaging_table"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Roll With a Budget",
+      "criterion": {
+        "type": "item",
+        "id": "apotheosis:simple_reforging_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": "Take It Apart",
+      "optional": true,
+      "description": "Place eligible gear in the center. Add the matching rarity material and Sigils of Rebirth. Compare the prices and offered changes before choosing. The simple table covers Common through Rare. Use the full Reforging Table for Epic and Mythic. Try this first on a spare.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "apotheosis:simple_reforging_table"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "One Affix at a Time",
+      "criterion": {
+        "type": "item",
+        "id": "apotheosis:augmenting_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_nugget",
+        "count": 8
+      },
+      "depends": "Roll With a Budget",
+      "optional": true,
+      "description": "Open Augmenting in the Chronicle. Select an eligible piece, inspect a single modifier and compare the cost of improving it with rerolling it. Gather the listed sigils before confirming. Compare the same slot afterward. A flat value and a percentage affect different parts of a stat.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "apotheosis:augmenting_table"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Match Both Halves",
+      "criterion": {
+        "type": "item",
+        "id": "apotheosis:gem_cutting_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:amethyst_block",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use two gems of identical type and purity. For Cracked to Chipped supply one dust and either three common or one uncommon materials. Inspect the next recipe before combining again. Continue through Flawed, Normal, Flawless and Perfect. Keep an unmatched useful gem in a Gem Case.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "apotheosis:gem_cutting_table"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Read the Slot",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:smithing_table",
+        "count": 1
+      },
+      "depends": "Match Both Halves",
+      "optional": true,
+      "description": "Hover the gem and read the line for your actual equipment category. Check uniqueness and empty sockets. Use the smithing recipe to insert it. Socketing sigils only add up to two sockets. Inspect the Sigil of Withdrawal recipe before committing a precious gem. Compare equipped attributes after the change.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "apotheosis:sigil_of_socketing"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Read the Three Numbers",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open the Chronicle’s Enchanting section. Build fifteen ordinary shelves with a clear gap around your table. Read Eterna, Quanta and Arcana in that order. They govern level, variation and rarity. Candles help Arcana, skulls add Quanta. World Tiers cap Eterna at 30, 45, 60, 75 and 100 in order.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "apothic_enchanting:basic_bookshelf"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "A Library of Fire or Sea",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 8
+      },
+      "depends": "Read the Three Numbers",
+      "optional": true,
+      "description": "Choose Hellshelves for Quanta or Seashelves for Arcana. Raise the ceiling to 45. Compare the infusion tooltips in EMI. For Hell aim at least for 45, 30 and 0. For Sea aim at least for 45, 15 and 10. Put one shelf in with three lapis and use the third offer. Build toward 60 with infused shelves.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "apothic_enchanting:hellshelf"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Wake the Deep",
+      "criterion": {
+        "type": "item",
+        "id": "apothic_enchanting:dormant_deepshelf",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sculk",
+        "count": 4
+      },
+      "depends": "A Library of Fire or Sea",
+      "optional": true,
+      "description": "Infuse the dormant shelf at 60 Eterna, 40 Quanta and 40 Arcana. Place the awakened shelf and watch the limit rise toward 70. Compare Echoing and Soul-Touched variants for 75. The sculk upgrades use Warden materials and a higher ceiling. Recheck your active World Tier if the meter stops.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "apothic_enchanting:dormant_deepshelf"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Room for a Dragon",
+      "criterion": {
+        "type": "item",
+        "id": "apothic_enchanting:infused_breath",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 4
+      },
+      "depends": "Wake the Deep",
+      "optional": true,
+      "description": "Infuse Dragon’s Breath at 80 Eterna, 15 to 30 Quanta and at least 60 Arcana. Remove excess Quanta before trying the third offer. Make Endshelves for 90. Visit outer End ships for a Dragon Head and follow Draconic Endshelf in EMI to reach 100 at Pinnacle.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "apothic_enchanting:infused_breath"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Keep the Good Pages",
+      "criterion": {
+        "type": "item",
+        "id": "apothic_enchanting:library",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Deposit an ordinary enchanted book and inspect the stored enchantment and available levels. Withdraw a new combination and compare the remaining balance. Check the Ender Library upgrade. Add Sight for clues, stability to avoid negative variation or a Filtering Shelf with single-enchantment books for unwanted rolls. Treasure can include curses.",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "icon": "apothic_enchanting:library"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "One Effect at a Time",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Brew a single noninstant potion and look up its charm in EMI. Combine three identical potions with blaze powder. Toggle the charm briefly, verify the effect and check remaining durability. Switch it off between uses. For its infusion at Pinnacle aim for 100 Eterna, 8.5–13.5 Quanta and 32.5–37.5 Arcana. Check the third offer.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "apotheosis:potion_charm"
+    },
+    {
+      "chapter": "Apotheosis",
+      "title": "Build the Room First",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read Spawners in the Chronicle. Secure a lit, enclosed room with a way to stop production. Check Silk Touch durability before moving an eligible cage. Capturing and egg changes respect creature restrictions. Look up the installed rune recipes in EMI, then inspect delay, count and nearby limit after one change. Give mobs a clear spawning space.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "minecraft:spawner"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Something in the Dust",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open treasure chests as you explore different biomes and dimensions. A chest that can hold one kind of relic may never roll another. Look for the item’s inspection hint in your inventory and check Relics in Controls. Open a find before equipping it. I once mistook a very important bottle for rubbish.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "artifacts:cloud_in_a_bottle"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Three Different Numbers",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": "Relics: Learn Your Relic",
+      "optional": true,
+      "description": "Compare the initial stat roll, relic level and your own experience. Quality runs from zero to ten. A lower cooldown can be the better roll. Select a researched ability. Its first ordinary upgrade costs a point and 50 raw vanilla XP, the next costs 100 XP. MXP stays on your character.",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "icon": "relics:relic_experience_bottle"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Spend on a Favorite",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lapis_block",
+        "count": 1
+      },
+      "depends": "Three Different Numbers",
+      "optional": true,
+      "description": "Read the next rank’s requirements and choose an upgrade you can exercise regularly. Compare its next stat before buying. Check the reset preview before refunding anything. Rerolling quality costs 150 vanilla XP. A Disperser can share relic experience. Compare two equipped items after a training action.",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "icon": "relics:experience_disperser"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Room on Your Belt",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Inspect a Hunting or Kinetic Belt and its charm-slot ability. Equip it in the belt slot. Open Curios and compare your new spaces with the preview. A slot improvement can cost two points. Clear the extra slots before taking the belt off.",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "icon": "relics:hunting_belt"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "A Measured Mile",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Mark a short level course. Compare Running Shoes with Roller Skates while moving continuously, then try a Springy Boot bounce from one block up. Test the Cloud’s extra jump separately. Inspect each item after the run to see which movement earned experience. Keep the Umbrella handy for a gentle descent.",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "icon": "artifacts:running_shoes"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Across the Pond",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:kelp",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try Flippers and a Snorkel in shallow water. For surface travel, open the Cut Glass Boot’s liquid selection and store a compatible fluid before stepping out. Compare Aqua Dashers on the same pond. A Jellyfish Necklace gains opportunities in water or rain. Keep a way back onto dry land.",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "icon": "relics:cut_glass_boot"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Leave a Trail",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:chorus_fruit",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start in a clear meadow. Aim the Chorus Staff nearby and watch charges recover. Compare the Warp Drive cooldown and a Clot of Time’s recorded route. Walk a safe loop before trying a rewind. With a Rider Flute use your own tamed mount, then call it back on open ground.",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "icon": "relics:chorus_staff"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "Test One Tool at a Time",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 10
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Compare the same stone with and without Digging Claws. Check the Pickaxe Heater on a smeltable drop, then try the Universal Attractor beside a single loose item. For a fishing trip compare the Angler’s Hat. A Lucky Scarf can add levels on consecutive successful rolls. Its upper bound is no promise.",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "icon": "artifacts:digging_claws"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "What the Mantle Hides",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:black_wool",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Choose a back slot. Leafy Mantle favors foliage. Ghostly and Glitchy offer different escapes. For Midnight, open its progression and inspect the abilities at relic levels zero, five, ten and fifteen. Unlock an available constellation and test its active control. Do not confuse the rank markers with those level thresholds.",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "icon": "relics:midnight_mantle"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "On Guard",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try a Shield of Retaliation against an ordinary attack and time a block. Compare a Reflective Necklace’s stored orbs with the Vampiric Glove’s healing on eligible damage. Test one change per encounter. With a Crystal Heart, Cross Necklace or Chorus Totem read the trigger and recharge display. Please leave the lethal test to your imagination.",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "icon": "artifacts:vampiric_glove"
+    },
+    {
+      "chapter": "Artifacts",
+      "title": "A Kit for the Road",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Compare the Eternal Steak and drinking hats with the Chef Hat’s meal abilities. Pack a light source or Night Vision Goggles and one protective accessory such as the Antidote Vessel. Take a short expedition and inspect what actually gained experience. That is the constellation I would improve next.",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "icon": "artifacts:eternal_steak"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Read Before Wearing",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:lantern",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find The Acknowledgment in your guides or combine a book with a lantern. Check the entries revealed when you find new materials. You can explore spellstones, Etherium and the Cube without wearing the Ring of the Seven Curses. Leave it in storage while you decide. This book never requires you to bind it.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:the_acknowledgment"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "A Heart in the Ruins",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:earth_heart",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 10
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search dungeon loot for an Earth Heart or gather its fragments and assemble them using EMI. Read the new material entry. Keep your first Heart until you have compared the ordinary relic recipes with the two optional Heart branches.",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "icon": "enigmaticlegacyplus:earth_heart"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Reconstruct a Treasure",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:spellcore",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for Spellcores and Spellstone Debris in exploration loot. The core, debris and finished stone have different jobs. Compare the Spellstone Table and your chosen reconstruction in EMI. Set aside a core for the workbench and count the debris for the stone separately.",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "icon": "enigmaticlegacyplus:spellcore"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Seven Places",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:spellstone_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glow_ink_sac",
+        "count": 2
+      },
+      "depends": "Reconstruct a Treasure",
+      "optional": true,
+      "description": "Build the table with a Spellcore, Ichor Droplet, two Ender Pearls and three Crying Obsidian. Open the reconstruction view. Match all seven positions and check the required debris count before taking the result. Equip a compatible stone and read both sides of its bargain.",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "icon": "enigmaticlegacyplus:spellstone_table"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Every Stone Has a Price",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:kelp",
+        "count": 8
+      },
+      "depends": "Seven Places",
+      "optional": true,
+      "description": "Compare the Ocean Stone’s swimming and breathing with the Blazing Core’s fire protection and liability against aquatic foes. Try Forgotten Ice on a safe shore. The Golem Heart changes with armor. Test one effect, then inspect the Spelltuner’s inventory interaction on your chosen stone.",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "icon": "enigmaticlegacyplus:ocean_stone"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Resonance",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:spellstone_sword",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:target",
+        "count": 1
+      },
+      "depends": "Every Stone Has a Price",
+      "optional": true,
+      "description": "Follow the sword recipe in EMI. Hold a compatible spellstone in your other hand and check the resonant ability. Compare the preview before stacking a Spellcore onto the sword in your inventory. Upgrades consume cores through level five. Try one ability after the change.",
+      "position": [
+        16.0,
+        -4.0
+      ],
+      "icon": "enigmaticlegacyplus:spellstone_sword"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "A Practical Piece of Jewelry",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:iron_ring",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_nugget",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Compare the iron, quartz and golden ring recipes. Pick a utility upgrade you will use. The Ender Ring opens your Ender Chest, while the Magnet Ring helps gather drops. Check your available ring slots first. Inspect Astral Fruit before spending End materials on extra room.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:iron_ring"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "A Map That Glows",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find the blank scroll recipe and check its uses. Try Explorer near unopened treasure. Compare Hunter and experience scrolls, and inspect beacon or XP costs before choosing a flight scroll. Keep a return consumable for the journey home. Ask before using another player as a destination.",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:explorer_scroll"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Two Distant Skies",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search Nether loot for Infernal Cinder and Ichor Droplets. In the End look for Astral Dust, Starlight Particles and Etherium Ore. Read their pages in The Acknowledgment. Compare Starlight equipment, the Void Pearl’s darkness effects and the Illusion Lantern’s shared damage before choosing a project.",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:ichor_droplet"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Metal From the End",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:etherium_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": "Two Distant Skies",
+      "optional": true,
+      "description": "Blast Raw Etherium. Compare a Hammer’s area mode on ordinary stone with a Scythe on a small crop patch. Check Etheric Resonance for enhanced behavior. If your Path permits the armor, inspect its threshold and set bonus. Compare a sword parry with the Etherium Core’s shield.",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:etherium_ingot"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Six Different Answers",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:cosmic_heart",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 8
+      },
+      "depends": "Metal From the End",
+      "optional": true,
+      "description": "Look up the Cosmic Heart and gather a Heart of the Sea, Nether Star, Astral Dust and the other displayed materials. For the Cube keep that Heart, 24 debris and six distinct eligible spellstones. Compare Eye of Nebula, Angel’s Blessing, Lost Engine and your elemental choices. Six copies of a favorite will disappoint us both.",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:cosmic_heart"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "What the Cube Cost",
+      "criterion": {
+        "type": "item",
+        "id": "enigmaticlegacyplus:the_cube",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:ender_eye",
+        "count": 2
+      },
+      "depends": "Six Different Answers",
+      "optional": true,
+      "description": "Read the Cube reconstruction before surrendering the six stones. Keep a separate piece for your sword if you still use it. Try the finished Cube somewhere familiar. For workshop upgrades compare the Forger Gem with the later Forger Crystal’s identical-item anvil operation.",
+      "position": [
+        20.0,
+        0.0
+      ],
+      "icon": "enigmaticlegacyplus:the_cube"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "An Offer You May Refuse",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_lantern",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read Seven Curses and the warning in Information. Equipping the ring binds it and changes death, soul loss and access to cursed loot. Read the Soul Compass and owner-bound Soul Crystal entries first. Tick after deciding, even if your answer is no. I would like you here by choice.",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "icon": "enigmaticlegacyplus:cursed_ring"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Two Hearts, Two Purposes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "An Offer You May Refuse",
+      "optional": true,
+      "description": "For those studying the cursed route, compare the Twisted Heart’s Earth Heart, Ghast Tear, Eye, blaze powder and redstone recipe with the Pure Heart’s Ichor and glowstone version. Trace The Twist through Evil Essence and The Bless through Sacred Crystals. A protective relic does not remove the ring. Reading is enough.",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "icon": "enigmaticlegacyplus:twisted_heart"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "The Weight of Time",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 8
+      },
+      "depends": "Two Hearts, Two Purposes",
+      "optional": true,
+      "description": "Read the Worthy requirement before hunting Abyssal Hearts. The fraction of your life spent cursed matters. Check eligible bosses and the personal limit, then compare an Abyssal relic with The Infinitum’s upgrade from The Twist and two Cosmic Hearts. Inspect Decision of Annihilation’s corner ingredients before committing. No sacrifice is required here.",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "icon": "enigmaticlegacyplus:abyssal_heart"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "A Way Back",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": "The Weight of Time",
+      "optional": true,
+      "description": "Compare Holy Stone and Redemption Ring in The Acknowledgment. The Stone uses a Cursed Stone, three Sacred Crystals, two Ichor, two Glowstone Dust and a Pure Heart. Native redemption depends on death processing or the Hardcore use route and changes access to cursed items. Do not engineer a death. Check your recovery options and read about the six stages.",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "icon": "enigmaticlegacyplus:redemption_ring"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "Prepare for a Return",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:ender_eye",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read the Storage Crystal and Enigmatic Amulet vessel entries. Compare your actual inventory rules before trusting a recovery effect. The Eldritch Amulet cannot grant keep inventory here. For a distant outpost check the Dimensional Anchor’s charge and dimension limits. Mark an ordinary return route first.",
+      "position": [
+        16.0,
+        4.0
+      ],
+      "icon": "enigmaticlegacyplus:storage_crystal"
     }
   ]
 }

@@ -5,39 +5,436 @@
 	group: "544D105000000000"
 	icon: { id: "minecraft:nether_star" }
 	id: "544D205000200000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0402000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 8.0d
+			y: 0.0d
+			width: 30.0d
+			height: 30.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D305000200001"
-			icon: { id: "minecraft:nether_star" }
+			icon: { id: "occultism:book_of_binding_bound_marid" }
 			optional: true
 			rewards: [
-				{ id: "544D905000200001", type: "xp", xp: 2 }
-				{ id: "544DA05000200002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D905000200001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA05000200002", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D405000200001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -4.0d
 			y: 0.0d
 		}
 		{
-			id: "544DB1000000000D"
-			icon: { id: "minecraft:redstone" }
+			id: "544D8C0403000002"
+			icon: { id: "minecraft:nether_star" }
 			optional: true
 			rewards: [
-				{ id: "544DB3000000000D", type: "xp", xp: 10 }
-				{ id: "544DB4000000000D", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 2 }
+				{ id: "544D8C0405000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000002", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
 			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C0403000003"
+			icon: { id: "cataclysm:ignitium_ingot" }
+			dependencies: ["544D8C0403000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000003", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C0403000004"
+			icon: { id: "forbidden_arcanus:eternal_stella" }
+			dependencies: ["544D8C0403000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000004", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C0403000005"
+			icon: { id: "replication:replicator_enclosure" }
+			dependencies: ["544D8C0403000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000005", type: "item", item: { id: "minecraft:purple_stained_glass_pane", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C0403000006"
+			icon: { id: "projecte:philosophers_stone" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000006", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000006", type: "item", item: { id: "projecte:philosophers_stone", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C0403000007"
+			icon: { id: "projecte:transmutation_table" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000007", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000007", type: "item", item: { id: "projecte:transmutation_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0403000008"
+			icon: { id: "projecte:transmutation_tablet" }
+			dependencies: ["544D8C0403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000008", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000008", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0403000009"
+			icon: { id: "projecte:alchemical_chest" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000009", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000009", type: "item", item: { id: "projecte:alchemical_chest", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C040300000A"
+			icon: { id: "projecte:condenser_mk1" }
+			dependencies: ["544D8C0403000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C040500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600000A", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C040400000A", type: "item", item: { id: "projecte:condenser_mk1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C040300000B"
+			icon: { id: "projecte:collector_mk1" }
+			optional: true
+			rewards: [
+				{ id: "544D8C040500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600000B", type: "item", item: { id: "minecraft:glowstone", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C040400000B", type: "item", item: { id: "projecte:collector_mk1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C040300000C"
+			icon: { id: "projecte:relay_mk1" }
+			optional: true
+			rewards: [
+				{ id: "544D8C040500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600000C", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C040400000C", type: "item", item: { id: "projecte:relay_mk1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C040300000D"
+			icon: { id: "projecte:dark_matter" }
+			optional: true
+			rewards: [
+				{ id: "544D8C040500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600000D", type: "item", item: { id: "minecraft:coal_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C040400000D", type: "item", item: { id: "projecte:dark_matter", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C040300000E"
+			icon: { id: "projecte:rm_furnace" }
+			dependencies: ["544D8C040300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C040500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600000E", type: "item", item: { id: "minecraft:raw_iron_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C040400000E", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C040300000F"
+			icon: { id: "projecte:klein_star_ein" }
+			optional: true
+			rewards: [
+				{ id: "544D8C040500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600000F", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C040400000F", type: "item", item: { id: "projecte:klein_star_ein", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0403000010"
+			icon: { id: "projecte:divining_rod_1" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000010", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000010", type: "item", item: { id: "projecte:divining_rod_1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0403000011"
+			icon: { id: "projecte:repair_talisman" }
+			dependencies: ["544D8C0403000010"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000011", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000011", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0403000012"
+			icon: { id: "projecte:dm_pedestal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000012", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000012", type: "item", item: { id: "projecte:dm_pedestal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0403000013"
+			icon: { id: "projecte:gem_chestplate" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000013", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000013", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000013", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0403000014"
+			icon: { id: "projectexpansion:basic_emc_link" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000014", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000014", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000014", type: "item", item: { id: "projectexpansion:basic_emc_link", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544DB1000000000D"
+			icon: { id: "projecte_energy:emc_to_energy_basic" }
+			dependencies: ["544D8C0403000014"]
+			optional: true
+			rewards: [
+				{ id: "544DB3000000000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DB4000000000D", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
 			tasks: [
 				{ id: "544DB2000000000D", type: "checkmark" }
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0403000016"
+			icon: { id: "botania:mana_pool" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000016", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000016", type: "item", item: { id: "botania:livingrock", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000016", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0403000017"
+			icon: { id: "projectexpansion:basic_power_flower" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000017", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000017", type: "item", item: { id: "minecraft:yellow_dye", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0404000017", type: "item", item: { id: "projectexpansion:basic_power_flower", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0403000018"
+			icon: { id: "projectexpansion:red_power_flower" }
+			dependencies: ["544D8C0403000017"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000018", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000018", type: "item", item: { id: "minecraft:red_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000018", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0403000019"
+			icon: { id: "projectexpansion:final_star" }
+			dependencies: ["544D8C0403000018"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0405000019", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0406000019", type: "item", item: { id: "minecraft:sunflower", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0404000019", type: "checkmark" }
+			]
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C040300001A"
+			icon: { id: "projectexpansion:arcane_transmutation_tablet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C040500001A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600001A", type: "item", item: { id: "minecraft:oak_log", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C040400001A", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "544D8C040300001B"
+			icon: { id: "projectexpansion:knowledge_sharing_book" }
+			optional: true
+			rewards: [
+				{ id: "544D8C040500001B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C040600001B", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C040400001B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 10.0d
 		}
 	]
 }
