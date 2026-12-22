@@ -85,6 +85,9 @@ def validate(strict_overrides: bool = False, strict_readiness: bool = False) -> 
     streams = cfg.get("streams", [])
     if not isinstance(streams, list) or not streams:
         raise PreflightFailure("No integration streams")
+    from integration_release_sources import effective_sources, verify_selected_path
+    cfg, retired = effective_sources(cfg, ROOT)
+    streams = cfg["streams"]
     owners: dict[str, str] = {}
     collisions: list[str] = []
     report = []
@@ -112,6 +115,7 @@ def validate(strict_overrides: bool = False, strict_readiness: bool = False) -> 
             if not matched and selector not in optional:
                 raise PreflightFailure(name + ": pinned snapshot is missing required source " + selector)
             for path in matched:
+                verify_selected_path(path, retired)
                 if path in owners and owners[path] != name:
                     raise PreflightFailure(name + ": source ownership overlap for " + path +
                                            " (owned by " + owners[path] + ")")
@@ -123,10 +127,11 @@ def validate(strict_overrides: bool = False, strict_readiness: bool = False) -> 
                 donor = git("rev-parse", "--verify", ref + ":" + path, allow_missing=True)
                 if prior and donor and prior != donor and not approved_override(stream, path):
                     collisions.append(name + ": " + path)
-        if not selected:
+        if not selected and not stream.get("effective_release"):
             raise PreflightFailure(name + ": no source files selected")
         report.append({"stream": name, "source_commit": ref, "files": len(selected),
-                       "integrated": bool(stream.get("integrated_into_baseline"))})
+                       "integrated": bool(stream.get("integrated_into_baseline")),
+                       **({"effective_release": stream["effective_release"]} if stream.get("effective_release") else {})})
 
     classified = ({s["branch"] for s in streams}
                   | set(cfg.get("covered_by_baseline", {}))

@@ -1,0 +1,3 @@
+# Tyr Library — immutable external runtime
+
+Owner-approved TMM #1036 selection: [v0.2.0](https://github.com/heatwaveqc/Tyr-Library/releases/tag/v0.2.0), source `6dbd2a7bca4f67ca70c67070c1e9e5116b769674`, exact JAR SHA256 `f2f7d8d5a9d7a6a175090c70e74826ceec0f55e9197a5ee0178aecac5eed03b1`, 100033 bytes. CI 47012810384 and staging 47015670826 passed; 37 tests. Independently downloaded staging archive 15677490224 matches published JAR digest. Native Minecraft [1.21.1], NeoForge [21.1.265,21.2), BOTH. MIT and Epiphany notice retained. No local build, no shaded duplicate, no runtime acceptance. Progression exact v0.2.0 lock matches. Economy current main exact v0.1.0 must be reconciled upstream before cutover.

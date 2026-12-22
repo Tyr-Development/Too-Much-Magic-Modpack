@@ -1,0 +1,287 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "eternal_starlight"
+	group: "544D104000000000"
+	icon: { id: "eternal_starlight:orb_of_prophecy" }
+	id: "544D8C1501000000"
+	images: [
+		{
+			id: "544D8C1502000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 18
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1503000001"
+			icon: { id: "eternal_starlight:orb_of_prophecy" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000001", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1504000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1503000002"
+			icon: { id: "eternal_starlight:chiseled_voidstone" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1504000002", type: "item", item: { id: "eternal_starlight:chiseled_voidstone", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1503000003"
+			icon: { id: "eternal_starlight:seeking_eye" }
+			dependencies: ["544D8C1503000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1504000003", type: "item", item: { id: "eternal_starlight:seeking_eye", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1503000004"
+			icon: { id: "eternal_starlight:deepsilver_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000004", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1504000004", type: "item", item: { id: "eternal_starlight:deepsilver_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1503000005"
+			icon: { id: "eternal_starlight:amaramber_ingot" }
+			dependencies: ["544D8C1503000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000005", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1504000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1503000006"
+			icon: { id: "eternal_starlight:crinoa_seeds" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000006", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1504000006", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1503000007"
+			icon: { id: "eternal_starlight:crystalborn_catalyst" }
+			dependencies: ["544D8C1503000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000007", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1504000007", type: "item", item: { id: "eternal_starlight:crystalborn_catalyst", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1503000008"
+			icon: { id: "eternal_starlight:etheric_eye" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000008", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1504000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1503000009"
+			icon: { id: "eternal_starlight:starfire" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000009", type: "item", item: { id: "minecraft:pumpkin_seeds", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1504000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C150300000A"
+			icon: { id: "eternal_starlight:aethersent_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D8C150500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C150600000A", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C150400000A", type: "item", item: { id: "eternal_starlight:aethersent_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C150300000B"
+			icon: { id: "eternal_starlight:glacite_shard" }
+			optional: true
+			rewards: [
+				{ id: "544D8C150500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C150600000B", type: "item", item: { id: "minecraft:snow_block", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C150400000B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C150300000C"
+			icon: { id: "eternal_starlight:frozen_tube" }
+			dependencies: ["544D8C150300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C150500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C150600000C", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C150400000C", type: "item", item: { id: "eternal_starlight:frozen_tube", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C150300000D"
+			icon: { id: "eternal_starlight:alloy_furnace" }
+			dependencies: ["544D8C150300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D8C150500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C150600000D", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C150400000D", type: "item", item: { id: "eternal_starlight:alloy_furnace", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C150300000E"
+			icon: { id: "eternal_starlight:golem_steel_ingot" }
+			dependencies: ["544D8C150300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C150500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C150600000E", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C150400000E", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C150300000F"
+			icon: { id: "eternal_starlight:soul_dew" }
+			optional: true
+			rewards: [
+				{ id: "544D8C150500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C150600000F", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C150400000F", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1503000010"
+			icon: { id: "eternal_starlight:unrealium_ingot" }
+			dependencies: ["544D8C150300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000010", type: "item", item: { id: "minecraft:amethyst_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1504000010", type: "item", item: { id: "eternal_starlight:unrealium_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1503000011"
+			icon: { id: "eternal_starlight:dusted_shard" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1505000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1506000011", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1504000011", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

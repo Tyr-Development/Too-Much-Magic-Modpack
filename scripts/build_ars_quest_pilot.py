@@ -17,6 +17,10 @@ def write(path, data):
 
 
 def main():
+    if (ROOT / "manifest/quest_drafts/runtime/ars_nouveau_runtime.json").is_file():
+        from ars_quest_chapter import apply
+        apply()
+        return
     pilot = json.loads((ROOT / "manifest/ars_quest_pilot.json").read_text())
     author_path = ROOT / "manifest/quest_content.json"
     resolved_path = ROOT / "manifest/quest_content_resolved.json"

@@ -1,0 +1,54 @@
+name: Targeted JarJar provider inventory (NO GAME BOOT)
+on:
+  pull_request:
+    branches: [test/full-integration]
+    paths:
+      - 'scripts/audit_nested_jars.py'
+      - 'tests/test_nested_jars.py'
+      - 'mods/ars-n-spells.pw.toml'
+      - 'mods/ars-nouveau.pw.toml'
+      - 'mods/irons-spells-n-spellbooks.pw.toml'
+      - 'mods/irons-lib.pw.toml'
+      - 'mods/botania-revived.pw.toml'
+      - 'mods/neovitae.pw.toml'
+      - 'mods/kotlin-for-forge.pw.toml'
+      - 'mods/geckolib.pw.toml'
+      - 'mods/architectury-api.pw.toml'
+      - 'mods/ars-elemental.pw.toml'
+      - 'mods/curios.pw.toml'
+      - 'mods/extra-botany-revived.pw.toml'
+      - 'mods/ftb-library-forge.pw.toml'
+      - 'mods/ldlib2.pw.toml'
+      - 'mods/project-expansion.pw.toml'
+      - 'mods/projecte-energy-converters.pw.toml'
+      - 'mods/projecte.pw.toml'
+      - '.github/workflows/targeted-jarjar-audit.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Synthetic nested archive regression
+        run: python3 -m unittest discover -s tests -p test_nested_jars.py -v
+      - name: Audit seventeen exact provider archives only, no installation or assembly
+        run: |
+          python3 scripts/audit_nested_jars.py \
+            --slug ars-n-spells --slug ars-nouveau --slug irons-spells-n-spellbooks --slug irons-lib \
+            --slug botania-revived --slug neovitae --slug kotlin-for-forge --slug geckolib \
+            --slug architectury-api --slug ars-elemental --slug curios --slug extra-botany-revived \
+            --slug ftb-library-forge --slug ldlib2 --slug project-expansion --slug projecte-energy-converters --slug projecte \
+            --output "$RUNNER_TEMP/tmm-jarjar-inventory.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-jarjar-inventory
+          path: ${{ runner.temp }}/tmm-jarjar-inventory.json
+          if-no-files-found: warn

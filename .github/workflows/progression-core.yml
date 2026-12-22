@@ -1,13 +1,37 @@
-name: Standalone progression core
+name: Progression selected source or release CI
 
 on:
   push:
     paths:
       - 'compat/progression/**'
+      - 'compat/mxp/**'
+      - 'compat/transformations/**'
+      - '.github/workflows/progression-jawr-mxp-unified.yml'
+      - '.github/workflows/transformation-bridge.yml'
+      - '.github/workflows/transformations-bridge.yml'
+      - '.github/workflows/mahou-native-exchange-audit.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_extracted_products.py'
+      - 'scripts/verify_progression_contracts.py'
+      - 'tests/test_extracted_products.py'
+      - 'tests/fixtures/classic-monk-cutover-reference.json'
+      - 'docs/qa/provider-refresh-20261204.json'
       - '.github/workflows/progression-core.yml'
   pull_request:
     paths:
       - 'compat/progression/**'
+      - 'compat/mxp/**'
+      - 'compat/transformations/**'
+      - '.github/workflows/progression-jawr-mxp-unified.yml'
+      - '.github/workflows/transformation-bridge.yml'
+      - '.github/workflows/transformations-bridge.yml'
+      - '.github/workflows/mahou-native-exchange-audit.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_extracted_products.py'
+      - 'scripts/verify_progression_contracts.py'
+      - 'tests/test_extracted_products.py'
+      - 'tests/fixtures/classic-monk-cutover-reference.json'
+      - 'docs/qa/provider-refresh-20261204.json'
       - '.github/workflows/progression-core.yml'
   workflow_dispatch:
 
@@ -15,7 +39,35 @@ permissions:
   contents: read
 
 jobs:
+  selection:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: mode
+        run: echo "mode=$(python3 scripts/verify_extracted_products.py mode)" >> "$GITHUB_OUTPUT"
+  released-products:
+    needs: selection
+    if: needs.selection.outputs.mode == 'release'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify reviewed released Economy and Progression pair
+        run: python3 scripts/verify_extracted_products.py verify
   compile-and-test:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     defaults:

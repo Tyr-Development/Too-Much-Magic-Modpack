@@ -1,0 +1,14 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+witchery:cauldron_brewing/brew_of_soul_severance	witchery:cauldron_brewing	witchery_forbidden_magic:brew_of_soul_severance*1	-	{"altarPower":200}
+witchery:cauldron_brewing/necromantic_soulbind	witchery:cauldron_brewing	witchery_forbidden_magic:necromantic_soulbind*1	-	{"altarPower":100}
+witchery:cauldron_infusion/soul_severance_smite	witchery:cauldron_infusion	-	brew_input=witchery_forbidden_magic:brew_of_soul_severance + enchantment=minecraft:smite + infusion_item=#minecraft:enchantable/weapon	{"altar_power":2500}
+witchery_forbidden_magic:cauldron_infusion/necromantic_soulbind_binding	witchery:cauldron_infusion	-	brew_input=witchery_forbidden_magic:necromantic_soulbind + enchantment=minecraft:binding_curse + infusion_item=#minecraft:enchantable/armor	{"altar_power":2500}
+witchery_forbidden_magic:ritual/bind_phylactery	witchery:ritual	-	ritual_events=witchery:necromantic_stone | witchery:tormented_twine	{"altar_power":500}
+witchery_forbidden_magic:ritual/binding	witchery:ritual	-	ritual_events=witchery:taglock | minecraft:chain | minecraft:lead | witchery:waystone	{"altar_power":3000}
+witchery_forbidden_magic:ritual/infuse_necromancy	witchery:ritual	-	ritual_events=witchery_forbidden_magic:necromantic_soulbind	{"altar_power":4000}
+witchery_forbidden_magic:ritual/phylactery_1	witchery:ritual	-	ritual_events=witchery_forbidden_magic:necromantic_soulbind | witchery:focused_will | witchery:eternal_catalyst | minecraft:gold_ingot | witchery:cage	{"altar_power":10000}
+witchery_forbidden_magic:ritual/phylactery_2	witchery:ritual	-	ritual_events=witchery_forbidden_magic:necromantic_soulbind | witchery:focused_will | witchery:eternal_catalyst | minecraft:lapis_lazuli | witchery:cage	{"altar_power":10000}
+witchery_forbidden_magic:ritual/soul_severance	witchery:ritual	-	ritual_events=witchery:taglock | witchery:ender_dew | witchery:tormented_twine | witchery:necromantic_stone	{"altar_power":5000}
+witchery_forbidden_magic:ritual/soulbind	witchery:ritual	-	ritual_events=witchery:taglock | minecraft:rotten_flesh | minecraft:golden_apple | witchery:spectral_dust	{"altar_power":5000}
+witchery_forbidden_magic:ritual/stone_ritual	witchery:ritual	-	ritual_events=minecraft:stone | witchery:condensed_fear | witchery:mutandis_extremis	{"altar_power":1000}
+witchery_forbidden_magic:soulstone_pendant	minecraft:crafting_shapeless	witchery_forbidden_magic:soulstone_pendant*1	ingredients=witchery_forbidden_magic:lifeblood + ingredients=witchery:wool_of_bat + ingredients=witchery:impregnated_fabric + ingredients=minecraft:echo_shard	-

@@ -1,0 +1,56 @@
+name: Tyr Prefab pinned release and catalog CI (no game boot)
+on:
+  pull_request:
+    paths:
+      - 'compat/tyr-prefab/**'
+      - 'manifest/first-party-runtime.json'
+      - 'config/tyr_prefab/**'
+      - 'research/prefab-donors/**'
+      - '.github/workflows/tyr-prefab-module-ci.yml'
+  push:
+    branches: ['feature/tyr-prefab-*']
+    paths:
+      - 'compat/tyr-prefab/**'
+      - '.github/workflows/tyr-prefab-module-ci.yml'
+permissions:
+  contents: read
+jobs:
+  release-and-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Convert all 18 current generator outputs (offline)
+        working-directory: compat/tyr-prefab
+        run: |
+          python -m pip install nbtlib==2.0.4
+          python -m unittest discover -s tools -p 'test_convert_structure.py'
+          python tools/convert_tmm_catalog.py "$RUNNER_TEMP/tyr-prefab-catalog"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tyr-prefab-converted-catalog-candidate
+          path: ${{ runner.temp }}/tyr-prefab-catalog
+          if-no-files-found: error
+      - name: Fetch exact released JAR; check native dependency, mixins and notices
+        run: |
+          python3 - <<'PY'
+          import json, sys, tomllib, zipfile
+          sys.path.insert(0, 'scripts')
+          from first_party_runtime import selected, release_pins, fetch_release_jar
+          directory, mod, jar = next(row for row in selected() if row[1]=='tyr_prefab')
+          fetch_release_jar(directory, mod, jar, release_pins()[mod])
+          with zipfile.ZipFile(jar) as z:
+              m = tomllib.loads(z.read('META-INF/neoforge.mods.toml').decode())
+              assert [x['modId'] for x in m['mods']] == ['tyr_prefab']
+              assert any(x['modId']=='prefab' and x['versionRange']=='[1.0.9]' for x in m['dependencies']['tyr_prefab'])
+              assert json.loads(z.read('tyr_prefab.mixins.json'))['required']
+              for p in ['LICENSE', 'THIRD_PARTY_NOTICES.md']:
+                  assert p in z.namelist()
+          print('PASS: pinned Tyr Prefab release identity and native dependency; no game boot')
+          PY

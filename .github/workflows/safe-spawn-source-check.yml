@@ -1,0 +1,125 @@
+name: Safe Spawn / Utilities selected runtime verification
+on:
+  pull_request:
+    paths:
+      - 'compat/worldgen/**'
+      - 'compat/tyr-utilities/**'
+      - 'manifest/first-party-runtime.json'
+      - 'docs/qa/provider-refresh-20261204.json'
+      - 'mods/tectonic.pw.toml'
+      - 'mods/lithostitched.pw.toml'
+      - 'mods/infinity-cave.pw.toml'
+      - 'mods/alexs-caves-continued.pw.toml'
+      - 'mods/codxlib.pw.toml'
+      - 'manifest/infinity-compat.json'
+      - 'config/tyr-infinity-compat.json'
+      - 'scripts/first_party_runtime.py'
+      - 'scripts/verify_safe_spawn_release.py'
+      - 'tests/test_safe_spawn_release.py'
+      - '.github/workflows/safe-spawn-source-check.yml'
+permissions:
+  contents: read
+jobs:
+  selection:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline selection and release receipt regression
+        run: python3 -m unittest discover -s tests -p 'test_safe_spawn_release.py' -v
+      - name: Resolve selected Safe Spawn authority
+        id: mode
+        run: echo "mode=$(python3 scripts/verify_safe_spawn_release.py mode)" >> "$GITHUB_OUTPUT"
+  release-check:
+    needs: selection
+    if: needs.selection.outputs.mode == 'release'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact Utilities release, upstream registry evidence and pack providers
+        run: python3 scripts/verify_safe_spawn_release.py verify
+  source-check:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
+      - name: Build only Safe Spawn and run offline Java tests (NO GAME BOOT)
+        working-directory: compat/worldgen
+        run: gradle --no-daemon clean build
+      - name: Verify Safe Spawn JAR with canonical first-party validators
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from scripts.first_party_runtime import validate_jar, validate_jar_license
+          from zipfile import ZipFile
+          module = Path("compat/worldgen")
+          jar = module / "build/libs/tmm_safe_spawn-0.1.0-dev.jar"
+          validate_jar(jar, "tmm_safe_spawn")
+          validate_jar_license(module, jar)
+          with ZipFile(jar) as z:
+              assert "io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.class" in z.namelist()
+              assert not any(p.endswith("AuditHarnessMod.class") or p.endswith("TectonicRegistryControl.class") or p.endswith(".jar") for p in z.namelist())
+          print("PASS: canonical first-party Safe Spawn JAR identity, license, notices and clean runtime contents")
+          PY
+
+  tectonic-registry-check:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
+      - name: Fetch two pinned test-only dependencies and verify SHA512
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/tectonic-audit"
+          mkdir -p "$dir"
+          curl --fail --location --retry 2 --max-time 90 https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar -o "$dir/tectonic-3.0.28-neoforge-21.1.jar"
+          curl --fail --location --retry 2 --max-time 90 https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar -o "$dir/lithostitched-1.8.1-neoforge-21.1.jar"
+          cd "$dir"
+          echo 'e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81  tectonic-3.0.28-neoforge-21.1.jar' | sha512sum -c
+          echo '6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57  lithostitched-1.8.1-neoforge-21.1.jar' | sha512sum -c
+      - name: Sample native mod-loaded worldgen registries (NO SERVER BOOT)
+        working-directory: compat/worldgen
+        run: gradle --no-daemon test -PtectonicAuditDir="$RUNNER_TEMP/tectonic-audit"
+
+      - name: Fetch exact Infinity Cave test-only pin
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/tectonic-audit"
+          curl --fail --location --retry 2 --max-time 90 https://cdn.modrinth.com/data/DEq97NAA/versions/6XJT5mi4/infinity_cave-0.7-NeoForge-1.21.1.jar -o infinity_cave-0.7-NeoForge-1.21.1.jar
+          echo 'e96cb77cf8fb3ff1fa6af7bd08a57e5cad017be3917b91b3ecec781d5886f7c137d84a3e4f3bb90d2d7500e9ff2d678663dea3060fa803e024a439a26a4125a3  infinity_cave-0.7-NeoForge-1.21.1.jar' | sha512sum -c
+      - name: Verify production compatibility mixin with exact providers (NO SERVER BOOT)
+        working-directory: compat/worldgen
+        run: gradle --no-daemon test -PtectonicAuditDir="$RUNNER_TEMP/tectonic-audit" -PcavePickerAudit

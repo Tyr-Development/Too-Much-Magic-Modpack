@@ -37,6 +37,12 @@ def collect(chapters_dir: Path) -> dict[str, list[str]]:
             match = ITEM.match(source, field.start())
             line = source.count("\n", 0, field.start()) + 1
             if match is None:
+                # The existing log-tag task serializes components before id.
+                tail = source[field.start():]
+                smart = re.match(r'item\s*:\s*\{\s*components:\s*\{\s*"ftbfiltersystem:filter":\s*"ftbfiltersystem:item_tag\(minecraft:logs\)"\s*\},\s*count:\s*1,\s*id:\s*"ftbfiltersystem:smart_filter"\s*\}', tail)
+                if smart:
+                    locations.setdefault("ftbfiltersystem:smart_filter", []).append(f"{path.name}:{line}:item")
+                    continue
                 raise ValueError(
                     f"Unsupported FTB Quest {field.group(1)} reference at {path}:{line}; "
                     "extend the scanner instead of silently skipping it"
@@ -47,6 +53,19 @@ def collect(chapters_dir: Path) -> dict[str, list[str]]:
             locations.setdefault(item_id, []).append(
                 f"{path.name}:{line}:{field.group(1)}"
             )
+        for entry in re.finditer(r'"ftbfiltersystem:filter"\s*:\s*"([^"]+)"', source):
+            expression = entry.group(1)
+            if expression == "ftbfiltersystem:item_tag(minecraft:logs)":
+                continue
+            leaf = r'ftbfiltersystem:item\(([a-z0-9_.-]+:[a-z0-9_./-]+)\)'
+            if not re.fullmatch(r'ftbfiltersystem:or\((?:' + leaf + r')+\)', expression):
+                raise ValueError(f"Unsupported quest filter expression in {path.name}: {expression}")
+            members = re.findall(leaf, expression)
+            if len(members) < 2 or len(set(members)) != len(members) or "minecraft:air" in members:
+                raise ValueError(f"Invalid quest OR filter members in {path.name}")
+            line = source.count("\n", 0, entry.start()) + 1
+            for ident in members:
+                locations.setdefault(ident, []).append(f"{path.name}:{line}:filter")
     if not locations:
         raise ValueError("No quest item tasks, rewards or icons found")
     return locations
@@ -170,6 +189,23 @@ def selftest() -> None:
             pass
         else:
             raise AssertionError("Unknown icon format was silently skipped")
+        # Both the legacy log tag and v5 one-of filters must be scanned.
+        (chapter_dir / "example.snbt").write_text(
+            '{ tasks: [{ type: "item", item: { components: { "ftbfiltersystem:filter": '
+            '"ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" } }, '
+            '{ type: "item", item: { id: "ftbfiltersystem:smart_filter", count: 1, components: '
+            '{ "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(example:a)ftbfiltersystem:item(example:b))" } } }] }',
+            encoding="utf-8",
+        )
+        assert set(collect(chapter_dir)) == {"ftbfiltersystem:smart_filter", "example:a", "example:b"}
+        broken = (chapter_dir / "example.snbt").read_text().replace("example:b", "minecraft:air")
+        (chapter_dir / "example.snbt").write_text(broken, encoding="utf-8")
+        try:
+            collect(chapter_dir)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Invalid OR member silently accepted")
     print("PASS: quest registry gate fail-closed unit tests")
 
 

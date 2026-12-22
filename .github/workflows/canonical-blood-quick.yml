@@ -4,7 +4,11 @@ on:
     paths:
       - 'kubejs/data/**'
       - 'kubejs/startup_scripts/drinkable_blood_vial.js'
-      - 'compat/transformations/**'
+      - 'compat/progression/**'
+      - 'manifest/first-party-runtime.json'
+      - 'docs/qa/provider-refresh-20261204.json'
+      - 'scripts/verify_extracted_products.py'
+      - 'scripts/verify_progression_contracts.py'
       - 'scripts/verify_canonical_blood.py'
       - '.github/workflows/canonical-blood-quick.yml'
   push:
@@ -13,7 +17,11 @@ on:
     paths:
       - 'kubejs/data/**'
       - 'kubejs/startup_scripts/drinkable_blood_vial.js'
-      - 'compat/transformations/**'
+      - 'compat/progression/**'
+      - 'manifest/first-party-runtime.json'
+      - 'docs/qa/provider-refresh-20261204.json'
+      - 'scripts/verify_extracted_products.py'
+      - 'scripts/verify_progression_contracts.py'
       - 'scripts/verify_canonical_blood.py'
       - '.github/workflows/canonical-blood-quick.yml'
 permissions:
@@ -32,17 +40,5 @@ jobs:
         run: |
           python3 scripts/verify_canonical_blood.py
           python3 scripts/validate.py
-      - name: Reject restored legacy faction API and wildcard JAWR item tags
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import json
-          src=Path('compat/transformations/src/main/java/io/github/heatwaveqc/tmm/transformations/vampire/JAWRBottleInterop.java').read_text()
-          assert 'VampireNativeAccess.jawrVampireData' not in src
-          assert 'Observation.PRESENT' in src and 'JAWRVampireProbe' in src
-          assert 'BloodBottlePolicy.isOrdinary' in src
-          assert 'MxpService.' not in src, 'Blood refill/medicine may never directly award MXP'
-          data=Path('kubejs/data/tmm/tags/item/ordinary_blood_bottles.json')
-          assert 'witchery:bottle_of_blood' not in data.read_text()
-          print('PASS: strict JAWR data component gate, no TeamLapen runtime or bottle-to-XP path')
-          PY
+      - name: Verify selected Progression blood bridge and reject retired faction or XP references
+        run: python3 scripts/verify_progression_contracts.py blood

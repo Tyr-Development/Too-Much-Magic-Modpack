@@ -1,0 +1,315 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+witchery:alder_boat	minecraft:crafting_shaped	witchery:alder_boat*1	5×(witchery:alder_planks)	-
+witchery:alder_button	minecraft:crafting_shapeless	witchery:alder_button*1	ingredients=witchery:alder_planks	-
+witchery:alder_chest_boat	minecraft:crafting_shapeless	witchery:alder_chest_boat*1	ingredients=witchery:alder_boat + ingredients=minecraft:chest	-
+witchery:alder_door	minecraft:crafting_shaped	witchery:alder_door*3	6×(witchery:alder_planks)	-
+witchery:alder_fence	minecraft:crafting_shaped	witchery:alder_fence*3	4×(witchery:alder_planks) + 2×(minecraft:stick)	-
+witchery:alder_fence_gate	minecraft:crafting_shaped	witchery:alder_fence_gate*1	2×(witchery:alder_planks) + 4×(minecraft:stick)	-
+witchery:alder_hanging_sign	minecraft:crafting_shaped	witchery:alder_hanging_sign*6	2×(minecraft:chain) + 6×(witchery:stripped_alder_log)	-
+witchery:alder_planks	minecraft:crafting_shapeless	witchery:alder_planks*4	ingredients=#witchery:alder_logs	-
+witchery:alder_pressure_plate	minecraft:crafting_shaped	witchery:alder_pressure_plate*1	2×(witchery:alder_planks)	-
+witchery:alder_sign	minecraft:crafting_shaped	witchery:alder_sign*3	6×(witchery:alder_planks) + 1×(minecraft:stick)	-
+witchery:alder_slab	minecraft:crafting_shaped	witchery:alder_slab*6	3×(witchery:alder_planks)	-
+witchery:alder_stairs	minecraft:crafting_shaped	witchery:alder_stairs*4	6×(witchery:alder_planks)	-
+witchery:alder_trapdoor	minecraft:crafting_shaped	witchery:alder_trapdoor*2	6×(witchery:alder_planks)	-
+witchery:apple_of_sleeping	minecraft:crafting_shaped	witchery:apple_of_sleeping*1	1×(minecraft:apple) + 1×(witchery:brew_of_sleeping) + 2×(witchery:reek_of_misfortune) + 1×(minecraft:rotten_flesh) + 3×(witchery:mutandis) + 1×(minecraft:sugar)	-
+witchery:armor_protection_poppet	minecraft:crafting_shaped	witchery:armor_protection_poppet*1	1×(witchery:phantom_vapor) + 1×(witchery:reek_of_misfortune) + 2×(witchery:drop_of_luck) + 1×(witchery:poppet)	-
+witchery:arthana	minecraft:crafting_shaped	witchery:arthana*1	1×(minecraft:emerald) + 1×(minecraft:gold_ingot) + 2×(minecraft:gold_nugget) + 1×(minecraft:bone)	-
+witchery:attuned_stone	minecraft:crafting_shaped	witchery:attuned_stone*1	1×(minecraft:amethyst_shard) + 1×(minecraft:lava_bucket) + 1×(witchery:whiff_of_magic)	-
+witchery:attuned_stone_eternal	minecraft:crafting_shaped	witchery:attuned_stone*1	1×(minecraft:amethyst_shard) + 1×(witchery:eternal_catalyst) + 1×(witchery:whiff_of_magic)	-
+witchery:bark_belt	minecraft:crafting_shaped	witchery:bark_belt*1	1×(witchery:biting_belt) + 4×(witchery:brew_of_flowing_spirit) + 2×(witchery:ent_twig)	-
+witchery:batwing_pendant	minecraft:crafting_shapeless	witchery:batwing_pendant*1	ingredients=minecraft:phantom_membrane + ingredients=witchery:wool_of_bat + ingredients=witchery:impregnated_fabric + ingredients=witchery:mutandis	-
+witchery:bear_trap	minecraft:crafting_shaped	witchery:bear_trap*1	2×(witchery:wolfsbane) + 4×(minecraft:iron_ingot) + 1×(#witchery:nether_star) + 2×(minecraft:shears)	-
+witchery:biome_note	minecraft:crafting_shapeless	witchery:biome_note*1	ingredients=minecraft:paper + ingredients=minecraft:ink_sac + ingredients=minecraft:feather + ingredients=minecraft:pitcher_pod	-
+witchery:biting_belt	minecraft:crafting_shaped	witchery:biting_belt*1	1×(witchery:fanciful_thread) + 5×(witchery:impregnated_fabric) + 1×(witchery:parasitic_louse) + 1×(witchery:mellifluous_hunger)	-
+witchery:black_iron_candelabra	minecraft:crafting_shaped	witchery:black_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:black_candle) + 3×(minecraft:iron_ingot)	-
+witchery:black_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:black_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:black_dye	-
+witchery:blood_crucible	minecraft:crafting_shaped	witchery:blood_crucible*1	4×(minecraft:iron_ingot) + 2×(minecraft:stone_bricks) + 1×(witchery:wine_glass)	-
+witchery:blood_stained_hay	minecraft:crafting_shaped	witchery:blood_stained_hay*5	5×(minecraft:hay_block) + 1×(witchery:demons_blood)	-
+witchery:blue_iron_candelabra	minecraft:crafting_shaped	witchery:blue_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:blue_candle) + 3×(minecraft:iron_ingot)	-
+witchery:blue_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:blue_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:blue_dye	-
+witchery:bone_meal_4	minecraft:crafting_shapeless	minecraft:bone_meal*4	ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=minecraft:bone	-
+witchery:bone_meal_5	minecraft:crafting_shapeless	minecraft:bone_meal*5	ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=minecraft:bone	-
+witchery:bone_meal_6	minecraft:crafting_shapeless	minecraft:bone_meal*6	ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=minecraft:bone	-
+witchery:bone_meal_7	minecraft:crafting_shapeless	minecraft:bone_meal*7	ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=witchery:wood_ash + ingredients=minecraft:bone	-
+witchery:bone_needle	minecraft:crafting_shapeless	witchery:bone_needle*1	ingredients=minecraft:bone + ingredients=minecraft:flint	-
+witchery:brazier	minecraft:crafting_shaped	witchery:brazier*1	3×(minecraft:iron_ingot) + 2×(minecraft:iron_bars) + 1×(witchery:necromantic_stone)	-
+witchery:brazier/anguish_of_the_dead	witchery:brazier_passive	-	inputItems=minecraft:bone + inputItems=minecraft:blaze_rod + inputItems=witchery:tear_of_the_goddess + ritual=witchery:anguish_of_the_dead	{"altarPower":200}
+witchery:brazier/deathly_veil	witchery:brazier_passive	-	inputItems=minecraft:ender_pearl + inputItems=minecraft:spider_eye + inputItems=minecraft:blaze_rod + ritual=witchery:deathly_veil	{"altarPower":200}
+witchery:brazier/drain_growth	witchery:brazier_passive	-	inputItems=minecraft:apple + inputItems=witchery:condensed_fear + inputItems=witchery:spectral_dust + ritual=witchery:drain_growth	{"altarPower":200}
+witchery:brazier/fortification_of_the_corpse	witchery:brazier_passive	-	inputItems=witchery:tear_of_the_goddess + inputItems=minecraft:rotten_flesh + inputItems=minecraft:blaze_powder + ritual=witchery:fortification_of_the_corpse	{"altarPower":200}
+witchery:brazier/graveyard_mist	witchery:brazier_passive	-	inputItems=minecraft:gunpowder + inputItems=witchery:wood_ash + inputItems=minecraft:glowstone_dust + ritual=witchery:graveyard_mist	{"altarPower":200}
+witchery:brazier_summoning/summon_banshee	witchery:brazier_summoning	-	inputItems=witchery:wormwood + inputItems=witchery:condensed_fear + inputItems=witchery:spectral_dust + outputEntities=witchery:banshee	{"altarPower":500}
+witchery:brazier_summoning/summon_poltergeist	witchery:brazier_summoning	-	inputItems=witchery:wormwood + inputItems=witchery:refined_evil + inputItems=witchery:focused_will + outputEntities=witchery:poltergeist	{"altarPower":500}
+witchery:brazier_summoning/summon_spectre	witchery:brazier_summoning	-	inputItems=witchery:wormwood + inputItems=witchery:wool_of_bat + inputItems=witchery:spectral_dust + outputEntities=witchery:spectre	{"altarPower":500}
+witchery:broom	minecraft:crafting_shaped	witchery:broom*1	1×(minecraft:hay_block) + 2×(witchery:alder_log)	-
+witchery:brown_iron_candelabra	minecraft:crafting_shaped	witchery:brown_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:brown_candle) + 3×(minecraft:iron_ingot)	-
+witchery:brown_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:brown_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:brown_dye	-
+witchery:cage_1	minecraft:crafting_shaped	witchery:cage*1	1×(witchery:bottle_of_blood) + 2×(minecraft:iron_ingot) + 3×(minecraft:iron_bars) + 1×(minecraft:chain)	-
+witchery:cage_2	minecraft:crafting_shaped	witchery:cage*1	2×(minecraft:iron_ingot) + 1×(witchery:attuned_stone) + 3×(minecraft:iron_bars) + 1×(minecraft:chain)	-
+witchery:cane_sword	minecraft:crafting_shaped	witchery:cane_sword*1	1×(minecraft:glass_bottle) + 1×(minecraft:gold_ingot) + 2×(witchery:woven_cruor) + 1×(minecraft:diamond_sword) + 2×(witchery:woven_cruor)	-
+witchery:cauldron	minecraft:crafting_shaped	witchery:cauldron*1	1×(minecraft:campfire) + 5×(minecraft:iron_ingot)	-
+witchery:cauldron_brewing/brew_of_erosion	witchery:cauldron_brewing	witchery:brew_of_erosion*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_flowing_spirit	witchery:cauldron_brewing	witchery:brew_of_flowing_spirit*1	dimensionKey=witchery:dream_world + dimensionKey=witchery:nightmare_world	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_frost	witchery:cauldron_brewing	witchery:brew_of_frost*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_ink	witchery:cauldron_brewing	witchery:brew_of_ink*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_last_stand	witchery:cauldron_brewing	witchery:brew_of_last_stand*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_love	witchery:cauldron_brewing	witchery:brew_of_love*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_oblivion	witchery:cauldron_brewing	witchery:brew_of_oblivion*1	dimensionKey=minecraft:the_end	{"altarPower":1000}
+witchery:cauldron_brewing/brew_of_raising	witchery:cauldron_brewing	witchery:brew_of_raising*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_revealing	witchery:cauldron_brewing	witchery:brew_of_revealing*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_sleeping	witchery:cauldron_brewing	witchery:brew_of_sleeping*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_the_depths	witchery:cauldron_brewing	witchery:brew_of_the_depths*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_the_grotesque	witchery:cauldron_brewing	witchery:brew_of_the_grotesque*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_verdant_foul	witchery:cauldron_brewing	witchery:brew_of_verdant_foul*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_wasting	witchery:cauldron_brewing	witchery:brew_of_wasting*1	-	{"altarPower":500}
+witchery:cauldron_brewing/brew_of_webs	witchery:cauldron_brewing	witchery:brew_of_webs*1	-	{"altarPower":500}
+witchery:cauldron_brewing/flying_ointment	witchery:cauldron_brewing	witchery:flying_ointment*1	-	{"altarPower":3000}
+witchery:cauldron_brewing/ghost_of_the_light	witchery:cauldron_brewing	witchery:ghost_of_the_light*1	-	{"altarPower":4000}
+witchery:cauldron_brewing/happenstance	witchery:cauldron_brewing	witchery:happenstance_oil*1	-	{"altarPower":2000}
+witchery:cauldron_brewing/infernal_animus	witchery:cauldron_brewing	witchery:infernal_animus*1	-	{"altarPower":4000}
+witchery:cauldron_brewing/mystic_ungent	witchery:cauldron_brewing	witchery:mystic_ungent*1	-	{"altarPower":3000}
+witchery:cauldron_brewing/redstone_soup	witchery:cauldron_brewing	witchery:redstone_soup*1	-	{"altarPower":1000}
+witchery:cauldron_brewing/soul_of_the_world	witchery:cauldron_brewing	witchery:soul_of_the_world*1	-	{"altarPower":4000}
+witchery:cauldron_brewing/spirit_of_otherwhere	witchery:cauldron_brewing	witchery:spirit_of_otherwhere*1	-	{"altarPower":4000}
+witchery:cauldron_crafting/binding_chalk	witchery:cauldron_crafting	witchery:binding_chalk*1 + witchery:eternal_catalyst*1	-	{"altarPower":500}
+witchery:cauldron_crafting/drop_of_luck	witchery:cauldron_crafting	witchery:drop_of_luck*1	-	{"altarPower":500}
+witchery:cauldron_crafting/golden_chalk	witchery:cauldron_crafting	witchery:golden_ritual_chalk*1	-	{"altarPower":500}
+witchery:cauldron_crafting/infernal_chalk	witchery:cauldron_crafting	witchery:infernal_chalk*1	-	{"altarPower":500}
+witchery:cauldron_crafting/mutandis	witchery:cauldron_crafting	witchery:mutandis*4	-	{"altarPower":0}
+witchery:cauldron_crafting/mutandis_extremis	witchery:cauldron_crafting	witchery:mutandis_extremis*1	-	{"altarPower":500}
+witchery:cauldron_crafting/mutating_sprig	witchery:cauldron_crafting	witchery:mutating_sprig*1	-	{"altarPower":500}
+witchery:cauldron_crafting/nether_wart	witchery:cauldron_crafting	minecraft:nether_wart*1	-	{"altarPower":500}
+witchery:cauldron_crafting/otherwhere_chalk	witchery:cauldron_crafting	witchery:otherwhere_chalk*1	-	{"altarPower":500}
+witchery:cauldron_crafting/pentacle	witchery:cauldron_crafting	witchery:pentacle*1	-	{"altarPower":500}
+witchery:cauldron_infusion/depths_respiration	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_the_depths + enchantment=minecraft:respiration + infusion_item=#minecraft:enchantable/head_armor	{"altar_power":2500}
+witchery:cauldron_infusion/erosion_efficiency	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_erosion + enchantment=minecraft:efficiency + infusion_item=#minecraft:enchantable/mining	{"altar_power":2500}
+witchery:cauldron_infusion/flowing_spirit_soul_speed	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_flowing_spirit + enchantment=minecraft:soul_speed + infusion_item=#minecraft:enchantable/foot_armor	{"altar_power":2500}
+witchery:cauldron_infusion/flying_ointment_feather_falling	witchery:cauldron_infusion	-	brew_input=witchery:flying_ointment + enchantment=minecraft:feather_falling + infusion_item=#minecraft:enchantable/foot_armor	{"altar_power":2500}
+witchery:cauldron_infusion/frostwalker_boots	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_frost + enchantment=minecraft:frost_walker + infusion_item=#minecraft:enchantable/foot_armor	{"altar_power":2500}
+witchery:cauldron_infusion/ghost_of_the_light_swift_sneak	witchery:cauldron_infusion	-	brew_input=witchery:ghost_of_the_light + enchantment=minecraft:swift_sneak + infusion_item=#minecraft:enchantable/leg_armor	{"altar_power":2500}
+witchery:cauldron_infusion/grotesque_thorns	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_the_grotesque + enchantment=minecraft:thorns + infusion_item=#minecraft:enchantable/armor	{"altar_power":2500}
+witchery:cauldron_infusion/hags_ring_infusion_lumber	witchery:cauldron_infusion	witchery:hags_ring*1	brew_input=witchery:brew_of_wasting + infusion_item=witchery:hags_ring	{"altar_power":5000}
+witchery:cauldron_infusion/hags_ring_infusion_miner	witchery:cauldron_infusion	witchery:hags_ring*1	brew_input=witchery:brew_of_erosion + infusion_item=witchery:hags_ring	{"altar_power":5000}
+witchery:cauldron_infusion/hags_ring_infusion_reach	witchery:cauldron_infusion	witchery:hags_ring*1	brew_input=witchery:brew_of_webs + infusion_item=witchery:gold_ring	{"altar_power":5000}
+witchery:cauldron_infusion/happenstance_oil_fortune	witchery:cauldron_infusion	-	brew_input=witchery:happenstance_oil + enchantment=minecraft:fortune + infusion_item=#minecraft:enchantable/mining_loot	{"altar_power":2500}
+witchery:cauldron_infusion/happenstance_oil_looting	witchery:cauldron_infusion	-	brew_input=witchery:happenstance_oil + enchantment=minecraft:looting + infusion_item=#minecraft:enchantable/weapon	{"altar_power":2500}
+witchery:cauldron_infusion/happenstance_oil_luck_of_the_sea	witchery:cauldron_infusion	-	brew_input=witchery:happenstance_oil + enchantment=minecraft:luck_of_the_sea + infusion_item=#minecraft:enchantable/fishing	{"altar_power":2500}
+witchery:cauldron_infusion/infernal_animus_fire_aspect	witchery:cauldron_infusion	-	brew_input=witchery:infernal_animus + enchantment=minecraft:fire_aspect + infusion_item=#minecraft:enchantable/weapon	{"altar_power":2500}
+witchery:cauldron_infusion/infernal_animus_fire_protection	witchery:cauldron_infusion	-	brew_input=witchery:infernal_animus + enchantment=minecraft:fire_protection + infusion_item=#minecraft:enchantable/armor	{"altar_power":2500}
+witchery:cauldron_infusion/infernal_animus_flame	witchery:cauldron_infusion	-	brew_input=witchery:infernal_animus + enchantment=minecraft:flame + infusion_item=#minecraft:enchantable/bow	{"altar_power":2500}
+witchery:cauldron_infusion/last_protection	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_last_stand + enchantment=minecraft:protection + infusion_item=#minecraft:enchantable/armor	{"altar_power":2500}
+witchery:cauldron_infusion/love_loyalty	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_love + enchantment=minecraft:loyalty + infusion_item=#minecraft:enchantable/trident	{"altar_power":2500}
+witchery:cauldron_infusion/love_lure	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_love + enchantment=minecraft:lure + infusion_item=#minecraft:enchantable/fishing	{"altar_power":2500}
+witchery:cauldron_infusion/oblivion_vanishing	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_oblivion + enchantment=minecraft:vanishing_curse + infusion_item=#minecraft:enchantable/durability	{"altar_power":2500}
+witchery:cauldron_infusion/palevine_ink	witchery:cauldron_infusion	witchery:palevine_ink*1	brew_input=witchery:brew_of_ink + infusion_item=minecraft:chorus_fruit	{"altar_power":2500}
+witchery:cauldron_infusion/redstone_soup_efficiency	witchery:cauldron_infusion	-	brew_input=witchery:redstone_soup + enchantment=minecraft:efficiency + infusion_item=#minecraft:enchantable/mining	{"altar_power":2500}
+witchery:cauldron_infusion/redstone_soup_quick_charge	witchery:cauldron_infusion	-	brew_input=witchery:redstone_soup + enchantment=minecraft:quick_charge + infusion_item=#minecraft:enchantable/crossbow	{"altar_power":2500}
+witchery:cauldron_infusion/verdant_mending	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_verdant_foul + enchantment=minecraft:mending + infusion_item=#minecraft:enchantable/durability	{"altar_power":2500}
+witchery:cauldron_infusion/webs_silk_touch	witchery:cauldron_infusion	-	brew_input=witchery:brew_of_webs + enchantment=minecraft:silk_touch + infusion_item=#minecraft:enchantable/mining_loot	{"altar_power":2500}
+witchery:censer	minecraft:crafting_shaped	witchery:censer*1	1×(witchery:brazier) + 4×(minecraft:gold_ingot) + 1×(witchery:eternal_catalyst)	-
+witchery:censer_long	minecraft:crafting_shaped	witchery:censer_long*1	1×(witchery:brazier) + 4×(minecraft:gold_ingot) + 1×(witchery:eternal_catalyst)	-
+witchery:chalice	minecraft:crafting_shaped	witchery:chalice*1	1×(witchery:attuned_stone) + 2×(minecraft:gold_ingot) + 4×(minecraft:gold_nugget)	-
+witchery:clay_effigy	minecraft:crafting_shaped	witchery:clay_effigy*1	1×(witchery:rowan_log) + 1×(minecraft:carved_pumpkin) + 1×(witchery:tormented_twine) + 4×(#minecraft:terracotta)	-
+witchery:clay_jar	minecraft:crafting_shaped	witchery:clay_jar*4	4×(minecraft:clay_ball)	-
+witchery:coffin	minecraft:crafting_shaped	witchery:coffin*1	1×(#minecraft:beds) + 3×(#minecraft:wooden_slabs) + 5×(#minecraft:logs)	-
+witchery:copper_cauldron	minecraft:crafting_shaped	witchery:copper_cauldron*1	1×(minecraft:copper_block) + 1×(minecraft:campfire) + 4×(minecraft:copper_ingot)	-
+witchery:copper_witches_oven	minecraft:crafting_shaped	witchery:copper_witches_oven*1	5×(minecraft:copper_ingot) + 2×(minecraft:copper_trapdoor)	-
+witchery:copper_witches_oven_fume_extension	minecraft:crafting_shaped	witchery:copper_witches_oven_fume_extension*1	1×(minecraft:copper_trapdoor) + 4×(minecraft:lightning_rod) + 1×(minecraft:glowstone) + 2×(minecraft:copper_block) + 1×(minecraft:lava_bucket)	-
+witchery:coven_contract_1	minecraft:crafting_shapeless	witchery:coven_contract*1	ingredients=minecraft:paper + ingredients=minecraft:ink_sac + ingredients=minecraft:feather + ingredients=witchery:rowan_berries	-
+witchery:coven_contract_2	minecraft:crafting_shapeless	witchery:coven_contract*1	ingredients=minecraft:paper + ingredients=minecraft:glow_ink_sac + ingredients=minecraft:feather + ingredients=witchery:rowan_berries	-
+witchery:coven_contract_3	minecraft:crafting_shapeless	witchery:coven_contract*1	ingredients=minecraft:paper + ingredients=minecraft:black_dye + ingredients=minecraft:feather + ingredients=witchery:rowan_berries	-
+witchery:crystal_ball	minecraft:crafting_shaped	witchery:crystal_ball*1	1×(minecraft:gold_ingot) + 1×(witchery:seer_stone)	-
+witchery:cyan_iron_candelabra	minecraft:crafting_shaped	witchery:cyan_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:cyan_candle) + 3×(minecraft:iron_ingot)	-
+witchery:cyan_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:cyan_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:cyan_dye	-
+witchery:death_protection_poppet	minecraft:crafting_shaped	witchery:death_protection_poppet*1	1×(witchery:poppet) + 1×(witchery:drop_of_luck) + 4×(minecraft:gold_nugget) + 1×(witchery:phantom_vapor)	-
+witchery:deepslate_altar_block	minecraft:crafting_shaped	witchery:deepslate_altar_block*3	1×(witchery:breath_of_the_goddess) + 4×(minecraft:deepslate_bricks) + 1×(witchery:exhale_of_the_horned_one) + 2×(#witchery:rowan_logs) + 1×(minecraft:potion)	-
+witchery:distillery	minecraft:crafting_shaped	witchery:distillery*1	1×(witchery:attuned_stone) + 2×(minecraft:gold_ingot) + 4×(minecraft:iron_ingot) + 2×(witchery:jar)	-
+witchery:distilling/brew_of_hollow_tears	witchery:distilling	witchery:focused_will*1 + witchery:condensed_fear*1 + witchery:brew_of_hollow_tears*4 + witchery:brew_of_hollow_tears*4	inputs=witchery:brew_of_flowing_spirit + inputs=witchery:oil_of_vitriol	{"altar_power":5}
+witchery:distilling/demons_blood	witchery:distilling	witchery:demons_blood*1 + witchery:demons_blood*1 + minecraft:soul_sand*1	inputs=witchery:demon_heart + inputs=minecraft:netherrack	{"altar_power":5}
+witchery:distilling/ender_dew	witchery:distilling	witchery:ender_dew*2 + witchery:ender_dew*2 + witchery:ender_dew*1 + witchery:whiff_of_magic*1	inputs=minecraft:ender_pearl	{"altar_power":5}
+witchery:distilling/oil_of_vitriol_gypsum	witchery:distilling	witchery:oil_of_vitriol*1 + witchery:gypsum*1 + minecraft:slime_ball*1	inputs=witchery:foul_fume + inputs=witchery:wood_ash	{"altar_power":5}
+witchery:distilling/phantom_vapor	witchery:distilling	witchery:phantom_vapor*1 + witchery:phantom_vapor*1 + witchery:odor_of_purity*1	inputs=minecraft:phantom_membrane + inputs=witchery:oil_of_vitriol	{"altar_power":5}
+witchery:distilling/reek_of_misfortune_glowstone	witchery:distilling	witchery:reek_of_misfortune*1 + minecraft:glowstone_dust*1 + minecraft:glowstone_dust*1	inputs=minecraft:blaze_powder + inputs=minecraft:gunpowder	{"altar_power":5}
+witchery:distilling/refined_evil	witchery:distilling	witchery:demons_blood*2 + witchery:demons_blood*2 + witchery:refined_evil*1	inputs=witchery:demon_heart + inputs=witchery:phantom_vapor	{"altar_power":5}
+witchery:distilling/refined_evil_from_ghast	witchery:distilling	witchery:odor_of_purity*1 + witchery:reek_of_misfortune*1 + witchery:foul_fume*1 + witchery:refined_evil*1	inputs=witchery:phantom_vapor + inputs=minecraft:ghast_tear	{"altar_power":5}
+witchery:distilling/tear_and_whiff	witchery:distilling	witchery:tear_of_the_goddess*1 + witchery:whiff_of_magic*1 + minecraft:slime_ball*1 + witchery:foul_fume*1	inputs=witchery:breath_of_the_goddess + inputs=minecraft:lapis_lazuli	{"altar_power":5}
+witchery:disturbed_cotton	legacy_landscape:void	witchery:disturbed_cotton*1	ingredient=witchery:wispy_cotton	{"neoforge:conditions":[{"modid":"legacy_landscape","type":"neoforge:mod_loaded"}]}
+witchery:dream_weaver	minecraft:crafting_shaped	witchery:dream_weaver*1	1×(minecraft:item_frame) + 1×(witchery:phantom_vapor) + 4×(witchery:tormented_twine)	-
+witchery:dreamweaver_charm	minecraft:crafting_shaped	witchery:dreamweaver_charm*1	1×(witchery:fanciful_thread) + 8×(minecraft:stick)	-
+witchery:dress_coat	minecraft:crafting_shaped	witchery:dress_coat*1	8×(witchery:woven_cruor)	-
+witchery:eternal_catalyst	minecraft:crafting_shapeless	witchery:eternal_catalyst*1	ingredients=minecraft:quartz + ingredients=minecraft:quartz + ingredients=witchery:spectral_dust + ingredients=minecraft:nether_star	-
+witchery:eternal_catalyst_1	minecraft:crafting_shapeless	witchery:eternal_catalyst*1	ingredients=minecraft:quartz + ingredients=minecraft:quartz + ingredients=minecraft:amethyst_shard + ingredients=minecraft:amethyst_shard + ingredients=minecraft:magma_cream + ingredients=minecraft:magma_cream + ingredients=minecraft:chorus_fruit + ingredients=minecraft:nether_star	-
+witchery:eternal_catalyst_2	minecraft:crafting_shapeless	witchery:eternal_catalyst*2	ingredients=minecraft:quartz + ingredients=minecraft:quartz + ingredients=witchery:spectral_dust + ingredients=witchery:eternal_catalyst	-
+witchery:gold_ring	minecraft:crafting_shaped	witchery:gold_ring*1	4×(minecraft:gold_nugget)	-
+witchery:gray_iron_candelabra	minecraft:crafting_shaped	witchery:gray_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:gray_candle) + 3×(minecraft:iron_ingot)	-
+witchery:gray_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:gray_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:gray_dye	-
+witchery:green_iron_candelabra	minecraft:crafting_shaped	witchery:green_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:green_candle) + 3×(minecraft:iron_ingot)	-
+witchery:green_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:green_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:green_dye	-
+witchery:guidebook	minecraft:crafting_shaped	witchery:guidebook*1	1×(minecraft:book) + 1×(#minecraft:coals) + 1×(minecraft:feather) + 1×(minecraft:ink_sac) + 1×(witchery:belladonna_flower)	-
+witchery:hawthorn_boat	minecraft:crafting_shaped	witchery:hawthorn_boat*1	5×(witchery:hawthorn_planks)	-
+witchery:hawthorn_button	minecraft:crafting_shapeless	witchery:hawthorn_button*1	ingredients=witchery:hawthorn_planks	-
+witchery:hawthorn_chest_boat	minecraft:crafting_shapeless	witchery:hawthorn_chest_boat*1	ingredients=witchery:hawthorn_boat + ingredients=minecraft:chest	-
+witchery:hawthorn_door	minecraft:crafting_shaped	witchery:hawthorn_door*3	6×(witchery:hawthorn_planks)	-
+witchery:hawthorn_fence	minecraft:crafting_shaped	witchery:hawthorn_fence*3	4×(witchery:hawthorn_planks) + 2×(minecraft:stick)	-
+witchery:hawthorn_fence_gate	minecraft:crafting_shaped	witchery:hawthorn_fence_gate*1	2×(witchery:hawthorn_planks) + 4×(minecraft:stick)	-
+witchery:hawthorn_hanging_sign	minecraft:crafting_shaped	witchery:hawthorn_hanging_sign*6	2×(minecraft:chain) + 6×(witchery:stripped_hawthorn_log)	-
+witchery:hawthorn_planks	minecraft:crafting_shapeless	witchery:hawthorn_planks*4	ingredients=#witchery:hawthorn_logs	-
+witchery:hawthorn_pressure_plate	minecraft:crafting_shaped	witchery:hawthorn_pressure_plate*1	2×(witchery:hawthorn_planks)	-
+witchery:hawthorn_sign	minecraft:crafting_shaped	witchery:hawthorn_sign*3	6×(witchery:hawthorn_planks) + 1×(minecraft:stick)	-
+witchery:hawthorn_slab	minecraft:crafting_shaped	witchery:hawthorn_slab*6	3×(witchery:hawthorn_planks)	-
+witchery:hawthorn_stairs	minecraft:crafting_shaped	witchery:hawthorn_stairs*4	6×(witchery:hawthorn_planks)	-
+witchery:hawthorn_trapdoor	minecraft:crafting_shaped	witchery:hawthorn_trapdoor*2	6×(witchery:hawthorn_planks)	-
+witchery:hunger_protection_poppet	minecraft:crafting_shaped	witchery:hunger_protection_poppet*1	2×(minecraft:rotten_flesh) + 2×(minecraft:glistering_melon_slice) + 1×(witchery:poppet)	-
+witchery:hunter_boots	minecraft:crafting_shaped	witchery:hunter_boots*1	4×(witchery:nullified_leather)	-
+witchery:hunter_chestplate	minecraft:crafting_shaped	witchery:hunter_chestplate*1	8×(witchery:nullified_leather)	-
+witchery:hunter_helmet	minecraft:crafting_shaped	witchery:hunter_helmet*1	5×(witchery:nullified_leather)	-
+witchery:hunter_leggings	minecraft:crafting_shaped	witchery:hunter_leggings*1	7×(witchery:nullified_leather)	-
+witchery:icy_slippers	witchery:frozen_slippers	witchery:icy_slippers*1	1×(minecraft:powder_snow_bucket) + 1×(witchery:golden_thread) + 4×(witchery:impregnated_fabric) + 1×(witchery:odor_of_purity) + 2×(witchery:phantom_vapor)	-
+witchery:iron_candelabra	minecraft:crafting_shaped	witchery:iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:candle) + 3×(minecraft:iron_ingot)	-
+witchery:iron_candelabra_undyed	minecraft:crafting_shapeless	witchery:iron_candelabra*1	ingredients=#witchery:candelabras	-
+witchery:iron_witches_oven	minecraft:crafting_shaped	witchery:iron_witches_oven*1	2×(minecraft:iron_bars) + 5×(minecraft:iron_ingot)	-
+witchery:iron_witches_oven_fume_extension	minecraft:crafting_shaped	witchery:iron_witches_oven_fume_extension*1	1×(minecraft:iron_bars) + 4×(minecraft:bucket) + 1×(minecraft:glowstone) + 2×(minecraft:iron_block) + 1×(minecraft:lava_bucket)	-
+witchery:jar	minecraft:smelting	witchery:jar*1	ingredient=witchery:clay_jar	{"experience":0.3}
+witchery:koboldite_pentacle	minecraft:crafting_shaped	witchery:koboldite_pentacle*1	4×(witchery:koboldite_ingot) + 4×(witchery:koboldite_nugget)	-
+witchery:koboldite_pickaxe	minecraft:crafting_shaped	witchery:koboldite_pickaxe*1	1×(witchery:attuned_stone) + 3×(witchery:koboldite_ingot) + 1×(minecraft:stick)	-
+witchery:light_blue_iron_candelabra	minecraft:crafting_shaped	witchery:light_blue_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:light_blue_candle) + 3×(minecraft:iron_ingot)	-
+witchery:light_blue_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:light_blue_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:light_blue_dye	-
+witchery:light_gray_iron_candelabra	minecraft:crafting_shaped	witchery:light_gray_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:light_gray_candle) + 3×(minecraft:iron_ingot)	-
+witchery:light_gray_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:light_gray_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:light_gray_dye	-
+witchery:lime_iron_candelabra	minecraft:crafting_shaped	witchery:lime_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:lime_candle) + 3×(minecraft:iron_ingot)	-
+witchery:lime_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:lime_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:lime_dye	-
+witchery:magenta_iron_candelabra	minecraft:crafting_shaped	witchery:magenta_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:magenta_candle) + 3×(minecraft:iron_ingot)	-
+witchery:magenta_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:magenta_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:magenta_dye	-
+witchery:nullified_leather	minecraft:crafting_shapeless	witchery:nullified_leather*8	ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=minecraft:leather + ingredients=witchery:eternal_catalyst	-
+witchery:orange_iron_candelabra	minecraft:crafting_shaped	witchery:orange_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:orange_candle) + 3×(minecraft:iron_ingot)	-
+witchery:orange_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:orange_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:orange_dye	-
+witchery:oven_cooking/breath_of_the_goddess	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:breath_of_the_goddess + ingredient=minecraft:birch_sapling	{"experience":0.5}
+witchery:oven_cooking/breath_of_the_goddess2	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:breath_of_the_goddess + ingredient=minecraft:cherry_sapling	{"experience":0.5}
+witchery:oven_cooking/exhale_of_the_horned_one	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:exhale_of_the_horned_one + ingredient=minecraft:oak_sapling	{"experience":0.5}
+witchery:oven_cooking/exhale_of_the_horned_one2	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:exhale_of_the_horned_one + ingredient=minecraft:dark_oak_sapling	{"experience":0.5}
+witchery:oven_cooking/foul_fume_2	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:foul_fume + ingredient=minecraft:acacia_sapling	{"experience":0.5}
+witchery:oven_cooking/foul_fume_logs	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:foul_fume + ingredient=#minecraft:logs	{"experience":0.5}
+witchery:oven_cooking/hint_of_rebirth	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:hint_of_rebirth + ingredient=minecraft:spruce_sapling	{"experience":0.5}
+witchery:oven_cooking/hint_of_rebirth2	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:hint_of_rebirth + ingredient=minecraft:jungle_sapling	{"experience":0.5}
+witchery:oven_cooking/odor_of_purity	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:odor_of_purity + ingredient=witchery:hawthorn_sapling	{"experience":0.5}
+witchery:oven_cooking/reek_of_misfortune	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:reek_of_misfortune + ingredient=witchery:alder_sapling	{"experience":0.5}
+witchery:oven_cooking/whiff_of_magic	witchery:oven	witchery:wood_ash*1	extraIngredient=witchery:jar + extraOutput=witchery:whiff_of_magic + ingredient=witchery:rowan_sapling	{"experience":0.5}
+witchery:oxford_boots	minecraft:crafting_shaped	witchery:oxford_boots*1	4×(witchery:woven_cruor)	-
+witchery:palevine_quill	minecraft:crafting_shapeless	witchery:palevine_quill*1	ingredients=minecraft:feather + ingredients=witchery:palevine_ink	-
+witchery:pink_iron_candelabra	minecraft:crafting_shaped	witchery:pink_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:pink_candle) + 3×(minecraft:iron_ingot)	-
+witchery:pink_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:pink_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:pink_dye	-
+witchery:poppet	minecraft:crafting_shaped	witchery:poppet*1	1×(witchery:bone_needle) + 2×(witchery:spanish_moss) + 1×(minecraft:string) + 4×(minecraft:hay_block)	-
+witchery:purple_iron_candelabra	minecraft:crafting_shaped	witchery:purple_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:purple_candle) + 3×(minecraft:iron_ingot)	-
+witchery:purple_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:purple_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:purple_dye	-
+witchery:quartz_sphere	minecraft:crafting_shaped	witchery:quartz_sphere*1	4×(minecraft:quartz)	-
+witchery:red_iron_candelabra	minecraft:crafting_shaped	witchery:red_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:red_candle) + 3×(minecraft:iron_ingot)	-
+witchery:red_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:red_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:red_dye	-
+witchery:ritual/apply_ointment	witchery:ritual	-	ritual_events=witchery:flying_ointment | witchery:broom	{"altar_power":3000}
+witchery:ritual/apply_ungent	witchery:ritual	-	ritual_events=witchery:mystic_ungent | witchery:ent_twig	{"altar_power":3000}
+witchery:ritual/befuddlement	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:poisonous_potato | witchery:foul_fume | witchery:brew_of_the_grotesque	{"altar_power":2000}
+witchery:ritual/bestial_call	witchery:ritual	-	ritual_events=minecraft:milk_bucket | minecraft:hay_block | minecraft:apple | minecraft:sweet_berries | minecraft:armadillo_scute | minecraft:carrot | minecraft:wheat_seeds	{"altar_power":6000}
+witchery:ritual/bind_familiar	witchery:ritual	-	ritual_events=witchery:tear_of_the_goddess | witchery:odor_of_purity | witchery:whiff_of_magic | minecraft:diamond | witchery:demons_blood	{"altar_power":8000}
+witchery:ritual/bind_hobgoblin_statue	witchery:ritual	-	ritual_events=minecraft:dandelion | minecraft:poppy | witchery:belladonna_flower | witchery:statue_of_hobgoblin_patron	{"altar_power":4000}
+witchery:ritual/bind_spectral_creatures	witchery:ritual	-	ritual_events=witchery:attuned_stone | witchery:arthana | minecraft:soul_lantern	{"altar_power":6000}
+witchery:ritual/blocks_below_amber	witchery:ritual	-	ritual_events=minecraft:ender_pearl | minecraft:blaze_powder | witchery:phantom_vapor | witchery:attuned_stone	{"neoforge:conditions":[{"modid":"thaumaturge","type":"neoforge:mod_loaded"}]}
+witchery:ritual/blocks_below_cinnabar	witchery:ritual	-	ritual_events=minecraft:ender_pearl | minecraft:blaze_powder | witchery:phantom_vapor | witchery:attuned_stone	{"neoforge:conditions":[{"modid":"thaumaturge","type":"neoforge:mod_loaded"}]}
+witchery:ritual/blocks_below_copper	witchery:ritual	-	ritual_events=minecraft:ender_pearl | minecraft:copper_ingot | minecraft:blaze_powder | witchery:phantom_vapor | witchery:attuned_stone	-
+witchery:ritual/blocks_below_gold	witchery:ritual	-	ritual_events=minecraft:ender_pearl | minecraft:gold_ingot | minecraft:blaze_powder | witchery:phantom_vapor | witchery:attuned_stone	-
+witchery:ritual/blocks_below_iron	witchery:ritual	-	ritual_events=minecraft:ender_pearl | minecraft:iron_ingot | minecraft:blaze_powder | witchery:phantom_vapor | witchery:attuned_stone	-
+witchery:ritual/blocks_below_zinc	witchery:ritual	-	ritual_events=minecraft:ender_pearl | minecraft:blaze_powder | witchery:phantom_vapor | witchery:attuned_stone	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+witchery:ritual/change_biome	witchery:ritual	-	ritual_events=witchery:exhale_of_the_horned_one | witchery:tear_of_the_goddess | minecraft:nether_wart | witchery:biome_note | minecraft:diamond | witchery:mandrake_root	{"altar_power":5000}
+witchery:ritual/change_biome_cheap	witchery:ritual	-	ritual_events=witchery:exhale_of_the_horned_one | witchery:tear_of_the_goddess | minecraft:nether_wart | witchery:biome_note | witchery:mandrake_root	{"altar_power":5000}
+witchery:ritual/change_biome_waystone	witchery:ritual	-	ritual_events=witchery:exhale_of_the_horned_one | witchery:tear_of_the_goddess | minecraft:nether_wart | witchery:biome_note | minecraft:diamond | witchery:mandrake_root | witchery:waystone	{"altar_power":5000}
+witchery:ritual/change_biome_waystone_cheap	witchery:ritual	-	ritual_events=witchery:exhale_of_the_horned_one | witchery:tear_of_the_goddess | minecraft:nether_wart | witchery:biome_note | witchery:mandrake_root | witchery:waystone	{"altar_power":5000}
+witchery:ritual/charge_attuned	witchery:ritual	-	ritual_events=witchery:attuned_stone | minecraft:redstone | minecraft:glowstone_dust | witchery:wood_ash	{"altar_power":2500}
+witchery:ritual/clear_weather	witchery:ritual	-	ritual_events=minecraft:wind_charge | witchery:wood_ash	{"altar_power":1000}
+witchery:ritual/corrupt_poppet	witchery:ritual	-	ritual_events=witchery:exhale_of_the_horned_one | witchery:voodoo_protection_poppet | witchery:spectral_dust | minecraft:blaze_powder	{"altar_power":7000}
+witchery:ritual/curse_of_insanity	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:poisonous_potato | minecraft:sugar | witchery:brew_of_the_grotesque	{"altar_power":2000}
+witchery:ritual/curse_of_misfortune	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:fermented_spider_eye | minecraft:gunpowder | witchery:brew_of_the_grotesque	{"altar_power":2000}
+witchery:ritual/curse_of_overheating	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | witchery:demons_blood | minecraft:blaze_powder | witchery:brew_of_the_grotesque	{"altar_power":2000}
+witchery:ritual/curse_of_sinking	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:prismarine_shard | minecraft:ink_sac | witchery:brew_of_the_grotesque	{"altar_power":2000}
+witchery:ritual/curse_of_the_undead	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:rotten_flesh | minecraft:blaze_powder | witchery:brew_of_the_grotesque	{"altar_power":3000}
+witchery:ritual/curse_of_the_wolf	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | witchery:wolfsbane | witchery:tongue_of_dog | minecraft:amethyst_shard | witchery:brew_of_the_grotesque	{"altar_power":10000}
+witchery:ritual/fragility	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:glass | minecraft:bone | witchery:brew_of_the_grotesque	{"altar_power":3000}
+witchery:ritual/hunger	witchery:ritual	-	ritual_events=witchery:taglock | witchery:exhale_of_the_horned_one | minecraft:dried_kelp | witchery:mellifluous_hunger | witchery:brew_of_the_grotesque	{"altar_power":2500}
+witchery:ritual/infuse_infernal	witchery:ritual	-	ritual_events=witchery:infernal_animus	{"altar_power":2000}
+witchery:ritual/infuse_light	witchery:ritual	-	ritual_events=witchery:ghost_of_the_light	{"altar_power":2000}
+witchery:ritual/infuse_otherwhere	witchery:ritual	-	ritual_events=witchery:spirit_of_otherwhere	{"altar_power":2000}
+witchery:ritual/infuse_overworld	witchery:ritual	-	ritual_events=witchery:soul_of_the_world	{"altar_power":2000}
+witchery:ritual/infuse_seer	witchery:ritual	-	ritual_events=minecraft:obsidian | witchery:quartz_sphere | witchery:happenstance_oil	{"altar_power":2000}
+witchery:ritual/manifestation	witchery:ritual	-	ritual_events=witchery:spectral_dust | witchery:mellifluous_hunger | witchery:necromantic_stone | witchery:arthana | minecraft:breeze_rod	{"altar_power":5000}
+witchery:ritual/mirror_pair	witchery:ritual	-	ritual_events=minecraft:glass_pane | minecraft:glass_pane | witchery:whiff_of_magic | witchery:brew_of_hollow_tears | witchery:bear_trap | minecraft:paper	{"altar_power":6000}
+witchery:ritual/necro_stone	witchery:ritual	-	ritual_events=witchery:attuned_stone | minecraft:bone | minecraft:rotten_flesh | witchery:wood_ash | witchery:spectral_dust	{"altar_power":1000}
+witchery:ritual/pull_mobs	witchery:ritual	-	ritual_events=minecraft:slime_ball | minecraft:redstone	{"altar_power":500}
+witchery:ritual/push_mobs	witchery:ritual	-	ritual_events=minecraft:wind_charge | minecraft:redstone	{"altar_power":500}
+witchery:ritual/raining_toad	witchery:ritual	-	ritual_events=witchery:attuned_stone | witchery:redstone_soup | witchery:reek_of_misfortune | witchery:toe_of_frog | minecraft:water_bucket | witchery:belladonna_flower	-
+witchery:ritual/remove_curse	witchery:ritual	-	ritual_events=witchery:taglock | witchery:breath_of_the_goddess | witchery:brew_of_love	{"altar_power":2000}
+witchery:ritual/resurrect_familiar	witchery:ritual	-	ritual_events=witchery:breath_of_the_goddess | witchery:hint_of_rebirth | witchery:whiff_of_magic	{"altar_power":1000}
+witchery:ritual/rite_of_bloodbinding	witchery:ritual	-	ritual_events=witchery:bloodstone_pendant | witchery:drop_of_luck | neovitae:weak_blood_shard | neovitae:blood_pearl | witchery:necromantic_stone + ritual_events=#witchery:nether_star	{"altar_power":8000}
+witchery:ritual/rite_of_charging_infusion	witchery:ritual	-	ritual_events=minecraft:potion	{"altar_power":4000}
+witchery:ritual/rite_of_moonbinding	witchery:ritual	-	ritual_events=witchery:moon_charm | witchery:wolfsbane | witchery:drop_of_luck | minecraft:breeze_rod | witchery:glintweed + ritual_events=#witchery:nether_star	{"altar_power":8000}
+witchery:ritual/rite_of_sunbinding	witchery:ritual	-	ritual_events=witchery:sunstone_pendant | witchery:drop_of_luck | minecraft:blaze_rod | minecraft:glowstone_dust | minecraft:gold_ingot + ritual_events=#witchery:nether_star	{"altar_power":8000}
+witchery:ritual/rot	witchery:ritual	-	ritual_events=witchery:foul_fume | minecraft:rotten_flesh | witchery:belladonna_flower | witchery:reek_of_misfortune	{"altar_power":6000}
+witchery:ritual/set_day	witchery:ritual	-	ritual_events=minecraft:clock | minecraft:glowstone_dust	{"altar_power":3000}
+witchery:ritual/set_midnight	witchery:ritual	-	ritual_events=minecraft:clock | witchery:wood_ash	{"altar_power":3000}
+witchery:ritual/summon_demon	witchery:ritual	-	ritual_events=witchery:refined_evil | minecraft:blaze_powder | minecraft:ender_pearl	{"altar_power":3000}
+witchery:ritual/summon_imp	witchery:ritual	-	ritual_events=minecraft:ender_pearl | witchery:refined_evil | witchery:demons_blood | witchery:phantom_vapor	{"altar_power":5000}
+witchery:ritual/summon_lightning	witchery:ritual	-	ritual_events=minecraft:lightning_rod | witchery:wood_ash	{"altar_power":1000}
+witchery:ritual/summon_lightning_on_waystone	witchery:ritual	-	ritual_events=minecraft:lightning_rod | witchery:wood_ash | witchery:waystone	{"altar_power":1000}
+witchery:ritual/summon_spectral_pig	witchery:ritual	-	ritual_events=witchery:drop_of_luck | minecraft:porkchop | minecraft:gold_nugget | witchery:arthana	{"altar_power":2000}
+witchery:ritual/summon_witch	witchery:ritual	-	ritual_events=witchery:phantom_vapor | witchery:exhale_of_the_horned_one | minecraft:glow_berries | witchery:arthana | minecraft:fermented_spider_eye	{"altar_power":2000}
+witchery:ritual/summon_wither	witchery:ritual	-	ritual_events=minecraft:wither_skeleton_skull | witchery:phantom_vapor | minecraft:ender_pearl	{"altar_power":4000}
+witchery:ritual/teleport_owner_to_waystone	witchery:ritual	-	ritual_events=witchery:waystone	-
+witchery:ritual/teleport_taglock_to_waystone	witchery:ritual	-	ritual_events=witchery:ender_dew | witchery:waystone | witchery:taglock | minecraft:iron_ingot	{"altar_power":3000}
+witchery:ritual_chalk	minecraft:crafting_shaped	witchery:ritual_chalk*2	6×(witchery:wood_ash) + 2×(witchery:gypsum) + 1×(witchery:tear_of_the_goddess)	-
+witchery:rowan_boat	minecraft:crafting_shaped	witchery:rowan_boat*1	5×(witchery:rowan_planks)	-
+witchery:rowan_button	minecraft:crafting_shapeless	witchery:rowan_button*1	ingredients=witchery:rowan_planks	-
+witchery:rowan_chest_boat	minecraft:crafting_shapeless	witchery:rowan_chest_boat*1	ingredients=witchery:rowan_boat + ingredients=minecraft:chest	-
+witchery:rowan_door	minecraft:crafting_shaped	witchery:rowan_door*3	6×(witchery:rowan_planks)	-
+witchery:rowan_fence	minecraft:crafting_shaped	witchery:rowan_fence*3	4×(witchery:rowan_planks) + 2×(minecraft:stick)	-
+witchery:rowan_fence_gate	minecraft:crafting_shaped	witchery:rowan_fence_gate*1	2×(witchery:rowan_planks) + 4×(minecraft:stick)	-
+witchery:rowan_hanging_sign	minecraft:crafting_shaped	witchery:rowan_hanging_sign*6	2×(minecraft:chain) + 6×(witchery:stripped_rowan_log)	-
+witchery:rowan_planks	minecraft:crafting_shapeless	witchery:rowan_planks*4	ingredients=#witchery:rowan_logs	-
+witchery:rowan_pressure_plate	minecraft:crafting_shaped	witchery:rowan_pressure_plate*1	2×(witchery:rowan_planks)	-
+witchery:rowan_sign	minecraft:crafting_shaped	witchery:rowan_sign*3	6×(witchery:rowan_planks) + 1×(minecraft:stick)	-
+witchery:rowan_slab	minecraft:crafting_shaped	witchery:rowan_slab*6	3×(witchery:rowan_planks)	-
+witchery:rowan_stairs	minecraft:crafting_shaped	witchery:rowan_stairs*4	6×(witchery:rowan_planks)	-
+witchery:rowan_trapdoor	minecraft:crafting_shaped	witchery:rowan_trapdoor*2	6×(witchery:rowan_planks)	-
+witchery:scarecrow	minecraft:crafting_shaped	witchery:scarecrow*1	1×(witchery:hawthorn_log) + 1×(minecraft:carved_pumpkin) + 2×(minecraft:hay_block) + 1×(witchery:tormented_twine) + 4×(#minecraft:wool)	-
+witchery:special/leonards_urn	witchery:leonards_urn	-	-	-
+witchery:special/pendant_crafting_blood	witchery:pendant_creation	-	-	-
+witchery:special/pendant_crafting_sun	witchery:pendant_creation	-	-	-
+witchery:special/potion_transfer	witchery:crafting_special_potion	-	-	-
+witchery:special/taglock_binding	witchery:taglock_binding	-	-	-
+witchery:spinning/dream_weaver_of_fasting	witchery:spinning_wheel	witchery:dream_weaver_of_fasting*1	input_items=witchery:dream_weaver + input_items=minecraft:splash_potion + input_items=witchery:mellifluous_hunger + input_items=witchery:fanciful_thread*2	{"altar_power":5}
+witchery:spinning/dream_weaver_of_fleet_foot	witchery:spinning_wheel	witchery:dream_weaver_of_fleet_foot*1	input_items=witchery:dream_weaver + input_items=minecraft:splash_potion + input_items=minecraft:splash_potion + input_items=witchery:fanciful_thread*2	{"altar_power":5}
+witchery:spinning/dream_weaver_of_iron_arm	witchery:spinning_wheel	witchery:dream_weaver_of_iron_arm*1	input_items=witchery:dream_weaver + input_items=minecraft:splash_potion + input_items=minecraft:splash_potion + input_items=witchery:fanciful_thread*2	{"altar_power":5}
+witchery:spinning/dream_weaver_of_nightmares	witchery:spinning_wheel	witchery:dream_weaver_of_nightmares*1	input_items=witchery:dream_weaver + input_items=minecraft:splash_potion + input_items=minecraft:splash_potion + input_items=witchery:tormented_twine*2	{"altar_power":5}
+witchery:spinning/fanciful_thread	witchery:spinning_wheel	witchery:fanciful_thread*4	input_items=witchery:wispy_cotton + input_items=minecraft:string + input_items=witchery:odor_of_purity	{"altar_power":5}
+witchery:spinning/fibre_leather	witchery:spinning_wheel	minecraft:leather*2	input_items=witchery:spanish_moss*3 + input_items=witchery:wood_ash + input_items=witchery:oil_of_vitriol	{"altar_power":5}
+witchery:spinning/golden_thread	witchery:spinning_wheel	witchery:golden_thread*1	input_items=minecraft:hay_block + input_items=witchery:whiff_of_magic	{"altar_power":5}
+witchery:spinning/impregnated_fabric	witchery:spinning_wheel	witchery:impregnated_fabric*2	input_items=minecraft:white_wool + input_items=witchery:whiff_of_magic + input_items=witchery:phantom_vapor	{"altar_power":5}
+witchery:spinning/tormented_twine	witchery:spinning_wheel	witchery:tormented_twine*4	input_items=witchery:disturbed_cotton + input_items=minecraft:string + input_items=witchery:reek_of_misfortune	{"altar_power":5}
+witchery:spinning_wheel	minecraft:crafting_shaped	witchery:spinning_wheel*1	1×(witchery:attuned_stone) + 2×(witchery:hawthorn_log) + 4×(minecraft:item_frame) + 1×(witchery:hawthorn_planks) + 1×(#minecraft:wool)	-
+witchery:statue_of_hobgoblin_patron	minecraft:crafting_shaped	witchery:statue_of_hobgoblin_patron*1	1×(witchery:koboldite_ingot) + 5×(minecraft:stone)	-
+witchery:sunlight_collector	minecraft:crafting_shaped	witchery:sunlight_collector*1	1×(minecraft:iron_ingot) + 2×(minecraft:iron_bars) + 1×(minecraft:daylight_detector)	-
+witchery:supernatural_arrow	minecraft:crafting_shapeless	witchery:supernatural_arrow*4	ingredients=minecraft:arrow + ingredients=minecraft:arrow + ingredients=minecraft:arrow + ingredients=minecraft:arrow + ingredients=witchery:wolfsbane + ingredients=witchery:garlic	-
+witchery:suppression_arrow	minecraft:crafting_shapeless	witchery:suppression_arrow*4	ingredients=minecraft:arrow + ingredients=minecraft:arrow + ingredients=minecraft:arrow + ingredients=minecraft:arrow + ingredients=witchery:belladonna_flower + ingredients=witchery:eternal_catalyst	-
+witchery:taglock	minecraft:crafting_shapeless	witchery:taglock*1	ingredients=minecraft:glass_bottle + ingredients=witchery:bone_needle	-
+witchery:top_hat	minecraft:crafting_shaped	witchery:top_hat*1	5×(witchery:woven_cruor)	-
+witchery:trousers	minecraft:crafting_shaped	witchery:trousers*1	7×(witchery:woven_cruor)	-
+witchery:vampiric_poppet	minecraft:crafting_shaped	witchery:vampiric_poppet*1	1×(witchery:phantom_vapor) + 1×(witchery:exhale_of_the_horned_one) + 2×(witchery:wool_of_bat) + 1×(witchery:poppet)	-
+witchery:voodoo_poppet	minecraft:crafting_shaped	witchery:voodoo_poppet*1	1×(witchery:belladonna_flower) + 1×(witchery:exhale_of_the_horned_one) + 1×(minecraft:fermented_spider_eye) + 1×(witchery:mandrake_root) + 1×(witchery:poppet)	-
+witchery:voodoo_protection_poppet	minecraft:crafting_shaped	witchery:voodoo_protection_poppet*1	1×(witchery:belladonna_flower) + 1×(witchery:mandrake_root) + 1×(witchery:poppet) + 2×(minecraft:poppy) + 1×(minecraft:red_mushroom) + 1×(minecraft:brown_mushroom) + 2×(minecraft:dandelion)	-
+witchery:waystone	minecraft:crafting_shapeless	witchery:waystone*1	ingredients=witchery:bone_needle + ingredients=minecraft:quartz	-
+witchery:werewolf_altar	minecraft:crafting_shaped	witchery:werewolf_altar*1	1×(witchery:wolfsbane) + 1×(witchery:tongue_of_dog) + 5×(minecraft:stone)	-
+witchery:white_iron_candelabra	minecraft:crafting_shaped	witchery:white_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:white_candle) + 3×(minecraft:iron_ingot)	-
+witchery:white_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:white_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:white_dye	-
+witchery:wine_glass	minecraft:crafting_shaped	witchery:wine_glass*1	1×(minecraft:glass) + 1×(minecraft:glass_bottle)	-
+witchery:witches_hat	minecraft:crafting_shaped	witchery:witches_hat*1	1×(minecraft:glowstone_dust) + 4×(witchery:impregnated_fabric) + 2×(witchery:golden_thread)	-
+witchery:witches_robes	minecraft:crafting_shaped	witchery:witches_robes*1	7×(witchery:impregnated_fabric) + 1×(witchery:golden_thread)	-
+witchery:witches_slippers	minecraft:crafting_shaped	witchery:witches_slippers*1	2×(witchery:impregnated_fabric) + 2×(witchery:golden_thread)	-
+witchery:woven_cruor	minecraft:smelting	witchery:woven_cruor*1	ingredient=witchery:blood_stained_wool	{"experience":0.35}
+witchery:yellow_iron_candelabra	minecraft:crafting_shaped	witchery:yellow_iron_candelabra*1	1×(witchery:attuned_stone) + 3×(minecraft:yellow_candle) + 3×(minecraft:iron_ingot)	-
+witchery:yellow_iron_candelabra_dyed	minecraft:crafting_shapeless	witchery:yellow_iron_candelabra*1	ingredients=#witchery:candelabras + ingredients=minecraft:yellow_dye	-

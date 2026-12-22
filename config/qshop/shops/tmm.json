@@ -6,526 +6,2777 @@
   "icon": "minecraft:emerald",
   "tabs": [
     {
-      "uuid": "tmm-supplies",
-      "name": "Supplies & Building",
-      "icon": "minecraft:bricks",
+      "uuid": "tmm-generated-buy-iron_gear",
+      "name": "Adventuring Gear",
+      "icon": "minecraft:iron_sword",
       "entries": [
         {
-          "uuid": "tmm-supplies-minecraft-cobblestone",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:cobblestone",
-            "count": 64
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-oak_planks",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:oak_planks",
-            "count": 64
-          },
-          "currency": "coins",
-          "price": 7
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-torch",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:torch",
-            "count": 24
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-glass",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:glass",
-            "count": 64
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-leather",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:leather",
-            "count": 8
-          },
-          "currency": "coins",
-          "price": 7
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-string",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:string",
-            "count": 16
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-coal",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:coal",
-            "count": 32
-          },
-          "currency": "coins",
-          "price": 60
-        },
-        {
-          "uuid": "tmm-supplies-minecraft-arrow",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:arrow",
-            "count": 64
-          },
-          "currency": "coins",
-          "price": 12
-        },
-        {
-          "uuid": "tmm-supplies-bountiful-bountyboard",
+          "uuid": "tmm-generated-60663451-9861-55e5-858d-813c3f9ecb57",
           "type": "BUY",
           "item": {
             "item": "bountiful:bountyboard",
             "count": 1
           },
           "currency": "coins",
-          "price": 5
-        }
-      ]
-    },
-    {
-      "uuid": "tmm-reagents",
-      "name": "Common Magical Materials",
-      "icon": "minecraft:amethyst_shard",
-      "entries": [
+          "price": 648
+        },
         {
-          "uuid": "tmm-reagents-minecraft-amethyst_shard",
+          "uuid": "tmm-generated-7a1fe2d5-2108-5dc9-a14b-be8e715eb859",
           "type": "BUY",
           "item": {
-            "item": "minecraft:amethyst_shard",
-            "count": 16
+            "item": "minecraft:arrow",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 560
+        },
+        {
+          "uuid": "tmm-generated-4e3a607b-c0af-57d3-ac3f-05934d5aebac",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:iron_axe",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 5
+        },
+        {
+          "uuid": "tmm-generated-25a1b838-c8ec-5d38-8dff-5bf0a10b56dc",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:iron_boots",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 6
+        },
+        {
+          "uuid": "tmm-generated-60069f77-9420-5c1b-9883-a5d3c001d74a",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:iron_chestplate",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 11
+        },
+        {
+          "uuid": "tmm-generated-bf853a51-836c-550a-8bf8-7ab064d544b0",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:iron_helmet",
+            "count": 1
           },
           "currency": "coins",
           "price": 7
         },
         {
-          "uuid": "tmm-reagents-minecraft-lapis_lazuli",
+          "uuid": "tmm-generated-d9d0b978-40ee-5d93-a870-29160ef5d247",
           "type": "BUY",
           "item": {
-            "item": "minecraft:lapis_lazuli",
-            "count": 16
-          },
-          "currency": "coins",
-          "price": 200
-        },
-        {
-          "uuid": "tmm-reagents-minecraft-quartz",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:quartz",
-            "count": 16
-          },
-          "currency": "coins",
-          "price": 60
-        },
-        {
-          "uuid": "tmm-reagents-minecraft-glowstone_dust",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:glowstone_dust",
-            "count": 16
-          },
-          "currency": "coins",
-          "price": 90
-        },
-        {
-          "uuid": "tmm-reagents-minecraft-slime_ball",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:slime_ball",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 2
-        },
-        {
-          "uuid": "tmm-reagents-minecraft-prismarine_shard",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:prismarine_shard",
-            "count": 16
-          },
-          "currency": "coins",
-          "price": 60
-        }
-      ]
-    },
-    {
-      "uuid": "tmm-ores",
-      "name": "Ore Blocks & Mining",
-      "icon": "minecraft:iron_ore",
-      "entries": [
-        {
-          "uuid": "tmm-ores-minecraft-coal_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:coal_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_coal_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:deepslate_coal_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-ores-minecraft-copper_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:copper_ore",
-            "count": 2
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_copper_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:deepslate_copper_ore",
-            "count": 2
-          },
-          "currency": "coins",
-          "price": 1
-        },
-        {
-          "uuid": "tmm-ores-minecraft-iron_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:iron_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_iron_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:deepslate_iron_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-ores-minecraft-gold_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:gold_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 4
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_gold_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:deepslate_gold_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 4
-        },
-        {
-          "uuid": "tmm-ores-minecraft-redstone_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:redstone_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_redstone_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:deepslate_redstone_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-ores-minecraft-lapis_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:lapis_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_lapis_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:deepslate_lapis_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-ores-minecraft-diamond_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:diamond_ore",
+            "item": "minecraft:iron_leggings",
             "count": 1
           },
           "currency": "coins",
           "price": 10
         },
         {
-          "uuid": "tmm-ores-minecraft-deepslate_diamond_ore",
+          "uuid": "tmm-generated-6c42e45c-4771-52e9-a16c-2bfcd1e6d9f3",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:iron_pickaxe",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 5
+        },
+        {
+          "uuid": "tmm-generated-7a3cb9a0-b37f-5faa-90ad-e4ba198a504c",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:iron_sword",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "uuid": "tmm-generated-buy-enchanted_diamond",
+      "name": "Enchanted Equipment",
+      "icon": "minecraft:diamond_sword",
+      "entries": [],
+      "hideWhenEmpty": true
+    },
+    {
+      "uuid": "tmm-rotating-food",
+      "name": "Food & Drink",
+      "icon": "minecraft:bread",
+      "entries": [],
+      "hideWhenEmpty": true
+    },
+    {
+      "uuid": "tmm-generated-buy-ores",
+      "name": "Prospector's Supplies",
+      "icon": "minecraft:iron_ore",
+      "entries": [
+        {
+          "uuid": "tmm-generated-18747aef-b9e9-576b-91ee-110de898ea49",
+          "type": "BUY",
+          "item": {
+            "item": "betterend:thallasium_ore",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 810,
+          "requiredStages": [
+            "tmm_shop_end"
+          ],
+          "requiredStageDescriptions": [
+            "Visit the End"
+          ]
+        },
+        {
+          "uuid": "tmm-generated-807919fb-c9e8-51e6-bb04-51de42db4926",
+          "type": "BUY",
+          "item": {
+            "item": "embers:deepslate_lead_ore",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-c4af9dde-ef86-5258-9ac3-304b530cefa8",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:deepslate_coal_ore",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 30
+        },
+        {
+          "uuid": "tmm-generated-676c1ea7-b1e6-523a-b88d-67f7f878fe43",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:deepslate_copper_ore",
+            "count": 8
+          },
+          "currency": "coins",
+          "price": 101
+        },
+        {
+          "uuid": "tmm-generated-3b9878c6-31c2-5505-9985-cc9241a0160a",
           "type": "BUY",
           "item": {
             "item": "minecraft:deepslate_diamond_ore",
             "count": 1
           },
           "currency": "coins",
-          "price": 10
+          "price": 1920
         },
         {
-          "uuid": "tmm-ores-minecraft-emerald_ore",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:emerald_ore",
-            "count": 1
-          },
-          "currency": "coins",
-          "price": 10
-        },
-        {
-          "uuid": "tmm-ores-minecraft-deepslate_emerald_ore",
+          "uuid": "tmm-generated-83fae866-8be0-594c-ac8b-d53a2aa36d68",
           "type": "BUY",
           "item": {
             "item": "minecraft:deepslate_emerald_ore",
             "count": 1
           },
           "currency": "coins",
-          "price": 10
+          "price": 3840
         },
         {
-          "uuid": "tmm-ores-minecraft-nether_quartz_ore",
+          "uuid": "tmm-generated-0b4a3a57-82f1-5d52-9f37-5ed0b33e13f6",
           "type": "BUY",
           "item": {
-            "item": "minecraft:nether_quartz_ore",
+            "item": "minecraft:deepslate_gold_ore",
             "count": 4
           },
           "currency": "coins",
-          "price": 3
+          "price": 810
         },
         {
-          "uuid": "tmm-ores-minecraft-nether_gold_ore",
+          "uuid": "tmm-generated-ce3616a2-884e-5c4e-b9e5-43cac9179311",
           "type": "BUY",
           "item": {
-            "item": "minecraft:nether_gold_ore",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 3
-        }
-      ]
-    },
-    {
-      "uuid": "tmm-exploration",
-      "name": "Exploration Finds",
-      "icon": "minecraft:compass",
-      "entries": [
-        {
-          "uuid": "tmm-exploration-minecraft-heart_of_the_sea",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:heart_of_the_sea",
-            "count": 1
-          },
-          "currency": "coins",
-          "price": 450
-        },
-        {
-          "uuid": "tmm-exploration-minecraft-nautilus_shell",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:nautilus_shell",
-            "count": 4
-          },
-          "currency": "coins",
-          "price": 60
-        },
-        {
-          "uuid": "tmm-exploration-minecraft-name_tag",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:name_tag",
-            "count": 1
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-exploration-minecraft-saddle",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:saddle",
-            "count": 1
-          },
-          "currency": "coins",
-          "price": 3
-        },
-        {
-          "uuid": "tmm-exploration-minecraft-prismarine_crystals",
-          "type": "BUY",
-          "item": {
-            "item": "minecraft:prismarine_crystals",
+            "item": "minecraft:deepslate_iron_ore",
             "count": 16
           },
           "currency": "coins",
-          "price": 120
+          "price": 405
+        },
+        {
+          "uuid": "tmm-generated-b2282d8f-574b-5044-9ee4-094f64d97b95",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:deepslate_lapis_ore",
+            "count": 2
+          },
+          "currency": "coins",
+          "price": 2630
+        },
+        {
+          "uuid": "tmm-generated-55328f19-e9d6-52d7-b51b-aaf489bd98fd",
+          "type": "BUY",
+          "item": {
+            "item": "minecraft:deepslate_redstone_ore",
+            "count": 4
+          },
+          "currency": "coins",
+          "price": 270
+        },
+        {
+          "uuid": "tmm-generated-83a2ab65-183e-5110-b2f4-4ee0f179a2b7",
+          "type": "BUY",
+          "item": {
+            "item": "occultism:silver_ore_deepslate",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 51
         }
       ]
     },
     {
-      "uuid": "tmm-artifacts",
-      "name": "Artifacts",
-      "icon": "artifacts:cloud_in_a_bottle",
+      "uuid": "tmm-gateways",
+      "name": "Gateways",
+      "icon": "minecraft:ender_pearl",
+      "entries": [],
+      "hideWhenEmpty": true
+    },
+    {
+      "uuid": "tmm-curious-scrolls",
+      "name": "Curious Scrolls",
+      "icon": "tyr_progression:curious_scroll_bundle",
       "entries": [
         {
-          "uuid": "tmm-artifacts-artifacts-cloud_in_a_bottle",
+          "uuid": "tmm-curious-scrolls-curio",
           "type": "BUY",
           "item": {
-            "item": "artifacts:cloud_in_a_bottle",
+            "item": "tyr_progression:curious_scroll_curio",
             "count": 1
           },
           "currency": "coins",
-          "price": 90
+          "price": 1024
         },
         {
-          "uuid": "tmm-artifacts-artifacts-charm_of_sinking",
+          "uuid": "tmm-curious-scrolls-ring",
           "type": "BUY",
           "item": {
-            "item": "artifacts:charm_of_sinking",
+            "item": "tyr_progression:curious_scroll_ring",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 768
+        },
+        {
+          "uuid": "tmm-curious-scrolls-body",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_body",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 640
+        },
+        {
+          "uuid": "tmm-curious-scrolls-necklace",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_necklace",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 640
+        },
+        {
+          "uuid": "tmm-curious-scrolls-charm",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_charm",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 640
+        },
+        {
+          "uuid": "tmm-curious-scrolls-head",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_head",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 512
+        },
+        {
+          "uuid": "tmm-curious-scrolls-hands",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_hands",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 512
+        },
+        {
+          "uuid": "tmm-curious-scrolls-belt",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_belt",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 384
+        },
+        {
+          "uuid": "tmm-curious-scrolls-back",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_back",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 320
+        },
+        {
+          "uuid": "tmm-curious-scrolls-feet",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_feet",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 240
+        },
+        {
+          "uuid": "tmm-curious-scrolls-bracelet",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_bracelet",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 160
+        },
+        {
+          "uuid": "tmm-curious-scrolls-an_focus",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_an_focus",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 160
+        },
+        {
+          "uuid": "tmm-curious-scrolls-brooch",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_brooch",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 96
+        },
+        {
+          "uuid": "tmm-curious-scrolls-klein_star",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_klein_star",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 96
+        },
+        {
+          "uuid": "tmm-curious-scrolls-transmutation_tablet",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_transmutation_tablet",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 96
+        },
+        {
+          "uuid": "tmm-curious-scrolls-pin",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_pin",
             "count": 1
           },
           "currency": "coins",
           "price": 80
         },
         {
-          "uuid": "tmm-artifacts-artifacts-digging_claws",
+          "uuid": "tmm-curious-scrolls-mount",
           "type": "BUY",
           "item": {
-            "item": "artifacts:digging_claws",
+            "item": "tyr_progression:curious_scroll_mount",
             "count": 1
           },
           "currency": "coins",
-          "price": 90
+          "price": 64
         },
         {
-          "uuid": "tmm-artifacts-artifacts-night_vision_goggles",
+          "uuid": "tmm-curious-scrolls-poppet",
           "type": "BUY",
           "item": {
-            "item": "artifacts:night_vision_goggles",
+            "item": "tyr_progression:curious_scroll_poppet",
             "count": 1
           },
           "currency": "coins",
-          "price": 90
+          "price": 32
         },
         {
-          "uuid": "tmm-artifacts-artifacts-everlasting_beef",
+          "uuid": "tmm-curious-scrolls-face",
           "type": "BUY",
           "item": {
-            "item": "artifacts:everlasting_beef",
+            "item": "tyr_progression:curious_scroll_face",
             "count": 1
           },
           "currency": "coins",
-          "price": 120
+          "price": 24
         },
         {
-          "uuid": "tmm-artifacts-artifacts-crystal_heart",
+          "uuid": "tmm-curious-scrolls-pigment_palette",
           "type": "BUY",
           "item": {
-            "item": "artifacts:crystal_heart",
+            "item": "tyr_progression:curious_scroll_pigment_palette",
             "count": 1
           },
           "currency": "coins",
-          "price": 120
+          "price": 24
+        },
+        {
+          "uuid": "tmm-curious-scrolls-bundle",
+          "type": "BUY",
+          "item": {
+            "item": "tyr_progression:curious_scroll_bundle",
+            "count": 1
+          },
+          "currency": "coins",
+          "price": 16
         }
       ]
     },
     {
-      "uuid": "tmm-food",
-      "name": "Food & Farming",
-      "icon": "minecraft:bread",
+      "uuid": "tmm-generated-sell-ingots",
+      "name": "Minerals",
+      "icon": "minecraft:diamond",
       "entries": [
         {
-          "uuid": "tmm-food-minecraft-bread",
-          "type": "BUY",
+          "uuid": "tmm-generated-68281905-80b4-55cf-99e8-040bcd21ede8",
+          "type": "SELL",
           "item": {
-            "item": "minecraft:bread",
-            "count": 6
+            "item": "minecraft:copper_ingot",
+            "count": 64
           },
           "currency": "coins",
-          "price": 1
+          "price": 29
         },
         {
-          "uuid": "tmm-food-minecraft-cooked_beef",
-          "type": "BUY",
+          "uuid": "tmm-generated-7310160e-1359-5595-8af5-56202633aad4",
+          "type": "SELL",
           "item": {
-            "item": "minecraft:cooked_beef",
-            "count": 8
+            "item": "minecraft:gold_ingot",
+            "count": 64
           },
           "currency": "coins",
-          "price": 7
+          "price": 461
         },
         {
-          "uuid": "tmm-food-minecraft-bone_meal",
-          "type": "BUY",
+          "uuid": "tmm-generated-704979a2-1cd9-5efb-8ecb-686c51d16f8a",
+          "type": "SELL",
           "item": {
-            "item": "minecraft:bone_meal",
-            "count": 32
+            "item": "minecraft:iron_ingot",
+            "count": 64
           },
           "currency": "coins",
-          "price": 22
+          "price": 58
         },
         {
-          "uuid": "tmm-food-minecraft-honey_bottle",
-          "type": "BUY",
+          "uuid": "tmm-generated-30d40a54-6a25-5f2a-8ca9-17a1f96d69b3",
+          "type": "SELL",
           "item": {
-            "item": "minecraft:honey_bottle",
-            "count": 4
+            "item": "minecraft:amethyst_shard",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-77475a48-bef5-5fa6-a64b-bb92b0ad7116",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:diamond",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 26210
+        },
+        {
+          "uuid": "tmm-generated-b32349c8-40b6-5338-aa93-8feb905a6603",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:emerald",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 52430
+        },
+        {
+          "uuid": "tmm-generated-8c424eb7-355a-5675-af68-249f3e6a5c9d",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:lapis_lazuli",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 2765
+        },
+        {
+          "uuid": "tmm-generated-0a8ddced-cf7b-59fd-a617-a3c990583373",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:quartz",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 820
+        }
+      ]
+    },
+    {
+      "uuid": "tmm-generated-sell-plant_products",
+      "name": "Agriculture & Forestry",
+      "icon": "minecraft:wheat",
+      "entries": [
+        {
+          "uuid": "tmm-generated-96332af7-492f-599e-aad7-4e5ec6f76b61",
+          "type": "SELL",
+          "item": {
+            "item": "betterend:aurant_polypore",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0cf6d431-f116-518b-ac9f-524e1884de91",
+          "type": "SELL",
+          "item": {
+            "item": "betterend:purple_polypore",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-7ead2021-28d8-5246-8751-c69c1af04afd",
+          "type": "SELL",
+          "item": {
+            "item": "farmersdelight:cabbage",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-e769ed40-ef6d-51ed-a311-e8fb35768723",
+          "type": "SELL",
+          "item": {
+            "item": "farmersdelight:onion",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-4e6c1f00-6952-5373-89df-7f6cd912bef7",
+          "type": "SELL",
+          "item": {
+            "item": "farmersdelight:tomato",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a846d90a-e44e-5288-8a68-1b884e48168e",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:acacia_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-8ed9f3aa-ed2e-586f-b561-83eb9aa96f57",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:acacia_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-b8ae6528-21fd-5298-abe4-5cd588da96d6",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:apple",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-7d9d4a8c-9d91-5cf4-a73d-ed6830cadbbe",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:beetroot",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-7bec9d7f-619a-55aa-8362-9bc75f31ad16",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:birch_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-f6d1ca5c-d69e-58cd-85aa-4253f6012ca9",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:birch_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-b0f49d05-b0d2-50d8-a4c4-54a2562128b6",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:cactus",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 26
+        },
+        {
+          "uuid": "tmm-generated-04e10eef-d0a0-5829-bc5e-85fb0a5006bf",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:carrot",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-98bef5c5-943e-5d07-abb5-b24c3621647a",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:cherry_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-1293c785-1750-5318-814f-1ed73951707a",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:cherry_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-96b11e47-fb6f-5bb8-be27-619e3b4f71a6",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:crimson_hyphae",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0dc17e9d-c066-5583-b3b1-1687d373e4c8",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:crimson_stem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-bc8ed018-9399-5f89-816a-778dd45c6eba",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:dark_oak_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-80d341e2-1a24-59ad-94c4-9cce545f8ad0",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:dark_oak_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-86cb8c04-88c8-5c80-88e2-4ecc0ad3106b",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:jungle_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-49cce39f-9c85-5703-8945-70c945a24be4",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:jungle_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0592aa9d-3d0b-589c-ae65-ccbddb350fb2",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:kelp",
+            "count": 64
           },
           "currency": "coins",
           "price": 3
+        },
+        {
+          "uuid": "tmm-generated-a529973e-7795-58a5-92fa-296b795479ff",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:mangrove_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-759fd735-e914-5aa3-a82b-6e42df3204e1",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:mangrove_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-6871e6a8-fe08-5f03-bdb2-4eae6cecbafb",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:oak_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-969b99cc-82a7-56fc-bddc-4a4820295c19",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:oak_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-a1aa41f3-a9f8-573a-aeb7-964893c98b51",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:potato",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-e43dc971-9c35-5123-838f-5bffd2a6ecbf",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:spruce_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-2b1af6be-1648-5307-a326-92a6b417dbc0",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:spruce_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-b18751ba-6222-53f1-a45c-317550061945",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_acacia_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-e4dfd075-4626-574a-b459-80e725de9dd0",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_acacia_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-12820bbd-95d4-5eb6-ac6e-321a56a8adff",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_birch_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-8910fbbc-0690-58df-ae2c-98f2d98fceb0",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_birch_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-26f1e138-e0e0-5d36-96ee-a4bb628f2e7a",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_cherry_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-af9f3ba9-d2fd-5481-99b3-f1d1aba8563b",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_cherry_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-77772b63-dfd5-5741-ba59-a1c68ca4586c",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_crimson_hyphae",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0a9d404b-d398-50eb-abfc-bb3961af71ac",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_crimson_stem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-14728272-4fc5-5e38-969d-7391e02fce4e",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_dark_oak_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-aa480e4e-11a3-5ebb-931a-408512670a01",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_dark_oak_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0794311e-cc0b-5f3a-b971-ce3557763618",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_jungle_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-a72fa2a3-6ff0-539b-9b79-eeda468a151a",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_jungle_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-c2f11934-0cbb-5415-a812-2445c5e850f6",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_mangrove_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-c8567fa5-9fbf-51be-b4b3-e1e5adbade7f",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_mangrove_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-81dbc834-227c-519f-9133-24fbf6a367cf",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_oak_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-7d5a1686-726d-55b4-af96-f64c3d06f7a9",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_oak_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-3457350e-178a-5e3b-94fd-c7cc2a1155dc",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_spruce_log",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-43d768c3-99df-55fd-9a4e-8ee275756a1b",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_spruce_wood",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-def659ac-0152-5edf-8673-e3673544f1ff",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_warped_hyphae",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0250fb52-225c-54fb-a3b3-67fa7b81cab9",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:stripped_warped_stem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-4ec9fc52-9c0c-5cc8-a5e9-923b61f3a199",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:sugar_cane",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-b4348bab-dc74-5e40-b9a2-e1e917d6b907",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:warped_hyphae",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-0380af79-a8ce-5eaa-997a-8961f98b9e45",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:warped_stem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-e0a44063-c736-51c7-b68d-674ccc3c46e9",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:wheat",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 77
+        },
+        {
+          "uuid": "tmm-generated-c389661b-10cf-58c3-97bd-a6498b6d0ad3",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:arrowrootitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-9e842269-064a-5531-ba9f-40e7d3e54444",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:artichokeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-26b9432a-17c8-5bce-ac1a-f11549ce9da1",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:asparagusitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-d1f0027d-eac9-51f8-9f1f-f33b8b5ef667",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:bellpepperitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-100106a2-0812-5a13-bfda-7757eba14b17",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:blackberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-99fdb099-a781-5448-aac6-a386eb4edb6c",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:blueberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-0930be94-2601-5e2d-b7d8-e8e23331d28e",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:bokchoyitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-57bd2e55-fc58-5728-a441-7244b1db5ac7",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:broccoliitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-10295fb0-b390-58eb-b082-2eed66c0411f",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:brusselsproutitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-4c5ab9fd-2220-5664-9b87-b9ab17d01bcf",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cabbageitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-eff6aaee-3a46-5001-9752-92482642921b",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cactusfruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-e5955e63-a8b2-5f81-a4e2-6b2e19ea501e",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:calabashitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-dad50eb5-c772-5d84-baaf-fecc2fff8543",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:candleberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-297051cc-c93c-5d8c-93c3-6e35a357ed6b",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cantaloupeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-2c453f68-8ee3-5ea9-98c4-442af0b4f6dd",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cassavaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-95b5bc90-6e97-561e-9678-82028806528e",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:caulifloweritem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-ecd8e535-ffa2-58f8-9a01-b4bef19cdb37",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:celeryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-c17bd1ef-310b-5101-88ef-993cba2133a8",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:chilipepperitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-3ba79d2b-ef4a-5701-ab36-42b7c6152f16",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cloudberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-668afa87-0d3d-53aa-8cb8-20cda29e7835",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cranberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-fce90381-1c23-5da4-9f19-234e2ac77072",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:cucumberitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-4f33799a-7cb1-5c48-9fcc-42aeddda6398",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:eggplantitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-53a38be1-ae8a-52c1-a2ef-daaa03c7cd31",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:elderberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-5ecb40cf-74ed-56cd-a63a-79b797e221bf",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:garlicitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-42bb616b-d539-54fc-8425-463bad5d02ab",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:grapeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-2ba1d662-b755-5cc7-9cfd-0dec90915221",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:greengrapeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-53919579-a219-55e8-beb0-a856ff40405a",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:guaranaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-d436a82a-8a98-54e0-ae49-f6ecd4cd42bd",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:huckleberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-1fc8bf66-245d-5ea9-981c-423c952a5e93",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:jicamaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a39b11be-9038-5e80-b5c3-e4ef6be0dc2f",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:juniperberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-1c637ee8-9ff5-50fe-a5b3-e138824ebc49",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:kaleitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-6a1165db-58dc-5244-9744-18d55913d70d",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:kiwiitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-8e598cd7-d932-5cb7-903a-5c80ae965165",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:kohlrabiitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-8b1b5b38-398c-5207-a7d9-84fa6f97e136",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:leekitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-71492a6b-a09f-5a95-9d5e-91c61b3ca9b8",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:lettuceitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-19ae731c-55b4-55da-8598-14529ad8d776",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:lotusitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-0c60b157-a127-5f22-a6f9-16cb016794a8",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:mulberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-86305323-abf6-5ccf-8f99-504b61720a7e",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:nettlesitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-724967c7-072c-5046-b42b-4b49fc3491c0",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:nopalesitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-f16f81c3-5c01-534f-aab0-ca57dce0cff2",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:okraitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-cd592dc2-af90-5f63-b75e-a034454c7381",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:onionitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-16b532ef-0ef2-5d2c-8461-67e21f171f0a",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:parsnipitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-73b0decd-a8b2-55f7-9849-79f6cfed2ca6",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:peanutitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-bacbc5ed-d7ed-5a54-82c0-5629196c80fa",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:peasitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-e287f333-dd32-550c-b5b1-af69aeb9d48c",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:pineappleitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-d6f7724e-11c4-5a3f-b71b-8951ca9dea75",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:radishitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-5366ca0b-7afb-56c6-b664-d46be3b9f33f",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:raspberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-c565ba9f-4f5b-54df-ac8d-3dcddf2970dc",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:rhubarbitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-ec3d7fd6-3310-5e77-9f81-f6bb8c6369dd",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:rutabagaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-3fc04d38-a590-55c2-b783-168c34522920",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:scallionitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-282c3c7d-9ce7-5d1a-ba70-6318c358ba6d",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:spinachitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-e002a97b-6685-5d8c-b45d-c11b5c8ccca7",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:strawberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-d7c5af83-8871-5205-897b-2652ebb4e3bb",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:sweetpotatoitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-0f2fb631-c47a-51ff-a2b0-fe8c503b5eb9",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:taroitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-56a30ed9-bb30-5918-9e69-fbff61c5b63e",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:tomatilloitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-bd03f7c3-a714-5d9f-b16f-57960c5ccaa6",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:tomatoitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-34ecab40-481c-5aa5-b95d-be0dde38a479",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:turnipitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-73218784-d8d7-5dcb-8e3a-6947bb9cec31",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:waterchestnutitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-b25bb633-b366-5336-92a2-0ba27ae77472",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:wintersquashitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-be9e7241-b4af-599d-96d0-20625bf58bf6",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:wolfberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-437e415c-89ac-5917-8b51-541f7e8177d6",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2crops:zucchiniitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-9c5ef301-5796-5430-9da8-9b00e5c5fb8f",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:apricotitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-e5084af4-d976-5a11-8198-250ad46ebe69",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:avocadoitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-25c46f26-61c5-5508-a375-581e0a863a76",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:bananaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-43c7b86f-41be-5784-968a-d245904a7001",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:breadfruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-586c451d-e583-5edd-a183-d440d66c886e",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:cherryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-1998e190-1cba-53bf-af28-afb0dade3b7f",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:dateitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-a49bb8f6-720b-5c49-b77c-5bedcb8f06c1",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:dragonfruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-cef07d26-6950-5feb-b4b3-89f426107fc4",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:durianitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-5b3ff173-fea8-5424-a73c-b1feef763836",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:figitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-5c9fb935-2893-5b0a-a786-d2cbc7f327b2",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:gooseberryitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 51
+        },
+        {
+          "uuid": "tmm-generated-68598c3e-1c23-533e-9693-084771644cda",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:grapefruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-932c69bb-c623-5f34-be97-74743d8c6b87",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:guavaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-ec12a262-6652-575c-a601-15751fbead0a",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:jackfruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-a2d67693-363c-54bd-bc0d-e4d88ce2cea8",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:lemonitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-35d24232-404c-557e-bb64-ab9bdea66440",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:limeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-b9c8261e-78b2-5fb5-9402-171429095519",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:lycheeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-54858f8e-0a1e-5116-8dca-90df8317a2f4",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:mangoitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-7a940045-f3bd-5960-aef7-c5fb5afdae4d",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:oliveitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-04c1106c-e2e3-5218-a045-0f5202e066f6",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:orangeitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-a4665b9d-dad7-5b15-82c5-4082f684e84b",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:papayaitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-dc24273d-cf69-5015-869d-6087bdb2b879",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:passionfruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-40290cae-219f-5a1c-8684-564c59d3fba9",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:pawpawitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-8f61f6dd-4e67-5e2b-9bac-45660812a584",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:peachitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-fee3074f-baa2-50dc-bf4f-bf1dc217f9f7",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:pearitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-592dc998-5647-5ceb-861c-d1bef958d4ac",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:persimmonitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-e6259e85-af1e-5904-b691-81d16c448ada",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:plumitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-77edaa1c-e787-5d26-8b7c-99d0af6b1be9",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:pomegranateitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-c8578c4f-fb1b-5a1e-a9e6-cdfff7974f4a",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:rambutanitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-8a66eb18-f809-54aa-b802-5e20b893d152",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:soursopitem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-ab7d51f6-4dd7-5826-92b3-5de01d99af74",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:starfruititem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-66537dfb-e170-56ba-ab26-6a6a86ff842d",
+          "type": "SELL",
+          "item": {
+            "item": "pamhc2trees:tamarinditem",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
         }
       ]
+    },
+    {
+      "uuid": "tmm-generated-sell-animal_products",
+      "name": "Animal Products",
+      "icon": "minecraft:leather",
+      "entries": [
+        {
+          "uuid": "tmm-generated-963e6264-0800-5bb7-a8f1-a02b26c42d03",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:arapaima",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-e3102281-daa1-54c9-a834-556a9c2912c7",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:atlantic_cod",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a4cd2075-cb24-5cfd-ae6f-78a5eb8d7bf4",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:atlantic_halibut",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-ab2c954c-6e43-5fc5-88e0-f099e94d8c23",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:atlantic_herring",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-ed335675-738f-5366-94c2-f831fdd30682",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:bayad",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-bfcef224-ce96-5d02-96d0-ec6dc82b13ae",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:blackfish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-b7f4cbe9-e594-53c2-bd3a-0c62c98f3928",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:bluegill",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-509eb6f9-e239-5a59-9968-d1be5556e69a",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:boulti",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-4056aca7-df60-589c-aa0c-467e77ceef2b",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:brown_shrooma",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-23cda576-b237-504a-b082-ab7fd4566e67",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:brown_trout",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-5873990a-94bf-5a4f-954c-17911a7b6afd",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:capitaine",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a43925d3-e92b-56a3-b90f-2b9195db8dea",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:carp",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-5a55e5ff-32c4-50de-bd65-3703aba28775",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:catfish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-3a3e9a2c-7e98-5599-80a6-cacf7998cd62",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:gar",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a3ebee4f-f078-5d78-b380-afc6d387997c",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:muskellunge",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-9c518949-9a89-52a9-bec3-1bac0330d5fd",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:pacific_halibut",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-ac525e00-291a-5248-8089-8b4a8965effb",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:perch",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-9b7ee6ba-74c2-555b-9df8-c0215e610785",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:pink_salmon",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-83d9db1f-392b-53d6-be39-6aeb68c52f33",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:piranha",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a4303da7-d038-58c6-932f-5a8eccc9fc58",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:pollock",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-6497e40a-cfed-59a2-803f-4f59bec21d7b",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:rainbow_trout",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a5942a75-f2f3-5b69-a6ab-ecf164b27c2e",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:red_grouper",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-1dd2ba5b-ebdd-5108-ba5f-aefafb3b02a0",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:red_shrooma",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-ce393431-3b37-5626-895d-4eb534dca382",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:smallmouth_bass",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-47b00b49-fcdd-55d8-90f1-53d73362ecc9",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:synodontis",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-23c31de9-861a-58c5-8faf-f6b1493c84bb",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:tambaqui",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-226e4ee8-febd-5d96-8c62-424c8c246e44",
+          "type": "SELL",
+          "item": {
+            "item": "aquaculture:tuna",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-e5686132-6bd2-5aae-9024-b802f985ad32",
+          "type": "SELL",
+          "item": {
+            "item": "deeperdarker:angler_fish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-6816cbdc-5b55-581e-a881-d94872be003c",
+          "type": "SELL",
+          "item": {
+            "item": "eternal_starlight:aurora_deer_steak",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-1f327c6a-909b-558d-bf8d-c912454fedcb",
+          "type": "SELL",
+          "item": {
+            "item": "eternal_starlight:luminaris",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-b81ce525-1986-50e3-930a-e27e83a5ef85",
+          "type": "SELL",
+          "item": {
+            "item": "eternal_starlight:luminofish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-13042d08-7205-593c-90de-bcd9f3a0c664",
+          "type": "SELL",
+          "item": {
+            "item": "eternal_starlight:ratlin_meat",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-886c55db-7452-5cf2-a506-86222abfa01d",
+          "type": "SELL",
+          "item": {
+            "item": "eternal_starlight:rookfish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-9d78b77e-b836-575b-a183-98d15ee98fc8",
+          "type": "SELL",
+          "item": {
+            "item": "eternal_starlight:shadow_snail_meat",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-f59f2030-80db-5c99-9ed9-37499362b4d8",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:beef",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-541f84d0-a3e3-5511-8498-feb6b31204ee",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:black_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-fb6965ff-34a7-51bc-8772-501f5dee85c7",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:blue_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-146bff48-17e8-5580-bc9f-a6d7bdcb5b13",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:brown_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-8f8d3be6-4507-55be-af64-4df4baedbae9",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:chicken",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-0c14d871-940c-51a9-b835-784e789b2706",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:cod",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-67f9a11c-9f71-572a-bcab-583f5a3988ec",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:cyan_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-36bf59fc-e505-5e39-b4c2-83b46a4631c2",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:egg",
+            "count": 16
+          },
+          "currency": "coins",
+          "price": 26
+        },
+        {
+          "uuid": "tmm-generated-7b55a432-30b7-5da4-8a23-ebba7d7dc01f",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:feather",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-ede889a0-3755-581b-a5bc-636843c3aa85",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:gray_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-9ac888db-d8ed-5a0e-bc34-befa41615597",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:green_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-15e96878-5519-59ab-b5a1-bd68bdd36dbd",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:honey_bottle",
+            "count": 16
+          },
+          "currency": "coins",
+          "price": 38
+        },
+        {
+          "uuid": "tmm-generated-09fd9aed-c70b-5ac8-8ad5-8124b4935937",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:leather",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 115
+        },
+        {
+          "uuid": "tmm-generated-140fa9f4-586e-5e39-8005-66f2246bfb73",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:light_blue_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-401b594d-7f98-527c-ab8d-823cde990267",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:light_gray_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-1a9f66cb-5678-5baa-bcbc-494a00174437",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:lime_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-1ef0ada0-b121-5421-94c0-2da958b5fe11",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:magenta_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-cb63b56b-2204-5e56-a3b3-42dd93ef168f",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:mutton",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-c9e9e02f-92c1-5223-abd6-5908d9f55601",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:orange_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-2003458f-1b6b-5300-8898-499310445fe8",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:pink_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-b93ec597-0635-5e24-a667-a988ea4ebbe7",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:porkchop",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-64610282-6d62-5333-9b8f-2530874a100b",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:pufferfish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-4fc569db-e56b-5841-88bc-8a066e68d9bb",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:purple_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-d8d13206-89e4-5f8d-942e-1b2b94dec15b",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:rabbit",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-8ffd3228-f1a5-5a6a-90a1-57c407925171",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:red_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-7a4935b4-c45e-5ad4-b276-52a17c3b78fd",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:salmon",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-f56ecd48-1ab9-5b3a-9a38-8f94302ca0e9",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:tropical_fish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-eb27b6b6-a656-59fc-bf4a-c8f9a60e814e",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:white_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-63689511-2b67-5873-96b6-fdfd694a7601",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:yellow_wool",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 154
+        },
+        {
+          "uuid": "tmm-generated-b183b334-f446-50eb-a3e1-58936b91a914",
+          "type": "SELL",
+          "item": {
+            "item": "pastel:crawfish",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-d3b8d283-1484-5116-8493-918a9d539d05",
+          "type": "SELL",
+          "item": {
+            "item": "pastel:koi",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-c920edb2-fa0d-5cc4-842f-03c48721ab51",
+          "type": "SELL",
+          "item": {
+            "item": "pastel:lizard_meat",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-a098c4cb-10e6-5842-ac83-d6caab7d3bf4",
+          "type": "SELL",
+          "item": {
+            "item": "twilightforest:raw_meef",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        },
+        {
+          "uuid": "tmm-generated-12f00e1e-1394-531c-a9d6-6f897852608b",
+          "type": "SELL",
+          "item": {
+            "item": "twilightforest:raw_venison",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 205
+        }
+      ]
+    },
+    {
+      "uuid": "tmm-monster-drops",
+      "name": "Monster Drops",
+      "icon": "minecraft:bone",
+      "entries": [
+        {
+          "uuid": "tmm-generated-d0889093-e105-5e23-bcd8-52e78356d06f",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:bone",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 461
+        },
+        {
+          "uuid": "tmm-generated-fded7ea8-df8a-5f70-a6fb-aecf854d4880",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:ender_pearl",
+            "count": 16
+          },
+          "currency": "coins",
+          "price": 820
+        },
+        {
+          "uuid": "tmm-generated-a948776e-98bd-55f5-957b-bbde77f050ca",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:gunpowder",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 615
+        },
+        {
+          "uuid": "tmm-generated-e069e90b-e67a-5c81-805c-c50d5a5e3071",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:rotten_flesh",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-7bf2faf7-17d5-5738-baa0-3c652207ef64",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:slime_ball",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 102
+        },
+        {
+          "uuid": "tmm-generated-a426bba7-b065-5dc3-976b-78cd40e2e733",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:spider_eye",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 410
+        },
+        {
+          "uuid": "tmm-generated-e84bd0af-649b-5254-9098-ad1b876f5664",
+          "type": "SELL",
+          "item": {
+            "item": "minecraft:string",
+            "count": 64
+          },
+          "currency": "coins",
+          "price": 38
+        }
+      ]
+    },
+    {
+      "uuid": "tmm-generated-sell-apotheosis_gems",
+      "name": "Apotheosis Gems",
+      "icon": "minecraft:amethyst_shard",
+      "entries": [],
+      "hideWhenEmpty": true
     },
     {
       "uuid": "tmm-currency",
@@ -548,6 +2799,26 @@
           "item": {
             "item": "tmm:coin",
             "count": 1
+          },
+          "currency": "coins",
+          "price": 1
+        },
+        {
+          "uuid": "tmm-currency-penny-buy",
+          "type": "BUY",
+          "item": {
+            "item": "tmm:penny",
+            "count": 16
+          },
+          "currency": "coins",
+          "price": 1
+        },
+        {
+          "uuid": "tmm-currency-penny-sell",
+          "type": "SELL",
+          "item": {
+            "item": "tmm:penny",
+            "count": 16
           },
           "currency": "coins",
           "price": 1

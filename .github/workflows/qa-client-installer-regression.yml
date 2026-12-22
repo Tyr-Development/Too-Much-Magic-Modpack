@@ -1,0 +1,58 @@
+name: Client installer regression - exact broken and repaired pins (NO GAME BOOT)
+on:
+  pull_request:
+    branches: [test/full-integration]
+    paths:
+      - 'scripts/verify_packwiz_client_install.py'
+      - 'tests/test_packwiz_client_install.py'
+      - '.github/workflows/qa-client-installer-regression.yml'
+      - 'mods/einsargen.pw.toml'
+      - 'mods/inkbound.pw.toml'
+permissions:
+  contents: read
+jobs:
+  client-controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        pin: [einsargen, inkbound]
+    runs-on: ubuntu-latest
+    timeout-minutes: 26
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a78d55b1450abb67e9baf8b29afb337915ea42fc
+          path: original-attempt-ten
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline validator fixtures
+        run: python3 -m unittest discover -s tests -p test_packwiz_client_install.py
+      - name: Obtain same official bootstrap as Prism
+        run: |
+          curl -fL --retry 3 -o "$RUNNER_TEMP/packwiz-installer-bootstrap.jar" "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
+          test "$(stat -c %s "$RUNNER_TEMP/packwiz-installer-bootstrap.jar")" -eq 98989
+          curl -fL --retry 3 --retry-delay 2 -o "$RUNNER_TEMP/packwiz-installer.jar" "https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar"
+          test "$(stat -c %s "$RUNNER_TEMP/packwiz-installer.jar")" -eq 4378828
+      - name: Original attempt-ten negative control
+        id: negative
+        run: |
+          python3 scripts/verify_packwiz_client_install.py --root original-attempt-ten --bootstrap "$RUNNER_TEMP/packwiz-installer-bootstrap.jar" --installer "$RUNNER_TEMP/packwiz-installer.jar" --only "mods/${{ matrix.pin }}.pw.toml" --expect-manual-failure --receipt "$RUNNER_TEMP/client-receipts/original.json"
+      - name: Repaired positive control
+        if: ${{ always() && !cancelled() }}
+        run: |
+          python3 scripts/verify_packwiz_client_install.py --bootstrap "$RUNNER_TEMP/packwiz-installer-bootstrap.jar" --installer "$RUNNER_TEMP/packwiz-installer.jar" --only "mods/${{ matrix.pin }}.pw.toml" --receipt "$RUNNER_TEMP/client-receipts/repaired.json"
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && !cancelled() }}
+        with:
+          name: client-download-controls-${{ matrix.pin }}
+          path: ${{ runner.temp }}/client-receipts/
+          if-no-files-found: warn

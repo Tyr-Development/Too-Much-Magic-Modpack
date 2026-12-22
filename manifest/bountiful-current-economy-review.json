@@ -6,7 +6,7 @@
   "balance_profile": "native_v2",
   "decree_recipe_profile": "test_paper_reagent_v1",
   "qa_scope": "disposable_live_pilot_only_not_final_economy_or_prod_release",
-  "valuation_source": "docs/qa/surveys-2026-11-18/projecte-mapped-entries.json historical actual mapped keys; provisional historical prices plus owner-approved new 64-EMC coin; replace with current same-build values before final tuning",
+  "valuation_source": "docs/qa/surveys-2026-11-18/projecte-mapped-entries.json historical actual mapped keys; provisional historical prices plus owner-approved new 16-EMC coin; replace with current same-build values before final tuning",
   "registered_items": [
     "bountiful:decree",
     "minecraft:arrow",
@@ -36,7 +36,7 @@
     "minecraft:cod": 64,
     "minecraft:salmon": 64,
     "minecraft:nautilus_shell": 1024,
-    "tmm:coin": 64
+    "tmm:coin": 16
   },
   "approved_reward_items": [
     "minecraft:arrow",
@@ -71,8 +71,8 @@
       "rewards": [
         {
           "item": "tmm:coin",
-          "min": 6,
-          "max": 6,
+          "min": 24,
+          "max": 24,
           "rarity": "COMMON"
         }
       ],
@@ -121,8 +121,8 @@
         },
         {
           "item": "tmm:coin",
-          "min": 6,
-          "max": 10,
+          "min": 24,
+          "max": 40,
           "rarity": "UNCOMMON"
         }
       ],
@@ -157,8 +157,8 @@
         },
         {
           "item": "tmm:coin",
-          "min": 6,
-          "max": 10,
+          "min": 24,
+          "max": 40,
           "rarity": "COMMON"
         }
       ],
@@ -177,5 +177,7 @@
         }
       ]
     }
-  }
+  },
+  "valuation_unit": "base_emc",
+  "valuation_unit_note": "All item prices, approved combat/Gateway effort budgets and unit_scale are base EMC; active native unitWorth is a relative coin-worth number, not runtime ProjectE EMC. For final tuning after fresh-world export, use a separate reviewed base-unit projection; do not replace this table with raw runtime values."
 }

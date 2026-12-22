@@ -5,6 +5,7 @@ Creative module stays ENABLED: preserve its legitimate infrangible platform.
 Each forbidden recipe uses the exact upstream recipe ID, a NeoForge false
 condition, AND a barrier-only fallback ingredient if condition loading regresses.
 This checks the six known creative Pool/Tablet/Spark recipes only.
+Botania 3.0.1 reverified against exact native recipe resources in run 47472861456.
 """
 from __future__ import annotations
 
@@ -30,8 +31,9 @@ KEEP = "terra_plate/infrangible_platform"
 def audit(root: Path = ROOT) -> list[str]:
     problems: list[str] = []
     pin = tomllib.loads((root / "mods/botania-revived.pw.toml").read_text(encoding="utf-8"))
-    if (pin.get("filename") != "Botania-Revived-1.21.1-2.0.2-NeoForge.jar"
-            or pin.get("download", {}).get("hash") != "b333e5ac4fd55b0e8822238ced0b25b193db9628"):
+    if (pin.get("filename") != "Botania-Revived-1.21.1-3.0.1-NeoForge.jar"
+            or pin.get("download", {}).get("hash-format") != "sha512"
+            or pin.get("download", {}).get("hash") != "ea483d66e919982902f64fcba4d9f3dd3694ca659a141b73fe9a4fa8f31b66e5edc1c868cae5e01aa3c00f008476fa90832aeb6f3aaf150aaf85d5e4f8057150"):
         problems.append("Botania source pin changed: review exact new native recipe IDs before reuse")
 
     for name, (kind, output, creative_marker) in EXPECTED.items():

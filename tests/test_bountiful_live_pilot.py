@@ -1,3 +1,4 @@
+import copy
 import json
 import pathlib
 import sys
@@ -11,6 +12,26 @@ class TestPilot(unittest.TestCase):
     def setUp(self):
         self.output={p:json.loads(s) for p,s in pilot.build().items()}
         self.review=json.loads((ROOT/"manifest/bountiful-live-pilot-review.json").read_text())
+    def test_current_economy_review_uses_base_emc(self):
+        review=json.loads((ROOT/"manifest/bountiful-current-economy-review.json").read_text())
+        catalog=json.loads((ROOT/"manifest/bountiful-contract-candidates.json").read_text())
+        audit={"bountiful":{"hashes":{"sha512":review["audit_hash"]}}}
+        self.assertEqual(review["valuation_unit"],"base_emc")
+        self.assertEqual(review["effective_emc"]["tmm:coin"],16)
+        output=pilot.compile_candidate(catalog,audit,review)
+        for path,content in output.items():
+            self.assertEqual(json.loads((ROOT/path).read_text()),json.loads(content))
+        for bad in ("runtime","missing","wrong_coin"):
+            changed=copy.deepcopy(review)
+            if bad=="runtime":
+                changed["valuation_unit"]="mapped_runtime_emc"
+                changed["effective_emc"]={k:v*100 for k,v in changed["effective_emc"].items()}
+            elif bad=="missing":
+                changed.pop("valuation_unit")
+            else:
+                changed["effective_emc"]["tmm:coin"]=1600
+            with self.subTest(bad=bad),self.assertRaises(ValueError):
+                pilot.compile_candidate(catalog,audit,changed)
     def test_three_pools(self):
         self.assertEqual(set(self.review["approved_entries"]),{"hunting","culinary","fishing"})
         self.assertEqual(len(self.output),14)

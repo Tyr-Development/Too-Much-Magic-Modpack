@@ -1,0 +1,110 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_refined",
+          "type": "minecraft:item",
+          "weight": 35
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:plate_iron",
+          "type": "minecraft:item",
+          "weight": 35
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:star_worm",
+          "type": "minecraft:item",
+          "weight": 35
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:star_worm_goop",
+          "type": "minecraft:item",
+          "weight": 35
+        },
+        {
+          "name": "swem:adventure_blanket",
+          "type": "minecraft:item",
+          "weight": 20
+        },
+        {
+          "name": "swem:adventure_leg_wraps",
+          "type": "minecraft:item",
+          "weight": 20
+        },
+        {
+          "name": "swem:dehydrated_rainbow",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "swem:horse_armor_cloth",
+          "type": "minecraft:item",
+          "weight": 20
+        },
+        {
+          "name": "swem:horse_armor_copper",
+          "type": "minecraft:item",
+          "weight": 20
+        },
+        {
+          "name": "swem:jump_xp_potion",
+          "type": "minecraft:item",
+          "weight": 20
+        },
+        {
+          "name": "swem:shovel_copper",
+          "type": "minecraft:item",
+          "weight": 20
+        }
+      ]
+    }
+  ]
+}

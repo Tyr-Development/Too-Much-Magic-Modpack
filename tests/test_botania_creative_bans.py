@@ -1,4 +1,4 @@
-"""Source-only guards for the six Botania 2.0.2 creative crafting routes (#596)."""
+"""Source-only guards for the six Botania 3.0.1 creative crafting routes (#596)."""
 import json
 import tempfile
 import unittest

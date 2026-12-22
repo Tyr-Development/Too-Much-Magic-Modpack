@@ -5,6 +5,7 @@ import json
 from fractions import Fraction
 from pathlib import Path
 from audit_emc_coverage import emc_values
+from emc_quote_units import runtime_currency_policy
 
 ROOT = Path(__file__).resolve().parents[1]
 NICE_COUNTS = (1, 2, 4, 6, 8, 12, 16, 24, 32, 48, 64)
@@ -33,11 +34,18 @@ def quote(count, unit_emc, coin):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--emc", required=True, type=Path)
+    parser.add_argument("--expected-denomination-multiplier", required=True, type=int)
     args = parser.parse_args()
     values = emc_values(args.emc)
     catalog = json.loads((ROOT / "manifest/quest_shop_catalog.json").read_text())
-    coin = catalog["coin_exchange"]["emc"]
-    report = {"coin_emc": coin, "priced": [], "unresolved": []}
+    base_policy = json.loads((ROOT / "manifest/adventurer-shop-policy.json").read_text())
+    if catalog["coin_exchange"]["emc"] != base_policy["coin_emc"]:
+        raise ValueError("Historical catalogue coin anchor differs from reviewed base policy")
+    runtime_policy = runtime_currency_policy(base_policy, values, args.expected_denomination_multiplier)
+    coin = runtime_policy["coin_emc"]
+    report = {"valuation_unit": "mapped_runtime_emc", "denomination_multiplier": args.expected_denomination_multiplier,
+              "base_coin_emc": base_policy["coin_emc"], "coin_emc": coin,
+              "priced": [], "unresolved": []}
     for category in catalog["categories"]:
         for item, count, old in category["entries"]:
             emc = values.get(item, 0)

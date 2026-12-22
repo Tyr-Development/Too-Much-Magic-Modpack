@@ -5,25 +5,212 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:note_block" }
 	id: "544D203001600000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C1503000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 10.6d
+			width: 34.2d
+			height: 34.2d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 21
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303001600001"
-			icon: { id: "minecraft:note_block" }
+			icon: { id: "totemic:totemic_staff" }
 			optional: true
 			rewards: [
 				{ id: "544D903001600001", type: "xp", xp: 2 }
-				{ id: "544DA03001600002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03001600002", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403001600001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -2.2d
 			y: 0.0d
+		}
+		{
+			id: "544D7C1503000002"
+			icon: { id: "totemic:totem_whittling_knife" }
+			dependencies: ["544D303001600001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000002", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000002", type: "checkmark" }
+			]
+			x: -2.2d
+			y: 2.7d
+		}
+		{
+			id: "544D7C1503000003"
+			icon: { id: "totemic:drum" }
+			dependencies: ["544D7C1503000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000003", type: "item", item: { id: "totemic:drum", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -2.2d
+			y: 5.3d
+		}
+		{
+			id: "544D7C1503000004"
+			icon: { id: "totemic:flute" }
+			dependencies: ["544D7C1503000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000004", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000004", type: "checkmark" }
+			]
+			x: -6.8d
+			y: 8.0d
+		}
+		{
+			id: "544D7C1503000005"
+			icon: { id: "totemic:cedar_sapling" }
+			dependencies: ["544D7C1503000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000005", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000005", type: "item", item: { id: "totemic:cedar_sapling", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 8.0d
+		}
+		{
+			id: "544D7C1503000006"
+			icon: { id: "totemic:wind_chime" }
+			dependencies: ["544D7C1503000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000006", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000006", type: "item", item: { id: "totemic:wind_chime", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 10.6d
+		}
+		{
+			id: "544D7C1503000007"
+			icon: { id: "totemic:buffalo_tooth" }
+			dependencies: ["544D7C1503000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000007", type: "item", item: { id: "minecraft:hay_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000007", type: "checkmark" }
+			]
+			x: 2.2d
+			y: 13.3d
+		}
+		{
+			id: "544D7C1503000008"
+			icon: { id: "totemic:rattle" }
+			dependencies: ["544D7C1503000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000008", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000008", type: "item", item: { id: "totemic:rattle", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 15.9d
+		}
+		{
+			id: "544D7C1503000009"
+			icon: { id: "totemic:eagle_bone_whistle" }
+			dependencies: ["544D7C1503000008"]
+			optional: true
+			rewards: [
+				{ id: "544D7C1505000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C1506000009", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C1504000009", type: "item", item: { id: "totemic:eagle_bone_whistle", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 2.2d
+			y: 18.6d
+		}
+		{
+			id: "544D7C150300000A"
+			icon: { id: "minecraft:golden_apple" }
+			dependencies: ["544D7C1503000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C150500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C150600000A", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C150400000A", type: "checkmark" }
+			]
+			x: -2.2d
+			y: 21.2d
+		}
+		{
+			id: "544D7C150300000B"
+			icon: { id: "minecraft:rotten_flesh" }
+			dependencies: ["544D7C1503000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C150500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C150600000B", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C150400000B", type: "checkmark" }
+			]
+			x: 2.2d
+			y: 21.2d
+		}
+		{
+			id: "544D7C150300000C"
+			icon: { id: "totemic:baykok_bow" }
+			dependencies: ["544D7C1503000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C150500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C150600000C", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C150400000C", type: "checkmark" }
+			]
+			x: 6.8d
+			y: 21.2d
 		}
 	]
 }

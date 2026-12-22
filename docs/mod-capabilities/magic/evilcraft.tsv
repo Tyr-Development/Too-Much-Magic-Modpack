@@ -1,0 +1,185 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+evilcraft:blood_infuser/base/blood_orb_filled	evilcraft:blood_infuser	evilcraft:blood_orb_filled*1	input_item=evilcraft:blood_orb_empty + input_fluid=evilcraft:blood*10000	{"duration":3000,"tier":1,"xp":2.2}
+evilcraft:blood_infuser/base/bloody_cobblestone	evilcraft:blood_infuser	evilcraft:bloody_cobblestone*1	input_item=minecraft:mossy_cobblestone + input_fluid=evilcraft:blood*500	{"duration":250}
+evilcraft:blood_infuser/base/blook	evilcraft:blood_infuser	evilcraft:blook*1	input_item=minecraft:book + input_fluid=evilcraft:blood*500	{"duration":500,"tier":1,"xp":1}
+evilcraft:blood_infuser/base/corrupted_tear	evilcraft:blood_infuser	evilcraft:corrupted_tear*1	input_item=minecraft:ghast_tear + input_fluid=evilcraft:blood*10000	{"duration":500,"tier":3,"xp":2.5}
+evilcraft:blood_infuser/base/dark_blood_brick	evilcraft:blood_infuser	evilcraft:dark_blood_brick*1	input_item=evilcraft:dark_brick + input_fluid=evilcraft:blood*1000	{"duration":250,"tier":2,"xp":1.2}
+evilcraft:blood_infuser/base/dark_power_gem	evilcraft:blood_infuser	evilcraft:dark_power_gem*1	input_item=evilcraft:dark_gem + input_fluid=evilcraft:blood*250	{"duration":200,"xp":0.5}
+evilcraft:blood_infuser/base/dark_power_gem_block	evilcraft:blood_infuser	evilcraft:dark_power_gem_block*1	input_item=evilcraft:dark_block + input_fluid=evilcraft:blood*2250	{"duration":1800,"xp":5}
+evilcraft:blood_infuser/base/garmonbozia	evilcraft:blood_infuser	evilcraft:garmonbozia*1	input_item=evilcraft:vengeance_essence_materialized + input_fluid=evilcraft:blood*50000	{"duration":1200,"tier":3,"xp":20}
+evilcraft:blood_infuser/base/reinforced_undead_planks	evilcraft:blood_infuser	evilcraft:reinforced_undead_planks*1	input_item=evilcraft:undead_planks + input_fluid=evilcraft:blood*1000	{"duration":250,"tier":2,"xp":1.2}
+evilcraft:blood_infuser/base/undead_sapling	evilcraft:blood_infuser	evilcraft:undead_sapling*1	input_item=minecraft:dead_bush + input_fluid=evilcraft:blood*800	{"duration":200,"xp":1.5}
+evilcraft:blood_infuser/convenience/evilcraft_blood_potash	evilcraft:blood_infuser	evilcraft:blood_potash*1	input_item=minecraft:bone_meal + input_fluid=evilcraft:blood*800	{"duration":50,"tier":1,"xp":0.05}
+evilcraft:blood_infuser/convenience/evilcraft_blood_waxed_coal	evilcraft:blood_infuser	evilcraft:blood_waxed_coal*1	input_item=#minecraft:coals + input_fluid=evilcraft:blood*375	{"duration":100,"tier":1,"xp":0.2}
+evilcraft:blood_infuser/convenience/evilcraft_blood_waxed_coal_block	evilcraft:blood_infuser	evilcraft:blood_waxed_coal_block*1	input_item=minecraft:coal_block + input_fluid=evilcraft:blood*3375	{"duration":900,"tier":1,"xp":2}
+evilcraft:blood_infuser/convenience/minecraft_blaze_rod	evilcraft:blood_infuser	minecraft:blaze_rod*1	input_item=minecraft:bone + input_fluid=evilcraft:blood*2500	{"duration":500,"tier":3,"xp":1.2}
+evilcraft:blood_infuser/convenience/minecraft_creeper_head	evilcraft:blood_infuser	minecraft:creeper_head*1	input_item=minecraft:zombie_head + input_fluid=evilcraft:blood*5000	{"duration":1000,"tier":2,"xp":2}
+evilcraft:blood_infuser/convenience/minecraft_ender_pearl	evilcraft:blood_infuser	minecraft:ender_pearl*1	input_item=evilcraft:potentia_sphere + input_fluid=evilcraft:blood*2000	{"duration":1000,"tier":1,"xp":1}
+evilcraft:blood_infuser/convenience/minecraft_fermented_spider_eye	evilcraft:blood_infuser	minecraft:fermented_spider_eye*1	input_item=minecraft:spider_eye + input_fluid=evilcraft:blood*1500	{"duration":500,"tier":2,"xp":0.3}
+evilcraft:blood_infuser/convenience/minecraft_ghast_tear	evilcraft:blood_infuser	minecraft:ghast_tear*1	input_item=evilcraft:ender_tear + input_fluid=evilcraft:blood*3500	{"duration":500,"tier":3,"xp":1.5}
+evilcraft:blood_infuser/convenience/minecraft_grass_block	evilcraft:blood_infuser	minecraft:grass_block*1	input_item=minecraft:dirt + input_fluid=evilcraft:blood*350	{"duration":300,"tier":1,"xp":0.1}
+evilcraft:blood_infuser/convenience/minecraft_leather	evilcraft:blood_infuser	minecraft:leather*1	input_item=minecraft:rotten_flesh + input_fluid=evilcraft:blood*375	{"duration":200,"tier":1,"xp":0.25}
+evilcraft:blood_infuser/convenience/minecraft_leather_from_humanoid	evilcraft:blood_infuser	minecraft:leather*1	input_item=evilcraft:flesh_humanoid + input_fluid=evilcraft:blood*375	{"duration":200,"tier":1,"xp":0.25}
+evilcraft:blood_infuser/convenience/minecraft_nether_wart	evilcraft:blood_infuser	minecraft:nether_wart*1	input_item=minecraft:wheat_seeds + input_fluid=evilcraft:blood*5000	{"duration":1000,"tier":3,"xp":0.1}
+evilcraft:blood_infuser/convenience/minecraft_netherrack	evilcraft:blood_infuser	minecraft:netherrack*1	input_item=minecraft:cobblestone + input_fluid=evilcraft:blood*500	{"duration":500,"tier":2,"xp":0.05}
+evilcraft:blood_infuser/convenience/minecraft_red_mushroom	evilcraft:blood_infuser	minecraft:red_mushroom*1	input_item=minecraft:brown_mushroom + input_fluid=evilcraft:blood*2000	{"duration":150,"tier":1,"xp":0.1}
+evilcraft:blood_infuser/convenience/minecraft_redstone	evilcraft:blood_infuser	minecraft:redstone*1	input_item=evilcraft:dull_dust + input_fluid=evilcraft:blood*500	{"duration":100,"tier":2,"xp":0.2}
+evilcraft:blood_infuser/convenience/minecraft_soul_sand	evilcraft:blood_infuser	minecraft:soul_sand*1	input_item=minecraft:sand + input_fluid=evilcraft:blood*2500	{"duration":1000,"tier":3,"xp":0.2}
+evilcraft:blood_infuser/convenience/minecraft_spider_eye	evilcraft:blood_infuser	minecraft:spider_eye*8	input_item=minecraft:rotten_flesh + input_fluid=evilcraft:blood*375	{"duration":500,"tier":2,"xp":0.5}
+evilcraft:blood_infuser/convenience/minecraft_wither_skeleton_skull	evilcraft:blood_infuser	minecraft:wither_skeleton_skull*1	input_item=minecraft:creeper_head + input_fluid=evilcraft:blood*25000	{"duration":1000,"tier":3,"xp":3}
+evilcraft:blood_infuser/convenience/minecraft_zombie_head	evilcraft:blood_infuser	minecraft:zombie_head*1	input_item=minecraft:skeleton_skull + input_fluid=evilcraft:blood*1000	{"duration":500,"tier":1,"xp":1}
+evilcraft:blood_infuser/core/bowl_of_promises_tier0	evilcraft:blood_infuser	evilcraft:bowl_of_promises_tier0*1	input_item=evilcraft:bowl_of_promises_dusted + input_fluid=evilcraft:blood*5000	{"duration":1000,"tier":0,"xp":2}
+evilcraft:blood_infuser/core/bowl_of_promises_tier1	evilcraft:blood_infuser	evilcraft:bowl_of_promises_tier1*1	input_item=evilcraft:bowl_of_promises_dusted + input_fluid=evilcraft:blood*5000	{"duration":1000,"tier":1,"xp":2}
+evilcraft:blood_infuser/core/bowl_of_promises_tier2	evilcraft:blood_infuser	evilcraft:bowl_of_promises_tier2*1	input_item=evilcraft:bowl_of_promises_dusted + input_fluid=evilcraft:blood*5000	{"duration":1000,"tier":2,"xp":2}
+evilcraft:blood_infuser/core/bowl_of_promises_tier3	evilcraft:blood_infuser	evilcraft:bowl_of_promises_tier3*1	input_item=evilcraft:bowl_of_promises_dusted + input_fluid=evilcraft:blood*5000	{"duration":1000,"tier":3,"xp":2}
+evilcraft:blood_infuser/core/promise_acceptor_diamond	evilcraft:blood_infuser	evilcraft:promise_acceptor_diamond*1	input_item=minecraft:diamond_block + input_fluid=evilcraft:blood*160000	{"duration":5000,"tier":2,"xp":10}
+evilcraft:blood_infuser/core/promise_acceptor_gold	evilcraft:blood_infuser	evilcraft:promise_acceptor_gold*1	input_item=minecraft:gold_block + input_fluid=evilcraft:blood*40000	{"duration":2000,"tier":1,"xp":8}
+evilcraft:blood_infuser/core/promise_acceptor_iron	evilcraft:blood_infuser	evilcraft:promise_acceptor_iron*1	input_item=minecraft:iron_block + input_fluid=evilcraft:blood*10000	{"duration":500,"tier":0,"xp":5}
+evilcraft:crafting/biome_extract	minecraft:crafting_shaped	evilcraft:biome_extract*3	1×(evilcraft:dark_gem_crushed) + 1×(evilcraft:dark_gem) + 5×(#c:glass_blocks)	-
+evilcraft:crafting/blood_chest	minecraft:crafting_shaped	evilcraft:blood_chest*1	1×(evilcraft:blood_infusion_core) + 8×(#minecraft:planks)	-
+evilcraft:crafting/blood_extractor	minecraft:crafting_shaped	evilcraft:blood_extractor*1	1×(evilcraft:dark_gem) + 1×(#c:glass_blocks) + 3×(evilcraft:dark_spike)	-
+evilcraft:crafting/blood_infuser	minecraft:crafting_shaped	evilcraft:blood_infuser*1	8×(#c:cobblestones) + 1×(evilcraft:blood_infusion_core)	-
+evilcraft:crafting/blood_infusion_core	minecraft:crafting_shaped	evilcraft:blood_infusion_core*1	1×(evilcraft:dark_power_gem) + 8×(evilcraft:hardened_blood_shard)	-
+evilcraft:crafting/blood_orb_empty	minecraft:crafting_shaped	evilcraft:blood_orb_empty*1	4×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+evilcraft:crafting/blood_pearl_of_teleportation	minecraft:crafting_shaped	evilcraft:blood_pearl_of_teleportation*1	4×(evilcraft:dark_power_gem) + 5×(#c:ender_pearls)	-
+evilcraft:crafting/blood_waxed_coal	minecraft:crafting_shapeless	evilcraft:blood_waxed_coal*9	ingredients=evilcraft:blood_waxed_coal_block	-
+evilcraft:crafting/blood_waxed_coal_block	minecraft:crafting_shaped	evilcraft:blood_waxed_coal_block*1	9×(evilcraft:blood_waxed_coal)	-
+evilcraft:crafting/bowl_of_promises_dusted	minecraft:crafting_shapeless	evilcraft:bowl_of_promises_dusted*1	ingredients=evilcraft:bowl_of_promises_empty + ingredients=evilcraft:dark_gem_crushed + ingredients=evilcraft:dark_gem_crushed	-
+evilcraft:crafting/bowl_of_promises_empty	minecraft:crafting_shaped	evilcraft:bowl_of_promises_empty*1	3×(evilcraft:dark_power_gem)	-
+evilcraft:crafting/broom_part_brush_bare	minecraft:crafting_shaped	evilcraft:broom_part*1	3×(evilcraft:dark_gem_crushed) + 2×(evilcraft:dark_stick)	-
+evilcraft:crafting/broom_part_brush_feather	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:feather + ingredients=evilcraft:broom_part + ingredients=minecraft:feather + ingredients=minecraft:feather	-
+evilcraft:crafting/broom_part_brush_honey	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:honey_block + ingredients=evilcraft:broom_part + ingredients=minecraft:honey_block	-
+evilcraft:crafting/broom_part_brush_leaves	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#minecraft:leaves + ingredients=evilcraft:broom_part + ingredients=#minecraft:leaves	-
+evilcraft:crafting/broom_part_brush_twig	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:stick + ingredients=evilcraft:broom_part + ingredients=minecraft:stick + ingredients=minecraft:stick	-
+evilcraft:crafting/broom_part_brush_wheat	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:hay_block + ingredients=evilcraft:broom_part + ingredients=minecraft:hay_block	-
+evilcraft:crafting/broom_part_brush_wool	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#minecraft:wool + ingredients=evilcraft:broom_part + ingredients=#minecraft:wool	-
+evilcraft:crafting/broom_part_cap_bare	minecraft:crafting_shaped	evilcraft:broom_part*1	2×(evilcraft:dark_gem_crushed) + 1×(evilcraft:dark_gem)	-
+evilcraft:crafting/broom_part_cap_gem_dark	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=evilcraft:dark_gem + ingredients=evilcraft:broom_part + ingredients=evilcraft:dark_gem	-
+evilcraft:crafting/broom_part_cap_gem_dark_power	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=evilcraft:dark_power_gem + ingredients=evilcraft:broom_part + ingredients=evilcraft:dark_power_gem	-
+evilcraft:crafting/broom_part_cap_gem_diamond	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:gems/diamond + ingredients=evilcraft:broom_part + ingredients=#c:gems/diamond	-
+evilcraft:crafting/broom_part_cap_gem_emerald	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:gems/emerald + ingredients=evilcraft:broom_part + ingredients=#c:gems/emerald	-
+evilcraft:crafting/broom_part_cap_gem_quartz	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:gems/quartz + ingredients=evilcraft:broom_part + ingredients=#c:gems/quartz	-
+evilcraft:crafting/broom_part_cap_head_creeper	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:creeper_head + ingredients=evilcraft:broom_part	-
+evilcraft:crafting/broom_part_cap_head_player	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:player_head + ingredients=evilcraft:broom_part	-
+evilcraft:crafting/broom_part_cap_head_skeleton	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:skeleton_skull + ingredients=evilcraft:broom_part	-
+evilcraft:crafting/broom_part_cap_head_wither	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:wither_skeleton_skull + ingredients=minecraft:wither_skeleton_skull + ingredients=minecraft:wither_skeleton_skull + ingredients=evilcraft:broom_part	-
+evilcraft:crafting/broom_part_cap_head_witherskeleton	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:wither_skeleton_skull + ingredients=evilcraft:broom_part	-
+evilcraft:crafting/broom_part_cap_head_zombie	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:zombie_head + ingredients=evilcraft:broom_part + ingredients=minecraft:zombie_head	-
+evilcraft:crafting/broom_part_cap_metal_alubrass	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/alubrass + ingredients=evilcraft:broom_part + ingredients=#c:ingots/alubrass	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/alubrass","type":"neoforge:tag_empty"}}]}
+evilcraft:crafting/broom_part_cap_metal_ardite	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/ardite + ingredients=evilcraft:broom_part + ingredients=#c:ingots/ardite	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/ardite","type":"neoforge:tag_empty"}}]}
+evilcraft:crafting/broom_part_cap_metal_cobalt	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/cobalt + ingredients=evilcraft:broom_part + ingredients=#c:ingots/cobalt	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/cobalt","type":"neoforge:tag_empty"}}]}
+evilcraft:crafting/broom_part_cap_metal_copper	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/copper + ingredients=evilcraft:broom_part + ingredients=#c:ingots/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/copper","type":"neoforge:tag_empty"}}]}
+evilcraft:crafting/broom_part_cap_metal_gold	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/gold + ingredients=evilcraft:broom_part + ingredients=#c:ingots/gold	-
+evilcraft:crafting/broom_part_cap_metal_iron	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/iron + ingredients=evilcraft:broom_part + ingredients=#c:ingots/iron	-
+evilcraft:crafting/broom_part_cap_metal_manyullyn	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/manyullyn + ingredients=evilcraft:broom_part + ingredients=#c:ingots/manyullyn	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/manyullyn","type":"neoforge:tag_empty"}}]}
+evilcraft:crafting/broom_part_cap_metal_silver	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:ingots/silver + ingredients=evilcraft:broom_part + ingredients=#c:ingots/silver	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/silver","type":"neoforge:tag_empty"}}]}
+evilcraft:crafting/broom_part_cap_slime	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:slimeballs + ingredients=evilcraft:broom_part + ingredients=#c:slimeballs	-
+evilcraft:crafting/broom_part_rod_bamboo	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:bamboo + ingredients=evilcraft:broom_part + ingredients=minecraft:bamboo	-
+evilcraft:crafting/broom_part_rod_bare	minecraft:crafting_shaped	evilcraft:broom_part*1	2×(evilcraft:dark_gem_crushed) + 3×(evilcraft:dark_stick)	-
+evilcraft:crafting/broom_part_rod_blaze	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:blaze_rod + ingredients=evilcraft:broom_part + ingredients=minecraft:blaze_rod	-
+evilcraft:crafting/broom_part_rod_bone	minecraft:crafting_shapeless	evilcraft:broom_part*1	2×(minecraft:bone) + 1×(evilcraft:broom_part) + ingredients=minecraft:bone + ingredients=evilcraft:broom_part + ingredients=minecraft:bone	-
+evilcraft:crafting/broom_part_rod_endstone	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:end_stone + ingredients=evilcraft:broom_part + ingredients=minecraft:end_stone	-
+evilcraft:crafting/broom_part_rod_ice	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:ice + ingredients=evilcraft:broom_part + ingredients=minecraft:ice	-
+evilcraft:crafting/broom_part_rod_netherrack	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:netherrack + ingredients=evilcraft:broom_part + ingredients=minecraft:netherrack	-
+evilcraft:crafting/broom_part_rod_obsidian	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:obsidians + ingredients=evilcraft:broom_part + ingredients=#c:obsidians	-
+evilcraft:crafting/broom_part_rod_prismarine	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:prismarine + ingredients=evilcraft:broom_part + ingredients=minecraft:prismarine	-
+evilcraft:crafting/broom_part_rod_purpur	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:purpur_block + ingredients=evilcraft:broom_part + ingredients=minecraft:purpur_block	-
+evilcraft:crafting/broom_part_rod_reed	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:sugar_cane + ingredients=evilcraft:broom_part + ingredients=minecraft:sugar_cane	-
+evilcraft:crafting/broom_part_rod_sponge	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=minecraft:sponge + ingredients=evilcraft:broom_part + ingredients=minecraft:sponge	-
+evilcraft:crafting/broom_part_rod_stone	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#c:stones + ingredients=evilcraft:broom_part + ingredients=#c:stones	-
+evilcraft:crafting/broom_part_rod_undead	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=evilcraft:undead_planks + ingredients=evilcraft:broom_part + ingredients=evilcraft:undead_planks + ingredients=evilcraft:undead_planks	-
+evilcraft:crafting/broom_part_rod_wood	minecraft:crafting_shapeless	evilcraft:broom_part*1	ingredients=#minecraft:planks + ingredients=evilcraft:broom_part + ingredients=#minecraft:planks	-
+evilcraft:crafting/bucket_eternal_water	minecraft:crafting_shaped	evilcraft:bucket_eternal_water*4	3×(evilcraft:dark_gem) + 1×(evilcraft:weather_container)	-
+evilcraft:crafting/bucket_poison	minecraft:crafting_shapeless	evilcraft:bucket_poison*1	ingredients=#evilcraft:poisonous + ingredients=#evilcraft:poisonous + ingredients=#evilcraft:poisonous + ingredients=#evilcraft:poisonous + ingredients=minecraft:bucket	-
+evilcraft:crafting/colossal_blood_chest	minecraft:crafting_shaped	evilcraft:colossal_blood_chest*1	1×(evilcraft:blood_infusion_core) + 4×(evilcraft:reinforced_undead_planks)	-
+evilcraft:crafting/dark_block	minecraft:crafting_shaped	evilcraft:dark_block*1	9×(evilcraft:dark_gem)	-
+evilcraft:crafting/dark_blood_brick_stairs	minecraft:crafting_shaped	evilcraft:dark_blood_brick_stairs*4	6×(evilcraft:dark_blood_brick)	-
+evilcraft:crafting/dark_brick	minecraft:crafting_shaped	evilcraft:dark_brick*4	4×(minecraft:stone_bricks) + 1×(evilcraft:dark_block)	-
+evilcraft:crafting/dark_brick_stairs	minecraft:crafting_shaped	evilcraft:dark_brick_stairs*4	6×(evilcraft:dark_brick)	-
+evilcraft:crafting/dark_gem	minecraft:crafting_shapeless	evilcraft:dark_gem*9	ingredients=evilcraft:dark_block	-
+evilcraft:crafting/dark_power_gem	minecraft:crafting_shapeless	evilcraft:dark_power_gem*9	ingredients=evilcraft:dark_power_gem_block	-
+evilcraft:crafting/dark_power_gem_block	minecraft:crafting_shaped	evilcraft:dark_power_gem_block*1	9×(evilcraft:dark_power_gem)	-
+evilcraft:crafting/dark_spike	minecraft:crafting_shaped	evilcraft:dark_spike*16	1×(evilcraft:dark_gem) + 1×(#c:ingots/iron)	-
+evilcraft:crafting/dark_stick	minecraft:crafting_shaped	evilcraft:dark_stick*4	1×(evilcraft:dark_gem) + 2×(evilcraft:undead_planks)	-
+evilcraft:crafting/dark_tank	minecraft:crafting_shaped	evilcraft:dark_tank*1	2×(evilcraft:dark_gem) + 1×(#c:glass_blocks) + 2×(#c:ingots/iron)	-
+evilcraft:crafting/darkened_apple	minecraft:crafting_shapeless	evilcraft:darkened_apple*1	ingredients=minecraft:apple + ingredients=evilcraft:dark_gem	-
+evilcraft:crafting/dull_dust	minecraft:crafting_shaped	evilcraft:dull_dust*4	2×(#c:gunpowders) + 7×(minecraft:sugar)	-
+evilcraft:crafting/effortless_ring	minecraft:crafting_shaped	evilcraft:effortless_ring*1	1×(evilcraft:promise_efficiency_0) + 2×(#c:ingots/gold) + 2×(#c:ingots/iron) + 1×(evilcraft:promise_speed_0)	-
+evilcraft:crafting/eternal_water	minecraft:crafting_shaped	evilcraft:eternal_water*4	1×(evilcraft:dark_block) + 7×(#c:glass_panes) + 1×(evilcraft:weather_container)	-
+evilcraft:crafting/exalted_crafter	minecraft:crafting_shaped	evilcraft:exalted_crafter*1	1×(minecraft:crafting_table) + 2×(evilcraft:dark_gem_crushed) + 1×(#c:chests/ender) + 4×(#c:ingots/gold) + 1×(#c:ingots/iron)	-
+evilcraft:crafting/exalted_crafter_wooden	minecraft:crafting_shaped	evilcraft:exalted_crafter_wooden*1	1×(minecraft:crafting_table) + 2×(evilcraft:dark_gem_crushed) + 1×(#c:chests/wooden) + 4×(#c:ingots/gold) + 1×(#c:ingots/iron)	-
+evilcraft:crafting/flesh_rejuvenated	minecraft:crafting_shapeless	evilcraft:flesh_rejuvenated*1	ingredients=evilcraft:flesh_humanoid | evilcraft:flesh_werewolf + ingredients=evilcraft:garmonbozia	-
+evilcraft:crafting/gem_stone_torch	minecraft:crafting_shapeless	evilcraft:gem_stone_torch*4	ingredients=evilcraft:burning_gem_stone + ingredients=evilcraft:dark_stick	-
+evilcraft:crafting/golden_string	minecraft:crafting_shapeless	evilcraft:golden_string*1	ingredients=#c:strings + ingredients=#c:nuggets/gold	-
+evilcraft:crafting/inverted_potentia	minecraft:crafting_shaped	evilcraft:inverted_potentia*1	4×(evilcraft:dark_gem) + 1×(evilcraft:potentia_sphere)	-
+evilcraft:crafting/invigorating_pendant	minecraft:crafting_shaped	evilcraft:invigorating_pendant*1	2×(evilcraft:dark_gem_crushed) + 1×(evilcraft:blood_infusion_core) + 3×(evilcraft:golden_string)	-
+evilcraft:crafting/kineticator	minecraft:crafting_shaped	evilcraft:kineticator*1	1×(#c:gems/diamond) + 2×(#c:ingots/gold) + 1×(evilcraft:blood_infusion_core) + 1×(evilcraft:blood_orb_filled) + 2×(evilcraft:dark_stick)	-
+evilcraft:crafting/kineticator_repelling	minecraft:crafting_shaped	evilcraft:kineticator_repelling*1	1×(#c:gems/diamond) + 2×(#c:ingots/gold) + 1×(evilcraft:blood_infusion_core) + 1×(evilcraft:blood_orb_filled) + 2×(evilcraft:dark_stick)	-
+evilcraft:crafting/lightning_bomb	minecraft:crafting_shapeless	evilcraft:lightning_bomb*1	ingredients=evilcraft:lightning_grenade + ingredients=minecraft:tnt	-
+evilcraft:crafting/lightning_grenade	minecraft:crafting_shaped	evilcraft:lightning_grenade*8	1×(evilcraft:weather_container) + 8×(#c:ender_pearls)	-
+evilcraft:crafting/mace_of_destruction	minecraft:crafting_shaped	evilcraft:mace_of_destruction*1	1×(evilcraft:inverted_potentia_empowered) + 2×(evilcraft:garmonbozia) + 2×(evilcraft:dark_stick)	-
+evilcraft:crafting/mace_of_distortion	minecraft:crafting_shaped	evilcraft:mace_of_distortion*1	1×(evilcraft:inverted_potentia_empowered) + 2×(evilcraft:dark_power_gem) + 2×(evilcraft:dark_stick)	-
+evilcraft:crafting/minecraft_bone_meal	minecraft:crafting_shapeless	minecraft:bone_meal*15	ingredients=evilcraft:werewolf_bone	-
+evilcraft:crafting/minecraft_enchanted_book_poison_tip	minecraft:crafting_shapeless	minecraft:enchanted_book*1	ingredients=evilcraft:bucket_poison + ingredients=minecraft:book	-
+evilcraft:crafting/minecraft_leather	minecraft:crafting_shapeless	minecraft:leather*5	ingredients=evilcraft:werewolf_fur	-
+evilcraft:crafting/minecraft_poisonous_potato	minecraft:crafting_shapeless	minecraft:poisonous_potato*1	ingredients=#c:crops/potato + ingredients=evilcraft:bucket_poison	-
+evilcraft:crafting/minecraft_potion_poison	minecraft:crafting_shapeless	minecraft:potion*1	ingredients=evilcraft:bucket_poison + ingredients=minecraft:glass_bottle	-
+evilcraft:crafting/minecraft_torch	minecraft:crafting_shaped	minecraft:torch*8	1×(evilcraft:blood_waxed_coal) + 1×(minecraft:stick)	-
+evilcraft:crafting/minecraft_water_bucket	minecraft:crafting_shapeless	minecraft:water_bucket*1	ingredients=evilcraft:bucket_eternal_water + ingredients=minecraft:bucket	-
+evilcraft:crafting/necromancer_staff	minecraft:crafting_shaped	evilcraft:necromancer_staff*1	1×(evilcraft:dark_stick) + 2×(evilcraft:dark_power_gem) + 1×(#minecraft:skulls) + 1×(evilcraft:inverted_potentia_empowered) + 2×(evilcraft:dark_spike)	-
+evilcraft:crafting/obscured_glass	minecraft:crafting_shaped	evilcraft:obscured_glass*8	1×(evilcraft:dark_gem) + 8×(#c:glass_blocks)	-
+evilcraft:crafting/piercing_vengeance_focus	minecraft:crafting_shaped	evilcraft:piercing_vengeance_focus*1	4×(minecraft:end_crystal) + 1×(evilcraft:vengeance_focus) + 2×(evilcraft:blood_orb_filled) + 2×(minecraft:popped_chorus_fruit)	-
+evilcraft:crafting/potentia_sphere	minecraft:crafting_shaped	evilcraft:potentia_sphere*1	1×(#c:slimeballs) + 4×(#c:dusts/glowstone) + 2×(minecraft:lapis_lazuli) + 2×(#c:dusts/redstone)	-
+evilcraft:crafting/primed_pendant	minecraft:crafting_shaped	evilcraft:primed_pendant*1	2×(evilcraft:dark_gem_crushed) + 1×(evilcraft:garmonbozia) + 1×(evilcraft:blood_infusion_core) + 3×(evilcraft:golden_string)	-
+evilcraft:crafting/promise_efficiency_0	minecraft:crafting_shapeless	evilcraft:promise_efficiency_0*1	ingredients=evilcraft:bowl_of_promises_tier1 | evilcraft:bowl_of_promises_tier2 | evilcraft:bowl_of_promises_tier3 + ingredients=evilcraft:promise_acceptor_iron + ingredients=#c:storage_blocks/lapis	-
+evilcraft:crafting/promise_speed_0	minecraft:crafting_shapeless	evilcraft:promise_speed_0*1	ingredients=evilcraft:bowl_of_promises_tier1 | evilcraft:bowl_of_promises_tier2 | evilcraft:bowl_of_promises_tier3 + ingredients=evilcraft:promise_acceptor_iron + ingredients=#c:storage_blocks/redstone	-
+evilcraft:crafting/promise_tier_1	minecraft:crafting_shapeless	evilcraft:promise_tier_1*1	ingredients=evilcraft:bowl_of_promises_tier0 | evilcraft:bowl_of_promises_tier1 | evilcraft:bowl_of_promises_tier2 | evilcraft:bowl_of_promises_tier3 + ingredients=evilcraft:promise_acceptor_iron + ingredients=minecraft:spider_eye	-
+evilcraft:crafting/promise_tier_2	minecraft:crafting_shapeless	evilcraft:promise_tier_2*1	ingredients=evilcraft:bowl_of_promises_tier1 | evilcraft:bowl_of_promises_tier2 | evilcraft:bowl_of_promises_tier3 + ingredients=evilcraft:promise_acceptor_gold + ingredients=#c:ender_pearls	-
+evilcraft:crafting/promise_tier_3	minecraft:crafting_shapeless	evilcraft:promise_tier_3*1	ingredients=evilcraft:bowl_of_promises_tier2 | evilcraft:bowl_of_promises_tier3 + ingredients=evilcraft:promise_acceptor_diamond + ingredients=minecraft:ender_eye	-
+evilcraft:crafting/purifier	minecraft:crafting_shaped	evilcraft:purifier*1	1×(evilcraft:dark_block) + 4×(evilcraft:dark_gem) + 1×(evilcraft:blood_infusion_core) + 2×(evilcraft:hardened_blood_shard)	-
+evilcraft:crafting/reinforced_undead_planks_stairs	minecraft:crafting_shaped	evilcraft:reinforced_undead_planks_stairs*4	6×(evilcraft:reinforced_undead_planks)	-
+evilcraft:crafting/sanguinary_environmental_accumulator	minecraft:crafting_shaped	evilcraft:sanguinary_environmental_accumulator*1	1×(evilcraft:blood_infusion_core) + 4×(#c:cobblestones) + 1×(evilcraft:environmental_accumulation_core) + 1×(evilcraft:garmonbozia) + 2×(#c:storage_blocks/iron)	-
+evilcraft:crafting/sanguinary_pedestal_0	minecraft:crafting_shaped	evilcraft:sanguinary_pedestal_0*1	1×(evilcraft:dark_block) + 6×(evilcraft:dark_gem)	-
+evilcraft:crafting/sanguinary_pedestal_1	minecraft:crafting_shaped	evilcraft:sanguinary_pedestal_1*1	1×(evilcraft:dark_power_gem_block) + 5×(evilcraft:dark_power_gem) + 1×(evilcraft:sanguinary_pedestal_0)	-
+evilcraft:crafting/sceptre_of_thunder	minecraft:crafting_shaped	evilcraft:sceptre_of_thunder*1	2×(minecraft:blaze_rod) + 2×(evilcraft:dark_gem) + 1×(evilcraft:blood_orb_filled)	-
+evilcraft:crafting/spectral_glasses	minecraft:crafting_shaped	evilcraft:spectral_glasses*1	1×(evilcraft:garmonbozia) + 2×(evilcraft:vengeance_ring)	-
+evilcraft:crafting/spiked_plate	minecraft:crafting_shaped	evilcraft:spiked_plate*1	1×(minecraft:heavy_weighted_pressure_plate) + 3×(evilcraft:dark_spike)	-
+evilcraft:crafting/spikey_claws	minecraft:crafting_shaped	evilcraft:spikey_claws*1	1×(#c:ingots/iron) + 3×(evilcraft:dark_spike)	-
+evilcraft:crafting/spirit_furnace	minecraft:crafting_shaped	evilcraft:spirit_furnace*1	4×(evilcraft:dark_blood_brick) + 1×(evilcraft:blood_infusion_core)	-
+evilcraft:crafting/spirit_reanimator	minecraft:crafting_shaped	evilcraft:spirit_reanimator*1	1×(evilcraft:blood_infusion_core) + 6×(#c:cobblestones) + 1×(#c:ingots/iron) + 1×(#c:storage_blocks/iron)	-
+evilcraft:crafting/undead_fence	minecraft:crafting_shaped	evilcraft:undead_fence*3	2×(minecraft:stick) + 4×(evilcraft:undead_planks)	-
+evilcraft:crafting/undead_fence_gate	minecraft:crafting_shaped	evilcraft:undead_fence_gate*1	4×(minecraft:stick) + 2×(evilcraft:undead_planks)	-
+evilcraft:crafting/undead_planks	minecraft:crafting_shapeless	evilcraft:undead_planks*4	ingredients=#evilcraft:undead_logs	-
+evilcraft:crafting/undead_planks_stairs	minecraft:crafting_shaped	evilcraft:undead_planks_stairs*4	6×(evilcraft:undead_planks)	-
+evilcraft:crafting/undead_slab	minecraft:crafting_shaped	evilcraft:undead_slab*6	3×(evilcraft:undead_planks)	-
+evilcraft:crafting/undead_wood	minecraft:crafting_shapeless	evilcraft:undead_wood*3	ingredients=evilcraft:undead_log + ingredients=evilcraft:undead_log + ingredients=evilcraft:undead_log + ingredients=evilcraft:undead_log	-
+evilcraft:crafting/undead_wood_stripped	minecraft:crafting_shapeless	evilcraft:undead_wood_stripped*3	ingredients=evilcraft:undead_log_stripped + ingredients=evilcraft:undead_log_stripped + ingredients=evilcraft:undead_log_stripped + ingredients=evilcraft:undead_log_stripped	-
+evilcraft:crafting/vein_sword	minecraft:crafting_shaped	evilcraft:vein_sword*1	2×(evilcraft:dark_power_gem) + 2×(evilcraft:dark_spike) + 1×(evilcraft:dark_stick)	-
+evilcraft:crafting/vengeance_essence_materialized	minecraft:crafting_shaped	evilcraft:vengeance_essence_materialized*1	8×(evilcraft:dark_gem_crushed) + 1×(evilcraft:vengeance_essence)	-
+evilcraft:crafting/vengeance_focus	minecraft:crafting_shaped	evilcraft:vengeance_focus*1	4×(evilcraft:dark_gem_crushed) + 4×(#c:ingots/iron) + 1×(evilcraft:vengeance_ring)	-
+evilcraft:crafting/vengeance_pickaxe	minecraft:crafting_shaped	evilcraft:vengeance_pickaxe*1	3×(#c:gems/diamond) + 2×(evilcraft:hardened_blood_shard) + 2×(evilcraft:dark_stick)	-
+evilcraft:crafting/vengeance_ring	minecraft:crafting_shaped	evilcraft:vengeance_ring*1	4×(evilcraft:dark_gem_crushed) + 4×(#c:ingots/iron)	-
+evilcraft:crafting/weather_container	minecraft:crafting_shaped	evilcraft:weather_container*1	1×(minecraft:glass_bottle) + 1×(evilcraft:dark_gem) + 1×(minecraft:sugar)	-
+evilcraft:crafting/weather_container_lightning	minecraft:crafting_shapeless	evilcraft:weather_container*1	ingredients=evilcraft:weather_container + ingredients=#c:dusts/glowstone + ingredients=#c:dusts/glowstone	-
+evilcraft:crafting/weather_container_rain	minecraft:crafting_shapeless	evilcraft:weather_container*1	ingredients=evilcraft:weather_container + ingredients=minecraft:water_bucket + ingredients=minecraft:water_bucket	-
+evilcraft:environmental_accumulator/biome_extract	evilcraft:environmental_accumulator_biome_extract	evilcraft:biome_extract*1	input_item=evilcraft:biome_extract	{"duration":1000}
+evilcraft:environmental_accumulator/exalted_crafter_empowered	evilcraft:environmental_accumulator	evilcraft:exalted_crafter_empowered*1	input_item=evilcraft:exalted_crafter	-
+evilcraft:environmental_accumulator/exalted_crafter_wooden_empowered	evilcraft:environmental_accumulator	evilcraft:exalted_crafter_wooden_empowered*1	input_item=evilcraft:exalted_crafter_wooden	-
+evilcraft:environmental_accumulator/inverted_potentia_empowered	evilcraft:environmental_accumulator	evilcraft:inverted_potentia_empowered*1	input_item=evilcraft:inverted_potentia	-
+evilcraft:environmental_accumulator/weather_container_clear	evilcraft:environmental_accumulator	evilcraft:weather_container*1	input_item=evilcraft:weather_container	-
+evilcraft:environmental_accumulator/weather_container_lightning	evilcraft:environmental_accumulator	evilcraft:weather_container*1	input_item=evilcraft:weather_container	-
+evilcraft:environmental_accumulator/weather_container_rain	evilcraft:environmental_accumulator	evilcraft:weather_container*1	input_item=evilcraft:weather_container	-
+evilcraft:smelting/burning_gem_stone	minecraft:smelting	evilcraft:burning_gem_stone*1	ingredient=evilcraft:dark_block	{"experience":50}
+evilcraft:smelting/hardened_blood_shard	minecraft:smelting	evilcraft:hardened_blood_shard*9	ingredient=evilcraft:hardened_blood	{"experience":20}
+evilcraft:special/box_of_eternal_closure	evilcraft:crafting_shaped_custom_output_box_of_eternal_closure	-	6×(evilcraft:dark_gem_crushed) + 1×(#c:chests/ender) + 2×(minecraft:potion)	-
+evilcraft:special/clear_dark_tank	evilcraft:crafting_special_fluidcontainer_clear	-	item=evilcraft:dark_tank	-
+evilcraft:special/combine_blood_extractor	evilcraft:crafting_special_bloodextractor_combination	-	-	-
+evilcraft:special/combine_broom_part	evilcraft:crafting_special_broom_part_combination	-	-	-
+evilcraft:special/combine_dark_tank	evilcraft:crafting_special_fluidcontainer_combination	-	item=evilcraft:dark_tank	-
+evilcraft:special/dark_tank_large	evilcraft:crafting_shaped_custom_output_dark_tank_large	-	2×(evilcraft:dark_block) + 1×(#c:glass_blocks) + 2×(#c:storage_blocks/iron)	-
+evilcraft:special/display_stand	evilcraft:crafting_shaped_custom_output_display_stand	-	1×(#minecraft:wooden_slabs) + 2×(#minecraft:planks) + 4×(minecraft:stick)	-
+evilcraft:special/entangled_chalice_copy	evilcraft:crafting_shaped_custom_output_entangled_chalice_copy	-	1×(evilcraft:entangled_chalice) + 2×(evilcraft:dark_gem) + 5×(#c:ingots/gold) + 1×(evilcraft:corrupted_tear)	-
+evilcraft:special/entangled_chalice_new	evilcraft:crafting_shaped_custom_output_entangled_chalice_new	-	2×(evilcraft:dark_gem) + 6×(#c:ingots/gold) + 1×(evilcraft:corrupted_tear)	-
+evilcraft:special/minecraft_dead_bush	evilcraft:crafting_special_dead_bush	-	-	-
+evilcraft:stonecutting/dark_blood_brick_stairs	minecraft:stonecutting	evilcraft:dark_blood_brick_stairs*1	ingredient=evilcraft:dark_blood_brick	-
+evilcraft:stonecutting/dark_brick_stairs	minecraft:stonecutting	evilcraft:dark_brick_stairs*1	ingredient=evilcraft:dark_brick	-

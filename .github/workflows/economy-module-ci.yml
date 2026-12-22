@@ -1,9 +1,14 @@
-name: Economy Module CI (exact pins, no game boot)
+name: Economy selected source or release CI (exact pins, no game boot)
 
 on:
   pull_request:
     paths:
       - 'compat/economy/**'
+      - 'manifest/first-party-runtime.json'
+      - 'docs/qa/provider-refresh-20261204.json'
+      - 'scripts/verify_extracted_products.py'
+      - 'tests/test_extracted_scroll_ownership.py'
+      - 'scripts/first_party_runtime.py'
       - 'mods/*.pw.toml'
       - 'index.toml'
       - 'pack.toml'
@@ -14,7 +19,46 @@ permissions:
   contents: read
 
 jobs:
+  selection:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify Curious Scroll paired ownership fixtures
+        run: python3 -m unittest discover -s tests -p 'test_extracted_scroll_ownership.py' -v
+      - id: mode
+        run: echo "mode=$(python3 scripts/verify_extracted_products.py mode)" >> "$GITHUB_OUTPUT"
+  released-products:
+    needs: selection
+    if: needs.selection.outputs.mode == 'release'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retain pack-owned Economy and recipe checks
+        run: |
+          git fetch --no-tags origin '+refs/heads/*:refs/remotes/origin/*'
+          python3 scripts/validate_integration_sources.py --strict-overrides
+          python3 scripts/validate.py
+          python3 scripts/validate_progression_gates.py
+          python3 scripts/validate_b19_gateways.py
+          python3 scripts/verify_emc_coverage_audit.py
+      - name: Verify reviewed released Economy and Progression pair
+        run: python3 scripts/verify_extracted_products.py verify
   compile-and-test:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

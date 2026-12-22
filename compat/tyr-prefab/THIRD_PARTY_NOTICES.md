@@ -1,0 +1,1 @@
+Tyr Prefab interoperates with Prefab (WuestMan, Kaojinn), MIT, https://github.com/Brian-Wuest/MC-Prefab . It does not redistribute the upstream JAR, textures or structure payloads. The source contains independently authored adapters calling native methods; the native dependency remains separate.

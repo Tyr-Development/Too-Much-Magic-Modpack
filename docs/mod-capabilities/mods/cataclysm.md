@@ -1,6 +1,6 @@
-# L_Ender's Cataclysm — exact-release Atlas, passes 1–2 (research in progress)
+# L_Ender’s Cataclysm 3.33 — native progression and quest map
 
-Tracks #410. Independent parent-mod research after BetterEnd #958; no dependency on its unmerged files. Writer: Atlas continuation, 2026-11-30. Target test/full-integration; only this dossier and eventual quest map/evaluation, no shared-index edits. Existing integrated [Goety Cataclysm dossier](goety-cataclysm.md) / #856 covers the distinct addon 1.8.4, not native Cataclysm. Do not double-count addon rituals, thralls or Fabricator as parent capabilities.
+Tracks #410 and #820. The December 22 synthesis and [evaluation](cataclysm-evaluation.md) below supersede the open questions in the November field notes where evidence is available. The [Goety addon](goety-cataclysm.md) owns its rituals, thralls and Fabricator.
 
 ## Provenance and offline evidence
 * [Cataclysm 3.33](https://drive.google.com/file/d/1OjX5SiGs7jqA-7N0NxYFGyey-_O0b4p5/view), actual mounted L_Ender's Cataclysm 1.21.1-3.33.jar, 73,375,667 bytes, computed SHA512 289f6e8364a6e432f34803a47cff8381899a1df0fdc675170323b43fd1c09579b1320d8b4e0de5df65c609b738d450c13c89e240d6d79f607888da26b7724947 matches mods/l_enders-cataclysm.pw.toml, Modrinth46KJle7n/PsPYpoCC. Python zipfile.testzip returned None. 4236 entries, 1313 classes. Native metadata Minecraft1.21.1, NeoForge>=21.1.0, Curios>=9.2.2+1.21.1, Lionfish API3.1 required.
@@ -86,9 +86,6 @@ Actual native Curios player slots: head, necklace, rings, waist, talisman, hands
 | trade_economy | loot not trades, no independent trade system yet |
 | progression_tiers | independent branches and cross-boss fusion, all-eight kill challenge |
 
-## Handoff
-Pass1 exact two JAR hashes/CRC, 22 targeted disassemblies, native census/21 advancement paths, eight boss routes and base HP, all eight fusion recipes and nine smithing transformations, actual altar thresholds and respawner core, Curios tags and companion candidates. Pass2 trace each boss combat phase/damage caps/long-range protections, summon/death respawn and native defaults, locator cost, real advancement kill conditions and reward attribution. Pass3 equipment numbers, item cooldowns/charges, Curios, pets and any real storage, effects and death rescue, trap/loot/resource mechanics. Pass4 complete instructional graph and 11-domain evaluation; no premature score. No runtime/quest/config/balance/build changes. Status needs-research; shared Atlas index left to designated integration writer on completion.
-
 ## Pass 2 — boss damage gates, activation and repeatability (2026-11-30)
 
 Reopened both mounted exact pinned archives, computed SHA512 matches both pass1 pins, zipfile.testzip returned None for both. Reused the twelve actual boss disassemblies from pass1 (/tmp/cm1), generated 40 additional nonempty javap -c -p listings in /tmp/cm2: DungeonEyeItem, Eye_Of_Dungeon_Entity, Boss_Respawn_Spawner_Block, Necklace_Of_The_Desert, LLibrary_Boss_Monster, IABoss_monster, Animation_Monsters and animation ancestors, altar blocks, Cursed_Tombstone_Block and Cursed_tombstone_Entity, EMP block/entity, CommonConfig cap/respawner and eight boss sections, CMCommonConfig twelve encounter sections and Blocks. Selected methods examined, not all AI timing exhaustive. All21 actual advancement requirement groups, sacrifice/archaeology and relevant mob loot JSONs and native damage tags reread. Native defaults (not effective loaded TMM values).
@@ -140,5 +137,46 @@ Ignis / Leviathan: distinct existing altar route, no respawner flag in their con
 
 Maledictus: AfterDefeatBoss reconstructs Cursed Tombstone at saved home, facing restored (vertical fallback north), no eye cost/respawner flag. Tombstone BE increments summonCooldownProgress until CursedTombstoneCooldown*1200; native default1 ->1200 loaded ticks (60s). Sets POWERED when ready. Right-click powered unlit tombstone sets LIT, no item debit. Summoning animation increments tickCount, actual creation and home assignment, clear limited 3x3x6 tagged-restricted overhead area, destroys tombstone after success. Restored tombstone can be reused after cooldown. Teach wait until ready, interact, stand clear. Exact animation length not conflated with one-minute cooldown. All routes native and source-backed, effective loaded config and first-kill duplicate handling separate.
 
-### Handoff
-Pass2 closes shared damage mechanism, eight branch-specific meaningful damage gates, reusable eyes, five consumable-key respawners plus two altar routes and tombstone cooldown, actual archaeology and sacrifice loot. 40 new listings, two exact hashes/CRC, all21 advancement criteria/requirements rechecked. Pass3: equipment/Curios damage/cooldowns/charges, native pets and actual inventories/storage, Cursium revive settlement, blessing and effect values, EMP/traps and loot/resources. Pass4: significant remaining acquisition details, all21 native displayed advancement IDs and source lesson DAG, independent eleven-domain evaluation. No gameplay, config, balance, quest, build or smoke changes. Actual TMM boss overrides, claims, repeat kill receipts and damage providers remain specific downstream integration questions. Status needs-research.
+## Pass 3 — what the player can actually do
+
+Reopened the pinned Drive archive on 2026-12-22. Verified the SHA-512 above against the Packwiz pin at 390a32e, checked ZIP integrity and compared native advancement criteria, templates, recipes and compiled handlers. These observations are from source data and bytecode. Timing assumes normal ticks. Native defaults still need a loaded pack check.
+
+### Start a fight, keep the arena
+
+* The_Harbinger_Entity.mobInteract takes one Nether Star in survival if the machine is inactive, saves its home and heals it. Prepare the EMP first. EMP_Block checks neighbor power. Its block entity advances to 15 under power while available, marks overload and deals EMP damage to living targets in the box extending five blocks each way. Stand outside it and time the signal for the boss. The death laser and existing stun are exceptions. Do not count on sustained pulses.
+* Scylla_Entity.mobInteract starts the dormant encounter, records home and heals her. No matching item debit. Clawdian is a separate hunt. In Cursed_Pyramid_Structure.Piece the necklace marker creates suspicious sand with the necklace archaeology table. The marker occurs in lower1, lower3, upper1 and upper3 template files. Brush intact sand, never mine it. No single absolute coordinate follows from a rotated piece.
+* The pack extends the Citadel biome selector with nine BetterEnd entries in kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ruined_citadel_biomes.json. These are eligible search areas. No specific generation rate follows. Preserve altars, home locations and archaeology sites.
+
+### From a boss drop to a working tool
+
+1. Unpack a Witherite Block into nine ingots. Six go across the top and bottom of the Mechanical Fusion Anvil recipe. Flank an ordinary anvil with redstone blocks in the middle. WeaponfusionMenu.onTake shrinks the input slots on collection. Use the ordered pairs above. Reserve spare bases and pick the result before committing. A Gatling plus this workstation fits the nine ingots. Laser_Gatling.use, findAmmo and onUseTick check usability, fire during use and consume one redstone for a survival reload when depleted.
+2. Gauntlet_of_Guard.onUseTick manipulates nearby living entities in an expanded box. Test the pull away from allies. Tidal_Claws.use launches a hook and Astrape.releaseUsing checks charge before throwing. Test a short grapple above water first. Inspect control bindings for armor abilities. Separate the vanilla smithing recipe for Monstrous Helm from the converted armor templates. Keep spare vanilla templates before converting.
+3. Cursium is a limited rescue. ServerEventHandler.DeathEvent excludes invulnerability-bypassing damage. A successful server check of the equipped Cursium Chestplate with neither Ghost Form nor Ghost Sickness cancels death and sets health to 5 HP, grants 200 ticks of fire resistance and 100 of Ghost Form. EffectGhostForm applies 7,200 ticks of sickness at normal expiry. Leave combat immediately. Other mods’ death handlers, effect removal and actual cooldown interaction require playtesting.
+4. Sunken City temple2 includes the Altar of Amethyst. Feed ordinary Amethyst Crab Meat from the Lush Caves nest into it. The 120-tick blessing recipe drops prepared meat when done. Eating supplies 1,800 ticks of blessing. EffectBlessing_Of_Amethyst clears Darkness, Abyssal Burn and Abyssal Fear while active. The separate Altar of Abyss takes the expensive summoning offering.
+5. Native Curios tags above identify equipment candidates. Sturdy_Boots.canWalkOnPowderedSnow returns true. Test actual slot availability and surface behavior in TMM. Keep cosmetic heads, hand equipment, armor and temporary effects distinct. Incidental stats and precise pack cooldowns should come from live tooltips. No player acquisition path established for a temporary Ignited Sword companion. Do not require it.
+
+### Companions and storage
+
+* Use a Netherite Effigy, then a Lava Power Cell on the Ministrosity. An owner interacting normally without a bucket opens storage and makes it sit. MinistrostiyMenu exposes three rows of five beginning at internal index two. The 17-entry inventory does **not** mean 17 player slots. Sneak to bypass the opener when feeding coal to a hurt pet. Its handler heals five HP. Test one inexpensive stack and retrieve it before moving the animal.
+* Use the dropped Remnant Skull to call a Modern Remnant, then feed a Sniffer Egg. Both pet handlers have tame-event and bucket paths. Keep the skull separate from the necklace used to wake the boss.
+* Place an Abyssal Egg where the baby can reach water and let its scheduled cracks finish. The egg creates a Baby Leviathan. Take a supply of tropical fish, up to 30 for its escalating tame check. The handler supports bucket pickup. Check owner, health, contents and bucket persistence before trusting valuables. No recovery after permanent loss is assumed.
+* In TMM the Ancient Eldritch Miner ritual also **spends** an Abyssal Egg and a Cursium Ingot alongside a Heart of the Deep and Soul Crystal from Deeper and Darker. See kubejs/data/occultism/recipe/ritual/misc_miner_ancient_eldritch.json for the complete bill. Set aside those four before hatching, smithing or spending spares. The miner is optional.
+
+## Pass 4 — walkthrough and detection map
+
+Use the native Advancements tab for personal credit and the recipe viewer for exact ingredients and alternatives. No native manual required. Each row is an independent entry point. The right column names native paths under `cataclysm`. The questbook can demonstrate the craft, feeding and tactical lessons independently. Use small personal XP and supplies. Keep old overview IDs. No eye, star, boss drop, ritual part or automatic kill is a quest prize.
+
+| Route and setup | Practice and next decision | Native advancement paths |
+|---|---|---|
+| A crafting table and one eye recipe | Read the map, throw a locator, keep it for a rematch | root |
+| Void, End | Citadel, Golem for core, Guardian for gauntlet, choose fusion | find_ruined_citadel, kill_ender_golem, kill_ender_guardian |
+| Monstrous, Nether | Blacksmith, wake and hit the head, split forge and pet uses | find_soul_black_smith, kill_monstrosity |
+| Flame, Nether | Arena, Revenant ashes, altar, counter, budget three ingots | find_burning_arena, kill_revenant, kill_ignis |
+| Mech, underground | Factory, EMP setup, star, powered phase, anvil | find_ancient_factory, kill_harbinger |
+| Abyss, deep ocean | City, two different altars, flooded fight, egg decision | find_sunken_city, kill_leviathan |
+| Desert, brush | Pyramid, dig carefully, necklace, charge, pet and bottle | find_cursed_pyramid, kill_remnant |
+| Curse, snowy plains | Prison, tombstone, fight, recovery gear or ritual | find_frosted_prison, kill_maledictus |
+| Storm, warm ocean | Acropolis, independent Clawdian and Scylla encounters, storm weapons | find_acropolis, kill_clawdian, kill_scylla |
+| Eight principal personal kills | Check missing criteria, repeat only what is useful | kill_all_bosses |
+
+All 21 displayed definitions inspected. Root detects a crafting table in inventory and can precede the book. Use it as background orientation only. The eight-location predicates check structures. Eleven individual kills and the all-eight challenge use player kill criteria. The challenge has eight separate required groups. Loot, assists and story order are poor substitutes. Exercise credited and uncredited co-op players, previously earned advancements, disabled respawns and effective tag, recipe and slot behavior in a disposable authorized candidate. No gameplay, runtime test or build in this research change.

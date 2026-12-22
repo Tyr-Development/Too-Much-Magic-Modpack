@@ -43,6 +43,7 @@ PROVIDERS = {
     "projecte_energy": "projecte-energy-converters",
     "jade": "jade",
     "titanium": "titanium",
+    "prefab": "prefab",
 }
 VALID_VERSION = re.compile(r"^[0-9A-Za-z][0-9A-Za-z.+_-]*$")
 ID = re.compile(r"^[a-z][a-z0-9_]*$")
@@ -181,6 +182,47 @@ def load_selected_modules(root: Path) -> dict[str, dict]:
     return result
 
 
+def fetch_missing_selected_providers(root: Path, provider_dir: Path, fetch=None):
+    """Resolve only native dependencies of selected first-party JARs.
+
+    Never depend on Economy's legacy compile classpath having populated the
+    provider directory. Existing wrong bytes fail closed, not redownload.
+    """
+    if fetch is None:
+        from download_mods import fetch_verified
+        fetch = fetch_verified
+    pins = pinned_paths(root)
+    modules = load_selected_modules(root)
+    needed = {}
+    for consumer, metadata in modules.items():
+        for dep in metadata.get("dependencies", {}).get(consumer, []):
+            mod_id = dep.get("modId")
+            if mod_id in {"minecraft", "neoforge"} or mod_id in modules:
+                continue
+            slug = PROVIDERS.get(mod_id)
+            if slug is None:
+                raise ClosureError(f"Unmapped first-party dependency {consumer} -> {mod_id}")
+            if slug not in pins:
+                if dep.get("type", "required") == "required":
+                    raise ClosureError(f"Required provider is not selected in Packwiz: {consumer} -> {mod_id}")
+                continue
+            needed[mod_id] = pins[slug]
+    provider_dir.mkdir(parents=True, exist_ok=True)
+    for mod_id, path in sorted(needed.items()):
+        pin = tomllib.loads(path.read_text(encoding="utf-8"))
+        filename = pin.get("filename")
+        if not isinstance(filename, str) or filename != Path(filename).name or "\\" in filename or not filename.lower().endswith(".jar"):
+            raise ClosureError(f"Unsafe selected provider filename: {mod_id}")
+        dest = provider_dir / filename
+        if not dest.exists():
+            data = fetch(pin)
+            lock = pin["download"]
+            if hashlib.new(lock["hash-format"], data).hexdigest() != lock["hash"].lower():
+                raise ClosureError(f"Wrong fetched pinned bytes for {mod_id}: {filename}")
+            dest.write_bytes(data)
+        load_pin(path, mod_id, provider_dir)
+
+
 def collect(root: Path, provider_dir: Path) -> list[tuple[str, str, str, str, str, str]]:
     """Return (consumer, side, dependency, type, range, native_version) pairs.
 
@@ -246,7 +288,11 @@ def main() -> None:
     parser.add_argument("--providers-dir", type=Path, required=True,
                         help="Already downloaded, hash-verified provider JAR directory")
     parser.add_argument("--pairs-out", type=Path, required=True)
+    parser.add_argument("--fetch-missing", action="store_true",
+                        help="Fetch only selected first-party native dependency pins; no roster assembly")
     args = parser.parse_args()
+    if args.fetch_missing:
+        fetch_missing_selected_providers(args.root.resolve(), args.providers_dir.resolve())
     pairs = collect(args.root.resolve(), args.providers_dir.resolve())
     lines = ["\t".join(p) for p in pairs]
     args.pairs_out.write_text("\n".join(lines) + "\n", encoding="utf-8")

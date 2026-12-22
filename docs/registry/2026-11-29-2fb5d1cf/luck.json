@@ -1,0 +1,441 @@
+{
+  "case": "LUCK-A01",
+  "status": "PARTIAL custom-code review; effective runtime formula tables observed and mapped by provider namespace",
+  "coverage_denominator": 400,
+  "limits": [
+    "Includes nested containers and vanilla control. Provider != one mod.",
+    "A context being passed is not a consumed Luck outcome. Custom getLuck methods can be unrelated.",
+    "No formula witness is not proof of no Luck consumer. Reflection/mappings/inherited code need review.",
+    "Formula weights are conditional pool weights, not unconditional drop probabilities.",
+    "Raw layers are preserved; enabled pack order, generated tables and KubeJS overrides need live capture."
+  ],
+  "provider_classifications": {
+    "unknown": 394,
+    "positive_native_custom_consumer": 1,
+    "positive_context_and_quality_tables": 2,
+    "positive_native_dynamic_table_injection": 1,
+    "positive_static_table_consumer_route_unresolved": 1,
+    "positive_vanilla_control": 1
+  },
+  "loot_formula_counts_by_evidence": {
+    "runtime_observed_serialized_table": 670,
+    "bundled_static_definition": 198
+  },
+  "providers_index": {
+    "entries": 400,
+    "shards": [
+      {
+        "path": "research/luck-providers/all/0000.json",
+        "entries": 128,
+        "bytes": 148306,
+        "sha256": "e1433854ca04d0353cd05cdbcd588cbb0af3101bca96e783aa41554771f13b73",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-providers/all/0001.json",
+        "entries": 128,
+        "bytes": 129430,
+        "sha256": "b50b2b95b00f9f1b8b721b918d711419e2797a7ef9c08cf6916710132f46b9fc",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-providers/all/0002.json",
+        "entries": 94,
+        "bytes": 90653,
+        "sha256": "3aa7eacf04f9166377097d9e86d70acefdcfd807e7cf0fed1b317a2706b66f00",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-providers/all/0003.json",
+        "entries": 50,
+        "bytes": 257199,
+        "sha256": "ea6a0e1557246271a89e519f898560739ea5e8a4e6a230dba872f80ef58121de",
+        "oversized_single_record": false
+      }
+    ]
+  },
+  "schema_version": 2,
+  "loot_formulas_index": {
+    "entries": 868,
+    "shards": [
+      {
+        "path": "research/luck-tables/aether/0000.json",
+        "entries": 21,
+        "bytes": 11432,
+        "sha256": "3a81e000d0b51365c70805973d744b99f784ba9832f78d29d02f286da4fc4173",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/alexscaves/0000.json",
+        "entries": 16,
+        "bytes": 8558,
+        "sha256": "f6bd9930fd6cff96b3400f4e34f653d5791d1611e464e33dc566f68bca2f1ea2",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/apotheosis/0000.json",
+        "entries": 14,
+        "bytes": 40592,
+        "sha256": "64f231cd70bba39c5f1fb9165265354cff0b81cc425c8e6be2f154a2d24c0be9",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/apothic_enchanting/0000.json",
+        "entries": 6,
+        "bytes": 10708,
+        "sha256": "7381887102384edb281fa957d5434f7d743468b651262b57cb1a79191b615adf",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/aquaculture/0000.json",
+        "entries": 2,
+        "bytes": 1932,
+        "sha256": "6c5cc08f15cd53ae5b28edb2c5de45a0c15f19e467a3da7afe8fd9a5fa1d779b",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/aquamirae/0000.json",
+        "entries": 11,
+        "bytes": 5404,
+        "sha256": "f8810ca406e5739d00bdd3e6571f5b8137829d59a2168a7c3291c565bc80c9f3",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/ars_additions/0000.json",
+        "entries": 3,
+        "bytes": 1591,
+        "sha256": "e1208204068b9ae052ac36b954b3512fe031cd79f1d4c443d31376f0fd7dfdb2",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/artifacts/0000.json",
+        "entries": 42,
+        "bytes": 22590,
+        "sha256": "39063ea9f684c3d647bfc5611760b0e3ac09dc5771cd2c3d82886d06f8e85597",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/astralsorcery/0000.json",
+        "entries": 4,
+        "bytes": 1990,
+        "sha256": "a6695af229bec0285aa0514aee3028e1649611f74c73e35fdf8103de60bad959",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/beachparty/0000.json",
+        "entries": 8,
+        "bytes": 4247,
+        "sha256": "ee076b1791b54221230003eedd2c231b75977a0bd5d4207221745b7c2ab13bf3",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterdeserttemples/0000.json",
+        "entries": 10,
+        "bytes": 5308,
+        "sha256": "2b9f3c4fb8125f332f42f80f7255c2e1b2c5ea9d84956e967ba64a8e8e22e9e0",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterdungeons/0000.json",
+        "entries": 8,
+        "bytes": 4333,
+        "sha256": "8ca528a7322d32f869d723e6fa6f3c41b3255fabea705f6f1ff730e609eb4bd7",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterend/0000.json",
+        "entries": 10,
+        "bytes": 5278,
+        "sha256": "b060882d6e7a30a7e1c9659acc01fde129272eaea34a3d616037635c51caf3c9",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterfortresses/0000.json",
+        "entries": 9,
+        "bytes": 4737,
+        "sha256": "1c0c92b108450580020108170d981623259d2d88815565b5bdb666c393ca4571",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterjungletemples/0000.json",
+        "entries": 2,
+        "bytes": 1064,
+        "sha256": "6dd4513694bde82774c0965158ac32201eb1839c3f1d292561734b880cacd865",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betteroceanmonuments/0000.json",
+        "entries": 1,
+        "bytes": 544,
+        "sha256": "0da67e3fa3165724d9eeb6a6a2891dfe6c2ef9471560836c5ea1beb12120b2e1",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterstrongholds/0000.json",
+        "entries": 10,
+        "bytes": 5286,
+        "sha256": "e652fb17d8aa30910f3951abad234fd7f368fbeaae1cba0d2d6efa33bc07ba2e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/betterwitchhuts/0000.json",
+        "entries": 1,
+        "bytes": 526,
+        "sha256": "5e387bf598e78c11eb83b5673957b8861481ccd4c2cedcfb3aabfa90400c7efd",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/born_in_chaos_v1/0000.json",
+        "entries": 2,
+        "bytes": 1007,
+        "sha256": "51ecc0a7c79f379a39451f1c1f858dcba5c1ba76c4a8b9f49d83bcb286d67d67",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/botania/0000.json",
+        "entries": 2,
+        "bytes": 972,
+        "sha256": "3972154bd88c01c949b32d8a2e484f538555e9cc16d11d0567fea8cfd938decc",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/brewery/0000.json",
+        "entries": 6,
+        "bytes": 3212,
+        "sha256": "e00eb2bc185fa5816002b92c02dc2a7fec95fe4f5b53efb73e846740177b3910",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/cataclysm/0000.json",
+        "entries": 6,
+        "bytes": 3182,
+        "sha256": "a546c426d7641047f16aedbf0da17c77f3a75371045b59b6d1126b1d1cd8f308",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/deeperdarker/0000.json",
+        "entries": 6,
+        "bytes": 3224,
+        "sha256": "453aee93cd11401a6dac147cff83ae42646da4d749440ee7532e019a67d472bd",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/dragonsurvival/0000.json",
+        "entries": 11,
+        "bytes": 8244,
+        "sha256": "8f6735a9f577051bfa66d6f83d0cc22bfa4a78fa368a5ffd15e89217e32f9ac1",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/dungeoncrawl/0000.json",
+        "entries": 9,
+        "bytes": 4710,
+        "sha256": "0f012a44ad1610c373c0bf3280b0df5c1efee541a70969e427bb58ae8fd221f8",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/dungeonsdelight/0000.json",
+        "entries": 2,
+        "bytes": 2123,
+        "sha256": "161ec1fc5db2658393e993a028940dc9077b0c95063958f156d2ad1003e11544",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/eidolon_repraised/0000.json",
+        "entries": 3,
+        "bytes": 1597,
+        "sha256": "d490019c0a7970704d99378872ee41f38ce53d333b9bdd5fb9c8d179a9c0b750",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/enigmaticlegacyplus/0000.json",
+        "entries": 15,
+        "bytes": 8256,
+        "sha256": "3a3a3931920ce50cb109f232ee5e729797959c2226c7fe8f6ad24f79514f4ee5",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/eternal_starlight/0000.json",
+        "entries": 7,
+        "bytes": 4637,
+        "sha256": "8e7043103a49018fbab07eea31a76aa224a6bcaa4ebb77cebc30a4432f09905e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/farmersdelight/0000.json",
+        "entries": 14,
+        "bytes": 7542,
+        "sha256": "25fd4b9b6bbce5d3130aa4db48bd4173b53f4163b46166cc8a14cd048da90006",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/forbidden_arcanus/0000.json",
+        "entries": 7,
+        "bytes": 3875,
+        "sha256": "6a8e3d4d5132c9f65902844b611fdc01784bb2816b212452ece64c7d4c5a7c45",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/goety/0000.json",
+        "entries": 61,
+        "bytes": 31164,
+        "sha256": "c959cd97823107c3baf6892805bf5f40bda7168d9ece2e0c0cf6368a940ec0f3",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/graveyard/0000.json",
+        "entries": 34,
+        "bytes": 26454,
+        "sha256": "f2bb8ff2de7b880ecbfe39ab61006fae6c6f1cae675cc85f4f843300d0d295b6",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/hexerei/0000.json",
+        "entries": 6,
+        "bytes": 3170,
+        "sha256": "74e3e7cdd4dccd357bec6c3c0bdfa68a07e42db5c937d7aa5eacdb2661c4b889",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/irons_spellbooks/0000.json",
+        "entries": 120,
+        "bytes": 78264,
+        "sha256": "0609d131b9e5d06b087dd745b0bab8130954dfaa73f0168ea1c17f30870b0863",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/lavafishing/0000.json",
+        "entries": 4,
+        "bytes": 3976,
+        "sha256": "9360367d90f4cc06e0593b199b807233e361e14d41a75b2abc4f7bc14eef62ac",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/lootr/0000.json",
+        "entries": 1,
+        "bytes": 517,
+        "sha256": "02fd031a1ef78f9ede34bc7da7f07a63b26390ef8a9d77fd80a8b515e96c0dc2",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/minecraft/0000.json",
+        "entries": 81,
+        "bytes": 53714,
+        "sha256": "64f54910c2df9cbe0cd6019feb3fb0031b53d65d949ec5e1fc8384ff5f1d3e72",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/mowziesmobs/0000.json",
+        "entries": 2,
+        "bytes": 1068,
+        "sha256": "97e51b093190bea853f5d1ddf277ecb9bbeac103d2e08c7402cd9ad945982ba9",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/mynethersdelight/0000.json",
+        "entries": 2,
+        "bytes": 1087,
+        "sha256": "990fe7fe59b8f1b3d3a9269dae72607038834f208b1a29b768cb967fd2396715",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/neovitae/0000.json",
+        "entries": 41,
+        "bytes": 99861,
+        "sha256": "29ba16fe3615fb472a7a9093ab52eaf9d7eee64e283465ad1a42debeca2de9a6",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/netherdepthsupgrade/0000.json",
+        "entries": 6,
+        "bytes": 5164,
+        "sha256": "e4abe7fd61468850d641f7afb2858e7bc1fa1cc71873ca4be266a4ca9688f80e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/pastel/0000.json",
+        "entries": 128,
+        "bytes": 88696,
+        "sha256": "987a338c79e9bb21fcfe27b776353977b875df848a36ba22e79089c8e9e4d970",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/pastel/0001.json",
+        "entries": 2,
+        "bytes": 942,
+        "sha256": "43dd039b96b0ae5c5556be8d04cb3dc16fe67fb64e3b4945ece2ddf6b92fdffb",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/reliquary/0000.json",
+        "entries": 11,
+        "bytes": 5906,
+        "sha256": "2faba4f12715c112d30601061718e2fdf581b7ab43cab0085b6914f615c6ade5",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/ribbits/0000.json",
+        "entries": 6,
+        "bytes": 3129,
+        "sha256": "7eece8cdeb28d48c218afaa819490d94a46656db8207ead10727fd3e6036cf3d",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/sons_of_sins/0000.json",
+        "entries": 2,
+        "bytes": 1196,
+        "sha256": "f3cea892943ef604e2db7de859bb41e7457578b4dff965dce074f3016766bde6",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/swem/0000.json",
+        "entries": 3,
+        "bytes": 1623,
+        "sha256": "e91f42f6c3225b1db3804b31053840bf0626d719712c357576ded3782273a369",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/the_bumblezone/0000.json",
+        "entries": 48,
+        "bytes": 61646,
+        "sha256": "99093fccbaf5c503a1f530f1124b4ece48b04d44785fa26631c9f56e3d733981",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/theaurorian/0000.json",
+        "entries": 16,
+        "bytes": 10399,
+        "sha256": "0777de335cfc46dddf95222c136728b0bd76b640a1248432701cdc245d95ea96",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/twilightforest/0000.json",
+        "entries": 15,
+        "bytes": 7888,
+        "sha256": "0c0c6cf936c019682070768ba37345ae300dd900f3d9cd370b482cfe636ba669",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/voidscape/0000.json",
+        "entries": 1,
+        "bytes": 533,
+        "sha256": "1499fc1e03b0b48e54eaced25ee1356ac263b3f45c76f051903c6826ada5dd9c",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/wardentools/0000.json",
+        "entries": 8,
+        "bytes": 4287,
+        "sha256": "d82574166a4d34bf4c729b04d0da971eb62ea780d638b02452010a720e515dd6",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/luck-tables/witchery/0000.json",
+        "entries": 2,
+        "bytes": 1046,
+        "sha256": "160c65ec29533ee206de0b5ce7449f41dbe20a58cbb3dd1417558853eeea2087",
+        "oversized_single_record": false
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "comment": "Owner-approved 2026-11-18 complete rarity progression, Gem Dust 64 (half common Cracked 128), Godforged Pearl Mithril parity. Retain native salvage; verify final Mithril parity. Component-specific gem pricing owned by #350.",
+  "comment": "Owner-approved 2026-11-18 complete rarity progression, Gem Dust 64 (half common Cracked 128), Godforged Pearl Mithril parity. Retain native salvage; verify final Mithril parity. Component-specific gem pricing owned by #350. Owner 2026-11-30: Malice high positive EMC, Arcane Sands parity. Supremacy excluded by ApprovedExclusionsMapper.",
   "values": {
     "before": [
       {
@@ -31,6 +31,18 @@
         "type": "projecte:item",
         "id": "apotheosis:godforged_pearl",
         "emc_value": 37753920
+      },
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:sigil_of_malice",
+        "emc_value": 1179648
+      }
+    ],
+    "after": [
+      {
+        "type": "projecte:item",
+        "id": "apotheosis:sigil_of_malice",
+        "emc_value": 1179648
       }
     ]
   }

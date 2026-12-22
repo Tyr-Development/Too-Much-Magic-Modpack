@@ -3,12 +3,13 @@
 import json, tomllib
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
+from pin_next_test_mods import DRAGON_FILE_ID, MODRINTH, verify_existing_pins
 REQUIRED = {
-    "dragon-survival": ("both", "9539454"),
-    "comforts": ("both", "3kpPjcTc"),
-    "colorful-hearts": ("client", "us0gze50"),
+    "dragon-survival": ("both", str(DRAGON_FILE_ID)),
+    **{mod_id: (side, release) for mod_id, project, release, version, side in MODRINTH},
 }
 def run(root=ROOT):
+    verify_existing_pins(root)
     mods = {m["id"]:m for m in json.loads((root/"manifest/mods.json").read_text())["mods"]}
     index = tomllib.loads((root/"index.toml").read_text())
     paths = {x["file"] for x in index["files"]}

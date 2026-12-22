@@ -7,10 +7,51 @@ aid; it does not prove that consuming a particular food works in-game.
 from __future__ import annotations
 
 import argparse
+import hashlib
+import tomllib
 import re
 import subprocess
 import zipfile
 from pathlib import Path
+
+from download_mods import ROOT, source_urls
+
+# Stable Packwiz paths and project identities, not release filenames.
+AUDIT_PINS = {
+    'mods/just-another-witchery-remake.pw.toml': 'LCO8KZvC',
+    'mods/jawr-forbidden-magic.pw.toml': 'pitZv4pV',
+}
+
+
+def resolve_pins(root: Path) -> list[dict]:
+    index = tomllib.loads((root / 'index.toml').read_text(encoding='utf-8'))
+    pins = []
+    for path, project in AUDIT_PINS.items():
+        entries = [entry for entry in index['files'] if entry.get('file') == path]
+        if len(entries) != 1 or entries[0].get('metafile') is not True:
+            raise ValueError(f'Expected exactly one indexed mod metafile: {path}')
+        pin = tomllib.loads((root / path).read_text(encoding='utf-8'))
+        if pin.get('side', 'both') not in ('both', 'server'):
+            raise ValueError(f'Not a server mod: {path}')
+        if pin.get('update', {}).get('modrinth', {}).get('mod-id') != project:
+            raise ValueError(f'Unexpected provider identity: {path}')
+        source_urls(pin)  # reuse downloader filename, origin and digest checks
+        pins.append(pin)
+    if len({pin['filename'] for pin in pins}) != len(pins):
+        raise ValueError('Duplicate audit JAR filename')
+    return pins
+
+
+def resolve_installed_jars(root: Path, mods_dir: Path) -> list[Path]:
+    jars = []
+    for pin in resolve_pins(root):
+        jar = mods_dir / pin['filename']
+        with jar.open('rb') as handle:
+            actual = hashlib.file_digest(handle, pin['download']['hash-format']).hexdigest()
+        if actual.lower() != pin['download']['hash'].lower():
+            raise ValueError(f'Installed audit JAR hash mismatch: {jar.name}')
+        jars.append(jar)
+    return jars
 
 KEYWORDS = re.compile(r"(food|hunger|exhaust|eat|consum|lycan|werewolf|wolf|lich|"
                       r"vampir|blood|soul|undead|mixin|player)", re.I)
@@ -81,12 +122,17 @@ def inspect(jar: Path, folder: Path, limit: int) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("jars", type=Path, nargs="+", help="exact pinned JAWR .jar files")
+    parser.add_argument("jars", type=Path, nargs="*", help="explicit JARs for independent research")
+    parser.add_argument("--pack-root", type=Path, default=ROOT)
+    parser.add_argument("--mods-dir", type=Path, help="resolve and verify exact indexed server JARs")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=80)
     args = parser.parse_args()
     if args.limit < 1 or args.limit > 250:
         parser.error("--limit must be between 1 and 250")
+    if bool(args.jars) == bool(args.mods_dir):
+        parser.error('specify either explicit JAR paths or --mods-dir')
+    jars = resolve_installed_jars(args.pack_root, args.mods_dir) if args.mods_dir else args.jars
     args.output.mkdir(parents=True, exist_ok=True)
     parts = [
         "# JAWR / Forbidden Magic hunger and food bytecode inventory",
@@ -95,7 +141,7 @@ def main() -> None:
         "Run disposable-world tests separately for vanilla, modded, lycan and lich states.",
         "",
     ]
-    for jar in args.jars:
+    for jar in jars:
         parts.append(inspect(jar, args.output, args.limit))
         parts.append("")
     report = args.output / "jawr-food-bytecode-inventory.md"

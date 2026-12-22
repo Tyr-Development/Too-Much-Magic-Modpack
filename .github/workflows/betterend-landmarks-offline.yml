@@ -1,0 +1,25 @@
+name: BetterEnd landmark compatibility (offline)
+on:
+  pull_request:
+    paths:
+      - 'kubejs/data/dragonsurvival/tags/worldgen/biome/is_treasure_end_spawn.json'
+      - 'kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ruined_citadel_biomes.json'
+      - 'kubejs/data/goety/tags/worldgen/biome/has_structure/final_terminal.json'
+      - 'scripts/validate_betterend_landmarks.py'
+      - '.github/workflows/betterend-landmarks-offline.yml'
+permissions:
+  contents: read
+jobs:
+  landmark-tags:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate_betterend_landmarks.py
+      - name: Verify five exact pinned archives (no Minecraft boot)
+        run: python scripts/validate_betterend_landmarks.py --verify-jars

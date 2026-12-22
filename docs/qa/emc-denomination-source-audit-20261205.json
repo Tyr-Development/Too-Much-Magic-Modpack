@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "base": "be7e88b61f6332316c79919bb7f58fb2c9f85f88",
+  "donor": "b90c7a6e0aa0288ae9108e3469f6a2c4ea4119b0",
+  "released_economy_source": "30f2601b832d8c9fb715c3423854d86943109404",
+  "approved_residual": "Malice before/after base 1179648, Supremacy explicit zero trophy; retain existing scroll/doc exclusions, no donor Java",
+  "conversion_scan": [
+    {
+      "path": "kubejs/data/projecte/pe_custom_conversions/defaults.json",
+      "anchors": 210,
+      "positive_integer_anchors": 209,
+      "special_values": [
+        "free"
+      ]
+    },
+    {
+      "path": "kubejs/data/projecte/pe_custom_conversions/metals.json",
+      "anchors": 60,
+      "positive_integer_anchors": 60,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/apotheosis_materials.json",
+      "anchors": 8,
+      "positive_integer_anchors": 8,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/chaos_shards.json",
+      "anchors": 4,
+      "positive_integer_anchors": 4,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json",
+      "anchors": 3,
+      "positive_integer_anchors": 3,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/draconium.json",
+      "anchors": 5,
+      "positive_integer_anchors": 5,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/ember_soul_fuel.json",
+      "anchors": 4,
+      "positive_integer_anchors": 4,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/exotic_material_roots.json",
+      "anchors": 9,
+      "positive_integer_anchors": 9,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/exotic_metals.json",
+      "anchors": 31,
+      "positive_integer_anchors": 31,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/forbidden_arcanus_essence_items.json",
+      "anchors": 4,
+      "positive_integer_anchors": 4,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/hex_media_items.json",
+      "anchors": 1,
+      "positive_integer_anchors": 1,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/malum_organic_roots.json",
+      "anchors": 7,
+      "positive_integer_anchors": 7,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/malum_spirits.json",
+      "anchors": 9,
+      "positive_integer_anchors": 9,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/mineral_roots_batch7.json",
+      "anchors": 50,
+      "positive_integer_anchors": 50,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/ordinary_material_roots.json",
+      "anchors": 10,
+      "positive_integer_anchors": 10,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/ordinary_mob_heads.json",
+      "anchors": 1,
+      "positive_integer_anchors": 1,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/parchment_fragment.json",
+      "anchors": 0,
+      "positive_integer_anchors": 0,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/primalmagick_essence_roots.json",
+      "anchors": 9,
+      "positive_integer_anchors": 9,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/spiritus_shards.json",
+      "anchors": 5,
+      "positive_integer_anchors": 5,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/starmetal.json",
+      "anchors": 4,
+      "positive_integer_anchors": 4,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/sulfur.json",
+      "anchors": 1,
+      "positive_integer_anchors": 1,
+      "special_values": []
+    },
+    {
+      "path": "kubejs/data/tmm/pe_custom_conversions/vanilla_experience_items.json",
+      "anchors": 3,
+      "positive_integer_anchors": 3,
+      "special_values": []
+    }
+  ],
+  "script_count": 21,
+  "script_hits": [
+    {
+      "path": "kubejs/server_scripts/bootstrap.js",
+      "lines": [
+        {
+          "line": 5,
+          "text": "// Keep this explicit roster synchronized with manifest/emc-coverage-policy.json"
+        }
+      ]
+    },
+    {
+      "path": "kubejs/startup_scripts/caerbannog_trophy.js",
+      "lines": [
+        {
+          "line": 1,
+          "text": "// Prototype: unique commemorative item; has no crafting use or inherent EMC value."
+        }
+      ]
+    }
+  ],
+  "limitations": "Indexed source scan and numeric bound only; not full provider native census or mapping/gameplay proof."
+}

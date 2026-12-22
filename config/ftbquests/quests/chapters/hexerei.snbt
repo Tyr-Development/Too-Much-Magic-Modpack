@@ -5,25 +5,228 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:witch_spawn_egg" }
 	id: "544D203000A00000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0903000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 6.6d
+			width: 30.3d
+			height: 30.3d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 9
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000A00001"
-			icon: { id: "minecraft:witch_spawn_egg" }
+			icon: { id: "hexerei:book_of_shadows" }
 			optional: true
 			rewards: [
 				{ id: "544D903000A00001", type: "xp", xp: 2 }
-				{ id: "544DA03000A00002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000A00002", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403000A00001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -3.7d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0903000002"
+			icon: { id: "hexerei:dowsing_rod" }
+			dependencies: ["544D303000A00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0906000002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0904000002", type: "item", item: { id: "hexerei:dowsing_rod", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -11.4d
+			y: 3.3d
+		}
+		{
+			id: "544D7C0903000003"
+			icon: { id: "hexerei:mixing_cauldron" }
+			dependencies: ["544D303000A00001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0906000003", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0904000003", type: "item", item: { id: "hexerei:mixing_cauldron", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.1d
+			y: 3.3d
+		}
+		{
+			id: "544D7C0903000004"
+			icon: { id: "hexerei:pestle_and_mortar" }
+			dependencies: ["544D7C0903000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0906000004", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0904000004", type: "item", item: { id: "hexerei:pestle_and_mortar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -3.2d
+			y: 6.6d
+		}
+		{
+			id: "544D7C0903000005"
+			icon: { id: "hexerei:seed_mixture" }
+			dependencies: ["544D7C0903000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0906000005", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0904000005", type: "checkmark" }
+			]
+			x: -8.1d
+			y: 9.9d
+		}
+		{
+			id: "544D7C0903000006"
+			icon: { id: "hexerei:coffer" }
+			dependencies: ["544D7C0903000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000006", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0906000006", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0904000006", type: "checkmark" }
+			]
+			x: -8.1d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0903000007"
+			icon: { id: "hexerei:owl_spawn_egg" }
+			dependencies: ["544D7C0903000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000007", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0906000007", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0904000007", type: "checkmark" }
+			]
+			x: -4.9d
+			y: 9.9d
+		}
+		{
+			id: "544D7C0903000008"
+			icon: { id: "hexerei:blood_sigil" }
+			dependencies: ["544D7C0903000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0906000008", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0904000008", type: "item", item: { id: "hexerei:blood_sigil", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.9d
+			y: 6.6d
+		}
+		{
+			id: "544D7C0903000009"
+			icon: { id: "hexerei:willow_broom" }
+			dependencies: ["544D7C0903000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0905000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0906000009", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0904000009", type: "item", item: { id: "hexerei:willow_broom", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.1d
+			y: 6.6d
+		}
+		{
+			id: "544D7C090300000A"
+			icon: { id: "hexerei:moon_dust" }
+			dependencies: ["544D7C0903000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C090500000A", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C090600000A", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C090400000A", type: "checkmark" }
+			]
+			x: 8.1d
+			y: 9.9d
+		}
+		{
+			id: "544D7C090300000B"
+			icon: { id: "hexerei:candle_dipper" }
+			dependencies: ["544D7C0903000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C090500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C090600000B", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C090400000B", type: "item", item: { id: "hexerei:candle_dipper", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 11.4d
+			y: 6.6d
+		}
+		{
+			id: "544D7C090300000C"
+			icon: { id: "hexerei:sage_burning_plate" }
+			dependencies: ["544D7C0903000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C090500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C090600000C", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C090400000C", type: "item", item: { id: "hexerei:sage_burning_plate", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -1.6d
+			y: 9.9d
+		}
+		{
+			id: "544D7C090300000D"
+			icon: { id: "minecraft:ender_eye" }
+			dependencies: ["544D7C0903000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C090500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C090600000D", type: "item", item: { id: "minecraft:flint_and_steel", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C090400000D", type: "checkmark" }
+			]
+			x: 1.6d
+			y: 9.9d
 		}
 	]
 }

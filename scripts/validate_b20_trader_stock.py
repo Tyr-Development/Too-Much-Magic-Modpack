@@ -3,6 +3,7 @@
 from __future__ import annotations
 import hashlib
 import json
+import subprocess
 import tomllib
 from pathlib import Path
 
@@ -38,7 +39,7 @@ def main():
                   "getGlyphItemMap()", "getConfigTier().value", "tmmGlyphForTier(trader, 1)",
                   "tmmGlyphForTier(trader, 2)", "tmmGlyphForTier(trader, 3)",
                   "INK_UNCOMMON", "INK_RARE", "INK_EPIC", "INK_LEGENDARY",
-                  "offers.add(required[i])", "tmmPremiumRotation(trader, 4)",
+                  "tmmAppendStock", "offers.add(stock[i])", "trader.getLevel()", "trader.getUuid()", "tmmPremiumRotation(trader, 4)",
                   "tmmRotatingMagicStockVersion", "tmmRelicArtifactStockVersion",
                   "tmmRandomRelicOrArtifact(trader)", "tmmRandomRelicOrArtifact",
                   "TMM_ArtifactItem", "TMM_RelicItem", "isCosmetic()",
@@ -52,13 +53,16 @@ def main():
                   "getParts().toArray()", "getModifiers().toArray()",
                   "occultism:iesnium_ingot", "astralsorcery:constellation_paper",
                   "rootsclassic:runic_focus", "forbidden_arcanus:growing_edelwood",
-                  "offers.add(chosen[i].offer)", "data.putInt("]:
+                  "chosen.map(x => x.offer)", "data.putInt(", "B20 stock spawn handler registered"]:
         assert token in script, "Missing implementation contract: " + token
     assert "INK_COMMON.get()" not in script
-    assert script.index("tmmPurgeForbiddenTraderOffers(trader);") < script.index("const data = trader.getPersistentData();", script.index("EntityEvents.spawned('minecraft:wandering_trader'"))
+    handler = script[script.index("EntityEvents.spawned('minecraft:wandering_trader'"):]
+    assert handler.index("tmmPurgeForbiddenTraderOffers(trader);") < handler.index("trader.getPersistentData()")
     # Regression guard: never let the configured disallowed ID disappear from
     # both the runtime hard-denylist and policy silently.
     assert script.count("relics:ring_of_the_seven_deadly_sins") >= 1
+    assert "trader.level()" not in script and "trader.getUUID()" not in script
+    subprocess.run(["node", str(ROOT / "scripts/verify_b20_trader_stock.cjs")], check=True)
     index=read("index.toml")
     assert hashlib.sha256(index.encode()).hexdigest() == tomllib.loads(read("pack.toml"))["index"]["hash"]
     hashval=hashlib.sha256(script.encode()).hexdigest()

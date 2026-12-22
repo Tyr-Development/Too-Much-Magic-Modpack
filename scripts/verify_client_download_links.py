@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""Check four exact upstream CurseForge artifacts are directly Prism-downloadable.
+"""Check exact upstream CurseForge artifacts are directly Prism-downloadable.
 
 Offline by default: verify Packwiz index/hash chain, host/file-ID/filename, retained
-historical JAR SHA-1 and lack of metadata:curseforge mode. --download additionally
-fetches those four originals from the same URLs Prism sees and checks each JAR's
-actual bytes, SHA-1 and NeoForge/Forge metadata. No Minecraft launch or JAR commit.
+historical JAR digest and lack of metadata:curseforge mode. --download additionally
+fetches those originals from the same URLs Prism sees and checks each JAR's
+actual bytes, digest and NeoForge/Forge metadata. No Minecraft launch or JAR commit.
 """
 from __future__ import annotations
 import argparse
 import hashlib
 import io
+import json
 from pathlib import Path
 import sys
 import tomllib
@@ -32,7 +33,7 @@ def expected_url(file_id: int, filename: str) -> str:
             + urllib.parse.quote(filename, safe=""))
 
 
-def check_offline(root: Path = ROOT) -> dict[str, tuple[str, str]]:
+def check_offline(root: Path = ROOT) -> dict[str, tuple[str, str, str]]:
     pack = tomllib.loads((root / "pack.toml").read_text(encoding="utf-8"))
     index_bytes = (root / "index.toml").read_bytes()
     if hashlib.sha256(index_bytes).hexdigest() != pack["index"]["hash"]:
@@ -40,30 +41,43 @@ def check_offline(root: Path = ROOT) -> dict[str, tuple[str, str]]:
     index = tomllib.loads(index_bytes.decode("utf-8"))
     files = {x["file"]: x for x in index["files"] if x.get("metafile")}
     out = {}
-    for slug, (project, file_id, filename, expected_sha1) in PINS.items():
+    # Keep prior four audited originals, and use the existing independent
+    # binary audit for the two new installer regressions (no duplicate hashes).
+    pins = {slug: (project, file_id, filename, 'sha1', digest,
+                   expected_url(file_id, filename))
+            for slug, (project, file_id, filename, digest) in PINS.items()}
+    audit = json.loads((root / 'docs/qa/inkbound-einsargen-pins-20261205.json').read_text(encoding='utf-8'))
+    if audit.get('schema') != 1 or {row['id'] for row in audit['rows']} != {'inkbound', 'einsargen'}:
+        raise ValueError('Unexpected Inkbound/Einsargen audit inventory')
+    for row in audit['rows']:
+        file_id, filename = row['file_id'], row['filename']
+        # Exact official edge URL used in retained audit run 47547832579.
+        url = (f'https://edge.forgecdn.net/files/{file_id//1000}/{file_id%1000}/'
+               + urllib.parse.quote(filename, safe=''))
+        pins[row['id']] = (row['project_id'], file_id, filename, 'sha512', row['sha512'], url)
+    for slug, (project, file_id, filename, algorithm, expected_digest, url) in pins.items():
         rel = f"mods/{slug}.pw.toml"
         data = (root / rel).read_bytes()
         if rel not in files or hashlib.sha256(data).hexdigest() != files[rel]["hash"]:
             raise ValueError(f"{slug}: stale Packwiz SHA-256 index")
         pin = tomllib.loads(data.decode("utf-8"))
-        url = expected_url(file_id, filename)
         if (pin["filename"] != filename or pin["side"] != "both" or
                 pin["download"].get("url") != url or
                 "mode" in pin["download"] or
-                pin["download"].get("hash-format") != "sha1" or
-                pin["download"].get("hash") != expected_sha1 or
+                pin["download"].get("hash-format") != algorithm or
+                pin["download"].get("hash") != expected_digest or
                 pin["update"]["curseforge"] != {"file-id": file_id, "project-id": project}):
-            raise ValueError(f"{slug}: expected exact official immutable URL and original SHA-1")
+            raise ValueError(f"{slug}: expected exact official immutable URL and original digest")
         parsed = urllib.parse.urlsplit(url)
-        if parsed.scheme != "https" or parsed.hostname != "mediafilez.forgecdn.net":
+        if parsed.scheme != "https" or parsed.hostname not in {"mediafilez.forgecdn.net", "edge.forgecdn.net"}:
             raise ValueError(f"{slug}: untrusted download host")
-        out[slug] = (url, expected_sha1)
-        print(f"PASS offline {slug}: official direct URL, original SHA1, Packwiz SHA256 chain")
+        out[slug] = (url, algorithm, expected_digest)
+        print(f"PASS offline {slug}: official direct URL, original {algorithm}, Packwiz SHA256 chain")
     return out
 
 
-def check_downloads(checked: dict[str, tuple[str, str]]) -> None:
-    for slug, (url, expected) in checked.items():
+def check_downloads(checked: dict[str, tuple[str, str, str]]) -> None:
+    for slug, (url, algorithm, expected) in checked.items():
         request = urllib.request.Request(url, headers={"User-Agent": "TooMuchMagic-PrismQA/1.0"})
         with urllib.request.urlopen(request, timeout=90) as response:
             data = response.read(MAX_JAR_BYTES + 1)
@@ -71,20 +85,20 @@ def check_downloads(checked: dict[str, tuple[str, str]]) -> None:
                 raise ValueError(f"{slug}: unexpected oversized JAR")
             if response.geturl().startswith("http://"):
                 raise ValueError(f"{slug}: unsafe HTTP redirect")
-        actual = hashlib.sha1(data).hexdigest()
+        actual = hashlib.new(algorithm, data).hexdigest()
         if actual != expected:
-            raise ValueError(f"{slug}: WRONG JAR SHA-1: {actual}")
+            raise ValueError(f"{slug}: WRONG JAR {algorithm}: {actual}")
         if not zipfile.is_zipfile(io.BytesIO(data)):
             raise ValueError(f"{slug}: downloaded bytes not a valid JAR")
         with zipfile.ZipFile(io.BytesIO(data)) as jar:
             if not ({"META-INF/neoforge.mods.toml", "META-INF/mods.toml"} & set(jar.namelist())):
                 raise ValueError(f"{slug}: missing Minecraft mod metadata")
-        print(f"PASS direct client URL {slug}: {len(data)} bytes; SHA1={actual}")
+        print(f"PASS direct client URL {slug}: {len(data)} bytes; {algorithm}={actual}")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--download", action="store_true", help="Resolve and SHA1-verify four pinned original upstream JARs")
+    parser.add_argument("--download", action="store_true", help="Resolve and digest-verify pinned original upstream JARs")
     args = parser.parse_args()
     try:
         entries = check_offline()

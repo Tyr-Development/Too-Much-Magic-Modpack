@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:glistening_melon",
+          "type": "minecraft:item",
+          "weight": 80
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_refined",
+          "type": "minecraft:item",
+          "weight": 80
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_treated",
+          "type": "minecraft:item",
+          "weight": 80
+        },
+        {
+          "name": "swem:adventure_bridle",
+          "type": "minecraft:item",
+          "weight": 30
+        },
+        {
+          "name": "swem:dehydrated_rainbow",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "swem:horse_armor_copper",
+          "type": "minecraft:item",
+          "weight": 30
+        },
+        {
+          "name": "swem:jump_xp_potion",
+          "type": "minecraft:item",
+          "weight": 30
+        },
+        {
+          "name": "swem:shovel_iron",
+          "type": "minecraft:item",
+          "weight": 30
+        },
+        {
+          "name": "swem:warmer_egg",
+          "type": "minecraft:item",
+          "weight": 15
+        }
+      ]
+    }
+  ]
+}

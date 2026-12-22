@@ -107,6 +107,11 @@ def main() -> int:
         require("createPool(" not in fishing and "randomChance(" not in fishing,
                 "Parchment: independent bonus chance/pool is forbidden")
         paths.append(FISHING_SCRIPT)
+        config_path = Path("config/improvableskills.cfg")
+        config = (root / config_path).read_text(encoding="utf-8")
+        require(config.strip() == '[CFG=1.0.0]\n\nC "Gameplay"={\n\tC "Parchment Fragment"={\n\t\tB "Do Generation"=false\n\t}\n}',
+                "Parchment config must use native quoted category syntax and disable generation")
+        paths.append(config_path)
         check_packwiz(root, paths)
     except (ValueError, OSError, KeyError, TypeError, tomllib.TOMLDecodeError,
             json.JSONDecodeError) as exc:

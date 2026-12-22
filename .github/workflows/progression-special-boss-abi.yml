@@ -6,10 +6,16 @@ on:
     paths:
       - 'compat/progression/tools/boss_encounter_abi.py'
       - '.github/workflows/progression-special-boss-abi.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_specialized_abi.py'
+      - 'docs/qa/provider-refresh-20261204.json'
   pull_request:
     paths:
       - 'compat/progression/**'
       - '.github/workflows/progression-special-boss-abi.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_specialized_abi.py'
+      - 'docs/qa/provider-refresh-20261204.json'
 permissions:
   contents: read
 jobs:
@@ -25,4 +31,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python compat/progression/tools/boss_encounter_abi.py
+      - name: Inspect exact pinned provider ABI
+        env:
+          TMM_ABI_API_TOKEN: ${{ github.token }}
+        run: python3 scripts/verify_specialized_abi.py progression-special-boss-abi

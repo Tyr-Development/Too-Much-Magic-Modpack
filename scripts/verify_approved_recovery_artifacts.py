@@ -52,6 +52,10 @@ def source_urls(pin: dict) -> list[str]:
     n = int(cf["file-id"])
     fname = quote(pin["filename"], safe="._-")
     return [
+        # Official edge CDN (including unpadded file-ID suffix) is a reviewed
+        # alternative; the caller still verifies the exact selected digest.
+        f"https://edge.forgecdn.net/files/{n // 1000}/{n % 1000}/{fname}",
+        f"https://edge.forgecdn.net/files/{n // 1000}/{n % 1000:03d}/{fname}",
         f"https://mediafilez.forgecdn.net/files/{n // 1000}/{n % 1000:03d}/{fname}",
         f"https://media.forgecdn.net/files/{n // 1000}/{n % 1000:03d}/{fname}",
     ]

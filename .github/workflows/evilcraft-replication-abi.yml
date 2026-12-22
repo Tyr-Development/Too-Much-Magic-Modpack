@@ -3,13 +3,52 @@ on:
   pull_request:
     paths:
       - 'compat/economy/**'
+      - 'compat/tyr-utilities/**'
+      - 'manifest/first-party-runtime.json'
+      - 'docs/qa/provider-refresh-20261204.json'
+      - 'kubejs/data/**/tags/entity_type/**'
+      - 'config/tyr-utilities-compatibility.toml'
+      - 'scripts/verify_capture_release.py'
+      - 'tests/test_capture_release.py'
       - 'docs/creatures/**'
       - 'mods/evilcraft.pw.toml'
       - '.github/workflows/evilcraft-replication-abi.yml'
 permissions:
   contents: read
 jobs:
+  selection:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: mode
+        run: echo "mode=$(python3 scripts/verify_capture_release.py mode)" >> "$GITHUB_OUTPUT"
+  released-replication:
+    needs: selection
+    if: needs.selection.outputs.mode == 'release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/verify_capture_release.py replication
   replication:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

@@ -1,0 +1,933 @@
+{
+  "case": "EQUIP-A01",
+  "status": "PARTIAL native-material review; runtime registry and default durability observed, unsupported tiers remain unknown",
+  "candidate_counts_by_namespace": {
+    "aether": 96,
+    "alexscaves": 30,
+    "apotheosis": 6,
+    "apothic_enchanting": 3,
+    "aquaculture": 24,
+    "aquaculturedelight": 1,
+    "aquamirae": 24,
+    "ars_additions": 13,
+    "ars_elemancy": 84,
+    "ars_elemental": 48,
+    "ars_nouveau": 19,
+    "artifacts": 3,
+    "astralsorcery": 13,
+    "aura": 51,
+    "bakery": 3,
+    "beachparty": 1,
+    "betterend": 45,
+    "born_in_chaos_v1": 47,
+    "botania": 42,
+    "cataclysm": 36,
+    "creaturefeature": 4,
+    "crispy": 1,
+    "crittersandcompanions": 2,
+    "deeperdarker": 20,
+    "draconicevolution": 1,
+    "dragonsurvival": 14,
+    "dungeonsdelight": 32,
+    "eidolon_repraised": 27,
+    "embers": 27,
+    "enchanted": 33,
+    "endermanoverhaul": 5,
+    "enigmaticlegacyplus": 17,
+    "eternal_starlight": 127,
+    "evilcraft": 6,
+    "extrabotany": 53,
+    "farm_and_charm": 5,
+    "farmersdelight": 6,
+    "feywild": 3,
+    "forbidden_arcanus": 28,
+    "gaze": 9,
+    "goety": 57,
+    "goety_cataclysm": 1,
+    "golemoverhaul": 1,
+    "graveyard": 1,
+    "herbalbrews": 1,
+    "hexcasting": 1,
+    "hexerei": 15,
+    "huaxiadelight": 3,
+    "irons_spellbooks": 68,
+    "lavafishing": 9,
+    "mahoutsukai": 14,
+    "malum": 50,
+    "minecraft": 82,
+    "mowziesmobs": 22,
+    "mynethersdelight": 2,
+    "neovitae": 33,
+    "netherdepthsupgrade": 2,
+    "oaksdelight": 5,
+    "occultism": 35,
+    "pastel": 37,
+    "prefab": 20,
+    "prefab_custom_addon": 2,
+    "primalmagick": 142,
+    "psi": 9,
+    "psitweaks": 5,
+    "relics": 3,
+    "reliquary": 5,
+    "rootsclassic": 15,
+    "scriptor": 4,
+    "sons_of_sins": 18,
+    "swem": 67,
+    "the_bumblezone": 15,
+    "theaurorian": 68,
+    "theurgy": 28,
+    "totemic": 3,
+    "twilightforest": 71,
+    "voidscape": 52,
+    "wardentools": 4,
+    "witchery": 17
+  },
+  "stale_evidence_rules": [],
+  "runtime_items_by_namespace": {
+    "aether": 284,
+    "akashictome": 1,
+    "alexscaves": 557,
+    "apotheosis": 49,
+    "apothic_enchanting": 52,
+    "aquaculture": 129,
+    "aquaculturedelight": 30,
+    "aquamirae": 75,
+    "aquamirae_nouveau": 12,
+    "arcanearchives": 32,
+    "ars_additions": 67,
+    "ars_controle": 15,
+    "ars_elemancy": 105,
+    "ars_elemental": 168,
+    "ars_n_spells": 7,
+    "ars_nouveau": 426,
+    "ars_ocultas": 1,
+    "artifacts": 49,
+    "astralsorcery": 114,
+    "aura": 161,
+    "bakery": 76,
+    "beachparty": 78,
+    "betterend": 826,
+    "born_in_chaos_v1": 351,
+    "botania": 1116,
+    "bountiful": 3,
+    "brewery": 57,
+    "brewinandchewin": 47,
+    "cataclysm": 284,
+    "cobblegengalore": 7,
+    "cocktailsdelight": 72,
+    "comforts": 33,
+    "computercraft": 23,
+    "cookingforblockheads": 146,
+    "creaturefeature": 81,
+    "creeperoverhaul": 17,
+    "crispy": 64,
+    "crittersandcompanions": 38,
+    "crystalix": 4,
+    "csweetcakes": 20,
+    "databank": 1,
+    "deeperdarker": 216,
+    "draconicevolution": 179,
+    "dragonsurvival": 278,
+    "dungeonsdelight": 205,
+    "eidolon_repraised": 196,
+    "embers": 273,
+    "enchanted": 154,
+    "endermanoverhaul": 35,
+    "endersdelight": 32,
+    "enigmaticlegacyplus": 173,
+    "eternal_starlight": 1027,
+    "evilcraft": 136,
+    "extrabotany": 251,
+    "farm_and_charm": 130,
+    "farmersdelight": 185,
+    "farmingforblockheads": 11,
+    "feywild": 243,
+    "forbidden_arcanus": 245,
+    "ftbfiltersystem": 1,
+    "ftblibrary": 1,
+    "ftbquests": 13,
+    "furniture": 182,
+    "gateways": 1,
+    "gaze": 27,
+    "ghosts": 22,
+    "goety": 1381,
+    "goety_cataclysm": 74,
+    "golemoverhaul": 13,
+    "graveyard": 216,
+    "hammerlib": 9,
+    "herbalbrews": 40,
+    "hexcasting": 125,
+    "hexerei": 261,
+    "huaxiadelight": 72,
+    "improvableskills": 5,
+    "irons_lib": 2,
+    "irons_spellbooks": 231,
+    "kubejs": 1,
+    "lavafishing": 38,
+    "lootr": 9,
+    "mahoutsukai": 87,
+    "malum": 545,
+    "minecraft": 1333,
+    "modern_terminal": 1,
+    "modonomicon": 6,
+    "modopedia": 1,
+    "mowziesmobs": 56,
+    "multiplayerspawners": 1,
+    "mynethersdelight": 108,
+    "naturescompass": 1,
+    "neovitae": 539,
+    "netherdepthsupgrade": 49,
+    "oaksdelight": 87,
+    "occultcooking": 1,
+    "occultism": 510,
+    "pamhc2crops": 222,
+    "pamhc2foodcore": 202,
+    "pamhc2foodextended": 871,
+    "pamhc2trees": 156,
+    "pastel": 1406,
+    "patchouli": 1,
+    "prefab": 102,
+    "prefab_custom_addon": 15,
+    "primalmagick": 706,
+    "projecte": 107,
+    "projecte_energy": 30,
+    "projectexpansion": 174,
+    "psi": 82,
+    "psitweaks": 160,
+    "quest_giver": 1,
+    "rechiseled": 3628,
+    "relics": 25,
+    "reliquary": 125,
+    "reliquified_artifacts": 1,
+    "replication": 18,
+    "ribbits": 20,
+    "rootsclassic": 60,
+    "sauce": 7,
+    "scriptor": 74,
+    "sons_of_sins": 93,
+    "ssedeco": 140,
+    "summoningrituals": 3,
+    "swem": 773,
+    "swemaddendum": 1,
+    "the_bumblezone": 156,
+    "theaurorian": 237,
+    "theurgy": 383,
+    "tmm": 3,
+    "tmm_economy": 2,
+    "tmm_friendship_garden": 2,
+    "tombstone": 103,
+    "totemic": 44,
+    "twilight_forest_final_boss": 2,
+    "twilight_lootr": 1,
+    "twilightforest": 660,
+    "tyr_progression": 4,
+    "unicornacademy": 12,
+    "voidscape": 118,
+    "wardentools": 148,
+    "winteroverhaul": 11,
+    "witchery": 330,
+    "witchery_forbidden_magic": 10
+  },
+  "runtime_damageable_by_namespace": {
+    "aether": 79,
+    "alexscaves": 30,
+    "apotheosis": 1,
+    "apothic_enchanting": 3,
+    "aquaculture": 22,
+    "aquaculturedelight": 1,
+    "aquamirae": 23,
+    "ars_additions": 13,
+    "ars_elemancy": 84,
+    "ars_elemental": 48,
+    "ars_nouveau": 19,
+    "artifacts": 2,
+    "astralsorcery": 13,
+    "aura": 51,
+    "bakery": 3,
+    "beachparty": 1,
+    "betterend": 40,
+    "born_in_chaos_v1": 47,
+    "botania": 38,
+    "cataclysm": 29,
+    "creaturefeature": 4,
+    "crittersandcompanions": 1,
+    "deeperdarker": 20,
+    "draconicevolution": 1,
+    "dragonsurvival": 12,
+    "dungeonsdelight": 32,
+    "eidolon_repraised": 24,
+    "embers": 25,
+    "enchanted": 33,
+    "endermanoverhaul": 5,
+    "enigmaticlegacyplus": 16,
+    "eternal_starlight": 127,
+    "evilcraft": 4,
+    "extrabotany": 51,
+    "farm_and_charm": 5,
+    "farmersdelight": 6,
+    "feywild": 3,
+    "forbidden_arcanus": 27,
+    "gaze": 9,
+    "goety": 53,
+    "graveyard": 1,
+    "herbalbrews": 1,
+    "hexcasting": 1,
+    "hexerei": 14,
+    "huaxiadelight": 3,
+    "irons_spellbooks": 65,
+    "lavafishing": 9,
+    "mahoutsukai": 13,
+    "malum": 44,
+    "minecraft": 68,
+    "mowziesmobs": 22,
+    "neovitae": 23,
+    "netherdepthsupgrade": 2,
+    "oaksdelight": 5,
+    "occultism": 29,
+    "pastel": 32,
+    "prefab": 20,
+    "prefab_custom_addon": 2,
+    "primalmagick": 140,
+    "psi": 8,
+    "psitweaks": 5,
+    "relics": 2,
+    "reliquary": 5,
+    "rootsclassic": 15,
+    "scriptor": 4,
+    "sons_of_sins": 18,
+    "swem": 34,
+    "the_bumblezone": 15,
+    "theaurorian": 68,
+    "theurgy": 9,
+    "totemic": 3,
+    "twilightforest": 70,
+    "voidscape": 52,
+    "wardentools": 4,
+    "witchery": 15
+  },
+  "limits": "Gold ingredient/color/name is not material proof. No proposed selector approvals inferred.",
+  "classification_counts": {
+    "unknown_material_damageable": 1762,
+    "rejected_not_damageable_default": 116,
+    "unknown_material_candidate": 66,
+    "native_gold_equipment": 12,
+    "native_netherite_equipment": 12,
+    "rejected_not_independent_damageable_equipment": 1,
+    "native_netherite_tier_candidate": 15,
+    "native_gold_tier_candidate": 12
+  },
+  "provider_review_denominator": 400,
+  "candidates_index": {
+    "entries": 1996,
+    "shards": [
+      {
+        "path": "research/equipment/aether/0000.json",
+        "entries": 96,
+        "bytes": 150956,
+        "sha256": "f28304ebc99dfff074e118d19132a7da7900a65cb6f7e70490e5f5b845d23932",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/alexscaves/0000.json",
+        "entries": 30,
+        "bytes": 28033,
+        "sha256": "558bda857913627840f3701a3170803dc9e496d1ac0defe89c3b7e2ac724e76b",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/apotheosis/0000.json",
+        "entries": 6,
+        "bytes": 3494,
+        "sha256": "8411f69693cc866ac4cc8822d7d51ce3cc7aad2b0eb699bbdc5c133ae4367074",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/apothic_enchanting/0000.json",
+        "entries": 3,
+        "bytes": 1429,
+        "sha256": "c7edd0442f13df4f244aeac8c0e56708d3e5b064e44fbf83aeeef4def382ba0b",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/aquaculture/0000.json",
+        "entries": 24,
+        "bytes": 49270,
+        "sha256": "92d1121a383650e51026167a01af5c3d48240071386f0377b7bdc1a1c9cd883d",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/aquaculturedelight/0000.json",
+        "entries": 1,
+        "bytes": 3571,
+        "sha256": "e798add1210ee780d0f006ccfcffba4ebb3619fa568543734e1135288da10d00",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/aquamirae/0000.json",
+        "entries": 24,
+        "bytes": 51050,
+        "sha256": "8f3217cc7eab1054fb5ffeb9e4387bb03dfcbebe9ad301e02de42f91c81e7223",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/ars_additions/0000.json",
+        "entries": 13,
+        "bytes": 8226,
+        "sha256": "bc1410d3f7ad647fcd3f69188276f4afef25a3433578f12916cea7a065932bf5",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/ars_elemancy/0000.json",
+        "entries": 76,
+        "bytes": 260034,
+        "sha256": "c33a7838fa5286d47b2cda3e267a3965cfe8f82bb71bcfa928e676511dbed30d",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/ars_elemancy/0001.json",
+        "entries": 8,
+        "bytes": 27952,
+        "sha256": "81f116f94e4a23980939d5cdb9d6992a4b84f23280d73b546a52c0dfbb7016fd",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/ars_elemental/0000.json",
+        "entries": 48,
+        "bytes": 155486,
+        "sha256": "ff5bcf688d64baad531167a5d48ec8da6d35d4891fa14a09e0723f059fba228b",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/ars_nouveau/0000.json",
+        "entries": 19,
+        "bytes": 28852,
+        "sha256": "b76921270e6ef2d33059f4a268df1db52d747fe4bc9b12184441316fd613e29a",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/artifacts/0000.json",
+        "entries": 3,
+        "bytes": 2357,
+        "sha256": "ec097c3da14ae7fe992afe4e81274cbbb91f5e91891484e183464edc0147d824",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/astralsorcery/0000.json",
+        "entries": 13,
+        "bytes": 29173,
+        "sha256": "0df882ea78c1e43211d979630f961cec4f23bba441be1485397de97efe74063e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/aura/0000.json",
+        "entries": 51,
+        "bytes": 103737,
+        "sha256": "d89d72257fd317c4e0e25e16f23f073ac2f7600caa475df297f522eba1888e06",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/bakery/0000.json",
+        "entries": 3,
+        "bytes": 4711,
+        "sha256": "8de3308c80f0048fcf143acceb6286fd343e099fa1cac763e2523a54c088661c",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/beachparty/0000.json",
+        "entries": 1,
+        "bytes": 1246,
+        "sha256": "71f676d7a004295a5eb5dbdd85efd274f1d243029a4d1b3474667c802f28190c",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/betterend/0000.json",
+        "entries": 45,
+        "bytes": 79663,
+        "sha256": "795eeaed632cfaa5f76dacca6d0d06b548f16b6900fd20c459fae6369af73a21",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/born_in_chaos_v1/0000.json",
+        "entries": 47,
+        "bytes": 99142,
+        "sha256": "3ff6ad02cb6012f9b9f1e88c62e723939c65405fbd1ccf8ddc058e2c3a92c3e3",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/botania/0000.json",
+        "entries": 42,
+        "bytes": 91146,
+        "sha256": "79720c9720ff5ffba16c648018b9e1d1476bdf0490ccc850ae275356eea7c6e1",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/cataclysm/0000.json",
+        "entries": 36,
+        "bytes": 69973,
+        "sha256": "2c35cc24380a4dc62807e5efba437e8808de324dbf58cedbb62c3e585826e91f",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/creaturefeature/0000.json",
+        "entries": 4,
+        "bytes": 4275,
+        "sha256": "df9c86cc2675b79a099fcf667ecf7b8a9cc4c178a121fe1db00e43ac97f5b048",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/crispy/0000.json",
+        "entries": 1,
+        "bytes": 719,
+        "sha256": "94ce16530337b0549a492608fce3f9b14134d44be1a4e9267f7bdac7aca4bebc",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/crittersandcompanions/0000.json",
+        "entries": 2,
+        "bytes": 1941,
+        "sha256": "1d52e8f498dad64ddedd09213680f051ae616b8970bf4194d3180d8090477480",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/deeperdarker/0000.json",
+        "entries": 20,
+        "bytes": 39867,
+        "sha256": "9cc00fd0bf687ef12b1b335e646b989505dd2b124de109924467628a2bf19f51",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/draconicevolution/0000.json",
+        "entries": 1,
+        "bytes": 467,
+        "sha256": "6536f5876ce99866c447a5cca0db27991c8feaf8fa7d5a60f8dba2528bd4b00f",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/dragonsurvival/0000.json",
+        "entries": 14,
+        "bytes": 28370,
+        "sha256": "8458e3b1efc0e7de92ba1c32731133654931fbb83778acde7428d9096023eb37",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/dungeonsdelight/0000.json",
+        "entries": 32,
+        "bytes": 73233,
+        "sha256": "20f45424e88d29f1340d0b3f7b53c9098ad5db372f1be88163c4d4bb30240992",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/eidolon_repraised/0000.json",
+        "entries": 27,
+        "bytes": 51235,
+        "sha256": "fa4cc5402f6ac1f2ce38045dd239f25dac40170a04fb388156149323757ff82c",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/embers/0000.json",
+        "entries": 27,
+        "bytes": 71923,
+        "sha256": "0d4d8a6fbbbcc8a6c935b49aa0c28634b2537d317a0539fdd1cf7909727746b0",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/enchanted/0000.json",
+        "entries": 33,
+        "bytes": 18166,
+        "sha256": "f23bd3bfcfc0fe57d7a7abd3376c20893e49edd0dbcf94719c917a4bc059b740",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/endermanoverhaul/0000.json",
+        "entries": 5,
+        "bytes": 3903,
+        "sha256": "28ae0fb1d4e86199b91bc0c621ab01fbe8b0580f674c61f67ef59fd387e098cb",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/enigmaticlegacyplus/0000.json",
+        "entries": 17,
+        "bytes": 37295,
+        "sha256": "8ac3fcfa8200dfce6c5de35558572e1fd937ac37579b03c465e3da78f46300de",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/eternal_starlight/0000.json",
+        "entries": 116,
+        "bytes": 260245,
+        "sha256": "8c36db881d6331beab25208a7c7b4f2ebc6240e237be093949fe80b75bac9b1e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/eternal_starlight/0001.json",
+        "entries": 11,
+        "bytes": 23075,
+        "sha256": "258a4141774e2bda5af6d6ac55b6a948708c1f56b89e043b786b234d7a57a520",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/evilcraft/0000.json",
+        "entries": 6,
+        "bytes": 9656,
+        "sha256": "e7ef86ac733d734324d52744c1be5ddc681e9b5f7f134ac28b0b5c072bc6dcc0",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/extrabotany/0000.json",
+        "entries": 53,
+        "bytes": 105665,
+        "sha256": "da3971295f01563a29947d42d528d247319a4f73df68dc127edf91b4ff5d5f69",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/farm_and_charm/0000.json",
+        "entries": 5,
+        "bytes": 12582,
+        "sha256": "c1084a998c5f161de02448f67253befb5904bd8a1b83f1c0bdb4019b31e2d322",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/farmersdelight/0000.json",
+        "entries": 6,
+        "bytes": 18263,
+        "sha256": "6b05ec73693346c93a535ed924c87eb4072381efa4a0d8b611ffc118d339aa40",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/feywild/0000.json",
+        "entries": 3,
+        "bytes": 4225,
+        "sha256": "1f4126ceba9cdda85927676782767bf23ef0e3278e7936b3f915c1219b10b11d",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/forbidden_arcanus/0000.json",
+        "entries": 28,
+        "bytes": 31836,
+        "sha256": "a22b4de2235bc5c31e8821cba12c1cb6aa6f466fcd6ab17509cd85163ee7dddd",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/gaze/0000.json",
+        "entries": 9,
+        "bytes": 22899,
+        "sha256": "3a95c9cd3633f033e21cdb6cd23d4c3b1bd0aa66219cec47eea105f82e64e72e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/goety/0000.json",
+        "entries": 57,
+        "bytes": 96953,
+        "sha256": "ff7575de528c3fe66aff4a9920037be000f87543b9c4880b6289593732d84bcb",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/goety_cataclysm/0000.json",
+        "entries": 1,
+        "bytes": 866,
+        "sha256": "329cfbbdc10c49af3d85b5ed569fc10fe50a2b71250f173cae664d5e127b6483",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/golemoverhaul/0000.json",
+        "entries": 1,
+        "bytes": 827,
+        "sha256": "4a19bb7227d5bd631b099b9ace37b99add2c5bf123d6fa363f8cdf729e5aec0b",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/graveyard/0000.json",
+        "entries": 1,
+        "bytes": 2674,
+        "sha256": "c3e93fbfcfd1b64e5a1cd883c6e5c178e58a1757ba1b092b82f1bbd6b6fc99c0",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/herbalbrews/0000.json",
+        "entries": 1,
+        "bytes": 713,
+        "sha256": "d1f01bb48963d5fe07c855184490d18ae7e8a2c99be5525e50ff93ba2d021320",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/hexcasting/0000.json",
+        "entries": 1,
+        "bytes": 1283,
+        "sha256": "a3143ccaff768cd2a7f614326cba058b4f073c3355989f36817c58af00845353",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/hexerei/0000.json",
+        "entries": 15,
+        "bytes": 12632,
+        "sha256": "83115506cca43782986a668a7baa6d63f8cd02f369991fa3abe0956ed9aa1bf7",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/huaxiadelight/0000.json",
+        "entries": 3,
+        "bytes": 2749,
+        "sha256": "18fdd480c32c82bbae0d47bf3c974ce589e73fcbffa79107282c01313105893a",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/irons_spellbooks/0000.json",
+        "entries": 68,
+        "bytes": 137943,
+        "sha256": "7f7935e1529ef4eb482d85f10da3bf537b71bdeee7a032bb25adf96e7fd11524",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/lavafishing/0000.json",
+        "entries": 9,
+        "bytes": 17622,
+        "sha256": "20defeed0d8f9202aaec28a36c515cbd248781c3c981672891dcdf664f321af4",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/mahoutsukai/0000.json",
+        "entries": 14,
+        "bytes": 15488,
+        "sha256": "2bf70dafdda692bc5602c80616ceea22ee1bb624b449af96d617a4fac6aed497",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/malum/0000.json",
+        "entries": 50,
+        "bytes": 85965,
+        "sha256": "e606f30705e9c9ed892186f2bd718433d4c6a8585a5a0c57772a0a04a4bc03de",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/minecraft/0000.json",
+        "entries": 82,
+        "bytes": 161515,
+        "sha256": "cda41f906840394a3c60a35abcd938bea1e8166ba169124b94c66ea7fbfcde95",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/mowziesmobs/0000.json",
+        "entries": 22,
+        "bytes": 26331,
+        "sha256": "a1911d9fdffb8e665c74043edc1b6e5a1b2732b77d59c51d3dcc7da27140a3f8",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/mynethersdelight/0000.json",
+        "entries": 2,
+        "bytes": 1728,
+        "sha256": "f2809f86f5baf5ab6bffafb62f4e4a6295bde1b6b1021602e47dbfc55cd6232c",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/neovitae/0000.json",
+        "entries": 33,
+        "bytes": 36538,
+        "sha256": "0c31a4fc1fe02c27d0ef141225170e52e236d1c7130943778e8dbfa51f480ddd",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/netherdepthsupgrade/0000.json",
+        "entries": 2,
+        "bytes": 2369,
+        "sha256": "189deb3a83b20c9c14354b52654edb7ecba5cc353bad86606bd2618f61aa92a3",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/oaksdelight/0000.json",
+        "entries": 5,
+        "bytes": 17467,
+        "sha256": "73c212d20e1b60d498d2ed7f652cf05a1704544e9a5423680537013169f5d4d0",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/occultism/0000.json",
+        "entries": 35,
+        "bytes": 35139,
+        "sha256": "4a3323cab86dd17233a859c46d193848ff20bf5e2abafb62fb6ac9279627c172",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/pastel/0000.json",
+        "entries": 37,
+        "bytes": 76141,
+        "sha256": "742501b766ac2702b710a757500d0542f003fd35b0bc556e824ddb1b70c7581e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/prefab/0000.json",
+        "entries": 20,
+        "bytes": 34261,
+        "sha256": "5de4878d1c44247617fbce76bef8f62aa99fd1f2955c2d469fcd3b10edbe6286",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/prefab_custom_addon/0000.json",
+        "entries": 2,
+        "bytes": 972,
+        "sha256": "dc034a984e34829f824f9417a6b75fd8c1aaae2d6a9a0c4bcdf3273021e0316e",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/primalmagick/0000.json",
+        "entries": 128,
+        "bytes": 150799,
+        "sha256": "b7697b7bfaa4e21bdc2b10e7f0ec2a5a0a65200ed9dd7dcc916355bcf41c1ac2",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/primalmagick/0001.json",
+        "entries": 14,
+        "bytes": 11434,
+        "sha256": "e978a5e940c3cf40ca3f4eca473c4dcff0fff97d323597b3eba04ab398225ad1",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/psi/0000.json",
+        "entries": 9,
+        "bytes": 17716,
+        "sha256": "b6076f633cd44b1798f3218f727e27f4379ad5b5d504a2aaf2e406156efe6c94",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/psitweaks/0000.json",
+        "entries": 5,
+        "bytes": 7389,
+        "sha256": "c9d432f435ec776e2d656b7aa957b46436373a75e7c6141b3241cf70ac38e144",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/relics/0000.json",
+        "entries": 3,
+        "bytes": 1871,
+        "sha256": "db63eb98acf7d47aed6879ac51ca125ce1d9c42d2b5296384d9186c3f5744aba",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/reliquary/0000.json",
+        "entries": 5,
+        "bytes": 7251,
+        "sha256": "215e9f225105eaa0afcb78e40d4945df7c5700770b953700cb66321a743c1989",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/rootsclassic/0000.json",
+        "entries": 15,
+        "bytes": 31551,
+        "sha256": "9212ef5ba3b5103ad8fda379af111e21cc02aa3258bd6066a72f45b7ece66021",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/scriptor/0000.json",
+        "entries": 4,
+        "bytes": 3972,
+        "sha256": "b04725bef63c6e78bb45afc392668e66b4ef34de4b2763035cc7073a936f5ef3",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/sons_of_sins/0000.json",
+        "entries": 18,
+        "bytes": 40031,
+        "sha256": "b2c940a3750e96e1c1387fcc149a642e4c5190cefae88e5dae44c8c2766395f5",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/swem/0000.json",
+        "entries": 67,
+        "bytes": 65084,
+        "sha256": "7d027fd13ea0b60219e7b3af67a5e8610e6c12870ce7b971908b715152327d3f",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/the_bumblezone/0000.json",
+        "entries": 15,
+        "bytes": 24583,
+        "sha256": "04eb596a1417a3aafdcfacad5fa59016274fba66357cba91eaae16955f3dad66",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/theaurorian/0000.json",
+        "entries": 68,
+        "bytes": 137280,
+        "sha256": "622c2dbeb1e7f939c6c519afcd0ce98186306d7fc431a3f4603836d405739350",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/theurgy/0000.json",
+        "entries": 28,
+        "bytes": 16319,
+        "sha256": "9ab0fb4a2597f2ffe974b2eceded7898944090a306fbb82d47706706f05439c7",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/totemic/0000.json",
+        "entries": 3,
+        "bytes": 3128,
+        "sha256": "79570669b410a54aa6af998581790656d7291da284e440521f4c0098dffc1ddb",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/twilightforest/0000.json",
+        "entries": 71,
+        "bytes": 139596,
+        "sha256": "81e248965fd995216fba2b37f4c87736dde7a42dd283937b3e599e95c7e74ad7",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/voidscape/0000.json",
+        "entries": 52,
+        "bytes": 110314,
+        "sha256": "d9089442d846db855fffc1c385f7c7f8845538911831ee4a16118cc36670d2d5",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/wardentools/0000.json",
+        "entries": 4,
+        "bytes": 2398,
+        "sha256": "96c39a4ed9593750208e63a4ffd7dbb2c5f5c94f4c31116ba87684857c5ea6ae",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment/witchery/0000.json",
+        "entries": 17,
+        "bytes": 12821,
+        "sha256": "2f63c3cdd01c1eacdca4de74a06c9c1d2359c87bc6df08677356cbc9b41c8fb5",
+        "oversized_single_record": false
+      }
+    ]
+  },
+  "schema_version": 2,
+  "provider_reviews_index": {
+    "entries": 400,
+    "shards": [
+      {
+        "path": "research/equipment-providers/all/0000.json",
+        "entries": 128,
+        "bytes": 23096,
+        "sha256": "f2b7f2f26583d39d18fe64a4a980807bc855593b37b70e11c323bc2b098fc2e8",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment-providers/all/0001.json",
+        "entries": 128,
+        "bytes": 24766,
+        "sha256": "81a710d6568dfc6705d79baf94dd45c56a303db658c014966c27ca893963039d",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment-providers/all/0002.json",
+        "entries": 128,
+        "bytes": 23186,
+        "sha256": "89df9fe4ab8531b471a1752d516bdeebac2799995eefdfdc07485a82fd53a52b",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/equipment-providers/all/0003.json",
+        "entries": 16,
+        "bytes": 3037,
+        "sha256": "78ec289a890968f21dc1fb13d946593a7e7c3f57109e2bd69c361f5e4d635957",
+        "oversized_single_record": false
+      }
+    ]
+  }
+}

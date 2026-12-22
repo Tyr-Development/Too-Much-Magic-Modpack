@@ -53,7 +53,7 @@ def main():
     matches = [q for q in resolved if q.get("quest_id") == "544D309000100001"]
     assert len(matches) == 1
     newbie = matches[0]
-    assert newbie["title"] == "I'm Ready for Regular Mode"
+    assert newbie["title"] == "Graduation"
     assert newbie["reward"] == {"xp": 5, "command": "tmmnewbie admin graduate {p}", "housing_choice": "544D7A0000000002"}
     assert newbie["team_reward"] is False and newbie["criterion"]["type"] == "checkmark"
     layouts = data("manifest/quest_layouts.json")
@@ -65,33 +65,35 @@ def main():
     intro = read("config/ftbquests/quests/chapters/intro.snbt")
     assert intro.count('id: "544D309000100001"') == 1
     assert 'command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false' in intro
-    assert 'quest.544D309000100001.title: "I\x27m Ready for Regular Mode"' in read("config/ftbquests/quests/lang/en_us.snbt")
+    assert 'quest.544D309000100001.title: "Graduation"' in read("config/ftbquests/quests/lang/en_us.snbt")
 
-    pmix = data("compat/progression/src/main/resources/tyr_progression.mixins.json")["mixins"]
-    for name in ("InventoryReservationMixin", "MonkFortuneMixin",
-                 "HunterLootingMixin", "HunterRareLootMixin", "VirtualElytraItemExtensionMixin"):
-        assert name in pmix, name
-    tmix = data("compat/transformations/src/main/resources/tmm_transformations.mixins.json")
-    for name in ("GoetyDracolichAcquisitionMixin",
-                 "ForbiddenMagicDracolichAcquisitionMixin",
-                 "DragonSurvivalDeathRepeatMixin",
-                 "BotaniaThermalilyFiftyEndoflamesMixin", "BotaniaThermalilyNoCooldownMixin",
-                 "NewbieVampireAcquisitionMixin", "NewbieWerewolfAcquisitionMixin",
-                 "NewbieDragonAcquisitionMixin"):
-        assert name in tmix["mixins"], name
-    assert tmix.get("plugin") == "io.github.heatwaveqc.tmm.transformations.mixin.DracolichMixinPlugin"
-    assert set(tmix["client"]) >= {"DracolichModelLoadMixin","DracolichDragonModelMixin",
-                                    "DracolichGlowLayerMixin", "DracolichArmorLayerMixin"}
-    mxp = read("compat/progression/src/main/java/io/github/heatwaveqc/tyr/progression/mxp/MxpService.java")
-    assert "ProgressionApi.awardMagic" in mxp, "Unified MXP must delegate to the authoritative ledger"
-    api = read("compat/progression/src/main/java/io/github/heatwaveqc/tyr/progression/core/ProgressionApi.java")
-    assert "anyJoined(ServerPlayer player)" in api and "NewbieMode.isNewbie(player)" in api
-    award = api.split("private static boolean awardMagic(", 1)[1].split("public static boolean awardExperience", 1)[0]
-    assert "NewbieMode.isNewbie(player)" in award and 'ModList.get().isLoaded("tmm_mxp")' not in award, "Unified Tyr engine must suppress Newbie awards without delegating to retired MXP"
-    native = read("compat/transformations/src/main/java/io/github/heatwaveqc/tmm/transformations/core/NativeSpeciesJoinGuard.java")
-    assert "registerProgressionJoinVeto()" in native and "hasJoinedProgression(player)" in native
-    assert "SpeciesEnrollmentPolicy.canJoinHumanPath" in native
-    assert "SpeciesEnrollmentPolicy.canAcquire" in native
+    from verify_extracted_products import mode
+    if mode(ROOT) == "legacy":
+        pmix = data("compat/progression/src/main/resources/tyr_progression.mixins.json")["mixins"]
+        for name in ("InventoryReservationMixin", "MonkFortuneMixin",
+                     "HunterLootingMixin", "HunterRareLootMixin", "VirtualElytraItemExtensionMixin"):
+            assert name in pmix, name
+        tmix = data("compat/transformations/src/main/resources/tmm_transformations.mixins.json")
+        for name in ("GoetyDracolichAcquisitionMixin",
+                     "ForbiddenMagicDracolichAcquisitionMixin",
+                     "DragonSurvivalDeathRepeatMixin",
+                     "BotaniaThermalilyFiftyEndoflamesMixin", "BotaniaThermalilyNoCooldownMixin",
+                     "NewbieVampireAcquisitionMixin", "NewbieWerewolfAcquisitionMixin",
+                     "NewbieDragonAcquisitionMixin"):
+            assert name in tmix["mixins"], name
+        assert tmix.get("plugin") == "io.github.heatwaveqc.tmm.transformations.mixin.DracolichMixinPlugin"
+        assert set(tmix["client"]) >= {"DracolichModelLoadMixin","DracolichDragonModelMixin",
+                                        "DracolichGlowLayerMixin", "DracolichArmorLayerMixin"}
+        mxp = read("compat/progression/src/main/java/io/github/heatwaveqc/tyr/progression/mxp/MxpService.java")
+        assert "ProgressionApi.awardMagic" in mxp, "Unified MXP must delegate to the authoritative ledger"
+        api = read("compat/progression/src/main/java/io/github/heatwaveqc/tyr/progression/core/ProgressionApi.java")
+        assert "anyJoined(ServerPlayer player)" in api and "NewbieMode.isNewbie(player)" in api
+        award = api.split("private static boolean awardMagic(", 1)[1].split("public static boolean awardExperience", 1)[0]
+        assert "NewbieMode.isNewbie(player)" in award and 'ModList.get().isLoaded("tmm_mxp")' not in award, "Unified Tyr engine must suppress Newbie awards without delegating to retired MXP"
+        native = read("compat/transformations/src/main/java/io/github/heatwaveqc/tmm/transformations/core/NativeSpeciesJoinGuard.java")
+        assert "registerProgressionJoinVeto()" in native and "hasJoinedProgression(player)" in native
+        assert "SpeciesEnrollmentPolicy.canJoinHumanPath" in native
+        assert "SpeciesEnrollmentPolicy.canAcquire" in native
 
     idx, pack = read("index.toml"), read("pack.toml")
     assert hashlib.sha256(idx.encode("utf-8")).hexdigest() in pack
@@ -106,7 +108,7 @@ def main():
         assert f'file = "{path}"\nhash = "{digest}"' in idx, path
     print("PASS: exact NeoForge Smart Keep SHA512; mixed-mode predicates, retired Tyz Safekept absent;")
     print(f"{layouts['quest_count']} total quests, one personal graduation; all current spell/loot/visual/thermalily mixins preserved;")
-    print("Newbie MXP and any-path species gates in source; every Packwiz index/root SHA256 matches")
+    print("Newbie MXP and any-path species gates require exact source or released-product CI; every Packwiz index/root SHA256 matches")
     print("SOURCE ONLY — no NeoForge boot, client/Corail tests or installed first-party JAR evidence")
 
 if __name__ == "__main__":

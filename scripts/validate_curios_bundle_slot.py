@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Source-only regression guard for the custom Curios bundle slot (#309).
 
-Curios 9.5.1+1.21.1 upstream ships
+Curios 9.6.1+1.21.1 (verified in run 47472861456) ships
 assets/curios/textures/slot/empty_curio_slot.png and its own
 data/curios/curios/slots/curio.json references
 "curios:slot/empty_curio_slot" (singular). The old plural icon was absent.
@@ -10,6 +10,7 @@ Do not treat a matching source name as client texture/atlas acceptance.
 from __future__ import annotations
 
 import json
+import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,7 +42,10 @@ def validate(slot: dict, players: dict, item_tag: dict, pin: str) -> None:
         raise ValueError("Bundle Curios slot ID renamed or missing")
     if not BAG_IDS.issubset(set(item_tag.get("values", []))):
         raise ValueError("Ars Curio and Caster bags must remain equipable in bundle slot")
-    if 'filename = "curios-neoforge-9.5.1+1.21.1.jar"' not in pin:
+    selected = tomllib.loads(pin)
+    if (selected.get("filename") != "curios-neoforge-9.6.1+1.21.1.jar"
+            or selected.get("download", {}).get("hash-format") != "sha512"
+            or selected.get("download", {}).get("hash") != "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0"):
         raise ValueError("Curios pin changed: reverify the actual built-in icon/atlas")
 
 
@@ -55,7 +59,7 @@ def main(root: Path = ROOT) -> None:
         read_json(TAG_PATH),
         (root / PIN_PATH).read_text(encoding="utf-8"),
     )
-    print("PASS: Curios 9.5.1 built-in singular icon, bundle slot identity, player assignment and bag tag")
+    print("PASS: Curios 9.6.1 built-in singular icon, bundle slot identity, player assignment and bag tag")
     print("SOURCE ONLY: client atlas, empty/occupied UI and equipping still require Prism QA")
 
 

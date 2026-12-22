@@ -4,6 +4,9 @@ on:
     paths:
       - 'compat/progression/**'
       - 'compat/mxp/**'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_progression_contracts.py'
+      - 'docs/qa/provider-refresh-20261204.json'
       - '.github/workflows/progression-jawr-mxp-unified.yml'
   push:
     branches:
@@ -11,6 +14,9 @@ on:
     paths:
       - 'compat/progression/**'
       - 'compat/mxp/**'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_progression_contracts.py'
+      - 'docs/qa/provider-refresh-20261204.json'
       - '.github/workflows/progression-jawr-mxp-unified.yml'
 permissions:
   contents: read
@@ -20,42 +26,46 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify all 37 forms inactive and immutable catalog coherent
+      - name: Verify selected source or exact released native form contract
+        run: python3 scripts/verify_progression_contracts.py unified
+      - name: Historical preview generator regression (legacy source only)
         run: |
-          python compat/progression/design/jawr-forms/build_preview.py --check
-          python -m unittest discover -s compat/progression/design/jawr-forms -p 'test_*.py' -v
-          cmp compat/progression/design/jawr-forms/catalog.json compat/progression/src/main/resources/tyr-form-skills.json
-          if grep -E '"active"[[:space:]]*:[[:space:]]*true' compat/progression/design/jawr-forms/catalog.json; then exit 1; fi
-          test ! -e mods/tmm-form-skills.pw.toml
-          test ! -e mods/tmm-mxp.pw.toml
+          if [ "$(python3 scripts/verify_extracted_products.py mode)" = legacy ]; then
+            python3 compat/progression/design/jawr-forms/build_preview.py --check
+            python3 -m unittest discover -s compat/progression/design/jawr-forms -p 'test_*.py' -v
+          else
+            echo "Historical preview generator is product-owned; actual selected archive checked above."
+          fi
   mxp:
     name: MXP source compile and arithmetic tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
         with:
-          distribution: temurin
-          java-version: '21'
-      - uses: gradle/actions/setup-gradle@v4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
         with:
-          gradle-version: '9.2.1'
-      - name: Compile MXP and run its unit tests
-        run: gradle -p compat/mxp classes test --no-daemon --console=plain
+          python-version: '3.12'
+      - name: Verify only canonical unified MXP ownership is selected
+        run: python3 scripts/verify_unified_progression.py
+      - name: Product compile responsibility
+        run: echo "Unified module compile and arithmetic tests are required by Progression selected source or release CI; retired compat/mxp is not compiled here."
   shared-engine:
     name: Shared Progression compile and tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
         with:
-          distribution: temurin
-          java-version: '21'
-      - uses: gradle/actions/setup-gradle@v4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
         with:
-          gradle-version: '9.2.1'
-      - name: Compile Progression + JAWR skill registrations and run unit tests
-        run: gradle -p compat/progression classes test --no-daemon --console=plain
+          python-version: '3.12'
+      - name: Verify selected product content and ownership
+        run: python3 scripts/verify_progression_contracts.py unified
+      - name: Record separate required product compile or release gate
+        run: echo "Product compile / release check is the companion Progression selected source or release CI workflow; no second Gradle build."

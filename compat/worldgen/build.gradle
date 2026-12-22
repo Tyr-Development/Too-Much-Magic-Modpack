@@ -1,0 +1,58 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = project.mod_version
+base { archivesName = project.mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = project.neo_version
+    mods { tmm_safe_spawn { sourceSet sourceSets.main } }
+    unitTest {
+        enable()
+        testedMod = mods.tmm_safe_spawn
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Only compile and isolated Java mains; no game bootstrap, runServer or packaging.
+def checks = ['SafeSpawnSearchTest', 'NoiseColumnOracleTest', 'CandidateLocatorTest', 'SeaBandProbe', 'SafeSpawnPolicyTest']
+def checkTasks = checks.collect { name ->
+    tasks.register("run${name}", JavaExec) {
+        dependsOn tasks.named('testClasses')
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = "io.github.heatwaveqc.tmm.worldgen.${name}"
+        maxHeapSize = '512m'
+    }
+}
+tasks.register('offlineChecks') { dependsOn checkTasks }
+
+// Unit test loads the mod loader and registries, but does not launch a server.
+repositories { mavenCentral() }
+def tectonicAuditDir = providers.gradleProperty('tectonicAuditDir')
+def cavePickerAudit = providers.gradleProperty('cavePickerAudit').isPresent()
+dependencies {
+    if (cavePickerAudit && !tectonicAuditDir.isPresent()) throw new GradleException('cavePickerAudit requires exact tectonicAuditDir')
+    if (cavePickerAudit) testRuntimeOnly files("${tectonicAuditDir.get()}/infinity_cave-0.7-NeoForge-1.21.1.jar")
+    if (tectonicAuditDir.isPresent()) {
+        testRuntimeOnly files("${tectonicAuditDir.get()}/tectonic-3.0.28-neoforge-21.1.jar", "${tectonicAuditDir.get()}/lithostitched-1.8.1-neoforge-21.1.jar")
+    }
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    filter { includeTestsMatching (cavePickerAudit ? '*NativePickerControl' : (tectonicAuditDir.isPresent() ? '*TectonicRegistryControl' : '*NativeVanillaBiomeControl')) }
+    maxHeapSize = '2g'
+    testLogging { events 'passed', 'failed', 'skipped'; showStandardStreams = true; exceptionFormat = 'full' }
+}
+
+// First-party runtime selector requires exact archive metadata and root notices.
+tasks.named('processResources', ProcessResources) {
+    inputs.properties(mod_id: mod_id, mod_version: mod_version, mod_license: mod_license)
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand(mod_id: mod_id, mod_version: mod_version, mod_license: mod_license)
+    }
+}
+tasks.named('jar', Jar) { from('LICENSE', 'THIRD_PARTY_NOTICES.md') }
+tasks.named('check') { dependsOn tasks.named('offlineChecks') }

@@ -1,0 +1,4370 @@
+{
+  "schema_version": 2,
+  "build_sha": "2fb5d1cf11fb7c6e2ccaec5824c36698888ef956",
+  "capture_envelopes": [
+    {
+      "build_sha": "2fb5d1cf11fb7c6e2ccaec5824c36698888ef956",
+      "captured_utc": "2026-11-30T01:42:35.707962300Z",
+      "collector": "tick-stream-v1",
+      "command_completed": true,
+      "completed_phase": "capture_complete_with_declared_limits",
+      "coverage": {
+        "aether:advancement_sound_override": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "aether:moa_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "apotheosis:loot_category": {
+          "entries": 13.0,
+          "status": "enumerated"
+        },
+        "apothic_attributes:entity_equipment_slot": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "apothic_attributes:entity_slot_group": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "apothic_spawners:spawner_stat": {
+          "entries": 16.0,
+          "status": "enumerated"
+        },
+        "aquamirae:ability_set": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "aquamirae:noise": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "aquamirae:path": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "ars_additions:mark_data": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "ars_additions:tag_modifiers": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "ars_nouveau:particle_configs": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "ars_nouveau:particle_properties": {
+          "entries": 10.0,
+          "status": "enumerated"
+        },
+        "ars_nouveau:particle_timelines": {
+          "entries": 16.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:altar_effects": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:altar_output_modifier_types": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:artifact_condition_types": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:artifact_effect_types": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:artifact_types": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:constellations": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:crystal_properties": {
+          "entries": 33.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:focal_node_types": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:liquid_interaction_result_types": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:liquid_starlight_output_modifier_types": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:lumen": {
+          "entries": 15.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:lumen_binding_effect_types": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:lumen_binding_usage_types": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_attribute_limits": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_attribute_type_readers": {
+          "entries": 32.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_attribute_types": {
+          "entries": 32.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_converters": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_custom_modifiers": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_data_types": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_modifier_sources": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_requirement_types": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:perk_types": {
+          "entries": 30.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:research_node_condition_types": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:structure_marker_replacement_types": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:sync_data_types": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:tome_page_types": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "astralsorcery:transmission_nodes": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "blueprint:modded_biome_slices": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "blueprint:structure_repaletters": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "botania:brews": {
+          "entries": 27.0,
+          "status": "enumerated"
+        },
+        "brandonscore:hud_elements": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "brandonscore:world_entity": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "computercraft:pocket_upgrade": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "computercraft:pocket_upgrade_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "computercraft:recipe_function": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "computercraft:turtle_overlay": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "computercraft:turtle_upgrade": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "computercraft:turtle_upgrade_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "databank:dialogue_choice_action": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "databank:dialogue_style": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "databank:hidden_conditions": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "databank:hidden_types": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "databank:model_part_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "databank:multiblock_predicates": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "databank:music_conditions": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "databank:world_gui_components": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "databank:world_gui_types": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "draconicevolution:modules": {
+          "entries": 71.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:ability_block_effect": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:ability_entity_effect": {
+          "entries": 32.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:ability_targeting": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:activation": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:activation_trigger": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:dragon_ability": {
+          "entries": 61.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:dragon_body": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:dragon_emote_set": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:dragon_penalty": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:dragon_species": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:dragon_stage": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:penalty_effect": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:penalty_trigger": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:projectile_block_effect": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:projectile_data": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:projectile_entity_effect": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:projectile_targeting": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:projectile_world_effect": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "dragonsurvival:upgrade_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "effective:recipe": {
+          "entries": 28437.0,
+          "status": "enumerated"
+        },
+        "enchanted:altar/block": {
+          "entries": 36.0,
+          "status": "enumerated"
+        },
+        "enchanted:altar/tag": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "enchanted:altar/upgrade": {
+          "entries": 25.0,
+          "status": "enumerated"
+        },
+        "enchanted:circle_magic/rite": {
+          "entries": 47.0,
+          "status": "enumerated"
+        },
+        "enchanted:circle_magic/shape": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "enchanted:mutagens": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:alloy_furnace_coolant": {
+          "entries": 25.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:astral_golem_material": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:biome_data": {
+          "entries": 25.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:boarwarf_profession": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:boarwarf_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:ent_variant": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:painting_variant": {
+          "entries": 38.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:post_effect": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:seeds_launcher_ammo_type": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:seeker_variant": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:shimmer_lacewing_variant": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:vfx": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "eternal_starlight:weather": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:dark_trader_variant": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:enhancer/definition": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:enhancer/effect": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:enhancer/effect_condition": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:hephaestus_forge/input": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:hephaestus_forge/ritual": {
+          "entries": 23.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:item_modifier": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:magic_circle": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:mundabitur_interaction": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:pedestal_effect": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:research/constellation": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:research/knowledge": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:residue_type": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "forbidden_arcanus:ritual_result": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "goety:ritual_factory": {
+          "entries": 10.0,
+          "status": "enumerated"
+        },
+        "hammerlib:glint_providers": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "hammerlib:level_actions": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "hammerlib:obj_sources": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "hammerlib:recipe_replacer": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "hexcasting:action": {
+          "entries": 167.0,
+          "status": "enumerated"
+        },
+        "hexcasting:arithmetic": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "hexcasting:continuation_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "hexcasting:eval_sound": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "hexcasting:iota_type": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "hexcasting:special_handler": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "improvableskills:ability": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "improvableskills:pagelet": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "improvableskills:skill": {
+          "entries": 27.0,
+          "status": "enumerated"
+        },
+        "irons_spellbooks:schools": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "irons_spellbooks:spells": {
+          "entries": 120.0,
+          "status": "enumerated"
+        },
+        "irons_spellbooks:upgrade_orb_type": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "lithostitched:bandlands": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "lithostitched:bandlands_band_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "lithostitched:biome_injector": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "lithostitched:biome_injector_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "lithostitched:fast_noise_config": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "lithostitched:fast_noise_config_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "lithostitched:holder_target_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "lithostitched:load_predicate_type": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "lithostitched:modifier_type": {
+          "entries": 24.0,
+          "status": "enumerated"
+        },
+        "lithostitched:placement_condition_type": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "lithostitched:processor_condition_type": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "lithostitched:region": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "lithostitched:surface_rule": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "lithostitched:template_list": {
+          "entries": 26.0,
+          "status": "enumerated"
+        },
+        "lithostitched:worldgen_modifier": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "lodestone:world_event_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "malum:geas_types": {
+          "entries": 39.0,
+          "status": "enumerated"
+        },
+        "malum:rite_effect_types": {
+          "entries": 56.0,
+          "status": "enumerated"
+        },
+        "malum:spirit_rite_types": {
+          "entries": 52.0,
+          "status": "enumerated"
+        },
+        "malum:spirit_types": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "minecraft:activity": {
+          "entries": 26.0,
+          "status": "enumerated"
+        },
+        "minecraft:armor_material": {
+          "entries": 209.0,
+          "status": "enumerated"
+        },
+        "minecraft:attribute": {
+          "entries": 378.0,
+          "status": "enumerated"
+        },
+        "minecraft:banner_pattern": {
+          "entries": 109.0,
+          "status": "enumerated"
+        },
+        "minecraft:block": {
+          "entries": 16744.0,
+          "status": "enumerated"
+        },
+        "minecraft:block_entity_type": {
+          "entries": 1383.0,
+          "status": "enumerated"
+        },
+        "minecraft:block_predicate_type": {
+          "entries": 22.0,
+          "status": "enumerated"
+        },
+        "minecraft:block_type": {
+          "entries": 253.0,
+          "status": "enumerated"
+        },
+        "minecraft:cat_variant": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "minecraft:chat_type": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "minecraft:chunk_status": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "minecraft:command_argument_type": {
+          "entries": 104.0,
+          "status": "enumerated"
+        },
+        "minecraft:creative_mode_tab": {
+          "entries": 199.0,
+          "status": "enumerated"
+        },
+        "minecraft:custom_stat": {
+          "entries": 155.0,
+          "status": "enumerated"
+        },
+        "minecraft:damage_type": {
+          "entries": 398.0,
+          "status": "enumerated"
+        },
+        "minecraft:data_component_type": {
+          "entries": 1073.0,
+          "status": "enumerated"
+        },
+        "minecraft:decorated_pot_pattern": {
+          "entries": 34.0,
+          "status": "enumerated"
+        },
+        "minecraft:dimension": {
+          "entries": 19.0,
+          "status": "enumerated"
+        },
+        "minecraft:dimension_type": {
+          "entries": 21.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment": {
+          "entries": 273.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_effect_component_type": {
+          "entries": 66.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_entity_effect_type": {
+          "entries": 33.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_level_based_value_type": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_location_based_effect_type": {
+          "entries": 17.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_provider": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_provider_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "minecraft:enchantment_value_effect_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "minecraft:entity_sub_predicate_type": {
+          "entries": 33.0,
+          "status": "enumerated"
+        },
+        "minecraft:entity_type": {
+          "entries": 2129.0,
+          "status": "enumerated"
+        },
+        "minecraft:float_provider_type": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "minecraft:fluid": {
+          "entries": 230.0,
+          "status": "enumerated"
+        },
+        "minecraft:frog_variant": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "minecraft:game_event": {
+          "entries": 67.0,
+          "status": "enumerated"
+        },
+        "minecraft:height_provider_type": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "minecraft:instrument": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "minecraft:int_provider_type": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "minecraft:item": {
+          "entries": 27125.0,
+          "status": "enumerated"
+        },
+        "minecraft:item_sub_predicate_type": {
+          "entries": 31.0,
+          "status": "enumerated"
+        },
+        "minecraft:jukebox_song": {
+          "entries": 149.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_condition_type": {
+          "entries": 80.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_function_type": {
+          "entries": 110.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_nbt_provider_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_number_provider_type": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_pool_entry_type": {
+          "entries": 17.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_score_provider_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "minecraft:loot_table": {
+          "entries": 17564.0,
+          "status": "enumerated"
+        },
+        "minecraft:map_decoration_type": {
+          "entries": 52.0,
+          "status": "enumerated"
+        },
+        "minecraft:memory_module_type": {
+          "entries": 154.0,
+          "status": "enumerated"
+        },
+        "minecraft:menu": {
+          "entries": 346.0,
+          "status": "enumerated"
+        },
+        "minecraft:mob_effect": {
+          "entries": 718.0,
+          "status": "enumerated"
+        },
+        "minecraft:number_format_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "minecraft:painting_variant": {
+          "entries": 144.0,
+          "status": "enumerated"
+        },
+        "minecraft:particle_type": {
+          "entries": 1140.0,
+          "status": "enumerated"
+        },
+        "minecraft:point_of_interest_type": {
+          "entries": 56.0,
+          "status": "enumerated"
+        },
+        "minecraft:pos_rule_test": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "minecraft:position_source_type": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "minecraft:potion": {
+          "entries": 201.0,
+          "status": "enumerated"
+        },
+        "minecraft:recipe_serializer": {
+          "entries": 506.0,
+          "status": "enumerated"
+        },
+        "minecraft:recipe_type": {
+          "entries": 274.0,
+          "status": "enumerated"
+        },
+        "minecraft:rule_block_entity_modifier": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "minecraft:rule_test": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "minecraft:schedule": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "minecraft:sensor_type": {
+          "entries": 60.0,
+          "status": "enumerated"
+        },
+        "minecraft:sound_event": {
+          "entries": 6038.0,
+          "status": "enumerated"
+        },
+        "minecraft:stat_type": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "minecraft:trigger_type": {
+          "entries": 530.0,
+          "status": "enumerated"
+        },
+        "minecraft:trim_material": {
+          "entries": 60.0,
+          "status": "enumerated"
+        },
+        "minecraft:trim_pattern": {
+          "entries": 24.0,
+          "status": "enumerated"
+        },
+        "minecraft:villager_profession": {
+          "entries": 22.0,
+          "status": "enumerated"
+        },
+        "minecraft:villager_type": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "minecraft:wolf_variant": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/biome": {
+          "entries": 217.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/biome_source": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/block_state_provider_type": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/carver": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/chunk_generator": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/configured_carver": {
+          "entries": 15.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/configured_feature": {
+          "entries": 1272.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/density_function": {
+          "entries": 188.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/density_function_type": {
+          "entries": 58.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/feature": {
+          "entries": 413.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/feature_size_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/flat_level_generator_preset": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/foliage_placer_type": {
+          "entries": 76.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/material_condition": {
+          "entries": 23.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/material_rule": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/multi_noise_biome_source_parameter_list": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/noise": {
+          "entries": 102.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/noise_settings": {
+          "entries": 20.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/placed_feature": {
+          "entries": 1400.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/placement_modifier_type": {
+          "entries": 69.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/pool_alias_binding": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/processor_list": {
+          "entries": 356.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/root_placer_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure": {
+          "entries": 378.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure_piece": {
+          "entries": 320.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure_placement": {
+          "entries": 18.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure_pool_element": {
+          "entries": 21.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure_processor": {
+          "entries": 226.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure_set": {
+          "entries": 287.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/structure_type": {
+          "entries": 139.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/template_pool": {
+          "entries": 1208.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/tree_decorator_type": {
+          "entries": 19.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/trunk_placer_type": {
+          "entries": 21.0,
+          "status": "enumerated"
+        },
+        "minecraft:worldgen/world_preset": {
+          "entries": 10.0,
+          "status": "enumerated"
+        },
+        "neoforge:attachment_types": {
+          "entries": 345.0,
+          "status": "enumerated"
+        },
+        "neoforge:biome_modifier": {
+          "entries": 459.0,
+          "status": "enumerated"
+        },
+        "neoforge:biome_modifier_serializers": {
+          "entries": 34.0,
+          "status": "enumerated"
+        },
+        "neoforge:condition_codecs": {
+          "entries": 62.0,
+          "status": "enumerated"
+        },
+        "neoforge:entity_data_serializers": {
+          "entries": 34.0,
+          "status": "enumerated"
+        },
+        "neoforge:fluid_ingredient_type": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "neoforge:fluid_type": {
+          "entries": 124.0,
+          "status": "enumerated"
+        },
+        "neoforge:global_loot_modifier_serializers": {
+          "entries": 83.0,
+          "status": "enumerated"
+        },
+        "neoforge:holder_set_type": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "neoforge:ingredient_serializer": {
+          "entries": 32.0,
+          "status": "enumerated"
+        },
+        "neoforge:structure_modifier": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "neoforge:structure_modifier_serializers": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "neoforge:synced_attachment_types": {
+          "entries": 35.0,
+          "status": "enumerated"
+        },
+        "neovitae:altar_tier": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "neovitae:entity_effect_type": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "neovitae:imperfect_ritual": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "neovitae:ritual": {
+          "entries": 48.0,
+          "status": "enumerated"
+        },
+        "neovitae:ritual_layout": {
+          "entries": 48.0,
+          "status": "enumerated"
+        },
+        "neovitae:sentient_effect_component": {
+          "entries": 20.0,
+          "status": "enumerated"
+        },
+        "neovitae:sentient_upgrades": {
+          "entries": 54.0,
+          "status": "enumerated"
+        },
+        "neovitae:sigil_effect_type": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "neovitae:sigil_type": {
+          "entries": 16.0,
+          "status": "enumerated"
+        },
+        "neovitae:value_based_effect_type": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "observerlib:observer_providers": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "occultism:recipe_result_type": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "occultism:ritual_factories": {
+          "entries": 15.0,
+          "status": "enumerated"
+        },
+        "occultism:spirit_job_factories": {
+          "entries": 26.0,
+          "status": "enumerated"
+        },
+        "pastel:gemstone_color": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "pastel:glass_arrow_variant": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "pastel:ink_color": {
+          "entries": 16.0,
+          "status": "enumerated"
+        },
+        "pastel:kindling_variant": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "pastel:lizard_frill_variant": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "pastel:lizard_horn_variant": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "pastel:pastel_upgrade": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "pastel:recipe_scaling": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "pastel:resonance_processor": {
+          "entries": 19.0,
+          "status": "enumerated"
+        },
+        "pastel:resonance_processor_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "pastel:stamp_data_category": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "pastel:world_effect": {
+          "entries": 17.0,
+          "status": "enumerated"
+        },
+        "primalmagick:book_languages": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "primalmagick:books": {
+          "entries": 70.0,
+          "status": "enumerated"
+        },
+        "primalmagick:cultures": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "primalmagick:grid_reward_types": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "primalmagick:project_material_types": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "primalmagick:project_reward_types": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "primalmagick:project_templates": {
+          "entries": 38.0,
+          "status": "enumerated"
+        },
+        "primalmagick:project_weight_function_types": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "primalmagick:requirement_types": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "primalmagick:research_disciplines": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "primalmagick:research_entries": {
+          "entries": 298.0,
+          "status": "enumerated"
+        },
+        "primalmagick:research_key_types": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "primalmagick:research_topic_types": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "primalmagick:ritual_step_types": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "primalmagick:rune_enchantment_definitions": {
+          "entries": 62.0,
+          "status": "enumerated"
+        },
+        "primalmagick:spell_mod_types": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "primalmagick:spell_payload_types": {
+          "entries": 24.0,
+          "status": "enumerated"
+        },
+        "primalmagick:spell_properties": {
+          "entries": 11.0,
+          "status": "enumerated"
+        },
+        "primalmagick:spell_vehicle_types": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "primalmagick:tips": {
+          "entries": 36.0,
+          "status": "enumerated"
+        },
+        "projecte:nss_serializer": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "psi:cad_component": {
+          "entries": 36.0,
+          "status": "enumerated"
+        },
+        "psi:spell_piece_group": {
+          "entries": 104.0,
+          "status": "enumerated"
+        },
+        "psi:spell_piece_material_key": {
+          "entries": 371.0,
+          "status": "enumerated"
+        },
+        "psi:spell_piece_registry_type_key": {
+          "entries": 352.0,
+          "status": "enumerated"
+        },
+        "psi:spell_piece_settings": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "relics:relic_containers": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "relics:scaling_models": {
+          "entries": 7.0,
+          "status": "enumerated"
+        },
+        "replication:matter_types": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "rootsclassic:component": {
+          "entries": 22.0,
+          "status": "enumerated"
+        },
+        "rootsclassic:ritual": {
+          "entries": 12.0,
+          "status": "enumerated"
+        },
+        "theurgy:recipe_result_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "tombstone:perks": {
+          "entries": 18.0,
+          "status": "enumerated"
+        },
+        "totemic:a_instrument": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "totemic:b_wood_type": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "totemic:c_totem_carving": {
+          "entries": 13.0,
+          "status": "enumerated"
+        },
+        "totemic:d_ceremony": {
+          "entries": 14.0,
+          "status": "enumerated"
+        },
+        "twilight:biome_layer_stack": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "twilight:biome_layer_type": {
+          "entries": 10.0,
+          "status": "enumerated"
+        },
+        "twilight:biome_terrain_data": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "twilight:chunk_blanket_processors": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "twilight:dwarf_rabbit_variant": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "twilight:item_display_type": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "twilight:magic_paintings": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "twilight:restrictions": {
+          "entries": 9.0,
+          "status": "enumerated"
+        },
+        "twilight:structure_speleothem_settings": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "twilight:template_marker_handler": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "twilight:template_marker_handler_list": {
+          "entries": 1.0,
+          "status": "enumerated"
+        },
+        "twilight:tiny_bird_variant": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "twilight:travellers_modifier_type": {
+          "entries": 4.0,
+          "status": "enumerated"
+        },
+        "twilight:travellers_modifiers": {
+          "entries": 24.0,
+          "status": "enumerated"
+        },
+        "twilight:wood_palettes": {
+          "entries": 17.0,
+          "status": "enumerated"
+        },
+        "twilightforest:chunk_blanket_type": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "twilightforest:enforcement": {
+          "entries": 5.0,
+          "status": "enumerated"
+        },
+        "twilightforest:template_marker_handler_type": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "witchery:ability": {
+          "entries": 16.0,
+          "status": "enumerated"
+        },
+        "witchery:brazier_passive": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "witchery:curse": {
+          "entries": 8.0,
+          "status": "enumerated"
+        },
+        "witchery:fetish": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "witchery:infusion": {
+          "entries": 6.0,
+          "status": "enumerated"
+        },
+        "witchery:sigils": {
+          "entries": 3.0,
+          "status": "enumerated"
+        },
+        "witchery:special_potion_effect": {
+          "entries": 34.0,
+          "status": "enumerated"
+        },
+        "witchery:symbology_spell": {
+          "entries": 16.0,
+          "status": "enumerated"
+        },
+        "witchery:tarot_effect": {
+          "entries": 22.0,
+          "status": "enumerated"
+        },
+        "wover:worldgen/biome_data": {
+          "entries": 27.0,
+          "status": "enumerated"
+        },
+        "wover:worldgen/biome_modifications": {
+          "entries": 2.0,
+          "status": "enumerated"
+        },
+        "wover:worldgen/surface_rules": {
+          "entries": 27.0,
+          "status": "enumerated"
+        },
+        "wover:wover/pottable_plant": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "wover:wover/pottable_soil": {
+          "entries": 0.0,
+          "status": "enumerated"
+        },
+        "wover:wover/world_preset_info": {
+          "entries": 9.0,
+          "status": "enumerated"
+        }
+      },
+      "elapsed_ms": 110087.0,
+      "errors": [],
+      "limits": [
+        "Default stacks only; arbitrary component variants not enumerated.",
+        "Unknown codecs/getters remain explicit; exact native JSON text retained alongside parsed views.",
+        "Generic Recipe.CODEC and optional ResourceManager traversal omitted; recipe IDs/types/results captured.",
+        "Native attribute hooks may initialize caches on detached default stacks."
+      ],
+      "oversized_records": [],
+      "performance": {
+        "caveat": "A single native getter/codec or disk write can exceed the cooperative budget.",
+        "rows_per_tick_limit": 64.0,
+        "shard_character_target": 262144.0,
+        "shard_rows": 128.0,
+        "tick_budget_ms": 5.0
+      },
+      "running": false,
+      "schema": "tmm-registry-capture/2",
+      "total_entries": 120067.0,
+      "shard_count": 949
+    }
+  ],
+  "checkpoint_phase": null,
+  "clean_command_success": true,
+  "raw_capture_sources_index": {
+    "entries": 950,
+    "shards": [
+      {
+        "path": "research/capture-sources/all/0000.json",
+        "entries": 128,
+        "bytes": 18764,
+        "sha256": "4633735f4f16b691d6da40fafdf7f70250a3085c5dd0493feb2e5b53d85f97be",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0001.json",
+        "entries": 128,
+        "bytes": 18783,
+        "sha256": "de7035afe39915ff2d59e9a8e4f1a567f814d67bf76ba760e98c56f3206ccec1",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0002.json",
+        "entries": 128,
+        "bytes": 18789,
+        "sha256": "d04bf69a2e65ad222c1f69732d3ebb5dd63d91d982a3e8bf9c5ac9262681c82c",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0003.json",
+        "entries": 128,
+        "bytes": 18693,
+        "sha256": "24d24562e68a24fbfba26061b6c218413edddfc7183c7db0b7c6dd723d078831",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0004.json",
+        "entries": 128,
+        "bytes": 18767,
+        "sha256": "56aa1c20848d9844b8c050032b2e90ae487014fa16c54b5ad28356515531db7d",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0005.json",
+        "entries": 128,
+        "bytes": 18740,
+        "sha256": "15def4a3a6ce1bfa7c597c1fac0379aa158c6bda6b54ff92890c5790a79098bf",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0006.json",
+        "entries": 128,
+        "bytes": 18676,
+        "sha256": "81c843ca822b93c803d32ceedf88a770a64de8bace6cfcaee518d98022308b04",
+        "oversized_single_record": false
+      },
+      {
+        "path": "research/capture-sources/all/0007.json",
+        "entries": 54,
+        "bytes": 7882,
+        "sha256": "967d49bedb6fe52e8003ba103d5a80f6ec365b8141f8fd51b03831d1727716f4",
+        "oversized_single_record": false
+      }
+    ]
+  },
+  "entries_by_registry": {
+    "activity": 26,
+    "aether:advancement_sound_override": 5,
+    "aether:moa_type": 3,
+    "apotheosis:loot_category": 13,
+    "apothic_attributes:entity_equipment_slot": 7,
+    "apothic_attributes:entity_slot_group": 11,
+    "apothic_spawners:spawner_stat": 16,
+    "aquamirae:ability_set": 14,
+    "aquamirae:noise": 2,
+    "aquamirae:path": 1,
+    "armor_material": 209,
+    "ars_additions:mark_data": 4,
+    "ars_additions:tag_modifiers": 4,
+    "ars_nouveau:particle_configs": 14,
+    "ars_nouveau:particle_properties": 10,
+    "ars_nouveau:particle_timelines": 16,
+    "astralsorcery:altar_effects": 4,
+    "astralsorcery:altar_output_modifier_types": 14,
+    "astralsorcery:artifact_condition_types": 6,
+    "astralsorcery:artifact_effect_types": 7,
+    "astralsorcery:artifact_types": 6,
+    "astralsorcery:constellations": 12,
+    "astralsorcery:crystal_properties": 33,
+    "astralsorcery:focal_node_types": 1,
+    "astralsorcery:liquid_interaction_result_types": 2,
+    "astralsorcery:liquid_starlight_output_modifier_types": 8,
+    "astralsorcery:lumen": 15,
+    "astralsorcery:lumen_binding_effect_types": 12,
+    "astralsorcery:lumen_binding_usage_types": 7,
+    "astralsorcery:perk_attribute_type_readers": 32,
+    "astralsorcery:perk_attribute_types": 32,
+    "astralsorcery:perk_data_types": 3,
+    "astralsorcery:perk_modifier_sources": 3,
+    "astralsorcery:perk_requirement_types": 2,
+    "astralsorcery:perk_types": 30,
+    "astralsorcery:research_node_condition_types": 2,
+    "astralsorcery:structure_marker_replacement_types": 5,
+    "astralsorcery:sync_data_types": 6,
+    "astralsorcery:tome_page_types": 6,
+    "astralsorcery:transmission_nodes": 4,
+    "attribute": 378,
+    "banner_pattern": 109,
+    "block": 16744,
+    "block_entity_type": 1383,
+    "block_predicate_type": 22,
+    "block_type": 253,
+    "blueprint:modded_biome_slices": 1,
+    "botania:brews": 27,
+    "brandonscore:hud_elements": 4,
+    "brandonscore:world_entity": 1,
+    "cat_variant": 11,
+    "chat_type": 7,
+    "chunk_status": 12,
+    "command_argument_type": 104,
+    "computercraft:pocket_upgrade": 3,
+    "computercraft:pocket_upgrade_type": 2,
+    "computercraft:recipe_function": 1,
+    "computercraft:turtle_overlay": 2,
+    "computercraft:turtle_upgrade": 9,
+    "computercraft:turtle_upgrade_type": 5,
+    "creative_mode_tab": 199,
+    "custom_stat": 155,
+    "damage_type": 398,
+    "data_component_type": 1073,
+    "databank:dialogue_choice_action": 3,
+    "databank:dialogue_style": 1,
+    "databank:hidden_conditions": 6,
+    "databank:hidden_types": 2,
+    "databank:model_part_type": 5,
+    "databank:multiblock_predicates": 3,
+    "databank:music_conditions": 4,
+    "decorated_pot_pattern": 34,
+    "dimension": 19,
+    "dimension_type": 21,
+    "draconicevolution:modules": 71,
+    "dragonsurvival:ability_block_effect": 11,
+    "dragonsurvival:ability_entity_effect": 32,
+    "dragonsurvival:ability_targeting": 5,
+    "dragonsurvival:activation": 3,
+    "dragonsurvival:activation_trigger": 8,
+    "dragonsurvival:dragon_ability": 61,
+    "dragonsurvival:dragon_body": 6,
+    "dragonsurvival:dragon_emote_set": 1,
+    "dragonsurvival:dragon_penalty": 9,
+    "dragonsurvival:dragon_species": 3,
+    "dragonsurvival:dragon_stage": 4,
+    "dragonsurvival:penalty_effect": 9,
+    "dragonsurvival:penalty_trigger": 5,
+    "dragonsurvival:projectile_block_effect": 3,
+    "dragonsurvival:projectile_data": 4,
+    "dragonsurvival:projectile_entity_effect": 6,
+    "dragonsurvival:projectile_targeting": 2,
+    "dragonsurvival:projectile_world_effect": 4,
+    "dragonsurvival:upgrade_type": 5,
+    "enchanted:altar/block": 36,
+    "enchanted:altar/tag": 6,
+    "enchanted:altar/upgrade": 25,
+    "enchanted:circle_magic/rite": 47,
+    "enchanted:circle_magic/shape": 3,
+    "enchanted:mutagens": 9,
+    "enchantment": 273,
+    "enchantment_effect_component_type": 66,
+    "enchantment_entity_effect_type": 33,
+    "enchantment_level_based_value_type": 6,
+    "enchantment_location_based_effect_type": 17,
+    "enchantment_provider": 7,
+    "enchantment_provider_type": 3,
+    "enchantment_value_effect_type": 5,
+    "entity_sub_predicate_type": 33,
+    "entity_type": 2129,
+    "eternal_starlight:alloy_furnace_coolant": 25,
+    "eternal_starlight:astral_golem_material": 2,
+    "eternal_starlight:biome_data": 25,
+    "eternal_starlight:boarwarf_profession": 5,
+    "eternal_starlight:boarwarf_type": 3,
+    "eternal_starlight:ent_variant": 5,
+    "eternal_starlight:painting_variant": 38,
+    "eternal_starlight:post_effect": 2,
+    "eternal_starlight:seeds_launcher_ammo_type": 8,
+    "eternal_starlight:seeker_variant": 2,
+    "eternal_starlight:shimmer_lacewing_variant": 2,
+    "eternal_starlight:vfx": 1,
+    "eternal_starlight:weather": 2,
+    "float_provider_type": 4,
+    "fluid": 230,
+    "forbidden_arcanus:dark_trader_variant": 3,
+    "forbidden_arcanus:enhancer/definition": 7,
+    "forbidden_arcanus:enhancer/effect": 3,
+    "forbidden_arcanus:enhancer/effect_condition": 1,
+    "forbidden_arcanus:hephaestus_forge/input": 3,
+    "forbidden_arcanus:hephaestus_forge/ritual": 23,
+    "forbidden_arcanus:item_modifier": 6,
+    "forbidden_arcanus:magic_circle": 3,
+    "forbidden_arcanus:mundabitur_interaction": 4,
+    "forbidden_arcanus:pedestal_effect": 2,
+    "forbidden_arcanus:research/constellation": 1,
+    "forbidden_arcanus:research/knowledge": 3,
+    "forbidden_arcanus:residue_type": 11,
+    "forbidden_arcanus:ritual_result": 3,
+    "frog_variant": 4,
+    "game_event": 67,
+    "goety:ritual_factory": 10,
+    "hammerlib:glint_providers": 3,
+    "hammerlib:level_actions": 2,
+    "hammerlib:obj_sources": 2,
+    "hammerlib:recipe_replacer": 2,
+    "height_provider_type": 6,
+    "hexcasting:action": 167,
+    "hexcasting:arithmetic": 6,
+    "hexcasting:continuation_type": 3,
+    "hexcasting:eval_sound": 7,
+    "hexcasting:iota_type": 9,
+    "hexcasting:special_handler": 2,
+    "improvableskills:ability": 7,
+    "improvableskills:pagelet": 6,
+    "improvableskills:skill": 27,
+    "instrument": 8,
+    "int_provider_type": 6,
+    "irons_spellbooks:schools": 9,
+    "irons_spellbooks:spells": 120,
+    "irons_spellbooks:upgrade_orb_type": 14,
+    "item": 27125,
+    "item_sub_predicate_type": 31,
+    "jukebox_song": 149,
+    "lithostitched:bandlands_band_type": 3,
+    "lithostitched:biome_injector_type": 5,
+    "lithostitched:fast_noise_config": 3,
+    "lithostitched:fast_noise_config_type": 3,
+    "lithostitched:holder_target_type": 5,
+    "lithostitched:load_predicate_type": 8,
+    "lithostitched:modifier_type": 24,
+    "lithostitched:placement_condition_type": 11,
+    "lithostitched:processor_condition_type": 8,
+    "lithostitched:region": 3,
+    "lithostitched:template_list": 26,
+    "lithostitched:worldgen_modifier": 9,
+    "lodestone:world_event_type": 3,
+    "loot_condition_type": 80,
+    "loot_function_type": 110,
+    "loot_nbt_provider_type": 2,
+    "loot_number_provider_type": 8,
+    "loot_pool_entry_type": 17,
+    "loot_score_provider_type": 2,
+    "loot_table": 17564,
+    "malum:geas_types": 39,
+    "malum:rite_effect_types": 56,
+    "malum:spirit_rite_types": 52,
+    "malum:spirit_types": 9,
+    "map_decoration_type": 52,
+    "memory_module_type": 154,
+    "menu": 346,
+    "mob_effect": 718,
+    "neoforge:attachment_types": 345,
+    "neoforge:biome_modifier": 459,
+    "neoforge:biome_modifier_serializers": 34,
+    "neoforge:condition_codecs": 62,
+    "neoforge:entity_data_serializers": 34,
+    "neoforge:fluid_ingredient_type": 9,
+    "neoforge:fluid_type": 124,
+    "neoforge:global_loot_modifier_serializers": 83,
+    "neoforge:holder_set_type": 6,
+    "neoforge:ingredient_serializer": 32,
+    "neoforge:structure_modifier": 2,
+    "neoforge:structure_modifier_serializers": 6,
+    "neoforge:synced_attachment_types": 35,
+    "neovitae:altar_tier": 6,
+    "neovitae:entity_effect_type": 12,
+    "neovitae:imperfect_ritual": 3,
+    "neovitae:ritual": 48,
+    "neovitae:ritual_layout": 48,
+    "neovitae:sentient_effect_component": 20,
+    "neovitae:sentient_upgrades": 54,
+    "neovitae:sigil_effect_type": 14,
+    "neovitae:sigil_type": 16,
+    "neovitae:value_based_effect_type": 5,
+    "number_format_type": 3,
+    "observerlib:observer_providers": 8,
+    "occultism:recipe_result_type": 4,
+    "occultism:ritual_factories": 15,
+    "occultism:spirit_job_factories": 26,
+    "painting_variant": 144,
+    "particle_type": 1140,
+    "pastel:gemstone_color": 5,
+    "pastel:glass_arrow_variant": 6,
+    "pastel:ink_color": 16,
+    "pastel:kindling_variant": 1,
+    "pastel:lizard_frill_variant": 5,
+    "pastel:lizard_horn_variant": 6,
+    "pastel:pastel_upgrade": 14,
+    "pastel:recipe_scaling": 4,
+    "pastel:resonance_processor": 19,
+    "pastel:resonance_processor_type": 2,
+    "pastel:stamp_data_category": 2,
+    "pastel:world_effect": 17,
+    "point_of_interest_type": 56,
+    "pos_rule_test": 4,
+    "position_source_type": 3,
+    "potion": 201,
+    "primalmagick:book_languages": 12,
+    "primalmagick:books": 70,
+    "primalmagick:cultures": 6,
+    "primalmagick:grid_reward_types": 4,
+    "primalmagick:project_material_types": 4,
+    "primalmagick:project_reward_types": 3,
+    "primalmagick:project_templates": 38,
+    "primalmagick:project_weight_function_types": 2,
+    "primalmagick:requirement_types": 11,
+    "primalmagick:research_disciplines": 8,
+    "primalmagick:research_entries": 298,
+    "primalmagick:research_key_types": 9,
+    "primalmagick:research_topic_types": 8,
+    "primalmagick:ritual_step_types": 3,
+    "primalmagick:rune_enchantment_definitions": 62,
+    "primalmagick:spell_mod_types": 6,
+    "primalmagick:spell_payload_types": 24,
+    "primalmagick:spell_properties": 11,
+    "primalmagick:spell_vehicle_types": 5,
+    "primalmagick:tips": 36,
+    "projecte:nss_serializer": 3,
+    "psi:cad_component": 36,
+    "psi:spell_piece_group": 104,
+    "psi:spell_piece_material_key": 371,
+    "psi:spell_piece_registry_type_key": 352,
+    "recipe": 28437,
+    "recipe_serializer": 506,
+    "recipe_type": 274,
+    "relics:relic_containers": 2,
+    "relics:scaling_models": 7,
+    "replication:matter_types": 9,
+    "rootsclassic:component": 22,
+    "rootsclassic:ritual": 12,
+    "rule_block_entity_modifier": 6,
+    "rule_test": 12,
+    "schedule": 4,
+    "sensor_type": 60,
+    "sound_event": 6038,
+    "stat_type": 9,
+    "structure": 378,
+    "theurgy:recipe_result_type": 2,
+    "tombstone:perks": 18,
+    "totemic:a_instrument": 6,
+    "totemic:b_wood_type": 9,
+    "totemic:c_totem_carving": 13,
+    "totemic:d_ceremony": 14,
+    "trigger_type": 530,
+    "trim_material": 60,
+    "trim_pattern": 24,
+    "twilight:biome_layer_stack": 2,
+    "twilight:biome_layer_type": 10,
+    "twilight:biome_terrain_data": 1,
+    "twilight:chunk_blanket_processors": 2,
+    "twilight:dwarf_rabbit_variant": 3,
+    "twilight:item_display_type": 4,
+    "twilight:magic_paintings": 5,
+    "twilight:restrictions": 9,
+    "twilight:structure_speleothem_settings": 6,
+    "twilight:template_marker_handler_list": 1,
+    "twilight:tiny_bird_variant": 4,
+    "twilight:travellers_modifier_type": 4,
+    "twilight:travellers_modifiers": 24,
+    "twilight:wood_palettes": 17,
+    "twilightforest:chunk_blanket_type": 2,
+    "twilightforest:enforcement": 5,
+    "twilightforest:template_marker_handler_type": 6,
+    "villager_profession": 22,
+    "villager_type": 7,
+    "witchery:ability": 16,
+    "witchery:brazier_passive": 6,
+    "witchery:curse": 8,
+    "witchery:fetish": 6,
+    "witchery:infusion": 6,
+    "witchery:sigils": 3,
+    "witchery:special_potion_effect": 34,
+    "witchery:symbology_spell": 16,
+    "witchery:tarot_effect": 22,
+    "wolf_variant": 9,
+    "worldgen/biome": 217,
+    "worldgen/biome_source": 12,
+    "worldgen/block_state_provider_type": 11,
+    "worldgen/carver": 9,
+    "worldgen/chunk_generator": 9,
+    "worldgen/configured_carver": 15,
+    "worldgen/configured_feature": 1272,
+    "worldgen/density_function": 188,
+    "worldgen/density_function_type": 58,
+    "worldgen/feature": 413,
+    "worldgen/feature_size_type": 2,
+    "worldgen/flat_level_generator_preset": 9,
+    "worldgen/foliage_placer_type": 76,
+    "worldgen/material_condition": 23,
+    "worldgen/material_rule": 11,
+    "worldgen/multi_noise_biome_source_parameter_list": 2,
+    "worldgen/noise": 102,
+    "worldgen/noise_settings": 20,
+    "worldgen/placed_feature": 1400,
+    "worldgen/placement_modifier_type": 69,
+    "worldgen/pool_alias_binding": 4,
+    "worldgen/processor_list": 356,
+    "worldgen/root_placer_type": 2,
+    "worldgen/structure_piece": 320,
+    "worldgen/structure_placement": 18,
+    "worldgen/structure_pool_element": 21,
+    "worldgen/structure_processor": 226,
+    "worldgen/structure_set": 287,
+    "worldgen/structure_type": 139,
+    "worldgen/template_pool": 1208,
+    "worldgen/tree_decorator_type": 19,
+    "worldgen/trunk_placer_type": 21,
+    "worldgen/world_preset": 10,
+    "wover:worldgen/biome_data": 27,
+    "wover:worldgen/biome_modifications": 2,
+    "wover:worldgen/surface_rules": 27,
+    "wover:wover/world_preset_info": 9
+  },
+  "item_field_statuses": {
+    "display_name": {
+      "observed": 27125
+    },
+    "default_components": {
+      "observed": 27040,
+      "unknown": 85
+    },
+    "tier": {
+      "unknown": 26288,
+      "observed": 837
+    },
+    "armor_material": {
+      "unknown": 26414,
+      "observed": 711
+    },
+    "attributes": {
+      "observed": 27116,
+      "unknown": 9
+    },
+    "food_observation": {
+      "observed": 27122,
+      "unknown": 3
+    },
+    "tags_observation": {
+      "observed": 27125
+    }
+  },
+  "selected_field_failures": {
+    "default_components": [
+      {
+        "id": "aquamirae:dagger_of_greed",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "ars_nouveau:annotated_codex",
+        "reason": "JavaException: java.lang.NullPointerException: null"
+      },
+      {
+        "id": "ars_nouveau:starby_gift",
+        "reason": "JavaException: java.lang.NullPointerException: null"
+      },
+      {
+        "id": "creaturefeature:fiendish_soda",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be non-negative: -1"
+      },
+      {
+        "id": "dragonsurvival:dark_vault",
+        "reason": "JavaException: java.lang.IllegalStateException: Missing id for entity in: {config:{key_item:{count:1,id:\"dragonsurvival:dark_key\"},loot_table:\"dragonsurvival:generic/dark_vault\"}}"
+      },
+      {
+        "id": "dragonsurvival:hunter_vault",
+        "reason": "JavaException: java.lang.IllegalStateException: Missing id for entity in: {config:{key_item:{count:1,id:\"dragonsurvival:hunter_key\"},loot_table:\"dragonsurvival:generic/hunter_vault\"}}"
+      },
+      {
+        "id": "dragonsurvival:light_vault",
+        "reason": "JavaException: java.lang.IllegalStateException: Missing id for entity in: {config:{key_item:{count:1,id:\"dragonsurvival:light_key\"},loot_table:\"dragonsurvival:generic/light_vault\"}}"
+      },
+      {
+        "id": "dungeonsdelight:logo_item",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be non-negative: -3"
+      },
+      {
+        "id": "endermanoverhaul:ancient_pearl",
+        "reason": "JavaException: java.lang.IllegalStateException: Missing id for entity in: {}"
+      },
+      {
+        "id": "enigmaticlegacyplus:the_judgement",
+        "reason": "SyntaxError: Unexpected token: I"
+      },
+      {
+        "id": "forbidden_arcanus:blood_test_tube",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:item]: net.valhelsia.valhelsia_core.api.common.registry.helper.item.ItemRegistryEntry@45966ac6"
+      },
+      {
+        "id": "forbidden_arcanus:essence_utrem_jar",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:item]: net.valhelsia.valhelsia_core.api.common.registry.helper.item.ItemRegistryEntry@61fd1b6"
+      },
+      {
+        "id": "goety:hostile_warg_spawn_egg",
+        "reason": "JavaException: java.lang.IllegalStateException: Missing id for entity in: {WargVariant:0,isHostile:1b}"
+      },
+      {
+        "id": "hexerei:belladonna_berries",
+        "reason": "JavaException: java.lang.IllegalStateException: Value 100.0 outside of range [0.0:1.0]"
+      },
+      {
+        "id": "mowziesmobs:ice_crystal",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_axe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_bow",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_crossbow",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_fishing_rod",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_hoe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_pickaxe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_shears",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_shovel",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "pastel:bedrock_sword",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "primalmagick:sanguine_core_inner_demon",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:arcana_ring",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:archangel_smite",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:body_stone",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:catalytic_lens",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:destruction_catalyst",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_axe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_hammer",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_hoe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_pick",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_shears",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_shovel",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:dm_sword",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:gem_of_eternal_density",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:harvest_goddess_band",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0.0"
+      },
+      {
+        "id": "projecte:hyperkinetic_lens",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:ignition_ring",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0.0"
+      },
+      {
+        "id": "projecte:klein_star_drei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:klein_star_ein",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:klein_star_omega",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:klein_star_sphere",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:klein_star_vier",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:klein_star_zwei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:life_stone",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:mercurial_eye",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:mind_stone",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:philosophers_stone",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_axe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_hammer",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_hoe",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_katar",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_morning_star",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_pick",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_shears",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_shovel",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:rm_sword",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0"
+      },
+      {
+        "id": "projecte:soul_stone",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:swiftwolf_rending_gale",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0.0"
+      },
+      {
+        "id": "projecte:void_ring",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:volcanite_amulet",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projecte:watch_of_flowing_time",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0; Value must be positive: 0; Value must be positive: 0.0"
+      },
+      {
+        "id": "projecte:zero_ring",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:colossal_star_drei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:colossal_star_ein",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:colossal_star_omega",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:colossal_star_sphere",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:colossal_star_vier",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:colossal_star_zwei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:gargantuan_star_drei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:gargantuan_star_ein",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:gargantuan_star_omega",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:gargantuan_star_sphere",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:gargantuan_star_vier",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:gargantuan_star_zwei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:magnum_star_drei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:magnum_star_ein",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:magnum_star_omega",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:magnum_star_sphere",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:magnum_star_vier",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "projectexpansion:magnum_star_zwei",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      },
+      {
+        "id": "reliquary:hero_medallion",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be positive: 0"
+      }
+    ],
+    "attributes": [
+      {
+        "id": "enigmaticlegacyplus:the_judgement",
+        "reason": "SyntaxError: Unexpected token: I"
+      },
+      {
+        "id": "forbidden_arcanus:draco_arcanus_boots",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:draco_arcanus_chestplate",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:draco_arcanus_helmet",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:draco_arcanus_leggings",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:tyr_boots",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:tyr_chestplate",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:tyr_helmet",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      },
+      {
+        "id": "forbidden_arcanus:tyr_leggings",
+        "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / minecraft:attribute]: net.valhelsia.valhelsia_core.api.common.registry.RegistryEntry@8e47ff4"
+      }
+    ],
+    "food_observation": [
+      {
+        "id": "creaturefeature:fiendish_soda",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be non-negative: -1"
+      },
+      {
+        "id": "dungeonsdelight:logo_item",
+        "reason": "JavaException: java.lang.IllegalStateException: Value must be non-negative: -3"
+      },
+      {
+        "id": "hexerei:belladonna_berries",
+        "reason": "JavaException: java.lang.IllegalStateException: Value 100.0 outside of range [0.0:1.0]"
+      }
+    ]
+  },
+  "limits": [
+    "Saved data does not establish clean command completion or complete codec coverage.",
+    "Missing values and unsupported native getters remain unknown. Default stacks do not enumerate all component variants."
+  ],
+  "native_codec_statuses": {
+    "loot_table": {
+      "observed": 17561,
+      "unknown": 3
+    },
+    "enchantment": {
+      "observed": 273
+    },
+    "structure": {
+      "observed": 378
+    },
+    "damage_type": {
+      "unknown": 398
+    },
+    "recipe": {
+      "unknown": 28437
+    }
+  },
+  "native_codec_failures": [
+    {
+      "registry": "loot_table",
+      "id": "irons_spellbooks:chests/citadel/citadel_vault",
+      "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / irons_spellbooks:schools]: Direct{null}"
+    },
+    {
+      "registry": "loot_table",
+      "id": "irons_spellbooks:entities/dead_king_ominous",
+      "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / irons_spellbooks:schools]: Direct{null}"
+    },
+    {
+      "registry": "loot_table",
+      "id": "irons_spellbooks:test/scroll_gen_magic_missile",
+      "reason": "JavaException: java.lang.IllegalStateException: Unregistered holder in ResourceKey[minecraft:root / irons_spellbooks:schools]: Direct{null}"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:cloud_crystal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:crush",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:fire_crystal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:floating_block",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:ice_crystal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:incineration",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:inebriation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aether:thunder_crystal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:acid",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:dark_arrow",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:desolate_dagger",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:forsaken_sonic_boom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:gumball",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:intentional_game_design",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:nuke",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:radiation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:raygun",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:spirit_dinosaur",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "alexscaves:tremorzilla_beam",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apotheosis:execute",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apotheosis:psychic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apothic_attributes:bleeding",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apothic_attributes:cold_damage",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apothic_attributes:current_hp_damage",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apothic_attributes:detonation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apothic_attributes:fire_damage",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "apothic_enchanting:corrupted",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aquamirae:crystallization",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "aquamirae:shipbreaker",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_elemental:beheading",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_elemental:cavitation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_elemental:hellfire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_elemental:poison",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_elemental:spark",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_elemental:water_jet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_nouveau:crush",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_nouveau:flare",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_nouveau:frost",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_nouveau:sourceberry_bush",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_nouveau:spell",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "ars_nouveau:windshear",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "astralsorcery:stellar",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "bookshelf:fake_player",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "born_in_chaos_v1:piercing",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "born_in_chaos_v1:punishment",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "botania:key_explosion",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "botania:lack_of_faith",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "botania:player_attack_armor_piercing",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "botania:relic_damage",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "brewinandchewin:cardiac_arrest",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:abyssal_burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:deathlaser",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:emp",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:flame_strike",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:laser",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:lightning",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:maledictio",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:maledictio_anima",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:maledictio_magicae",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:maledictio_sagitta",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:penetrate",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:player_ceraunus",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:shredder",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:storm_bringer",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "cataclysm:sword_dance",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "deeperdarker:bite",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "deeperdarker:ring",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:chaos_implosion",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:chaotic_arrow",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:chaotic_arrow_spoof",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:crystal_move",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:draconic_arrow",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:draconic_arrow_spoof",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:draconium_arrow",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:draconium_arrow_spoof",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:fusion_explosion",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:guardian",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:guardian_laser",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:guardian_projectile",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:wyvern_arrow",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "draconicevolution:wyvern_arrow_spoof",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:anti_dragon",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:ball_lightning",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:blast_dust",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:crushed",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:dehydration",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:dragon_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:drain",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:electric",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:fire_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:forest_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:lightning_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:mirror_curse",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:rain_burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:spike",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dragonsurvival:water_burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:ancient_egg",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:bloody_mary",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:cleaver",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:dungeon_stove_burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:echo_blast",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:living_essence",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:raw_creeper",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:serrated",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:shatter",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "dungeonsdelight:skull_heart_blast",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eidolon_repraised:frost",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eidolon_repraised:ritual",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eidolon_repraised:sap",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "embers:ember",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enchanted:internal_explosion",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enchanted:sacrifice",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enchanted:sound",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enchanted:voodoo",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "endersdelight:watered",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enigmaticlegacyplus:abyss",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enigmaticlegacyplus:darkness",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enigmaticlegacyplus:evil_curse",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "enigmaticlegacyplus:nemesis_curse",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:bite",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:crystal_infection",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:dagger_of_hunger",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:electric_shock",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:energized_flame",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:ether",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:freeze",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:ground_smash",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:laser",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:meteor",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:numbness",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:poison",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:seeds",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:shattered_blade",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:sonar",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:soul_absorb",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:starfire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "eternal_starlight:wilt",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "evilcraft:broom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "evilcraft:die_without_any_reason",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "evilcraft:distorted",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "evilcraft:paling",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "evilcraft:spiked",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "evilcraft:vengeance_beam",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:backfire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:excalibur",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:flamescion_flame",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:herrscher_ice",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:herrscher_thunder",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:jingwei",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:link",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:magic_piercing",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:piercing",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:piercing_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "extrabotany:reverse_heal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "farmersdelight:stove_burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:acid",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:boiling",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:bubble_stream",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:choke",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:death",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:direct_drench",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:direct_freeze",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:direct_shock",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:dismissed",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:doom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:drench",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:fire_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:frost_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:hellfire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:ice_bouquet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:ice_spike",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:indirect_drench",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:indirect_freeze",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:indirect_hellfire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:indirect_shock",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:indirect_soul",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:life_leech",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:lightning",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:loot_explode",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:loot_explode_owned",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:magic_bolt",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:magic_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:magic_fireball",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:no_owner_magic_fireball",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:phobia",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:rage",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:rot",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:shock",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:soul",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:soul_burn",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:soul_leech",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:spike",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:summon",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:swarm",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:sword",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:venom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:voided",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "goety:wind_blast",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "hexcasting:overcast",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "hexcasting:shame",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:blood_cauldron",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:blood_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:dragon_breath_pool",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:eldritch_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:ender_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:evocation_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:fire_field",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:fire_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:heartstop",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:holy_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:ice_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:lightning_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:nature_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "irons_spellbooks:poison_cloud",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:berserker_spirit_impact",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:desperate_need_cut",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:desperate_need_withdrawal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:hidden_blade_magic_counter",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:hidden_blade_physical_counter",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:inverted_heart_propagation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:inverted_heart_retaliation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:karmic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:nitrate",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:nitrate_playerless",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:rot",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:scythe_ascension",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:scythe_combo",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:scythe_maelstrom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:scythe_melee",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:scythe_rebound",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:scythe_sweep",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:sundering_anchor_magic_combo",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:sundering_anchor_physical_combo",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:tyrving",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:unmakers_disdain_combo",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:void",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:voodoo",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:voodoo_playerless",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "malum:warlock_spirit_impact",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:arrow",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:bad_respawn_point",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:cactus",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:campfire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:cramming",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:dragon_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:drown",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:dry_out",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:explosion",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:fall",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:falling_anvil",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:falling_block",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:falling_stalactite",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:fireball",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:fireworks",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:fly_into_wall",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:freeze",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:generic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:generic_kill",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:hot_floor",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:in_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:in_wall",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:indirect_magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:lava",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:lightning_bolt",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:magic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:mob_attack",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:mob_attack_no_aggro",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:mob_projectile",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:on_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:out_of_world",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:outside_border",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:player_attack",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:player_explosion",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:sonic_boom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:spit",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:stalagmite",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:starve",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:sting",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:sweet_berry_bush",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:thorns",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:thrown",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:trident",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:unattributed_fireball",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:wind_charge",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:wither",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "minecraft:wither_skull",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "neoforge:poison",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "neovitae:ritual",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "neovitae:sacrifice",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "neovitae:self_sacrifice",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "neovitae:spikes",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:bristle_sprouts",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:deadly_poison",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:decay",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:dike_gate",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:dragonrot",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:evisceration",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:floatblock",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:impaling",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:incandescence",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:ink_projectile",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:irradiance",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:kindling_cough",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:midnight_solution",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:moonstone_strike",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:primordial_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:ripping",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:set_health",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:shooting_star",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:sleep",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "pastel:snapping_ivy",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:bleeding",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:blood_rose",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:hellish_chain",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_blood",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_earth",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_hallowed",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_infernal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_moon",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_sea",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_sky",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_sun",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "primalmagick:sorcery_void",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "projecte:player_attack",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "projectexpansion:stare_at_sun",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "projectexpansion:walk_on_sun",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "psi:psi_overload",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "psitweaks:carbon_poisoning",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "psitweaks:dry_meteor",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "psitweaks:meteor_line",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "psitweaks:tunneler",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "reliquary:bullet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "rootsclassic:cactus",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "rootsclassic:fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "rootsclassic:generic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "rootsclassic:wither",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "runiclib:creative_shock",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "runiclib:retaliation",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "runiclib:venom",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "scriptor:overload",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "scriptor:sacrifice",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "sons_of_sins:blud_blood_damage",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:architects",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:cosmic_crystal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:crystalline_flower",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:dirt_pellet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:event_dirt_pellet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:sentry_watcher_crushing",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "the_bumblezone:spikes",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "tombstone:holy",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "tombstone:unholy",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "totemic:sun_dance",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "traders_vengeance:minigun",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "traders_vengeance:pistol_bullet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:acid_rain",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:ant",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:axing",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:chilling_breath",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:clamped",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:expired",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:failed_challenge",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:falling_ice",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:fiery",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:fire_jet",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:frozen",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:ghast_tear",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:haunt",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:hydra_bite",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:hydra_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:hydra_mortar",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:knightmetal",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:leaf_brain",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:lich_bolt",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:lich_bomb",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:lifedrain",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:lost_words",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:moonworm",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:ominous_fire",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:oreberry",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:reactor",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:schooled",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:scorched",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:slam",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:slider",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:snowball_fight",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:spiked",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:squish",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:stale_sandwich",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:thorns",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:thrown_axe",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:thrown_block",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:thrown_pickaxe",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:twilight_scepter",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "twilightforest:yeeted",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "voidscape:voidic",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "wardentools:corrupted",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    },
+    {
+      "registry": "damage_type",
+      "id": "witchery:in_sun",
+      "reason": "JavaException: java.lang.ClassCastException: null"
+    }
+  ]
+}

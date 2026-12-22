@@ -4,11 +4,54 @@ on:
     branches: ['feature/capture-integration-*']
     paths: ['compat/economy/**', '.github/workflows/capture-integration-abi.yml']
   pull_request:
-    paths: ['compat/economy/**', '.github/workflows/capture-integration-abi.yml']
+    paths:
+      - 'compat/economy/**'
+      - 'compat/tyr-utilities/**'
+      - 'manifest/first-party-runtime.json'
+      - 'docs/qa/provider-refresh-20261204.json'
+      - 'docs/creatures/**'
+      - 'kubejs/data/**/tags/entity_type/**'
+      - 'config/tyr-utilities-compatibility.toml'
+      - 'mods/*.pw.toml'
+      - 'scripts/verify_capture_release.py'
+      - 'tests/test_capture_release.py'
+      - '.github/workflows/capture-integration-abi.yml'
 permissions:
   contents: read
 jobs:
+  selection:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: mode
+        run: echo "mode=$(python3 scripts/verify_capture_release.py mode)" >> "$GITHUB_OUTPUT"
+  released-capture:
+    needs: selection
+    if: needs.selection.outputs.mode == 'release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/verify_capture_release.py capture
   capture:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -32,7 +75,8 @@ jobs:
   # A conflicted draft has no merge ref; compile the actual feature head on push.
   # The ordinary Economy PR workflow remains responsible for reconciled PR checks.
   compile-feature:
-    if: github.event_name == 'push'
+    needs: selection
+    if: github.event_name == 'push' && needs.selection.outputs.mode == 'legacy'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

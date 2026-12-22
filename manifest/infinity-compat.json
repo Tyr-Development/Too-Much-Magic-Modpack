@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "source_audit": "2be530861eb1c329c1758286b48d79a792e8e327",
+  "c3_run": 46548452453,
+  "c3_artifact": 15439477494,
+  "expected_router_sha256": "d30134002105ac9f0d80e1fdd6ee6e5bec3bebf8b8c883ee86aa9be0c9d4c6ec",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "target": "data/infinity_cave/worldgen/noise_settings/overworld.json",
+  "transition": [
+    -64,
+    -48
+  ],
+  "providers": [
+    {
+      "slug": "infinity-cave",
+      "filename": "infinity_cave-0.7-NeoForge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/DEq97NAA/versions/6XJT5mi4/infinity_cave-0.7-NeoForge-1.21.1.jar",
+      "sha512": "e96cb77cf8fb3ff1fa6af7bd08a57e5cad017be3917b91b3ecec781d5886f7c137d84a3e4f3bb90d2d7500e9ff2d678663dea3060fa803e024a439a26a4125a3"
+    },
+    {
+      "slug": "tectonic",
+      "filename": "tectonic-3.0.28-neoforge-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+      "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81"
+    },
+    {
+      "slug": "lithostitched",
+      "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+      "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57"
+    },
+    {
+      "slug": "alexs-caves-continued",
+      "filename": "alexscaves-1.1.2-neoforge+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/cO2CvXug/versions/wSeCJMlI/alexscaves-1.1.2-neoforge%2B1.21.1.jar",
+      "sha512": "5682a99122d65df204d76e56795b5d11940fb4a387fe3b605f69086ce9bd7f94887d5b1f7bc3d7aeb709f644360edfc9f29c4cb7d7d016731f92e8bf931e21bc"
+    },
+    {
+      "slug": "codxlib",
+      "filename": "codxlib-1.5.1-neoforge+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/FW5ZWCXm/codxlib-1.5.1-neoforge%2B1.21.1.jar",
+      "sha512": "d3b71224c1514c9b055c3a73e07cc7c4c240b02a99f1e05f8a9d67b1007a56f3b87b2e4a2b3df55760202896b8f550602af8b7bd4cf691a8c73672d28826fc70"
+    }
+  ],
+  "excluded_mod_ids": [
+    "terralith",
+    "mr_clifftree",
+    "clifftree"
+  ],
+  "expected_semantic_sha256": "4cce18979a8ffc44339a748e35b6e2079499ec93d2491db89b8aa356d457f878"
+}

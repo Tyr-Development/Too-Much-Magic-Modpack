@@ -1,0 +1,141 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:glistening_melon",
+          "type": "minecraft:item",
+          "weight": 90
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_refined",
+          "type": "minecraft:item",
+          "weight": 90
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_treated",
+          "type": "minecraft:item",
+          "weight": 90
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 2,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:plate_diamond",
+          "type": "minecraft:item",
+          "weight": 45
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 2,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:rivet_diamond",
+          "type": "minecraft:item",
+          "weight": 45
+        },
+        {
+          "name": "swem:adventure_girth_strap",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:all_xp_potion",
+          "type": "minecraft:item",
+          "weight": 60
+        },
+        {
+          "name": "swem:block_o_water",
+          "type": "minecraft:item",
+          "weight": 30
+        },
+        {
+          "name": "swem:bow_gold",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:dehydrated_rainbow",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "swem:health_xp_potion",
+          "type": "minecraft:item",
+          "weight": 60
+        },
+        {
+          "name": "swem:horse_armor_iron",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:rainbow_chic",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "swem:rainbow_egg",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "swem:shield_gold",
+          "type": "minecraft:item",
+          "weight": 40
+        }
+      ]
+    }
+  ]
+}

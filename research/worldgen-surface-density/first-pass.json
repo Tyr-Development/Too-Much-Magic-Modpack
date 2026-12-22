@@ -7,15 +7,15 @@
   "pins": {
     "mods/apotheosis.pw.toml": "e154d7fb16dc7eb6ace7b88b3896955bb66f58c2daafe93c7ae3327ee418a509",
     "mods/astral-sorcery.pw.toml": "88329d424bbabb5f39558c2cd33b7ccf5c6027de148d433cd4904ce08e88660c",
-    "mods/botania-revived.pw.toml": "1afaf5985c453bb3aa86d411c543be420a26f41f3f0005746d6399046f5ebf33",
+    "mods/botania-revived.pw.toml": "93c176c57d546dd6a121b21e3cf9ee44987ee8853c94a406487a43f4a238f6a6",
     "mods/ars-additions.pw.toml": "08f46822b355882721807489cbf64a7e8ac03efc1476136e60acbc8dd7dc2880",
     "mods/born-in-chaos.pw.toml": "4a7d85fc2f67432dad21dd3b316a557ff73d1b4992a54cc1e0877d2ae0c8207a",
     "mods/eidolon-repraised.pw.toml": "bce399d16a050d07d810aff857172b861a23903b5393ec40d9244d9eeaf48bd5",
     "mods/goety.pw.toml": "e41fde783f2f9c53e3b4f887cd05f5063c758810a07e97f1710aa679874a9cc6",
     "mods/the-graveyard.pw.toml": "17cdbc9137104a4fd010abdf39c7fd958b17351b5d8888ce886d87d9a2303963",
     "mods/hexerei.pw.toml": "bd496127dfae8939188c1eb6d6e77930a2f89514308169abed5d27a7b3199ac2",
-    "mods/irons-spells-n-spellbooks.pw.toml": "4623bbc102dd3b7648a96569a1ab49b868774d46355b305ac40c4c79ad1c74e2",
-    "mods/just-another-witchery-remake.pw.toml": "82157c87a4a1fd2bc2a42e9af88bea21673bfb15f25d4e8b253ef6eb835ce566",
+    "mods/irons-spells-n-spellbooks.pw.toml": "d4eb15bbb7ad77b86a1f7c63cf260dd8419892626b8a8eb3055b5373f0569ec6",
+    "mods/just-another-witchery-remake.pw.toml": "1a9374650dfe102a69be8716c885b5da2a255e818bfeb2deb63a5b536bd72361",
     "mods/sons-of-sins.pw.toml": "c12b9677a3945c9debecf0ad9e7149696bbaab9b9c751e3b175a7987c98eec49",
     "mods/primal-magick.pw.toml": "69f24286f25e7fe5041e17ae45b01c59e79b1e551da6c8db8e5adf95bb1713cf"
   },
@@ -1390,5 +1390,39 @@
         ]
       }
     }
-  ]
+  ],
+  "pin_reverification": {
+    "run": 47472861456,
+    "artifact": 15912711525,
+    "archive_sha256": "4a22fe6eb71be8bdbc79a51b2e6a6ea86fdb83afaf24c8b4fa4e8980176ccb5c",
+    "source_head": "6ed6563ee9a2ed4eb3b6804cffa17f91895b085c",
+    "changed_pins": [
+      "botania-revived",
+      "irons-spells-n-spellbooks",
+      "just-another-witchery-remake"
+    ],
+    "note": "Exact original resource JSON equal in every affected row; no placement/content changes."
+  },
+  "witchery_rollback_reverification": {
+    "source_head": "6508f2701f55d127afe46c8858ba575f45bd8b66",
+    "jar": "witchery-0.5.39+mc1.21.1.jar",
+    "sha512": "a3d50e65bb494b4d9b709163a295ddcecf53c498314df473d6de55633a4a5ebe810b9a0b5672f97f41786c03af01ef3ac91f0262216e074887e75d6afc35141d",
+    "sets": [
+      "witchery:hobgoblin_hut",
+      "witchery:small_well",
+      "witchery:well"
+    ],
+    "note": "All three structure-set JSON objects compared directly to hash-verified Drive binary; each unique, equal to recorded original. No change to frequency policy or override bytes."
+  },
+  "witchery_recovery_reverification": {
+    "source_head": "c62d9aa6cd88c36c5a345dfeae093180d070732c",
+    "jar": "witchery-0.5.42+mc1.21.1.jar",
+    "sha512": "ee9a6ef92a6e14a9a1d34ea99630502ccb08012af48b8207a1ba39fa2398dfc9872b4ffd51d96a3d20692b7d98d1562c2e8d4162be0b7f9adcb1215da6d978ea",
+    "sets": [
+      "witchery:hobgoblin_hut",
+      "witchery:small_well",
+      "witchery:well"
+    ],
+    "note": "Direct Drive raw JAR SHA-512 verified; all three unique structure-set JSON objects equal the recorded original, no changes to frequency policy or override bytes."
+  }
 }

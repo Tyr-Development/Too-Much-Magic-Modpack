@@ -2,50 +2,54 @@
   "schema_version": 1,
   "source": "verified 1.21.1 item IDs and upstream guide descriptions",
   "chapters": [
-    "Basic Progression",
-    "Advanced Progression",
-    "Endgame Roadmap",
+    "Vanilla",
+    "Road to the Endgame",
     "Skills & Factions",
     "A Sufficiently Advanced Magic"
   ],
-  "quest_count": 56,
+  "quest_count": 55,
   "counts": {
-    "Basic Progression": 10,
-    "Advanced Progression": 10,
-    "Endgame Roadmap": 6,
-    "A Sufficiently Advanced Magic": 13,
-    "Skills & Factions": 17
+    "Road to the Endgame": 24,
+    "Vanilla": 1,
+    "Skills & Factions": 17,
+    "A Sufficiently Advanced Magic": 13
   },
   "notes": [
-    "Existing Basic Progression sale quests remain intact except repair of previously undefined descriptions.",
-    "Endgame Roadmap is manual reference; no duplicate boss detection.",
+    "Road to the Endgame combines the 24 former lessons. The three orientation pages and 16 sale contracts live in quest_content.json.",
+    "Route advice is manual. No boss credit, new prerequisite or change to sales.",
     "Manual operating/safety checkmarks acknowledge player action but cannot verify a machine's actual state.",
     "Bigger Reactors has been removed; FE power is supplied by Draconic and magical generators. In-pack rates remain unverified.",
     "Skills & Factions combines character paths and native transformations; new checkmarks are orientation only and do not grant enrollment or form changes.",
-    "Universal Core Magic is outside the single specialization pool. Monk/Hunter/Gilded and native forms are peer alternatives; only explicit combination exceptions apply. Abomination remains research-only.",
-    "Owner-approved Piglich: Gilded enrollment must precede either lichdom or both. Reverse enrollment is prohibited. Runtime implementation pending; Monk+Dragon remains unapproved pending balance design."
+    "Use the live Tyr Progression screen for Path availability, compatibility and enrollment order. Improvable Skills spends ordinary experience."
   ],
   "quests": [
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Choose a Magical Tradition",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Pick one school of magic that interests you, then open its own chapter. Ars Nouveau, Occultism, Botania, Hex Casting, and the other traditions can be explored in parallel. This is a guide checkmark, not a mandatory choice or a gate on the other chapters.",
+      "description": "Tell me one thing you wish you could do. Light a cave without torches? Try Ars Nouveau. Turn a handful of ore into a serious supply? Read Occultism, One Ingot in Each Bowl. Grow materials instead? Start Botania Revived. Open one chapter and pick a first experiment. You may change your mind. Often, I hope.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:lapis_lazuli",
+        "item": "minecraft:blue_candle",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:enchanted_book",
+      "position": [
+        -14,
+        0
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Secure Some Copper",
       "criterion": {
         "type": "item",
@@ -59,13 +63,20 @@
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:raw_copper",
+      "position": [
+        -14,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Prospect for Gold",
       "criterion": {
         "type": "item",
@@ -79,53 +90,74 @@
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:raw_gold",
+      "position": [
+        -10,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Learn to Recognize Lapis",
       "criterion": {
         "type": "item",
         "id": "minecraft:lapis_lazuli",
         "count": 8
       },
-      "description": "Bring eight lapis lazuli. It supports enchantment and an assortment of magical recipes; JEI shows the exact uses in this pack.",
+      "description": "Set aside eight lapis for enchanting. Press U over lapis in EMI to see what else you can make with it.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:lapis_lazuli",
+      "position": [
+        -6,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Collect Amethyst",
       "criterion": {
         "type": "item",
         "id": "minecraft:amethyst_shard",
         "count": 8
       },
-      "description": "Collect eight amethyst shards, or buy them from Quest Shop if the geology refuses to cooperate. A purchased ingredient is an intentional anti-grind alternative, not a bypass of any late-game boss gate.",
+      "description": "Harvest eight shards from fully grown clusters in a geode. Leave budding amethyst in place so new clusters can grow. A shard works with two copper ingots for a spyglass.",
       "reward": {
         "xp": 20,
         "item": "minecraft:glass",
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:amethyst_shard",
+      "position": [
+        -2,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Bring a Water Bucket",
       "criterion": {
         "type": "item",
@@ -139,13 +171,20 @@
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:water_bucket",
+      "position": [
+        2,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Defend Yourself",
       "criterion": {
         "type": "item",
@@ -159,53 +198,47 @@
         "count": 16
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "equipment",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:shield",
+      "position": [
+        6,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
-      "title": "Upgrade to Diamond Mining",
-      "criterion": {
-        "type": "item",
-        "id": "minecraft:diamond_pickaxe",
-        "count": 1
-      },
-      "description": "Craft a diamond pickaxe when you are ready to move beyond iron. It is a practical exploration baseline, not a requirement to pursue all magic schools.",
-      "reward": {
-        "xp": 35,
-        "item": "minecraft:golden_carrot",
-        "count": 2
-      },
-      "depends": null,
-      "optional": false,
-      "role": "equipment",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Reach the Nether for Ingredients",
       "criterion": {
         "type": "item",
         "id": "minecraft:blaze_rod",
         "count": 1
       },
-      "description": "Acquire a blaze rod in the Nether. The Nether is one of several routes toward stronger magical ingredients and more dangerous encounters; this objective does not duplicate a specialist chapter's spellcasting milestone.",
+      "description": "After graduation, bring fire protection to a Nether fortress. Blazes can drop rods. Grind one into powder for Eyes of Ender or keep one whole for brewing. Carrying a rod from any source counts.",
       "reward": {
         "xp": 30,
         "item": "minecraft:nether_wart",
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "exploration",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:blaze_rod",
+      "position": [
+        10,
+        -8
+      ]
     },
     {
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "title": "Gather Ender Pearls",
       "criterion": {
         "type": "item",
@@ -215,35 +248,49 @@
       "description": "Collect four ender pearls. They support teleportation, several magical recipes and preparation for eventual End exploration.",
       "reward": {
         "xp": 35,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 3
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "exploration",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:ender_pearl",
+      "position": [
+        14,
+        -8
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Map Out Your Infrastructure",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "A developed magical base benefits from a few focused work areas: enchanting and potions, ritual floors, stable item storage, and safe power machinery. Many schools are independent; there is no mandatory universal industrial network.",
+      "description": "Before building another machine, watch one stack travel. Where does it pile up? See Storage & Logistics for a warehouse, remote access and sorting. For hauling see The Workshop Has Opinions. Try a single transfer into an empty destination before leaving a worker unattended. Keep a manual way to recover the contents.",
       "reward": {
         "xp": 15,
         "item": "minecraft:compass",
         "count": 1
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:hopper",
+      "position": [
+        -6,
+        0
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Install an Enchanting Table",
       "criterion": {
         "type": "item",
@@ -253,17 +300,24 @@
       "description": "Craft an enchanting table, add bookshelves when convenient, and compare enchantments to spellcasting upgrades. Apotheosis has deeper enchantment mechanics in its own chapter.",
       "reward": {
         "xp": 30,
-        "item": "minecraft:lapis_lazuli",
+        "item": "minecraft:leather",
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "utility",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:enchanting_table",
+      "position": [
+        -14,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Bring an Anvil",
       "criterion": {
         "type": "item",
@@ -273,17 +327,24 @@
       "description": "Craft an anvil for conventional repairs, naming, and combining compatible enchantments. This supplements magical equipment rather than replacing its unique upgrades.",
       "reward": {
         "xp": 25,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:candle",
         "count": 3
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "utility",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:anvil",
+      "position": [
+        -10,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Build a Brewing Stand",
       "criterion": {
         "type": "item",
@@ -297,13 +358,20 @@
         "count": 8
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "utility",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:brewing_stand",
+      "position": [
+        -6,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Build a Portal Reserve",
       "criterion": {
         "type": "item",
@@ -317,33 +385,47 @@
         "count": 1
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:obsidian",
+      "position": [
+        -2,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Keep an Ender Chest",
       "criterion": {
         "type": "item",
         "id": "minecraft:ender_chest",
         "count": 1
       },
-      "description": "Craft an Ender Chest for vanilla portable access to a personal inventory. Occultism remains the pack's featured expandable magical storage path, and generic item logistics networks remain excluded.",
+      "description": "Place an Ender Chest at home and one in the field. Put a tool in one and retrieve it from the other. For a larger warehouse see Storage & Logistics and Occultism.",
       "reward": {
         "xp": 45,
-        "item": "minecraft:ender_pearl",
+        "item": "minecraft:purple_candle",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "storage",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:ender_chest",
+      "position": [
+        2,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Recover Ancient Debris Products",
       "criterion": {
         "type": "item",
@@ -360,10 +442,17 @@
       "optional": true,
       "role": "resource",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:netherite_scrap",
+      "position": [
+        6,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "title": "Construct a Lodestone",
       "criterion": {
         "type": "item",
@@ -380,149 +469,206 @@
       "optional": true,
       "role": "navigation",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:lodestone",
+      "position": [
+        10,
+        -4
+      ]
     },
     {
-      "chapter": "Advanced Progression",
-      "title": "Understand Summoning Rituals",
+      "chapter": "Road to the Endgame",
+      "title": "Leave Room for the Circle",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Summoning Rituals is a custom recipe framework: it does not bring a complete fixed questline of ritual recipes by default. Check JEI and the TMM recipe registry for any implemented pack-specific offerings. Do not assume speculative rituals work until authored and tested.",
-      "reward": {
-        "xp": 20,
-        "item": "minecraft:candle",
-        "count": 4
-      },
-      "depends": null,
-      "optional": false,
-      "role": "guide",
-      "stage": "",
-      "layout": null
-    },
-    {
-      "chapter": "Advanced Progression",
-      "title": "Prepare a Protected Ritual Chamber",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "Reserve sufficient space for multiblocks, separate hazardous machinery, and keep vulnerable farms and storage away from explosive experiments. This is a planning checkmark, not an automated claim that a structure exists.",
+      "description": "Set aside a level floor for the actual pentacle in the Dictionary of Spirits. Keep water, stray items and passing workers outside. Put power storage and fusion on a separate floor. Walk the whole perimeter before you commit a rare offering.",
       "reward": {
         "xp": 20,
         "item": "minecraft:lantern",
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:golden_apple",
+      "position": [
+        2,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Read Before the Endgame",
+      "chapter": "Road to the Endgame",
+      "title": "What to Make Renewable",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is a reference page, not another boss checklist. The Endgame category owns the actual Draconic Evolution, ProjectE and Replication quests, while Cataclysm and Occultism own their own unique milestones. Mark this read when you understand the links.",
+      "description": "If your next spell keeps eating the same ingot, automate that ingredient first. Compare a summoned Crusher with a powered Botania Orechid and a Dimensional Mineshaft. Crushing stretches what you find. A flower or a miner can bring you new ore. Check the exact output in EMI before scaling up.",
       "reward": {
         "xp": 10,
         "item": "minecraft:map",
         "count": 1
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:diamond_pickaxe",
+      "position": [
+        6,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: The End and Draconic Materials",
+      "chapter": "Road to the Endgame",
+      "title": "Beyond the Dragon",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "The End is a major progression junction: dragon encounters, dangerous exploration and draconium resources. The precise uranium and draconic-dust generation restrictions are still under design; the questbook cannot enforce a pending ore-generation rule.",
+      "description": "Combine pearls with blaze powder. Follow the Eyes to a stronghold, fill the empty frames and bring a return plan. For Draconium, feed a Botania Orechid mana beside deepslate or consult the Eldritch miner recipes. Follow Draconic Evolution for fusion and A Sufficiently Advanced Magic for power. Save the Dragon Heart for awakening.",
       "reward": {
         "xp": 10,
         "item": "minecraft:firework_rocket",
         "count": 4
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:ender_eye",
+      "position": [
+        10,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Cataclysm Boss Resources",
+      "chapter": "Road to the Endgame",
+      "title": "Which Trophy Goes Where?",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "The Harbinger and Ignis are proposed sources for late Eldritch Ancient Miner requirements. Their exact rewards and material keys must be verified in the installed Cataclysm version; this page does not grant boss loot or mark either boss defeated.",
+      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.",
       "reward": {
         "xp": 10,
         "item": "minecraft:golden_carrot",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "cataclysm:abyssal_egg",
+      "position": [
+        14,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Occultism's Final Miner",
+      "chapter": "Road to the Endgame",
+      "title": "The Long Shift",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "The Eldritch Ancient Miner is intended to offer a difficult renewable Replication ore route. The proposed cost is two to four Marid-tier components plus high-level boss materials, possibly late Botania; none of these recipe changes is assumed implemented.",
+      "description": "For the renewable mining route, see Occultism, A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back both ores and an Eldritch Logic Core. Those are separate draws. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "occultism:miner_ancient_eldritch",
+      "position": [
+        18,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: Chaos Guardian as the Gate",
+      "chapter": "Road to the Endgame",
+      "title": "What Chaos Actually Buys",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Defeating the Chaos Guardian must precede every usable ProjectE and Project Expansion acquisition or function. This is a rule for actual gameplay enforcement, not something a checked roadmap page can unlock. The boss objective belongs to Draconic Evolution's Endgame chapter.",
+      "description": "Use the Draconic Evolution chapter to prepare for a Chaos Island. Defeat the Guardian before breaking its protected crystal. Reserve a shard for a Red Power Flower or its Dark upgrade. The direct higher flower recipes need shards too. You can start transmuting without a Guardian kill.",
       "reward": {
         "xp": 10,
         "item": "minecraft:compass",
         "count": 1
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
       "stage": "",
-      "layout": null
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "draconicevolution:chaos_shard",
+      "position": [
+        22,
+        0
+      ]
     },
     {
-      "chapter": "Endgame Roadmap",
-      "title": "Roadmap: What Unlocks Afterwards",
+      "chapter": "Road to the Endgame",
+      "title": "A World You Can Rebuild",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "After verified Chaos Guardian completion, pursue the ProjectE and Project Expansion progression, Gem Armor and other genuinely late options. Replication and its miner route remain a separate arc. Re:Avaritia, Extended Crafting and the Ring of the Seven Deadly Sins are excluded.",
+      "description": "Open ProjectE. Prepare one offering from each of twelve groups and a bound Marid book for the Stone. Make the Table, teach it an inexpensive item and spend EMC to get one back. For a different kind of factory, Replication uses scanned patterns, specific kinds of matter and power. Choose what you want to spare yourself from gathering tomorrow.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:charcoal",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "projecte:transmutation_table",
+      "position": [
+        26,
+        0
+      ]
+    },
+    {
+      "chapter": "Vanilla",
+      "title": "Diamond",
+      "criterion": {
+        "type": "advancement",
+        "id": "minecraft:story/mine_diamond"
+      },
+      "description": "Explore deep caves with an iron pickaxe or better. Mine diamond ore or find a loose diamond in loot. Get one diamond into your inventory for the Diamonds! advancement. A diamond pickaxe is optional.\n\nReturn to Information → Graduation whenever you choose. Keeping the diamond is up to you. I won’t take it as tuition.",
+      "reward": {
+        "xp": 35,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "equipment",
       "stage": "",
       "layout": null
     },
@@ -532,10 +678,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Every character has access to Core Magic through Tyz's Skills in Regular Mode. Core is universal and does not occupy a specialization slot. Improvable Skills 3 uses ordinary experience separately and is also available to everyone. Graduate from Newbie Mode before earning MXP or joining a faction.",
+      "description": "Find Tyr Progression in Controls and open its screen. Look at Core, your Path experience (MXP) and the entry requirements for another Path. MXP starts after graduation. Open Improvable Skills separately and compare the ordinary experience cost there.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:item_frame",
         "count": 2
       },
       "depends": null,
@@ -550,7 +696,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Assign the Tyz's Skills key in Options > Controls > Key Binds and open the skill interface. Core Magic is the universal tree; any additional specialization is contingent on enrollment or native form acquisition. Available trees and effects depend on current integrated data. This is orientation, not proof of a purchase.",
+      "description": "Assign a free key to Tyr Progression. Open Core, pick a node and read its cost, prerequisites and effect. Check the available points before leaving the screen. Try opening the same tree again after your next milestone.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -586,7 +732,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Use the Improvable Skills guidebook from your Akashic Tome, or locate the guide in JEI if needed. Its ordinary experience-powered perks are separate from Tyz's shared skill points and MXP.",
+      "description": "Open the Improvable Skills guide from your Tome or look up the book in EMI. Choose a perk and compare its cost with your ordinary experience. Leave enough for your next enchantment. Buying a perk here leaves your MXP alone.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lapis_lazuli",
@@ -604,7 +750,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Core Magic is a universal tree, not a specialization choice. Read the Tyz node requirements and effects before investing; potency, resource efficiency, reservoir and recovery only work where a real mod adapter exists. No quest grants a skill bonus.",
+      "description": "Read a casting upgrade in Core. Use the same spell on the same target before and after your next purchase. Compare the cooldown, resource cost and damage separately. Which one actually changed?",
       "reward": {
         "xp": 15,
         "item": "minecraft:glowstone_dust",
@@ -625,7 +771,7 @@
       "description": "Read the configured skill ranks and test actual effects. Individual attributes have their own limits, and cross-mod interactions may differ. This is a reference check, not an attribute grant.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:target",
         "count": 2
       },
       "depends": null,
@@ -636,11 +782,11 @@
     },
     {
       "chapter": "Skills & Factions",
-      "title": "Choose One Specialization",
+      "title": "Check Path Compatibility",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Core Magic is available to everyone, with Improvable Skills 3 separate. You may remain unspecialized or choose ONE specialization from the same pool: Monk, Hunter, Gilded, Vampire, Werewolf, a Cave/Forest/Sea Dragon, or either Lich route. Human disciplines and supernatural forms are not independent slots. Only explicitly authorized combinations are exceptions: Archlich joins both lich routes; Dracolich joins a dragon and exactly one lich route. Vampire/Werewolf Abomination is an approved planned hybrid, not yet fully implemented. Monk plus any dragon is prohibited. Other planned exceptions are Revenant (Hunter first, then either or both lichdoms), Golden Dragon (Gilded and Cave Dragon, either order), and Blood Immortal (Monk first, then the actual Lilith ritual). Unlisted combinations are not allowed by default. Read freely; checkmarks never enroll you, and the native acquisition/Progression engine enforces eligibility. An additional owner-approved design exception is Piglich: a character must enroll as Gilded first, then obtain either or both lichdoms. A preexisting lich cannot join Gilded. This exception is planned, not currently implemented.",
+      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.",
       "reward": {
         "xp": 15,
         "item": "minecraft:golden_carrot",
@@ -658,7 +804,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Too Much Magic relies on magical FE sources, not a nuclear tech stack. Draconic Evolution provides an early fuel generator, crystals, storage in its Energy Core, and the high-risk endgame Reactor. Botania Revived's Mana Fluxfield converts mana into FE. Psi and Hex Casting are further candidates pending exact-version verification. No Bigger Reactors, Create, AE2 or general industrial logistics mod is selected.",
+      "description": "Start small with a fuel generator or feed Botania’s Mana Fluxfield. Test one machine, then use crystals and a storage core as your demand grows. Draconic Evolution teaches fusion and equipment. Come back here for the reactor only when you have a separate supply for containment.",
       "reward": {
         "xp": 20,
         "item": "minecraft:redstone",
@@ -678,7 +824,7 @@
         "id": "draconicevolution:generator",
         "count": 1
       },
-      "description": "Draconic Evolution supplies a basic generator for starting its FE network. This path can be explored independently of nuclear generation; JEI confirms the fuel and exact recipe in this installed build.",
+      "description": "Open the Draconic Evolution Generator recipe in EMI. Place the generator beside a machine that accepts FE and add fuel. Watch both buffers. If only the generator fills, check the receiving face and the connection.",
       "reward": {
         "xp": 30,
         "item": "minecraft:coal",
@@ -759,7 +905,7 @@
       "description": "Assemble the Energy Core and four stabilizers, consult the core's Build Guide and tier controls, activate the completed structure, and configure one pylon as input and another as output. Connect a source and consumer; verify stored FE increases and decreases. Never dismantle a charged core without first checking loss behavior.",
       "reward": {
         "xp": 50,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:redstone_torch",
         "count": 3
       },
       "depends": "Build Input and Output Pylons",
@@ -816,7 +962,7 @@
         "id": "draconicevolution:reactor_core",
         "count": 1
       },
-      "description": "Craft the Draconic Reactor Core—the high-output, high-risk FE generator. Inspect its *exact installed recipe*: it may require Chaos Shards or other resources that can only be acquired after the Guardian, and this quest does not grant or bypass those materials.",
+      "description": "Prepare Chaotic injectors and 64 million OP. In EMI open Reactor Core under Fusion Crafting. Use a Chaos Shard in the center, four Awakened Ingots, three Draconium Ingots and two large Chaos Fragments around it. Keep the finished core unfueled until the entire containment system is ready.",
       "reward": {
         "xp": 100,
         "item": "minecraft:crying_obsidian",
@@ -910,7 +1056,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Monks cultivate unarmed combat, movement and survival through class trials. Consult the Monk path in the skill interface and follow its current initiation requirements; the intended sunset initiation and reserved fist slot are subject to the integrated path data. Claiming this guide does not enroll you.",
+      "description": "Open Monk and check its current initiation and equipment rules. Empty your fighting hand and compare an unarmed strike with and without armor. Pick a training objective from the tree and check your progress after practice. Read the restrictions on Unlimited Monk before choosing another Path.",
       "reward": {
         "xp": 10,
         "item": "minecraft:stick",
@@ -928,7 +1074,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Hunters specialize against creature families and gain progression through qualifying kills. The intended initiation uses poison while regeneration is active; follow the current path requirements and then choose a specialization. Mutagenic Brews and permanent mutations are separate progression milestones; verify implemented recipes and effects in JEI. This guide does not enroll you.",
+      "description": "Check Hunter’s initiation in Tyr Progression. Look at the creature families, choose one you actually encounter and note the qualifying kills. After a hunt, compare progress with a different family. Check the Mutagenic Brew recipes in EMI before preparing a batch.",
       "reward": {
         "xp": 10,
         "item": "minecraft:arrow",
@@ -946,7 +1092,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Gilded is a planned TMM character path using the shared Progression engine. Inspect the available path definitions in your build. If no Gilded enrollment or tree is exposed, it is not yet available; this guide does not imply any implemented requirements or powers. Gilded-first lichdom (Piglich) is an approved future exception: enroll as Gilded before acquiring one or both native lich forms. Existing liches cannot enroll retroactively. Runtime implementation and testing are pending.",
+      "description": "Look for Gilded in your Path list. If available, check its entry conditions before trying a transformation. Read how it treats gold equipment, food and travel. The intended Piglich order starts with Gilded and adds lichdom afterward. Check eligibility first.",
       "reward": {
         "xp": 10,
         "item": "minecraft:gold_nugget",
@@ -964,7 +1110,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form.",
+      "description": "JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form.",
       "reward": {
         "xp": 10,
         "item": "minecraft:redstone",
@@ -982,7 +1128,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger.",
+      "description": "JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger.",
       "reward": {
         "xp": 10,
         "item": "minecraft:bone",
@@ -1000,7 +1146,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter.",
+      "description": "Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter.",
       "reward": {
         "xp": 10,
         "item": "minecraft:golden_carrot",
@@ -1018,7 +1164,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Tyz category after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor.",
+      "description": "JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Path after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -1036,7 +1182,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest.",
+      "description": "Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest.",
       "reward": {
         "xp": 10,
         "item": "minecraft:bone",
@@ -1054,7 +1200,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Archlich combines the two distinct lich paths, with JAWR phylactery-first resurrection and Goety Arca fallback. This compatibility is experimental; do not treat it as a third independent lich source or assume untested death behavior. No transformation or resurrection is granted here. A Gilded-first character may also acquire both lich forms as a Piglich. That additional exception is approved design only; the runtime enrollment policy must be extended and tested.",
+      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. Archlich combines the two lich routes. Check your eligibility for the second before beginning another ritual. Keep track of where each anchor is and how to supply it.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -1072,7 +1218,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Dracolich combines one Dragon Survival form with exactly one lich source, not both. Dragon growth and the chosen native resurrection anchor should be retained. The integration is experimental; confirm current build support before attempting it. This guide cannot change species or create an anchor.",
+      "description": "A Dracolich combines a dragon form with one source of lichdom. Look at the restrictions on your current form and check the chosen ritual in its own guide. If the combination is unavailable, keep your existing form and anchor intact.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",

@@ -1,0 +1,115 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:glistening_melon",
+          "type": "minecraft:item",
+          "weight": 16
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_refined",
+          "type": "minecraft:item",
+          "weight": 16
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_treated",
+          "type": "minecraft:item",
+          "weight": 16
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:plate_iron",
+          "type": "minecraft:item",
+          "weight": 7
+        },
+        {
+          "name": "swem:adventure_bridle",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "swem:adventure_girth_strap",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "swem:adventure_saddle",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "swem:block_o_water",
+          "type": "minecraft:item",
+          "weight": 2
+        },
+        {
+          "name": "swem:cooler_egg",
+          "type": "minecraft:item",
+          "weight": 3
+        },
+        {
+          "name": "swem:horse_armor_cloth",
+          "type": "minecraft:item",
+          "weight": 4
+        },
+        {
+          "name": "swem:horse_armor_iron",
+          "type": "minecraft:item",
+          "weight": 6
+        },
+        {
+          "name": "swem:speed_xp_potion",
+          "type": "minecraft:item",
+          "weight": 6
+        }
+      ]
+    }
+  ]
+}

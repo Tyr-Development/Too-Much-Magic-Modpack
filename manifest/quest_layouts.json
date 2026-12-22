@@ -2,187 +2,214 @@
   "schema_version": 1,
   "source": "scripts/rebuild_quest_ui.py",
   "source_of_titles": "manifest/quest_content.json and manifest/quest_content_resolved.json",
-  "notes": "Stable signed IDs and layouts: 259 quests / 221 authored; includes the 20-node Atlas-derived Theurgy branch and 5 original procedural quest backgrounds. Updated by scripts/rebuild_quest_ui.py; client rendering not yet tested. Four Iron sale tiers added (owner 2026-11-23).",
-  "quest_count": 298,
-  "chapters": 45,
+  "notes": "Stable signed IDs and authored quest positions. Client rendering pending.",
+  "quest_count": 1060,
+  "chapters": 60,
   "positions": [
     {
       "quest_id": "544D301000100001",
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "position": [
-        -16,
-        0
+        -12,
+        -6
       ],
       "authored": true
     },
     {
-      "quest_id": "544D301000110001",
-      "chapter": "Getting Started",
+      "quest_id": "544D502000200000",
+      "chapter": "Information",
       "position": [
-        -16,
-        -8
+        -8,
+        -6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000001",
+      "chapter": "Information",
+      "position": [
+        -4,
+        -6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000002",
+      "chapter": "Information",
+      "position": [
+        0,
+        -6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000003",
+      "chapter": "Information",
+      "position": [
+        -12,
+        -2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D502001000000",
+      "chapter": "Information",
+      "position": [
+        -8,
+        -2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000004",
+      "chapter": "Information",
+      "position": [
+        -4,
+        -2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D502000800000",
+      "chapter": "Information",
+      "position": [
+        0,
+        -2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000005",
+      "chapter": "Information",
+      "position": [
+        -12,
+        2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000006",
+      "chapter": "Information",
+      "position": [
+        -8,
+        2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000007",
+      "chapter": "Information",
+      "position": [
+        -4,
+        2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000008",
+      "chapter": "Information",
+      "position": [
+        0,
+        2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D820100000009",
+      "chapter": "Information",
+      "position": [
+        6,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D82010000000A",
+      "chapter": "Information",
+      "position": [
+        6,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D309000100001",
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "position": [
-        12,
-        -8
+        11,
+        -2
       ],
       "authored": true
     },
     {
-      "quest_id": "544D4D1100000001",
-      "chapter": "Getting Started",
+      "quest_id": "544D502001500000",
+      "chapter": "Information",
       "position": [
         -12,
-        0
+        -11
       ],
       "authored": true
     },
     {
-      "quest_id": "544D501000300000",
-      "chapter": "Getting Started",
+      "quest_id": "544D82010000000B",
+      "chapter": "Information",
       "position": [
         -8,
-        0
+        -11
       ],
       "authored": true
     },
     {
-      "quest_id": "544D501000400000",
-      "chapter": "Getting Started",
-      "position": [
-        -8,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000500000",
-      "chapter": "Getting Started",
+      "quest_id": "544D301000110001",
+      "chapter": "Information",
       "position": [
         -4,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000600000",
-      "chapter": "Getting Started",
-      "position": [
-        0,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000700000",
-      "chapter": "Getting Started",
-      "position": [
-        -12,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000800000",
-      "chapter": "Getting Started",
-      "position": [
-        -4,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000900000",
-      "chapter": "Getting Started",
-      "position": [
-        4,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000A00000",
-      "chapter": "Getting Started",
-      "position": [
-        8,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000B00000",
-      "chapter": "Getting Started",
-      "position": [
-        -8,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000C00000",
-      "chapter": "Getting Started",
-      "position": [
-        -4,
-        -8
+        -11
       ],
       "authored": true
     },
     {
       "quest_id": "544D501000D00000",
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "position": [
-        -4,
-        0
+        -12,
+        7
       ],
       "authored": true
     },
     {
       "quest_id": "544D501000E00000",
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "position": [
-        0,
-        0
+        -8,
+        7
       ],
       "authored": true
     },
     {
       "quest_id": "544D501000F00000",
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "position": [
-        4,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501001000000",
-      "chapter": "Getting Started",
-      "position": [
-        12,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501001100000",
-      "chapter": "Getting Started",
-      "position": [
-        0,
-        -8
+        -4,
+        7
       ],
       "authored": true
     },
     {
       "quest_id": "544D501001200000",
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "position": [
-        8,
-        0
+        0,
+        7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501001100000",
+      "chapter": "Information",
+      "position": [
+        -8,
+        11
       ],
       "authored": true
     },
@@ -192,15 +219,6 @@
       "position": [
         0,
         0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D502000200000",
-      "chapter": "Tips & Tricks",
-      "position": [
-        -20,
-        -10
       ],
       "authored": true
     },
@@ -246,15 +264,6 @@
       "position": [
         -12,
         -10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D502000800000",
-      "chapter": "Tips & Tricks",
-      "position": [
-        -8,
-        6
       ],
       "authored": true
     },
@@ -322,15 +331,6 @@
       "authored": true
     },
     {
-      "quest_id": "544D502001000000",
-      "chapter": "Tips & Tricks",
-      "position": [
-        -8,
-        19
-      ],
-      "authored": true
-    },
-    {
       "quest_id": "544D502001100000",
       "chapter": "Tips & Tricks",
       "position": [
@@ -363,15 +363,6 @@
       "position": [
         8,
         19
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D502001500000",
-      "chapter": "Tips & Tricks",
-      "position": [
-        4,
-        0
       ],
       "authored": true
     },
@@ -862,407 +853,506 @@
       "authored": true
     },
     {
-      "quest_id": "544D302000100001",
-      "chapter": "Basic Progression",
+      "quest_id": "544D4D1100000001",
+      "chapter": "Vanilla",
+      "position": [
+        -12,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000300000",
+      "chapter": "Vanilla",
+      "position": [
+        -8,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000400000",
+      "chapter": "Vanilla",
+      "position": [
+        -12,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000500000",
+      "chapter": "Vanilla",
+      "position": [
+        -4,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000600000",
+      "chapter": "Vanilla",
+      "position": [
+        -8,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000700000",
+      "chapter": "Vanilla",
+      "position": [
+        -8,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000800000",
+      "chapter": "Vanilla",
+      "position": [
+        0,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000900000",
+      "chapter": "Vanilla",
       "position": [
         0,
         0
       ],
-      "authored": false
+      "authored": true
     },
     {
-      "quest_id": "544D504000100000",
-      "chapter": "Basic Progression",
+      "quest_id": "544D501000A00000",
+      "chapter": "Vanilla",
       "position": [
         0,
-        14
+        -5
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000200000",
-      "chapter": "Basic Progression",
+      "quest_id": "544D501001000000",
+      "chapter": "Vanilla",
       "position": [
-        3,
-        14
+        4,
+        0
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000300000",
-      "chapter": "Basic Progression",
+      "quest_id": "544D501000B00000",
+      "chapter": "Vanilla",
       "position": [
-        6,
-        14
+        -4,
+        5
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000400000",
-      "chapter": "Basic Progression",
+      "quest_id": "544D501000C00000",
+      "chapter": "Vanilla",
       "position": [
-        9,
-        14
+        -4,
+        9
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000500000",
-      "chapter": "Basic Progression",
+      "quest_id": "544D504001400000",
+      "chapter": "Vanilla",
       "position": [
-        0,
-        18
+        5,
+        -5
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000600000",
-      "chapter": "Basic Progression",
+      "quest_id": "544D302000100001",
+      "chapter": "Road to the Endgame",
       "position": [
-        3,
-        18
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000700000",
-      "chapter": "Basic Progression",
-      "position": [
-        6,
-        18
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000800000",
-      "chapter": "Basic Progression",
-      "position": [
-        9,
-        18
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000900000",
-      "chapter": "Basic Progression",
-      "position": [
-        0,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000A00000",
-      "chapter": "Basic Progression",
-      "position": [
-        3,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000B00000",
-      "chapter": "Basic Progression",
-      "position": [
-        6,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000C00000",
-      "chapter": "Basic Progression",
-      "position": [
-        9,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001700000",
-      "chapter": "Basic Progression",
-      "position": [
-        0,
-        26
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001800000",
-      "chapter": "Basic Progression",
-      "position": [
-        3,
-        26
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001900000",
-      "chapter": "Basic Progression",
-      "position": [
-        6,
-        26
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001A00000",
-      "chapter": "Basic Progression",
-      "position": [
-        9,
-        26
+        -18,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D504000D00000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        3,
+        -14,
         0
       ],
       "authored": true
     },
     {
       "quest_id": "544D504000E00000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
-        4
+        -14,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504000F00000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        3,
-        4
+        -10,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504001000000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        6,
-        4
+        -6,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504001100000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        9,
-        4
+        -2,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504001200000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        12,
-        4
+        2,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504001300000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001400000",
-      "chapter": "Basic Progression",
-      "position": [
-        3,
-        8
+        6,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504001500000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        6,
-        8
+        10,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D504001600000",
-      "chapter": "Basic Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        9,
-        8
+        14,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D302000200001",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
+        -10,
         0
       ],
-      "authored": false
+      "authored": true
     },
     {
       "quest_id": "544D505000100000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        3,
+        -6,
         0
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000200000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
-        4
+        -14,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000300000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        3,
-        4
+        -10,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000400000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        6,
-        4
+        -6,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000500000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        9,
-        4
+        -2,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000600000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
-        8
+        2,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000700000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        3,
-        8
+        6,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000800000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        6,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000900000",
-      "chapter": "Advanced Progression",
-      "position": [
-        9,
-        8
+        10,
+        -4
       ],
       "authored": true
     },
     {
       "quest_id": "544D505000A00000",
-      "chapter": "Advanced Progression",
+      "chapter": "Road to the Endgame",
       "position": [
-        9,
-        12
+        2,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D302000300001",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
+        -2,
         0
       ],
-      "authored": false
+      "authored": true
     },
     {
       "quest_id": "544D506000100000",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
-        4
+        6,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D506000200000",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        4,
-        4
+        10,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D506000300000",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        8,
-        4
+        14,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D506000400000",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        0,
-        8
+        18,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D506000500000",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        4,
-        8
+        22,
+        0
       ],
       "authored": true
     },
     {
       "quest_id": "544D506000600000",
-      "chapter": "Endgame Roadmap",
+      "chapter": "Road to the Endgame",
       "position": [
-        8,
-        8
+        26,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000100000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -15,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000200000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -11,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000300000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -7,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000400000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -3,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000500000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -15,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000600000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -11,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000700000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -7,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000800000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        -3,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000900000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        3,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000A00000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        7,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000B00000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        11,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000C00000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        15,
+        5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001700000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        3,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001800000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        7,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001900000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        11,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001A00000",
+      "chapter": "Road to the Endgame",
+      "position": [
+        15,
+        9
       ],
       "authored": true
     },
@@ -1273,7 +1363,7 @@
         0,
         0
       ],
-      "authored": false
+      "authored": true
     },
     {
       "quest_id": "544D507000100000",
@@ -1339,13 +1429,103 @@
       "authored": true
     },
     {
+      "quest_id": "544DB10000000001",
+      "chapter": "Skills & Factions",
+      "position": [
+        0,
+        16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000002",
+      "chapter": "Skills & Factions",
+      "position": [
+        8,
+        16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000003",
+      "chapter": "Skills & Factions",
+      "position": [
+        8,
+        20
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000004",
+      "chapter": "Skills & Factions",
+      "position": [
+        4,
+        16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000005",
+      "chapter": "Skills & Factions",
+      "position": [
+        0,
+        20
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000006",
+      "chapter": "Skills & Factions",
+      "position": [
+        12,
+        16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000007",
+      "chapter": "Skills & Factions",
+      "position": [
+        4,
+        20
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000008",
+      "chapter": "Skills & Factions",
+      "position": [
+        12,
+        20
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB10000000009",
+      "chapter": "Skills & Factions",
+      "position": [
+        4,
+        24
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB1000000000A",
+      "chapter": "Skills & Factions",
+      "position": [
+        8,
+        24
+      ],
+      "authored": true
+    },
+    {
       "quest_id": "544D302000500001",
       "chapter": "A Sufficiently Advanced Magic",
       "position": [
         0,
         0
       ],
-      "authored": false
+      "authored": true
     },
     {
       "quest_id": "544D508000100000",
@@ -1465,175 +1645,3676 @@
       "authored": true
     },
     {
+      "quest_id": "544D8C1803000001",
+      "chapter": "Storage & Logistics",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000002",
+      "chapter": "Storage & Logistics",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000003",
+      "chapter": "Storage & Logistics",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000004",
+      "chapter": "Storage & Logistics",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000005",
+      "chapter": "Storage & Logistics",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000006",
+      "chapter": "Storage & Logistics",
+      "position": [
+        16.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000007",
+      "chapter": "Storage & Logistics",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000008",
+      "chapter": "Storage & Logistics",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000009",
+      "chapter": "Storage & Logistics",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C180300000A",
+      "chapter": "Storage & Logistics",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C180300000B",
+      "chapter": "Storage & Logistics",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C180300000C",
+      "chapter": "Storage & Logistics",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C180300000D",
+      "chapter": "Storage & Logistics",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C180300000E",
+      "chapter": "Storage & Logistics",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C180300000F",
+      "chapter": "Storage & Logistics",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000010",
+      "chapter": "Storage & Logistics",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000011",
+      "chapter": "Storage & Logistics",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000012",
+      "chapter": "Storage & Logistics",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1803000013",
+      "chapter": "Storage & Logistics",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D303000100001",
+      "chapter": "Ars Nouveau",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000010000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        7.08,
+        -16.74
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000020000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        5.9,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000030000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        15.34,
+        -19.53
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000040000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        11.8,
+        36.27
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000050000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        18.88,
+        36.92
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000060000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        29.5,
+        46.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000070000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        20.06,
+        26.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000080000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        17.67
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000090000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        16.52,
+        -12.65
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130000A0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        20.06,
+        -3.26
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130000B0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        29.5,
+        -6.51
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130000C0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        37.76,
+        -6.51
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130000D0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        40.12,
+        -10.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130000E0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        14.88
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130000F0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        46.02,
+        17.21
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000100000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        19.53
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000110000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000120000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        21.39
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000130000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        23.25
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000140000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        42.48,
+        -0.09
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000150000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -8.65
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000160000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        30.69
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000170000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        37.76,
+        29.76
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000180000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        22.32
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000190000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        6.79
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130001A0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -20.46
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130001B0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        35.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130001C0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        -2.79
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130001D0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        37.76,
+        45.57
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130001E0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        37.76,
+        31.62
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130001F0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        29.5,
+        43.25
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000200000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        39.06
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000210000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        39.06
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000220000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        40.12,
+        5.44
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000230000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        29.5,
+        11.81
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000240000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        15.81
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000250000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        53.1,
+        14.88
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000260000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        13.95
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000270000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        60.18,
+        14.88
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000280000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        32.55
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000290000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        8.65
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130002A0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        33.48
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130002B0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        15.34,
+        -26.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130002C0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        23.6,
+        -26.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130002D0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        31.86,
+        -26.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130002E0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        40.12,
+        -26.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130002F0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000300000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        34.22,
+        -18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000310000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        12.98,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000320000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        17.7,
+        44.18
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000330000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -14.88
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000340000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        49.56,
+        -10.23
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000350000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        3.07
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000360000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        46.02,
+        20.93
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000370000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        34.41
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000380000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -17.02
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000390000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        40.12,
+        24.18
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130003A0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        4.72,
+        -17.67
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130003B0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        37.76,
+        47.43
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130003C0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        -4.65
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130003D0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        54.28,
+        19.53
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130003E0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        25.11
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130003F0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        4.93
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000400000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        41.3,
+        11.07
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000410000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        63.72,
+        11.16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000420000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        35.34
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000430000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        36.58,
+        -25.11
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000440000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -13.02
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000450000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        46.02,
+        14.88
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000460000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -24.18
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000470000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        25.96,
+        -22.32
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000480000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        38.94,
+        20.46
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000490000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        37.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130004A0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        40.12,
+        16.74
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130004B0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        54.28,
+        22.32
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130004C0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        30.68,
+        26.97
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130004D0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        20.06,
+        9.77
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130004E0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        49.56,
+        11.16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB130004F0000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        56.64,
+        11.16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000500000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        56.64,
+        8.37
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB13000510000",
+      "chapter": "Ars Nouveau",
+      "position": [
+        31.15,
+        28.83
+      ],
+      "authored": true
+    },
+    {
       "quest_id": "544D303000200001",
       "chapter": "Astral Sorcery",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000002",
+      "chapter": "Astral Sorcery",
+      "position": [
+        0.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000003",
+      "chapter": "Astral Sorcery",
+      "position": [
+        0.0,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000004",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -3.0,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000005",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -3.0,
+        10.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000006",
+      "chapter": "Astral Sorcery",
+      "position": [
+        4.0,
+        10.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000007",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -3.0,
+        13.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000008",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -11.0,
+        16.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000009",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -6.0,
+        16.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C010300000A",
+      "chapter": "Astral Sorcery",
+      "position": [
+        1.0,
+        16.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C010300000B",
+      "chapter": "Astral Sorcery",
+      "position": [
+        0.0,
+        19.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C010300000C",
+      "chapter": "Astral Sorcery",
+      "position": [
+        3.6,
+        20.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C010300000D",
+      "chapter": "Astral Sorcery",
+      "position": [
+        7.4,
+        20.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C010300000E",
+      "chapter": "Astral Sorcery",
+      "position": [
+        12.0,
+        19.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C010300000F",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -5.0,
+        21.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000010",
+      "chapter": "Astral Sorcery",
+      "position": [
+        3.0,
+        24.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0103000011",
+      "chapter": "Astral Sorcery",
+      "position": [
+        -9.0,
+        24.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000300001",
       "chapter": "Botania Revived",
       "position": [
-        0,
-        0
+        2.2,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000002",
+      "chapter": "Botania Revived",
+      "position": [
+        2.2,
+        2.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000003",
+      "chapter": "Botania Revived",
+      "position": [
+        2.2,
+        5.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000004",
+      "chapter": "Botania Revived",
+      "position": [
+        2.2,
+        7.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000005",
+      "chapter": "Botania Revived",
+      "position": [
+        -9.0,
+        10.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000006",
+      "chapter": "Botania Revived",
+      "position": [
+        4.5,
+        10.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000007",
+      "chapter": "Botania Revived",
+      "position": [
+        -13.5,
+        13.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000008",
+      "chapter": "Botania Revived",
+      "position": [
+        -4.5,
+        13.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000009",
+      "chapter": "Botania Revived",
+      "position": [
+        -4.5,
+        15.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C020300000A",
+      "chapter": "Botania Revived",
+      "position": [
+        -9.0,
+        18.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C020300000B",
+      "chapter": "Botania Revived",
+      "position": [
+        -4.5,
+        18.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C020300000C",
+      "chapter": "Botania Revived",
+      "position": [
+        -4.5,
+        20.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C020300000D",
+      "chapter": "Botania Revived",
+      "position": [
+        9.0,
+        11.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C020300000E",
+      "chapter": "Botania Revived",
+      "position": [
+        -4.5,
+        23.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C020300000F",
+      "chapter": "Botania Revived",
+      "position": [
+        0.0,
+        18.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000010",
+      "chapter": "Botania Revived",
+      "position": [
+        -4.5,
+        26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0203000011",
+      "chapter": "Botania Revived",
+      "position": [
+        13.5,
+        10.4
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000400001",
       "chapter": "Eidolon: Repraised",
       "position": [
-        0,
-        0
+        3.7,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000002",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        -1.3,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000003",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        -4.3,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000004",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        5.2,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000005",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        8.6,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000006",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        5.2,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000007",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        8.6,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000008",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        5.2,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0303000009",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        8.6,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C030300000A",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        1.7,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C030300000B",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        -6.9,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C030300000C",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        -8.6,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C030300000D",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        -5.2,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C030300000E",
+      "chapter": "Eidolon: Repraised",
+      "position": [
+        -1.7,
+        9.9
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000500001",
       "chapter": "Enchanted: Witchcraft",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000002",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        0.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000003",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        0.0,
+        5.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000004",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        0.0,
+        8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000005",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        0.0,
+        10.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000006",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        -9.9,
+        13.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000007",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        0.0,
+        13.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000008",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        -6.6,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0403000009",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        -3.3,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C040300000A",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        9.9,
+        13.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C040300000B",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        9.9,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C040300000C",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        0.0,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C040300000D",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        3.3,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C040300000E",
+      "chapter": "Enchanted: Witchcraft",
+      "position": [
+        6.6,
+        16.4
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000600001",
       "chapter": "EvilCraft",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000002",
+      "chapter": "EvilCraft",
+      "position": [
+        0.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000003",
+      "chapter": "EvilCraft",
+      "position": [
+        0.0,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000004",
+      "chapter": "EvilCraft",
+      "position": [
+        0.0,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000005",
+      "chapter": "EvilCraft",
+      "position": [
+        0.0,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000006",
+      "chapter": "EvilCraft",
+      "position": [
+        -9.0,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000007",
+      "chapter": "EvilCraft",
+      "position": [
+        -8.5,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000008",
+      "chapter": "EvilCraft",
+      "position": [
+        -8.5,
+        19.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0503000009",
+      "chapter": "EvilCraft",
+      "position": [
+        -2.2,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C050300000A",
+      "chapter": "EvilCraft",
+      "position": [
+        2.2,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C050300000B",
+      "chapter": "EvilCraft",
+      "position": [
+        -12.0,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C050300000C",
+      "chapter": "EvilCraft",
+      "position": [
+        9.0,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C050300000D",
+      "chapter": "EvilCraft",
+      "position": [
+        2.0,
+        19.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C050300000E",
+      "chapter": "EvilCraft",
+      "position": [
+        11.2,
+        16.1
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000700001",
       "chapter": "Forbidden & Arcanus",
       "position": [
-        0,
-        0
+        3.9,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000002",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -1.1,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000003",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        9.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000004",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        9.0,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000005",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -1.1,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000006",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -1.1,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000007",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -1.1,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000008",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -6.8,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0603000009",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -6.8,
+        16.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C060300000A",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -9.0,
+        18.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C060300000B",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        0.0,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C060300000C",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        4.5,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C060300000D",
+      "chapter": "Forbidden & Arcanus",
+      "position": [
+        -4.5,
+        18.8
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000800001",
       "chapter": "Goety",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000002",
+      "chapter": "Goety",
+      "position": [
+        -8.0,
+        3.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000003",
+      "chapter": "Goety",
+      "position": [
+        0.0,
+        3.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000004",
+      "chapter": "Goety",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000005",
+      "chapter": "Goety",
+      "position": [
+        0.0,
+        9.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000006",
+      "chapter": "Goety",
+      "position": [
+        -14.0,
+        12.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000007",
+      "chapter": "Goety",
+      "position": [
+        5.0,
+        12.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000008",
+      "chapter": "Goety",
+      "position": [
+        0.0,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000009",
+      "chapter": "Goety",
+      "position": [
+        -9.8,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C070300000A",
+      "chapter": "Goety",
+      "position": [
+        -6.0,
+        13.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C070300000B",
+      "chapter": "Goety",
+      "position": [
+        -2.0,
+        12.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C070300000C",
+      "chapter": "Goety",
+      "position": [
+        1.5,
+        12.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C070300000D",
+      "chapter": "Goety",
+      "position": [
+        4.0,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C070300000E",
+      "chapter": "Goety",
+      "position": [
+        4.0,
+        20.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C070300000F",
+      "chapter": "Goety",
+      "position": [
+        9.6,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000010",
+      "chapter": "Goety",
+      "position": [
+        9.1,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000011",
+      "chapter": "Goety",
+      "position": [
+        6.5,
+        17.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000012",
+      "chapter": "Goety",
+      "position": [
+        14.0,
+        12.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0703000013",
+      "chapter": "Goety",
+      "position": [
+        13.0,
+        20.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000900001",
       "chapter": "Hex Casting",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000002",
+      "chapter": "Hex Casting",
+      "position": [
+        0.0,
+        2.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000003",
+      "chapter": "Hex Casting",
+      "position": [
+        0.0,
+        5.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000004",
+      "chapter": "Hex Casting",
+      "position": [
+        -6.5,
+        8.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000005",
+      "chapter": "Hex Casting",
+      "position": [
+        0.0,
+        8.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000006",
+      "chapter": "Hex Casting",
+      "position": [
+        -8.6,
+        11.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000007",
+      "chapter": "Hex Casting",
+      "position": [
+        -8.6,
+        14.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000008",
+      "chapter": "Hex Casting",
+      "position": [
+        6.5,
+        8.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0803000009",
+      "chapter": "Hex Casting",
+      "position": [
+        6.5,
+        11.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C080300000A",
+      "chapter": "Hex Casting",
+      "position": [
+        4.3,
+        14.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C080300000B",
+      "chapter": "Hex Casting",
+      "position": [
+        -4.3,
+        11.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C080300000C",
+      "chapter": "Hex Casting",
+      "position": [
+        -4.3,
+        14.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C080300000D",
+      "chapter": "Hex Casting",
+      "position": [
+        8.6,
+        14.3
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000A00001",
       "chapter": "Hexerei",
       "position": [
-        0,
-        0
+        -3.7,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000002",
+      "chapter": "Hexerei",
+      "position": [
+        -11.4,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000003",
+      "chapter": "Hexerei",
+      "position": [
+        4.1,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000004",
+      "chapter": "Hexerei",
+      "position": [
+        -3.2,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000005",
+      "chapter": "Hexerei",
+      "position": [
+        -8.1,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000006",
+      "chapter": "Hexerei",
+      "position": [
+        -8.1,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000007",
+      "chapter": "Hexerei",
+      "position": [
+        -4.9,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000008",
+      "chapter": "Hexerei",
+      "position": [
+        4.9,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0903000009",
+      "chapter": "Hexerei",
+      "position": [
+        8.1,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C090300000A",
+      "chapter": "Hexerei",
+      "position": [
+        8.1,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C090300000B",
+      "chapter": "Hexerei",
+      "position": [
+        11.4,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C090300000C",
+      "chapter": "Hexerei",
+      "position": [
+        -1.6,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C090300000D",
+      "chapter": "Hexerei",
+      "position": [
+        1.6,
+        9.9
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000B00001",
       "chapter": "Iron's Spells 'n Spellbooks",
       "position": [
-        0,
-        0
+        2.4,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000002",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -5.6,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000003",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -5.6,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000004",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -5.6,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000005",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        10.4,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000006",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        8.0,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000007",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        6.4,
+        9.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000008",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -12.8,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000009",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -9.6,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A0300000A",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -6.4,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A0300000B",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        -3.2,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A0300000C",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        1.6,
+        13.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A0300000D",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        0.0,
+        16.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A0300000E",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        3.2,
+        16.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A0300000F",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        12.8,
+        6.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0A03000010",
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "position": [
+        9.6,
+        9.9
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000C00001",
       "chapter": "Mahou Tsukai",
       "position": [
-        0,
-        0
+        1.6,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000002",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        1.6,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000003",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        1.6,
+        5.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000004",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        -6.6,
+        8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000005",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        -9.9,
+        10.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000006",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        0.0,
+        8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000007",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        0.0,
+        10.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000008",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        3.3,
+        8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B03000009",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        6.6,
+        8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B0300000A",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        -6.6,
+        10.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B0300000B",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        -3.3,
+        10.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B0300000C",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        0.0,
+        13.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B0300000D",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        0.0,
+        16.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B0300000E",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        -6.6,
+        13.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0B0300000F",
+      "chapter": "Mahou Tsukai",
+      "position": [
+        9.9,
+        8.2
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000D00001",
       "chapter": "Malum",
       "position": [
-        0,
-        0
+        1.1,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000002",
+      "chapter": "Malum",
+      "position": [
+        1.1,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000003",
+      "chapter": "Malum",
+      "position": [
+        1.1,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000004",
+      "chapter": "Malum",
+      "position": [
+        -4.5,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000005",
+      "chapter": "Malum",
+      "position": [
+        2.2,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000006",
+      "chapter": "Malum",
+      "position": [
+        2.2,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000007",
+      "chapter": "Malum",
+      "position": [
+        6.8,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000008",
+      "chapter": "Malum",
+      "position": [
+        -6.8,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C03000009",
+      "chapter": "Malum",
+      "position": [
+        -2.2,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C0300000A",
+      "chapter": "Malum",
+      "position": [
+        2.2,
+        13.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C0300000B",
+      "chapter": "Malum",
+      "position": [
+        2.2,
+        16.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0C0300000C",
+      "chapter": "Malum",
+      "position": [
+        2.2,
+        18.8
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000E00001",
       "chapter": "Neo Vitae",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000002",
+      "chapter": "Neo Vitae",
+      "position": [
+        0.0,
+        2.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000003",
+      "chapter": "Neo Vitae",
+      "position": [
+        0.0,
+        5.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000004",
+      "chapter": "Neo Vitae",
+      "position": [
+        0.0,
+        7.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000005",
+      "chapter": "Neo Vitae",
+      "position": [
+        0.0,
+        10.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000006",
+      "chapter": "Neo Vitae",
+      "position": [
+        -14.5,
+        12.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000007",
+      "chapter": "Neo Vitae",
+      "position": [
+        -10.0,
+        14.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000008",
+      "chapter": "Neo Vitae",
+      "position": [
+        -10.0,
+        17.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000009",
+      "chapter": "Neo Vitae",
+      "position": [
+        -2.6,
+        13.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D0300000A",
+      "chapter": "Neo Vitae",
+      "position": [
+        -5.0,
+        16.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D0300000B",
+      "chapter": "Neo Vitae",
+      "position": [
+        3.5,
+        15.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D0300000C",
+      "chapter": "Neo Vitae",
+      "position": [
+        3.5,
+        18.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D0300000D",
+      "chapter": "Neo Vitae",
+      "position": [
+        -4.0,
+        20.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D0300000E",
+      "chapter": "Neo Vitae",
+      "position": [
+        -1.0,
+        22.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D0300000F",
+      "chapter": "Neo Vitae",
+      "position": [
+        3.5,
+        20.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000010",
+      "chapter": "Neo Vitae",
+      "position": [
+        3.5,
+        23.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000011",
+      "chapter": "Neo Vitae",
+      "position": [
+        1.8,
+        26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000012",
+      "chapter": "Neo Vitae",
+      "position": [
+        15.8,
+        13.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000013",
+      "chapter": "Neo Vitae",
+      "position": [
+        8.0,
+        22.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000014",
+      "chapter": "Neo Vitae",
+      "position": [
+        5.2,
+        26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000015",
+      "chapter": "Neo Vitae",
+      "position": [
+        11.0,
+        20.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0D03000016",
+      "chapter": "Neo Vitae",
+      "position": [
+        -10.0,
+        20.4
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303000F00001",
       "chapter": "Occultism",
       "position": [
-        0,
-        0
+        2.8,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000002",
+      "chapter": "Occultism",
+      "position": [
+        2.8,
+        2.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000003",
+      "chapter": "Occultism",
+      "position": [
+        2.8,
+        5.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000004",
+      "chapter": "Occultism",
+      "position": [
+        2.8,
+        7.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000005",
+      "chapter": "Occultism",
+      "position": [
+        2.8,
+        10.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000006",
+      "chapter": "Occultism",
+      "position": [
+        2.8,
+        13.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000007",
+      "chapter": "Occultism",
+      "position": [
+        -5.6,
+        15.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000008",
+      "chapter": "Occultism",
+      "position": [
+        -9.0,
+        18.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000009",
+      "chapter": "Occultism",
+      "position": [
+        -11.2,
+        21.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E0300000A",
+      "chapter": "Occultism",
+      "position": [
+        -11.2,
+        23.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E0300000B",
+      "chapter": "Occultism",
+      "position": [
+        2.2,
+        15.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E0300000C",
+      "chapter": "Occultism",
+      "position": [
+        2.2,
+        18.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E0300000D",
+      "chapter": "Occultism",
+      "position": [
+        6.8,
+        15.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E0300000E",
+      "chapter": "Occultism",
+      "position": [
+        -2.2,
+        18.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E0300000F",
+      "chapter": "Occultism",
+      "position": [
+        -2.2,
+        21.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000010",
+      "chapter": "Occultism",
+      "position": [
+        11.2,
+        15.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000011",
+      "chapter": "Occultism",
+      "position": [
+        -6.8,
+        21.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0E03000012",
+      "chapter": "Occultism",
+      "position": [
+        2.2,
+        21.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001000001",
       "chapter": "Pastel",
       "position": [
-        0,
-        0
+        -5.6,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000002",
+      "chapter": "Pastel",
+      "position": [
+        -5.6,
+        2.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000003",
+      "chapter": "Pastel",
+      "position": [
+        -5.6,
+        5.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000004",
+      "chapter": "Pastel",
+      "position": [
+        -5.6,
+        7.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000005",
+      "chapter": "Pastel",
+      "position": [
+        -5.6,
+        10.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000006",
+      "chapter": "Pastel",
+      "position": [
+        -13.5,
+        13.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000007",
+      "chapter": "Pastel",
+      "position": [
+        -13.5,
+        15.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000008",
+      "chapter": "Pastel",
+      "position": [
+        2.2,
+        13.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000009",
+      "chapter": "Pastel",
+      "position": [
+        2.2,
+        15.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F0300000A",
+      "chapter": "Pastel",
+      "position": [
+        2.2,
+        18.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F0300000B",
+      "chapter": "Pastel",
+      "position": [
+        -9.0,
+        20.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F0300000C",
+      "chapter": "Pastel",
+      "position": [
+        -4.5,
+        22.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F0300000D",
+      "chapter": "Pastel",
+      "position": [
+        0.0,
+        21.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F0300000E",
+      "chapter": "Pastel",
+      "position": [
+        4.5,
+        21.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F0300000F",
+      "chapter": "Pastel",
+      "position": [
+        9.0,
+        22.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000010",
+      "chapter": "Pastel",
+      "position": [
+        13.5,
+        20.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C0F03000011",
+      "chapter": "Pastel",
+      "position": [
+        13.5,
+        23.6
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001100001",
       "chapter": "Primal Magick",
       "position": [
-        0,
-        0
+        -1.7,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000002",
+      "chapter": "Primal Magick",
+      "position": [
+        -1.7,
+        2.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000003",
+      "chapter": "Primal Magick",
+      "position": [
+        -1.7,
+        5.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000004",
+      "chapter": "Primal Magick",
+      "position": [
+        -1.7,
+        7.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000005",
+      "chapter": "Primal Magick",
+      "position": [
+        -1.7,
+        10.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000006",
+      "chapter": "Primal Magick",
+      "position": [
+        -8.0,
+        12.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000007",
+      "chapter": "Primal Magick",
+      "position": [
+        3.4,
+        12.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000008",
+      "chapter": "Primal Magick",
+      "position": [
+        0.0,
+        15.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000009",
+      "chapter": "Primal Magick",
+      "position": [
+        -2.0,
+        18.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C100300000A",
+      "chapter": "Primal Magick",
+      "position": [
+        2.2,
+        17.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C100300000B",
+      "chapter": "Primal Magick",
+      "position": [
+        2.2,
+        20.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C100300000C",
+      "chapter": "Primal Magick",
+      "position": [
+        2.2,
+        23.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C100300000D",
+      "chapter": "Primal Magick",
+      "position": [
+        2.2,
+        25.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C100300000E",
+      "chapter": "Primal Magick",
+      "position": [
+        0.0,
+        28.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C100300000F",
+      "chapter": "Primal Magick",
+      "position": [
+        0.0,
+        30.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000010",
+      "chapter": "Primal Magick",
+      "position": [
+        -2.0,
+        33.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000011",
+      "chapter": "Primal Magick",
+      "position": [
+        -2.0,
+        35.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000012",
+      "chapter": "Primal Magick",
+      "position": [
+        6.8,
+        15.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1003000013",
+      "chapter": "Primal Magick",
+      "position": [
+        6.8,
+        17.9
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001200001",
       "chapter": "Psi",
       "position": [
-        0,
-        0
+        -5.9,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000002",
+      "chapter": "Psi",
+      "position": [
+        -5.9,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000003",
+      "chapter": "Psi",
+      "position": [
+        -5.9,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000004",
+      "chapter": "Psi",
+      "position": [
+        -5.9,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000005",
+      "chapter": "Psi",
+      "position": [
+        -11.2,
+        10.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000006",
+      "chapter": "Psi",
+      "position": [
+        -0.6,
+        10.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000007",
+      "chapter": "Psi",
+      "position": [
+        -6.8,
+        13.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000008",
+      "chapter": "Psi",
+      "position": [
+        5.6,
+        13.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1103000009",
+      "chapter": "Psi",
+      "position": [
+        5.6,
+        15.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C110300000A",
+      "chapter": "Psi",
+      "position": [
+        0.0,
+        18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C110300000B",
+      "chapter": "Psi",
+      "position": [
+        -2.2,
+        21.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C110300000C",
+      "chapter": "Psi",
+      "position": [
+        2.2,
+        21.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C110300000D",
+      "chapter": "Psi",
+      "position": [
+        6.8,
+        18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C110300000E",
+      "chapter": "Psi",
+      "position": [
+        11.2,
+        18.6
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001300001",
       "chapter": "Roots Classic",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000002",
+      "chapter": "Roots Classic",
+      "position": [
+        -3.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000003",
+      "chapter": "Roots Classic",
+      "position": [
+        4.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000004",
+      "chapter": "Roots Classic",
+      "position": [
+        7.0,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000005",
+      "chapter": "Roots Classic",
+      "position": [
+        7.0,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000006",
+      "chapter": "Roots Classic",
+      "position": [
+        -3.0,
+        5.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000007",
+      "chapter": "Roots Classic",
+      "position": [
+        -8.0,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000008",
+      "chapter": "Roots Classic",
+      "position": [
+        -2.0,
+        8.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1203000009",
+      "chapter": "Roots Classic",
+      "position": [
+        -2.0,
+        10.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C120300000A",
+      "chapter": "Roots Classic",
+      "position": [
+        0.0,
+        13.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C120300000B",
+      "chapter": "Roots Classic",
+      "position": [
+        2.0,
+        16.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C120300000C",
+      "chapter": "Roots Classic",
+      "position": [
+        -8.0,
+        11.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C120300000D",
+      "chapter": "Roots Classic",
+      "position": [
+        -6.0,
+        14.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001400001",
       "chapter": "Scriptor Magicae",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000002",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.7,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000003",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        3.7,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000004",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        7.4,
+        1.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000005",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        3.0,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000006",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        5.9,
+        7.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000007",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        7.4,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000008",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        5.2,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000009",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.7,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000A",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        4.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000B",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        7.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000C",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000D",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -5.9,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000E",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -7.4,
+        10.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000000F",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -2.2,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000010",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.7,
+        11.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000011",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -4.4,
+        15.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000012",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        2.2,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000013",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        4.4,
+        15.1
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000014",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        7.4,
+        14.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000015",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000016",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        18.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000017",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -6.7,
+        21.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000018",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        -3.0,
+        22.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B0300000019",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        3.0,
+        22.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000001A",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        6.7,
+        21.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7B030000001B",
+      "chapter": "Scriptor Magicae",
+      "position": [
+        0.0,
+        24.9
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001500001",
@@ -1819,37 +5500,910 @@
       "quest_id": "544D303001600001",
       "chapter": "Totemic",
       "position": [
-        0,
-        0
+        -2.2,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000002",
+      "chapter": "Totemic",
+      "position": [
+        -2.2,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000003",
+      "chapter": "Totemic",
+      "position": [
+        -2.2,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000004",
+      "chapter": "Totemic",
+      "position": [
+        -6.8,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000005",
+      "chapter": "Totemic",
+      "position": [
+        2.2,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000006",
+      "chapter": "Totemic",
+      "position": [
+        2.2,
+        10.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000007",
+      "chapter": "Totemic",
+      "position": [
+        2.2,
+        13.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000008",
+      "chapter": "Totemic",
+      "position": [
+        2.2,
+        15.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1503000009",
+      "chapter": "Totemic",
+      "position": [
+        2.2,
+        18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C150300000A",
+      "chapter": "Totemic",
+      "position": [
+        -2.2,
+        21.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C150300000B",
+      "chapter": "Totemic",
+      "position": [
+        2.2,
+        21.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C150300000C",
+      "chapter": "Totemic",
+      "position": [
+        6.8,
+        21.2
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001700001",
       "chapter": "Just Another Witchery Remake",
       "position": [
-        0,
-        0
+        7.1,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000002",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -1.6,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000003",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -1.6,
+        6.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000004",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -1.6,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000005",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -15.0,
+        13.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000006",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -4.7,
+        13.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000007",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        5.2,
+        14.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000008",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -13.0,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000009",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -10.0,
+        17.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C160300000A",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -9.4,
+        19.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C160300000B",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -6.3,
+        16.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C160300000C",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        -3.1,
+        16.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C160300000D",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        9.0,
+        14.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C160300000E",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        9.0,
+        18.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C160300000F",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        0.0,
+        16.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000010",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        3.5,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000011",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        3.1,
+        19.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000012",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        3.1,
+        22.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000013",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        3.1,
+        26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000014",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        15.8,
+        3.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000015",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        15.8,
+        6.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000016",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        15.8,
+        9.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1603000017",
+      "chapter": "Just Another Witchery Remake",
+      "position": [
+        13.0,
+        12.2
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001800001",
       "chapter": "Embers Re-Ignited",
       "position": [
-        0,
-        0
+        -1.7,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000002",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        -1.7,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000003",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        -1.7,
+        5.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000004",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        -1.7,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000005",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        -6.8,
+        10.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000006",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        3.4,
+        10.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000007",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        3.4,
+        13.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000008",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        -6.8,
+        13.3
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1703000009",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        0.0,
+        15.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C170300000A",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        0.0,
+        18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C170300000B",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        -2.2,
+        21.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C170300000C",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        2.2,
+        21.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C170300000D",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        6.8,
+        15.9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C170300000E",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        6.8,
+        18.6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C170300000F",
+      "chapter": "Embers Re-Ignited",
+      "position": [
+        6.8,
+        21.2
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D303001900001",
       "chapter": "Reliquary Reincarnations",
       "position": [
-        0,
-        0
+        0.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000002",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -13.0,
+        2.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000003",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -13.0,
+        7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000004",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000005",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -11.0,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000006",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -8.0,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000007",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -3.0,
+        7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000008",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        1.0,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000009",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        4.5,
+        7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C180300000A",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        4.5,
+        11.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C180300000B",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -5.0,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C180300000C",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        -5.0,
+        14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C180300000D",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        9.0,
+        7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C180300000E",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        12.0,
+        5.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C180300000F",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        14.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D7C1803000010",
+      "chapter": "Reliquary Reincarnations",
+      "position": [
+        14.0,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000001",
+      "chapter": "Aura Cascade",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000002",
+      "chapter": "Aura Cascade",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000003",
+      "chapter": "Aura Cascade",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000004",
+      "chapter": "Aura Cascade",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000005",
+      "chapter": "Aura Cascade",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000006",
+      "chapter": "Aura Cascade",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000007",
+      "chapter": "Aura Cascade",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000008",
+      "chapter": "Aura Cascade",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000009",
+      "chapter": "Aura Cascade",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C090300000A",
+      "chapter": "Aura Cascade",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C090300000B",
+      "chapter": "Aura Cascade",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C090300000C",
+      "chapter": "Aura Cascade",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C090300000D",
+      "chapter": "Aura Cascade",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C090300000E",
+      "chapter": "Aura Cascade",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C090300000F",
+      "chapter": "Aura Cascade",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000010",
+      "chapter": "Aura Cascade",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000011",
+      "chapter": "Aura Cascade",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0903000012",
+      "chapter": "Aura Cascade",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000001",
+      "chapter": "Corail Tombstone",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000002",
+      "chapter": "Corail Tombstone",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000003",
+      "chapter": "Corail Tombstone",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000004",
+      "chapter": "Corail Tombstone",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000005",
+      "chapter": "Corail Tombstone",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000006",
+      "chapter": "Corail Tombstone",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000007",
+      "chapter": "Corail Tombstone",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000008",
+      "chapter": "Corail Tombstone",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000009",
+      "chapter": "Corail Tombstone",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A0300000A",
+      "chapter": "Corail Tombstone",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A0300000B",
+      "chapter": "Corail Tombstone",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A0300000C",
+      "chapter": "Corail Tombstone",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A0300000D",
+      "chapter": "Corail Tombstone",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A0300000E",
+      "chapter": "Corail Tombstone",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A0300000F",
+      "chapter": "Corail Tombstone",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000010",
+      "chapter": "Corail Tombstone",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0A03000011",
+      "chapter": "Corail Tombstone",
+      "position": [
+        16.0,
+        6.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D304000100001",
@@ -1882,593 +6436,278 @@
       "quest_id": "544D304000400001",
       "chapter": "Feywild",
       "position": [
-        0,
-        0
+        -4.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000002",
+      "chapter": "Feywild",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000003",
+      "chapter": "Feywild",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000004",
+      "chapter": "Feywild",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000005",
+      "chapter": "Feywild",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000006",
+      "chapter": "Feywild",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000007",
+      "chapter": "Feywild",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000008",
+      "chapter": "Feywild",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0503000009",
+      "chapter": "Feywild",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C050300000A",
+      "chapter": "Feywild",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C050300000B",
+      "chapter": "Feywild",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C050300000C",
+      "chapter": "Feywild",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C050300000D",
+      "chapter": "Feywild",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C050300000E",
+      "chapter": "Feywild",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D304000500001",
       "chapter": "Apotheosis",
       "position": [
-        0,
-        0
+        -4.0,
+        0.0
       ],
-      "authored": false
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000002",
+      "chapter": "Apotheosis",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000003",
+      "chapter": "Apotheosis",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000004",
+      "chapter": "Apotheosis",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000005",
+      "chapter": "Apotheosis",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000006",
+      "chapter": "Apotheosis",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000007",
+      "chapter": "Apotheosis",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000008",
+      "chapter": "Apotheosis",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000009",
+      "chapter": "Apotheosis",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C060300000A",
+      "chapter": "Apotheosis",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C060300000B",
+      "chapter": "Apotheosis",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C060300000C",
+      "chapter": "Apotheosis",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C060300000D",
+      "chapter": "Apotheosis",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C060300000E",
+      "chapter": "Apotheosis",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C060300000F",
+      "chapter": "Apotheosis",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0603000010",
+      "chapter": "Apotheosis",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
     },
     {
       "quest_id": "544D304000600001",
       "chapter": "Artifacts",
       "position": [
-        0,
-        0
-      ],
-      "authored": false
-    },
-    {
-      "quest_id": "544D304000700001",
-      "chapter": "Enigmatic Legacy+",
-      "position": [
-        0,
-        0
-      ],
-      "authored": false
-    },
-    {
-      "quest_id": "544D305000100001",
-      "chapter": "Draconic Evolution",
-      "position": [
-        0,
-        0
-      ],
-      "authored": false
-    },
-    {
-      "quest_id": "544D305000200001",
-      "chapter": "ProjectE",
-      "position": [
-        0,
-        0
-      ],
-      "authored": false
-    },
-    {
-      "quest_id": "544D305000300001",
-      "chapter": "Replication",
-      "position": [
-        0,
-        0
-      ],
-      "authored": false
-    },
-    {
-      "quest_id": "544D303000100001",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000010000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        2
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000020000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000030000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -4,
-        4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000040000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        4,
-        4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000050000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        4,
-        6
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000060000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        6
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000070000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000080000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -4,
-        10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000090000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130000A0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        4,
-        10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130000B0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        4,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130000C0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        14
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130000D0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130000E0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130000F0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000100000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -4,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000110000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -12,
-        14
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000120000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        14
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000130000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -4,
-        14
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000140000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -4,
-        18
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000150000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000160000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        12,
-        10
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000170000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        12,
-        12
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000180000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        14
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000190000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130001A0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        12,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130001B0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        12,
-        18
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130001C0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -12,
-        18
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130001D0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130001E0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        24
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130001F0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        26
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000200000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000210000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        24
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000220000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        26
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000230000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        22
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000240000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        24
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000250000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        26
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000260000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        30
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000270000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        32
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000280000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        30
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000290000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        32
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130002A0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        0,
-        34
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130002B0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        30
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130002C0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        32
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130002D0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        34
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130002E0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        8,
-        36
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB130002F0000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        36
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB13000300000",
-      "chapter": "Ars Nouveau",
-      "position": [
-        -8,
-        38
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000001",
-      "chapter": "Skills & Factions",
-      "position": [
-        0,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000002",
-      "chapter": "Skills & Factions",
-      "position": [
-        8,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000003",
-      "chapter": "Skills & Factions",
-      "position": [
-        8,
-        20
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000004",
-      "chapter": "Skills & Factions",
-      "position": [
-        4,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000005",
-      "chapter": "Skills & Factions",
-      "position": [
-        0,
-        20
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000006",
-      "chapter": "Skills & Factions",
-      "position": [
-        12,
-        16
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000007",
-      "chapter": "Skills & Factions",
-      "position": [
-        4,
-        20
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000008",
-      "chapter": "Skills & Factions",
-      "position": [
-        12,
-        20
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB10000000009",
-      "chapter": "Skills & Factions",
-      "position": [
-        4,
-        24
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544DB1000000000A",
-      "chapter": "Skills & Factions",
-      "position": [
-        8,
-        24
+        -4.0,
+        0.0
       ],
       "authored": true
     },
@@ -2476,8 +6715,35 @@
       "quest_id": "544DB1000000000B",
       "chapter": "Artifacts",
       "position": [
-        4,
-        0
+        0.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0703000003",
+      "chapter": "Artifacts",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0703000004",
+      "chapter": "Artifacts",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0703000005",
+      "chapter": "Artifacts",
+      "position": [
+        12.0,
+        -4.0
       ],
       "authored": true
     },
@@ -2485,17 +6751,224 @@
       "quest_id": "544DB1000000000C",
       "chapter": "Artifacts",
       "position": [
-        8,
-        0
+        0.0,
+        0.0
       ],
       "authored": true
     },
     {
-      "quest_id": "544DB1000000000D",
-      "chapter": "ProjectE",
+      "quest_id": "544D8C0703000007",
+      "chapter": "Artifacts",
       "position": [
-        4,
-        0
+        4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0703000008",
+      "chapter": "Artifacts",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0703000009",
+      "chapter": "Artifacts",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C070300000A",
+      "chapter": "Artifacts",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C070300000B",
+      "chapter": "Artifacts",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C070300000C",
+      "chapter": "Artifacts",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C070300000D",
+      "chapter": "Artifacts",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D304000700001",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000002",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000003",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000004",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000005",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000006",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        16.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000007",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000008",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000009",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C080300000A",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C080300000B",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C080300000C",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        20.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C080300000D",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C080300000E",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C080300000F",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000010",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0803000011",
+      "chapter": "Enigmatic Legacy+",
+      "position": [
+        16.0,
+        4.0
       ],
       "authored": true
     },
@@ -2685,6 +7158,2391 @@
       "position": [
         7,
         2.4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000001",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000002",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000003",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000004",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000005",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000006",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000007",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000008",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000009",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B0300000A",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B0300000B",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B0300000C",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B0300000D",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B0300000E",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B0300000F",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000010",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000011",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0B03000012",
+      "chapter": "But I Want to Be a Horse Girl",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000001",
+      "chapter": "Disney Princess",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000002",
+      "chapter": "Disney Princess",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000003",
+      "chapter": "Disney Princess",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000004",
+      "chapter": "Disney Princess",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000005",
+      "chapter": "Disney Princess",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000006",
+      "chapter": "Disney Princess",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000007",
+      "chapter": "Disney Princess",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000008",
+      "chapter": "Disney Princess",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000009",
+      "chapter": "Disney Princess",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C0300000A",
+      "chapter": "Disney Princess",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C0300000B",
+      "chapter": "Disney Princess",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C0300000C",
+      "chapter": "Disney Princess",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C0300000D",
+      "chapter": "Disney Princess",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C0300000E",
+      "chapter": "Disney Princess",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C0300000F",
+      "chapter": "Disney Princess",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0C03000010",
+      "chapter": "Disney Princess",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000001",
+      "chapter": "Friends Like These",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000002",
+      "chapter": "Friends Like These",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000003",
+      "chapter": "Friends Like These",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000004",
+      "chapter": "Friends Like These",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000005",
+      "chapter": "Friends Like These",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000006",
+      "chapter": "Friends Like These",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000007",
+      "chapter": "Friends Like These",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000008",
+      "chapter": "Friends Like These",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D03000009",
+      "chapter": "Friends Like These",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D0300000A",
+      "chapter": "Friends Like These",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D0300000B",
+      "chapter": "Friends Like These",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D0300000C",
+      "chapter": "Friends Like These",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0D0300000D",
+      "chapter": "Friends Like These",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000001",
+      "chapter": "Alex's Caves",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000002",
+      "chapter": "Alex's Caves",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000003",
+      "chapter": "Alex's Caves",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000004",
+      "chapter": "Alex's Caves",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000005",
+      "chapter": "Alex's Caves",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000006",
+      "chapter": "Alex's Caves",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000007",
+      "chapter": "Alex's Caves",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000008",
+      "chapter": "Alex's Caves",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000009",
+      "chapter": "Alex's Caves",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E0300000A",
+      "chapter": "Alex's Caves",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E0300000B",
+      "chapter": "Alex's Caves",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E0300000C",
+      "chapter": "Alex's Caves",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E0300000D",
+      "chapter": "Alex's Caves",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E0300000E",
+      "chapter": "Alex's Caves",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E0300000F",
+      "chapter": "Alex's Caves",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0E03000010",
+      "chapter": "Alex's Caves",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000001",
+      "chapter": "The End",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000002",
+      "chapter": "The End",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000003",
+      "chapter": "The End",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000004",
+      "chapter": "The End",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000005",
+      "chapter": "The End",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000006",
+      "chapter": "The End",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000007",
+      "chapter": "The End",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000008",
+      "chapter": "The End",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F03000009",
+      "chapter": "The End",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F0300000A",
+      "chapter": "The End",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F0300000B",
+      "chapter": "The End",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F0300000C",
+      "chapter": "The End",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F0300000D",
+      "chapter": "The End",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F0300000E",
+      "chapter": "The End",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0F0300000F",
+      "chapter": "The End",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000002",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000003",
+      "chapter": "The Twilight Forest",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000004",
+      "chapter": "The Twilight Forest",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000005",
+      "chapter": "The Twilight Forest",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000006",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000007",
+      "chapter": "The Twilight Forest",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000008",
+      "chapter": "The Twilight Forest",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000009",
+      "chapter": "The Twilight Forest",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000A",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000B",
+      "chapter": "The Twilight Forest",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000C",
+      "chapter": "The Twilight Forest",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000D",
+      "chapter": "The Twilight Forest",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000E",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000F",
+      "chapter": "The Twilight Forest",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000010",
+      "chapter": "The Twilight Forest",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1003000011",
+      "chapter": "The Twilight Forest",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000001",
+      "chapter": "The Bumblezone",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000002",
+      "chapter": "The Bumblezone",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000003",
+      "chapter": "The Bumblezone",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000004",
+      "chapter": "The Bumblezone",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000005",
+      "chapter": "The Bumblezone",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000006",
+      "chapter": "The Bumblezone",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000007",
+      "chapter": "The Bumblezone",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000008",
+      "chapter": "The Bumblezone",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000009",
+      "chapter": "The Bumblezone",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C110300000A",
+      "chapter": "The Bumblezone",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C110300000B",
+      "chapter": "The Bumblezone",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C110300000C",
+      "chapter": "The Bumblezone",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C110300000D",
+      "chapter": "The Bumblezone",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C110300000E",
+      "chapter": "The Bumblezone",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C110300000F",
+      "chapter": "The Bumblezone",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1103000010",
+      "chapter": "The Bumblezone",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000001",
+      "chapter": "The Aether",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000002",
+      "chapter": "The Aether",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000003",
+      "chapter": "The Aether",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000004",
+      "chapter": "The Aether",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000005",
+      "chapter": "The Aether",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000006",
+      "chapter": "The Aether",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000007",
+      "chapter": "The Aether",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000008",
+      "chapter": "The Aether",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1203000009",
+      "chapter": "The Aether",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C120300000A",
+      "chapter": "The Aether",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C120300000B",
+      "chapter": "The Aether",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C120300000C",
+      "chapter": "The Aether",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C120300000D",
+      "chapter": "The Aether",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C120300000E",
+      "chapter": "The Aether",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000001",
+      "chapter": "Aquamirae",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000002",
+      "chapter": "Aquamirae",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000003",
+      "chapter": "Aquamirae",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000004",
+      "chapter": "Aquamirae",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000005",
+      "chapter": "Aquamirae",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000006",
+      "chapter": "Aquamirae",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000007",
+      "chapter": "Aquamirae",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000008",
+      "chapter": "Aquamirae",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1303000009",
+      "chapter": "Aquamirae",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C130300000A",
+      "chapter": "Aquamirae",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C130300000B",
+      "chapter": "Aquamirae",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C130300000C",
+      "chapter": "Aquamirae",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C130300000D",
+      "chapter": "Aquamirae",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C130300000E",
+      "chapter": "Aquamirae",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000001",
+      "chapter": "The Aurorian",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000002",
+      "chapter": "The Aurorian",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000003",
+      "chapter": "The Aurorian",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000004",
+      "chapter": "The Aurorian",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000005",
+      "chapter": "The Aurorian",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000006",
+      "chapter": "The Aurorian",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000007",
+      "chapter": "The Aurorian",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000008",
+      "chapter": "The Aurorian",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1403000009",
+      "chapter": "The Aurorian",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C140300000A",
+      "chapter": "The Aurorian",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C140300000B",
+      "chapter": "The Aurorian",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C140300000C",
+      "chapter": "The Aurorian",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C140300000D",
+      "chapter": "The Aurorian",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000001",
+      "chapter": "Eternal Starlight",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000002",
+      "chapter": "Eternal Starlight",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000003",
+      "chapter": "Eternal Starlight",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000004",
+      "chapter": "Eternal Starlight",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000005",
+      "chapter": "Eternal Starlight",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000006",
+      "chapter": "Eternal Starlight",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000007",
+      "chapter": "Eternal Starlight",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000008",
+      "chapter": "Eternal Starlight",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000009",
+      "chapter": "Eternal Starlight",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C150300000A",
+      "chapter": "Eternal Starlight",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C150300000B",
+      "chapter": "Eternal Starlight",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C150300000C",
+      "chapter": "Eternal Starlight",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C150300000D",
+      "chapter": "Eternal Starlight",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C150300000E",
+      "chapter": "Eternal Starlight",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C150300000F",
+      "chapter": "Eternal Starlight",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000010",
+      "chapter": "Eternal Starlight",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1503000011",
+      "chapter": "Eternal Starlight",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000001",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000002",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000003",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000004",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000005",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000006",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000007",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000008",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000009",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C160300000A",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C160300000B",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C160300000C",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C160300000D",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C160300000E",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C160300000F",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1603000010",
+      "chapter": "Dive Into the Abyss",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000001",
+      "chapter": "Voidscape",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000002",
+      "chapter": "Voidscape",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000003",
+      "chapter": "Voidscape",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000004",
+      "chapter": "Voidscape",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000005",
+      "chapter": "Voidscape",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000006",
+      "chapter": "Voidscape",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000007",
+      "chapter": "Voidscape",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000008",
+      "chapter": "Voidscape",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C1703000009",
+      "chapter": "Voidscape",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C170300000A",
+      "chapter": "Voidscape",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C170300000B",
+      "chapter": "Voidscape",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C170300000C",
+      "chapter": "Voidscape",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C170300000D",
+      "chapter": "Voidscape",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C170300000E",
+      "chapter": "Voidscape",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C170300000F",
+      "chapter": "Voidscape",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D305000100001",
+      "chapter": "Draconic Evolution",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000002",
+      "chapter": "Draconic Evolution",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000003",
+      "chapter": "Draconic Evolution",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000004",
+      "chapter": "Draconic Evolution",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000005",
+      "chapter": "Draconic Evolution",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000006",
+      "chapter": "Draconic Evolution",
+      "position": [
+        16.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000007",
+      "chapter": "Draconic Evolution",
+      "position": [
+        20.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000008",
+      "chapter": "Draconic Evolution",
+      "position": [
+        24.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000009",
+      "chapter": "Draconic Evolution",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C030300000A",
+      "chapter": "Draconic Evolution",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C030300000B",
+      "chapter": "Draconic Evolution",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C030300000C",
+      "chapter": "Draconic Evolution",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C030300000D",
+      "chapter": "Draconic Evolution",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C030300000E",
+      "chapter": "Draconic Evolution",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C030300000F",
+      "chapter": "Draconic Evolution",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000010",
+      "chapter": "Draconic Evolution",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000011",
+      "chapter": "Draconic Evolution",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000012",
+      "chapter": "Draconic Evolution",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000013",
+      "chapter": "Draconic Evolution",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000014",
+      "chapter": "Draconic Evolution",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000015",
+      "chapter": "Draconic Evolution",
+      "position": [
+        16.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0303000016",
+      "chapter": "Draconic Evolution",
+      "position": [
+        20.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D305000200001",
+      "chapter": "ProjectE",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000002",
+      "chapter": "ProjectE",
+      "position": [
+        0.0,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000003",
+      "chapter": "ProjectE",
+      "position": [
+        4.0,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000004",
+      "chapter": "ProjectE",
+      "position": [
+        8.0,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000005",
+      "chapter": "ProjectE",
+      "position": [
+        12.0,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000006",
+      "chapter": "ProjectE",
+      "position": [
+        16.0,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000007",
+      "chapter": "ProjectE",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000008",
+      "chapter": "ProjectE",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000009",
+      "chapter": "ProjectE",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300000A",
+      "chapter": "ProjectE",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300000B",
+      "chapter": "ProjectE",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300000C",
+      "chapter": "ProjectE",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300000D",
+      "chapter": "ProjectE",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300000E",
+      "chapter": "ProjectE",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300000F",
+      "chapter": "ProjectE",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000010",
+      "chapter": "ProjectE",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000011",
+      "chapter": "ProjectE",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000012",
+      "chapter": "ProjectE",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000013",
+      "chapter": "ProjectE",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000014",
+      "chapter": "ProjectE",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DB1000000000D",
+      "chapter": "ProjectE",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000016",
+      "chapter": "ProjectE",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000017",
+      "chapter": "ProjectE",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000018",
+      "chapter": "ProjectE",
+      "position": [
+        16.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0403000019",
+      "chapter": "ProjectE",
+      "position": [
+        20.0,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300001A",
+      "chapter": "ProjectE",
+      "position": [
+        0.0,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C040300001B",
+      "chapter": "ProjectE",
+      "position": [
+        4.0,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D305000300001",
+      "chapter": "Replication",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000002",
+      "chapter": "Replication",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000003",
+      "chapter": "Replication",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000004",
+      "chapter": "Replication",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000005",
+      "chapter": "Replication",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000006",
+      "chapter": "Replication",
+      "position": [
+        16.0,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000007",
+      "chapter": "Replication",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000008",
+      "chapter": "Replication",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000009",
+      "chapter": "Replication",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C020300000A",
+      "chapter": "Replication",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C020300000B",
+      "chapter": "Replication",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C020300000C",
+      "chapter": "Replication",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C020300000D",
+      "chapter": "Replication",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C020300000E",
+      "chapter": "Replication",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C020300000F",
+      "chapter": "Replication",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C0203000010",
+      "chapter": "Replication",
+      "position": [
+        16.0,
+        4.0
       ],
       "authored": true
     }

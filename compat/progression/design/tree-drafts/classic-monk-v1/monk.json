@@ -249,7 +249,7 @@
       },
       "observed_trial": {
         "kind": "fire_walk",
-        "dimension": "minecraft:overworld",
+        "dimension": "*",
         "distance": 10
       }
     },
@@ -1547,7 +1547,7 @@
       "effects": [
         {
           "type": "danger_sense",
-          "target": "#tyr_progression:monk_training_hostiles",
+          "target": "*",
           "per_rank": 8,
           "params": {
             "alert_cooldown_ticks": 100
@@ -1864,19 +1864,27 @@
         "minecraft:iron_pickaxe",
         "minecraft:diamond_pickaxe"
       ],
-      "training_blocks": {
+      "harvest_selector": "#tyr_progression:classic_mineable",
+      "companion_tools": {
         "minecraft:wooden_pickaxe": [
-          "minecraft:stone"
+          "minecraft:wooden_axe",
+          "minecraft:wooden_shovel",
+          "minecraft:wooden_hoe"
         ],
         "minecraft:stone_pickaxe": [
-          "minecraft:iron_ore",
-          "minecraft:copper_ore"
+          "minecraft:stone_axe",
+          "minecraft:stone_shovel",
+          "minecraft:stone_hoe"
         ],
         "minecraft:iron_pickaxe": [
-          "minecraft:diamond_ore"
+          "minecraft:iron_axe",
+          "minecraft:iron_shovel",
+          "minecraft:iron_hoe"
         ],
         "minecraft:diamond_pickaxe": [
-          "minecraft:obsidian"
+          "minecraft:diamond_axe",
+          "minecraft:diamond_shovel",
+          "minecraft:diamond_hoe"
         ]
       },
       "lane": "Harvesting",

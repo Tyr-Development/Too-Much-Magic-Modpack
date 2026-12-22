@@ -23,6 +23,14 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--jars", type=Path)
     args = parser.parse_args()
+    live = json.loads((ROOT / "manifest/quest_content_resolved.json").read_text())["quests"]
+    if sum(q["chapter"] == "Ars Nouveau" for q in live) == 82:
+        from ars_quest_chapter import check_installed
+        check_installed()
+        if args.jars:
+            raise ValueError("Historical 49-node --jars audit is not v5 registry evidence; use current quest_registry_gate and exact-pin audit")
+        print("PASS: Ars v5 source/runtime projection; live registry and gameplay still untested")
+        return
     pilot = json.loads((ROOT / "manifest/ars_quest_pilot.json").read_text())
     quests = pilot["quests"]
     by_key = {q["key"]: q for q in quests}

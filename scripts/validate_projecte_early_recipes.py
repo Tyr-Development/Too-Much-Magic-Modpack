@@ -4,7 +4,7 @@
 This validates the *staged datapack*, not the loaded Minecraft recipe manager.
 It intentionally does not invent EMC values or claim that first-Stone knowledge
 is already granted. Pass --emc-map with an actual same-build POST-MAPPING
-ProjectE EMC export to additionally require all three dust values > 0.
+ProjectE EMC export to additionally require the exact approved dust values 1/8/208.
 """
 from __future__ import annotations
 
@@ -13,7 +13,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DUSTS = ("low_covalence_dust", "medium_covalence_dust", "high_covalence_dust")
+DUST_EMC = {"low_covalence_dust": 1, "medium_covalence_dust": 8, "high_covalence_dust": 208}
+DUSTS = tuple(DUST_EMC)
 FALSE = [{"type": "neoforge:false"}]
 RODS = (
     ("divining_rod_1", "neovitae:iron_dust", "minecraft:stick"),
@@ -44,41 +45,27 @@ def assert_shaped(data: dict, name: str, pattern: list[str], keys: dict) -> None
     assert data["result"] == {"count": 1, "id": f"projecte:{name}"}, name
 
 
-def require_positive_dust_emc(values: dict) -> None:
-    for name in DUSTS:
+def require_exact_dust_emc(values: dict) -> None:
+    for name, expected in DUST_EMC.items():
         key = f"projecte:{name}"
         value = values.get(key, values.get("item|" + key, 0))
         if isinstance(value, dict):
             value = value.get("emc", 0)
-        assert type(value) is int and value > 0, (
-            f"{key}: no positive same-build post-mapping EMC; "
-            "Investigate actual integrated EMC mapping if any dust has zero EMC"
+        assert type(value) is int and value == expected, (
+            f"{key}: expected exact same-build post-mapping EMC {expected}, got {value!r}"
         )
 
 
 def validate(root: Path, emc_map: dict | None = None) -> None:
-    # These are ProjectE EMC graph conversions, never physical crafting recipes.
-    # Match the original native 40-output costs so the mapper tracks TMM's
-    # live EMC inputs, rather than freezing historical 1/8/208 values.
-    conversion_data = read(root, "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json")
-    assert conversion_data.get("replace", False) is False
-    assert set(conversion_data["groups"]) == {"legacy_covalence_dust_costs"}
-    conversions = conversion_data["groups"]["legacy_covalence_dust_costs"]["conversions"]
-    assert len(conversions) == 3
-    item = lambda name: {"type": "projecte:item", "id": name}
-    tag = lambda name, count=1: {"type": "projecte:item", "tag": name, **({"amount": count} if count != 1 else {})}
-    expected = {
-        "low_covalence_dust": [item("minecraft:charcoal"), tag("c:cobblestones/normal", 8)],
-        "medium_covalence_dust": [tag("c:ingots/iron"), tag("c:dusts/redstone")],
-        "high_covalence_dust": [tag("c:gems/diamond"), item("minecraft:coal")],
-    }
-    for conversion in conversions:
-        assert conversion["count"] == 40, "Dust conversion must retain native output batch size"
-        assert conversion["output"] == item(conversion["output"]["id"])
-        name = conversion["output"]["id"].removeprefix("projecte:")
-        assert name in expected and conversion["output"]["id"] == f"projecte:{name}"
-        assert conversion["ingredients"] == expected[name], f"{name}: wrong virtual EMC ingredients"
-    assert {entry["output"]["id"] for entry in conversions} == {f"projecte:{name}" for name in DUSTS}
+    # Owner-approved fixed-before values are graph roots, not recipes.
+    mapping = read(root, "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json")
+    assert set(mapping) == {"comment", "values"}, "No old virtual producing groups"
+    assert set(mapping["values"]) == {"before"}, "No virtual conversions or competing after values"
+    expected = [
+        {"type": "projecte:item", "id": f"projecte:{name}", "emc_value": value}
+        for name, value in DUST_EMC.items()
+    ]
+    assert mapping["values"]["before"] == expected, "Exact fixed 1/8/208 required"
 
     for name in DUSTS:
         data = recipe(root, name)
@@ -126,7 +113,7 @@ def validate(root: Path, emc_map: dict | None = None) -> None:
         assert "dust" in by_name[name]["stages"], f"Neo Vitae {name} dust absent"
 
     if emc_map is not None:
-        require_positive_dust_emc(emc_map)
+        require_exact_dust_emc(emc_map)
 
 
 def main() -> int:
@@ -140,12 +127,12 @@ def main() -> int:
         if not isinstance(emc_map, dict):
             raise ValueError("EMC map must be JSON object")
     validate(ROOT, emc_map)
-    print("PASS: #44 recipe-source and virtual 40-output EMC conversion contracts; no Minecraft recipe load performed")
+    print("PASS: #44 recipe-source and fixed 1/8/208 EMC mapping contracts; no Minecraft recipe load performed")
     if emc_map is None:
-        print("SOURCE MAPPING STAGED: calculate dust EMC from virtual conversions; "
+        print("SOURCE MAPPING STAGED: fixed dust EMC 1/8/208; "
               "actual resulting post-mapping EMC, first-Stone knowledge and gameplay require integrated QA")
     else:
-        print("PASS: all three Covalence Dust IDs have positive exported EMC (Type A)")
+        print("PASS: all three Covalence Dust IDs have exact approved exported EMC (Type A)")
     return 0
 
 

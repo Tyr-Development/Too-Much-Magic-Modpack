@@ -76,6 +76,30 @@ class FirstPartyClosureTest(unittest.TestCase):
             f'hash = "{hashlib.sha256(data).hexdigest()}"\n'
             '[versions]\nminecraft = "1.21.1"\nneoforge = "21.1.265"\n')
 
+    def test_provider_fetch_independent_of_economy_classpath(self):
+        payload = self.irons.read_bytes()
+        self.irons.unlink()
+        requests = []
+        def fake(pin):
+            requests.append(pin["filename"])
+            return payload
+        check.fetch_missing_selected_providers(self.root, self.providers, fake)
+        self.assertEqual(requests, [self.irons.name])
+        self.assertEqual(len(check.collect(self.root, self.providers)), 7)
+
+    def test_existing_wrong_bytes_never_replaced(self):
+        self.irons.write_bytes(b"wrong")
+        def fake(pin):
+            self.fail("wrong existing bytes must not be redownloaded")
+        with self.assertRaisesRegex(check.ClosureError, "Wrong pinned bytes"):
+            check.fetch_missing_selected_providers(self.root, self.providers, fake)
+
+    def test_bad_fetched_bytes_not_installed(self):
+        self.irons.unlink()
+        with self.assertRaisesRegex(check.ClosureError, "Wrong fetched pinned bytes"):
+            check.fetch_missing_selected_providers(self.root, self.providers, lambda pin: b"wrong")
+        self.assertFalse(self.irons.exists())
+
     def test_qualified_version_and_side(self):
         pairs = check.collect(self.root, self.providers)
         self.assertEqual(len(pairs), 7)

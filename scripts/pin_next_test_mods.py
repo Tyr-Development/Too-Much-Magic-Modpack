@@ -16,11 +16,11 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-DRAGON_FILE_ID = 9539454
+DRAGON_FILE_ID = 9947992
 DRAGON_PROJECT_ID = 420799
-DRAGON_FILE = "DragonSurvival-1.21.1-v2.0.74-09.11.2026-all.jar"
+DRAGON_FILE = "DragonSurvival-1.21.1-v2.0.76-30.11.2026-all.jar"
 EXPECTED_HASHES = {
-    "dragon-survival": "e11429dda4688711e174625bb7420873a255a715",
+    "dragon-survival": "0b3922f85f20c41fdd24e2b3fa785655ae81596c1078939b57ba10716613fe8acaef24359455e1dc64e59e34224b3b2921f9822cb0070fe9fb23ab5822f07e1d",
     "comforts": "e9de2952545e9e773a6e78fc501e8cd231ea19750c30404355b71df9928eb5bd0921a4429aeca9d0fa10e67717f77fcf7a2aae117ac953b8f7de246b0ad685e4",
     "colorful-hearts": "4791dddc6932a74c28a5e58b51865c09a6be0715bf235eb4d95a050a9130b4013cf4883d35f7c7ccea6997534a0e3cd0e5ec59b79acc8ce01f52d230d476a889",
 }
@@ -79,9 +79,8 @@ def modrinth_pin(mod_id: str, project: str, release: str, expected: str, side: s
     return meta, filename
 
 def dragon_pin() -> tuple[str, str]:
-    # Official CurseForge file ID 9539454, project 420799, release verified
-    # for MC 1.21.1 NeoForge and requiring already installed GeckoLib (388172).
-    # The original CDN payload is fetched ONLY to compute SHA-1, never checked in.
+    # Reviewed provider refresh (#1036): exact file 9947992, project 420799.
+    # Fetch only the original CDN payload to independently verify SHA-512.
     folder = f"{DRAGON_FILE_ID // 1000}/{DRAGON_FILE_ID % 1000:03d}"
     path = f"/files/{folder}/{urllib.parse.quote(DRAGON_FILE)}"
     errors = []
@@ -105,16 +104,32 @@ def dragon_pin() -> tuple[str, str]:
             errors.append(f"{host}: {type(exc).__name__} {exc}")
     if data is None:
         raise ValueError("Official Dragon Survival CDN retrieval failed: " + " | ".join(errors))
-    sha1 = hashlib.sha1(data).hexdigest()
-    if sha1 != EXPECTED_HASHES["dragon-survival"]:
-        raise ValueError("Dragon Survival exact file ID has unexpected SHA-1; refuse altered binary")
-    meta = (f'name = "Dragon Survival"\nfilename = {toml_quote(DRAGON_FILE)}\n'
-            'side = "both"\n\n[download]\nhash-format = "sha1"\n'
-            f'hash = "{sha1}"\nmode = "metadata:curseforge"\n\n'
+    sha512 = hashlib.sha512(data).hexdigest()
+    if sha512 != EXPECTED_HASHES["dragon-survival"]:
+        raise ValueError("Dragon Survival exact file ID has unexpected SHA-512; refuse altered binary")
+    print(f"PIN dragon-survival: project={DRAGON_PROJECT_ID} file={DRAGON_FILE_ID} sha512={sha512}")
+    return dragon_metadata(), DRAGON_FILE
+
+def dragon_metadata() -> str:
+    return (f'name = "Dragon Survival"\nfilename = {toml_quote(DRAGON_FILE)}\n'
+            'side = "both"\n\n[download]\nhash-format = "sha512"\n'
+            f'hash = "{EXPECTED_HASHES["dragon-survival"]}"\nmode = "metadata:curseforge"\n\n'
             f'[update]\n[update.curseforge]\nfile-id = {DRAGON_FILE_ID}\n'
             f'project-id = {DRAGON_PROJECT_ID}\n')
-    print(f"PIN dragon-survival: project={DRAGON_PROJECT_ID} file={DRAGON_FILE_ID} sha1={sha1}")
-    return meta, DRAGON_FILE
+
+def verify_existing_pins(root: Path) -> None:
+    """Offline parity check against reviewed pins, before any full assembly."""
+    def read(mod_id):
+        return tomllib.loads((root / f"mods/{mod_id}.pw.toml").read_text(encoding="utf-8"))
+    if read("dragon-survival") != tomllib.loads(dragon_metadata()):
+        raise ValueError("Dragon Survival assembly pin differs from reviewed metadata")
+    for mod_id, project, release, version, side in MODRINTH:
+        pin = read(mod_id)
+        if (pin["side"] != side or pin["update"]["modrinth"] != {"mod-id": project, "version": release}
+                or pin["download"]["hash-format"] != "sha512"
+                or pin["download"]["hash"] != EXPECTED_HASHES[mod_id]):
+            raise ValueError(f"{mod_id} assembly pin differs from reviewed metadata")
+
 
 def activate(root: Path, manifest: dict) -> None:
     """Pin ONLY Dragon Survival, Comforts and client-side Colorful Hearts."""
@@ -135,12 +150,12 @@ def activate(root: Path, manifest: dict) -> None:
             if mod_id == "dragon-survival":
                 row = {
                     "id": mod_id, "name": "Dragon Survival", "category": "supernatural",
-                    "desired": True, "version": "2.0.74",
+                    "desired": True, "version": "2.0.76",
                     "release_status": "verified_release",
-                    "source": "https://www.curseforge.com/minecraft/mc-mods/dragon-survival/files/9539454",
+                    "source": "https://www.curseforge.com/minecraft/mc-mods/dragon-survival/files/9947992",
                     "enabled_in_pack": False, "dependencies_verified": False,
                     "packwiz_slug": mod_id,
-                    "note": "Owner-approved next QA Dragon Survival v2.0.74; exact CurseForge file/GeckoLib pinned by this script",
+                    "note": "Owner-approved next QA Dragon Survival v2.0.76; reviewed #1036 exact CurseForge file/GeckoLib pinned by this script",
                 }
                 manifest["mods"].append(row)
                 rows[mod_id] = row

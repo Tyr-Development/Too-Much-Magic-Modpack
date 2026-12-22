@@ -1,0 +1,951 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+malum:ace_prideweave	minecraft:crafting_shapeless	malum:ace_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:bread	-
+malum:agender_prideweave	minecraft:crafting_shapeless	malum:agender_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:book	-
+malum:alchemical_calx_from_block	minecraft:crafting_shapeless	malum:alchemical_calx*9	ingredients=malum:block_of_alchemical_calx	-
+malum:aluminum_from_node_blasting	malum:node_blasting	#c:nuggets/aluminum*1	ingredient=malum:aluminum_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/aluminum","type":"neoforge:tag_empty"}}]}
+malum:aluminum_from_node_smelting	malum:node_smelting	#c:nuggets/aluminum*1	ingredient=malum:aluminum_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/aluminum","type":"neoforge:tag_empty"}}]}
+malum:ancient_weave	minecraft:crafting_shapeless	malum:ancient_weave*1	ingredients=malum:esoteric_spool + ingredients=malum:blighted_gunk	-
+malum:arcane_charcoal_fragment	minecraft:crafting_shapeless	malum:arcane_charcoal_fragment*8	ingredients=malum:arcane_charcoal	-
+malum:arcane_charcoal_from_block	minecraft:crafting_shapeless	malum:arcane_charcoal*9	ingredients=malum:block_of_arcane_charcoal	-
+malum:arcane_charcoal_from_fragment	minecraft:crafting_shapeless	malum:arcane_charcoal*1	ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment + ingredients=malum:arcane_charcoal_fragment	-
+malum:arcane_charcoal_from_runewood	minecraft:smelting	malum:arcane_charcoal*1	ingredient=#malum:runewood_logs	{"experience":0.25}
+malum:arcane_charcoal_from_soulwood	minecraft:smelting	malum:arcane_charcoal*1	ingredient=#malum:soulwood_logs	{"experience":0.25}
+malum:aro_prideweave	minecraft:crafting_shapeless	malum:aro_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:arrow	-
+malum:aroace_prideweave	minecraft:crafting_shapeless	malum:aroace_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:wheat_seeds	-
+malum:astral_weave_from_block	minecraft:crafting_shapeless	malum:astral_weave*9	ingredients=malum:block_of_astral_weave	-
+malum:auric_embers_from_block	minecraft:crafting_shapeless	malum:auric_embers*9	ingredients=malum:block_of_auric_embers	-
+malum:banner_crafting_hallucination	minecraft:crafting_shapeless	malum:soulwoven_banner*1	ingredients=malum:soulwoven_banner + ingredients=malum:warp_flux	-
+malum:banner_crafting_heft	minecraft:crafting_shapeless	malum:soulwoven_banner*1	ingredients=malum:soulwoven_banner + ingredients=malum:astral_weave	-
+malum:banner_crafting_horns	minecraft:crafting_shapeless	malum:soulwoven_banner*1	ingredients=malum:soulwoven_banner + ingredients=malum:grim_talc	-
+malum:banner_crafting_hunger	minecraft:crafting_shapeless	malum:soulwoven_banner*1	ingredients=malum:soulwoven_banner + ingredients=malum:rotting_essence	-
+malum:bi_prideweave	minecraft:crafting_shapeless	malum:bi_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:wheat	-
+malum:blazing_quartz_fragment	minecraft:crafting_shapeless	malum:blazing_quartz_fragment*8	ingredients=malum:blazing_quartz	-
+malum:blazing_quartz_from_blasting	minecraft:blasting	malum:blazing_quartz*1	ingredient=malum:blazing_quartz_ore	{"experience":0.25}
+malum:blazing_quartz_from_block	minecraft:crafting_shapeless	malum:blazing_quartz*9	ingredients=malum:block_of_blazing_quartz	-
+malum:blazing_quartz_from_fragment	minecraft:crafting_shapeless	malum:blazing_quartz*1	ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment + ingredients=malum:blazing_quartz_fragment	-
+malum:blazing_quartz_from_smelting	minecraft:smelting	malum:blazing_quartz*1	ingredient=malum:blazing_quartz_ore	{"experience":0.25}
+malum:blighted_gunk_from_mass	minecraft:crafting_shapeless	malum:blighted_gunk*9	ingredients=malum:mass_of_blighted_gunk	-
+malum:block_of_alchemical_calx	minecraft:crafting_shaped	malum:block_of_alchemical_calx*1	9×(malum:alchemical_calx)	-
+malum:block_of_arcane_charcoal	minecraft:crafting_shaped	malum:block_of_arcane_charcoal*1	9×(malum:arcane_charcoal)	-
+malum:block_of_astral_weave	minecraft:crafting_shaped	malum:block_of_astral_weave*1	9×(malum:astral_weave)	-
+malum:block_of_auric_embers	minecraft:crafting_shaped	malum:block_of_auric_embers*1	9×(malum:auric_embers)	-
+malum:block_of_blazing_quartz	minecraft:crafting_shaped	malum:block_of_blazing_quartz*1	9×(malum:blazing_quartz)	-
+malum:block_of_brilliance	minecraft:crafting_shaped	malum:block_of_brilliance*1	9×(malum:raw_brilliance)	-
+malum:block_of_cthonic_gold	minecraft:crafting_shaped	malum:block_of_cthonic_gold*1	9×(malum:cthonic_gold)	-
+malum:block_of_grim_talc	minecraft:crafting_shaped	malum:block_of_grim_talc*1	9×(malum:grim_talc)	-
+malum:block_of_hallowed_gold	minecraft:crafting_shaped	malum:block_of_hallowed_gold*1	9×(malum:hallowed_gold_ingot)	-
+malum:block_of_hex_ash	minecraft:crafting_shaped	malum:block_of_hex_ash*1	9×(malum:hex_ash)	-
+malum:block_of_living_flesh	minecraft:crafting_shaped	malum:block_of_living_flesh*1	9×(malum:living_flesh)	-
+malum:block_of_malignant_lead	minecraft:crafting_shaped	malum:block_of_malignant_lead*1	9×(malum:malignant_lead)	-
+malum:block_of_malignant_pewter	minecraft:crafting_shaped	malum:block_of_malignant_pewter*1	9×(malum:malignant_pewter_ingot)	-
+malum:block_of_mnemonic_fragment	minecraft:crafting_shaped	malum:block_of_mnemonic_fragment*1	9×(malum:mnemonic_fragment)	-
+malum:block_of_null_slate	minecraft:crafting_shaped	malum:block_of_null_slate*1	9×(malum:null_slate)	-
+malum:block_of_rotting_essence	minecraft:crafting_shaped	malum:block_of_rotting_essence*1	9×(malum:rotting_essence)	-
+malum:block_of_soul_stained_steel	minecraft:crafting_shaped	malum:block_of_soul_stained_steel*1	9×(malum:soul_stained_steel_ingot)	-
+malum:block_of_soulstone	minecraft:crafting_shaped	malum:block_of_soulstone*1	9×(malum:refined_soulstone)	-
+malum:block_of_void_salts	minecraft:crafting_shaped	malum:block_of_void_salts*1	9×(malum:void_salts)	-
+malum:block_of_warp_flux	minecraft:crafting_shaped	malum:block_of_warp_flux*1	9×(malum:warp_flux)	-
+malum:bolted_runewood_boards_door_bolting	minecraft:crafting_shapeless	malum:bolted_runewood_boards_door*1	ingredients=malum:runewood_boards_door + ingredients=minecraft:iron_nugget	-
+malum:bolted_runewood_boards_trapdoor_bolting	minecraft:crafting_shapeless	malum:bolted_runewood_boards_trapdoor*1	ingredients=malum:runewood_boards_trapdoor + ingredients=minecraft:iron_nugget	-
+malum:bolted_runewood_door_bolting	minecraft:crafting_shapeless	malum:bolted_runewood_door*1	ingredients=malum:runewood_door + ingredients=minecraft:iron_nugget	-
+malum:bolted_runewood_trapdoor_bolting	minecraft:crafting_shapeless	malum:bolted_runewood_trapdoor*1	ingredients=malum:runewood_trapdoor + ingredients=minecraft:iron_nugget	-
+malum:bolted_soulwood_boards_door_bolting	minecraft:crafting_shapeless	malum:bolted_soulwood_boards_door*1	ingredients=malum:soulwood_boards_door + ingredients=minecraft:iron_nugget	-
+malum:bolted_soulwood_boards_trapdoor_bolting	minecraft:crafting_shapeless	malum:bolted_soulwood_boards_trapdoor*1	ingredients=malum:soulwood_boards_trapdoor + ingredients=minecraft:iron_nugget	-
+malum:bolted_soulwood_door_bolting	minecraft:crafting_shapeless	malum:bolted_soulwood_door*1	ingredients=malum:soulwood_door + ingredients=minecraft:iron_nugget	-
+malum:bolted_soulwood_trapdoor_bolting	minecraft:crafting_shapeless	malum:bolted_soulwood_trapdoor*1	ingredients=malum:soulwood_trapdoor + ingredients=minecraft:iron_nugget	-
+malum:bonemeal_from_grim_talc	minecraft:crafting_shapeless	minecraft:bone_meal*6	ingredients=malum:grim_talc	-
+malum:brilliance_from_blasting	minecraft:blasting	malum:refined_brilliance*2	ingredient=malum:brilliant_stone	{"experience":1.0}
+malum:brilliance_from_block	minecraft:crafting_shapeless	malum:raw_brilliance*9	ingredients=malum:block_of_brilliance	-
+malum:brilliance_from_crushed_blasting	minecraft:blasting	malum:refined_brilliance*2	ingredient=malum:crushed_brilliance	{"experience":1.0}
+malum:brilliance_from_crushed_smelting	minecraft:smelting	malum:refined_brilliance*2	ingredient=malum:crushed_brilliance	{"experience":1.0}
+malum:brilliance_from_deepslate_blasting	minecraft:blasting	malum:refined_brilliance*2	ingredient=malum:brilliant_deepslate	{"experience":1.0}
+malum:brilliance_from_deepslate_smelting	minecraft:smelting	malum:refined_brilliance*2	ingredient=malum:brilliant_deepslate	{"experience":1.0}
+malum:brilliance_from_raw_blasting	minecraft:blasting	malum:refined_brilliance*2	ingredient=malum:raw_brilliance	{"experience":1.0}
+malum:brilliance_from_raw_smelting	minecraft:smelting	malum:refined_brilliance*2	ingredient=malum:raw_brilliance	{"experience":1.0}
+malum:brilliance_from_smelting	minecraft:smelting	malum:refined_brilliance*2	ingredient=malum:brilliant_stone	{"experience":1.0}
+malum:charcoal_fragment	minecraft:crafting_shapeless	malum:charcoal_fragment*8	ingredients=minecraft:charcoal	-
+malum:charcoal_from_fragment	minecraft:crafting_shapeless	minecraft:charcoal*1	ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment + ingredients=malum:charcoal_fragment	-
+malum:checkered_tainted_rock	minecraft:smelting	malum:checkered_tainted_rock*1	ingredient=malum:cut_tainted_rock	{"experience":0.1}
+malum:checkered_tainted_rock_stonecutting_from_cut_tainted_rock	minecraft:stonecutting	malum:checkered_tainted_rock*1	ingredient=malum:cut_tainted_rock	-
+malum:checkered_twisted_rock	minecraft:smelting	malum:checkered_twisted_rock*1	ingredient=malum:cut_twisted_rock	{"experience":0.1}
+malum:checkered_twisted_rock_stonecutting_from_cut_twisted_rock	minecraft:stonecutting	malum:checkered_twisted_rock*1	ingredient=malum:cut_twisted_rock	-
+malum:chiseled_tainted_rock	minecraft:crafting_shaped	malum:chiseled_tainted_rock*1	2×(malum:polished_tainted_rock_slab)	-
+malum:chiseled_tainted_rock_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:chiseled_tainted_rock*1	ingredient=malum:tainted_rock	-
+malum:chiseled_twisted_rock	minecraft:crafting_shaped	malum:chiseled_twisted_rock*1	2×(malum:polished_twisted_rock_slab)	-
+malum:chiseled_twisted_rock_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:chiseled_twisted_rock*1	ingredient=malum:twisted_rock	-
+malum:coal_fragment	minecraft:crafting_shapeless	malum:coal_fragment*8	ingredients=minecraft:coal	-
+malum:coal_from_fragment	minecraft:crafting_shapeless	minecraft:coal*1	ingredients=malum:coal_fragment + ingredients=malum:coal_fragment + ingredients=malum:coal_fragment + ingredients=malum:coal_fragment + ingredients=malum:coal_fragment + ingredients=malum:coal_fragment + ingredients=malum:coal_fragment + ingredients=malum:coal_fragment	-
+malum:cobalt_from_node_blasting	malum:node_blasting	#c:nuggets/cobalt*1	ingredient=malum:cobalt_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/cobalt","type":"neoforge:tag_empty"}}]}
+malum:cobalt_from_node_smelting	malum:node_smelting	#c:nuggets/cobalt*1	ingredient=malum:cobalt_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/cobalt","type":"neoforge:tag_empty"}}]}
+malum:convoluted_lens	minecraft:crafting_shaped	malum:convoluted_lens*2	4×(malum:hallowed_gold_nugget) + 1×(malum:warp_flux)	-
+malum:copper_from_node_blasting	malum:node_blasting	#c:nuggets/copper*1	ingredient=malum:copper_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/copper","type":"neoforge:tag_empty"}}]}
+malum:copper_from_node_smelting	malum:node_smelting	#c:nuggets/copper*1	ingredient=malum:copper_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/copper","type":"neoforge:tag_empty"}}]}
+malum:copper_ingot_from_nugget	minecraft:crafting_shaped	minecraft:copper_ingot*1	9×(malum:copper_nugget)	KubeJS removal {"neoforge:conditions":[{"type":"neoforge:not","value":{"modid":"create","type":"neoforge:mod_loaded"}}]}
+malum:copper_nugget_from_ingot	minecraft:crafting_shapeless	malum:copper_nugget*9	ingredients=#c:ingots/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"modid":"create","type":"neoforge:mod_loaded"}}]}
+malum:cornered_weave	minecraft:crafting_shapeless	malum:cornered_weave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:iron_ingot	-
+malum:create/crushing/impetus/crush_alchemical_impetus	create:crushing	malum:alchemical_calx*2 + malum:alchemical_calx*2	ingredients=malum:alchemical_impetus	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/impetus/crush_fractured_alchemical_impetus	create:crushing	malum:alchemical_calx*2 + malum:alchemical_calx*2	ingredients=malum:fractured_alchemical_impetus	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/impetus/crush_fractured_metal_impetus	create:crushing	malum:cthonic_gold_fragment*3 + malum:cthonic_gold_fragment*3	ingredients=#malum:fractured_metal_impetus	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/impetus/crush_fractured_zephyr_impetus	create:crushing	malum:wind_nucleus*2 + malum:iron_node*2 + malum:iron_node*2	ingredients=malum:fractured_zephyr_impetus	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/impetus/crush_metal_impetus	create:crushing	malum:cthonic_gold_fragment*3 + malum:cthonic_gold_fragment*3	ingredients=#malum:metal_impetus	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/impetus/crush_zephyr_impetus	create:crushing	malum:wind_nucleus*2 + malum:iron_node*2 + malum:iron_node*2	ingredients=malum:zephyr_impetus	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_blazing_quartz_ore	create:crushing	malum:blazing_quartz*2 + create:experience_nugget*1 + minecraft:netherrack*1	ingredients=malum:blazing_quartz_ore	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_brilliance_deepslate_ore	create:crushing	malum:crushed_brilliance*1 + malum:crushed_brilliance*1 + create:experience_nugget*3 + minecraft:cobbled_deepslate*1	ingredients=malum:brilliant_deepslate	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_brilliance_ore	create:crushing	malum:crushed_brilliance*1 + create:experience_nugget*3	ingredients=malum:raw_brilliance	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_brilliance_stone_ore	create:crushing	malum:crushed_brilliance*1 + malum:crushed_brilliance*1 + create:experience_nugget*3 + minecraft:cobblestone*1	ingredients=malum:brilliant_stone	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_cthonic_gold	create:crushing	create:crushed_raw_gold*8 + create:crushed_raw_gold*4 + create:crushed_raw_gold*2 + create:crushed_raw_gold*1	ingredients=malum:cthonic_gold	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_cthonic_gold_ore	create:crushing	malum:cthonic_gold_fragment*3 + malum:cthonic_gold_fragment*1 + create:crushed_raw_gold*2 + create:crushed_raw_gold*2 + create:experience_nugget*4 + create:experience_nugget*2	ingredients=malum:cthonic_gold_ore	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_deepslate_soulstone_ore	create:crushing	malum:crushed_soulstone*1 + malum:crushed_soulstone*1 + create:experience_nugget*1 + minecraft:cobbled_deepslate*1	ingredients=malum:deepslate_soulstone_ore	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_natural_quartz_deepslate_ore	create:crushing	malum:natural_quartz*2 + malum:natural_quartz*1 + create:experience_nugget*1 + minecraft:cobbled_deepslate*1	ingredients=malum:deepslate_quartz_ore	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_natural_quartz_ore	create:crushing	malum:natural_quartz*2 + malum:natural_quartz*1 + create:experience_nugget*1 + minecraft:cobblestone*1	ingredients=malum:natural_quartz_ore	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_raw_soulstone	create:crushing	malum:crushed_soulstone*1 + create:experience_nugget*1	ingredients=malum:raw_soulstone	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/crushing/ore/crush_soulstone_ore	create:crushing	malum:crushed_soulstone*1 + malum:crushed_soulstone*1 + create:experience_nugget*1 + minecraft:cobblestone*1	ingredients=malum:soulstone_ore	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/cutting/cutting_runewood_to_planks	create:cutting	malum:runewood_planks*6	ingredients=malum:stripped_runewood_log	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/cutting/cutting_soulwood_to_planks	create:cutting	malum:soulwood_planks*6	ingredients=malum:stripped_soulwood_log	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/cutting/strip_runewood_log	create:cutting	malum:stripped_runewood_log*1	ingredients=malum:runewood_log	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/cutting/strip_runewood_log_alt	create:cutting	malum:revealed_runewood_log*1	ingredients=malum:exposed_runewood_log	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/cutting/strip_soulwood_log	create:cutting	malum:stripped_soulwood_log*1	ingredients=malum:soulwood_log	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/cutting/strip_soulwood_log_alt	create:cutting	malum:revealed_soulwood_log*1	ingredients=malum:exposed_soulwood_log	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/milling/arcane_charcoal	create:milling	minecraft:gray_dye*2 + minecraft:purple_dye*2	ingredients=malum:arcane_charcoal	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/milling/blazing_quartz	create:milling	minecraft:orange_dye*1 + minecraft:yellow_dye*2	ingredients=malum:blazing_quartz	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/milling/grim_talc	create:milling	minecraft:bone_meal*6 + minecraft:yellow_dye*1 + minecraft:bone_meal*4	ingredients=malum:grim_talc	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/washing/copper_node	create:splashing	create:copper_nugget*6 + minecraft:clay_ball*1	ingredients=malum:copper_node	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/washing/crushed_brilliance	create:splashing	malum:refined_brilliance*2 + create:experience_nugget*2	ingredients=malum:crushed_brilliance	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/washing/crushed_soulstone	create:splashing	malum:refined_soulstone*2 + malum:hex_ash*1	ingredients=malum:crushed_soulstone	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/washing/gold_node	create:splashing	minecraft:gold_nugget*6 + minecraft:quartz*1	ingredients=malum:gold_node	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/washing/iron_node	create:splashing	minecraft:iron_nugget*6 + minecraft:redstone*1	ingredients=malum:iron_node	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:create/washing/zinc_node	create:splashing	create:zinc_nugget*6 + minecraft:gunpowder*1	ingredients=malum:zinc_node	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+malum:crude_scythe	minecraft:crafting_shaped	malum:crude_scythe*1	2×(#c:rods/wooden) + 3×(#c:ingots/iron) + 1×(malum:refined_soulstone)	-
+malum:cthonic_gold_fragment	minecraft:crafting_shapeless	malum:cthonic_gold_fragment*8	ingredients=malum:cthonic_gold	-
+malum:cthonic_gold_from_block	minecraft:crafting_shapeless	malum:cthonic_gold*9	ingredients=malum:block_of_cthonic_gold	-
+malum:cthonic_gold_from_fragment	minecraft:crafting_shapeless	malum:cthonic_gold*1	ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment + ingredients=malum:cthonic_gold_fragment	-
+malum:cursed_sapball	minecraft:crafting_shapeless	malum:cursed_sapball*1	ingredients=malum:cursed_sap	-
+malum:cut_runewood_planks	minecraft:crafting_shaped	malum:cut_runewood_planks*2	1×(malum:runewood_panel) + 1×(#malum:runewood_planks)	-
+malum:cut_soulwood_planks	minecraft:crafting_shaped	malum:cut_soulwood_planks*2	1×(malum:soulwood_panel) + 1×(#malum:soulwood_planks)	-
+malum:cut_tainted_rock	minecraft:crafting_shaped	malum:cut_tainted_rock*2	1×(malum:polished_tainted_rock) + 1×(malum:tainted_rock)	-
+malum:cut_tainted_rock_stonecutting_from_polished_tainted_rock	minecraft:stonecutting	malum:cut_tainted_rock*1	ingredient=malum:polished_tainted_rock	-
+malum:cut_tainted_rock_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:cut_tainted_rock*1	ingredient=malum:tainted_rock	-
+malum:cut_twisted_rock	minecraft:crafting_shaped	malum:cut_twisted_rock*2	1×(malum:polished_twisted_rock) + 1×(malum:twisted_rock)	-
+malum:cut_twisted_rock_stonecutting_from_polished_twisted_rock	minecraft:stonecutting	malum:cut_twisted_rock*1	ingredient=malum:polished_twisted_rock	-
+malum:cut_twisted_rock_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:cut_twisted_rock*1	ingredient=malum:twisted_rock	-
+malum:demiboy_prideweave	minecraft:crafting_shapeless	malum:demiboy_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:raw_iron	-
+malum:demigirl_prideweave	minecraft:crafting_shapeless	malum:demigirl_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:raw_copper	-
+malum:elaborate_brooch	minecraft:crafting_shaped	malum:elaborate_brooch*1	1×(malum:soul_stained_steel_ingot) + 1×(malum:block_of_soul_stained_steel) + 3×(#c:leathers)	-
+malum:enby_prideweave	minecraft:crafting_shapeless	malum:enby_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:moss_block	-
+malum:encyclopedia_arcana	minecraft:crafting_shapeless	malum:encyclopedia_arcana*1	ingredients=minecraft:book + ingredients=malum:refined_soulstone	-
+malum:experience_bottle_from_brilliance	minecraft:crafting_shapeless	minecraft:experience_bottle*1	ingredients=malum:refined_brilliance + ingredients=minecraft:glass_bottle	-
+malum:farmersdelight/cutting/exposed_runewood_log	farmersdelight:cutting	malum:revealed_runewood_log*1 + farmersdelight:tree_bark*1	ingredients=malum:exposed_runewood_log	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:farmersdelight/cutting/exposed_soulwood_log	farmersdelight:cutting	malum:revealed_soulwood_log*1 + farmersdelight:tree_bark*1	ingredients=malum:exposed_soulwood_log	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:farmersdelight/cutting/runewood	farmersdelight:cutting	malum:stripped_runewood*1 + farmersdelight:tree_bark*1	ingredients=malum:runewood	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:farmersdelight/cutting/runewood_log	farmersdelight:cutting	malum:stripped_runewood_log*1 + farmersdelight:tree_bark*1	ingredients=malum:runewood_log	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:farmersdelight/cutting/soulwood	farmersdelight:cutting	malum:stripped_soulwood*1 + farmersdelight:tree_bark*1	ingredients=malum:soulwood	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:farmersdelight/cutting/soulwood_log	farmersdelight:cutting	malum:stripped_soulwood_log*1 + farmersdelight:tree_bark*1	ingredients=malum:soulwood_log	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:farmersdelight/soul_stained_steel_knife	minecraft:crafting_shaped	malum:soul_stained_steel_knife*1	1×(#c:rods/wooden) + 1×(malum:soul_stained_steel_ingot)	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}]}
+malum:gay_prideweave	minecraft:crafting_shapeless	malum:gay_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:melon_slice	-
+malum:genderfluid_prideweave	minecraft:crafting_shapeless	malum:genderfluid_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:water_bucket	-
+malum:genderqueer_prideweave	minecraft:crafting_shapeless	malum:genderqueer_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:glass_bottle	-
+malum:gilded_belt	minecraft:crafting_shaped	malum:gilded_belt*1	3×(malum:hallowed_gold_ingot) + 3×(#c:leathers) + 1×(malum:refined_soulstone)	-
+malum:gilded_ring	minecraft:crafting_shaped	malum:gilded_ring*1	1×(malum:hallowed_gold_ingot) + 4×(#c:leathers)	-
+malum:gilded_runewood_item_pedestal	minecraft:crafting_shaped	malum:gilded_runewood_item_pedestal*1	1×(malum:runewood_item_pedestal) + 2×(malum:hallowed_gold_nugget)	-
+malum:gilded_runewood_item_stand	minecraft:crafting_shaped	malum:gilded_runewood_item_stand*1	1×(malum:runewood_item_stand) + 2×(malum:hallowed_gold_nugget)	-
+malum:gold_from_node_blasting	minecraft:blasting	minecraft:gold_nugget*6	ingredient=malum:gold_node	{"experience":0.25}
+malum:gold_from_node_smelting	minecraft:smelting	minecraft:gold_nugget*6	ingredient=malum:gold_node	{"experience":0.25}
+malum:grim_talc_from_block	minecraft:crafting_shapeless	malum:grim_talc*9	ingredients=malum:block_of_grim_talc	-
+malum:hallowed_gold_from_block	minecraft:crafting_shapeless	malum:hallowed_gold_ingot*9	ingredients=malum:block_of_hallowed_gold	-
+malum:hallowed_gold_from_nuggets	minecraft:crafting_shaped	malum:hallowed_gold_ingot*1	9×(malum:hallowed_gold_nugget)	-
+malum:hallowed_gold_nugget	minecraft:crafting_shapeless	malum:hallowed_gold_nugget*9	ingredients=malum:hallowed_gold_ingot	-
+malum:hex_ash_from_block	minecraft:crafting_shapeless	malum:hex_ash*9	ingredients=malum:block_of_hex_ash	-
+malum:intersex_prideweave	minecraft:crafting_shapeless	malum:intersex_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:azalea	-
+malum:iron_from_node_blasting	minecraft:blasting	minecraft:iron_nugget*6	ingredient=malum:iron_node	{"experience":0.25}
+malum:iron_from_node_smelting	minecraft:smelting	minecraft:iron_nugget*6	ingredient=malum:iron_node	{"experience":0.25}
+malum:lead_from_node_blasting	malum:node_blasting	#c:nuggets/lead*1	ingredient=malum:lead_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/lead","type":"neoforge:tag_empty"}}]}
+malum:lead_from_node_smelting	malum:node_smelting	#c:nuggets/lead*1	ingredient=malum:lead_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/lead","type":"neoforge:tag_empty"}}]}
+malum:lesbian_prideweave	minecraft:crafting_shapeless	malum:lesbian_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:honeycomb	-
+malum:living_flesh_from_block	minecraft:crafting_shapeless	malum:living_flesh*9	ingredients=malum:block_of_living_flesh	-
+malum:malignant_alloy_from_block	minecraft:crafting_shapeless	malum:malignant_pewter_ingot*9	ingredients=malum:block_of_malignant_pewter	-
+malum:malignant_alloy_from_nuggets	minecraft:crafting_shaped	malum:malignant_pewter_ingot*1	9×(malum:malignant_pewter_nugget)	-
+malum:malignant_lead_from_block	minecraft:crafting_shapeless	malum:malignant_lead*9	ingredients=malum:block_of_malignant_lead	-
+malum:malignant_pewter_nugget	minecraft:crafting_shapeless	malum:malignant_pewter_nugget*9	ingredients=malum:malignant_pewter_ingot	-
+malum:malignant_pewter_plating	minecraft:crafting_shaped	malum:malignant_pewter_plating*2	1×(malum:malignant_pewter_ingot) + 4×(malum:malignant_pewter_nugget)	-
+malum:malum/spirit_repair/botania/alfsteel	malum:spirit_repair	-	repairMaterial=mythicbotany:alfsteel_ingot	{"neoforge:conditions":[{"modid":"mythicbotany","type":"neoforge:mod_loaded"}],"spirits":[{"count":64,"type":"arcane"}]}
+malum:malum/spirit_repair/common/aluminium	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/aluminium*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/aluminium","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"aerial"},{"count":4,"type":"arcane"}]}
+malum:malum/spirit_repair/common/aluminum	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/aluminum*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/aluminum","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"aerial"},{"count":4,"type":"arcane"}]}
+malum:malum/spirit_repair/common/brass	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/brass*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/brass","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"earthen"},{"count":8,"type":"infernal"}]}
+malum:malum/spirit_repair/common/bronze	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/bronze*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/bronze","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"earthen"},{"count":8,"type":"infernal"}]}
+malum:malum/spirit_repair/common/electrum	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/electrum*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/electrum","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"earthen"},{"count":4,"type":"infernal"},{"count":4,"type":"aerial"}]}
+malum:malum/spirit_repair/common/lead	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/lead*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/lead","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"wicked"},{"count":8,"type":"arcane"}]}
+malum:malum/spirit_repair/common/nickel	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/nickel*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/nickel","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"earthen"},{"count":4,"type":"infernal"}]}
+malum:malum/spirit_repair/common/osmium	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/osmium*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/osmium","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"earthen"},{"count":8,"type":"aqueous"}]}
+malum:malum/spirit_repair/common/platinum	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/platinum*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/platinum","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"earthen"},{"count":16,"type":"arcane"}]}
+malum:malum/spirit_repair/common/silver	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/silver*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/silver","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"sacred"},{"count":4,"type":"arcane"}]}
+malum:malum/spirit_repair/common/steel	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/steel*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/steel","type":"neoforge:tag_empty"}}],"spirits":[{"count":16,"type":"earthen"},{"count":8,"type":"infernal"}]}
+malum:malum/spirit_repair/common/tin	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/tin*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/tin","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"earthen"},{"count":4,"type":"aerial"}]}
+malum:malum/spirit_repair/common/zinc	malum:spirit_repair	-	repairMaterial=#neoforge:ingots/zinc*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"neoforge:ingots/zinc","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"earthen"},{"count":4,"type":"aerial"}]}
+malum:malum/spirit_repair/farmers_delight/skillet	malum:spirit_repair	-	repairMaterial=#c:ingots/iron*2 + validItems=farmersdelight:skillet	{"neoforge:conditions":[{"modid":"farmersdelight","type":"neoforge:mod_loaded"}],"spirits":[{"count":4,"type":"malum:infernal"},{"count":4,"type":"malum:earthen"},{"count":4,"type":"malum:aqueous"}]}
+malum:malum/spirit_repair/scuba_gear	malum:spirit_repair	-	repairMaterial=minecraft:iron_ingot*2	{"neoforge:conditions":[{"modid":"scuba_gear","type":"neoforge:mod_loaded"}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:aqueous"}]}
+malum:malum/spirit_repair/undergarden/cloggrum	malum:spirit_repair	-	repairMaterial=undergarden:cloggrum_ingot*2	{"neoforge:conditions":[{"modid":"undergarden","type":"neoforge:mod_loaded"}],"spirits":[{"count":12,"type":"earthen"}]}
+malum:malum/spirit_repair/undergarden/forgotten	malum:spirit_repair	-	repairMaterial=undergarden:forgotten_ingot	{"neoforge:conditions":[{"modid":"undergarden","type":"neoforge:mod_loaded"}],"spirits":[{"count":20,"type":"earthen"},{"count":12,"type":"arcane"},{"count":2,"type":"eldritch"}]}
+malum:malum/spirit_repair/undergarden/froststeel	malum:spirit_repair	-	repairMaterial=undergarden:froststeel_ingot*2	{"neoforge:conditions":[{"modid":"undergarden","type":"neoforge:mod_loaded"}],"spirits":[{"count":8,"type":"aqueous"},{"count":4,"type":"arcane"}]}
+malum:malum/spirit_repair/undergarden/slingshot	malum:spirit_repair	-	repairMaterial=undergarden:twistytwig + validItems=undergarden:slingshot	{"neoforge:conditions":[{"modid":"undergarden","type":"neoforge:mod_loaded"}],"spirits":[{"count":2,"type":"earthen"}]}
+malum:malum/spirit_repair/undergarden/utherium	malum:spirit_repair	-	repairMaterial=undergarden:utherium_crystal*2	{"neoforge:conditions":[{"modid":"undergarden","type":"neoforge:mod_loaded"}],"spirits":[{"count":12,"type":"arcane"},{"count":12,"type":"infernal"}]}
+malum:market/azure_runewood_sapling	farmingforblockheads:market	malum:azure_runewood_sapling*1	category=farmingforblockheads:saplings + preset=malum:saplings	{"neoforge:conditions":[{"modid":"farmingforblockheads","type":"neoforge:mod_loaded"}]}
+malum:market/runewood_sapling	farmingforblockheads:market	malum:runewood_sapling*1	category=farmingforblockheads:saplings + preset=malum:saplings	{"neoforge:conditions":[{"modid":"farmingforblockheads","type":"neoforge:mod_loaded"}]}
+malum:mass_of_blighted_gunk	minecraft:crafting_shaped	malum:mass_of_blighted_gunk*1	9×(malum:blighted_gunk)	-
+malum:mechanical_weave_v1	minecraft:crafting_shapeless	malum:mechanical_weave_v1*1	ingredients=malum:esoteric_spool + ingredients=minecraft:lapis_lazuli	-
+malum:mechanical_weave_v2	minecraft:crafting_shapeless	malum:mechanical_weave_v2*1	ingredients=malum:esoteric_spool + ingredients=minecraft:redstone	-
+malum:mimicry_relay	minecraft:crafting_shapeless	malum:mimicry_relay*1	ingredients=malum:iron_node + ingredients=malum:cthonic_gold_fragment + ingredients=#c:gems/quartz	-
+malum:mnemonic_fragment_from_block	minecraft:crafting_shapeless	malum:mnemonic_fragment*9	ingredients=malum:block_of_mnemonic_fragment	-
+malum:natural_quartz_from_blasting	minecraft:blasting	malum:natural_quartz*1	ingredient=malum:natural_quartz_ore	{"experience":0.25}
+malum:natural_quartz_from_deepslate_blasting	minecraft:blasting	malum:natural_quartz*1	ingredient=malum:deepslate_quartz_ore	{"experience":0.25}
+malum:natural_quartz_from_deepslate_smelting	minecraft:smelting	malum:natural_quartz*1	ingredient=malum:deepslate_quartz_ore	{"experience":0.25}
+malum:natural_quartz_from_smelting	minecraft:smelting	malum:natural_quartz*1	ingredient=malum:natural_quartz_ore	{"experience":0.25}
+malum:netherrack_from_blazing_quartz	minecraft:crafting_shaped	minecraft:netherrack*2	2×(#c:cobblestones) + 2×(malum:blazing_quartz)	-
+malum:nickel_from_node_blasting	malum:node_blasting	#c:nuggets/nickel*1	ingredient=malum:nickel_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/nickel","type":"neoforge:tag_empty"}}]}
+malum:nickel_from_node_smelting	malum:node_smelting	#c:nuggets/nickel*1	ingredient=malum:nickel_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/nickel","type":"neoforge:tag_empty"}}]}
+malum:null_slate_from_block	minecraft:crafting_shapeless	malum:null_slate*9	ingredients=malum:block_of_null_slate	-
+malum:ornate_necklace	minecraft:crafting_shaped	malum:ornate_necklace*1	1×(malum:soul_stained_steel_ingot) + 3×(#c:strings)	-
+malum:ornate_ring	minecraft:crafting_shaped	malum:ornate_ring*1	1×(malum:soul_stained_steel_ingot) + 4×(#c:leathers)	-
+malum:ornate_soulwood_item_pedestal	minecraft:crafting_shaped	malum:ornate_soulwood_item_pedestal*1	1×(malum:soulwood_item_pedestal) + 2×(malum:soul_stained_steel_nugget)	-
+malum:ornate_soulwood_item_stand	minecraft:crafting_shaped	malum:ornate_soulwood_item_stand*1	1×(malum:soulwood_item_stand) + 2×(malum:soul_stained_steel_nugget)	-
+malum:osmium_from_node_blasting	malum:node_blasting	#c:nuggets/osmium*1	ingredient=malum:osmium_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/osmium","type":"neoforge:tag_empty"}}]}
+malum:osmium_from_node_smelting	malum:node_smelting	#c:nuggets/osmium*1	ingredient=malum:osmium_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/osmium","type":"neoforge:tag_empty"}}]}
+malum:pan_prideweave	minecraft:crafting_shapeless	malum:pan_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:carrot	-
+malum:plural_prideweave	minecraft:crafting_shapeless	malum:plural_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:repeater	-
+malum:polished_tainted_rock_from_smooth_tainted_rock	minecraft:crafting_shaped	malum:polished_tainted_rock*4	4×(malum:smooth_tainted_rock)	-
+malum:polished_tainted_rock_slab	minecraft:crafting_shaped	malum:polished_tainted_rock_slab*6	3×(malum:polished_tainted_rock)	-
+malum:polished_tainted_rock_slab_stonecutting_from_polished_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock_slab*2	ingredient=malum:polished_tainted_rock	-
+malum:polished_tainted_rock_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock_slab*2	ingredient=malum:tainted_rock	-
+malum:polished_tainted_rock_stairs	minecraft:crafting_shaped	malum:polished_tainted_rock_stairs*4	6×(malum:polished_tainted_rock)	-
+malum:polished_tainted_rock_stairs_stonecutting_from_polished_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock_stairs*1	ingredient=malum:polished_tainted_rock	-
+malum:polished_tainted_rock_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock_stairs*1	ingredient=malum:tainted_rock	-
+malum:polished_tainted_rock_stonecutting_from_smooth_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock*1	ingredient=malum:smooth_tainted_rock	-
+malum:polished_tainted_rock_wall	minecraft:crafting_shaped	malum:polished_tainted_rock_wall*6	6×(malum:polished_tainted_rock)	-
+malum:polished_tainted_rock_wall_stonecutting_from_polished_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock_wall*1	ingredient=malum:polished_tainted_rock	-
+malum:polished_tainted_rock_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:polished_tainted_rock_wall*1	ingredient=malum:tainted_rock	-
+malum:polished_twisted_rock_from_smooth_twisted_rock	minecraft:crafting_shaped	malum:polished_twisted_rock*4	4×(malum:smooth_twisted_rock)	-
+malum:polished_twisted_rock_slab	minecraft:crafting_shaped	malum:polished_twisted_rock_slab*6	3×(malum:polished_twisted_rock)	-
+malum:polished_twisted_rock_slab_stonecutting_from_polished_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock_slab*2	ingredient=malum:polished_twisted_rock	-
+malum:polished_twisted_rock_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock_slab*2	ingredient=malum:twisted_rock	-
+malum:polished_twisted_rock_stairs	minecraft:crafting_shaped	malum:polished_twisted_rock_stairs*4	6×(malum:polished_twisted_rock)	-
+malum:polished_twisted_rock_stairs_stonecutting_from_polished_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock_stairs*1	ingredient=malum:polished_twisted_rock	-
+malum:polished_twisted_rock_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock_stairs*1	ingredient=malum:twisted_rock	-
+malum:polished_twisted_rock_stonecutting_from_smooth_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock*1	ingredient=malum:smooth_twisted_rock	-
+malum:polished_twisted_rock_wall	minecraft:crafting_shaped	malum:polished_twisted_rock_wall*6	6×(malum:polished_twisted_rock)	-
+malum:polished_twisted_rock_wall_stonecutting_from_polished_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock_wall*1	ingredient=malum:polished_twisted_rock	-
+malum:polished_twisted_rock_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:polished_twisted_rock_wall*1	ingredient=malum:twisted_rock	-
+malum:poly_prideweave	minecraft:crafting_shapeless	malum:poly_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:comparator	-
+malum:pride_prideweave	minecraft:crafting_shapeless	malum:pride_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:stone_brick_wall	-
+malum:raw_soulstone_block	minecraft:crafting_shaped	malum:block_of_raw_soulstone*1	9×(malum:raw_soulstone)	-
+malum:raw_soulstone_from_block	minecraft:crafting_shapeless	malum:raw_soulstone*9	ingredients=malum:block_of_raw_soulstone	-
+malum:rotting_essence_from_block	minecraft:crafting_shapeless	malum:rotting_essence*9	ingredients=malum:block_of_rotting_essence	-
+malum:runewood	minecraft:crafting_shaped	malum:runewood*3	4×(malum:runewood_log)	-
+malum:runewood_beam	minecraft:crafting_shaped	malum:runewood_beam*3	3×(#malum:runewood_planks)	-
+malum:runewood_boards	minecraft:crafting_shaped	malum:runewood_boards*20	5×(#malum:runewood_board_ingredient)	-
+malum:runewood_boards_door	minecraft:crafting_shaped	malum:runewood_boards_door*3	6×(#malum:runewood_boards)	-
+malum:runewood_boards_from_vertical_runewood_boards	minecraft:crafting_shaped	malum:runewood_boards*4	4×(malum:vertical_runewood_boards)	-
+malum:runewood_boards_slab	minecraft:crafting_shaped	malum:runewood_boards_slab*6	3×(malum:runewood_boards)	-
+malum:runewood_boards_stairs	minecraft:crafting_shaped	malum:runewood_boards_stairs*4	6×(malum:runewood_boards)	-
+malum:runewood_boards_trapdoor	minecraft:crafting_shaped	malum:runewood_boards_trapdoor*2	6×(#malum:runewood_boards)	-
+malum:runewood_boards_wall	minecraft:crafting_shaped	malum:runewood_boards_wall*6	4×(#malum:runewood_boards) + 2×(minecraft:stick)	-
+malum:runewood_boat	minecraft:crafting_shaped	malum:runewood_boat*1	5×(#malum:runewood_planks)	-
+malum:runewood_door	minecraft:crafting_shaped	malum:runewood_door*3	6×(#malum:runewood_planks)	-
+malum:runewood_item_pedestal	minecraft:crafting_shaped	malum:runewood_item_pedestal*1	1×(#malum:runewood_planks) + 6×(#malum:runewood_slabs)	-
+malum:runewood_item_stand	minecraft:crafting_shaped	malum:runewood_item_stand*2	3×(#malum:runewood_planks) + 3×(#malum:runewood_slabs)	-
+malum:runewood_panel	minecraft:crafting_shaped	malum:runewood_panel*9	9×(#malum:runewood_planks)	-
+malum:runewood_planks	minecraft:crafting_shapeless	malum:runewood_planks*4	ingredients=#malum:runewood_logs	-
+malum:runewood_planks_button	minecraft:crafting_shapeless	malum:runewood_planks_button*1	ingredients=#malum:runewood_planks	-
+malum:runewood_planks_fence	minecraft:crafting_shaped	malum:runewood_planks_fence*3	2×(#c:rods/wooden) + 4×(#malum:runewood_planks)	-
+malum:runewood_planks_fence_gate	minecraft:crafting_shaped	malum:runewood_planks_fence_gate*1	4×(#c:rods/wooden) + 2×(#malum:runewood_planks)	-
+malum:runewood_planks_from_runewood_tiles	minecraft:crafting_shaped	malum:runewood_planks*4	4×(malum:runewood_tiles)	-
+malum:runewood_planks_pressure_plate	minecraft:crafting_shaped	malum:runewood_planks_pressure_plate*1	2×(#malum:runewood_planks)	-
+malum:runewood_planks_slab	minecraft:crafting_shaped	malum:runewood_planks_slab*6	3×(malum:runewood_planks)	-
+malum:runewood_planks_stairs	minecraft:crafting_shaped	malum:runewood_planks_stairs*4	6×(malum:runewood_planks)	-
+malum:runewood_sign	minecraft:crafting_shaped	malum:runewood_sign*3	6×(#malum:runewood_planks) + 1×(#c:rods/wooden)	-
+malum:runewood_tiles_from_vertical_runewood_planks	minecraft:crafting_shaped	malum:runewood_tiles*4	4×(malum:vertical_runewood_planks)	-
+malum:runewood_tiles_slab	minecraft:crafting_shaped	malum:runewood_tiles_slab*6	3×(malum:runewood_tiles)	-
+malum:runewood_tiles_stairs	minecraft:crafting_shaped	malum:runewood_tiles_stairs*4	6×(malum:runewood_tiles)	-
+malum:runewood_trapdoor	minecraft:crafting_shaped	malum:runewood_trapdoor*2	6×(#malum:runewood_planks)	-
+malum:runeworking/rune_of_ailment_cleansing	malum:runeworking	malum:rune_of_ailment_cleansing*1	input=malum:tainted_rock*4 + secondaryInput=malum:aqueous_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_bolstering	malum:runeworking	malum:rune_of_bolstering*1	input=malum:null_slate*4 + secondaryInput=malum:sacred_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_burning_fervor	malum:runeworking	malum:rune_of_burning_fervor*1	input=malum:runewood_planks*4 + secondaryInput=malum:infernal_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_culling	malum:runeworking	malum:rune_of_culling*1	input=malum:tainted_rock*4 + secondaryInput=malum:wicked_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_dexterity	malum:runeworking	malum:rune_of_dexterity*1	input=malum:tainted_rock*4 + secondaryInput=malum:aerial_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_fiery_embrace	malum:runeworking	malum:rune_of_fiery_embrace*1	input=malum:soulwood_planks*4 + secondaryInput=malum:infernal_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_flowing_grasp	malum:runeworking	malum:rune_of_flowing_grasp*1	input=malum:runewood_planks*4 + secondaryInput=malum:aqueous_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_good_tides	malum:runeworking	malum:rune_of_good_tides*1	input=malum:soulwood_planks*4 + secondaryInput=malum:aqueous_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_heresy	malum:runeworking	malum:rune_of_heresy*1	input=malum:null_slate*4 + secondaryInput=malum:eldritch_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_howling_gale	malum:runeworking	malum:rune_of_howling_gale*1	input=malum:runewood_planks*4 + secondaryInput=malum:aerial_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_igneous_solace	malum:runeworking	malum:rune_of_igneous_solace*1	input=malum:null_slate*4 + secondaryInput=malum:infernal_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_indomitability	malum:runeworking	malum:rune_of_indomitability*1	input=malum:null_slate*4 + secondaryInput=malum:earthen_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_oaken_might	malum:runeworking	malum:rune_of_oaken_might*1	input=malum:soulwood_planks*4 + secondaryInput=malum:earthen_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_protection	malum:runeworking	malum:rune_of_protection*1	input=malum:tainted_rock*4 + secondaryInput=malum:earthen_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_radial_empowerment	malum:runeworking	malum:rune_of_radial_empowerment*1	input=malum:null_slate*4 + secondaryInput=malum:wicked_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_reinforcement	malum:runeworking	malum:rune_of_reinforcement*1	input=malum:tainted_rock*4 + secondaryInput=malum:arcane_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_scorching	malum:runeworking	malum:rune_of_scorching*1	input=malum:tainted_rock*4 + secondaryInput=malum:infernal_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_sky_tether	malum:runeworking	malum:rune_of_sky_tether*1	input=malum:soulwood_planks*4 + secondaryInput=malum:aerial_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_spell_mastery	malum:runeworking	malum:rune_of_spell_mastery*1	input=malum:null_slate*4 + secondaryInput=malum:arcane_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_stone_ward	malum:runeworking	malum:rune_of_stone_ward*1	input=malum:runewood_planks*4 + secondaryInput=malum:earthen_spirit*32 + soundType=malum:runic_workbench_shapes_wooden_rune	-
+malum:runeworking/rune_of_twinned_duration	malum:runeworking	malum:rune_of_twinned_duration*1	input=malum:null_slate*4 + secondaryInput=malum:aqueous_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_unnatural_stamina	malum:runeworking	malum:rune_of_unnatural_stamina*1	input=malum:null_slate*4 + secondaryInput=malum:aerial_spirit*16 + soundType=malum:runic_workbench_shapes_void_rune	-
+malum:runeworking/rune_of_vitality	malum:runeworking	malum:rune_of_vitality*1	input=malum:tainted_rock*4 + secondaryInput=malum:sacred_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runeworking/rune_of_volatile_distortion	malum:runeworking	malum:rune_of_volatile_distortion*1	input=malum:tainted_rock*4 + secondaryInput=malum:eldritch_spirit*16 + soundType=malum:runic_workbench_shapes_tainted_rune	-
+malum:runic_brooch	minecraft:crafting_shaped	malum:runic_brooch*1	1×(malum:hallowed_gold_ingot) + 1×(malum:block_of_hallowed_gold) + 3×(#c:leathers)	-
+malum:runic_sapball	minecraft:crafting_shapeless	malum:runic_sapball*1	ingredients=malum:runic_sap	-
+malum:runic_small_tainted_rock_bricks	minecraft:smelting	malum:runic_small_tainted_rock_bricks*1	ingredient=malum:small_tainted_rock_bricks	{"experience":0.1}
+malum:runic_small_tainted_rock_bricks_from_runic_tainted_rock_tiles	minecraft:crafting_shaped	malum:runic_small_tainted_rock_bricks*4	4×(malum:runic_tainted_rock_tiles)	-
+malum:runic_small_tainted_rock_bricks_slab	minecraft:crafting_shaped	malum:runic_small_tainted_rock_bricks_slab*6	3×(malum:runic_small_tainted_rock_bricks)	-
+malum:runic_small_tainted_rock_bricks_slab_stonecutting_from_runic_small_tainted_rock_bricks	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks_slab*2	ingredient=malum:runic_small_tainted_rock_bricks	-
+malum:runic_small_tainted_rock_bricks_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks_slab*2	ingredient=malum:tainted_rock	-
+malum:runic_small_tainted_rock_bricks_stairs	minecraft:crafting_shaped	malum:runic_small_tainted_rock_bricks_stairs*4	6×(malum:runic_small_tainted_rock_bricks)	-
+malum:runic_small_tainted_rock_bricks_stairs_stonecutting_from_runic_small_tainted_rock_bricks	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks_stairs*1	ingredient=malum:runic_small_tainted_rock_bricks	-
+malum:runic_small_tainted_rock_bricks_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks_stairs*1	ingredient=malum:tainted_rock	-
+malum:runic_small_tainted_rock_bricks_stonecutting_from_runic_tainted_rock_tiles	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks*1	ingredient=malum:runic_tainted_rock_tiles	-
+malum:runic_small_tainted_rock_bricks_stonecutting_from_small_tainted_rock_bricks	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks*1	ingredient=malum:small_tainted_rock_bricks	-
+malum:runic_small_tainted_rock_bricks_wall	minecraft:crafting_shaped	malum:runic_small_tainted_rock_bricks_wall*6	6×(malum:small_tainted_rock_bricks)	-
+malum:runic_small_tainted_rock_bricks_wall_stonecutting_from_small_tainted_rock_bricks	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks_wall*1	ingredient=malum:small_tainted_rock_bricks	-
+malum:runic_small_tainted_rock_bricks_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_small_tainted_rock_bricks_wall*1	ingredient=malum:tainted_rock	-
+malum:runic_small_twisted_rock_bricks	minecraft:smelting	malum:runic_small_twisted_rock_bricks*1	ingredient=malum:small_twisted_rock_bricks	{"experience":0.1}
+malum:runic_small_twisted_rock_bricks_from_runic_twisted_rock_tiles	minecraft:crafting_shaped	malum:runic_small_twisted_rock_bricks*4	4×(malum:runic_twisted_rock_tiles)	-
+malum:runic_small_twisted_rock_bricks_slab	minecraft:crafting_shaped	malum:runic_small_twisted_rock_bricks_slab*6	3×(malum:runic_small_twisted_rock_bricks)	-
+malum:runic_small_twisted_rock_bricks_slab_stonecutting_from_runic_small_twisted_rock_bricks	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks_slab*2	ingredient=malum:runic_small_twisted_rock_bricks	-
+malum:runic_small_twisted_rock_bricks_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks_slab*2	ingredient=malum:twisted_rock	-
+malum:runic_small_twisted_rock_bricks_stairs	minecraft:crafting_shaped	malum:runic_small_twisted_rock_bricks_stairs*4	6×(malum:runic_small_twisted_rock_bricks)	-
+malum:runic_small_twisted_rock_bricks_stairs_stonecutting_from_runic_small_twisted_rock_bricks	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks_stairs*1	ingredient=malum:runic_small_twisted_rock_bricks	-
+malum:runic_small_twisted_rock_bricks_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks_stairs*1	ingredient=malum:twisted_rock	-
+malum:runic_small_twisted_rock_bricks_stonecutting_from_runic_twisted_rock_tiles	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks*1	ingredient=malum:runic_twisted_rock_tiles	-
+malum:runic_small_twisted_rock_bricks_stonecutting_from_small_twisted_rock_bricks	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks*1	ingredient=malum:small_twisted_rock_bricks	-
+malum:runic_small_twisted_rock_bricks_wall	minecraft:crafting_shaped	malum:runic_small_twisted_rock_bricks_wall*6	6×(malum:small_twisted_rock_bricks)	-
+malum:runic_small_twisted_rock_bricks_wall_stonecutting_from_small_twisted_rock_bricks	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks_wall*1	ingredient=malum:small_twisted_rock_bricks	-
+malum:runic_small_twisted_rock_bricks_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_small_twisted_rock_bricks_wall*1	ingredient=malum:twisted_rock	-
+malum:runic_tainted_rock_bricks	minecraft:smelting	malum:runic_tainted_rock_bricks*1	ingredient=malum:tainted_rock_bricks	{"experience":0.1}
+malum:runic_tainted_rock_bricks_from_runic_small_tainted_rock_bricks	minecraft:crafting_shaped	malum:runic_tainted_rock_bricks*4	4×(malum:runic_small_tainted_rock_bricks)	-
+malum:runic_tainted_rock_bricks_slab	minecraft:crafting_shaped	malum:runic_tainted_rock_bricks_slab*6	3×(malum:runic_tainted_rock_bricks)	-
+malum:runic_tainted_rock_bricks_slab_stonecutting_from_runic_tainted_rock_bricks	minecraft:stonecutting	malum:runic_tainted_rock_bricks_slab*2	ingredient=malum:runic_tainted_rock_bricks	-
+malum:runic_tainted_rock_bricks_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_tainted_rock_bricks_slab*2	ingredient=malum:tainted_rock	-
+malum:runic_tainted_rock_bricks_stairs	minecraft:crafting_shaped	malum:runic_tainted_rock_bricks_stairs*4	6×(malum:runic_tainted_rock_bricks)	-
+malum:runic_tainted_rock_bricks_stairs_stonecutting_from_runic_tainted_rock_bricks	minecraft:stonecutting	malum:runic_tainted_rock_bricks_stairs*1	ingredient=malum:runic_tainted_rock_bricks	-
+malum:runic_tainted_rock_bricks_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_tainted_rock_bricks_stairs*1	ingredient=malum:tainted_rock	-
+malum:runic_tainted_rock_bricks_stonecutting_from_runic_small_tainted_rock_bricks	minecraft:stonecutting	malum:runic_tainted_rock_bricks*1	ingredient=malum:runic_small_tainted_rock_bricks	-
+malum:runic_tainted_rock_bricks_stonecutting_from_tainted_rock_bricks	minecraft:stonecutting	malum:runic_tainted_rock_bricks*1	ingredient=malum:tainted_rock_bricks	-
+malum:runic_tainted_rock_bricks_wall	minecraft:crafting_shaped	malum:runic_tainted_rock_bricks_wall*6	6×(malum:tainted_rock_bricks)	-
+malum:runic_tainted_rock_bricks_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_tainted_rock_bricks_wall*1	ingredient=malum:tainted_rock	-
+malum:runic_tainted_rock_bricks_wall_stonecutting_from_tainted_rock_bricks	minecraft:stonecutting	malum:runic_tainted_rock_bricks_wall*1	ingredient=malum:tainted_rock_bricks	-
+malum:runic_tainted_rock_tiles	minecraft:smelting	malum:runic_tainted_rock_tiles*1	ingredient=malum:tainted_rock_tiles	{"experience":0.1}
+malum:runic_tainted_rock_tiles_from_runic_tainted_rock_bricks	minecraft:crafting_shaped	malum:runic_tainted_rock_tiles*4	4×(malum:runic_tainted_rock_bricks)	-
+malum:runic_tainted_rock_tiles_slab	minecraft:crafting_shaped	malum:runic_tainted_rock_tiles_slab*6	3×(malum:runic_tainted_rock_tiles)	-
+malum:runic_tainted_rock_tiles_slab_stonecutting_from_runic_tainted_rock_tiles	minecraft:stonecutting	malum:runic_tainted_rock_tiles_slab*2	ingredient=malum:runic_tainted_rock_tiles	-
+malum:runic_tainted_rock_tiles_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_tainted_rock_tiles_slab*2	ingredient=malum:tainted_rock	-
+malum:runic_tainted_rock_tiles_stairs	minecraft:crafting_shaped	malum:runic_tainted_rock_tiles_stairs*4	6×(malum:runic_tainted_rock_tiles)	-
+malum:runic_tainted_rock_tiles_stairs_stonecutting_from_runic_tainted_rock_tiles	minecraft:stonecutting	malum:runic_tainted_rock_tiles_stairs*1	ingredient=malum:runic_tainted_rock_tiles	-
+malum:runic_tainted_rock_tiles_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_tainted_rock_tiles_stairs*1	ingredient=malum:tainted_rock	-
+malum:runic_tainted_rock_tiles_stonecutting_from_runic_tainted_rock_bricks	minecraft:stonecutting	malum:runic_tainted_rock_tiles*1	ingredient=malum:runic_tainted_rock_bricks	-
+malum:runic_tainted_rock_tiles_stonecutting_from_tainted_rock_tiles	minecraft:stonecutting	malum:runic_tainted_rock_tiles*1	ingredient=malum:tainted_rock_tiles	-
+malum:runic_tainted_rock_tiles_wall	minecraft:crafting_shaped	malum:runic_tainted_rock_tiles_wall*6	6×(malum:tainted_rock_tiles)	-
+malum:runic_tainted_rock_tiles_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:runic_tainted_rock_tiles_wall*1	ingredient=malum:tainted_rock	-
+malum:runic_tainted_rock_tiles_wall_stonecutting_from_tainted_rock_tiles	minecraft:stonecutting	malum:runic_tainted_rock_tiles_wall*1	ingredient=malum:tainted_rock_tiles	-
+malum:runic_twisted_rock_bricks	minecraft:smelting	malum:runic_twisted_rock_bricks*1	ingredient=malum:twisted_rock_bricks	{"experience":0.1}
+malum:runic_twisted_rock_bricks_from_runic_small_twisted_rock_bricks	minecraft:crafting_shaped	malum:runic_twisted_rock_bricks*4	4×(malum:runic_small_twisted_rock_bricks)	-
+malum:runic_twisted_rock_bricks_slab	minecraft:crafting_shaped	malum:runic_twisted_rock_bricks_slab*6	3×(malum:runic_twisted_rock_bricks)	-
+malum:runic_twisted_rock_bricks_slab_stonecutting_from_runic_twisted_rock_bricks	minecraft:stonecutting	malum:runic_twisted_rock_bricks_slab*2	ingredient=malum:runic_twisted_rock_bricks	-
+malum:runic_twisted_rock_bricks_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_twisted_rock_bricks_slab*2	ingredient=malum:twisted_rock	-
+malum:runic_twisted_rock_bricks_stairs	minecraft:crafting_shaped	malum:runic_twisted_rock_bricks_stairs*4	6×(malum:runic_twisted_rock_bricks)	-
+malum:runic_twisted_rock_bricks_stairs_stonecutting_from_runic_twisted_rock_bricks	minecraft:stonecutting	malum:runic_twisted_rock_bricks_stairs*1	ingredient=malum:runic_twisted_rock_bricks	-
+malum:runic_twisted_rock_bricks_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_twisted_rock_bricks_stairs*1	ingredient=malum:twisted_rock	-
+malum:runic_twisted_rock_bricks_stonecutting_from_runic_small_twisted_rock_bricks	minecraft:stonecutting	malum:runic_twisted_rock_bricks*1	ingredient=malum:runic_small_twisted_rock_bricks	-
+malum:runic_twisted_rock_bricks_stonecutting_from_twisted_rock_bricks	minecraft:stonecutting	malum:runic_twisted_rock_bricks*1	ingredient=malum:twisted_rock_bricks	-
+malum:runic_twisted_rock_bricks_wall	minecraft:crafting_shaped	malum:runic_twisted_rock_bricks_wall*6	6×(malum:twisted_rock_bricks)	-
+malum:runic_twisted_rock_bricks_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_twisted_rock_bricks_wall*1	ingredient=malum:twisted_rock	-
+malum:runic_twisted_rock_bricks_wall_stonecutting_from_twisted_rock_bricks	minecraft:stonecutting	malum:runic_twisted_rock_bricks_wall*1	ingredient=malum:twisted_rock_bricks	-
+malum:runic_twisted_rock_tiles	minecraft:smelting	malum:runic_twisted_rock_tiles*1	ingredient=malum:twisted_rock_tiles	{"experience":0.1}
+malum:runic_twisted_rock_tiles_from_runic_twisted_rock_bricks	minecraft:crafting_shaped	malum:runic_twisted_rock_tiles*4	4×(malum:runic_twisted_rock_bricks)	-
+malum:runic_twisted_rock_tiles_slab	minecraft:crafting_shaped	malum:runic_twisted_rock_tiles_slab*6	3×(malum:runic_twisted_rock_tiles)	-
+malum:runic_twisted_rock_tiles_slab_stonecutting_from_runic_twisted_rock_tiles	minecraft:stonecutting	malum:runic_twisted_rock_tiles_slab*2	ingredient=malum:runic_twisted_rock_tiles	-
+malum:runic_twisted_rock_tiles_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_twisted_rock_tiles_slab*2	ingredient=malum:twisted_rock	-
+malum:runic_twisted_rock_tiles_stairs	minecraft:crafting_shaped	malum:runic_twisted_rock_tiles_stairs*4	6×(malum:runic_twisted_rock_tiles)	-
+malum:runic_twisted_rock_tiles_stairs_stonecutting_from_runic_twisted_rock_tiles	minecraft:stonecutting	malum:runic_twisted_rock_tiles_stairs*1	ingredient=malum:runic_twisted_rock_tiles	-
+malum:runic_twisted_rock_tiles_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_twisted_rock_tiles_stairs*1	ingredient=malum:twisted_rock	-
+malum:runic_twisted_rock_tiles_stonecutting_from_runic_twisted_rock_bricks	minecraft:stonecutting	malum:runic_twisted_rock_tiles*1	ingredient=malum:runic_twisted_rock_bricks	-
+malum:runic_twisted_rock_tiles_stonecutting_from_twisted_rock_tiles	minecraft:stonecutting	malum:runic_twisted_rock_tiles*1	ingredient=malum:twisted_rock_tiles	-
+malum:runic_twisted_rock_tiles_wall	minecraft:crafting_shaped	malum:runic_twisted_rock_tiles_wall*6	6×(malum:twisted_rock_tiles)	-
+malum:runic_twisted_rock_tiles_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:runic_twisted_rock_tiles_wall*1	ingredient=malum:twisted_rock	-
+malum:runic_twisted_rock_tiles_wall_stonecutting_from_twisted_rock_tiles	minecraft:stonecutting	malum:runic_twisted_rock_tiles_wall*1	ingredient=malum:twisted_rock_tiles	-
+malum:rustic_runewood_planks_from_runewood_planks	minecraft:crafting_shaped	malum:rustic_runewood_planks*5	5×(malum:runewood_planks)	-
+malum:rustic_runewood_planks_from_rustic_runewood_tiles	minecraft:crafting_shaped	malum:rustic_runewood_planks*4	4×(malum:rustic_runewood_tiles)	-
+malum:rustic_runewood_planks_slab	minecraft:crafting_shaped	malum:rustic_runewood_planks_slab*6	3×(malum:rustic_runewood_planks)	-
+malum:rustic_runewood_planks_stairs	minecraft:crafting_shaped	malum:rustic_runewood_planks_stairs*4	6×(malum:rustic_runewood_planks)	-
+malum:rustic_runewood_tiles_from_runewood_tiles	minecraft:crafting_shaped	malum:rustic_runewood_tiles*5	5×(malum:runewood_tiles)	-
+malum:rustic_runewood_tiles_from_vertical_rustic_runewood_planks	minecraft:crafting_shaped	malum:rustic_runewood_tiles*4	4×(malum:vertical_rustic_runewood_planks)	-
+malum:rustic_runewood_tiles_slab	minecraft:crafting_shaped	malum:rustic_runewood_tiles_slab*6	3×(malum:rustic_runewood_tiles)	-
+malum:rustic_runewood_tiles_stairs	minecraft:crafting_shaped	malum:rustic_runewood_tiles_stairs*4	6×(malum:rustic_runewood_tiles)	-
+malum:rustic_soulwood_planks_from_rustic_soulwood_tiles	minecraft:crafting_shaped	malum:rustic_soulwood_planks*4	4×(malum:rustic_soulwood_tiles)	-
+malum:rustic_soulwood_planks_from_soulwood_planks	minecraft:crafting_shaped	malum:rustic_soulwood_planks*5	5×(malum:soulwood_planks)	-
+malum:rustic_soulwood_planks_slab	minecraft:crafting_shaped	malum:rustic_soulwood_planks_slab*6	3×(malum:rustic_soulwood_planks)	-
+malum:rustic_soulwood_planks_stairs	minecraft:crafting_shaped	malum:rustic_soulwood_planks_stairs*4	6×(malum:rustic_soulwood_planks)	-
+malum:rustic_soulwood_tiles_from_soulwood_tiles	minecraft:crafting_shaped	malum:rustic_soulwood_tiles*5	5×(malum:soulwood_tiles)	-
+malum:rustic_soulwood_tiles_from_vertical_rustic_soulwood_planks	minecraft:crafting_shaped	malum:rustic_soulwood_tiles*4	4×(malum:vertical_rustic_soulwood_planks)	-
+malum:rustic_soulwood_tiles_slab	minecraft:crafting_shaped	malum:rustic_soulwood_tiles_slab*6	3×(malum:rustic_soulwood_tiles)	-
+malum:rustic_soulwood_tiles_stairs	minecraft:crafting_shaped	malum:rustic_soulwood_tiles_stairs*4	6×(malum:rustic_soulwood_tiles)	-
+malum:silver_from_node_blasting	malum:node_blasting	#c:nuggets/silver*1	ingredient=malum:silver_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/silver","type":"neoforge:tag_empty"}}]}
+malum:silver_from_node_smelting	malum:node_smelting	#c:nuggets/silver*1	ingredient=malum:silver_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/silver","type":"neoforge:tag_empty"}}]}
+malum:skeleton_skull_from_grim_talc	minecraft:crafting_shaped	minecraft:skeleton_skull*1	1×(malum:grim_talc) + 8×(#c:bones)	-
+malum:small_tainted_rock_bricks_from_tainted_rock_tiles	minecraft:crafting_shaped	malum:small_tainted_rock_bricks*4	4×(malum:tainted_rock_tiles)	-
+malum:small_tainted_rock_bricks_slab	minecraft:crafting_shaped	malum:small_tainted_rock_bricks_slab*6	3×(malum:small_tainted_rock_bricks)	-
+malum:small_tainted_rock_bricks_slab_stonecutting_from_small_tainted_rock_bricks	minecraft:stonecutting	malum:small_tainted_rock_bricks_slab*2	ingredient=malum:small_tainted_rock_bricks	-
+malum:small_tainted_rock_bricks_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:small_tainted_rock_bricks_slab*2	ingredient=malum:tainted_rock	-
+malum:small_tainted_rock_bricks_stairs	minecraft:crafting_shaped	malum:small_tainted_rock_bricks_stairs*4	6×(malum:small_tainted_rock_bricks)	-
+malum:small_tainted_rock_bricks_stairs_stonecutting_from_small_tainted_rock_bricks	minecraft:stonecutting	malum:small_tainted_rock_bricks_stairs*1	ingredient=malum:small_tainted_rock_bricks	-
+malum:small_tainted_rock_bricks_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:small_tainted_rock_bricks_stairs*1	ingredient=malum:tainted_rock	-
+malum:small_tainted_rock_bricks_stonecutting_from_tainted_rock_tiles	minecraft:stonecutting	malum:small_tainted_rock_bricks*1	ingredient=malum:tainted_rock_tiles	-
+malum:small_tainted_rock_bricks_wall	minecraft:crafting_shaped	malum:small_tainted_rock_bricks_wall*6	6×(malum:small_tainted_rock_bricks)	-
+malum:small_tainted_rock_bricks_wall_stonecutting_from_small_tainted_rock_bricks	minecraft:stonecutting	malum:small_tainted_rock_bricks_wall*1	ingredient=malum:small_tainted_rock_bricks	-
+malum:small_tainted_rock_bricks_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:small_tainted_rock_bricks_wall*1	ingredient=malum:tainted_rock	-
+malum:small_twisted_rock_bricks_from_twisted_rock_tiles	minecraft:crafting_shaped	malum:small_twisted_rock_bricks*4	4×(malum:twisted_rock_tiles)	-
+malum:small_twisted_rock_bricks_slab	minecraft:crafting_shaped	malum:small_twisted_rock_bricks_slab*6	3×(malum:small_twisted_rock_bricks)	-
+malum:small_twisted_rock_bricks_slab_stonecutting_from_small_twisted_rock_bricks	minecraft:stonecutting	malum:small_twisted_rock_bricks_slab*2	ingredient=malum:small_twisted_rock_bricks	-
+malum:small_twisted_rock_bricks_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:small_twisted_rock_bricks_slab*2	ingredient=malum:twisted_rock	-
+malum:small_twisted_rock_bricks_stairs	minecraft:crafting_shaped	malum:small_twisted_rock_bricks_stairs*4	6×(malum:small_twisted_rock_bricks)	-
+malum:small_twisted_rock_bricks_stairs_stonecutting_from_small_twisted_rock_bricks	minecraft:stonecutting	malum:small_twisted_rock_bricks_stairs*1	ingredient=malum:small_twisted_rock_bricks	-
+malum:small_twisted_rock_bricks_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:small_twisted_rock_bricks_stairs*1	ingredient=malum:twisted_rock	-
+malum:small_twisted_rock_bricks_stonecutting_from_twisted_rock_tiles	minecraft:stonecutting	malum:small_twisted_rock_bricks*1	ingredient=malum:twisted_rock_tiles	-
+malum:small_twisted_rock_bricks_wall	minecraft:crafting_shaped	malum:small_twisted_rock_bricks_wall*6	6×(malum:small_twisted_rock_bricks)	-
+malum:small_twisted_rock_bricks_wall_stonecutting_from_small_twisted_rock_bricks	minecraft:stonecutting	malum:small_twisted_rock_bricks_wall*1	ingredient=malum:small_twisted_rock_bricks	-
+malum:small_twisted_rock_bricks_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:small_twisted_rock_bricks_wall*1	ingredient=malum:twisted_rock	-
+malum:smooth_tainted_rock	minecraft:smelting	malum:smooth_tainted_rock*1	ingredient=malum:tainted_rock	{"experience":0.1}
+malum:smooth_tainted_rock_slab	minecraft:crafting_shaped	malum:smooth_tainted_rock_slab*6	3×(malum:smooth_tainted_rock)	-
+malum:smooth_tainted_rock_slab_stonecutting_from_smooth_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock_slab*2	ingredient=malum:smooth_tainted_rock	-
+malum:smooth_tainted_rock_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock_slab*2	ingredient=malum:tainted_rock	-
+malum:smooth_tainted_rock_stairs	minecraft:crafting_shaped	malum:smooth_tainted_rock_stairs*4	6×(malum:smooth_tainted_rock)	-
+malum:smooth_tainted_rock_stairs_stonecutting_from_smooth_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock_stairs*1	ingredient=malum:smooth_tainted_rock	-
+malum:smooth_tainted_rock_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock_stairs*1	ingredient=malum:tainted_rock	-
+malum:smooth_tainted_rock_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock*1	ingredient=malum:tainted_rock	-
+malum:smooth_tainted_rock_wall	minecraft:crafting_shaped	malum:smooth_tainted_rock_wall*6	6×(malum:smooth_tainted_rock)	-
+malum:smooth_tainted_rock_wall_stonecutting_from_smooth_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock_wall*1	ingredient=malum:smooth_tainted_rock	-
+malum:smooth_tainted_rock_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:smooth_tainted_rock_wall*1	ingredient=malum:tainted_rock	-
+malum:smooth_twisted_rock	minecraft:smelting	malum:smooth_twisted_rock*1	ingredient=malum:twisted_rock	{"experience":0.1}
+malum:smooth_twisted_rock_slab	minecraft:crafting_shaped	malum:smooth_twisted_rock_slab*6	3×(malum:smooth_twisted_rock)	-
+malum:smooth_twisted_rock_slab_stonecutting_from_smooth_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock_slab*2	ingredient=malum:smooth_twisted_rock	-
+malum:smooth_twisted_rock_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock_slab*2	ingredient=malum:twisted_rock	-
+malum:smooth_twisted_rock_stairs	minecraft:crafting_shaped	malum:smooth_twisted_rock_stairs*4	6×(malum:smooth_twisted_rock)	-
+malum:smooth_twisted_rock_stairs_stonecutting_from_smooth_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock_stairs*1	ingredient=malum:smooth_twisted_rock	-
+malum:smooth_twisted_rock_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock_stairs*1	ingredient=malum:twisted_rock	-
+malum:smooth_twisted_rock_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock*1	ingredient=malum:twisted_rock	-
+malum:smooth_twisted_rock_wall	minecraft:crafting_shaped	malum:smooth_twisted_rock_wall*6	6×(malum:smooth_twisted_rock)	-
+malum:smooth_twisted_rock_wall_stonecutting_from_smooth_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock_wall*1	ingredient=malum:smooth_twisted_rock	-
+malum:smooth_twisted_rock_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:smooth_twisted_rock_wall*1	ingredient=malum:twisted_rock	-
+malum:soul_binding/authority_of_the_gleeful_target	malum:soul_binding	malum:authority_of_the_gleeful_target*1	extraInputs=malum:malignant_pewter_plating*16 + extraInputs=malum:imitation_flesh*16 + extraInputs=malum:void_salts*16 + input=malum:fused_consciousness	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:eldritch"},{"count":32,"type":"malum:aerial"},{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:infernal"}]}
+malum:soul_binding/authority_of_the_inverted_heart	malum:soul_binding	malum:authority_of_the_inverted_heart*1	extraInputs=malum:malignant_pewter_plating*16 + extraInputs=malum:imitation_heart*16 + extraInputs=malum:mnemonic_fragment*16 + input=malum:fused_consciousness	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:eldritch"},{"count":32,"type":"malum:aerial"},{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:infernal"}]}
+malum:soul_binding/oath_of_the_overburdened_mind	malum:soul_binding	malum:oath_of_the_overburdened_mind*1	extraInputs=malum:auric_embers*8 + extraInputs=malum:imitation_heart*4 + extraInputs=minecraft:echo_shard*4 + input=malum:mnemonic_fragment*8	{"spirits":[{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:eldritch"}]}
+malum:soul_binding/oath_of_the_overeager_fist	malum:soul_binding	malum:oath_of_the_overeager_fist*1	extraInputs=malum:void_salts*8 + extraInputs=malum:imitation_heart*4 + extraInputs=minecraft:blaze_powder*4 + input=malum:mnemonic_fragment*8	{"spirits":[{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:infernal"},{"count":32,"type":"malum:eldritch"}]}
+malum:soul_binding/oath_of_the_overkeen_eye	malum:soul_binding	malum:oath_of_the_overkeen_eye*1	extraInputs=malum:null_slate*8 + extraInputs=malum:imitation_heart*4 + extraInputs=minecraft:ender_pearl*4 + input=malum:mnemonic_fragment*8	{"spirits":[{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:aerial"},{"count":32,"type":"malum:eldritch"}]}
+malum:soul_binding/oath_of_the_undiscerned_maw	malum:soul_binding	malum:oath_of_the_undiscerned_maw*1	extraInputs=malum:living_flesh*8 + extraInputs=malum:imitation_flesh*4 + input=malum:malignant_pewter_plating*8	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:eldritch"}]}
+malum:soul_binding/oath_of_unmakers_disdain	malum:soul_binding	malum:oath_of_unmakers_disdain*1	extraInputs=malum:void_salts*8 + extraInputs=malum:imitation_flesh*4 + input=malum:malignant_pewter_plating*8	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:eldritch"}]}
+malum:soul_binding/oath_of_unsighted_resistance	malum:soul_binding	malum:oath_of_unsighted_resistance*1	extraInputs=minecraft:netherite_scrap*8 + extraInputs=malum:imitation_flesh*4 + input=malum:malignant_pewter_plating*8	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_combustion	malum:soul_binding	malum:pact_of_combustion*1	extraInputs=minecraft:blaze_powder*8 + extraInputs=malum:blazing_quartz*4 + input=minecraft:gunpowder*12	{"spirits":[{"count":16,"type":"malum:infernal"},{"count":16,"type":"malum:wicked"}]}
+malum:soul_binding/pact_of_contentedness	malum:soul_binding	malum:pact_of_contentedness*1	extraInputs=minecraft:bread*8 + extraInputs=minecraft:emerald*4 + input=#minecraft:saplings*12	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:arcane"}]}
+malum:soul_binding/pact_of_defiance	malum:soul_binding	malum:pact_of_defiance*1	extraInputs=minecraft:golden_carrot*4 + extraInputs=minecraft:golden_apple + input=malum:living_flesh*12	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:infernal"}]}
+malum:soul_binding/pact_of_patience_repaid	malum:soul_binding	malum:pact_of_patience_repaid*1	extraInputs=minecraft:prismarine_shard*8 + extraInputs=minecraft:prismarine_crystals*8 + extraInputs=minecraft:copper_ingot*8 + input=minecraft:heart_of_the_sea	{"spirits":[{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:sacred"},{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_reciprocation	malum:soul_binding	malum:pact_of_reciprocation*1	extraInputs=malum:warp_flux*8 + extraInputs=malum:refined_soulstone*8 + extraInputs=malum:soul_stained_steel_plating*8 + input=malum:imitation_flesh*8	{"spirits":[{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:aqueous"},{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_rune_exploitation	malum:soul_binding	malum:pact_of_rune_exploitation*1	extraInputs=malum:warp_flux*8 + extraInputs=malum:refined_soulstone*8 + extraInputs=malum:hex_ash*8 + input=malum:imitation_heart*8	{"spirits":[{"count":32,"type":"malum:eldritch"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:sacred"}]}
+malum:soul_binding/pact_of_self_care	malum:soul_binding	malum:pact_of_self_care*1	extraInputs=minecraft:salmon*8 + extraInputs=minecraft:nautilus_shell*2 + input=minecraft:prismarine_crystals*12	{"spirits":[{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:sacred"}]}
+malum:soul_binding/pact_of_the_arcanaphage	malum:soul_binding	malum:pact_of_the_arcanaphage*1	extraInputs=malum:warp_flux*8 + extraInputs=malum:soul_stained_steel_plating*4 + input=malum:raw_soulstone*12	{"spirits":[{"count":16,"type":"malum:eldritch"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:wicked"}]}
+malum:soul_binding/pact_of_the_berserker	malum:soul_binding	malum:pact_of_the_berserker*1	extraInputs=malum:living_flesh*16 + extraInputs=malum:grim_talc*16 + extraInputs=minecraft:rotten_flesh*16 + input=malum:imitation_heart*8	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:infernal"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_the_blastweaver	malum:soul_binding	malum:pact_of_the_blastweaver*1	extraInputs=minecraft:tnt*8 + extraInputs=minecraft:fire_charge*8 + extraInputs=minecraft:gunpowder*8 + input=minecraft:blaze_powder*16	{"spirits":[{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:infernal"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:aqueous"}]}
+malum:soul_binding/pact_of_the_cloudskipper	malum:soul_binding	malum:pact_of_the_cloudskipper*1	extraInputs=malum:astral_weave*8 + extraInputs=minecraft:wind_charge*8 + extraInputs=minecraft:feather*8 + input=malum:wind_nucleus*16	{"spirits":[{"count":32,"type":"malum:aerial"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_the_continuing_shot	malum:soul_binding	malum:pact_of_the_continuing_shot*1	extraInputs=minecraft:arrow*8 + extraInputs=malum:astral_weave*4 + input=minecraft:feather*12	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"}]}
+malum:soul_binding/pact_of_the_fortress	malum:soul_binding	malum:pact_of_the_fortress*1	extraInputs=malum:refined_soulstone*8 + input=malum:soul_stained_steel_plating*12	{"spirits":[{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:earthen"}]}
+malum:soul_binding/pact_of_the_high_priest	malum:soul_binding	malum:pact_of_the_high_priest*1	extraInputs=minecraft:prismarine_shard*8 + extraInputs=minecraft:nautilus_shell*2 + input=minecraft:prismarine_crystals*12	{"spirits":[{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:earthen"}]}
+malum:soul_binding/pact_of_the_lifeweaver	malum:soul_binding	malum:pact_of_the_lifeweaver*1	extraInputs=minecraft:golden_carrot*4 + extraInputs=minecraft:golden_apple*4 + extraInputs=minecraft:glistering_melon_slice*4 + input=malum:imitation_flesh*8	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_the_lone_druid	malum:soul_binding	malum:pact_of_the_lone_druid*1	extraInputs=minecraft:chain*8 + extraInputs=minecraft:emerald*4 + input=#minecraft:saplings*12	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:arcane"}]}
+malum:soul_binding/pact_of_the_parasite	malum:soul_binding	malum:pact_of_the_parasite*1	extraInputs=minecraft:glistering_melon_slice*4 + extraInputs=minecraft:golden_apple + input=malum:living_flesh*12	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:earthen"}]}
+malum:soul_binding/pact_of_the_profane_ascetic	malum:soul_binding	malum:pact_of_the_profane_ascetic*1	extraInputs=malum:imitation_flesh*8 + extraInputs=minecraft:rotten_flesh*8 + extraInputs=malum:grim_talc*8 + input=malum:rotting_essence*16	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:sacred"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_the_profane_glutton	malum:soul_binding	malum:pact_of_the_profane_glutton*1	extraInputs=malum:imitation_heart*8 + extraInputs=minecraft:rotten_flesh*8 + extraInputs=minecraft:spider_eye*8 + input=malum:rotting_essence*16	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_the_prospector	malum:soul_binding	malum:pact_of_the_prospector*1	extraInputs=minecraft:blaze_powder*8 + extraInputs=minecraft:raw_gold*4 + input=minecraft:gunpowder*12	{"spirits":[{"count":16,"type":"malum:infernal"},{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:sacred"}]}
+malum:soul_binding/pact_of_the_reaper	malum:soul_binding	malum:pact_of_the_reaper*1	extraInputs=malum:grim_talc*4 + extraInputs=malum:hex_ash*4 + input=malum:refined_soulstone*12	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:infernal"}]}
+malum:soul_binding/pact_of_the_shattering_addict	malum:soul_binding	malum:pact_of_the_shattering_addict*1	extraInputs=malum:hex_ash*8 + extraInputs=malum:warp_flux*4 + input=malum:raw_soulstone*12	{"spirits":[{"count":16,"type":"malum:eldritch"},{"count":16,"type":"malum:wicked"}]}
+malum:soul_binding/pact_of_the_shield	malum:soul_binding	malum:pact_of_the_shield*1	extraInputs=malum:refined_soulstone*8 + input=malum:soul_stained_steel_plating*12	{"spirits":[{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:aqueous"}]}
+malum:soul_binding/pact_of_the_skybreaker	malum:soul_binding	malum:pact_of_the_skybreaker*1	extraInputs=malum:astral_weave*8 + extraInputs=malum:wind_nucleus*8 + extraInputs=minecraft:phantom_membrane*8 + input=minecraft:heavy_core	{"spirits":[{"count":32,"type":"malum:aerial"},{"count":32,"type":"malum:earthen"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_the_warlock	malum:soul_binding	malum:pact_of_the_warlock*1	extraInputs=malum:arcane_charcoal*4 + extraInputs=malum:hex_ash*4 + input=malum:refined_soulstone*12	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"}]}
+malum:soul_binding/pact_of_the_windswept	malum:soul_binding	malum:pact_of_the_windswept*1	extraInputs=minecraft:leather*8 + extraInputs=malum:astral_weave*4 + input=minecraft:feather*12	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:earthen"}]}
+malum:soul_binding/pact_of_tidal_affinity	malum:soul_binding	malum:pact_of_tidal_affinity*1	extraInputs=minecraft:prismarine_shard*8 + extraInputs=minecraft:prismarine_crystals*8 + extraInputs=minecraft:kelp*8 + input=minecraft:heart_of_the_sea	{"spirits":[{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:sacred"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:eldritch"}]}
+malum:soul_binding/pact_of_wyrd_reconstruction	malum:soul_binding	malum:pact_of_wyrd_reconstruction*1	extraInputs=malum:imitation_flesh*8 + extraInputs=minecraft:rotten_flesh*8 + extraInputs=minecraft:ghast_tear*8 + input=minecraft:blaze_powder*16	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:earthen"}]}
+malum:soul_stained_steel_axe	minecraft:crafting_shaped	malum:soul_stained_steel_axe*1	2×(#c:rods/wooden) + 3×(malum:soul_stained_steel_ingot)	-
+malum:soul_stained_steel_from_block	minecraft:crafting_shapeless	malum:soul_stained_steel_ingot*9	ingredients=malum:block_of_soul_stained_steel	-
+malum:soul_stained_steel_from_nuggets	minecraft:crafting_shaped	malum:soul_stained_steel_ingot*1	9×(malum:soul_stained_steel_nugget)	-
+malum:soul_stained_steel_hoe	minecraft:crafting_shaped	malum:soul_stained_steel_hoe*1	2×(#c:rods/wooden) + 2×(malum:soul_stained_steel_ingot)	-
+malum:soul_stained_steel_nugget	minecraft:crafting_shapeless	malum:soul_stained_steel_nugget*9	ingredients=malum:soul_stained_steel_ingot	-
+malum:soul_stained_steel_pickaxe	minecraft:crafting_shaped	malum:soul_stained_steel_pickaxe*1	2×(#c:rods/wooden) + 3×(malum:soul_stained_steel_ingot)	-
+malum:soul_stained_steel_plating	minecraft:crafting_shaped	malum:soul_stained_steel_plating*2	1×(malum:soul_stained_steel_ingot) + 4×(malum:soul_stained_steel_nugget)	-
+malum:soul_stained_steel_shovel	minecraft:crafting_shaped	malum:soul_stained_steel_shovel*1	2×(#c:rods/wooden) + 1×(malum:soul_stained_steel_ingot)	-
+malum:soul_stained_steel_sword	minecraft:crafting_shaped	malum:soul_stained_steel_sword*1	1×(#c:rods/wooden) + 2×(malum:soul_stained_steel_ingot)	-
+malum:soulbinding_brazier	minecraft:crafting_shaped	malum:soulbinding_brazier*1	2×(malum:tainted_rock) + 4×(#malum:runewood_planks) + 2×(malum:hallowed_gold_ingot) + 1×(malum:cthonic_gold)	-
+malum:soulstone_from_blasting	minecraft:blasting	malum:refined_soulstone*2	ingredient=malum:soulstone_ore	{"experience":0.25}
+malum:soulstone_from_block	minecraft:crafting_shapeless	malum:refined_soulstone*9	ingredients=malum:block_of_soulstone	-
+malum:soulstone_from_crushed_blasting	minecraft:blasting	malum:refined_soulstone*2	ingredient=malum:crushed_soulstone	{"experience":0.25}
+malum:soulstone_from_crushed_smelting	minecraft:smelting	malum:refined_soulstone*2	ingredient=malum:crushed_soulstone	{"experience":0.25}
+malum:soulstone_from_deepslate_blasting	minecraft:blasting	malum:refined_soulstone*2	ingredient=malum:deepslate_soulstone_ore	{"experience":0.25}
+malum:soulstone_from_deepslate_smelting	minecraft:smelting	malum:refined_soulstone*2	ingredient=malum:deepslate_soulstone_ore	{"experience":0.25}
+malum:soulstone_from_raw_blasting	minecraft:blasting	malum:refined_soulstone*2	ingredient=malum:raw_soulstone	{"experience":0.25}
+malum:soulstone_from_raw_smelting	minecraft:smelting	malum:refined_soulstone*2	ingredient=malum:raw_soulstone	{"experience":0.25}
+malum:soulstone_from_smelting	minecraft:smelting	malum:refined_soulstone*2	ingredient=malum:soulstone_ore	{"experience":0.25}
+malum:soulwood	minecraft:crafting_shaped	malum:soulwood*3	4×(malum:soulwood_log)	-
+malum:soulwood_beam	minecraft:crafting_shaped	malum:soulwood_beam*3	3×(#malum:soulwood_planks)	-
+malum:soulwood_boards	minecraft:crafting_shaped	malum:soulwood_boards*20	5×(#malum:soulwood_board_ingredient)	-
+malum:soulwood_boards_door	minecraft:crafting_shaped	malum:soulwood_boards_door*3	6×(#malum:soulwood_boards)	-
+malum:soulwood_boards_from_vertical_soulwood_boards	minecraft:crafting_shaped	malum:soulwood_boards*4	4×(malum:vertical_soulwood_boards)	-
+malum:soulwood_boards_slab	minecraft:crafting_shaped	malum:soulwood_boards_slab*6	3×(malum:soulwood_boards)	-
+malum:soulwood_boards_stairs	minecraft:crafting_shaped	malum:soulwood_boards_stairs*4	6×(malum:soulwood_boards)	-
+malum:soulwood_boards_trapdoor	minecraft:crafting_shaped	malum:soulwood_boards_trapdoor*2	6×(#malum:soulwood_boards)	-
+malum:soulwood_boards_wall	minecraft:crafting_shaped	malum:soulwood_boards_wall*6	4×(#malum:soulwood_boards) + 2×(minecraft:stick)	-
+malum:soulwood_boat	minecraft:crafting_shaped	malum:soulwood_boat*1	5×(#malum:soulwood_planks)	-
+malum:soulwood_door	minecraft:crafting_shaped	malum:soulwood_door*3	6×(#malum:soulwood_planks)	-
+malum:soulwood_item_pedestal	minecraft:crafting_shaped	malum:soulwood_item_pedestal*1	1×(#malum:soulwood_planks) + 6×(#malum:soulwood_slabs)	-
+malum:soulwood_item_stand	minecraft:crafting_shaped	malum:soulwood_item_stand*2	3×(#malum:soulwood_planks) + 3×(#malum:soulwood_slabs)	-
+malum:soulwood_panel	minecraft:crafting_shaped	malum:soulwood_panel*9	9×(#malum:soulwood_planks)	-
+malum:soulwood_planks	minecraft:crafting_shapeless	malum:soulwood_planks*4	ingredients=#malum:soulwood_logs	-
+malum:soulwood_planks_button	minecraft:crafting_shapeless	malum:soulwood_planks_button*1	ingredients=#malum:soulwood_planks	-
+malum:soulwood_planks_fence	minecraft:crafting_shaped	malum:soulwood_planks_fence*3	2×(#c:rods/wooden) + 4×(#malum:soulwood_planks)	-
+malum:soulwood_planks_fence_gate	minecraft:crafting_shaped	malum:soulwood_planks_fence_gate*1	4×(#c:rods/wooden) + 2×(#malum:soulwood_planks)	-
+malum:soulwood_planks_from_soulwood_tiles	minecraft:crafting_shaped	malum:soulwood_planks*4	4×(malum:soulwood_tiles)	-
+malum:soulwood_planks_pressure_plate	minecraft:crafting_shaped	malum:soulwood_planks_pressure_plate*1	2×(#malum:soulwood_planks)	-
+malum:soulwood_planks_slab	minecraft:crafting_shaped	malum:soulwood_planks_slab*6	3×(malum:soulwood_planks)	-
+malum:soulwood_planks_stairs	minecraft:crafting_shaped	malum:soulwood_planks_stairs*4	6×(malum:soulwood_planks)	-
+malum:soulwood_sign	minecraft:crafting_shaped	malum:soulwood_sign*3	6×(#malum:soulwood_planks) + 1×(#c:rods/wooden)	-
+malum:soulwood_tiles_from_vertical_soulwood_planks	minecraft:crafting_shaped	malum:soulwood_tiles*4	4×(malum:vertical_soulwood_planks)	-
+malum:soulwood_tiles_slab	minecraft:crafting_shaped	malum:soulwood_tiles_slab*6	3×(malum:soulwood_tiles)	-
+malum:soulwood_tiles_stairs	minecraft:crafting_shaped	malum:soulwood_tiles_stairs*4	6×(malum:soulwood_tiles)	-
+malum:soulwood_trapdoor	minecraft:crafting_shaped	malum:soulwood_trapdoor*2	6×(#malum:soulwood_planks)	-
+malum:soulwoven_banner	minecraft:crafting_shaped	malum:soulwoven_banner*1	1×(#malum:runewood_planks) + 2×(malum:soulwoven_silk)	-
+malum:soulwoven_pouch	minecraft:crafting_shaped	malum:soulwoven_pouch*1	1×(#c:strings) + 1×(malum:soulwoven_silk)	-
+malum:spirit_altar	minecraft:crafting_shaped	malum:spirit_altar*1	4×(#malum:runewood_planks) + 1×(malum:refined_soulstone) + 2×(#c:ingots/gold)	-
+malum:spirit_crucible/blazing_quartz	malum:spirit_focusing	malum:blazing_quartz*4	input=malum:alchemical_impetus	{"spirits":[{"count":2,"type":"malum:infernal"},{"count":2,"type":"malum:arcane"}]}
+malum:spirit_crucible/node_focusing_aluminum	malum:spirit_focusing	malum:aluminum_node*3	input=malum:aluminum_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/aluminum","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_cobalt	malum:spirit_focusing	malum:cobalt_node*3	input=malum:cobalt_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/cobalt","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_copper	malum:spirit_focusing	malum:copper_node*3	input=malum:copper_impetus	{"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_gold	malum:spirit_focusing	malum:gold_node*3	input=malum:gold_impetus	{"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_iron	malum:spirit_focusing	malum:iron_node*3	input=malum:iron_impetus	{"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_lead	malum:spirit_focusing	malum:lead_node*3	input=malum:lead_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/lead","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_nickel	malum:spirit_focusing	malum:nickel_node*3	input=malum:nickel_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/nickel","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_osmium	malum:spirit_focusing	malum:osmium_node*3	input=malum:osmium_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/osmium","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_silver	malum:spirit_focusing	malum:silver_node*3	input=malum:silver_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/silver","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_tin	malum:spirit_focusing	malum:tin_node*3	input=malum:tin_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/tin","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_uranium	malum:spirit_focusing	malum:uranium_node*3	input=malum:uranium_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/uranium","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/node_focusing_zinc	malum:spirit_focusing	malum:zinc_node*3	input=malum:zinc_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/zinc","type":"neoforge:tag_empty"}}],"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_crucible/wind_nucleus	malum:spirit_focusing	malum:wind_nucleus*4	input=malum:zephyr_impetus	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:arcane"},{"count":2,"type":"malum:wicked"}]}
+malum:spirit_infusion/accelerating_inlay	malum:spirit_infusion	malum:accelerating_inlay*1	extraInputs=malum:astral_weave*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:aerial"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/aerial_spirited_glass	malum:spirit_infusion	malum:aerial_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:aerial"}]}
+malum:spirit_infusion/aerial_varnished_terracotta	malum:spirit_infusion	malum:aerial_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:aerial"}]}
+malum:spirit_infusion/alchemical_calx	malum:spirit_infusion	malum:alchemical_calx*4	input=minecraft:clay_ball*4	{"spirits":[{"count":2,"type":"malum:arcane"},{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:aqueous"}]}
+malum:spirit_infusion/alchemical_impetus	malum:spirit_infusion	malum:alchemical_impetus*1	extraInputs=malum:refined_soulstone*4 + extraInputs=malum:hex_ash*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":4,"type":"malum:arcane"},{"count":4,"type":"malum:earthen"}]}
+malum:spirit_infusion/aluminum_impetus	malum:spirit_infusion	malum:aluminum_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/aluminum*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/aqueous_spirited_glass	malum:spirit_infusion	malum:aqueous_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:aqueous"}]}
+malum:spirit_infusion/aqueous_varnished_terracotta	malum:spirit_infusion	malum:aqueous_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:aqueous"}]}
+malum:spirit_infusion/arcana_pylon	malum:spirit_infusion	malum:arcana_pylon*1	extraInputs=malum:refined_soulstone*8 + extraInputs=malum:hex_ash*4 + extraInputs=malum:soulwood_planks*2 + input=malum:runewood_obelisk	{"spirits":[{"count":8,"type":"malum:aerial"},{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_infusion/arcane_charcoal	malum:spirit_infusion	malum:arcane_charcoal*4	input=#minecraft:coals*4	{"spirits":[{"count":1,"type":"malum:arcane"},{"count":2,"type":"malum:infernal"}]}
+malum:spirit_infusion/arcane_spirited_glass	malum:spirit_infusion	malum:arcane_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:arcane"}]}
+malum:spirit_infusion/arcane_varnished_terracotta	malum:spirit_infusion	malum:arcane_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:arcane"}]}
+malum:spirit_infusion/artificers_claw	malum:spirit_infusion	malum:artificers_claw*1	extraInputs=malum:runewood_planks*2 + extraInputs=minecraft:redstone_block + input=#c:ingots/copper*2	{"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/banner_crafting_break	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:earthen"}]}
+malum:spirit_infusion/banner_crafting_breath	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:aqueous"}]}
+malum:spirit_infusion/banner_crafting_breeze	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:aerial"}]}
+malum:spirit_infusion/banner_crafting_burn	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:infernal"}]}
+malum:spirit_infusion/banner_crafting_colorful_world	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:aerial"},{"count":1,"type":"malum:aqueous"},{"count":1,"type":"malum:earthen"},{"count":1,"type":"malum:infernal"}]}
+malum:spirit_infusion/banner_crafting_sanity	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:eldritch"}]}
+malum:spirit_infusion/banner_crafting_sequence	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:sacred"}]}
+malum:spirit_infusion/banner_crafting_spawn	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/banner_crafting_sword	malum:spirit_infusion	malum:soulwoven_banner*1	input=malum:soulwoven_banner	{"spirits":[{"count":1,"type":"malum:wicked"}]}
+malum:spirit_infusion/belt_of_the_limitless	malum:spirit_infusion	malum:belt_of_the_limitless*1	extraInputs=malum:fused_consciousness + extraInputs=malum:void_salts*16 + extraInputs=malum:null_slate*8 + extraInputs=malum:mnemonic_fragment*4 + input=malum:belt_of_the_magebane	{"spirits":[{"count":64,"type":"malum:sacred"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/belt_of_the_magebane	malum:spirit_infusion	malum:belt_of_the_magebane*1	extraInputs=malum:twisted_rock*16 + extraInputs=malum:soulwood_planks*8 + extraInputs=malum:soul_stained_steel_plating*6 + input=malum:gilded_belt	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/belt_of_the_prospector	malum:spirit_infusion	malum:belt_of_the_prospector*1	extraInputs=malum:cthonic_gold + extraInputs=minecraft:raw_gold*4 + extraInputs=minecraft:raw_iron*4 + extraInputs=minecraft:raw_copper*4 + input=malum:gilded_belt	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:infernal"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_infusion/belt_of_the_starved	malum:spirit_infusion	malum:belt_of_the_starved*1	extraInputs=minecraft:bone*4 + extraInputs=malum:grim_talc*8 + extraInputs=malum:rotting_essence*4 + extraInputs=malum:refined_soulstone*4 + input=malum:gilded_belt	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_infusion/blazing_diode	malum:spirit_infusion	malum:blazing_diode*1	extraInputs=malum:blazing_quartz*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:infernal"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/brilliant_obelisk	malum:spirit_infusion	malum:brilliant_obelisk*1	extraInputs=malum:raw_brilliance*2 + input=malum:runewood_planks*2	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/catalyst_lobber	malum:spirit_infusion	malum:catalyst_lobber*1	extraInputs=#c:ingots/iron*4 + extraInputs=malum:soulwood_planks*2 + extraInputs=malum:malignant_lead + input=malum:lamplighters_tongs	{"spirits":[{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:infernal"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/caustic_catalyst	malum:spirit_infusion	malum:caustic_catalyst*1	extraInputs=malum:blazing_quartz*8 + extraInputs=minecraft:prismarine_crystals*8 + input=malum:alchemical_calx*6	{"spirits":[{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:infernal"}]}
+malum:spirit_infusion/cobalt_impetus	malum:spirit_infusion	malum:cobalt_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/cobalt*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/cobalt","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/complete_design	malum:spirit_infusion	malum:complete_design*1	input=malum:anomalous_design	{"spirits":[{"count":4,"type":"malum:sacred"},{"count":4,"type":"malum:wicked"},{"count":4,"type":"malum:arcane"},{"count":4,"type":"malum:eldritch"},{"count":4,"type":"malum:aerial"},{"count":4,"type":"malum:aqueous"},{"count":4,"type":"malum:earthen"},{"count":4,"type":"malum:infernal"}]}
+malum:spirit_infusion/concentrated_gluttony	malum:spirit_infusion	malum:concentrated_gluttony*2	extraInputs=malum:rotting_essence + input=minecraft:honey_bottle	{"spirits":[{"count":2,"type":"malum:aqueous"},{"count":2,"type":"malum:sacred"},{"count":2,"type":"malum:wicked"}]}
+malum:spirit_infusion/copper_impetus	malum:spirit_infusion	malum:copper_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=minecraft:copper_ingot*6 + input=malum:alchemical_impetus	{"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/earthen_spirited_glass	malum:spirit_infusion	malum:earthen_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:earthen"}]}
+malum:spirit_infusion/earthen_varnished_terracotta	malum:spirit_infusion	malum:earthen_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:earthen"}]}
+malum:spirit_infusion/edge_of_deliverance	malum:spirit_infusion	malum:edge_of_deliverance*1	extraInputs=malum:malignant_pewter_ingot*2 + input=malum:soul_stained_steel_scythe	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/eldritch_spirited_glass	malum:spirit_infusion	malum:eldritch_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:eldritch"}]}
+malum:spirit_infusion/eldritch_varnished_terracotta	malum:spirit_infusion	malum:eldritch_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:eldritch"}]}
+malum:spirit_infusion/erosion_scepter	malum:spirit_infusion	malum:erosion_scepter*1	extraInputs=malum:malignant_pewter_ingot*2 + extraInputs=malum:void_salts*8 + input=malum:mnemonic_hex_staff	{"spirits":[{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/esoteric_spool	malum:spirit_infusion	malum:esoteric_spool*4	extraInputs=malum:hex_ash*2 + input=#c:ingots/iron*4	{"spirits":[{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/ether	malum:spirit_infusion	malum:ether*2	extraInputs=malum:blazing_quartz + input=minecraft:glowstone_dust*4	{"spirits":[{"count":2,"type":"malum:infernal"},{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/glass_brooch	malum:spirit_infusion	malum:glass_brooch*1	extraInputs=#c:gems/diamond*8 + extraInputs=malum:astral_weave*4 + input=malum:runic_brooch	{"spirits":[{"count":32,"type":"malum:aqueous"}]}
+malum:spirit_infusion/gluttonous_brooch	malum:spirit_infusion	malum:gluttonous_brooch*1	extraInputs=malum:rotting_essence*8 + extraInputs=malum:grim_talc*4 + input=malum:elaborate_brooch	{"spirits":[{"count":32,"type":"malum:wicked"}]}
+malum:spirit_infusion/gold_impetus	malum:spirit_infusion	malum:gold_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=minecraft:gold_ingot*6 + input=malum:alchemical_impetus	{"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/gust_igniter	malum:spirit_infusion	malum:gust_igniter*2	extraInputs=minecraft:redstone*4 + extraInputs=minecraft:wind_charge*2 + extraInputs=#malum:runewood_planks*2 + input=minecraft:copper_block	{"spirits":[{"count":8,"type":"malum:aerial"}]}
+malum:spirit_infusion/hallowed_gold_ingot	malum:spirit_infusion	malum:hallowed_gold_ingot*1	extraInputs=#c:gems/quartz*4 + input=minecraft:gold_ingot	{"spirits":[{"count":2,"type":"malum:sacred"},{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/hex_ash	malum:spirit_infusion	malum:hex_ash*1	input=minecraft:gunpowder	{"spirits":[{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/imitation_flesh	malum:spirit_infusion	malum:imitation_flesh*4	extraInputs=malum:living_flesh*8 + extraInputs=minecraft:nether_wart*4 + extraInputs=malum:rotting_essence*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:aqueous"}]}
+malum:spirit_infusion/imitation_heart	malum:spirit_infusion	malum:imitation_heart*4	extraInputs=malum:hex_ash*8 + extraInputs=malum:refined_soulstone*4 + extraInputs=malum:warp_flux*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:aqueous"}]}
+malum:spirit_infusion/impurity_stabilizer	malum:spirit_infusion	malum:impurity_stabilizer*1	extraInputs=malum:hex_ash*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:wicked"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/infernal_spirited_glass	malum:spirit_infusion	malum:infernal_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:infernal"}]}
+malum:spirit_infusion/infernal_varnished_terracotta	malum:spirit_infusion	malum:infernal_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:infernal"}]}
+malum:spirit_infusion/intricate_assembly	malum:spirit_infusion	malum:intricate_assembly*1	extraInputs=#c:gems/emerald*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:earthen"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/iridescent_ether	malum:spirit_infusion	malum:iridescent_ether*1	extraInputs=minecraft:prismarine_crystals + extraInputs=malum:arcane_charcoal + input=malum:ether	{"spirits":[{"count":2,"type":"malum:aqueous"}]}
+malum:spirit_infusion/iron_impetus	malum:spirit_infusion	malum:iron_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=minecraft:iron_ingot*6 + input=malum:alchemical_impetus	{"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/lamplighters_tongs	malum:spirit_infusion	malum:lamplighters_tongs*1	extraInputs=malum:runewood_planks*2 + extraInputs=malum:refined_soulstone + input=#c:ingots/iron*2	{"spirits":[{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_infusion/lead_impetus	malum:spirit_infusion	malum:lead_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/lead*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/lead","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/living_flesh	malum:spirit_infusion	malum:living_flesh*2	input=minecraft:rotten_flesh*4	{"spirits":[{"count":2,"type":"malum:sacred"},{"count":2,"type":"malum:wicked"}]}
+malum:spirit_infusion/malignant_pewter_ingot	malum:spirit_infusion	malum:malignant_pewter_ingot*1	extraInputs=malum:malignant_lead + extraInputs=malum:null_slate*8 + extraInputs=minecraft:netherite_scrap*2 + input=#c:ingots/iron*4	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/malignant_stronghold_boots	malum:spirit_infusion	malum:malignant_stronghold_boots*1	extraInputs=malum:soulwoven_silk*8 + extraInputs=malum:malignant_pewter_plating*3 + input=malum:soul_stained_steel_boots	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:aqueous"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/malignant_stronghold_chestplate	malum:spirit_infusion	malum:malignant_stronghold_chestplate*1	extraInputs=malum:soulwoven_silk*8 + extraInputs=malum:malignant_pewter_plating*3 + input=malum:soul_stained_steel_chestplate	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:aqueous"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/malignant_stronghold_helmet	malum:spirit_infusion	malum:malignant_stronghold_helmet*1	extraInputs=malum:soulwoven_silk*8 + extraInputs=malum:malignant_pewter_plating*3 + input=malum:soul_stained_steel_helmet	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:aqueous"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/malignant_stronghold_leggings	malum:spirit_infusion	malum:malignant_stronghold_leggings*1	extraInputs=malum:soulwoven_silk*8 + extraInputs=malum:malignant_pewter_plating*3 + input=malum:soul_stained_steel_leggings	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:aqueous"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/mending_diffuser	malum:spirit_infusion	malum:mending_diffuser*1	extraInputs=malum:living_flesh*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:sacred"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/mnemonic_hex_staff	malum:spirit_infusion	malum:mnemonic_hex_staff*1	extraInputs=malum:mnemonic_fragment*8 + extraInputs=malum:soul_stained_steel_ingot*4 + extraInputs=malum:soulwood_planks*2 + input=malum:totemic_staff	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/music_disc_arcane_elegy	malum:spirit_infusion	malum:music_disc_arcane_elegy*1	input=#malum:arcane_elegy_component	{"spirits":[{"count":4,"type":"malum:aerial"},{"count":4,"type":"malum:aqueous"},{"count":4,"type":"malum:earthen"},{"count":4,"type":"malum:infernal"}]}
+malum:spirit_infusion/necklace_of_blissful_harmony	malum:spirit_infusion	malum:necklace_of_blissful_harmony*1	extraInputs=#c:ingots/iron*6 + extraInputs=minecraft:phantom_membrane*4 + extraInputs=malum:astral_weave*2 + extraInputs=minecraft:diamond*2 + input=malum:ornate_necklace	{"spirits":[{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:sacred"},{"count":8,"type":"malum:eldritch"}]}
+malum:spirit_infusion/necklace_of_the_hidden_blade	malum:spirit_infusion	malum:necklace_of_the_hidden_blade*1	extraInputs=malum:null_slate*16 + extraInputs=malum:malignant_lead + input=malum:necklace_of_the_narrow_edge	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/necklace_of_the_mystic_mirror	malum:spirit_infusion	malum:necklace_of_the_mystic_mirror*1	extraInputs=malum:runewood_planks*8 + extraInputs=malum:warp_flux*4 + extraInputs=minecraft:ender_eye + input=malum:ornate_necklace	{"spirits":[{"count":24,"type":"malum:sacred"}]}
+malum:spirit_infusion/necklace_of_the_narrow_edge	malum:spirit_infusion	malum:necklace_of_the_narrow_edge*1	extraInputs=#c:storage_blocks/iron + extraInputs=#c:ingots/iron*2 + input=malum:ornate_necklace	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:earthen"},{"count":8,"type":"malum:eldritch"}]}
+malum:spirit_infusion/necklace_of_the_watcher	malum:spirit_infusion	malum:necklace_of_the_watcher*1	extraInputs=malum:null_slate*16 + extraInputs=malum:malignant_lead + input=malum:necklace_of_the_mystic_mirror	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/nickel_impetus	malum:spirit_infusion	malum:nickel_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/nickel*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/osmium_impetus	malum:spirit_infusion	malum:osmium_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/osmium*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/osmium","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/paracausal_flame	malum:spirit_infusion	malum:paracausal_flame*1	extraInputs=malum:hex_ash*8 + extraInputs=malum:warp_flux*4 + extraInputs=#c:obsidians/crying*2 + input=malum:ether	{"spirits":[{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:eldritch"}]}
+malum:spirit_infusion/prismatic_focus_lens	malum:spirit_infusion	malum:prismatic_focus_lens*1	extraInputs=#c:gems/prismarine*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/ravenous_pouch	malum:spirit_infusion	malum:ravenous_pouch*1	extraInputs=malum:rotting_essence*12 + extraInputs=malum:grim_talc*8 + input=malum:soulwoven_pouch	{"spirits":[{"count":16,"type":"malum:aqueous"},{"count":8,"type":"malum:sacred"},{"count":8,"type":"malum:wicked"}]}
+malum:spirit_infusion/repair_pylon	malum:spirit_infusion	malum:repair_pylon*1	extraInputs=malum:tainted_rock*8 + extraInputs=malum:twisted_rock*8 + input=malum:tainted_rock_item_pedestal	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:infernal"}]}
+malum:spirit_infusion/resonance_tuner	malum:spirit_infusion	malum:resonance_tuner*1	extraInputs=malum:astral_weave*8 + extraInputs=malum:refined_brilliance*8 + input=malum:alchemical_calx*6	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:aerial"}]}
+malum:spirit_infusion/ring_of_alchemical_mastery	malum:spirit_infusion	malum:ring_of_alchemical_mastery*1	extraInputs=malum:hex_ash*2 + extraInputs=minecraft:nether_wart*4 + extraInputs=minecraft:fermented_spider_eye + extraInputs=malum:alchemical_calx*4 + input=malum:gilded_ring	{"spirits":[{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:aqueous"}]}
+malum:spirit_infusion/ring_of_arcane_prowess	malum:spirit_infusion	malum:ring_of_arcane_prowess*1	extraInputs=malum:raw_brilliance*4 + extraInputs=malum:alchemical_calx*4 + input=malum:gilded_ring	{"spirits":[{"count":32,"type":"malum:arcane"}]}
+malum:spirit_infusion/ring_of_curative_talent	malum:spirit_infusion	malum:ring_of_curative_talent*1	extraInputs=malum:living_flesh*4 + extraInputs=malum:alchemical_calx*4 + extraInputs=minecraft:ghast_tear + input=malum:gilded_ring	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_infusion/ring_of_desperate_voracity	malum:spirit_infusion	malum:ring_of_desperate_voracity*1	extraInputs=minecraft:bone*4 + extraInputs=malum:grim_talc*4 + extraInputs=minecraft:rotten_flesh*16 + extraInputs=malum:hex_ash*4 + input=malum:ornate_ring	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_infusion/ring_of_echoing_arcana	malum:spirit_infusion	malum:ring_of_echoing_arcana*1	extraInputs=malum:null_slate*16 + extraInputs=malum:mnemonic_fragment*8 + input=malum:ring_of_manaweaving	{"spirits":[{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/ring_of_esoteric_spoils	malum:spirit_infusion	malum:ring_of_esoteric_spoils*1	extraInputs=malum:refined_soulstone*8 + input=malum:ornate_ring	{"spirits":[{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:eldritch"}]}
+malum:spirit_infusion/ring_of_growing_flesh	malum:spirit_infusion	malum:ring_of_growing_flesh*1	extraInputs=malum:null_slate*16 + extraInputs=malum:void_salts*8 + input=malum:ring_of_curative_talent	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/ring_of_gruesome_concentration	malum:spirit_infusion	malum:ring_of_gruesome_concentration*1	extraInputs=malum:null_slate*16 + extraInputs=malum:void_salts*8 + input=malum:ring_of_desperate_voracity	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/ring_of_manaweaving	malum:spirit_infusion	malum:ring_of_manaweaving*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:refined_soulstone*4 + input=malum:gilded_ring	{"spirits":[{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:earthen"}]}
+malum:spirit_infusion/ring_of_the_demolitionist	malum:spirit_infusion	malum:ring_of_the_demolitionist*1	extraInputs=#c:ingots/iron*6 + extraInputs=minecraft:gunpowder*4 + extraInputs=minecraft:blaze_powder*2 + input=malum:ornate_ring	{"spirits":[{"count":32,"type":"malum:infernal"}]}
+malum:spirit_infusion/ring_of_the_endless_well	malum:spirit_infusion	malum:ring_of_the_endless_well*1	extraInputs=malum:null_slate*16 + extraInputs=malum:mnemonic_fragment*8 + input=malum:ring_of_esoteric_spoils	{"spirits":[{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/ring_of_the_hoarder	malum:spirit_infusion	malum:ring_of_the_hoarder*1	extraInputs=#c:ingots/iron*6 + extraInputs=malum:warp_flux*4 + extraInputs=minecraft:ender_pearl*2 + input=malum:gilded_ring	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_infusion/ring_of_the_howling_maelstrom	malum:spirit_infusion	malum:ring_of_the_howling_maelstrom*1	extraInputs=#c:ingots/iron*6 + extraInputs=malum:wind_nucleus*4 + extraInputs=minecraft:wind_charge*4 + input=malum:ornate_ring	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:aerial"}]}
+malum:spirit_infusion/ring_of_the_rising_edge	malum:spirit_infusion	malum:ring_of_the_rising_edge*1	extraInputs=#c:ingots/iron*6 + extraInputs=malum:wind_nucleus*4 + extraInputs=minecraft:wind_charge*4 + input=malum:ornate_ring	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:aerial"}]}
+malum:spirit_infusion/rite_anchor	malum:spirit_infusion	malum:rite_anchor*4	extraInputs=malum:refined_soulstone*8 + extraInputs=malum:hex_ash*4 + extraInputs=malum:soulwood_planks*2 + extraInputs=#malum:tainted_rock_blocks*2 + input=malum:runewood_planks*4	{"spirits":[{"count":4,"type":"malum:aerial"},{"count":4,"type":"malum:aqueous"},{"count":4,"type":"malum:earthen"},{"count":4,"type":"malum:infernal"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/rite_unweaver	malum:spirit_infusion	malum:rite_unweaver*4	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:soulwood_planks*2 + extraInputs=#malum:twisted_rock_blocks*2 + input=malum:runewood_planks*4	{"spirits":[{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/runewood_obelisk	malum:spirit_infusion	malum:runewood_obelisk*1	extraInputs=malum:hallowed_gold_ingot*2 + input=malum:runewood_planks*2	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":8,"type":"malum:sacred"}]}
+malum:spirit_infusion/runewood_totem_base	malum:spirit_infusion	malum:runewood_totem_base*4	extraInputs=malum:runewood_planks*6 + extraInputs=malum:hex_ash*2 + input=malum:runewood_log*4	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:aqueous"},{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"},{"count":2,"type":"malum:eldritch"}]}
+malum:spirit_infusion/runic_workbench	malum:spirit_infusion	malum:runic_workbench*1	extraInputs=#malum:runewood_planks*4 + extraInputs=malum:soulwoven_silk*4 + extraInputs=malum:hallowed_gold_ingot*2 + input=malum:runewood_item_pedestal	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:aqueous"}]}
+malum:spirit_infusion/sacred_spirited_glass	malum:spirit_infusion	malum:sacred_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:sacred"}]}
+malum:spirit_infusion/sacred_varnished_terracotta	malum:spirit_infusion	malum:sacred_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:sacred"}]}
+malum:spirit_infusion/shielding_apparatus	malum:spirit_infusion	malum:shielding_apparatus*1	extraInputs=malum:soul_stained_steel_plating*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/silver_impetus	malum:spirit_infusion	malum:silver_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/silver*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/silver","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/soul_hunter_boots	malum:spirit_infusion	malum:soul_hunter_boots*1	extraInputs=malum:soulwoven_silk*4 + extraInputs=malum:refined_soulstone*4 + extraInputs=#c:leathers*2 + input=minecraft:leather_boots	{"spirits":[{"count":8,"type":"malum:aerial"},{"count":8,"type":"malum:earthen"}]}
+malum:spirit_infusion/soul_hunter_cloak	malum:spirit_infusion	malum:soul_hunter_cloak*1	extraInputs=malum:soulwoven_silk*4 + extraInputs=malum:refined_soulstone*4 + extraInputs=#c:leathers*2 + input=minecraft:leather_helmet	{"spirits":[{"count":8,"type":"malum:aerial"},{"count":8,"type":"malum:earthen"}]}
+malum:spirit_infusion/soul_hunter_leggings	malum:spirit_infusion	malum:soul_hunter_leggings*1	extraInputs=malum:soulwoven_silk*4 + extraInputs=malum:refined_soulstone*4 + extraInputs=#c:leathers*2 + input=minecraft:leather_leggings	{"spirits":[{"count":8,"type":"malum:aerial"},{"count":8,"type":"malum:earthen"}]}
+malum:spirit_infusion/soul_hunter_robe	malum:spirit_infusion	malum:soul_hunter_robe*1	extraInputs=malum:soulwoven_silk*4 + extraInputs=malum:refined_soulstone*4 + extraInputs=#c:leathers*2 + input=minecraft:leather_chestplate	{"spirits":[{"count":8,"type":"malum:aerial"},{"count":8,"type":"malum:earthen"}]}
+malum:spirit_infusion/soul_stained_steel_boots	malum:spirit_infusion	malum:soul_stained_steel_boots*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:refined_soulstone*4 + extraInputs=malum:twisted_rock*8 + input=minecraft:iron_boots	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/soul_stained_steel_chestplate	malum:spirit_infusion	malum:soul_stained_steel_chestplate*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:refined_soulstone*4 + extraInputs=malum:twisted_rock*8 + input=minecraft:iron_chestplate	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/soul_stained_steel_helmet	malum:spirit_infusion	malum:soul_stained_steel_helmet*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:refined_soulstone*4 + extraInputs=malum:twisted_rock*8 + input=minecraft:iron_helmet	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/soul_stained_steel_ingot	malum:spirit_infusion	malum:soul_stained_steel_ingot*1	extraInputs=malum:refined_soulstone*4 + input=minecraft:iron_ingot	{"spirits":[{"count":3,"type":"malum:wicked"},{"count":1,"type":"malum:earthen"},{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/soul_stained_steel_leggings	malum:spirit_infusion	malum:soul_stained_steel_leggings*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:refined_soulstone*4 + extraInputs=malum:twisted_rock*8 + input=minecraft:iron_leggings	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/soul_stained_steel_scythe	malum:spirit_infusion	malum:soul_stained_steel_scythe*1	extraInputs=malum:soul_stained_steel_ingot*4 + extraInputs=malum:hex_ash*2 + extraInputs=malum:refined_soulstone*4 + input=malum:crude_scythe	{"spirits":[{"count":16,"type":"malum:earthen"},{"count":8,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"}]}
+malum:spirit_infusion/soulwood_totem_base	malum:spirit_infusion	malum:soulwood_totem_base*4	extraInputs=malum:soulwood_planks*6 + extraInputs=malum:hex_ash*2 + input=malum:soulwood_log*4	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:aqueous"},{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"},{"count":2,"type":"malum:eldritch"}]}
+malum:spirit_infusion/soulwoven_silk	malum:spirit_infusion	malum:soulwoven_silk*4	extraInputs=#c:strings*2 + input=#minecraft:wool*2	{"spirits":[{"count":3,"type":"malum:aerial"},{"count":3,"type":"malum:earthen"}]}
+malum:spirit_infusion/spellweaving_axe	malum:spirit_infusion	malum:spellweaving_axe*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:iron_node*4 + extraInputs=malum:cthonic_gold*2 + input=malum:soul_stained_steel_axe	{"spirits":[{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/spellweaving_pickaxe	malum:spirit_infusion	malum:spellweaving_pickaxe*1	extraInputs=malum:soul_stained_steel_plating*6 + extraInputs=malum:iron_node*4 + extraInputs=malum:cthonic_gold*2 + input=malum:soul_stained_steel_pickaxe	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/spirit_catalyzer	malum:spirit_infusion	malum:spirit_catalyzer*1	extraInputs=malum:tainted_rock*4 + extraInputs=malum:ether + extraInputs=malum:twisted_rock*4 + input=malum:twisted_rock_item_pedestal	{"spirits":[{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aerial"}]}
+malum:spirit_infusion/spirit_crucible	malum:spirit_infusion	malum:spirit_crucible*1	extraInputs=malum:hex_ash*2 + extraInputs=malum:tainted_rock*8 + extraInputs=malum:twisted_rock*8 + input=minecraft:furnace	{"spirits":[{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/splash_of_gluttony	malum:spirit_infusion	malum:splash_of_gluttony*2	extraInputs=malum:rotting_essence + extraInputs=#c:gunpowders + input=minecraft:honey_bottle	{"spirits":[{"count":3,"type":"malum:aqueous"},{"count":2,"type":"malum:sacred"},{"count":2,"type":"malum:wicked"}]}
+malum:spirit_infusion/splash_of_gluttony_from_concentrated_gluttony	malum:spirit_infusion	malum:splash_of_gluttony*1	extraInputs=#c:gunpowders + input=malum:concentrated_gluttony	{"spirits":[{"count":1,"type":"malum:aqueous"}]}
+malum:spirit_infusion/stellar_mechanism	malum:spirit_infusion	malum:stellar_mechanism*1	extraInputs=malum:fused_consciousness + extraInputs=malum:null_slate*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:earthen"},{"count":16,"type":"malum:infernal"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/sundering_anchor	malum:spirit_infusion	malum:sundering_anchor*1	extraInputs=malum:fused_consciousness + extraInputs=minecraft:nautilus_shell*8 + extraInputs=malum:living_flesh*8 + extraInputs=malum:malignant_pewter_plating*4 + input=malum:soul_stained_steel_knife	{"spirits":[{"count":32,"type":"malum:sacred"},{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/suspicious_device	malum:spirit_infusion	malum:suspicious_device*1	extraInputs=malum:warp_flux*4 + input=malum:alchemical_calx*6	{"spirits":[{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/sympathy_drive	malum:spirit_infusion	malum:sympathy_drive*1	extraInputs=malum:living_flesh*8 + extraInputs=malum:refined_soulstone*8 + input=malum:alchemical_calx*6	{"spirits":[{"count":16,"type":"malum:sacred"},{"count":16,"type":"malum:wicked"}]}
+malum:spirit_infusion/tainted_rock	malum:spirit_infusion	malum:tainted_rock*16	input=#minecraft:stone_tool_materials*16	{"spirits":[{"count":1,"type":"malum:sacred"},{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/tin_impetus	malum:spirit_infusion	malum:tin_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/tin*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/tuning_fork	malum:spirit_infusion	malum:tuning_fork*1	extraInputs=malum:runewood_planks*2 + extraInputs=malum:refined_soulstone*2 + input=#c:ingots/iron*2	{"spirits":[{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/twisted_rock	malum:spirit_infusion	malum:twisted_rock*16	input=#minecraft:stone_tool_materials*16	{"spirits":[{"count":1,"type":"malum:wicked"},{"count":1,"type":"malum:arcane"}]}
+malum:spirit_infusion/tyrving	malum:spirit_infusion	malum:tyrving*1	extraInputs=malum:twisted_rock*16 + extraInputs=malum:soulwood_planks*8 + extraInputs=malum:paracausal_flame + input=malum:soul_stained_steel_sword	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:eldritch"}]}
+malum:spirit_infusion/unwinding_chaos	malum:spirit_infusion	malum:unwinding_chaos*1	extraInputs=malum:fused_consciousness + extraInputs=malum:auric_embers*8 + extraInputs=malum:malignant_pewter_plating*4 + input=malum:mnemonic_hex_staff	{"spirits":[{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:infernal"},{"count":32,"type":"malum:aqueous"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/uranium_impetus	malum:spirit_infusion	malum:uranium_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/uranium*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/uranium","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_infusion/warping_engine	malum:spirit_infusion	malum:warping_engine*1	extraInputs=malum:warp_flux*2 + extraInputs=malum:refined_soulstone*2 + input=malum:alchemical_calx*4	{"spirits":[{"count":8,"type":"malum:eldritch"},{"count":4,"type":"malum:arcane"}]}
+malum:spirit_infusion/wavebanker	malum:spirit_infusion	malum:wavebanker*2	extraInputs=minecraft:redstone*4 + extraInputs=malum:ether + extraInputs=#malum:runewood_planks*2 + input=minecraft:copper_block	{"spirits":[{"count":4,"type":"malum:aqueous"},{"count":2,"type":"malum:arcane"}]}
+malum:spirit_infusion/wavebreaker	malum:spirit_infusion	malum:wavebreaker*2	extraInputs=minecraft:redstone*4 + extraInputs=malum:ether + extraInputs=#malum:runewood_planks*2 + input=minecraft:copper_block	{"spirits":[{"count":4,"type":"malum:infernal"},{"count":2,"type":"malum:arcane"}]}
+malum:spirit_infusion/wavecharger	malum:spirit_infusion	malum:wavecharger*2	extraInputs=minecraft:redstone*4 + extraInputs=malum:ether + extraInputs=#malum:runewood_planks*2 + input=minecraft:copper_block	{"spirits":[{"count":4,"type":"malum:aerial"},{"count":2,"type":"malum:arcane"}]}
+malum:spirit_infusion/waveform_runewood_totem_base	malum:spirit_infusion	malum:waveform_runewood_totem_base*4	extraInputs=minecraft:redstone*8 + extraInputs=#malum:runewood_planks*6 + extraInputs=malum:runewood_log*4 + extraInputs=malum:ether*2 + input=minecraft:copper_block*4	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:aqueous"},{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"},{"count":2,"type":"malum:arcane"},{"count":2,"type":"malum:eldritch"}]}
+malum:spirit_infusion/waveform_soulwood_totem_base	malum:spirit_infusion	malum:waveform_soulwood_totem_base*4	extraInputs=minecraft:redstone*8 + extraInputs=#malum:soulwood_planks*6 + extraInputs=malum:soulwood_log*4 + extraInputs=malum:ether*2 + input=minecraft:copper_block*4	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:aqueous"},{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:infernal"},{"count":2,"type":"malum:arcane"},{"count":2,"type":"malum:eldritch"}]}
+malum:spirit_infusion/wavemaker	malum:spirit_infusion	malum:wavemaker*2	extraInputs=minecraft:redstone*4 + extraInputs=malum:ether + extraInputs=#malum:runewood_planks*2 + input=minecraft:copper_block	{"spirits":[{"count":4,"type":"malum:earthen"},{"count":2,"type":"malum:arcane"}]}
+malum:spirit_infusion/weight_of_worlds	malum:spirit_infusion	malum:weight_of_worlds*1	extraInputs=malum:malignant_pewter_ingot*2 + input=malum:soul_stained_steel_axe	{"spirits":[{"count":32,"type":"malum:earthen"},{"count":32,"type":"malum:wicked"},{"count":32,"type":"malum:eldritch"}]}
+malum:spirit_infusion/wicked_spirited_glass	malum:spirit_infusion	malum:wicked_spirited_glass*8	extraInputs=minecraft:iron_ingot + input=#c:glass_blocks*8	{"spirits":[{"count":2,"type":"malum:wicked"}]}
+malum:spirit_infusion/wicked_varnished_terracotta	malum:spirit_infusion	malum:wicked_varnished_terracotta*8	extraInputs=malum:alchemical_calx + input=minecraft:terracotta*8	{"spirits":[{"count":2,"type":"malum:wicked"}]}
+malum:spirit_infusion/wind_tunnel	malum:spirit_infusion	malum:wind_tunnel*4	extraInputs=minecraft:redstone*4 + extraInputs=malum:wind_nucleus*2 + extraInputs=#malum:runewood_planks*2 + input=minecraft:copper_block	{"spirits":[{"count":8,"type":"malum:aerial"}]}
+malum:spirit_infusion/zephyr_impetus	malum:spirit_infusion	malum:zephyr_impetus*1	extraInputs=minecraft:wind_charge*8 + extraInputs=malum:iron_node*6 + extraInputs=malum:wind_nucleus*4 + extraInputs=minecraft:heavy_core + input=malum:alchemical_impetus	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_infusion/zinc_impetus	malum:spirit_infusion	malum:zinc_impetus*1	extraInputs=#c:gunpowders*4 + extraInputs=malum:cthonic_gold + extraInputs=#c:ingots/zinc*6 + input=malum:alchemical_impetus	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/zinc","type":"neoforge:tag_empty"}}],"spirits":[{"count":8,"type":"malum:earthen"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_jar	minecraft:crafting_shaped	malum:spirit_jar*1	1×(malum:hallowed_gold_ingot) + 1×(#c:glass_blocks)	-
+malum:spirit_repair/alchemical_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:alchemical_calx*2 + validItems=malum:fractured_alchemical_impetus	{"spirits":[{"count":4,"type":"malum:arcane"},{"count":4,"type":"malum:earthen"}]}
+malum:spirit_repair/catalyst_lobber_restoration	malum:spirit_repair	-	repairMaterial=malum:malignant_lead*8 + validItems=malum:catalyst_lobber	{"spirits":[{"count":8,"type":"malum:eldritch"},{"count":8,"type":"malum:infernal"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_repair/copper_restoration	malum:spirit_repair	-	repairMaterial=#c:ingots/copper*2 + validItems=malum:copper_impetus	{"spirits":[{"count":6,"type":"malum:earthen"}]}
+malum:spirit_repair/diamond_restoration	malum:spirit_repair	-	repairMaterial=#c:gems/diamond*2 + validItems=minecraft:diamond_sword + validItems=minecraft:diamond_shovel + validItems=minecraft:diamond_pickaxe + validItems=minecraft:diamond_axe + validItems=minecraft:diamond_hoe + validItems=minecraft:diamond_helmet + validItems=minecraft:diamond_chestplate + validItems=minecraft:diamond_leggings + validItems=minecraft:diamond_boots + validItems=farmersdelight:diamond_knife	{"spirits":[{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:earthen"}]}
+malum:spirit_repair/erosion_scepter_restoration	malum:spirit_repair	-	repairMaterial=malum:void_salts*8 + validItems=malum:erosion_scepter	{"spirits":[{"count":16,"type":"malum:eldritch"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:aqueous"}]}
+malum:spirit_repair/flint_restoration	malum:spirit_repair	-	repairMaterial=minecraft:flint*2 + validItems=minecraft:flint_and_steel + validItems=farmersdelight:flint_knife	{"spirits":[{"count":4,"type":"malum:earthen"}]}
+malum:spirit_repair/fractured_aluminum_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_aluminum_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_cobalt_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_cobalt_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_copper_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_copper_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_gold_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_gold_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_iron_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_iron_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_lead_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_lead_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_nickel_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_nickel_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_osmium_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_osmium_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_silver_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_silver_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_tin_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_tin_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_uranium_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_uranium_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/fractured_zinc_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:cthonic_gold_fragment*2 + validItems=malum:fractured_zinc_impetus	{"spirits":[{"count":8,"type":"malum:aqueous"},{"count":8,"type":"malum:infernal"}]}
+malum:spirit_repair/gold_restoration	malum:spirit_repair	-	repairMaterial=#c:ingots/gold*2 + validItems=minecraft:golden_sword + validItems=minecraft:golden_shovel + validItems=minecraft:golden_pickaxe + validItems=minecraft:golden_axe + validItems=minecraft:golden_hoe + validItems=minecraft:golden_helmet + validItems=minecraft:golden_chestplate + validItems=minecraft:golden_leggings + validItems=minecraft:golden_boots + validItems=farmersdelight:golden_knife	{"spirits":[{"count":8,"type":"malum:arcane"}]}
+malum:spirit_repair/iron_restoration	malum:spirit_repair	-	repairMaterial=#c:ingots/iron*2 + validItems=malum:crude_scythe + validItems=minecraft:iron_sword + validItems=minecraft:iron_shovel + validItems=minecraft:iron_pickaxe + validItems=minecraft:iron_axe + validItems=minecraft:iron_hoe + validItems=minecraft:iron_helmet + validItems=minecraft:iron_chestplate + validItems=minecraft:iron_leggings + validItems=minecraft:iron_boots + validItems=farmersdelight:iron_knife + validItems=malum:iron_impetus	{"spirits":[{"count":8,"type":"malum:earthen"}]}
+malum:spirit_repair/mace_restoration	malum:spirit_repair	-	repairMaterial=minecraft:wind_charge*8 + validItems=minecraft:mace	{"spirits":[{"count":16,"type":"malum:aerial"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_repair/malignant_stronghold_armor_restoration	malum:spirit_repair	-	repairMaterial=malum:malignant_pewter_plating*2 + validItems=malum:malignant_stronghold_helmet + validItems=malum:malignant_stronghold_chestplate + validItems=malum:malignant_stronghold_leggings + validItems=malum:malignant_stronghold_boots	{"spirits":[{"count":16,"type":"malum:eldritch"},{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:earthen"}]}
+malum:spirit_repair/malignant_weapon_restoration	malum:spirit_repair	-	repairMaterial=malum:malignant_pewter_ingot + validItems=malum:weight_of_worlds + validItems=malum:edge_of_deliverance	{"spirits":[{"count":16,"type":"malum:eldritch"},{"count":16,"type":"malum:wicked"},{"count":16,"type":"malum:earthen"}]}
+malum:spirit_repair/mnemonic_hex_staff_restoration	malum:spirit_repair	-	repairMaterial=malum:mnemonic_fragment*8 + validItems=malum:mnemonic_hex_staff	{"spirits":[{"count":8,"type":"malum:eldritch"},{"count":8,"type":"malum:aerial"},{"count":8,"type":"malum:aqueous"}]}
+malum:spirit_repair/netherite_restoration	malum:spirit_repair	-	repairMaterial=#c:ingots/netherite + validItems=minecraft:netherite_sword + validItems=minecraft:netherite_shovel + validItems=minecraft:netherite_pickaxe + validItems=minecraft:netherite_axe + validItems=minecraft:netherite_hoe + validItems=minecraft:netherite_helmet + validItems=minecraft:netherite_chestplate + validItems=minecraft:netherite_leggings + validItems=minecraft:netherite_boots + validItems=farmersdelight:netherite_knife	{"spirits":[{"count":16,"type":"malum:infernal"},{"count":16,"type":"malum:arcane"},{"count":16,"type":"malum:earthen"}]}
+malum:spirit_repair/soul_hunter_armor_restoration	malum:spirit_repair	-	repairMaterial=malum:soulwoven_silk*2 + validItems=malum:soul_hunter_cloak + validItems=malum:soul_hunter_robe + validItems=malum:soul_hunter_leggings + validItems=malum:soul_hunter_boots	{"spirits":[{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:aerial"}]}
+malum:spirit_repair/soul_stained_steel_armor_restoration	malum:spirit_repair	-	repairMaterial=malum:soul_stained_steel_plating*3 + validItems=malum:soul_stained_steel_helmet + validItems=malum:soul_stained_steel_chestplate + validItems=malum:soul_stained_steel_leggings + validItems=malum:soul_stained_steel_boots	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"},{"count":4,"type":"malum:earthen"}]}
+malum:spirit_repair/soul_stained_steel_restoration	malum:spirit_repair	-	repairMaterial=malum:soul_stained_steel_ingot*2 + validItems=malum:soul_stained_steel_scythe + validItems=malum:soul_stained_steel_sword + validItems=malum:soul_stained_steel_axe + validItems=malum:soul_stained_steel_pickaxe + validItems=malum:soul_stained_steel_shovel + validItems=malum:soul_stained_steel_hoe + validItems=malum:soul_stained_steel_knife	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"},{"count":4,"type":"malum:earthen"}]}
+malum:spirit_repair/stone_restoration	malum:spirit_repair	-	repairMaterial=#minecraft:stone_tool_materials*2 + validItems=minecraft:stone_sword + validItems=minecraft:stone_shovel + validItems=minecraft:stone_pickaxe + validItems=minecraft:stone_axe + validItems=minecraft:stone_hoe	{"spirits":[{"count":4,"type":"malum:earthen"}]}
+malum:spirit_repair/sundering_anchor_restoration	malum:spirit_repair	-	repairMaterial=malum:living_flesh*8 + validItems=malum:sundering_anchor	{"spirits":[{"count":32,"type":"malum:eldritch"},{"count":32,"type":"malum:arcane"},{"count":32,"type":"malum:aqueous"}]}
+malum:spirit_repair/trident_restoration	malum:spirit_repair	-	repairMaterial=minecraft:prismarine_crystals*8 + validItems=minecraft:trident	{"spirits":[{"count":16,"type":"malum:aqueous"},{"count":16,"type":"malum:arcane"}]}
+malum:spirit_repair/tyrving_restoration	malum:spirit_repair	-	repairMaterial=minecraft:obsidian*2 + validItems=malum:tyrving	{"spirits":[{"count":16,"type":"malum:wicked"},{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:earthen"},{"count":4,"type":"malum:eldritch"}]}
+malum:spirit_repair/unwinding_chaos_restoration	malum:spirit_repair	-	repairMaterial=malum:auric_embers*8 + validItems=malum:unwinding_chaos	{"spirits":[{"count":32,"type":"malum:eldritch"},{"count":32,"type":"malum:infernal"},{"count":32,"type":"malum:aqueous"}]}
+malum:spirit_repair/wooden_restoration	malum:spirit_repair	-	repairMaterial=#minecraft:planks*4 + validItems=minecraft:bow + validItems=minecraft:crossbow + validItems=minecraft:wooden_sword + validItems=minecraft:wooden_shovel + validItems=minecraft:wooden_pickaxe + validItems=minecraft:wooden_axe + validItems=minecraft:wooden_hoe	{"spirits":[{"count":4,"type":"malum:sacred"},{"count":4,"type":"malum:earthen"}]}
+malum:spirit_repair/zephyr_impetus_restoration	malum:spirit_repair	-	repairMaterial=malum:wind_nucleus*4 + validItems=malum:fractured_zephyr_impetus	{"spirits":[{"count":8,"type":"malum:arcane"},{"count":8,"type":"malum:aerial"}]}
+malum:spirit_transmutation/andesite_from_tuff	malum:unchained_transmutation	minecraft:andesite*1	input=minecraft:tuff	-
+malum:spirit_transmutation/blighted_earth_from_ice	malum:unchained_transmutation	malum:blighted_earth*1	input=minecraft:ice	-
+malum:spirit_transmutation/blighted_earth_from_moss_block	malum:unchained_transmutation	malum:blighted_earth*1	input=minecraft:moss_block	-
+malum:spirit_transmutation/blighted_earth_from_sand	malum:unchained_transmutation	malum:blighted_earth*1	input=minecraft:sand	-
+malum:spirit_transmutation/blighted_earth_from_soul_sand	malum:unchained_transmutation	malum:blighted_earth*1	input=minecraft:soul_sand	-
+malum:spirit_transmutation/calcite_from_snow_block	malum:unchained_transmutation	minecraft:calcite*1	input=minecraft:snow_block	-
+malum:spirit_transmutation/clay_from_mud	malum:unchained_transmutation	minecraft:clay*1	input=minecraft:mud	-
+malum:spirit_transmutation/cobblestone_from_stone	malum:unchained_transmutation	minecraft:cobblestone*1	input=minecraft:stone	-
+malum:spirit_transmutation/diorite_from_calcite	malum:unchained_transmutation	minecraft:diorite*1	input=minecraft:calcite	-
+malum:spirit_transmutation/dripstone_block_from_packed_mud	malum:unchained_transmutation	minecraft:dripstone_block*1	input=minecraft:packed_mud	-
+malum:spirit_transmutation/granite_from_dripstone_block	malum:unchained_transmutation	minecraft:granite*1	input=minecraft:dripstone_block	-
+malum:spirit_transmutation/grass_block_from_rooted_dirt	malum:unchained_transmutation	minecraft:grass_block*1	input=minecraft:rooted_dirt	-
+malum:spirit_transmutation/gravel_from_andesite	malum:unchained_transmutation	minecraft:gravel*1	input=minecraft:andesite	-
+malum:spirit_transmutation/gravel_from_cobblestone	malum:unchained_transmutation	minecraft:gravel*1	input=minecraft:cobblestone	-
+malum:spirit_transmutation/gravel_from_diorite	malum:unchained_transmutation	minecraft:gravel*1	input=minecraft:diorite	-
+malum:spirit_transmutation/gravel_from_granite	malum:unchained_transmutation	minecraft:gravel*1	input=minecraft:granite	-
+malum:spirit_transmutation/ice_from_prismarine	malum:unchained_transmutation	minecraft:ice*1	input=minecraft:prismarine	-
+malum:spirit_transmutation/magma_block_from_basalt	malum:unchained_transmutation	minecraft:magma_block*1	input=minecraft:basalt	-
+malum:spirit_transmutation/moss_block_from_grass_block	malum:unchained_transmutation	minecraft:moss_block*1	input=minecraft:grass_block	-
+malum:spirit_transmutation/netherrack_from_magma_block	malum:unchained_transmutation	minecraft:netherrack*1	input=minecraft:magma_block	-
+malum:spirit_transmutation/prismarine_from_clay	malum:unchained_transmutation	minecraft:prismarine*1	input=minecraft:clay	-
+malum:spirit_transmutation/rooted_dirt_from_dirt	malum:unchained_transmutation	minecraft:rooted_dirt*1	input=minecraft:dirt	-
+malum:spirit_transmutation/sand_from_gravel	malum:unchained_transmutation	minecraft:sand*1	input=minecraft:gravel	-
+malum:spirit_transmutation/soul_sand_from_netherrack	malum:unchained_transmutation	minecraft:soul_sand*1	input=minecraft:netherrack	-
+malum:spirit_transmutation/soulwood/bolted_soulwood_door_soulwood_transmutation	malum:unchained_transmutation	malum:bolted_soulwood_door*1	input=malum:soulwood_door	-
+malum:spirit_transmutation/soulwood/bolted_soulwood_trapdoor_soulwood_transmutation	malum:unchained_transmutation	malum:bolted_soulwood_trapdoor*1	input=malum:bolted_runewood_trapdoor	-
+malum:spirit_transmutation/soulwood/cut_soulwood_planks_soulwood_transmutation	malum:unchained_transmutation	malum:cut_soulwood_planks*1	input=malum:cut_runewood_planks	-
+malum:spirit_transmutation/soulwood/exposed_soulwood_log_soulwood_transmutation	malum:unchained_transmutation	malum:exposed_soulwood_log*1	input=malum:exposed_runewood_log	-
+malum:spirit_transmutation/soulwood/revealed_soulwood_log_soulwood_transmutation	malum:unchained_transmutation	malum:revealed_soulwood_log*1	input=malum:revealed_runewood_log	-
+malum:spirit_transmutation/soulwood/rustic_soulwood_planks_slab_soulwood_transmutation	malum:unchained_transmutation	malum:rustic_soulwood_planks_slab*1	input=malum:rustic_runewood_planks_slab	-
+malum:spirit_transmutation/soulwood/rustic_soulwood_planks_soulwood_transmutation	malum:unchained_transmutation	malum:rustic_soulwood_planks*1	input=malum:rustic_runewood_planks	-
+malum:spirit_transmutation/soulwood/rustic_soulwood_planks_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:rustic_soulwood_planks_stairs*1	input=malum:rustic_runewood_planks_stairs	-
+malum:spirit_transmutation/soulwood/soulwood_beam_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_beam*1	input=malum:runewood_beam	-
+malum:spirit_transmutation/soulwood/soulwood_boards_slab_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_boards_slab*1	input=malum:runewood_boards_slab	-
+malum:spirit_transmutation/soulwood/soulwood_boards_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_boards*1	input=malum:runewood_boards	-
+malum:spirit_transmutation/soulwood/soulwood_boards_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_boards_stairs*1	input=malum:runewood_boards_stairs	-
+malum:spirit_transmutation/soulwood/soulwood_boards_wall_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_boards_wall*1	input=malum:runewood_boards_wall	-
+malum:spirit_transmutation/soulwood/soulwood_door_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_door*1	input=malum:runewood_door	-
+malum:spirit_transmutation/soulwood/soulwood_item_pedestal_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_item_pedestal*1	input=malum:runewood_item_pedestal	-
+malum:spirit_transmutation/soulwood/soulwood_item_stand_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_item_stand*1	input=malum:runewood_item_stand	-
+malum:spirit_transmutation/soulwood/soulwood_leaves_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_leaves*1	input=malum:runewood_leaves	-
+malum:spirit_transmutation/soulwood/soulwood_log_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_log*1	input=malum:runewood_log	-
+malum:spirit_transmutation/soulwood/soulwood_panel_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_panel*1	input=malum:runewood_panel	-
+malum:spirit_transmutation/soulwood/soulwood_planks_button_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks_button*1	input=malum:runewood_planks_button	-
+malum:spirit_transmutation/soulwood/soulwood_planks_fence_gate_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks_fence_gate*1	input=malum:runewood_planks_fence_gate	-
+malum:spirit_transmutation/soulwood/soulwood_planks_fence_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks_fence*1	input=malum:runewood_planks_fence	-
+malum:spirit_transmutation/soulwood/soulwood_planks_pressure_plate_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks_pressure_plate*1	input=malum:runewood_planks_pressure_plate	-
+malum:spirit_transmutation/soulwood/soulwood_planks_slab_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks_slab*1	input=malum:runewood_planks_slab	-
+malum:spirit_transmutation/soulwood/soulwood_planks_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks*1	input=malum:runewood_planks	-
+malum:spirit_transmutation/soulwood/soulwood_planks_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_planks_stairs*1	input=malum:runewood_planks_stairs	-
+malum:spirit_transmutation/soulwood/soulwood_sapling_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_sapling*1	input=malum:runewood_sapling	-
+malum:spirit_transmutation/soulwood/soulwood_sign_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_sign*1	input=malum:runewood_sign	-
+malum:spirit_transmutation/soulwood/soulwood_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood*1	input=malum:runewood	-
+malum:spirit_transmutation/soulwood/soulwood_tiles_slab_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_tiles_slab*1	input=malum:runewood_tiles_slab	-
+malum:spirit_transmutation/soulwood/soulwood_tiles_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_tiles*1	input=malum:runewood_tiles	-
+malum:spirit_transmutation/soulwood/soulwood_tiles_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_tiles_stairs*1	input=malum:runewood_tiles_stairs	-
+malum:spirit_transmutation/soulwood/soulwood_totem_base_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_totem_base*1	input=malum:runewood_totem_base	-
+malum:spirit_transmutation/soulwood/soulwood_trapdoor_soulwood_transmutation	malum:unchained_transmutation	malum:soulwood_trapdoor*1	input=malum:runewood_trapdoor	-
+malum:spirit_transmutation/soulwood/stripped_soulwood_log_soulwood_transmutation	malum:unchained_transmutation	malum:stripped_soulwood_log*1	input=malum:stripped_runewood_log	-
+malum:spirit_transmutation/soulwood/stripped_soulwood_soulwood_transmutation	malum:unchained_transmutation	malum:stripped_soulwood*1	input=malum:stripped_runewood	-
+malum:spirit_transmutation/soulwood/vertical_rustic_soulwood_planks_slab_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_rustic_soulwood_planks_slab*1	input=malum:vertical_rustic_runewood_planks_slab	-
+malum:spirit_transmutation/soulwood/vertical_rustic_soulwood_planks_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_rustic_soulwood_planks*1	input=malum:vertical_rustic_runewood_planks	-
+malum:spirit_transmutation/soulwood/vertical_rustic_soulwood_planks_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_rustic_soulwood_planks_stairs*1	input=malum:vertical_rustic_runewood_planks_stairs	-
+malum:spirit_transmutation/soulwood/vertical_soulwood_boards_slab_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_soulwood_boards_slab*1	input=malum:vertical_runewood_boards_slab	-
+malum:spirit_transmutation/soulwood/vertical_soulwood_boards_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_soulwood_boards*1	input=malum:vertical_runewood_boards	-
+malum:spirit_transmutation/soulwood/vertical_soulwood_boards_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_soulwood_boards_stairs*1	input=malum:vertical_runewood_boards_stairs	-
+malum:spirit_transmutation/soulwood/vertical_soulwood_planks_slab_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_soulwood_planks_slab*1	input=malum:vertical_runewood_planks_slab	-
+malum:spirit_transmutation/soulwood/vertical_soulwood_planks_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_soulwood_planks*1	input=malum:vertical_runewood_planks	-
+malum:spirit_transmutation/soulwood/vertical_soulwood_planks_stairs_soulwood_transmutation	malum:unchained_transmutation	malum:vertical_soulwood_planks_stairs*1	input=malum:vertical_runewood_planks_stairs	-
+malum:spirit_transmutation/tuff_from_deepslate	malum:unchained_transmutation	minecraft:tuff*1	input=minecraft:deepslate	-
+malum:stripped_runewood	minecraft:crafting_shaped	malum:stripped_runewood*3	4×(malum:stripped_runewood_log)	-
+malum:stripped_soulwood	minecraft:crafting_shaped	malum:stripped_soulwood*3	4×(malum:stripped_soulwood_log)	-
+malum:tainted_rock_bricks_from_small_tainted_rock_bricks	minecraft:crafting_shaped	malum:tainted_rock_bricks*4	4×(malum:small_tainted_rock_bricks)	-
+malum:tainted_rock_bricks_from_tainted_rock	minecraft:crafting_shaped	malum:tainted_rock_bricks*4	4×(malum:tainted_rock)	-
+malum:tainted_rock_bricks_slab	minecraft:crafting_shaped	malum:tainted_rock_bricks_slab*6	3×(malum:tainted_rock_bricks)	-
+malum:tainted_rock_bricks_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_bricks_slab*2	ingredient=malum:tainted_rock	-
+malum:tainted_rock_bricks_slab_stonecutting_from_tainted_rock_bricks	minecraft:stonecutting	malum:tainted_rock_bricks_slab*2	ingredient=malum:tainted_rock_bricks	-
+malum:tainted_rock_bricks_stairs	minecraft:crafting_shaped	malum:tainted_rock_bricks_stairs*4	6×(malum:tainted_rock_bricks)	-
+malum:tainted_rock_bricks_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_bricks_stairs*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_bricks_stairs_stonecutting_from_tainted_rock_bricks	minecraft:stonecutting	malum:tainted_rock_bricks_stairs*1	ingredient=malum:tainted_rock_bricks	-
+malum:tainted_rock_bricks_stonecutting_from_small_tainted_rock_bricks	minecraft:stonecutting	malum:tainted_rock_bricks*1	ingredient=malum:small_tainted_rock_bricks	-
+malum:tainted_rock_bricks_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_bricks*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_bricks_wall	minecraft:crafting_shaped	malum:tainted_rock_bricks_wall*6	6×(malum:tainted_rock_bricks)	-
+malum:tainted_rock_bricks_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_bricks_wall*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_bricks_wall_stonecutting_from_tainted_rock_bricks	minecraft:stonecutting	malum:tainted_rock_bricks_wall*1	ingredient=malum:tainted_rock_bricks	-
+malum:tainted_rock_button	minecraft:crafting_shapeless	malum:tainted_rock_button*1	ingredients=malum:tainted_rock	-
+malum:tainted_rock_button_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_button*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_column	minecraft:crafting_shaped	malum:tainted_rock_column*3	3×(malum:tainted_rock)	-
+malum:tainted_rock_column_cap	minecraft:crafting_shaped	malum:tainted_rock_column_cap*2	1×(malum:polished_tainted_rock) + 1×(malum:tainted_rock_column)	-
+malum:tainted_rock_column_cap_stonecutting_from_polished_tainted_rock	minecraft:stonecutting	malum:tainted_rock_column_cap*1	ingredient=malum:polished_tainted_rock	-
+malum:tainted_rock_column_cap_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_column_cap*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_column_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_column*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_item_pedestal	minecraft:crafting_shaped	malum:tainted_rock_item_pedestal*1	1×(malum:tainted_rock) + 6×(malum:tainted_rock_slab)	-
+malum:tainted_rock_item_pedestal_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_item_pedestal*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_item_stand	minecraft:crafting_shaped	malum:tainted_rock_item_stand*2	3×(malum:tainted_rock) + 3×(malum:tainted_rock_slab)	-
+malum:tainted_rock_item_stand_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_item_stand*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_pressure_plate	minecraft:crafting_shaped	malum:tainted_rock_pressure_plate*1	2×(malum:tainted_rock)	-
+malum:tainted_rock_pressure_plate_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_pressure_plate*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_slab	minecraft:crafting_shaped	malum:tainted_rock_slab*6	3×(malum:tainted_rock)	-
+malum:tainted_rock_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_slab*2	ingredient=malum:tainted_rock	-
+malum:tainted_rock_stairs	minecraft:crafting_shaped	malum:tainted_rock_stairs*4	6×(malum:tainted_rock)	-
+malum:tainted_rock_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_stairs*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_tiles_from_tainted_rock_bricks	minecraft:crafting_shaped	malum:tainted_rock_tiles*4	4×(malum:tainted_rock_bricks)	-
+malum:tainted_rock_tiles_slab	minecraft:crafting_shaped	malum:tainted_rock_tiles_slab*6	3×(malum:tainted_rock_tiles)	-
+malum:tainted_rock_tiles_slab_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_tiles_slab*2	ingredient=malum:tainted_rock	-
+malum:tainted_rock_tiles_slab_stonecutting_from_tainted_rock_tiles	minecraft:stonecutting	malum:tainted_rock_tiles_slab*2	ingredient=malum:tainted_rock_tiles	-
+malum:tainted_rock_tiles_stairs	minecraft:crafting_shaped	malum:tainted_rock_tiles_stairs*4	6×(malum:tainted_rock_tiles)	-
+malum:tainted_rock_tiles_stairs_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_tiles_stairs*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_tiles_stairs_stonecutting_from_tainted_rock_tiles	minecraft:stonecutting	malum:tainted_rock_tiles_stairs*1	ingredient=malum:tainted_rock_tiles	-
+malum:tainted_rock_tiles_stonecutting_from_tainted_rock_bricks	minecraft:stonecutting	malum:tainted_rock_tiles*1	ingredient=malum:tainted_rock_bricks	-
+malum:tainted_rock_tiles_wall	minecraft:crafting_shaped	malum:tainted_rock_tiles_wall*6	6×(malum:tainted_rock_tiles)	-
+malum:tainted_rock_tiles_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_tiles_wall*1	ingredient=malum:tainted_rock	-
+malum:tainted_rock_tiles_wall_stonecutting_from_tainted_rock_tiles	minecraft:stonecutting	malum:tainted_rock_tiles_wall*1	ingredient=malum:tainted_rock_tiles	-
+malum:tainted_rock_wall	minecraft:crafting_shaped	malum:tainted_rock_wall*6	6×(malum:tainted_rock)	-
+malum:tainted_rock_wall_stonecutting_from_tainted_rock	minecraft:stonecutting	malum:tainted_rock_wall*1	ingredient=malum:tainted_rock	-
+malum:tconstruct/smeltery/melting/aluminum_node	tconstruct:melting	tconstruct:molten_aluminum*60	ingredient=malum:aluminum_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/cobalt_node	tconstruct:melting	tconstruct:molten_cobalt*60	ingredient=malum:cobalt_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/copper_node	tconstruct:melting	tconstruct:molten_copper*60	ingredient=malum:copper_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/gold_node	tconstruct:melting	tconstruct:molten_gold*60	ingredient=malum:gold_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/iron_node	tconstruct:melting	tconstruct:molten_iron*60	ingredient=malum:iron_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/lead_node	tconstruct:melting	tconstruct:molten_lead*60	ingredient=malum:lead_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/nickel_node	tconstruct:melting	tconstruct:molten_nickel*60	ingredient=malum:nickel_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/osmium_node	tconstruct:melting	tconstruct:molten_osmium*60	ingredient=malum:osmium_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/silver_node	tconstruct:melting	tconstruct:molten_silver*60	ingredient=malum:silver_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/tin_node	tconstruct:melting	tconstruct:molten_tin*60	ingredient=malum:tin_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/uranium_node	tconstruct:melting	tconstruct:molten_uranium*60	ingredient=malum:uranium_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:tconstruct/smeltery/melting/zinc_node	tconstruct:melting	tconstruct:molten_zinc*60	ingredient=malum:zinc_node	{"neoforge:conditions":[{"modid":"tconstruct","type":"neoforge:mod_loaded"}]}
+malum:the_device	minecraft:crafting_shaped	malum:the_device*1	5×(malum:twisted_rock) + 4×(malum:tainted_rock)	-
+malum:tin_from_node_blasting	malum:node_blasting	#c:nuggets/tin*1	ingredient=malum:tin_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/tin","type":"neoforge:tag_empty"}}]}
+malum:tin_from_node_smelting	malum:node_smelting	#c:nuggets/tin*1	ingredient=malum:tin_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/tin","type":"neoforge:tag_empty"}}]}
+malum:torch_from_blazing_quartz	minecraft:crafting_shaped	minecraft:torch*6	1×(malum:blazing_quartz) + 1×(minecraft:stick)	-
+malum:totemic_staff	minecraft:crafting_shaped	malum:totemic_staff*1	2×(#c:rods/wooden) + 1×(#malum:runewood_planks)	-
+malum:trans_prideweave	minecraft:crafting_shapeless	malum:trans_prideweave*1	ingredients=malum:esoteric_spool + ingredients=minecraft:egg	-
+malum:twisted_rock_bricks_from_small_twisted_rock_bricks	minecraft:crafting_shaped	malum:twisted_rock_bricks*4	4×(malum:small_twisted_rock_bricks)	-
+malum:twisted_rock_bricks_from_twisted_rock	minecraft:crafting_shaped	malum:twisted_rock_bricks*4	4×(malum:twisted_rock)	-
+malum:twisted_rock_bricks_slab	minecraft:crafting_shaped	malum:twisted_rock_bricks_slab*6	3×(malum:twisted_rock_bricks)	-
+malum:twisted_rock_bricks_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_bricks_slab*2	ingredient=malum:twisted_rock	-
+malum:twisted_rock_bricks_slab_stonecutting_from_twisted_rock_bricks	minecraft:stonecutting	malum:twisted_rock_bricks_slab*2	ingredient=malum:twisted_rock_bricks	-
+malum:twisted_rock_bricks_stairs	minecraft:crafting_shaped	malum:twisted_rock_bricks_stairs*4	6×(malum:twisted_rock_bricks)	-
+malum:twisted_rock_bricks_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_bricks_stairs*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_bricks_stairs_stonecutting_from_twisted_rock_bricks	minecraft:stonecutting	malum:twisted_rock_bricks_stairs*1	ingredient=malum:twisted_rock_bricks	-
+malum:twisted_rock_bricks_stonecutting_from_small_twisted_rock_bricks	minecraft:stonecutting	malum:twisted_rock_bricks*1	ingredient=malum:small_twisted_rock_bricks	-
+malum:twisted_rock_bricks_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_bricks*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_bricks_wall	minecraft:crafting_shaped	malum:twisted_rock_bricks_wall*6	6×(malum:twisted_rock_bricks)	-
+malum:twisted_rock_bricks_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_bricks_wall*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_bricks_wall_stonecutting_from_twisted_rock_bricks	minecraft:stonecutting	malum:twisted_rock_bricks_wall*1	ingredient=malum:twisted_rock_bricks	-
+malum:twisted_rock_button	minecraft:crafting_shapeless	malum:twisted_rock_button*1	ingredients=malum:twisted_rock	-
+malum:twisted_rock_button_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_button*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_column	minecraft:crafting_shaped	malum:twisted_rock_column*3	3×(malum:twisted_rock)	-
+malum:twisted_rock_column_cap	minecraft:crafting_shaped	malum:twisted_rock_column_cap*2	1×(malum:polished_twisted_rock) + 1×(malum:twisted_rock_column)	-
+malum:twisted_rock_column_cap_stonecutting_from_polished_twisted_rock	minecraft:stonecutting	malum:twisted_rock_column_cap*1	ingredient=malum:polished_twisted_rock	-
+malum:twisted_rock_column_cap_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_column_cap*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_column_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_column*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_item_pedestal	minecraft:crafting_shaped	malum:twisted_rock_item_pedestal*1	1×(malum:twisted_rock) + 6×(malum:twisted_rock_slab)	-
+malum:twisted_rock_item_pedestal_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_item_pedestal*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_item_stand	minecraft:crafting_shaped	malum:twisted_rock_item_stand*2	3×(malum:twisted_rock) + 3×(malum:twisted_rock_slab)	-
+malum:twisted_rock_item_stand_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_item_stand*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_pressure_plate	minecraft:crafting_shaped	malum:twisted_rock_pressure_plate*1	2×(malum:twisted_rock)	-
+malum:twisted_rock_pressure_plate_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_pressure_plate*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_slab	minecraft:crafting_shaped	malum:twisted_rock_slab*6	3×(malum:twisted_rock)	-
+malum:twisted_rock_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_slab*2	ingredient=malum:twisted_rock	-
+malum:twisted_rock_stairs	minecraft:crafting_shaped	malum:twisted_rock_stairs*4	6×(malum:twisted_rock)	-
+malum:twisted_rock_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_stairs*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_tiles_from_twisted_rock_bricks	minecraft:crafting_shaped	malum:twisted_rock_tiles*4	4×(malum:twisted_rock_bricks)	-
+malum:twisted_rock_tiles_slab	minecraft:crafting_shaped	malum:twisted_rock_tiles_slab*6	3×(malum:twisted_rock_tiles)	-
+malum:twisted_rock_tiles_slab_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_tiles_slab*2	ingredient=malum:twisted_rock	-
+malum:twisted_rock_tiles_slab_stonecutting_from_twisted_rock_tiles	minecraft:stonecutting	malum:twisted_rock_tiles_slab*2	ingredient=malum:twisted_rock_tiles	-
+malum:twisted_rock_tiles_stairs	minecraft:crafting_shaped	malum:twisted_rock_tiles_stairs*4	6×(malum:twisted_rock_tiles)	-
+malum:twisted_rock_tiles_stairs_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_tiles_stairs*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_tiles_stairs_stonecutting_from_twisted_rock_tiles	minecraft:stonecutting	malum:twisted_rock_tiles_stairs*1	ingredient=malum:twisted_rock_tiles	-
+malum:twisted_rock_tiles_stonecutting_from_twisted_rock_bricks	minecraft:stonecutting	malum:twisted_rock_tiles*1	ingredient=malum:twisted_rock_bricks	-
+malum:twisted_rock_tiles_wall	minecraft:crafting_shaped	malum:twisted_rock_tiles_wall*6	6×(malum:twisted_rock_tiles)	-
+malum:twisted_rock_tiles_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_tiles_wall*1	ingredient=malum:twisted_rock	-
+malum:twisted_rock_tiles_wall_stonecutting_from_twisted_rock_tiles	minecraft:stonecutting	malum:twisted_rock_tiles_wall*1	ingredient=malum:twisted_rock_tiles	-
+malum:twisted_rock_wall	minecraft:crafting_shaped	malum:twisted_rock_wall*6	6×(malum:twisted_rock)	-
+malum:twisted_rock_wall_stonecutting_from_twisted_rock	minecraft:stonecutting	malum:twisted_rock_wall*1	ingredient=malum:twisted_rock	-
+malum:uranium_from_node_blasting	malum:node_blasting	#c:nuggets/uranium*1	ingredient=malum:uranium_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/uranium","type":"neoforge:tag_empty"}}]}
+malum:uranium_from_node_smelting	malum:node_smelting	#c:nuggets/uranium*1	ingredient=malum:uranium_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/uranium","type":"neoforge:tag_empty"}}]}
+malum:vertical_runewood_boards_from_runewood_boards	minecraft:crafting_shaped	malum:vertical_runewood_boards*4	4×(malum:runewood_boards)	-
+malum:vertical_runewood_boards_slab	minecraft:crafting_shaped	malum:vertical_runewood_boards_slab*6	3×(malum:vertical_runewood_boards)	-
+malum:vertical_runewood_boards_stairs	minecraft:crafting_shaped	malum:vertical_runewood_boards_stairs*4	6×(malum:vertical_runewood_boards)	-
+malum:vertical_runewood_planks_from_runewood_planks	minecraft:crafting_shaped	malum:vertical_runewood_planks*4	4×(malum:runewood_planks)	-
+malum:vertical_runewood_planks_slab	minecraft:crafting_shaped	malum:vertical_runewood_planks_slab*6	3×(malum:vertical_runewood_planks)	-
+malum:vertical_runewood_planks_stairs	minecraft:crafting_shaped	malum:vertical_runewood_planks_stairs*4	6×(malum:vertical_runewood_planks)	-
+malum:vertical_rustic_runewood_planks_from_rustic_runewood_planks	minecraft:crafting_shaped	malum:vertical_rustic_runewood_planks*4	4×(malum:rustic_runewood_planks)	-
+malum:vertical_rustic_runewood_planks_from_vertical_runewood_planks	minecraft:crafting_shaped	malum:vertical_rustic_runewood_planks*5	5×(malum:vertical_runewood_planks)	-
+malum:vertical_rustic_runewood_planks_slab	minecraft:crafting_shaped	malum:vertical_rustic_runewood_planks_slab*6	3×(malum:vertical_rustic_runewood_planks)	-
+malum:vertical_rustic_runewood_planks_stairs	minecraft:crafting_shaped	malum:vertical_rustic_runewood_planks_stairs*4	6×(malum:vertical_rustic_runewood_planks)	-
+malum:vertical_rustic_soulwood_planks_from_rustic_soulwood_planks	minecraft:crafting_shaped	malum:vertical_rustic_soulwood_planks*4	4×(malum:rustic_soulwood_planks)	-
+malum:vertical_rustic_soulwood_planks_from_vertical_soulwood_planks	minecraft:crafting_shaped	malum:vertical_rustic_soulwood_planks*5	5×(malum:vertical_soulwood_planks)	-
+malum:vertical_rustic_soulwood_planks_slab	minecraft:crafting_shaped	malum:vertical_rustic_soulwood_planks_slab*6	3×(malum:vertical_rustic_soulwood_planks)	-
+malum:vertical_rustic_soulwood_planks_stairs	minecraft:crafting_shaped	malum:vertical_rustic_soulwood_planks_stairs*4	6×(malum:vertical_rustic_soulwood_planks)	-
+malum:vertical_soulwood_boards_from_soulwood_boards	minecraft:crafting_shaped	malum:vertical_soulwood_boards*4	4×(malum:soulwood_boards)	-
+malum:vertical_soulwood_boards_slab	minecraft:crafting_shaped	malum:vertical_soulwood_boards_slab*6	3×(malum:vertical_soulwood_boards)	-
+malum:vertical_soulwood_boards_stairs	minecraft:crafting_shaped	malum:vertical_soulwood_boards_stairs*4	6×(malum:vertical_soulwood_boards)	-
+malum:vertical_soulwood_planks_from_soulwood_planks	minecraft:crafting_shaped	malum:vertical_soulwood_planks*4	4×(malum:soulwood_planks)	-
+malum:vertical_soulwood_planks_slab	minecraft:crafting_shaped	malum:vertical_soulwood_planks_slab*6	3×(malum:vertical_soulwood_planks)	-
+malum:vertical_soulwood_planks_stairs	minecraft:crafting_shaped	malum:vertical_soulwood_planks_stairs*4	6×(malum:vertical_soulwood_planks)	-
+malum:void_favor/anomalous_design	malum:void_favor	malum:anomalous_design*1	input=#c:storage_blocks/iron	-
+malum:void_favor/auric_embers	malum:void_favor	malum:auric_embers*1	input=minecraft:blaze_powder	-
+malum:void_favor/encyclopedia_esoterica	malum:void_favor	malum:encyclopedia_esoterica*1	input=malum:encyclopedia_arcana	-
+malum:void_favor/fused_consciousness	malum:void_favor	malum:fused_consciousness*1	input=malum:complete_design	-
+malum:void_favor/malignant_lead	malum:void_favor	malum:malignant_lead*1	input=malum:cthonic_gold	-
+malum:void_favor/mnemonic_fragment	malum:void_favor	malum:mnemonic_fragment*1	input=malum:refined_brilliance	-
+malum:void_favor/mnemonic_fragment_from_cluster	malum:void_favor	malum:mnemonic_fragment*2	input=malum:raw_brilliance	-
+malum:void_favor/music_disc_aesthetica	malum:void_favor	malum:music_disc_aesthetica*1	input=malum:music_disc_arcane_elegy	-
+malum:void_favor/null_slate	malum:void_favor	malum:null_slate*1	input=malum:refined_soulstone	-
+malum:void_favor/raw_soulstone	malum:void_favor	malum:raw_soulstone*1	input=#malum:void_soulstone_material	-
+malum:void_favor/the_vessel	malum:void_favor	malum:the_vessel*1	input=malum:the_device	-
+malum:void_favor/tophat	malum:void_favor	malum:tophat*1	input=minecraft:black_wool	-
+malum:void_favor/void_salts	malum:void_favor	malum:void_salts*1	input=malum:hex_ash	-
+malum:void_salts_from_block	minecraft:crafting_shapeless	malum:void_salts*9	ingredients=malum:block_of_void_salts	-
+malum:warp_flux_from_block	minecraft:crafting_shapeless	malum:warp_flux*9	ingredients=malum:block_of_warp_flux	-
+malum:weavers_workbench	minecraft:crafting_shaped	malum:weavers_workbench*1	4×(#malum:runewood_planks) + 1×(malum:hex_ash) + 1×(malum:hallowed_gold_ingot)	-
+malum:zinc_from_node_blasting	malum:node_blasting	#c:nuggets/zinc*1	ingredient=malum:zinc_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/zinc","type":"neoforge:tag_empty"}}]}
+malum:zinc_from_node_smelting	malum:node_smelting	#c:nuggets/zinc*1	ingredient=malum:zinc_node	{"experience":0.25,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/zinc","type":"neoforge:tag_empty"}}]}
+malum:zombie_head_from_grim_talc	minecraft:crafting_shaped	minecraft:zombie_head*1	1×(malum:grim_talc) + 8×(minecraft:rotten_flesh)	-
+minecraft:comparator	minecraft:crafting_shaped	minecraft:comparator*1	3×(minecraft:redstone_torch) + 3×(minecraft:stone) + 1×(#c:gems/quartz)	-
+minecraft:daylight_detector	minecraft:crafting_shaped	minecraft:daylight_detector*1	3×(minecraft:glass) + 3×(#c:gems/quartz) + 3×(#minecraft:wooden_slabs)	-
+minecraft:diorite	minecraft:crafting_shaped	minecraft:diorite*2	2×(minecraft:cobblestone) + 2×(#c:gems/quartz)	-
+minecraft:ether_torch_from_stick	minecraft:crafting_shaped	malum:ether_torch*2	1×(#c:rods/wooden) + 1×(malum:ether)	-
+minecraft:granite	minecraft:crafting_shapeless	minecraft:granite*1	ingredients=minecraft:diorite + ingredients=#c:gems/quartz	-
+minecraft:iridescent_ether_torch_from_stick	minecraft:crafting_shaped	malum:iridescent_ether_torch*2	1×(#c:rods/wooden) + 1×(malum:iridescent_ether)	-
+minecraft:lead	minecraft:crafting_shaped	minecraft:lead*2	1×(#c:slime_balls) + 4×(minecraft:string)	-
+minecraft:magma_cream	minecraft:crafting_shapeless	minecraft:magma_cream*1	ingredients=minecraft:blaze_powder + ingredients=#c:slime_balls	-
+minecraft:observer	minecraft:crafting_shaped	minecraft:observer*1	6×(minecraft:cobblestone) + 1×(#c:gems/quartz) + 2×(minecraft:redstone)	-
+minecraft:spirit_crucible/amethyst_shard	malum:spirit_focusing	minecraft:amethyst_shard*4	input=malum:alchemical_impetus	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:arcane"}]}
+minecraft:spirit_crucible/glowstone_dust	malum:spirit_focusing	minecraft:glowstone_dust*8	input=malum:alchemical_impetus	{"spirits":[{"count":1,"type":"malum:infernal"}]}
+minecraft:spirit_crucible/gunpowder	malum:spirit_focusing	minecraft:gunpowder*8	input=malum:alchemical_impetus	{"spirits":[{"count":1,"type":"malum:earthen"}]}
+minecraft:spirit_crucible/prismarine_shard	malum:spirit_focusing	minecraft:prismarine_shard*4	input=malum:alchemical_impetus	{"spirits":[{"count":2,"type":"malum:aqueous"},{"count":2,"type":"malum:arcane"}]}
+minecraft:spirit_crucible/quartz	malum:spirit_focusing	minecraft:quartz*4	input=malum:alchemical_impetus	{"spirits":[{"count":2,"type":"malum:earthen"},{"count":2,"type":"malum:arcane"}]}
+minecraft:spirit_crucible/redstone	malum:spirit_focusing	minecraft:redstone*8	input=malum:alchemical_impetus	{"spirits":[{"count":1,"type":"malum:arcane"}]}
+minecraft:spirit_crucible/wind_charge	malum:spirit_focusing	minecraft:wind_charge*4	input=malum:zephyr_impetus	{"spirits":[{"count":2,"type":"malum:aerial"},{"count":2,"type":"malum:arcane"},{"count":2,"type":"malum:sacred"}]}
+minecraft:sticky_piston	minecraft:crafting_shaped	minecraft:sticky_piston*1	1×(minecraft:piston) + 1×(#c:slime_balls)	-
+minecraft:tainted_ether_brazier	minecraft:crafting_shaped	malum:tainted_ether_brazier*2	3×(malum:tainted_rock) + 2×(#c:rods/wooden) + 1×(malum:ether)	-
+minecraft:tainted_iridescent_ether_brazier	minecraft:crafting_shaped	malum:tainted_iridescent_ether_brazier*2	3×(malum:tainted_rock) + 2×(#c:rods/wooden) + 1×(malum:iridescent_ether)	-
+minecraft:twisted_ether_brazier	minecraft:crafting_shaped	malum:twisted_ether_brazier*2	3×(malum:twisted_rock) + 2×(#c:rods/wooden) + 1×(malum:ether)	-
+minecraft:twisted_iridescent_ether_brazier	minecraft:crafting_shaped	malum:twisted_iridescent_ether_brazier*2	3×(malum:twisted_rock) + 2×(#c:rods/wooden) + 1×(malum:iridescent_ether)	-

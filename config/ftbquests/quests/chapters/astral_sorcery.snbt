@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:amethyst_shard" }
 	id: "544D203000200000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0103000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 12.0d
+			width: 34.2d
+			height: 34.2d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000200001"
-			icon: { id: "minecraft:amethyst_shard" }
+			icon: { id: "astralsorcery:tome" }
 			optional: true
 			rewards: [
 				{ id: "544D903000200001", type: "xp", xp: 2 }
-				{ id: "544DA03000200002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000200002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,262 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0103000002"
+			icon: { id: "astralsorcery:astrolabe" }
+			dependencies: ["544D303000200001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000002", type: "item", item: { id: "astralsorcery:astrolabe", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			id: "544D7C0103000003"
+			icon: { id: "astralsorcery:wand" }
+			dependencies: ["544D7C0103000002"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000003", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000003", type: "item", item: { id: "astralsorcery:wand", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			id: "544D7C0103000004"
+			icon: { id: "astralsorcery:altar_illumination" }
+			dependencies: ["544D7C0103000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000004", type: "item", item: { id: "astralsorcery:altar_illumination", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -3.0d
+			y: 8.1d
+		}
+		{
+			id: "544D7C0103000005"
+			icon: { id: "astralsorcery:lightwell" }
+			dependencies: ["544D7C0103000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000005", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000005", type: "item", item: { id: "astralsorcery:lightwell", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -3.0d
+			y: 10.8d
+		}
+		{
+			id: "544D7C0103000006"
+			icon: { id: "astralsorcery:starmetal_ingot" }
+			dependencies: ["544D7C0103000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000006", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000006", type: "item", item: { id: "astralsorcery:starmetal_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 10.8d
+		}
+		{
+			id: "544D7C0103000007"
+			icon: { id: "astralsorcery:altar_resonance" }
+			dependencies: ["544D7C0103000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000007", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000007", type: "checkmark" }
+			]
+			x: -3.0d
+			y: 13.5d
+		}
+		{
+			id: "544D7C0103000008"
+			icon: { id: "astralsorcery:attunement_altar" }
+			dependencies: ["544D7C0103000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000008", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000008", type: "item", item: { id: "astralsorcery:attunement_altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -11.0d
+			y: 16.2d
+		}
+		{
+			id: "544D7C0103000009"
+			icon: { id: "astralsorcery:lumen_array" }
+			dependencies: ["544D7C0103000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0106000009", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0104000009", type: "item", item: { id: "astralsorcery:lumen_array", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -6.0d
+			y: 16.2d
+		}
+		{
+			id: "544D7C010300000A"
+			icon: { id: "astralsorcery:altar_luminance" }
+			dependencies: ["544D7C0103000007", "544D7C0103000006"]
+			optional: true
+			rewards: [
+				{ id: "544D7C010500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C010600000A", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C010400000A", type: "checkmark" }
+			]
+			x: 1.0d
+			y: 16.2d
+		}
+		{
+			id: "544D7C010300000B"
+			icon: { id: "astralsorcery:iridescent_crystal_pickaxe" }
+			dependencies: ["544D7C010300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C010500000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C010600000B", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C010400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			id: "544D7C010300000C"
+			icon: { id: "astralsorcery:celestial_gateway" }
+			dependencies: ["544D7C010300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C010500000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C010600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C010400000C", type: "checkmark" }
+			]
+			x: 3.6d
+			y: 20.0d
+		}
+		{
+			id: "544D7C010300000D"
+			icon: { id: "astralsorcery:lumen_alchemy_array" }
+			dependencies: ["544D7C010300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C010500000D", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C010600000D", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C010400000D", type: "item", item: { id: "astralsorcery:lumen_alchemy_array", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 7.4d
+			y: 20.0d
+		}
+		{
+			id: "544D7C010300000E"
+			icon: { id: "astralsorcery:artifact" }
+			dependencies: ["544D7C010300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D7C010500000E", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C010600000E", type: "item", item: { id: "minecraft:clock", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C010400000E", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 19.0d
+		}
+		{
+			id: "544D7C010300000F"
+			icon: { id: "astralsorcery:altar_radiance" }
+			dependencies: ["544D7C010300000A", "544D7C0103000009"]
+			optional: true
+			rewards: [
+				{ id: "544D7C010500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C010600000F", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C010400000F", type: "checkmark" }
+			]
+			x: -5.0d
+			y: 21.0d
+		}
+		{
+			id: "544D7C0103000010"
+			icon: { id: "astralsorcery:prism" }
+			dependencies: ["544D7C010300000F", "544D7C010300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000010", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0106000010", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0104000010", type: "checkmark" }
+			]
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			id: "544D7C0103000011"
+			icon: { id: "minecraft:dragon_breath" }
+			dependencies: ["544D7C010300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0105000011", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0106000011", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0104000011", type: "checkmark" }
+			]
+			x: -9.0d
+			y: 24.0d
 		}
 	]
 }

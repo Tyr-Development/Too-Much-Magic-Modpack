@@ -1,25 +1,21 @@
 {
   "schema_version": 1,
-  "coin_emc": 64,
+  "coin_emc": 16,
   "target_efficiency_pct": 80,
   "min_efficiency_pct": 75,
   "max_efficiency_pct": 85,
   "max_price": 2147483647,
   "category_order": {
     "BUY": [
-      "ores",
-      "raw_materials",
-      "food",
-      "artifacts",
-      "relics",
-      "iron_gear"
+      "iron_gear",
+      "ores"
     ],
     "SELL": [
       "ingots",
       "gems",
-      "apotheosis_gems",
+      "plant_products",
       "animal_products",
-      "plant_products"
+      "monster_drops"
     ]
   },
   "dimensions": {
@@ -34,7 +30,7 @@
     "artifacts",
     "reliquified_artifacts"
   ],
-  "notes": "Eligibility tags are reviewed acquisition evidence. Only one ore block per resource, earliest eligible dimension then Deepslate, no raw metal. Source-confirmed relic/artifact mimic stock uses canonical fresh-template EMC policy. Exact provider and gameplay acceptance pending. Thematic relic/artifact merchant gates override alternate natural loot access. Canonical Apotheosis gem sale variants use same-census effective component EMC and verified compressed stack lots, not bare gem items.",
+  "notes": "TMM #523. One reviewed ore per family, earliest eligible dimension then Deepslate. Raw wholesale lots use the native maximum. Prepared food is runtime-only. No ordinary artifacts, relics or component offers. Use exact Apotheosis variant evidence.",
   "dimension_labels": {
     "nether": "Visit the Nether",
     "end": "Visit the End",
@@ -103,27 +99,6 @@
     "occultism:raw_silver",
     "embers:raw_lead"
   ],
-  "relic_theme_gates": {
-    "relics:ghostly_mantle": "nether",
-    "relics:shield_of_retaliation": "nether",
-    "relics:reflective_necklace": "nether",
-    "relics:piglin_mask": "nether",
-    "relics:sphere_of_self_sacrifice": "nether",
-    "artifacts:withered_bracelet": "nether",
-    "artifacts:obsidian_skull": "nether",
-    "artifacts:strider_shoes": "nether",
-    "artifacts:feral_claws": "nether",
-    "artifacts:fire_gauntlet": "nether",
-    "artifacts:flame_pendant": "nether",
-    "relics:chorus_staff": "end",
-    "relics:clot_of_time": "end",
-    "relics:glitchy_mantle": "end",
-    "relics:midnight_mantle": "end",
-    "relics:kinetic_belt": "end",
-    "artifacts:chorus_totem": "end",
-    "artifacts:warp_drive": "end",
-    "artifacts:charm_of_shrinking": "end"
-  },
   "diamond_stock": {
     "tab_uuid": "tmm-generated-buy-enchanted_diamond",
     "items": [
@@ -140,8 +115,59 @@
       4
     ],
     "refresh_game_days": 7,
-    "refresh_when_empty": true,
+    "refresh_when_empty": false,
     "allowed_enchant_namespace": "minecraft",
     "price_basis": "appraised EMC, ordinary 80% BUY efficiency"
-  }
+  },
+  "penny_emc": 1,
+  "fixed_entitlement_prices": {
+    "tyr_progression:curious_scroll_curio": 1024,
+    "tyr_progression:curious_scroll_ring": 768,
+    "tyr_progression:curious_scroll_body": 640,
+    "tyr_progression:curious_scroll_necklace": 640,
+    "tyr_progression:curious_scroll_charm": 640,
+    "tyr_progression:curious_scroll_head": 512,
+    "tyr_progression:curious_scroll_hands": 512,
+    "tyr_progression:curious_scroll_belt": 384,
+    "tyr_progression:curious_scroll_back": 320,
+    "tyr_progression:curious_scroll_feet": 240,
+    "tyr_progression:curious_scroll_bracelet": 160,
+    "tyr_progression:curious_scroll_an_focus": 160,
+    "tyr_progression:curious_scroll_brooch": 96,
+    "tyr_progression:curious_scroll_klein_star": 96,
+    "tyr_progression:curious_scroll_transmutation_tablet": 96,
+    "tyr_progression:curious_scroll_pin": 80,
+    "tyr_progression:curious_scroll_mount": 64,
+    "tyr_progression:curious_scroll_poppet": 32,
+    "tyr_progression:curious_scroll_face": 24,
+    "tyr_progression:curious_scroll_pigment_palette": 24,
+    "tyr_progression:curious_scroll_bundle": 16
+  },
+  "direct_ores": {
+    "diamond": {
+      "drop": "minecraft:diamond",
+      "base_yield_twice": 2
+    },
+    "emerald": {
+      "drop": "minecraft:emerald",
+      "base_yield_twice": 2
+    },
+    "coal": {
+      "drop": "minecraft:coal",
+      "base_yield_twice": 2
+    },
+    "lapis": {
+      "drop": "minecraft:lapis_lazuli",
+      "base_yield_twice": 13
+    },
+    "redstone": {
+      "drop": "minecraft:redstone",
+      "base_yield_twice": 9
+    },
+    "quartz": {
+      "drop": "minecraft:quartz",
+      "base_yield_twice": 2
+    }
+  },
+  "convenience_multiplier": 10
 }

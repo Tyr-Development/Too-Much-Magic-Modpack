@@ -1,0 +1,114 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+enchanted:alder_button	minecraft:crafting_shapeless	enchanted:alder_button*1	ingredients=enchanted:alder_planks	-
+enchanted:alder_fence	minecraft:crafting_shaped	enchanted:alder_fence*3	2×(minecraft:stick) + 4×(enchanted:alder_planks)	-
+enchanted:alder_fence_gate	minecraft:crafting_shaped	enchanted:alder_fence_gate*1	4×(minecraft:stick) + 2×(enchanted:alder_planks)	-
+enchanted:alder_planks	minecraft:crafting_shapeless	enchanted:alder_planks*4	ingredients=#enchanted:alder_logs	-
+enchanted:alder_pressure_plate	minecraft:crafting_shaped	enchanted:alder_pressure_plate*1	2×(enchanted:alder_planks)	-
+enchanted:alder_slab	minecraft:crafting_shaped	enchanted:alder_slab*6	3×(enchanted:alder_planks)	-
+enchanted:alder_stairs	minecraft:crafting_shaped	enchanted:alder_stairs*4	6×(enchanted:alder_planks)	-
+enchanted:altar	minecraft:crafting_shaped	enchanted:altar*1	1×(enchanted:breath_of_the_goddess) + 1×(enchanted:exhale_of_the_horned_one) + 2×(enchanted:rowan_log) + 4×(minecraft:stone_bricks) + 1×(minecraft:potion)	-
+enchanted:anointing_paste	minecraft:crafting_shapeless	enchanted:anointing_paste*1	ingredients=enchanted:water_artichoke_seeds + ingredients=enchanted:mandrake_seeds + ingredients=enchanted:belladonna_seeds + ingredients=enchanted:snowbell_seeds	-
+enchanted:art_of_witchcraft	minecraft:crafting_shapeless	modopedia:book*1	ingredients=minecraft:ink_sac + ingredients=minecraft:book + ingredients=minecraft:feather + ingredients=enchanted:belladonna_seeds	-
+enchanted:arthana	minecraft:crafting_shaped	enchanted:arthana*1	1×(minecraft:emerald) + 1×(minecraft:gold_ingot) + 2×(minecraft:gold_nugget) + 1×(minecraft:stick)	-
+enchanted:attuned_stone	minecraft:crafting_shaped	enchanted:attuned_stone*1	1×(minecraft:diamond) + 1×(minecraft:lava_bucket) + 1×(enchanted:whiff_of_magic)	-
+enchanted:bone_meal	minecraft:crafting_shapeless	minecraft:bone_meal*4	ingredients=enchanted:wood_ash + ingredients=enchanted:wood_ash + ingredients=minecraft:bone	-
+enchanted:bone_needle	minecraft:crafting_shapeless	enchanted:bone_needle*8	ingredients=minecraft:flint + ingredients=minecraft:bone	-
+enchanted:broom	minecraft:crafting_shaped	enchanted:broom*1	3×(enchanted:hawthorn_sapling) + 2×(minecraft:stick)	-
+enchanted:byproduct/breath_of_the_goddess_birch_sapling	enchanted:byproduct	enchanted:breath_of_the_goddess*1	ingredient=minecraft:birch_sapling	-
+enchanted:byproduct/exhale_of_the_horned_one_oak_sapling	enchanted:byproduct	enchanted:exhale_of_the_horned_one*1	ingredient=minecraft:oak_sapling	-
+enchanted:byproduct/foul_fume_jungle_sapling	enchanted:byproduct	enchanted:foul_fume*1	ingredient=minecraft:jungle_sapling	-
+enchanted:byproduct/foul_fume_logs_that_burn	enchanted:byproduct	enchanted:foul_fume*1	ingredient=#minecraft:logs_that_burn	-
+enchanted:byproduct/foul_fume_raw_foods	enchanted:byproduct	enchanted:foul_fume*1	ingredient=#enchanted:raw_foods	-
+enchanted:byproduct/hint_of_rebirth_spruce_sapling	enchanted:byproduct	enchanted:hint_of_rebirth*1	ingredient=minecraft:spruce_sapling	-
+enchanted:byproduct/odour_of_purity_hawthorn_sapling	enchanted:byproduct	enchanted:odour_of_purity*1	ingredient=enchanted:hawthorn_sapling	-
+enchanted:byproduct/reek_of_misfortune_alder_sapling	enchanted:byproduct	enchanted:reek_of_misfortune*1	ingredient=enchanted:alder_sapling	-
+enchanted:byproduct/whiff_of_magic_rowan_sapling	enchanted:byproduct	enchanted:whiff_of_magic*1	ingredient=enchanted:rowan_sapling	-
+enchanted:candelabra	minecraft:crafting_shaped	enchanted:candelabra*1	1×(enchanted:attuned_stone) + 3×(minecraft:candle) + 3×(minecraft:iron_ingot)	-
+enchanted:chalice	minecraft:crafting_shaped	enchanted:chalice*1	1×(enchanted:attuned_stone) + 2×(minecraft:gold_ingot) + 4×(minecraft:gold_nugget)	-
+enchanted:chalice_filled	minecraft:crafting_shapeless	enchanted:chalice_filled*1	ingredients=enchanted:chalice + ingredients=enchanted:redstone_soup	-
+enchanted:circle_talisman	minecraft:crafting_shaped	enchanted:circle_talisman*1	1×(enchanted:attuned_stone) + 4×(minecraft:gold_ingot) + 4×(minecraft:gold_nugget)	-
+enchanted:clay_jar	minecraft:smelting	enchanted:clay_jar*1	ingredient=enchanted:soft_clay_jar	{"experience":0.1}
+enchanted:distillery	minecraft:crafting_shaped	enchanted:distillery*1	1×(enchanted:attuned_stone) + 2×(enchanted:clay_jar) + 2×(minecraft:gold_nugget) + 4×(minecraft:iron_ingot)	-
+enchanted:distilling/breath_of_the_goddess_lapis_lazuli	enchanted:distilling	enchanted:tear_of_the_goddess*1 + enchanted:whiff_of_magic*1 + minecraft:slime_ball*1 + enchanted:foul_fume*1	ingredients=enchanted:clay_jar*3 + ingredients=enchanted:breath_of_the_goddess + ingredients=minecraft:lapis_lazuli	-
+enchanted:distilling/diamond_oil_of_vitriol	enchanted:distilling	enchanted:diamond_vapour*2 + enchanted:odour_of_purity*1	ingredients=enchanted:clay_jar*3 + ingredients=minecraft:diamond + ingredients=enchanted:oil_of_vitriol	-
+enchanted:distilling/diamond_vapour_blaze_rod	enchanted:distilling	enchanted:demonic_blood*1	ingredients=enchanted:clay_jar + ingredients=enchanted:diamond_vapour + ingredients=minecraft:blaze_rod	-
+enchanted:distilling/diamond_vapour_ghast_tear	enchanted:distilling	enchanted:odour_of_purity*1 + enchanted:reek_of_misfortune*1 + enchanted:foul_fume*1 + enchanted:refined_evil*1	ingredients=enchanted:clay_jar*3 + ingredients=enchanted:diamond_vapour + ingredients=minecraft:ghast_tear	-
+enchanted:distilling/ender_pearl	enchanted:distilling	enchanted:ender_dew*5 + enchanted:whiff_of_magic*1	ingredients=enchanted:clay_jar*6 + ingredients=minecraft:ender_pearl	-
+enchanted:distilling/foul_fume_quicklime	enchanted:distilling	enchanted:gypsum*1 + enchanted:oil_of_vitriol*1 + minecraft:slime_ball*1	ingredients=enchanted:clay_jar + ingredients=enchanted:foul_fume + ingredients=enchanted:quicklime	-
+enchanted:earmuffs	minecraft:crafting_shaped	enchanted:earmuffs*1	1×(minecraft:leather_helmet) + 1×(minecraft:iron_ingot) + 2×(#minecraft:wool)	-
+enchanted:ent_twig	minecraft:crafting_shapeless	enchanted:ent_twig*1	ingredients=minecraft:stick + ingredients=enchanted:breath_of_the_goddess + ingredients=enchanted:anointing_paste	-
+enchanted:fume_filter	minecraft:crafting_shaped	enchanted:fume_filter*1	1×(enchanted:attuned_stone) + 6×(minecraft:glass) + 2×(minecraft:iron_ingot)	-
+enchanted:fume_funnel	minecraft:crafting_shaped	enchanted:fume_funnel*1	4×(minecraft:bucket) + 1×(minecraft:iron_bars) + 1×(minecraft:glowstone) + 2×(minecraft:iron_block) + 1×(minecraft:lava_bucket)	-
+enchanted:hawthorn_button	minecraft:crafting_shapeless	enchanted:hawthorn_button*1	ingredients=enchanted:hawthorn_planks	-
+enchanted:hawthorn_fence	minecraft:crafting_shaped	enchanted:hawthorn_fence*3	2×(minecraft:stick) + 4×(enchanted:hawthorn_planks)	-
+enchanted:hawthorn_fence_gate	minecraft:crafting_shaped	enchanted:hawthorn_fence_gate*1	4×(minecraft:stick) + 2×(enchanted:hawthorn_planks)	-
+enchanted:hawthorn_planks	minecraft:crafting_shapeless	enchanted:hawthorn_planks*4	ingredients=#enchanted:hawthorn_logs	-
+enchanted:hawthorn_pressure_plate	minecraft:crafting_shaped	enchanted:hawthorn_pressure_plate*1	2×(enchanted:hawthorn_planks)	-
+enchanted:hawthorn_slab	minecraft:crafting_shaped	enchanted:hawthorn_slab*6	3×(enchanted:hawthorn_planks)	-
+enchanted:hawthorn_stairs	minecraft:crafting_shaped	enchanted:hawthorn_stairs*4	6×(enchanted:hawthorn_planks)	-
+enchanted:kettle	minecraft:crafting_shaped	enchanted:kettle*1	1×(minecraft:cauldron) + 3×(minecraft:string) + 2×(minecraft:stick)	-
+enchanted:kettle/brew_of_love	enchanted:kettle	enchanted:brew_of_love*3	ingredients=minecraft:poppy + ingredients=minecraft:golden_carrot + ingredients=minecraft:lily_pad + ingredients=minecraft:cocoa_beans + ingredients=enchanted:whiff_of_magic + ingredients=enchanted:water_artichoke	-
+enchanted:kettle/brew_of_sprouting	enchanted:kettle	enchanted:brew_of_sprouting*3	ingredients=enchanted:rowan_sapling + ingredients=enchanted:tongue_of_dog + ingredients=enchanted:alder_sapling + ingredients=enchanted:mandrake_root + ingredients=enchanted:hawthorn_sapling + ingredients=minecraft:poppy	-
+enchanted:kettle/brew_of_the_depths	enchanted:kettle	enchanted:brew_of_the_depths*3	ingredients=minecraft:lily_pad + ingredients=minecraft:ink_sac + ingredients=enchanted:mandrake_root + ingredients=enchanted:tear_of_the_goddess + ingredients=enchanted:water_artichoke + ingredients=enchanted:odour_of_purity	-
+enchanted:kettle/brew_of_the_grotesque	enchanted:kettle	enchanted:brew_of_the_grotesque*3	ingredients=enchanted:mutandis_extremis + ingredients=enchanted:mandrake_root + ingredients=enchanted:water_artichoke + ingredients=minecraft:golden_apple + ingredients=enchanted:tongue_of_dog + ingredients=minecraft:poisonous_potato	-
+enchanted:kettle/drop_of_luck	enchanted:kettle	enchanted:drop_of_luck*1	ingredients=enchanted:mandrake_root + ingredients=minecraft:nether_wart + ingredients=enchanted:tear_of_the_goddess + ingredients=enchanted:refined_evil + ingredients=enchanted:mutandis_extremis	-
+enchanted:kettle/flying_ointment	enchanted:kettle	enchanted:flying_ointment*1	ingredients=enchanted:redstone_soup + ingredients=minecraft:potion + ingredients=minecraft:diamond + ingredients=minecraft:feather + ingredients=enchanted:wool_of_bat + ingredients=enchanted:belladonna_flower	-
+enchanted:kettle/golden_chalk	enchanted:kettle	enchanted:golden_chalk*1	ingredients=enchanted:mandrake_root + ingredients=minecraft:gold_nugget + ingredients=enchanted:ritual_chalk	-
+enchanted:kettle/happenstance_oil	enchanted:kettle	enchanted:happenstance_oil*1	ingredients=enchanted:redstone_soup + ingredients=minecraft:potion + ingredients=minecraft:ender_eye + ingredients=minecraft:golden_carrot + ingredients=minecraft:spider_eye + ingredients=enchanted:mandrake_root	-
+enchanted:kettle/mutandis	enchanted:kettle	enchanted:mutandis*6	ingredients=enchanted:mandrake_root + ingredients=enchanted:exhale_of_the_horned_one + ingredients=minecraft:egg	-
+enchanted:kettle/mutandis_extremis	enchanted:kettle	enchanted:mutandis_extremis*1	ingredients=enchanted:mutandis + ingredients=minecraft:nether_wart	-
+enchanted:kettle/mystic_unguent	enchanted:kettle	enchanted:mystic_unguent*1	ingredients=enchanted:redstone_soup + ingredients=minecraft:potion + ingredients=minecraft:diamond + ingredients=enchanted:rowan_sapling + ingredients=enchanted:creeper_heart + ingredients=enchanted:demonic_blood	-
+enchanted:kettle/nether_chalk	enchanted:kettle	enchanted:nether_chalk*1	ingredients=minecraft:nether_wart + ingredients=minecraft:blaze_powder + ingredients=enchanted:ritual_chalk	-
+enchanted:kettle/otherwhere_chalk	enchanted:kettle	enchanted:otherwhere_chalk*1	ingredients=minecraft:nether_wart + ingredients=enchanted:tear_of_the_goddess + ingredients=minecraft:ender_pearl + ingredients=enchanted:ritual_chalk	-
+enchanted:kettle/redstone_soup	enchanted:kettle	enchanted:redstone_soup*1	ingredients=minecraft:redstone + ingredients=enchanted:drop_of_luck + ingredients=enchanted:wool_of_bat + ingredients=enchanted:tongue_of_dog + ingredients=enchanted:belladonna_flower + ingredients=enchanted:mandrake_root	-
+enchanted:kettle/soul_of_the_world	enchanted:kettle	enchanted:soul_of_the_world*2	ingredients=enchanted:redstone_soup + ingredients=minecraft:potion + ingredients=enchanted:rowan_sapling + ingredients=enchanted:attuned_stone + ingredients=enchanted:mandrake_root + ingredients=minecraft:golden_apple	-
+enchanted:kettle/spirit_of_otherwhere	enchanted:kettle	enchanted:spirit_of_otherwhere*2	ingredients=enchanted:redstone_soup + ingredients=minecraft:potion + ingredients=enchanted:wool_of_bat + ingredients=minecraft:ender_eye + ingredients=minecraft:ender_eye + ingredients=enchanted:drop_of_luck	-
+enchanted:poppet	minecraft:crafting_shaped	enchanted:poppet*1	1×(enchanted:attuned_stone) + 1×(enchanted:bone_needle) + 2×(enchanted:spanish_moss) + 1×(minecraft:string) + 4×(#minecraft:wool)	-
+enchanted:poppet_shelf	minecraft:crafting_shaped	enchanted:poppet_shelf*1	4×(enchanted:attuned_stone) + 4×(minecraft:dark_oak_planks) + 1×(minecraft:green_wool)	-
+enchanted:purified_milk	minecraft:crafting_shapeless	enchanted:purified_milk*1	ingredients=minecraft:milk_bucket + ingredients=enchanted:odour_of_purity + ingredients=enchanted:clay_jar + ingredients=enchanted:clay_jar + ingredients=enchanted:clay_jar	-
+enchanted:quicklime	minecraft:smelting	enchanted:quicklime*1	ingredient=minecraft:calcite	{"experience":0.1}
+enchanted:ritual_chalk	minecraft:crafting_shaped	enchanted:ritual_chalk*1	6×(enchanted:wood_ash) + 2×(enchanted:gypsum) + 1×(enchanted:tear_of_the_goddess)	-
+enchanted:rowan_button	minecraft:crafting_shapeless	enchanted:rowan_button*1	ingredients=enchanted:rowan_planks	-
+enchanted:rowan_fence	minecraft:crafting_shaped	enchanted:rowan_fence*3	2×(minecraft:stick) + 4×(enchanted:rowan_planks)	-
+enchanted:rowan_fence_gate	minecraft:crafting_shaped	enchanted:rowan_fence_gate*1	4×(minecraft:stick) + 2×(enchanted:rowan_planks)	-
+enchanted:rowan_planks	minecraft:crafting_shapeless	enchanted:rowan_planks*4	ingredients=#enchanted:rowan_logs	-
+enchanted:rowan_pressure_plate	minecraft:crafting_shaped	enchanted:rowan_pressure_plate*1	2×(enchanted:rowan_planks)	-
+enchanted:rowan_slab	minecraft:crafting_shaped	enchanted:rowan_slab*6	3×(enchanted:rowan_planks)	-
+enchanted:rowan_stairs	minecraft:crafting_shaped	enchanted:rowan_stairs*4	6×(enchanted:rowan_planks)	-
+enchanted:soft_clay_jar	minecraft:crafting_shaped	enchanted:soft_clay_jar*4	4×(minecraft:clay_ball)	-
+enchanted:spinning/armour_poppet	enchanted:wheel	enchanted:armour_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:diamond_boots	-
+enchanted:spinning/earth_poppet	enchanted:wheel	enchanted:earth_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:mandrake_root + ingredients=minecraft:potion	-
+enchanted:spinning/fire_poppet	enchanted:wheel	enchanted:fire_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:ember_moss + ingredients=minecraft:potion	-
+enchanted:spinning/hunger_poppet	enchanted:wheel	enchanted:hunger_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:rowan_berries + ingredients=minecraft:rotten_flesh	-
+enchanted:spinning/infused_armour_poppet	enchanted:wheel	enchanted:infused_armour_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:diamond_boots	-
+enchanted:spinning/infused_earth_poppet	enchanted:wheel	enchanted:infused_earth_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:mandrake_root + ingredients=minecraft:potion	-
+enchanted:spinning/infused_fire_poppet	enchanted:wheel	enchanted:infused_fire_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:ember_moss + ingredients=minecraft:potion	-
+enchanted:spinning/infused_hunger_poppet	enchanted:wheel	enchanted:infused_hunger_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:rowan_berries + ingredients=minecraft:rotten_flesh	-
+enchanted:spinning/infused_magic_poppet	enchanted:wheel	enchanted:infused_magic_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:anointing_paste + ingredients=minecraft:potion	-
+enchanted:spinning/infused_poppet	enchanted:wheel	enchanted:infused_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:attuned_stone + ingredients=minecraft:ender_pearl	-
+enchanted:spinning/infused_tool_poppet	enchanted:wheel	enchanted:infused_tool_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:diamond_sword	-
+enchanted:spinning/infused_void_poppet	enchanted:wheel	enchanted:infused_void_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:otherwhere_chalk + ingredients=enchanted:ender_dew	-
+enchanted:spinning/infused_voodoo_protection_poppet	enchanted:wheel	enchanted:infused_voodoo_protection_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:bone_needle + ingredients=minecraft:potion	-
+enchanted:spinning/infused_water_poppet	enchanted:wheel	enchanted:infused_water_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:water_artichoke + ingredients=minecraft:potion	-
+enchanted:spinning/magic_poppet	enchanted:wheel	enchanted:magic_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:anointing_paste + ingredients=minecraft:potion	-
+enchanted:spinning/sturdy_armour_poppet	enchanted:wheel	enchanted:sturdy_armour_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:diamond_boots	-
+enchanted:spinning/sturdy_earth_poppet	enchanted:wheel	enchanted:sturdy_earth_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:mandrake_root + ingredients=minecraft:potion	-
+enchanted:spinning/sturdy_fire_poppet	enchanted:wheel	enchanted:sturdy_fire_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:ember_moss + ingredients=minecraft:potion	-
+enchanted:spinning/sturdy_hunger_poppet	enchanted:wheel	enchanted:sturdy_hunger_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:rowan_berries + ingredients=minecraft:rotten_flesh	-
+enchanted:spinning/sturdy_magic_poppet	enchanted:wheel	enchanted:sturdy_magic_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:anointing_paste + ingredients=minecraft:potion	-
+enchanted:spinning/sturdy_poppet	enchanted:wheel	enchanted:sturdy_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:shield	-
+enchanted:spinning/sturdy_tool_poppet	enchanted:wheel	enchanted:sturdy_tool_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:diamond_sword	-
+enchanted:spinning/sturdy_void_poppet	enchanted:wheel	enchanted:sturdy_void_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:otherwhere_chalk + ingredients=enchanted:ender_dew	-
+enchanted:spinning/sturdy_voodoo_protection_poppet	enchanted:wheel	enchanted:sturdy_voodoo_protection_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:bone_needle + ingredients=minecraft:potion	-
+enchanted:spinning/sturdy_water_poppet	enchanted:wheel	enchanted:sturdy_water_poppet*1	ingredients=enchanted:sturdy_poppet + ingredients=enchanted:water_artichoke + ingredients=minecraft:potion	-
+enchanted:spinning/tool_poppet	enchanted:wheel	enchanted:tool_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:hint_of_rebirth + ingredients=minecraft:diamond_sword	-
+enchanted:spinning/void_poppet	enchanted:wheel	enchanted:void_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:otherwhere_chalk + ingredients=enchanted:ender_dew	-
+enchanted:spinning/voodoo_poppet	enchanted:wheel	enchanted:voodoo_poppet*1	ingredients=enchanted:infused_poppet + ingredients=enchanted:bone_needle + ingredients=enchanted:brew_of_the_grotesque	-
+enchanted:spinning/voodoo_protection_poppet	enchanted:wheel	enchanted:voodoo_protection_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:bone_needle + ingredients=minecraft:potion	-
+enchanted:spinning/water_poppet	enchanted:wheel	enchanted:water_poppet*1	ingredients=enchanted:poppet + ingredients=enchanted:water_artichoke + ingredients=minecraft:potion	-
+enchanted:spinning_wheel	minecraft:crafting_shaped	enchanted:spinning_wheel*1	1×(enchanted:attuned_stone) + 2×(enchanted:alder_planks) + 4×(enchanted:rowan_stairs) + 1×(minecraft:stick) + 1×(#minecraft:wool)	-
+enchanted:taglock_kit	minecraft:crafting_shapeless	enchanted:taglock_kit*1	ingredients=minecraft:glass_bottle + ingredients=enchanted:bone_needle	-
+enchanted:waystone	minecraft:crafting_shapeless	enchanted:waystone*1	ingredients=minecraft:flint + ingredients=enchanted:bone_needle	-
+enchanted:wicker_bundle	minecraft:crafting_shaped	enchanted:wicker_bundle*1	9×(#minecraft:saplings)	-
+enchanted:witch_oven	minecraft:crafting_shaped	enchanted:witch_oven*1	2×(minecraft:iron_bars) + 5×(minecraft:iron_ingot)	-
+enchanted:wood_ash	minecraft:smelting	enchanted:wood_ash*1	ingredient=#minecraft:saplings	{"experience":0.1}

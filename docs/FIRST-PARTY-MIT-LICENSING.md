@@ -17,3 +17,7 @@ The newly integrated fifth module, Economy, also ships MIT first-party code; pre
 ## Friendship Garden selected first-party module — 2026-11-22
 
 `compat/friendship-garden` / `tmm_friendship_garden` was selected as an additional standalone NeoForge 1.21.1 first-party module for the next owner-authorized assembly. It carries the original MIT `LICENSE`, `THIRD_PARTY_NOTICES.md` and an MIT native mod template. Original flower textures are **referenced from installed mods at rendering time**; they are not bundled. Vanilla block/particle assets are used for generic alternate appearances. The selected first-party module manifest now contains five entries. Runtime acceptance is pending; the mod is not a source-only mock.
+
+## Garden of Friendship upstream consumption — 2026-12-01
+
+The independently maintained [Garden of Friendship](https://github.com/heatwaveqc/Garden-of-Friendship) publishes the same native mod ID `tmm_friendship_garden`. TMM selects the exact `v0.1.0-dev` release in the first-party runtime manifest, verifies its size/SHA-256, native identity and byte-identical MIT license/notices, and distributes the identical verified JAR to the existing authorized smoke and Prism paths. The retained consumer metadata and notices are not a local buildable module. The old source remains reachable in TMM history at `18b6b16eefc1aec1e6decf66ececd76c17f5b54b`; upstream source is `b7d0c665abcd57fa0cf55939b7e15097674e706f`. No Packwiz duplicate, no mutable latest URL and no local Gradle fallback. Actual client/gameplay acceptance remains pending.

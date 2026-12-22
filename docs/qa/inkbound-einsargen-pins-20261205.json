@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "audit_run": 47547832579,
+  "audit_job": 145760395686,
+  "source": "9ca743aa6263cda631719cbafe25ed62889880dc",
+  "rows": [
+    {
+      "id": "inkbound",
+      "name": "Inkbound: A Mystcraft Remake",
+      "category": "magic",
+      "version": "1.0.2",
+      "native": "1.0.2",
+      "filename": "Inbound-1.0.2-Neoforge-1.21.1.jar",
+      "project_id": 1715082,
+      "file_id": 9829878,
+      "sha512": "5bb900f48115eb0dfcbf5adfe5c8759f9501df86c1cc17a354f0daecffa364c22858b93998fe3c23981b31e7a5a111ca79200d78ace0f422c8c4492bbdecbce1",
+      "sha1": "b2546209e3a95e0bb133ed858801b0c4c6d2f93b",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/inkbound-a-mystcraft-remake/files/9829878",
+      "note": "Owner approved #905. Exact JAR audit 47547832579: MC [1.21.1,1.21.2), NeoForge [21.1.100,), Modonomicon [1.120.7,), optional client JEI [19.0,). No new dependency or JEI installation; existing Modonomicon 1.123.2. #906 Age persistence, new author deletion, limits, travel, material exclusions and EMI QA pending."
+    },
+    {
+      "id": "einsargen",
+      "name": "Einsargen",
+      "category": "magic",
+      "version": "1.1.9",
+      "native": "1.1.8",
+      "filename": "einsargen-1.21.1-neoforge-1.1.9.jar",
+      "project_id": 1748434,
+      "file_id": 9746090,
+      "sha512": "fdb7d66fa3d876b55c7e96c005a01e3370cfecebf3e50b0441a11a89a543134c7d0943f0e514acaa9dd3d7c20034e2c7b9beb25b6e02a76d0a80befc64756633",
+      "sha1": "7082d138e5a7949d9972613b424543d403f72aef",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/einsargen/files/9746090",
+      "note": "Owner approved #898. Exact JAR audit 47547832579: publisher file 1.1.9 declares native 1.1.8; preserve actual original bytes. MC [1.21.1,1.22), NeoForge [21.1,), no additional declared dependencies or JarJar. Native accessory, blood, dimensions, minions, boss, EMC and multiplayer QA pending. No duplicate standalone Necronomicon."
+    }
+  ],
+  "qa": "offline declared dependency closure only; actual runtime and provider installer untested"
+}

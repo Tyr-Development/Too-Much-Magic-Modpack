@@ -60,7 +60,30 @@ def emc_values(path: Path) -> dict[str, int]:
         result[key] = value
     return result
 
-def analyze(registry: set[str], emc: dict[str, int], exclusions: set[str]) -> dict:
+def non_transmutable_exclusions(policy: dict) -> set[str]:
+    ids = []
+    for category, values in policy.items():
+        if category.startswith("non_transmutable_") and category.endswith("_exceptions"):
+            if not isinstance(values, list) or any(not isinstance(id, str) or id.count(":") != 1 for id in values):
+                raise ValueError("Invalid non-transmutable exception list: " + category)
+            ids.extend(values)
+    if len(ids) != len(set(ids)):
+        raise ValueError("Duplicate non-transmutable exception ID")
+    return set(ids)
+
+
+def policy_exclusions(policy: dict) -> set[str]:
+    tiny = policy["explicitly_tiny_exceptions"]
+    protected = non_transmutable_exclusions(policy)
+    if len(tiny) != len(set(tiny)) or protected & set(tiny):
+        raise ValueError("Duplicate EMC coverage exception ID")
+    return set(tiny) | protected
+
+
+def analyze(registry: set[str], emc: dict[str, int], exclusions: set[str], protected: set[str]) -> dict:
+    if not protected <= exclusions:
+        raise ValueError("Non-transmutable items must be explicit coverage exceptions")
+    priced_protected = sorted(id for id in registry & protected if emc.get(id, 0) > 0)
     pending = sorted(id for id in registry - exclusions if emc.get(id, 0) == 0)
     tiny = sorted(registry & exclusions)
     by_mod: dict[str, dict] = {}
@@ -82,7 +105,8 @@ def analyze(registry: set[str], emc: dict[str, int], exclusions: set[str]) -> di
         "registry_items": len(registry), "approved_exceptions_in_registry": len(tiny),
         "applicable_items": valid, "positive_items": valid - len(pending),
         "missing_count": len(pending),
-        "complete": len(pending) == 0,
+        "complete": len(pending) == 0 and not priced_protected,
+        "positive_non_transmutable_exception_ids": priced_protected,
         "missing_ids": pending, "approved_exception_ids": tiny,
         "per_mod": by_mod,
         "unregistered_emc_keys": sorted(set(emc) - registry),
@@ -99,12 +123,8 @@ def main() -> int:
     policy=json.loads(POLICY.read_text(encoding="utf-8"))
     if policy.get("schema_version") != 1 or "explicitly_tiny_exceptions" not in policy:
         raise ValueError("Unknown EMC coverage policy")
-    tiny=policy["explicitly_tiny_exceptions"]
-    documents=policy.get("non_transmutable_document_exceptions", [])
-    if len(set(tiny)) != len(tiny) or len(set(documents)) != len(documents):
-        raise ValueError("Duplicate EMC coverage exception ID")
-    exceptions=set(tiny) | set(documents)
-    report=analyze(items(a.items),emc_values(a.emc),exceptions)
+    exceptions=policy_exclusions(policy)
+    report=analyze(items(a.items),emc_values(a.emc),exceptions,non_transmutable_exclusions(policy))
     if a.output:
         a.output.parent.mkdir(parents=True,exist_ok=True)
         a.output.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
@@ -114,8 +134,10 @@ def main() -> int:
     )},indent=2))
     if report["missing_count"]:
         print("FIRST MISSING:",", ".join(report["missing_ids"][:30]))
+    if report["positive_non_transmutable_exception_ids"]:
+        print("POSITIVE EMC FOR PROTECTED ITEMS:", ", ".join(report["positive_non_transmutable_exception_ids"]))
     if a.enforce and not report["complete"]:
-        print("FAIL: no missing EMC allowed except the explicit cheap-value exceptions")
+        print("FAIL: missing ordinary EMC or positive protected-item EMC")
         return 1
     return 0
 

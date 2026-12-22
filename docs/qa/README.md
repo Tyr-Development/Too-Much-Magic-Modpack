@@ -4,7 +4,13 @@
 
 ## Start here
 
-- **[Active Thanksgiving unstable QA checklist — run 45550879036](THANKSGIVING-QA-2026-11-24.md)** and [per-build results](THANKSGIVING-QA-RESULTS-2026-11-24.md); frozen installed SHA `721ea058`, published November 24, 2026. Prior November 17 checklist below is historical. Client and gameplay acceptance pending.
+- [December 20 Prism candidate and fresh-world checks](LIVE-TEST-INCLUSION-REGISTER.md#december-20-prism-candidate-431-274) · [Feature checklist](../FEATURE-CHECKLIST.md) · [Build evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431) · [Regression results](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/274)
+
+- **[Reusable registry warehouse and agent indexes](../registry/README.md)**; [November 29 installed-build checkpoint](../registry/2026-11-29-2fb5d1cf/README.md) on `2fb5d1cf`, including EQUIP-A01/LUCK-A01 evidence and explicit unknowns. The full tick-stream follow-up completed (120,067 entries, 949 verified shards); the earlier failed-command checkpoint is preserved separately. No further capture requested.
+
+- **[Next unstable QA worksheet — November 25](NEXT-UNSTABLE-QA-2026-11-25.md)** and [new results ledger](NEXT-UNSTABLE-QA-RESULTS-2026-11-25.md); input `cc8bb188`, Prism dispatch accepted; installed SHA and downstream artifact pending. Use only after exact build identity verified. Thanksgiving remains the last recorded historical installed evidence.
+
+- **[Prior Thanksgiving unstable QA checklist — run 45550879036](THANKSGIVING-QA-2026-11-24.md)** and [per-build results](THANKSGIVING-QA-RESULTS-2026-11-24.md); frozen installed SHA `721ea058`, published November 24, 2026. Prior November 17 checklist below is historical. Client and gameplay acceptance pending.
 
 - **[Historical unstable QA checklist — run 44108614695](UNSTABLE-QA-2026-11-17.md):** Codex A offline/source, owner B exact in-game commands, owner C play/setup. Frozen installed SHA `322cf3f9`; update its [results ledger](UNSTABLE-QA-RESULTS-2026-11-17.md). This supersedes yesterday's worksheet for this build, not the historical evidence.
 - **[Required QA execution type standard](QA-EXECUTION-TYPES.md):** A/B/C for every future build; separate from canonical testing levels.

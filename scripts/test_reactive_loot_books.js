@@ -7,7 +7,7 @@ const vm = require('node:vm')
 const path = require('node:path')
 const source = fs.readFileSync(path.join(__dirname, '..', 'kubejs/server_scripts/zz_reactive_loot_books.js'), 'utf8')
 const STORED = 'stored', CASTER = 'caster', BOOK = {}, OTHER = {}
-const location = s => ({ equals: other => other.id === s, id: s })
+const location = s => ({ toString: () => s })
 const holder = (id, min = 1, max = 3) => ({
   unwrapKey: () => ({ isPresent: () => true, get: () => ({ location: () => location(id) }) }),
   value: () => ({ getMinLevel: () => min, getMaxLevel: () => max }),
@@ -25,7 +25,7 @@ function stored(levels) {
 function stack(levels, { configured = false, item = BOOK, broken = false } = {}) {
   return {
     item, configured, extra: 'keep', stored: stored(new Map(levels)),
-    getItem: () => { if (broken) throw Error('native failure'); return { equals: other => item === other } },
+    getItem: () => { if (broken) throw Error('native failure'); return item },
     is: () => { throw Error('ambiguous ItemStack.is') },
     has: component => component === CASTER && configured,
     get(component) { return component === STORED ? this.stored : null },

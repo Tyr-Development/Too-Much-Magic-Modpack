@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from validate_projecte_early_recipes import ROOT, validate, require_positive_dust_emc
+from validate_projecte_early_recipes import ROOT, validate, require_exact_dust_emc
 
 
 class ProjectEEarlyRecipeTests(unittest.TestCase):
@@ -77,40 +77,54 @@ class ProjectEEarlyRecipeTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             validate(self.root)
 
-    def test_virtual_emc_mapper_presence_is_required(self):
+    def test_fixed_emc_mapper_presence_is_required(self):
         (self.root / "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json").unlink()
         with self.assertRaises(FileNotFoundError):
             validate(self.root)
 
-    def test_virtual_emc_mapper_requires_all_three_values(self):
+    def test_fixed_emc_mapper_requires_all_three_values(self):
         path = self.root / "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json"
         data = json.loads(path.read_text(encoding="utf-8"))
-        data["groups"]["legacy_covalence_dust_costs"]["conversions"].pop()
+        data["values"]["before"].pop()
         path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         with self.assertRaises(AssertionError):
             validate(self.root)
 
-    def test_virtual_emc_mapper_rejects_changed_value_inputs(self):
+    def test_fixed_emc_mapper_rejects_changed_value(self):
         path = self.root / "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json"
         data = json.loads(path.read_text(encoding="utf-8"))
-        data["groups"]["legacy_covalence_dust_costs"]["conversions"][1]["ingredients"][0]["tag"] = "c:ingots/gold"
+        data["values"]["before"][1]["emc_value"] = 2
+        path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+        with self.assertRaises(AssertionError):
+            validate(self.root)
+
+    def test_no_old_virtual_edges(self):
+        path = self.root / "kubejs/data/tmm/pe_custom_conversions/covalence_dust_virtual.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["groups"] = {"legacy_covalence_dust_costs": {"conversions": []}}
         path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         with self.assertRaises(AssertionError):
             validate(self.root)
 
     def test_emc_cannot_be_faked_by_zeros_or_missing(self):
-        base = {f"projecte:{name}": i + 1 for i, name in enumerate(
-            ("low_covalence_dust", "medium_covalence_dust", "high_covalence_dust"))}
-        require_positive_dust_emc(base)
+        base = {"projecte:low_covalence_dust": 1, "projecte:medium_covalence_dust": 8,
+                "projecte:high_covalence_dust": 208}
+        require_exact_dust_emc(base)
+        old_values = dict(base, **{"projecte:medium_covalence_dust": 2})
+        with self.assertRaises(AssertionError):
+            require_exact_dust_emc(old_values)
+        for invalid in (True, 8.0, "8"):
+            with self.assertRaises(AssertionError):
+                require_exact_dust_emc(dict(base, **{"projecte:medium_covalence_dust": invalid}))
         for name in ("low_covalence_dust", "medium_covalence_dust", "high_covalence_dust"):
             empty = dict(base)
             del empty[f"projecte:{name}"]
             with self.assertRaises(AssertionError):
-                require_positive_dust_emc(empty)
+                require_exact_dust_emc(empty)
             zero = dict(base)
             zero[f"projecte:{name}"] = 0
             with self.assertRaises(AssertionError):
-                require_positive_dust_emc(zero)
+                require_exact_dust_emc(zero)
 
 
 if __name__ == "__main__":

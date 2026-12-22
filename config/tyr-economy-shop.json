@@ -1,0 +1,20 @@
+{
+  "daily_food_count": 25,
+  "food_emc_multiplier": 10,
+  "gateway_recipe_multiplier": 10,
+  "gateways": [
+    {
+      "recipe": "gateways:basic/slime",
+      "gateway": "gateways:basic/slime",
+      "stages": {}
+    },
+    {
+      "recipe": "gateways:basic/blaze",
+      "gateway": "gateways:basic/blaze",
+      "stages": {
+        "tmm_shop_nether": "Visit the Nether",
+        "tmm_shop_blaze_rod": "Obtain a blaze rod"
+      }
+    }
+  ]
+}

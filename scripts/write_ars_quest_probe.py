@@ -7,7 +7,9 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-pilot = json.loads((ROOT / "manifest/ars_quest_pilot.json").read_text())
+live = json.loads((ROOT / "manifest/quest_content_resolved.json").read_text())["quests"]
+source = "manifest/quest_drafts/runtime/ars_nouveau_runtime.json" if sum(q["chapter"] == "Ars Nouveau" for q in live) == 82 else "manifest/ars_quest_pilot.json"
+pilot = json.loads((ROOT / source).read_text())
 items = set()
 advancements = set()
 for quest in pilot["quests"]:
@@ -17,6 +19,9 @@ for quest in pilot["quests"]:
     task = quest["criterion"]
     if task["type"] == "item":
         items.add(task["id"])
+    elif task["type"] == "item_any":
+        items.add("ftbfiltersystem:smart_filter")
+        items.update(task["ids"])
     elif task["type"] == "advancement":
         advancements.add(task["id"])
 output = Path(sys.argv[1])

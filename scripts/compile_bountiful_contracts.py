@@ -224,6 +224,19 @@ def compile_candidate(catalog, audit, review):
     use_native = balance_profile in ("native_v1", "native_v2")
     if balance_profile not in (None, "native_v1", "native_v2"):
         raise ValueError("unknown balance profile")
+    # Native_v2 combines mapped item anchors with approved BASE-EMC
+    # combat/gateway effort budgets and a base coin unit_scale. Never
+    # substitute a live runtime map directly: that would skew effort matching.
+    unit = review.get("valuation_unit")
+    if unit is not None and unit != "base_emc":
+        raise ValueError("Bountiful review requires base EMC, not mapped runtime EMC")
+    if balance_profile == "native_v2":
+        if unit != "base_emc":
+            raise ValueError("Native v2 requires explicit base EMC review units")
+        if "tmm:coin" in registered or "tmm:coin" in prices:
+            coin = prices.get("tmm:coin")
+            if type(coin) is not int or coin != catalog["balance_draft"]["unit_scale"]:
+                raise ValueError("Bountiful review coin differs from base worth scale")
     profile = (catalog["historical_balance_v1"] if balance_profile == "native_v1"
                else catalog["balance_draft"] if use_native else None)
     recipe_profile = review.get("decree_recipe_profile")

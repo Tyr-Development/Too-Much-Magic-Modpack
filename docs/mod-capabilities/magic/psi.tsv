@@ -1,0 +1,100 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+patchouli:guide_book	psi:trick_crafting	patchouli:guide_book*1	cad=psi:cad_assembly_iron + input=minecraft:book	-
+psi:assembler	minecraft:crafting_shaped	psi:cad_assembler*1	5×(#c:ingots/iron) + 1×(minecraft:piston)	-
+psi:cad_assembly_ebony	minecraft:crafting_shaped	psi:cad_assembly_ebony_psimetal*1	4×(#c:ingots/ebony_psimetal)	-
+psi:cad_assembly_gold	minecraft:crafting_shaped	psi:cad_assembly_gold*1	4×(#c:ingots/gold)	-
+psi:cad_assembly_iron	minecraft:crafting_shaped	psi:cad_assembly_iron*1	4×(#c:ingots/iron)	-
+psi:cad_assembly_ivory	minecraft:crafting_shaped	psi:cad_assembly_ivory_psimetal*1	4×(#c:ingots/ivory_psimetal)	-
+psi:cad_assembly_psimetal	minecraft:crafting_shaped	psi:cad_assembly_psimetal*1	4×(#c:ingots/psimetal)	-
+psi:cad_battery_basic	minecraft:crafting_shaped	psi:cad_battery_basic*1	1×(#psi:psidust) + 1×(#c:ingots/gold) + 1×(#c:ingots/iron)	-
+psi:cad_battery_extended	minecraft:crafting_shaped	psi:cad_battery_extended*1	1×(#c:ingots/psimetal) + 1×(#c:ingots/gold) + 1×(#c:ingots/iron)	-
+psi:cad_battery_ultradense	minecraft:crafting_shaped	psi:cad_battery_ultradense*1	1×(#c:gems/psigem) + 1×(#c:ingots/gold) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_black	minecraft:crafting_shaped	psi:cad_colorizer_black*1	1×(#c:dyes/black) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_blue	minecraft:crafting_shaped	psi:cad_colorizer_blue*1	1×(#c:dyes/blue) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_brown	minecraft:crafting_shaped	psi:cad_colorizer_brown*1	1×(#c:dyes/brown) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_cyan	minecraft:crafting_shaped	psi:cad_colorizer_cyan*1	1×(#c:dyes/cyan) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_empty	minecraft:crafting_shaped	psi:cad_colorizer_empty*1	1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_gray	minecraft:crafting_shaped	psi:cad_colorizer_gray*1	1×(#c:dyes/gray) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_green	minecraft:crafting_shaped	psi:cad_colorizer_green*1	1×(#c:dyes/green) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_light_blue	minecraft:crafting_shaped	psi:cad_colorizer_light_blue*1	1×(#c:dyes/light_blue) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_light_gray	minecraft:crafting_shaped	psi:cad_colorizer_light_gray*1	1×(#c:dyes/light_gray) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_lime	minecraft:crafting_shaped	psi:cad_colorizer_lime*1	1×(#c:dyes/lime) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_magenta	minecraft:crafting_shaped	psi:cad_colorizer_magenta*1	1×(#c:dyes/magenta) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_orange	minecraft:crafting_shaped	psi:cad_colorizer_orange*1	1×(#c:dyes/orange) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_pink	minecraft:crafting_shaped	psi:cad_colorizer_pink*1	1×(#c:dyes/pink) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_psi	minecraft:crafting_shaped	psi:cad_colorizer_psi*1	1×(#psi:psidust) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_purple	minecraft:crafting_shaped	psi:cad_colorizer_purple*1	1×(#c:dyes/purple) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_rainbow	minecraft:crafting_shaped	psi:cad_colorizer_rainbow*1	1×(#c:gems/prismarine) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_red	minecraft:crafting_shaped	psi:cad_colorizer_red*1	1×(#c:dyes/red) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_white	minecraft:crafting_shaped	psi:cad_colorizer_white*1	1×(#c:dyes/white) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_colorizer_yellow	minecraft:crafting_shaped	psi:cad_colorizer_yellow*1	1×(#c:dyes/yellow) + 1×(#psi:psidust) + 2×(#c:glass_blocks) + 1×(#c:ingots/iron)	-
+psi:cad_core_basic	minecraft:crafting_shaped	psi:cad_core_basic*1	1×(#psi:psidust) + 4×(#c:ingots/iron)	-
+psi:cad_core_conductive	minecraft:crafting_shaped	psi:cad_core_conductive*1	1×(#c:dusts/glowstone) + 4×(#c:ingots/psimetal)	-
+psi:cad_core_hyperclocked	minecraft:crafting_shaped	psi:cad_core_hyperclocked*1	1×(#c:dusts/redstone) + 2×(#c:gems/psigem) + 2×(#c:ingots/psimetal)	-
+psi:cad_core_overclocked	minecraft:crafting_shaped	psi:cad_core_overclocked*1	1×(#c:dusts/redstone) + 4×(#c:ingots/psimetal)	-
+psi:cad_core_radiative	minecraft:crafting_shaped	psi:cad_core_radiative*1	1×(#c:dusts/glowstone) + 2×(#c:gems/psigem) + 2×(#c:ingots/psimetal)	-
+psi:cad_socket_basic	minecraft:crafting_shaped	psi:cad_socket_basic*1	1×(#psi:psidust) + 2×(#c:ingots/iron)	-
+psi:cad_socket_huge	minecraft:crafting_shaped	psi:cad_socket_huge*1	1×(#c:dusts/glowstone) + 1×(#c:gems/psigem) + 2×(#c:ingots/psimetal)	-
+psi:cad_socket_large	minecraft:crafting_shaped	psi:cad_socket_large*1	1×(#c:dusts/glowstone) + 2×(#c:ingots/psimetal)	-
+psi:cad_socket_signaling	minecraft:crafting_shaped	psi:cad_socket_signaling*1	1×(#c:dusts/redstone) + 2×(#c:ingots/psimetal)	-
+psi:cad_socket_transmissive	minecraft:crafting_shaped	psi:cad_socket_transmissive*1	1×(#c:dusts/redstone) + 1×(#c:gems/psigem) + 2×(#c:ingots/psimetal)	-
+psi:detonator	minecraft:crafting_shaped	psi:detonator*1	1×(#minecraft:buttons) + 2×(#c:ingots/iron) + 1×(#psi:psidust)	-
+psi:dynamic/bullet_to_drive	psi:bullet_to_drive	-	-	-
+psi:dynamic/colorizer_change	psi:colorizer_change	-	-	-
+psi:dynamic/drive_duplicate	psi:drive_duplicate	-	-	-
+psi:dynamic/scavenge	psi:scavenge	-	-	-
+psi:dynamic/sensor_attach	psi:sensor_attach	-	-	-
+psi:dynamic/sensor_remove	psi:sensor_remove	-	-	-
+psi:ebony_block	minecraft:crafting_shaped	psi:ebony_psimetal_block*1	9×(psi:ebony_psimetal)	-
+psi:ebony_ingot_shapeless	minecraft:crafting_shapeless	psi:ebony_psimetal*9	ingredients=psi:ebony_psimetal_block	-
+psi:ebony_psimetal	minecraft:crafting_shaped	psi:ebony_psimetal*1	1×(#c:ingots/psimetal) + 8×(#psi:ebony_substance)	-
+psi:ebony_substance	psi:dimension_trick_crafting	psi:ebony_substance*1	cad=psi:cad_assembly_psimetal + dimensionKey=minecraft:the_end + input=#minecraft:coals + piece=psi:trick_ebony_ivory	-
+psi:exosuit_controller	minecraft:crafting_shaped	psi:exosuit_controller*1	1×(#c:glass_blocks) + 1×(#c:ingots/psimetal) + 1×(#c:dusts/redstone)	-
+psi:exosuit_sensor_heat	minecraft:crafting_shaped	psi:exosuit_sensor_heat*1	2×(#c:ingots/psimetal) + 1×(minecraft:fire_charge) + 2×(#c:ingots/iron)	-
+psi:exosuit_sensor_light	minecraft:crafting_shaped	psi:exosuit_sensor_light*1	2×(#c:ingots/psimetal) + 1×(#c:dusts/glowstone) + 2×(#c:ingots/iron)	-
+psi:exosuit_sensor_stress	minecraft:crafting_shaped	psi:exosuit_sensor_stress*1	2×(#c:ingots/psimetal) + 1×(minecraft:glistering_melon_slice) + 2×(#c:ingots/iron)	-
+psi:exosuit_sensor_trigger	minecraft:crafting_shaped	psi:exosuit_sensor_trigger*1	2×(#c:ingots/psimetal) + 1×(minecraft:gunpowder) + 2×(#c:ingots/iron)	-
+psi:exosuit_sensor_water	minecraft:crafting_shaped	psi:exosuit_sensor_water*1	2×(#c:ingots/psimetal) + 1×(#c:gems/prismarine) + 2×(#c:ingots/iron)	-
+psi:flash_ring	minecraft:crafting_shaped	psi:flash_ring*1	3×(#c:ingots/ebony_psimetal) + 1×(#c:dusts/glowstone) + 1×(#c:gems/psigem)	-
+psi:gold_to_psimetal_assembly_upgrade	psi:trick_crafting	psi:cad_assembly_psimetal*1	cad=psi:cad_assembly_iron + input=psi:cad_assembly_gold + piece=psi:trick_infusion	-
+psi:ivory_block	minecraft:crafting_shaped	psi:ivory_psimetal_block*1	9×(psi:ivory_psimetal)	-
+psi:ivory_ingot_shapeless	minecraft:crafting_shapeless	psi:ivory_psimetal*9	ingredients=psi:ivory_psimetal_block	-
+psi:ivory_psimetal	minecraft:crafting_shaped	psi:ivory_psimetal*1	1×(#c:ingots/psimetal) + 8×(#psi:ivory_substance)	-
+psi:ivory_substance	psi:dimension_trick_crafting	psi:ivory_substance*1	cad=psi:cad_assembly_psimetal + dimensionKey=minecraft:the_end + input=#c:gems/quartz + piece=psi:trick_ebony_ivory	-
+psi:programmer	minecraft:crafting_shaped	psi:programmer*1	1×(#psi:psidust) + 5×(#c:ingots/iron)	-
+psi:psidust	psi:trick_crafting	psi:psidust*1	cad=psi:cad_assembly_iron + input=#c:dusts/redstone	-
+psi:psidust_block	minecraft:crafting_shaped	psi:psidust_block*1	9×(psi:psidust)	-
+psi:psidust_shapeless	minecraft:crafting_shapeless	psi:psidust*9	ingredients=psi:psidust_block	-
+psi:psigem	psi:trick_crafting	psi:psigem*1	cad=psi:cad_assembly_psimetal + input=#c:gems/diamond + piece=psi:trick_greater_infusion	-
+psi:psigem_block	minecraft:crafting_shaped	psi:psigem_block*1	9×(psi:psigem)	-
+psi:psigem_shapeless	minecraft:crafting_shapeless	psi:psigem*9	ingredients=psi:psigem_block	-
+psi:psimetal	psi:trick_crafting	psi:psimetal*1	cad=psi:cad_assembly_iron + input=#c:ingots/gold + piece=psi:trick_infusion	-
+psi:psimetal_axe	minecraft:crafting_shaped	psi:psimetal_axe*1	1×(#c:gems/psigem) + 2×(#c:ingots/iron) + 2×(#c:ingots/psimetal)	-
+psi:psimetal_block	minecraft:crafting_shaped	psi:psimetal_block*1	9×(psi:psimetal)	-
+psi:psimetal_exosuit_boots	minecraft:crafting_shaped	psi:psimetal_exosuit_boots*1	2×(#c:gems/psigem) + 2×(#c:ingots/psimetal)	-
+psi:psimetal_exosuit_chestplate	minecraft:crafting_shaped	psi:psimetal_exosuit_chestplate*1	2×(#c:gems/psigem) + 6×(#c:ingots/psimetal)	-
+psi:psimetal_exosuit_helmet	minecraft:crafting_shaped	psi:psimetal_exosuit_helmet*1	2×(#c:gems/psigem) + 3×(#c:ingots/psimetal)	-
+psi:psimetal_exosuit_leggings	minecraft:crafting_shaped	psi:psimetal_exosuit_leggings*1	2×(#c:gems/psigem) + 5×(#c:ingots/psimetal)	-
+psi:psimetal_pickaxe	minecraft:crafting_shaped	psi:psimetal_pickaxe*1	1×(#c:gems/psigem) + 2×(#c:ingots/iron) + 2×(#c:ingots/psimetal)	-
+psi:psimetal_plate_black	minecraft:crafting_shaped	psi:black_psimetal_plate*1	4×(#minecraft:coals) + 1×(#c:ingots/psimetal)	-
+psi:psimetal_plate_black_light	minecraft:crafting_shapeless	psi:lit_black_psimetal_plate*1	ingredients=#c:dusts/glowstone + ingredients=psi:black_psimetal_plate	-
+psi:psimetal_plate_white	minecraft:crafting_shaped	psi:white_psimetal_plate*1	4×(#c:gems/quartz) + 1×(#c:ingots/psimetal)	-
+psi:psimetal_plate_white_light	minecraft:crafting_shapeless	psi:lit_white_psimetal_plate*1	ingredients=#c:dusts/glowstone + ingredients=psi:white_psimetal_plate	-
+psi:psimetal_shapeless	minecraft:crafting_shapeless	psi:psimetal*9	ingredients=psi:psimetal_block	-
+psi:psimetal_shovel	minecraft:crafting_shaped	psi:psimetal_shovel*1	1×(#c:gems/psigem) + 2×(#c:ingots/iron) + 1×(#c:ingots/psimetal)	-
+psi:psimetal_sword	minecraft:crafting_shaped	psi:psimetal_sword*1	1×(#c:gems/psigem) + 1×(#c:ingots/iron) + 1×(#c:ingots/psimetal)	-
+psi:spell_bullet_basic	minecraft:crafting_shaped	psi:spell_bullet*1	1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_charge	minecraft:crafting_shaped	psi:spell_bullet_charge*1	1×(#c:dusts/redstone) + 1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_charge_upgrade	psi:bullet_upgrade	psi:spell_bullet_charge*1	ingredients=psi:spell_bullet + ingredients=#c:dusts/redstone	-
+psi:spell_bullet_circle	minecraft:crafting_shaped	psi:spell_bullet_circle*1	1×(#c:slime_balls | minecraft:snowball) + 1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_circle_upgrade	psi:bullet_upgrade	psi:spell_bullet_circle*1	ingredients=psi:spell_bullet + ingredients=#c:slime_balls | minecraft:snowball	-
+psi:spell_bullet_grenade	minecraft:crafting_shaped	psi:spell_bullet_grenade*1	1×(#c:gunpowders) + 1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_grenade_upgrade	psi:bullet_upgrade	psi:spell_bullet_grenade*1	ingredients=psi:spell_bullet + ingredients=#c:gunpowders	-
+psi:spell_bullet_loopcast	minecraft:crafting_shaped	psi:spell_bullet_loop*1	1×(#c:strings) + 1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_loopcast_upgrade	psi:bullet_upgrade	psi:spell_bullet_loop*1	ingredients=psi:spell_bullet + ingredients=#c:strings	-
+psi:spell_bullet_mine	minecraft:crafting_shaped	psi:spell_bullet_mine*1	1×(#minecraft:buttons) + 1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_mine_upgrade	psi:bullet_upgrade	psi:spell_bullet_mine*1	ingredients=psi:spell_bullet + ingredients=#minecraft:buttons	-
+psi:spell_bullet_projectile	minecraft:crafting_shaped	psi:spell_bullet_projectile*1	1×(#minecraft:arrows) + 1×(#psi:psidust) + 1×(#c:ingots/iron)	-
+psi:spell_bullet_projectile_upgrade	psi:bullet_upgrade	psi:spell_bullet_projectile*1	ingredients=psi:spell_bullet + ingredients=#minecraft:arrows	-
+psi:spell_drive	minecraft:crafting_shaped	psi:spell_drive*1	2×(#c:ingots/psimetal) + 1×(#c:dusts/redstone)	-
+psi:vector_ruler	minecraft:crafting_shaped	psi:vector_ruler*1	1×(#psi:psidust) + 2×(#c:ingots/iron)	-

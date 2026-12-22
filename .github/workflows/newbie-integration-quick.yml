@@ -13,6 +13,9 @@ on:
       - 'mods/smart-keep-inventory.pw.toml'
       - 'manifest/**'
       - 'scripts/validate_newbie_integration.py'
+      - 'scripts/verify_extracted_products.py'
+      - 'scripts/verify_unified_progression.py'
+      - 'docs/qa/provider-refresh-20261204.json'
       - '.github/workflows/newbie-integration-quick.yml'
   pull_request:
     branches: ['test/full-integration']
@@ -24,6 +27,9 @@ on:
       - 'mods/smart-keep-inventory.pw.toml'
       - 'manifest/**'
       - 'scripts/validate_newbie_integration.py'
+      - 'scripts/verify_extracted_products.py'
+      - 'scripts/verify_unified_progression.py'
+      - 'docs/qa/provider-refresh-20261204.json'
       - '.github/workflows/newbie-integration-quick.yml'
 permissions:
   contents: read
@@ -46,7 +52,35 @@ jobs:
           python3 scripts/validate_quests.py
           python3 scripts/verify_unified_progression.py
           python3 scripts/validate_integration_sources.py
+  selection:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: mode
+        run: echo "mode=$(python3 scripts/verify_extracted_products.py mode)" >> "$GITHUB_OUTPUT"
+  released-products:
+    needs: selection
+    if: needs.selection.outputs.mode == 'release'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify reviewed released Economy and Progression pair
+        run: python3 scripts/verify_extracted_products.py verify
   engine:
+    needs: selection
+    if: needs.selection.outputs.mode == 'legacy'
     name: Compile unified Progression and transformations (no server)
     runs-on: ubuntu-latest
     timeout-minutes: 25

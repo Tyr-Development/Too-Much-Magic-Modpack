@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "policy": "Evidence cache applies only to exact artifact SHA-256. Proposed material inclusion is not gameplay approval. Unknown binaries require renewed research.",
+  "equipment": [
+    {
+      "id": "aquaculture:gold_fishing_rod",
+      "artifact": "Aquaculture-1.21.1-2.7.22.jar",
+      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "static_durability": 55,
+      "proposed_repair_inclusion": true,
+      "evidence": "AquaItems.lambda$static$1 constructs AquaFishingRodItem(Tiers.GOLD, Properties.durability(55)); static initializer registers gold_fishing_rod. Exact installed javap inspected 2026-11-29."
+    },
+    {
+      "id": "aquaculture:gold_fillet_knife",
+      "artifact": "Aquaculture-1.21.1-2.7.22.jar",
+      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "static_durability": 32,
+      "proposed_repair_inclusion": true,
+      "evidence": "AquaItems.lambda$static$17 passes Tiers.GOLD to ItemFilletKnife. Its constructor requests int(32*0.75)=24, but TieredItem superconstructor resets durability to tier.getUses()=32. Runtime 2026-11-29 observed max_damage 32; original constructor-only inference corrected.",
+      "constructor_requested_durability": 24
+    },
+    {
+      "id": "lavafishing:netherite_fishing_rod",
+      "artifact": "lavafishing-1.21.1-1.2.13-all.jar",
+      "sha256": "f2e8567845989e8819c24929081c076cbe78158e996666098b7959360cef45d1",
+      "classification": "native_netherite_equipment",
+      "native_material": "minecraft:netherite",
+      "static_durability": 1299,
+      "proposed_repair_inclusion": true,
+      "evidence": "ModItems NETHERITE_FISHING_ROD factory supplies Tiers.NETHERITE; ItemFishingRod extends AquaFishingRodItem and uses int(tier.getUses()*0.64). Vanilla NETHERITE uses 2031. Exact installed javap inspected 2026-11-29."
+    },
+    {
+      "id": "aquaculture:gold_hook",
+      "artifact": "Aquaculture-1.21.1-2.7.22.jar",
+      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
+      "classification": "rejected_not_independent_damageable_equipment",
+      "proposed_repair_inclusion": false,
+      "evidence": "Native HookItem extends Item, constructor only sets stacksTo(16), stores Hook; no durability property. A hook modifier is not a separately repairable gold rod. Exact installed javap inspected 2026-11-29; runtime component override remains unchecked."
+    },
+    {
+      "id": "minecraft:golden_sword",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.GOLD to sword item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:golden_pickaxe",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.GOLD to pickaxe item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:golden_shovel",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.GOLD to shovel item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:golden_axe",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.GOLD to axe item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:golden_hoe",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_gold_equipment",
+      "native_material": "minecraft:gold",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.GOLD to hoe item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:netherite_sword",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_netherite_equipment",
+      "native_material": "minecraft:netherite",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.NETHERITE to sword item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:netherite_pickaxe",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_netherite_equipment",
+      "native_material": "minecraft:netherite",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.NETHERITE to pickaxe item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:netherite_shovel",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_netherite_equipment",
+      "native_material": "minecraft:netherite",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.NETHERITE to shovel item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:netherite_axe",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_netherite_equipment",
+      "native_material": "minecraft:netherite",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.NETHERITE to axe item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    },
+    {
+      "id": "minecraft:netherite_hoe",
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "native_netherite_equipment",
+      "native_material": "minecraft:netherite",
+      "proposed_repair_inclusion": true,
+      "evidence": "Vanilla 1.21.1 Items native registration supplies Tiers.NETHERITE to hoe item; mapped local NeoForge source examined and same-build runtime ID/default durability observed. No custom name/ingredient inference."
+    }
+  ],
+  "luck": [
+    {
+      "artifact": "Apotheosis-1.21.1-8.9.0.jar",
+      "sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "classification": "positive_native_custom_consumer",
+      "witness": "GenContext.forPlayer reads Player.getLuck; LootController.hasPositiveWeight passes it to TieredWeights.getWeight; TieredWeights$Weight.getWeight(float) returns weight + Math.round(luck * quality). Context creation alone is not this consumption proof.",
+      "formula": "weight + JavaMathRound(luck * quality)",
+      "example": {
+        "resource": "data/apotheosis/rarities/epic.json",
+        "field": "weights.ascent",
+        "weight": 100,
+        "quality": 5,
+        "weights_at_0_5_20": [
+          100,
+          125,
+          200
+        ]
+      },
+      "limits": "World-tier, item category, affix applicability and generation path still constrain actual rolls; does not mean every chest or all affixes improve."
+    },
+    {
+      "artifact": "Aquaculture-1.21.1-2.7.22.jar",
+      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
+      "classification": "positive_context_and_quality_tables",
+      "witness": "AquaFishingBobberEntity.retrieve: LootParams.Builder.withLuck(this.luck + player.getLuck()); bundled lava/nether fishing pools contain nonzero quality. Hook.getLuck is a separate additive hook property, not proof of reading the player attribute."
+    },
+    {
+      "artifact": "netherdepthsupgrade-3.3-1.21.1-NeoForge.jar",
+      "sha256": "9e1b2365f181794e7a1efb343b8d47dfccfa6ad2a03e8ca1eff162f2f1a13901",
+      "classification": "positive_context_and_quality_tables",
+      "witness": "LavaFishingBobberEntity.retrieve supplies this.luck + player.getLuck to fishing LootParams; native lava_fishing/nether_fishing pools have qualities -2/+2/-1."
+    },
+    {
+      "artifact": "lavafishing-1.21.1-1.2.13-all.jar",
+      "sha256": "f2e8567845989e8819c24929081c076cbe78158e996666098b7959360cef45d1",
+      "classification": "positive_static_table_consumer_route_unresolved",
+      "witness": "Native lava/nether fishing JSON quality fields consume supplied context Luck. Custom rod extends Aquaculture AquaFishingRodItem. No direct getLuck call in this JAR; exact inherited bobber routing remains to trace. ModPotions LUCK reference alone is not consumption proof."
+    },
+    {
+      "artifact": "minecraft-1.21.1-client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "classification": "positive_vanilla_control",
+      "witness": "1.21.1 LootPoolSingletonContainer.EntryBase.getWeight uses max(floor(weight + quality*contextLuck),0); LootPool.addRandomItems adds floor(bonusRolls*contextLuck). FishingHook.retrieve passes rod luck + Player.getLuck; RandomizableContainer.unpackLootTable supplies player Luck at generation when a player is supplied. Already populated inventories do not reroll."
+    },
+    {
+      "artifact": "ImprovableSkills-1.21-21.0.2.jar",
+      "sha256": "e14a7de2eafe933c1ca1618262fe55aa89eebd466062a7e0d43d58c97429b2f2",
+      "classification": "positive_native_dynamic_table_injection",
+      "witness": "org.zeith.improvableskills.custom.LootTableLoader.inspectLootTables(DataPackRegistryLoadEvent) mutates loaded loot registry; loadTable adds parchment_fragment pool to eligible chests/ paths when ConfigsIS.parchmentGeneration is enabled and not blocked. Adds empty weight 10 and parchment_fragment weight 1 quality 60, rolls 1. Exact installed javap and recovered runtime table both checked.",
+      "formula": "parchment_weight = max(floor(1 + 60 * contextLuck), 0); probability = parchment_weight / (10 + parchment_weight)",
+      "example": {
+        "resource": "runtime aether:chests/dungeon/bronze/bronze_dungeon, parchment_fragment pool",
+        "weights_at_0_5_20": [
+          1,
+          301,
+          1201
+        ],
+        "probabilities_at_0_5_20": [
+          0.09090909090909091,
+          0.9678456591639871,
+          0.9917423616845582
+        ]
+      },
+      "limits": "Probability is for this unconditional one-roll injected pool at supplied context Luck, not all chest loot. Native config/exclusion and context ownership matter; no balance changes applied."
+    }
+  ]
+}

@@ -4,6 +4,9 @@ on:
     paths:
       - 'compat/progression/tools/e5b_lich_abi.py'
       - '.github/workflows/progression-e5b-lich-abi.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_specialized_abi.py'
+      - 'docs/qa/provider-refresh-20261204.json'
 permissions:
   contents: read
 jobs:
@@ -12,9 +15,14 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '21'
       - name: Verify pin and inspect native lich call sites
-        run: python3 compat/progression/tools/e5b_lich_abi.py
+        env:
+          TMM_ABI_API_TOKEN: ${{ github.token }}
+        run: python3 scripts/verify_specialized_abi.py progression-e5b-lich-abi

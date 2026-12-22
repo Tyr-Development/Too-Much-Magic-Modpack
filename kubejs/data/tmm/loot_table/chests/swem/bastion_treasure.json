@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_treated",
+          "type": "minecraft:item",
+          "weight": 89
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 7,
+                "min": 3,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:rivet_netherite",
+          "type": "minecraft:item",
+          "weight": 64
+        },
+        {
+          "name": "swem:axe_gold",
+          "type": "minecraft:item",
+          "weight": 67
+        },
+        {
+          "name": "swem:boots_riding_diamond",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:bow_iron",
+          "type": "minecraft:item",
+          "weight": 67
+        },
+        {
+          "name": "swem:feather_flight",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:health_xp_potion",
+          "type": "minecraft:item",
+          "weight": 89
+        },
+        {
+          "name": "swem:horse_armor_gold",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:horse_armor_iron",
+          "type": "minecraft:item",
+          "weight": 67
+        },
+        {
+          "name": "swem:sword_gold",
+          "type": "minecraft:item",
+          "weight": 67
+        }
+      ]
+    }
+  ]
+}

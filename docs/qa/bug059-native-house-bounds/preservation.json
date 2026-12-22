@@ -1,0 +1,591 @@
+{
+  "original_pack_baseline": "56a903b5e40ebb43808976ef793f8ac7092f7690",
+  "purpose": "Original BUG-059 content digests exclude the clear corner. Equipped digests include #1137 inventories. Removing only declared additions must recover each original.",
+  "houses": {
+    "tmm:adventurers_inn": {
+      "original_sha256": "858964a6535ce3b35b9a88e8225599adc065b8e85a65cd216a3defa5ddbbd592",
+      "original_clear_start": {
+        "northOffset": 43,
+        "southOffset": 0,
+        "eastOffset": 24,
+        "westOffset": 0,
+        "heightOffset": -6
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 24,
+        "heightOffset": -6
+      },
+      "preserved_content_sha256": "c9e4b280316878c7e46858be3c9b69d907db93f67107f373bc18eb0ea959dd88",
+      "metadata": {
+        "id": "tmm:adventurers_inn",
+        "name": "Adventurer's Inn",
+        "file": "adventurers_inn.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "d3b7afeb1eb0c49531e5290fd13194cf7a34a8aa6d5d1de6a900251f1b423fd4",
+      "original_windows": [
+        [
+          "glass",
+          116
+        ]
+      ]
+    },
+    "tmm:arcane_forge": {
+      "original_sha256": "fb8661953812e509605e72dd3e9b2317db302e3d1342b2f086baf0eb6012df90",
+      "original_clear_start": {
+        "northOffset": 32,
+        "southOffset": 0,
+        "eastOffset": 23,
+        "westOffset": 0,
+        "heightOffset": 0
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 23,
+        "heightOffset": 0
+      },
+      "preserved_content_sha256": "39c2b18ddad25d721205697a67bc2f9290956364b90e3a7953d443e9db79022a",
+      "metadata": {
+        "id": "tmm:arcane_forge",
+        "name": "Arcane Forge",
+        "file": "arcane_forge.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "1d92a713798a0a6514b93e630a36a126113e75ae89cabf77ad7b675c4d3869b7",
+      "original_windows": [
+        [
+          "glass",
+          46
+        ]
+      ]
+    },
+    "tmm:arcane_sanctum": {
+      "original_sha256": "02dd5bfd0c0551a8873be63f5f96c00c56d98d2c945af10cbd90d0a615a72cff",
+      "original_clear_start": {
+        "northOffset": 42,
+        "southOffset": 0,
+        "eastOffset": 31,
+        "westOffset": 0,
+        "heightOffset": 0
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 30,
+        "heightOffset": 0
+      },
+      "preserved_content_sha256": "887496413b398626f9df60974c901dfcfbe012703c22f50eaa108d644319edf4",
+      "metadata": {
+        "id": "tmm:arcane_sanctum",
+        "name": "Arcane Sanctum",
+        "file": "arcane_sanctum.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "506bf7c0bc2ecec5e87ed59673fbda2549264ec8d10cddbb59f870f10eaec0ea",
+      "original_windows": [
+        [
+          "orange_stained_glass",
+          37
+        ]
+      ]
+    },
+    "tmm:castaways_retreat": {
+      "original_sha256": "8c7033bb1ec79758afd115aa39e047fc16239eff080136da03fdd29d7b3ac8b0",
+      "original_clear_start": {
+        "northOffset": 33,
+        "southOffset": 0,
+        "eastOffset": 17,
+        "westOffset": 0,
+        "heightOffset": -3
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 17,
+        "heightOffset": -3
+      },
+      "preserved_content_sha256": "791166c3a4d6d8c313ef200f7f4c551600c5134d8c981b90a09228085cda502d",
+      "metadata": {
+        "id": "tmm:castaways_retreat",
+        "name": "Castaway's Retreat",
+        "file": "castaways_retreat.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "original_windows": [
+        [
+          "glass",
+          24
+        ]
+      ]
+    },
+    "tmm:celestial_observatory": {
+      "original_sha256": "e9ddfd66c7e38dc5eb3c53cbad80a4177826bef4b68459c57a88f78d8b71a407",
+      "original_clear_start": {
+        "northOffset": 62,
+        "southOffset": 0,
+        "eastOffset": 33,
+        "westOffset": 0,
+        "heightOffset": -6
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 33,
+        "heightOffset": -6
+      },
+      "preserved_content_sha256": "a4a61c86f075522af41d66aad9321d854a6d779923b0c42de2ae5dbcab8672df",
+      "metadata": {
+        "id": "tmm:celestial_observatory",
+        "name": "Celestial Observatory",
+        "file": "celestial_observatory.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "f0a121f2978841e44379c9b6ad3a851880af88989a6768b5a4fa641c84f4586c",
+      "original_windows": [
+        [
+          "cyan_stained_glass",
+          137
+        ]
+      ]
+    },
+    "tmm:chromatic_manor": {
+      "original_sha256": "ec8e467c409db8120ce49a1281666156579505565049a6aa0a17375b47087361",
+      "original_clear_start": {
+        "northOffset": 61,
+        "southOffset": 0,
+        "eastOffset": 32,
+        "westOffset": 0,
+        "heightOffset": -16
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 32,
+        "heightOffset": -16
+      },
+      "preserved_content_sha256": "f17c852739cdd593cf13464ea53504c5f42b23c0d15907c25d6ee0aa18f7be99",
+      "metadata": {
+        "id": "tmm:chromatic_manor",
+        "name": "Chromatic Manor",
+        "file": "chromatic_manor.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "31c7f3f1b4ecd864a7f05c48e6dd8b0ab95eee305d770365d861056cd30a4bfc",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          855
+        ]
+      ]
+    },
+    "tmm:dark_citadel": {
+      "original_sha256": "fdc16f0fcb8d7c6f43b96c6dbdc02ce2334c24f89bd67aad49cd8e369a636cda",
+      "original_clear_start": {
+        "northOffset": 57,
+        "southOffset": 0,
+        "eastOffset": 36,
+        "westOffset": 0,
+        "heightOffset": -12
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 36,
+        "heightOffset": -12
+      },
+      "preserved_content_sha256": "fa49a96772437b90526faf05a92150bf57daccc3ca72a0765f016cd7e1452c87",
+      "metadata": {
+        "id": "tmm:dark_citadel",
+        "name": "Dark Citadel",
+        "file": "dark_citadel.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "d282c87bb81f2632d2805b64a548a6876c4a059c6be9761e553d94f2ee80b021",
+      "original_windows": [
+        [
+          "red_stained_glass",
+          124
+        ]
+      ]
+    },
+    "tmm:dwarven_foundry": {
+      "original_sha256": "6ae9d2ddadd45e0b95e87a45cad55e413aab2a488a911057d0cae4d83c08e6cb",
+      "original_clear_start": {
+        "northOffset": 37,
+        "southOffset": 0,
+        "eastOffset": 24,
+        "westOffset": 0,
+        "heightOffset": -3
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 24,
+        "heightOffset": -3
+      },
+      "preserved_content_sha256": "fa114de046c6b8f67c70827af1dd04ba75d03de8e51f67708939dbc99d8510f5",
+      "metadata": {
+        "id": "tmm:dwarven_foundry",
+        "name": "Dwarven Foundry",
+        "file": "dwarven_foundry.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true,
+        "mineShaft": {
+          "hatch": [
+            0,
+            0,
+            33
+          ],
+          "bottomLadder": [
+            0,
+            -3,
+            33
+          ],
+          "ladderFacing": "south",
+          "includeChest": false
+        }
+      },
+      "equipped_content_sha256": "9f5e1df23fc526dc5b9e704a467d20019d137e5b67ecbd8eddd8ac7241b10200"
+    },
+    "tmm:elven_garden": {
+      "original_sha256": "2ae2bd5fe7565791f15fbea53a565528af03ef2cb008199f51ce6fdd68609eb6",
+      "original_clear_start": {
+        "northOffset": 33,
+        "southOffset": 0,
+        "eastOffset": 22,
+        "westOffset": 0,
+        "heightOffset": 0
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 22,
+        "heightOffset": 0
+      },
+      "preserved_content_sha256": "0012aa6fcd0176a037d8bd3ac34c4ef351ee6198c8f8eb59a31c5264ac8748f1",
+      "metadata": {
+        "id": "tmm:elven_garden",
+        "name": "Elven Garden",
+        "file": "elven_garden.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "e59b7503cbf55e2539b4395cc409ded5f735e927a466c3acbc9c8329b7621fe3",
+      "original_windows": [
+        [
+          "lime_stained_glass",
+          341
+        ]
+      ]
+    },
+    "tmm:farmers_homestead": {
+      "original_sha256": "5e17d1a870c59aefa0999ee75a890ff477123cef9f725fb014b6aefa0c4df0c5",
+      "original_clear_start": {
+        "northOffset": 53,
+        "southOffset": 0,
+        "eastOffset": 29,
+        "westOffset": 0,
+        "heightOffset": -2
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 29,
+        "heightOffset": -2
+      },
+      "preserved_content_sha256": "0ab420d7ef6b78cca8cbebcc219bb41b1600449b7e23f19601ede4984cb7d5ab",
+      "metadata": {
+        "id": "tmm:farmers_homestead",
+        "name": "Farmer's Homestead",
+        "file": "farmers_homestead.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "c8f9990125db81f7a0c2c79f9439fd2b92e7a852365cecad40897831b53c11ba",
+      "original_windows": [
+        [
+          "glass",
+          32
+        ]
+      ]
+    },
+    "tmm:hearthkeeper": {
+      "original_sha256": "fe5aa472c344fb3d40209434957330cddebe7af16fc23d51f063d1a6cb451944",
+      "original_clear_start": {
+        "northOffset": 0,
+        "southOffset": 19,
+        "eastOffset": 43,
+        "westOffset": 0,
+        "heightOffset": -3
+      },
+      "corrected_clear_start": {
+        "northOffset": 19,
+        "southOffset": 0,
+        "eastOffset": 1,
+        "westOffset": 0,
+        "heightOffset": -3
+      },
+      "preserved_content_sha256": "829a86ffea7abd972e4ca7b20860e74d974209f0a47d34d3439fba0b98696f3e",
+      "metadata": {
+        "id": "tmm:hearthkeeper",
+        "name": "Hearthkeeper",
+        "file": "hearthkeeper.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "bbfce4b4b91a7e334b09d1da56f82b27834904e83e3ad1b71cb6442191130111"
+    },
+    "tmm:mages_academy": {
+      "original_sha256": "338ab661933de0c1a210986dcb2256f7533c4dc613bc8fb3afa6900c530210bd",
+      "original_clear_start": {
+        "northOffset": 36,
+        "southOffset": 0,
+        "eastOffset": 23,
+        "westOffset": 0,
+        "heightOffset": -1
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 23,
+        "heightOffset": -1
+      },
+      "preserved_content_sha256": "d03378537d4f4a2bfaaf4db68ca8e1402c1832dc57688d1b93a67be2e5646284",
+      "metadata": {
+        "id": "tmm:mages_academy",
+        "name": "Mage's Academy",
+        "file": "mages_academy.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "333a5ccc57cd47679060c7a7ff132dc2d1e9addc6b84e7b0263a8024b02a92e5",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          580
+        ]
+      ]
+    },
+    "tmm:summoners_lodge": {
+      "original_sha256": "56ef5b5162b0be580490a24b58a1a118bdbe6f98638f461cef50927a773be730",
+      "original_clear_start": {
+        "northOffset": 45,
+        "southOffset": 0,
+        "eastOffset": 22,
+        "westOffset": 0,
+        "heightOffset": -1
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 22,
+        "heightOffset": -1
+      },
+      "preserved_content_sha256": "eb497621cd68d4491c93bf9f1d562c1e02f179fb4e6814098d1dd116a1f48cc2",
+      "metadata": {
+        "id": "tmm:summoners_lodge",
+        "name": "Summoner's Lodge",
+        "file": "summoners_lodge.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "5b521261e33a685e2c56f69bf513693652a92cc4adf22669665a1712433cf076"
+    },
+    "tmm:sanguine_temple": {
+      "original_sha256": "0348ab5e1df6c07e82d56ac3e64097d39d0ef195caaa9714c0d76d2da5e06dfa",
+      "original_clear_start": {
+        "northOffset": 85,
+        "southOffset": 0,
+        "eastOffset": 45,
+        "westOffset": 0,
+        "heightOffset": -12
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 45,
+        "heightOffset": -12
+      },
+      "preserved_content_sha256": "6ae354072c8bb3f6dc571fa613e63ca8f8fc6b05c19916e7e897e77501a0368f",
+      "metadata": {
+        "id": "tmm:sanguine_temple",
+        "name": "Sanguine Temple",
+        "file": "sanguine_temple.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "98ad9813ee215c96208850a8acc2e436fd6e03574882fb229e35e1c1c83ffda9",
+      "original_windows": [
+        [
+          "red_stained_glass",
+          612
+        ]
+      ]
+    },
+    "tmm:spirit_shrine": {
+      "original_sha256": "e35ac9d10bb4365026313042a0ca978c3d4332f798ece868e14023bb7e5618cd",
+      "original_clear_start": {
+        "northOffset": 49,
+        "southOffset": 0,
+        "eastOffset": 25,
+        "westOffset": 0,
+        "heightOffset": 0
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 24,
+        "heightOffset": 0
+      },
+      "preserved_content_sha256": "65d119817b3e1ccc585f11c5d3aae9bf191c675777506068a1a2829f1a0719b7",
+      "metadata": {
+        "id": "tmm:spirit_shrine",
+        "name": "Spirit Shrine",
+        "file": "spirit_shrine.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "3d630811de63ee9aa5ec1394b9f55b7b5cf3ea34b9aa988a4702ad99e16548c5",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          119
+        ]
+      ]
+    },
+    "tmm:witch_cottage": {
+      "original_sha256": "70a4c0cab5976c3b9fb30e6610d91df6eb8ff21cb7a1361c56505ecd805d1ef8",
+      "original_clear_start": {
+        "northOffset": 43,
+        "southOffset": 0,
+        "eastOffset": 23,
+        "westOffset": 0,
+        "heightOffset": -2
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 23,
+        "heightOffset": -2
+      },
+      "preserved_content_sha256": "810e005f974ba131e595e976542ccb2cda3d68dc1d8a586de57add8a4b227bf0",
+      "metadata": {
+        "id": "tmm:witch_cottage",
+        "name": "Witch's Cottage",
+        "file": "witch_cottage.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "4c6bd5986d039fe2a795846fb1ca4e836bc6575482418a2645323aa424e40519"
+    },
+    "tmm:witchs_manor": {
+      "original_sha256": "4162f4c1952bf5c47c9c65c210423fbbd8034bd2be18cf32206f0bd1b2515d2a",
+      "original_clear_start": {
+        "northOffset": 55,
+        "southOffset": 0,
+        "eastOffset": 32,
+        "westOffset": 0,
+        "heightOffset": -6
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 32,
+        "heightOffset": -6
+      },
+      "preserved_content_sha256": "e8cc47bd1b4195d1489c7e456e87f72518b631d15901595912b03848cbf29959",
+      "metadata": {
+        "id": "tmm:witchs_manor",
+        "name": "Witch's Manor",
+        "file": "witchs_manor.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "7fbbf8ce854e5f5d2ddf7285826d391cbfd4e68bd331d7d1de9e36c5e1c5e630",
+      "original_windows": [
+        [
+          "glass",
+          38
+        ],
+        [
+          "gray_stained_glass",
+          76
+        ],
+        [
+          "glass",
+          34
+        ],
+        [
+          "gray_stained_glass",
+          86
+        ],
+        [
+          "glass",
+          127
+        ],
+        [
+          "gray_stained_glass",
+          74
+        ]
+      ]
+    },
+    "tmm:wizards_tower": {
+      "original_sha256": "b09464f4fb6de5d64c0998184e4540d7e79f565e9755e4239ae80aa158222838",
+      "original_clear_start": {
+        "northOffset": 43,
+        "southOffset": 0,
+        "eastOffset": 22,
+        "westOffset": 0,
+        "heightOffset": -1
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 22,
+        "heightOffset": -1
+      },
+      "preserved_content_sha256": "c46d798fca5651cb099a42a453a81ce4e91884bd190fa2e10c20f5f4e5a424e1",
+      "metadata": {
+        "id": "tmm:wizards_tower",
+        "name": "Wizard's Tower",
+        "file": "wizards_tower.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "15d6df1d3196469a270a9a4a6e1d0cd3faa215970d8673daa5b27ae2171121b5",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          544
+        ]
+      ]
+    }
+  }
+}

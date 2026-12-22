@@ -89,6 +89,76 @@
       "item": "feywild:feywild_lexicon",
       "components": {},
       "source": "Exact Feywild 5.6.4 SHA-1 e59b68dd85b92ebbdbde478ea4e52fdb8b84c9d0: native feywild_lexicon recipe, ModEventListener.onPlayerLogin and FeywildLexicon.use; native custom item opens sprite/menu, no generic Patchouli component required."
+    },
+    {
+      "mod": "witchery",
+      "name": "Guidebook",
+      "item": "witchery:guidebook",
+      "components": {},
+      "source": "Exact registry export Nov 26; exact 0.5.39 Atlas guidebook crafting and native Modonomicon pages."
+    },
+    {
+      "mod": "mahoutsukai",
+      "name": "Knowledge Compendium",
+      "item": "mahoutsukai:guidebook",
+      "components": {},
+      "source": "Exact registry export Nov 26; Mahou Atlas native recipe and starter reference."
+    },
+    {
+      "mod": "malum",
+      "name": "Encyclopedia Arcana",
+      "item": "malum:encyclopedia_arcana",
+      "components": {},
+      "source": "Exact registry export Nov 26; Malum Atlas native book plus refined Soulstone recipe."
+    },
+    {
+      "mod": "pastel",
+      "name": "Pastel Guidebook",
+      "item": "pastel:guidebook",
+      "components": {},
+      "source": "Exact registry export Nov 26; exact Pastel Atlas Modonomicon guide and native advancement-dependent pages."
+    },
+    {
+      "mod": "aura",
+      "name": "Encyclopedia Aura",
+      "item": "aura:encyclopedia_aura",
+      "components": {},
+      "source": "Exact registry export Nov 26; exact Aura Cascade Atlas custom Patchouli encyclopedia and native discovery rewards; verify native reward predicates and claims."
+    },
+    {
+      "mod": "arcanearchives",
+      "name": "Tome of Arcana",
+      "item": "arcanearchives:tome_arcana",
+      "components": {},
+      "source": "Exact registry export Nov 26; exact Arcane Archives 1.0.2 Atlas custom Modonomicon item, book plus gold nugget recipe."
+    },
+    {
+      "mod": "embers",
+      "name": "Ancient Codex",
+      "item": "embers:ancient_codex",
+      "components": {},
+      "source": "Exact registry export Nov 26; Embers Atlas native teaching route and guide."
+    },
+    {
+      "mod": "gaze",
+      "name": "Encyclopedia Unveiled",
+      "item": "gaze:encyclopedia_unveiled",
+      "components": {},
+      "source": "Exact registry export Nov 26; Gaze 1.1.7.1 Atlas native UI opens via right-click. Owner approves earlier access to manual; no native progression state changed."
+    },
+    {
+      "mod": "aether",
+      "name": "Book of Lore",
+      "item": "aether:book_of_lore",
+      "components": {},
+      "source": "Exact registry export Nov 26; upstream 1.21.1 AetherItems BOOK_OF_LORE registration and native reference item."
+    },
+    {
+      "mod": "eternal_starlight",
+      "name": "Glimmering Tablet",
+      "item": "eternal_starlight:book",
+      "components": {},
+      "source": "Exact registry export Nov 26; exact 0.9.1 Atlas guide; upstream 1.21.1-arch ESItems BOOK defaults to main guide component. Owner approves earlier access; discovery conditions retained."
     }
   ],
   "pending_review": [
@@ -98,21 +168,12 @@
       "reason": "Secondary guide versus specialist book; verify starter eligibility"
     },
     {
-      "mod": "draconicevolution",
-      "candidate": "info_tablet",
-      "reason": "Exact current registry in pinned 3.1.4.633 not yet checked"
-    },
-    {
       "mod": "primalmagick",
       "reason": "Grimoire is a placed bookshelf; check for portable introduction"
     },
     {
       "mod": "forbidden_arcanus",
       "reason": "Find true introductory guide rather than magic artifacts"
-    },
-    {
-      "mod": "mahou_tsukai",
-      "reason": "Check actual introductory reference"
     },
     {
       "mod": "irons_spellbooks",
@@ -125,6 +186,18 @@
     {
       "mod": "other_magic_mods",
       "reason": "Complete installed-JAR roster and native first-login gifts audit"
+    },
+    {
+      "mod": "scriptor",
+      "candidate": "scriptor:book_of_books",
+      "reason": "Owner requested; held only because exact Atlas identifies embedded spellbook storage/casting, not documentation, and Akashic cross-container safety remains unverified under #16. Verify before inclusion; no silent substitution."
+    }
+  ],
+  "excluded": [
+    {
+      "mod": "draconicevolution",
+      "item": "draconicevolution:info_tablet",
+      "reason": "Explicit owner exclusion 2026-11-29."
     }
   ]
 }

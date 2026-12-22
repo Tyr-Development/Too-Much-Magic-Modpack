@@ -1,0 +1,17 @@
+# Manual resource reload: Java heap exhaustion
+
+Owner-reported crash on November 29, 2026, 19:27 Phoenix time, in the same installed `2fb5d1cf` client session used for registry captures. **Confirmed failure: `java.lang.OutOfMemoryError: Java heap space`. The dominant memory retainer is not identified.** [Sanitized facts and source hashes](resource-reload-oom.json).
+
+The JVM had reached its 8 GiB maximum heap, with approximately 9 MiB free. The crash report says reload #2, reason `manual`, finished `No`. An OOM first appears in the archived log at 19:25:23; other threads then fail even when allocating small iterator/Optional objects. The final report is labeled “Rendering entity in world” with Dragon Survival and Iron's transmog wrappers. That locates an allocation failure during rendering; it does not identify either mod as the source of retained memory.
+
+The 64x candidate pack was present at the successful 16:23 startup, which created an 8192×8192 block atlas. The 19:19 manual reload's resource list **excluded that pack**, and the crash's last-reload pack list also excludes it. The evidence therefore describes switching/unloading, not a failure to cold-load that archive. The ZIP passes all archive CRC checks and declares pack format 34, matching Minecraft 1.21.1. This rules out archive CRC damage, not every possible resource/content defect.
+
+Pack inventory: 18,100 PNGs; summing all image dimensions gives approximately 1.01 GiB at four bytes per pixel. This is only an inventory estimate: unused namespaces, actual texture references, animation handling, mipmaps, native allocations and GPU storage differ. It is **not** a measurement of Java heap usage and does not establish the leaking/peak allocation.
+
+Plausible causes requiring further evidence are a transient resource/model-reload peak while existing world/resources remain live, accumulated mod/render caches, and retained data or native caches following earlier registry exports. The successful streamed export ended around 18:44; earlier monolithic attempts also occurred in the same session. Helpers are removed from disk, but that alone cannot prove prior heap objects/caches were reclaimed. There is no pre-crash GC/JFR recording or heap dump to distinguish these explanations. Do not assert the survey caused the crash or that it is exonerated.
+
+The archived log also contains 211,465 `Invalid key -1` messages. This is a separate, unresolved unbound-key polling/logging issue; no evidence establishes it as the heap-exhaustion cause. JSON/model warnings and downstream OOM failures must not be substituted for the first confirmed failure.
+
+**Next isolation case, not executed:** owner-run fresh client session, same pack switch before any surveys. If that also exhausts heap, capture GC/JFR/heap evidence in a deliberately prepared diagnostic session to identify dominant retained classes and the allocation peak. If it only reproduces after captures, compare pre/post-export retention. No automatic client launch, reproduction, heap increase, mod removal, resource-pack rewrite or JVM/config change was performed.
+
+The original crash report and compressed session log are preserved owner-local under `registry-artifacts/2026-11-29-2fb5d1cf/reload-oom/`. Only allowlisted facts/hashes are committed; player identity, coordinates, UUIDs and private paths are excluded. This follow-up is retained with PR #904 because it qualifies memory acceptance after capture; registry output integrity/completion remains verified, while memory ownership remains **needs research**.

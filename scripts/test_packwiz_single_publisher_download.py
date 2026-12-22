@@ -21,7 +21,6 @@ from urllib.request import urlopen
 
 ROOT=Path(__file__).resolve().parents[1]
 CASES={
-    "cathobb": ("resourcepacks/cathobb-unified-64.pw.toml","resourcepacks"),
     "aquamirae-nouveau": ("mods/aquamirae-nouveau.pw.toml","mods"),
 }
 BOOTSTRAP="https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
@@ -79,7 +78,7 @@ neoforge = "21.1.265"
             downloaded=home/target_dir/pin["filename"]
             if side=="server" and pin["side"]=="client":
                 if downloaded.exists():
-                    raise RuntimeError("Client-only Cathobb resource pack incorrectly installed server-side")
+                    raise RuntimeError("Client-only resource pack incorrectly installed server-side")
                 print("PASS: resource pack excluded from server-only install.")
                 return
             if not downloaded.is_file():

@@ -12,14 +12,59 @@ import tomllib
 import tempfile
 import sys
 import zipfile
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "manifest/first-party-runtime.json"
+
+def release_pins(root=ROOT):
+    """Immutable approved upstream release inputs, keyed by native mod ID."""
+    rows = json.loads((root / "manifest/first-party-runtime.json").read_text())["modules"]
+    pins = {}
+    for row in rows:
+        if "release" not in row:
+            continue
+        pin = row["release"]
+        mod = row["mod_id"]
+        if (not isinstance(pin, dict)
+                or set(pin) != {"repository", "tag", "source_commit", "filename", "sha256", "size"}
+                or not all(isinstance(pin[k], str) for k in ("repository", "tag", "source_commit", "filename", "sha256"))
+                or not re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", pin["repository"])
+                or not re.fullmatch(r"v[A-Za-z0-9][A-Za-z0-9._-]*", pin["tag"])
+                or not re.fullmatch(r"[0-9a-f]{40}", pin["source_commit"])
+                or not re.fullmatch(r"[0-9a-f]{64}", pin["sha256"])
+                or type(pin["size"]) is not int or not 0 < pin["size"] <= 128 * 1024 * 1024
+                or mod in pins):
+            raise ValueError("Invalid or duplicate first-party release pin: " + mod)
+        pins[mod] = pin
+    return pins
+
+def verify_release_jar(jar, pin):
+    if (jar.name != pin["filename"] or not jar.is_file()
+            or jar.stat().st_size != pin["size"]
+            or hashlib.sha256(jar.read_bytes()).hexdigest() != pin["sha256"]):
+        raise ValueError("Pinned upstream release JAR identity mismatch: " + str(jar))
+
+def fetch_release_jar(directory, mod, jar, pin):
+    """Fetch only one reviewed first-party release; never build retired sources."""
+    url = ("https://github.com/" + pin["repository"] + "/releases/download/"
+           + pin["tag"] + "/" + pin["filename"])
+    jar.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="pinned-release-", dir=jar.parent) as temp:
+        staged = Path(temp) / jar.name
+        with urlopen(Request(url, headers={"User-Agent": "TMM-first-party-runtime"}), timeout=90) as response:
+            staged.write_bytes(response.read(pin["size"] + 1))
+        verify_release_jar(staged, pin)
+        validate_jar(staged, mod)
+        validate_jar_license(directory, staged)
+        os.replace(staged, jar)
+    print("Verified upstream release: " + pin["repository"] + "@" + pin["tag"] + " " + pin["sha256"])
 
 def selected(root=ROOT):
     data = json.loads((root / "manifest/first-party-runtime.json").read_text())
     if data.get("schema") != 1 or not data.get("modules"):
         raise ValueError("Missing runtime module selection")
+    pins = release_pins(root)
     ids, dirs, result = set(), set(), []
     for row in data["modules"]:
         d, mod = row["directory"], row["mod_id"]
@@ -34,6 +79,11 @@ def selected(root=ROOT):
         if props.get("mod_id") != mod or not re.fullmatch(r"[a-zA-Z0-9._-]+", props.get("mod_version", "")):
             raise ValueError("Unexpected module metadata: " + d)
         jar = directory / "build/libs" / (mod + "-" + props["mod_version"] + ".jar")
+        if mod in pins:
+            if pins[mod]["filename"] != jar.name or pins[mod]["tag"] != "v" + props["mod_version"]:
+                raise ValueError("Release pin diverges from module metadata: " + mod)
+            if (directory / "src").exists() or (directory / "build.gradle").exists():
+                raise ValueError("External release still has local build sources: " + mod)
         result.append((directory, mod, jar))
     return result
 
@@ -48,56 +98,24 @@ def validate_jar(jar, mod):
 def expected_license(directory):
     return "GPL-3.0-only" if directory.name == "traders-vengeance" else "MIT"
 
-CALIBERARMS_MANIFEST = "META-INF/traders_vengeance/caliberarms/provenance.json"
-CALIBERARMS_JAR_SHA256 = "88068f10a62af5af35b2e8256137cb5160ea5eb2cc8f42644a0fa42722931f90"
+# Exact original resource Git blobs, captured from the reviewed TMM donor
+# and identical released upstream source; the whole JAR also has a SHA-256 pin.
+def git_blob_sha(data):
+    return hashlib.sha1(f"blob {len(data)}".encode() + bytes(1) + data).hexdigest()
 
-def caliberarms_asset_paths(directory):
-    """The donor model, audio and separate MIT/CC0 notices must ship together."""
-    root = directory / "src/main/resources"
-    manifest = json.loads((root / CALIBERARMS_MANIFEST).read_text(encoding="utf-8"))
-    expected_paths = {
-        "META-INF/traders_vengeance/caliberarms/LICENSE.txt",
-        "META-INF/traders_vengeance/caliberarms/CREDITS.md",
-        "assets/traders_vengeance/models/item/npc_pistol.json",
-        "assets/traders_vengeance/textures/item/gun/m1911.png",
-        "assets/traders_vengeance/sounds.json",
-        *(f"assets/traders_vengeance/sounds/guns/m1911/fire_{i}.ogg" for i in (1, 2)),
-        *(f"assets/traders_vengeance/sounds/reload/pistol/{action}_{i}.ogg"
-          for action, count in (("mag_in", 2), ("mag_out", 2), ("slide", 4))
-          for i in range(1, count + 1)),
-    }
-    files = manifest.get("files", {})
-    adapted = manifest.get("adapted_files", {})
-    if (manifest.get("jar_sha256") != CALIBERARMS_JAR_SHA256
-            or set(files) != expected_paths or not set(adapted) <= expected_paths):
-        raise ValueError("Unreviewed Caliber Arms donor manifest")
-    for path, source_hash in files.items():
-        record = adapted.get(path)
-        if record is not None and record.get("source_sha256") != source_hash:
-            raise ValueError("Caliber Arms donor provenance mismatch: " + path)
-        expected_hash = record["packaged_sha256"] if record else source_hash
-        if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected_hash:
-            raise ValueError("Caliber Arms packaged asset hash mismatch: " + path)
-    return sorted(expected_paths | {CALIBERARMS_MANIFEST})
+def trader_asset_blobs(directory):
+    proof = json.loads((directory / "release-assets.json").read_text(encoding="utf-8"))
+    blobs = proof["git_blob_sha1"]
+    if (proof.get("schema") != 1 or len(blobs) != 19
+            or not all(isinstance(p, str) and not p.startswith("/") and ".." not in p.split("/")
+                       and re.fullmatch(r"[0-9a-f]{40}", h) for p, h in blobs.items())):
+        raise ValueError("Invalid Trader's Vengeance release asset evidence")
+    return blobs
 
-def validate_caliberarms_assets(directory, z):
-    root = directory / "src/main/resources"
-    for name in caliberarms_asset_paths(directory):
-        if z.namelist().count(name) != 1 or z.read(name) != (root / name).read_bytes():
-            raise ValueError("Missing, duplicate or inconsistent Caliber Arms resource: " + name)
-
-MINIGUN_AUDIO_BLOBS = {
-    "assets/traders_vengeance/sounds/minigun/minigun.ogg": "20b0041019891539b9df3473df7ab1c40ca93ec1",
-    "assets/traders_vengeance/sounds/minigun/minigun_stop.ogg": "b81e9252251729ff50736258e07974b25afaf019",
-    "assets/traders_vengeance/sounds/minigun/minigun_spinup.ogg": "aebb1dd5ffc561193f57e4ccfa0b07933659b3ed",
-}
-
-def validate_minigun_audio(directory, z):
-    for name, expected in MINIGUN_AUDIO_BLOBS.items():
-        data = (directory / "src/main/resources" / name).read_bytes()
-        blob = hashlib.sha1(f"blob {len(data)}".encode() + bytes(1) + data).hexdigest()
-        if blob != expected or z.namelist().count(name) != 1 or z.read(name) != data:
-            raise ValueError("Missing or modified audited minigun recording: " + name)
+def validate_trader_assets(directory, z):
+    for name, expected in trader_asset_blobs(directory).items():
+        if z.namelist().count(name) != 1 or git_blob_sha(z.read(name)) != expected:
+            raise ValueError("Missing, duplicate or modified audited Trader resource: " + name)
     if any(name.endswith("/hud_init.ogg") for name in z.namelist()):
         raise ValueError("Uncleared third-party HUD audio must not be packaged")
 
@@ -115,6 +133,8 @@ def validate_jar_license(directory, jar):
         economy = directory.name == "economy"
         prefix = "META-INF/" if economy else ""
         names = ("LICENSE", "THIRD_PARTY_NOTICES.md")
+        if directory.name == "tyr-library":
+            names += ("third_party_licenses/Epiphany.txt",)
         if economy:
             names += ("ASSET-CREDITS.md", "BOTANIA-ASSET-LICENSE.md")
         for name in names:
@@ -134,8 +154,7 @@ def validate_jar_license(directory, jar):
             if required not in license_text:
                 raise ValueError("Incomplete " + expected_id + " license in " + jar.name)
         if directory.name == "traders-vengeance":
-            validate_caliberarms_assets(directory, z)
-            validate_minigun_audio(directory, z)
+            validate_trader_assets(directory, z)
 
 def verify_trader_irons_pin(jar, root=ROOT):
     """Fail before server boot if packaged Trader dependency disagrees with the exact Iron's pin.
@@ -158,12 +177,15 @@ def verify_trader_irons_pin(jar, root=ROOT):
 
 def verify_packaging_inputs(addons, root=ROOT):
     expected = {jar.name: (directory, mod) for directory, mod, jar in selected(root)}
+    pins = release_pins(root)
     if len(addons) != len(expected) or {p.name for p in addons} != set(expected):
         raise ValueError("Missing, extra or duplicate first-party runtime JAR selection")
     for jar in addons:
         directory, mod = expected[jar.name]
         validate_jar(jar, mod)
         validate_jar_license(directory, jar)
+        if mod in pins:
+            verify_release_jar(jar, pins[mod])
 
 def main():
     p = argparse.ArgumentParser()
@@ -171,34 +193,55 @@ def main():
     p.add_argument("--mods-dir", type=Path)
     args = p.parse_args()
     rows = selected()
+    pins = release_pins()
     if args.action == "build":
+        from verify_extracted_products import mode, verify_receipts, verify_product_jar
+        extracted_pins = verify_receipts() if mode() == "release" else None
+        # The caller may be a workflow or a local developer. Never stream
+        # native/Gradle diagnostics by default; keep each command's full output.
+        diagnostic_dir = (Path(os.environ["RUNNER_TEMP"]) / "tmm-first-party-diagnostics"
+                          if os.environ.get("RUNNER_TEMP") else ROOT / "build/diagnostics/first-party")
+        sequence = 0
+
+        def run_build(command, **kwargs):
+            nonlocal sequence
+            sequence += 1
+            name = f"{sequence:02d}-" + Path(command[0]).stem
+            log = diagnostic_dir / (name + ".log")
+            return subprocess.run([sys.executable, str(ROOT / "scripts/bounded_diagnostics.py"),
+                                   "run", str(log), "--", *command], **kwargs)
+
         # All provider archives are first verified against their selected
         # Packwiz hashes. Keep them until *all* first-party JARs are built, so
         # one common gate can inspect every compiled dependency declaration.
         with tempfile.TemporaryDirectory(prefix="tmm-firstparty-closure-") as temp:
             mods = Path(temp) / "verified-mods"
             for directory, mod, jar in rows:
-                if mod == "tmm_economy":
-                    subprocess.run([sys.executable, "-m", "unittest", "discover",
+                if mod in pins:
+                    fetch_release_jar(directory, mod, jar, pins[mod])
+                    if extracted_pins and mod in {"tmm_economy", "tyr_progression"}:
+                        verify_product_jar(jar, mod, extracted_pins)
+                elif mod == "tmm_economy":
+                    run_build([sys.executable, "-m", "unittest", "discover",
                                     "-s", str(directory / "tools"),
                                     "-p", "test_verify_client_dependency_closure.py", "-v"],
                                    cwd=ROOT, check=True)
-                    subprocess.run([sys.executable,
+                    run_build([sys.executable,
                                     str(directory / "tools/fetch_compile_classpath.py"),
                                     str(mods)], cwd=ROOT, check=True)
-                    subprocess.run(["gradle", "--no-daemon",
+                    run_build(["gradle", "--no-daemon",
                                     f"-PtmmCompileModsDir={mods}", "clean", "build"],
                                    cwd=directory, check=True)
                     # Retain the focused Jade ABI/metadata test as a stricter
                     # subsystem-specific guard in addition to shared closure.
-                    subprocess.run([sys.executable,
+                    run_build([sys.executable,
                                     str(directory / "tools/verify_client_dependency_closure.py"),
                                     "--module-jar", str(jar),
                                     "--provider-jar", str(mods / "Jade-1.21.1-NeoForge-15.10.6.jar"),
                                     "--pin", str(ROOT / "mods/jade.pw.toml")],
                                    cwd=ROOT, check=True)
                 else:
-                    subprocess.run(["gradle", "--no-daemon", "clean", "build"],
+                    run_build(["gradle", "--no-daemon", "clean", "build"],
                                    cwd=directory, check=True)
                 validate_jar(jar, mod)
                 validate_jar_license(directory, jar)
@@ -208,17 +251,17 @@ def main():
             # Source tests alone cannot prove loader acceptance. Verify each
             # compiled module against the real native versions in the pinned,
             # hash-verified provider JARs *before* any authorized full smoke.
-            subprocess.run([sys.executable, "-m", "unittest", "discover",
+            run_build([sys.executable, "-m", "unittest", "discover",
                             "-s", str(ROOT / "tests"),
                             "-p", "test_first_party_dependency_closure.py", "-v"],
                            cwd=ROOT, check=True)
             pairs = Path(temp) / "native-dependencies.tsv"
-            subprocess.run([sys.executable,
+            run_build([sys.executable,
                             str(ROOT / "scripts/verify_first_party_dependency_closure.py"),
-                            "--providers-dir", str(mods), "--pairs-out", str(pairs)],
+                            "--providers-dir", str(mods), "--pairs-out", str(pairs), "--fetch-missing"],
                            cwd=ROOT, check=True)
             environment = dict(os.environ, TMM_DEPENDENCY_PAIRS=str(pairs))
-            subprocess.run(["gradle", "--no-daemon", "-p",
+            run_build(["gradle", "--no-daemon", "-p",
                             str(ROOT / "tools/dependency-closure"), "run"],
                            cwd=ROOT, env=environment, check=True)
     elif args.action == "paths":
@@ -229,13 +272,16 @@ def main():
         if args.mods_dir is None:
             p.error("--mods-dir required")
         expected = {jar.name for _, _, jar in rows}
-        actual = {j.name for j in args.mods_dir.glob("*.jar") if j.name.startswith("tmm_") or j.name.startswith(("traders_vengeance-", "traders_vengence-")) or j.name in expected}
+        actual = {j.name for j in args.mods_dir.glob("*.jar") if j.name.startswith(("tmm_", "tyr_")) or j.name.startswith(("traders_vengeance-", "traders_vengence-")) or j.name in expected}
         if actual != expected:
             raise ValueError(f"Smoke custom JAR mismatch: missing={expected-actual}, extra={actual-expected}")
         for directory, mod, jar in rows:
             dest = args.mods_dir / jar.name
             validate_jar(dest, mod)
             validate_jar_license(directory, dest)
+            if mod in pins:
+                verify_release_jar(jar, pins[mod])
+                verify_release_jar(dest, pins[mod])
             if hashlib.sha256(jar.read_bytes()).digest() != hashlib.sha256(dest.read_bytes()).digest():
                 raise ValueError("Smoke JAR bytes differ: " + jar.name)
         print("Verified exact selected runtime JARs: " + ", ".join(sorted(expected)))

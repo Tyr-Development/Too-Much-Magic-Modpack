@@ -11,6 +11,8 @@ on:
       - 'index.toml'
       - 'pack.toml'
       - 'scripts/verify_client_download_links.py'
+      - 'scripts/verify_packwiz_client_install.py'
+      - 'tests/test_packwiz_client_install.py'
       - 'AGENTS.md'
       - '.gitattributes'
       - 'scripts/pin_next_test_mods.py'
@@ -27,6 +29,8 @@ on:
       - 'compat/**'
       - 'manifest/first-party-runtime.json'
       - 'scripts/first_party_runtime.py'
+      - 'scripts/bounded_diagnostics.py'
+      - 'tests/test_bounded_diagnostics.py'
       - 'scripts/verify_first_party_dependency_closure.py'
       - 'tests/test_first_party_dependency_closure.py'
       - 'tools/dependency-closure/**'
@@ -40,6 +44,10 @@ on:
       - 'scripts/prism_qa_options.txt'
       - 'scripts/IMPORT-OLD-TMM-PREFERENCES.cmd'
       - 'scripts/smoke_server.sh'
+      - 'scripts/supervise_smoke.py'
+      - 'scripts/smoke_hang_diagnostics.py'
+      - 'tests/test_supervise_smoke.py'
+      - 'tests/test_smoke_hang_diagnostics.py'
       - 'scripts/download_mods.py'
       - 'tests/test_download_mods.py'
       - 'kubejs/server_scripts/dragon_seasoned_fish.js'
@@ -156,13 +164,18 @@ jobs:
       - name: Integration Preflight — frozen source refs, no writes or mod downloads
         run: |
           python3 scripts/validate_integration_sources.py
+          python3 -m unittest discover -s tests -p 'test_bounded_diagnostics.py'
+          python3 -m unittest discover -s tests -p 'test_supervise_smoke.py'
+          python3 -m unittest discover -s tests -p 'test_smoke_hang_diagnostics.py'
           python3 -m unittest discover -s tests -p 'test_integration_source_preflight.py'
           python3 scripts/validate.py
           python3 scripts/validate_quests.py
           python3 -m unittest discover -s tests -p test_qa_inventory.py
           python3 scripts/verify_qa_inventory.py
           python3 scripts/verify_client_download_links.py
+          python3 -m unittest discover -s tests -p test_packwiz_client_install.py
           python3 -m unittest discover -s tests -p test_download_mods.py
+          python3 -m unittest discover -s tests -p test_jawr_food_audit.py
           python3 scripts/download_mods.py --check-origins
           python3 -m py_compile scripts/validate_integration_sources.py scripts/assemble_integration.py scripts/activate_tyzs.py scripts/stage_monk_tyz.py scripts/pin_next_test_mods.py scripts/verify_next_test_roster.py scripts/verify_tyz_migration.py scripts/retire_teamlapen.py scripts/verify_retirement.py scripts/build_full_integration_prism.py
       - name: Integration Assembly — explicitly authorized, never on automatic push
@@ -175,6 +188,19 @@ jobs:
           python3 scripts/verify_unified_progression.py
           python3 scripts/verify_next_test_roster.py
           python3 scripts/validate_quests.py
+      - name: Obtain official packwiz bootstrap
+        if: ${{ inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
+        run: |
+          curl -fL --retry 3 --retry-delay 2 \
+            -o "${{ runner.temp }}/packwiz-installer-bootstrap.jar" \
+            "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
+          test "$(stat -c %s "${{ runner.temp }}/packwiz-installer-bootstrap.jar")" -eq 98989
+          curl -fL --retry 3 --retry-delay 2 -o "$RUNNER_TEMP/packwiz-installer.jar" "https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar"
+          test "$(stat -c %s "$RUNNER_TEMP/packwiz-installer.jar")" -eq 4378828
+      - name: Verify unattended complete client download selection before server smoke
+        if: ${{ inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
+        run: |
+          python3 scripts/verify_packwiz_client_install.py --bootstrap "$RUNNER_TEMP/packwiz-installer-bootstrap.jar" --installer "$RUNNER_TEMP/packwiz-installer.jar" --receipt "$RUNNER_TEMP/tmm-pack-diagnostics/client-install.json" --timeout 900
       - name: Baseline silver and Seasoned Fish source checks (quick)
         run: |
           python3 scripts/verify_silver_equipment.py
@@ -196,7 +222,7 @@ jobs:
       - name: Verify unified Progression is the sole runtime XP owner
         run: python3 scripts/verify_unified_progression.py
       - name: Compile and unit test all explicitly selected first-party modules
-        run: python3 scripts/first_party_runtime.py build
+        run: python3 scripts/bounded_diagnostics.py run "$RUNNER_TEMP/tmm-pack-diagnostics/first-party-build.log" -- python3 scripts/first_party_runtime.py build
       - name: Resolve exact built first-party JAR paths
         run: |
           paths="$(python3 scripts/first_party_runtime.py paths)"
@@ -219,17 +245,10 @@ jobs:
           VERIFY_FULL_QA_INVENTORY: '1'
           SMOKE_TIMEOUT_SECONDS: '900'
           WORK_DIR: ${{ runner.temp }}/tmm-full-integration-smoke
-        run: bash scripts/smoke_server.sh
+        run: python3 scripts/bounded_diagnostics.py run "$RUNNER_TEMP/tmm-pack-diagnostics/smoke.log" -- bash scripts/smoke_server.sh
       - name: Validate retired runtime mods, recipes and tag absence
         if: ${{ inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
         run: python3 scripts/verify_retirement.py
-      - name: Collect read-only JAWR and Forbidden Magic bytecode food inventory
-        if: ${{ inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
-        run: |
-          python3 scripts/audit_jawr_food_jar.py \
-            "${{ runner.temp }}/tmm-full-integration-smoke/mods/witchery-0.5.39+mc1.21.1.jar" \
-            "${{ runner.temp }}/tmm-full-integration-smoke/mods/witchery_forbidden_magic-0.5.37+mc1.21.1.jar" \
-            --limit 48 --output "${{ runner.temp }}/tmm-jawr-food-audit"
       - name: Fail if standalone module is absent or retired modules leak
         if: ${{ inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
         run: |
@@ -257,13 +276,6 @@ jobs:
       - name: Report smoke-only success without Prism publication
         if: ${{ inputs.full_smoke == true && inputs.package_prism == false && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
         run: echo '## Server Boot Smoke passed; Prism QA Package explicitly omitted' >> "$GITHUB_STEP_SUMMARY"
-      - name: Obtain official packwiz bootstrap
-        if: ${{ inputs.full_smoke == true && inputs.package_prism == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
-        run: |
-          curl -fL --retry 3 --retry-delay 2 \
-            -o "${{ runner.temp }}/packwiz-installer-bootstrap.jar" \
-            "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
-          test "$(stat -c %s "${{ runner.temp }}/packwiz-installer-bootstrap.jar")" -eq 98989
       - name: Produce commit-locked all-workstreams Prism client ZIP
         if: ${{ inputs.full_smoke == true && inputs.package_prism == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
         run: |
@@ -279,6 +291,21 @@ jobs:
           path: ${{ runner.temp }}/Too-Much-Magic-Full-Integration-Prism.zip
           if-no-files-found: error
           retention-days: 30
+      # Research is not an acceptance gate. Run only after mandatory runtime
+      # checks and any authorized snapshot/package upload have completed.
+      - name: Collect read-only JAWR and Forbidden Magic bytecode food inventory
+        id: jawr_food_research
+        if: ${{ inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
+        continue-on-error: true
+        run: |
+          timeout --kill-after=10s 180s python3 scripts/audit_jawr_food_jar.py \
+            --mods-dir "${{ runner.temp }}/tmm-full-integration-smoke/mods" \
+            --limit 48 --output "${{ runner.temp }}/tmm-jawr-food-audit"
+      - name: Report incomplete optional JAWR research
+        if: ${{ always() && steps.jawr_food_research.outcome == 'failure' }}
+        run: |
+          echo "::warning::Optional JAWR food research failed or timed out; no research acceptance claimed."
+          echo '## Optional JAWR food research incomplete (not a runtime or packaging gate)' >> "$GITHUB_STEP_SUMMARY"
       - name: Always retain diagnostics and exact source provenance
         if: ${{ always() && inputs.full_smoke == true && (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') }}
         uses: actions/upload-artifact@v4
@@ -289,6 +316,17 @@ jobs:
             manifest/integration-lock.json
             ${{ runner.temp }}/tmm-full-integration-smoke/server.log
             ${{ runner.temp }}/tmm-full-integration-smoke/logs/latest.log
+            ${{ runner.temp }}/tmm-full-integration-smoke/diagnostics/
             ${{ runner.temp }}/tmm-jawr-food-audit/
           retention-days: 30
           if-no-files-found: warn
+      - name: Retain quick and authorized build diagnostics separately
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: TMM-Pack-Diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/tmm-pack-diagnostics/
+            ${{ runner.temp }}/tmm-first-party-diagnostics/
+          retention-days: 30
+          if-no-files-found: ignore

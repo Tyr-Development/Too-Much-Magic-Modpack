@@ -58,6 +58,15 @@ class EmcSnapshotTests(unittest.TestCase):
         self.assertFalse(report["complete"])
         self.assertEqual(len(report["snapshot_file_sha256"]), 4)
 
+    def test_positive_protected_item_is_not_accepted(self):
+        self.mapped["bountiful:bounty"]={"emc":16}
+        self.status.update(mapped_positive=2,unmapped=2,unmapped_ids=["minecraft:glass_pane","modx:missing"])
+        self.meta.update(mapped_positive=2,unmapped=2)
+        self.write()
+        report=validate(self.folder,SHA)
+        self.assertEqual(report["positive_non_transmutable_exception_ids"],["bountiful:bounty"])
+        self.assertFalse(report["complete"])
+
     def test_source_sha_mismatch_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "differs"):
             validate(self.folder, "b" * 40)

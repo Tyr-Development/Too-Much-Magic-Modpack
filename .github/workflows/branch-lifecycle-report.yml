@@ -34,6 +34,9 @@ jobs:
           import sys
           sys.path.insert(0, "scripts")
           import branch_lifecycle as bl
+          # This read-only report uses the current canonical repository.
+          # Leave historical retirement code and its authority untouched.
+          bl.REPO = "Tyr-Development/Too-Much-Magic-Modpack"
           sources = [row for row in bl.source_manifest()
                      if row["branch"] != "test/full-integration"]
           names = {row["name"] for row in bl.pages("/branches")}
@@ -71,7 +74,7 @@ jobs:
   inventory:
     if: ${{ (github.event_name != 'pull_request' && github.ref == 'refs/heads/main') || (github.event_name == 'pull_request' && needs.donors.outputs.validate_inventory == 'true') }}
     needs: donors
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
+    uses: Tyr-Development/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
     with:
       mode: inventory
       branch-budget: 20
@@ -80,7 +83,7 @@ jobs:
   collisions:
     if: github.event_name == 'pull_request'
     needs: donors
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
+    uses: Tyr-Development/Tyr-Development-Standards/.github/workflows/lifecycle-audit.yml@c3b00ac93679a297510c84061278f41030bee770
     with:
       mode: collision
       pr-number: ${{ github.event.pull_request.number }}

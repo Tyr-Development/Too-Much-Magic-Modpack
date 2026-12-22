@@ -22,7 +22,9 @@ class BundleSlotIconTest(unittest.TestCase):
         }
         self.players = {"entities": ["minecraft:player"], "slots": ["bundle"]}
         self.tag = {"replace": False, "values": sorted(BAG_IDS)}
-        self.pin = 'filename = "curios-neoforge-9.5.1+1.21.1.jar"'
+        self.pin = ('filename = "curios-neoforge-9.6.1+1.21.1.jar"\n'
+                    '[download]\nhash-format = "sha512"\n'
+                    'hash = "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0"\n')
 
     def check(self) -> None:
         validate(self.slot, self.players, self.tag, self.pin)
@@ -59,6 +61,11 @@ class BundleSlotIconTest(unittest.TestCase):
 
     def test_slot_id_must_stay_assigned_to_player(self):
         self.players["slots"] = ["some_other_slot"]
+        with self.assertRaises(ValueError):
+            self.check()
+
+    def test_hash_change_requires_icon_reverification(self):
+        self.pin = self.pin.replace("da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0", "0" * 128)
         with self.assertRaises(ValueError):
             self.check()
 

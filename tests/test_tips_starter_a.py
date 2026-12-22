@@ -24,13 +24,15 @@ class TipsStarterA(unittest.TestCase):
                     if q["chapter"] == "Tips & Tricks"]
         resolved = [q for q in load("manifest/quest_content_resolved.json")["quests"]
                     if q["chapter"] == "Tips & Tricks"]
-        self.assertEqual(len(authored), 34)
-        self.assertEqual(len(resolved), 34)
-        self.assertEqual(len({q["title"] for q in authored}), 34)
+        self.assertEqual(len(authored), 30)
+        self.assertEqual(len(resolved), 30)
+        self.assertEqual(len({q["title"] for q in authored}), 30)
         self.assertTrue(all(q["criterion"]["type"] == "checkmark" and q["optional"]
                             and not q.get("depends") for q in authored))
-        self.assertEqual(len({q["quest_id"] for q in resolved}), 34)
-        kit = next(q for q in resolved if q["quest_id"] == STARTER_ID)
+        self.assertEqual(len({q["quest_id"] for q in resolved}), 30)
+        kit = next(q for q in load("manifest/quest_content_resolved.json")["quests"]
+                   if q["quest_id"] == STARTER_ID)
+        self.assertEqual(kit["chapter"], "Information")
         self.assertEqual(kit["title"], "Claim Your Starter Supplies")
         self.assertEqual(kit["reward"]["command"],
                          "execute as {p} run function tmm:rewards/starter_kit")
@@ -52,15 +54,15 @@ class TipsStarterA(unittest.TestCase):
         cmd = (KUBE / "function/rewards/starter_kit.mcfunction").read_text()
         meaningful = [line.strip() for line in cmd.splitlines()
                       if line.strip() and not line.lstrip().startswith("#")]
-        self.assertEqual(len(meaningful), 4)
-        for line in meaningful[:3]:
-            self.assertIn("unless entity @s[advancements={tmm:starter_kit_claimed=true}]", line)
+        self.assertEqual(len(meaningful), 3)
         for line in meaningful[:2]:
+            self.assertIn("unless entity @s[advancements={tmm:starter_supplies=true}]", line)
+            self.assertIn("unless entity @s[advancements={tmm:starter_kit_claimed=true}]", line)
             self.assertIn("unless entity @s[advancements={tmm:starter_kit=true}]", line)
         manifest = load("manifest/starter_guidebooks.json")
         self.assertEqual(manifest["schema"], 1)
         books = manifest["books"]
-        self.assertGreaterEqual(len(books), 12)
+        self.assertGreaterEqual(len(books), 22)
         self.assertEqual(len({b["mod"] for b in books}), len(books))
         self.assertEqual(len({(b["item"], tuple(sorted(b.get("components", {}).items())))
                               for b in books}), len(books))
@@ -80,6 +82,25 @@ class TipsStarterA(unittest.TestCase):
         self.assertEqual(by_mod["feywild"]["item"], "feywild:feywild_lexicon")
         self.assertEqual(by_mod["feywild"]["components"], {})
         self.assertEqual(by_mod["astralsorcery"]["item"], "astralsorcery:tome")
+        approved_additions = {
+            "witchery": "witchery:guidebook",
+            "mahoutsukai": "mahoutsukai:guidebook",
+            "malum": "malum:encyclopedia_arcana",
+            "pastel": "pastel:guidebook",
+            "aura": "aura:encyclopedia_aura",
+            "arcanearchives": "arcanearchives:tome_arcana",
+            "embers": "embers:ancient_codex",
+            "gaze": "gaze:encyclopedia_unveiled",
+            "aether": "aether:book_of_lore",
+            "eternal_starlight": "eternal_starlight:book",
+        }
+        for mod, item in approved_additions.items():
+            self.assertEqual(by_mod[mod]["item"], item)
+            self.assertEqual(by_mod[mod]["components"], {})
+        self.assertNotIn("draconicevolution:info_tablet", {b["item"] for b in books})
+        self.assertNotIn("scriptor:book_of_books", {b["item"] for b in books})
+        self.assertTrue(any(b["item"] == "draconicevolution:info_tablet" for b in manifest["excluded"]))
+        self.assertTrue(any(b.get("candidate") == "scriptor:book_of_books" for b in manifest["pending_review"]))
         self.assertTrue(manifest["pending_review"])
 
         def render_stack(book):
@@ -89,7 +110,8 @@ class TipsStarterA(unittest.TestCase):
 
         payload = "akashictome:tome[akashictome:tool_content=[" + ",".join(map(render_stack, books)) + "]] 1"
         self.assertEqual(meaningful[0],
-            "execute unless entity @s[advancements={tmm:starter_kit_claimed=true}] "
+            "execute unless entity @s[advancements={tmm:starter_supplies=true}] "
+            "unless entity @s[advancements={tmm:starter_kit_claimed=true}] "
             "unless entity @s[advancements={tmm:starter_kit=true}] run give @s " + payload)
         config = tomllib.loads((ROOT / "config/ars_nouveau-common.toml").read_text())
         self.assertIs(config["general"]["spawnBook"], False)
@@ -103,15 +125,29 @@ class TipsStarterA(unittest.TestCase):
         self.assertEqual(config, {"general": {"spawnBook": False}})
         self.assertEqual(astral, {"general": {"giveTomeOnJoin": False}})
         self.assertIn("run give @s minecraft:cooked_beef 2", meaningful[1])
-        self.assertIn("run give @s comforts:sleeping_bag_white 1", meaningful[2])
-        self.assertEqual(meaningful[3], "advancement grant @s only tmm:starter_kit_claimed")
+        self.assertNotIn("sleeping_bag", cmd)
+        self.assertEqual(meaningful[2], "advancement grant @s only tmm:starter_supplies")
+        receipt = load("kubejs/data/tmm/advancement/starter_supplies.json")
+        self.assertEqual(receipt["criteria"]["claimed"]["trigger"], "minecraft:impossible")
+
+    def test_personal_sleeping_bag_choice_respects_old_white_bag_receipt(self):
+        table = (QUESTDIR / "reward_tables/sleeping_bags.snbt").read_text()
+        self.assertIn("loot_size: 1", table)
+        choices = re.findall(r"execute unless entity @s\[advancements=\{tmm:starter_kit_claimed=true\}\] "
+                             r"run give @s comforts:sleeping_bag_([a-z_]+) 1", table)
+        self.assertEqual(len(choices), 16)
+        self.assertEqual(len(set(choices)), 16)
+        self.assertEqual(table.count("team_reward: false"), 16)
+        table_id = int(re.search(r'id: "([A-F0-9]{16})"', table)[1], 16)
+        intro = (QUESTDIR / "chapters/intro.snbt").read_text()
+        self.assertIn(f'type: "choice", table_id: {table_id}L, team_reward: false', intro)
 
     def test_ftb_live_ids_positions_and_reward_contract(self):
         chapter = (QUESTDIR / "chapters/tips_tricks.snbt").read_text()
         ids = re.findall(r'^\t\t\tid: "([0-9A-F]{16})"', chapter, re.M)
-        self.assertEqual(len(ids), 34)
-        self.assertEqual(len(set(ids)), 34)
-        self.assertIn('command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false', chapter)
+        self.assertEqual(len(ids), 30)
+        self.assertEqual(len(set(ids)), 30)
+        self.assertIn('command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false', (QUESTDIR / "chapters/intro.snbt").read_text())
         self.assertIn('image: "minecraft:textures/item/book.png"', chapter)
         self.assertEqual(chapter.count('image: "minecraft:textures/item/'), 5)
         loc = (QUESTDIR / "lang/en_us.snbt").read_text()
@@ -120,9 +156,9 @@ class TipsStarterA(unittest.TestCase):
                 self.assertIn("quest." + q["quest_id"] + ".title:", loc)
         layout = load("manifest/quest_layouts.json")
         self.assertEqual(layout["quest_count"], len(layout["positions"]))
-        self.assertEqual(len([q for q in layout["positions"] if q["chapter"] == "Tips & Tricks"]), 34)
+        self.assertEqual(len([q for q in layout["positions"] if q["chapter"] == "Tips & Tricks"]), 30)
         self.assertEqual(len({tuple(x["position"]) for x in layout["positions"]
-                              if x["chapter"] == "Tips & Tricks"}), 34)
+                              if x["chapter"] == "Tips & Tricks"}), 30)
 
     def test_packwiz_references_starter_files_and_hash_chain(self):
         pack = tomllib.loads((ROOT / "pack.toml").read_text())
@@ -133,6 +169,8 @@ class TipsStarterA(unittest.TestCase):
         self.assertNotIn("defaultconfigs/ars_nouveau-server.toml", selected)
         self.assertNotIn("defaultconfigs/astralsorcery-server.toml", selected)
         for rel in ("kubejs/data/tmm/advancement/starter_kit.json",
+                    "kubejs/data/tmm/advancement/starter_supplies.json",
+                    "config/ftbquests/quests/reward_tables/sleeping_bags.snbt",
                     "kubejs/data/tmm/advancement/starter_first_login.json",
                     "kubejs/data/tmm/advancement/starter_kit_claimed.json",
                     "kubejs/data/tmm/function/rewards/starter_kit.mcfunction",

@@ -34,11 +34,14 @@ class DownloaderTests(unittest.TestCase):
         self.assertTrue(url.endswith("/" + remote))
         selected = [m for m in d.selected_pins(d.ROOT, include_client=True)
                     if m.get("name") == "Multiplayer Spawners"]
-        self.assertEqual(len(selected), 1)
-        self.assertEqual(selected[0]["filename"], name)
-        self.assertEqual(selected[0]["download"]["hash"],
+        # Owner-approved retirement (#812): historical allowlist remains for
+        # rollback/origin regression, but the active pack must not select it.
+        self.assertEqual(selected, [])
+        self.assertFalse(any(m["filename"] == name for m in
+                             d.selected_pins(d.ROOT, include_client=True)))
+        historical = pin(name, url,
                          "3118ab7710c29a15c1a732e80d6724d678e43dd11bb0a6c4ad23d9af4e2fda67")
-        self.assertEqual(d.source_urls(selected[0]), [url])
+        self.assertEqual(d.source_urls(historical), [url])
         with self.assertRaises(ValueError):
             d.source_urls(pin(remote, url))
 

@@ -11,14 +11,14 @@ test ! -e world || { echo "Refusing to overwrite an existing world"; exit 2; }
 URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/${VERSION}/neoforge-${VERSION}-installer.jar"
 echo "Downloading exact NeoForge installer: $URL"
 curl -fL --retry 3 --connect-timeout 20 -o installer.jar "$URL"
-java -jar installer.jar --installServer
+python3 "$ROOT/scripts/bounded_diagnostics.py" run "$WORK_DIR/diagnostics/installer.log" -- java -jar installer.jar --installServer
 printf 'eula=true\n' > eula.txt  # CI smoke only, disposable world
 if [[ "${SMOKE_WITH_MODS:-0}" == "1" ]]; then
-  python3 "$ROOT/scripts/download_mods.py" "$WORK_DIR/mods"
+  python3 "$ROOT/scripts/bounded_diagnostics.py" run "$WORK_DIR/diagnostics/download-mods.log" -- python3 "$ROOT/scripts/download_mods.py" "$WORK_DIR/mods"
   # Read-only analysis of the circle's NATIVE processing path. The old
   # global KubeJS item-tick bridge is blocked by the assembler.
   if [[ -f "$ROOT/scripts/audit_mahou_catalyst_bytecode.py" ]]; then
-    python3 "$ROOT/scripts/audit_mahou_catalyst_bytecode.py" \
+    python3 "$ROOT/scripts/bounded_diagnostics.py" run "$WORK_DIR/diagnostics/mahou-abi.log" -- python3 "$ROOT/scripts/audit_mahou_catalyst_bytecode.py" \
       "$WORK_DIR/mods/mahoutsukai-1.21.1-v1.36.31.jar"
   fi
   # Explicitly install every compiled first-party JAR; never report a bridge smoke
@@ -75,44 +75,29 @@ if [[ "${SMOKE_WITH_MODS:-0}" == "1" ]]; then
     exit 5
   }
 fi
-mkfifo cmd.fifo
-# Stop as soon as the server becomes ready, instead of needlessly idling for minutes.
-# A time limit remains to avoid indefinite hangs on a broken startup.
-(
-  for ((elapsed=0; elapsed<SMOKE_TIMEOUT_SECONDS; elapsed++)); do
-    if grep -Eq 'Done \(' server.log 2>/dev/null; then
-      # A loader reaching "Done" does NOT execute KubeJS EntityTickEvent.Pre.
-      # The reported first-world crash happened on the first dropped item.
-      # Enable this only for the comprehensive modded integration QA job.
-      if [[ "${SMOKE_ITEM_TICK_TEST:-0}" == "1" ]]; then
-        printf 'forceload add 0 0\n'
-        printf 'summon minecraft:item 0 128 0 {Item:{id:"minecraft:stone",count:1}}\n'
-        sleep 5  # Let the real NeoForge server tick the item several times.
-      fi
-      printf 'stop\n'
-      exit 0
-    fi
-    sleep 1
-  done
-  printf 'stop\n'
-) > cmd.fifo &
-STOPPER=$!
+# Supervise the launcher and JVM together, fail on proven fatal log records,
+# and preserve the full log for diagnostics. Keep item-tick QA and hard deadlines.
+smoke_args=()
+if [[ "${SMOKE_ITEM_TICK_TEST:-0}" == "1" ]]; then
+  smoke_args+=(--item-tick)
+fi
 set +e
-timeout "$((SMOKE_TIMEOUT_SECONDS + 60))" bash ./run.sh nogui < cmd.fifo > server.log 2>&1
+python3 "$ROOT/scripts/supervise_smoke.py" --log server.log --startup-timeout "$SMOKE_TIMEOUT_SECONDS" "${smoke_args[@]}" -- bash ./run.sh nogui
 STATUS=$?
 set -e
-kill "$STOPPER" 2>/dev/null || true
 if [[ "$STATUS" -eq 0 ]] && grep -Eq 'Done \([0-9.,]+s\)!|Done \(' server.log; then
   if [[ "${SMOKE_ITEM_TICK_TEST:-0}" == "1" ]]; then
     # If the summoned item failed to spawn, the regression wasn't exercised.
     if ! grep -Fq 'Summoned new Stone' server.log; then
-      tail -100 server.log
+      python3 "$ROOT/scripts/bounded_diagnostics.py" tail server.log
       echo "FAIL: dropped item regression summon not confirmed in server log"
       exit 1
     fi
     # KubeJS errors are logged but may not crash the JVM; fail closed.
     if grep -Eq '\[KubeJS Server/\].*(Error in|ERROR)' server.log; then
-      grep -E '\[KubeJS Server/\].*(Error in|ERROR)' server.log | tail -30
+      mkdir -p "$WORK_DIR/diagnostics"
+      grep -E '\[KubeJS Server/\].*(Error in|ERROR)' server.log > "$WORK_DIR/diagnostics/kubejs-errors.log"
+      python3 "$ROOT/scripts/bounded_diagnostics.py" tail "$WORK_DIR/diagnostics/kubejs-errors.log"
       echo "FAIL: KubeJS server-side script error during dropped-item smoke"
       exit 1
     fi
@@ -150,6 +135,6 @@ PY
   echo "PASS: dedicated server reached Done and shut down cleanly (modded=${SMOKE_WITH_MODS:-0}; exit=$STATUS)"
   exit 0
 fi
-tail -100 server.log
-echo "FAIL: loader did not report ready (exit=$STATUS)"
+python3 "$ROOT/scripts/bounded_diagnostics.py" tail server.log
+echo "FAIL: dedicated server smoke failed (exit=$STATUS)"
 exit 1

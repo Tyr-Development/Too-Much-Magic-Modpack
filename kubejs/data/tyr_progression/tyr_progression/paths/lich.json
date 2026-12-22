@@ -1,0 +1,949 @@
+{
+  "schema": 1,
+  "title": "Lich",
+  "description": "One Lich Path: ordinary Lich mastery (100 paid ranks); genuine dual native non-dragon Archlich unlocks 100 additional paid ranks.",
+  "xp_channel": "tyr_progression:mxp",
+  "enrollment": "manual",
+  "eligibility": {
+    "type": "flag",
+    "id": "tyr_progression:lich"
+  },
+  "native_compatible_forms": [
+    "goety_lich",
+    "forbidden_magic_lich",
+    "cave_dragon",
+    "forest_dragon",
+    "sea_dragon"
+  ],
+  "exclusive_group": "tyr_progression:lich_form",
+  "lane_order": [
+    "Sorcery",
+    "Necromancy",
+    "Undeath",
+    "Soul Dominion",
+    "Undead Dominion",
+    "Black Apotheosis",
+    "Immortality",
+    "Innate & Challenges"
+  ],
+  "milestones": [
+    {
+      "id": "tyr_progression:lich/manasteel_deed",
+      "title": "Manasteel Attunement",
+      "strict_order": true,
+      "notify_progress": true,
+      "criteria": [
+        {
+          "event": "observed_trial",
+          "target": "tyr_progression:lich/manasteel_deed",
+          "count": 1
+        }
+      ],
+      "xp": 0,
+      "points": 0,
+      "observed_trial": {
+        "kind": "armor_set",
+        "armor": {
+          "head": "botania:manasteel_helmet",
+          "chest": "botania:manasteel_chestplate",
+          "legs": "botania:manasteel_leggings",
+          "feet": "botania:manasteel_boots"
+        }
+      }
+    },
+    {
+      "id": "tyr_progression:lich/soul_reaper_malum_deed",
+      "title": "Soul Reaper — Spirits",
+      "notify_progress": true,
+      "criteria": [
+        {
+          "event": "external",
+          "target": "tyr_progression:malum_spirit_collection",
+          "count": 1
+        }
+      ],
+      "xp": 0,
+      "points": 0
+    },
+    {
+      "id": "tyr_progression:lich/soul_reaper_eidolon_deed",
+      "title": "Soul Reaper — Shards",
+      "notify_progress": true,
+      "criteria": [
+        {
+          "event": "external",
+          "target": "tyr_progression:eidolon_crystal_five",
+          "count": 1
+        }
+      ],
+      "xp": 0,
+      "points": 0
+    },
+    {
+      "id": "tyr_progression:lich/death_knows_no_borders_deed",
+      "title": "Death Knows No Borders",
+      "notify_progress": true,
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "criteria": [
+        {
+          "event": "external",
+          "target": "tyr_progression:five_charged_phylactery_dimensions",
+          "count": 1
+        }
+      ],
+      "xp": 0,
+      "points": 0
+    }
+  ],
+  "skills": [
+    {
+      "id": "tyr_progression:lich/dark_mastery",
+      "title": "Dark Mastery",
+      "lane": "Sorcery",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "Primary +40, secondary +20, other classified +10 and opposed −7.5 percentage points of reference potency per rank. Unknown and conflicting actions remain native. Stacks with Core.",
+      "effects": [
+        {
+          "type": "magic_affinity_potency",
+          "per_rank": 0.4,
+          "target": "tyr_progression:lich_dark_mastery",
+          "params": {
+            "favorable_tags": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood",
+            "secondary_tags": "tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "secondary_per_rank": 0.2,
+            "opposed_tags": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life",
+            "opposed_per_rank": -0.075,
+            "neutral_per_rank": 0.1,
+            "exact_actions_only": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_reserve",
+      "title": "Soul Reserve",
+      "lane": "Sorcery",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+40% supported native reference capacity per rank, up to +200%. No new pools or phylactery charges.",
+      "effects": [
+        {
+          "type": "attribute",
+          "attribute": "irons_spellbooks:max_mana",
+          "operation": "add_value",
+          "per_rank": 40
+        },
+        {
+          "type": "attribute",
+          "attribute": "psi:total_psi",
+          "operation": "add_value",
+          "per_rank": 2000
+        },
+        {
+          "type": "magic_resource_capacity",
+          "per_rank": 0.4,
+          "target": "ars_nouveau:personal_mana"
+        },
+        {
+          "type": "magic_resource_capacity",
+          "per_rank": 0.4,
+          "target": "mahoutsukai:personal_mana"
+        },
+        {
+          "type": "magic_resource_capacity",
+          "per_rank": 0.4,
+          "target": "rootsclassic:terra"
+        },
+        {
+          "type": "lich_soul_capacity",
+          "per_rank": 0.4
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_recovery",
+      "title": "Soul Recovery",
+      "lane": "Sorcery",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+40% supported native reference recovery per rank, up to +200%. Goety bonus applies to earned soul gain.",
+      "effects": [
+        {
+          "type": "attribute",
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "operation": "add_value",
+          "per_rank": 1
+        },
+        {
+          "type": "attribute",
+          "attribute": "irons_spellbooks:mana_regen",
+          "operation": "add_value",
+          "per_rank": 0.4
+        },
+        {
+          "type": "attribute",
+          "attribute": "psi:regen",
+          "operation": "add_value",
+          "per_rank": 10
+        },
+        {
+          "type": "attribute",
+          "attribute": "forbidden_arcanus:generic.aureal_regeneration",
+          "operation": "add_value",
+          "per_rank": 1
+        },
+        {
+          "type": "magic_resource_recovery",
+          "per_rank": 0.4,
+          "target": "mahoutsukai:personal_mana"
+        },
+        {
+          "type": "magic_resource_recovery",
+          "per_rank": 0.4,
+          "target": "rootsclassic:terra"
+        },
+        {
+          "type": "lich_soul_recovery",
+          "per_rank": 0.4
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_conservation",
+      "title": "Soul Conservation",
+      "lane": "Sorcery",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "Six percentage points less eligible personal spell cost per rank, up to 60%. Native cost floors apply.",
+      "effects": [
+        {
+          "type": "magic_cost_discount",
+          "per_rank": 0.06,
+          "target": "irons_spellbooks:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        },
+        {
+          "type": "magic_cost_discount",
+          "per_rank": 0.06,
+          "target": "ars_nouveau:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        },
+        {
+          "type": "magic_cost_discount",
+          "per_rank": 0.06,
+          "target": "goety:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/grave_quickening",
+      "title": "Grave Quickening",
+      "lane": "Sorcery",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "15 percentage points less eligible native spell preparation time per rank, up to 75%. Channels and pulse intervals stay native.",
+      "effects": [
+        {
+          "type": "magic_cast_time_reduction",
+          "per_rank": 0.15,
+          "target": "irons_spellbooks:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        },
+        {
+          "type": "magic_cast_time_reduction",
+          "per_rank": 0.15,
+          "target": "ars_nouveau:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        },
+        {
+          "type": "magic_cast_time_reduction",
+          "per_rank": 0.15,
+          "target": "goety:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/deaths_tempo",
+      "title": "Death's Tempo",
+      "lane": "Sorcery",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "15 percentage points less eligible new spell cooldown duration per rank, up to 75%. Existing cooldowns are not rewritten.",
+      "effects": [
+        {
+          "type": "magic_cooldown_reduction",
+          "per_rank": 0.15,
+          "target": "irons_spellbooks:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "per_rank": 0.15,
+          "target": "ars_nouveau:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        },
+        {
+          "type": "magic_cooldown_reduction",
+          "per_rank": 0.15,
+          "target": "goety:spell",
+          "params": {
+            "required_affinities": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood,tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "excluded_affinities": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/bone_captain",
+      "title": "Bone Captain",
+      "lane": "Necromancy",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+10% native owned undead servant damage per rank.",
+      "effects": [
+        {
+          "type": "lich_servant_damage",
+          "per_rank": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/grave_vigil",
+      "title": "Grave Vigil",
+      "lane": "Necromancy",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+10% native owned undead maximum health per rank. No automatic healing.",
+      "effects": [
+        {
+          "type": "lich_servant_health",
+          "per_rank": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/deathless_legion",
+      "title": "Deathless Legion",
+      "lane": "Necromancy",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "3% less eligible incoming servant damage per rank.",
+      "effects": [
+        {
+          "type": "lich_servant_protection",
+          "per_rank": 0.03
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/grave_regiment",
+      "title": "Grave Regiment",
+      "lane": "Necromancy",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+1 supported Goety native family slot or +10% newly raised JAWR servant lifetime per rank. Existing Goety boost ceiling 64 per family; existing higher native limits remain native.",
+      "effects": [
+        {
+          "type": "lich_servant_capacity",
+          "per_rank": 1
+        },
+        {
+          "type": "lich_servant_lifetime",
+          "per_rank": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/ossuary_skin",
+      "title": "Ossuary Skin",
+      "lane": "Undeath",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+3 intrinsic armor per rank.",
+      "effects": [
+        {
+          "type": "attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "per_rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/deathless_frame",
+      "title": "Deathless Frame",
+      "lane": "Undeath",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+2 intrinsic armor toughness per rank.",
+      "effects": [
+        {
+          "type": "attribute",
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "per_rank": 2
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/intrinsic_defense",
+      "title": "Intrinsic Defense",
+      "lane": "Innate & Challenges",
+      "description": "Suppress identifiable ordinary armor and toughness supplied by worn equipment; retain special bonuses, enchantments and other stats.",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_ranks": [
+        1
+      ],
+      "effects": [
+        {
+          "type": "intrinsic_defense",
+          "per_rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/mana_repair",
+      "title": "Manasteel Attunement",
+      "lane": "Innate & Challenges",
+      "description": "After the Manasteel deed, native Botania mana repair may repair eligible durable equipped or held items using actual mana.",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_achievements": [
+        "tyr_progression:lich/manasteel_deed"
+      ],
+      "effects": [
+        {
+          "type": "equipped_mana_repair",
+          "per_rank": 1,
+          "target": "*"
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/otherworld_sight",
+      "title": "Otherworld Sight",
+      "description": "Reveal native Otherworld textures without the Demon's Dream shader or potion. Native tool requirements remain unchanged.",
+      "lane": "Innate & Challenges",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_ranks": [
+        1
+      ],
+      "effects": [
+        {
+          "type": "otherworld_sight",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_reaper_malum",
+      "title": "Soul Reaper — Spirits",
+      "description": "Collect five of each of the nine native Malum spirits; eligible direct Killing and Leeching spell kills then harvest native spirits.",
+      "lane": "Innate & Challenges",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_achievements": [
+        "tyr_progression:lich/soul_reaper_malum_deed"
+      ],
+      "effects": [
+        {
+          "type": "malum_soul_harvest",
+          "per_rank": 1,
+          "params": {
+            "attack_mode": "spell",
+            "spells": "goety:killing_focus,goety:leeching_focus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_reaper_eidolon",
+      "title": "Soul Reaper — Shards",
+      "description": "Complete one Eidolon Crystal Ritual killing at least five undead; toggle native crystallization on eligible direct Killing and Leeching spell kills.",
+      "lane": "Innate & Challenges",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_achievements": [
+        "tyr_progression:lich/soul_reaper_eidolon_deed"
+      ],
+      "activation": {
+        "mode": "toggle"
+      },
+      "effects": [
+        {
+          "type": "eidolon_soul_harvest",
+          "per_rank": 1,
+          "params": {
+            "attack_mode": "spell",
+            "spells": "goety:killing_focus,goety:leeching_focus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_sovereignty",
+      "title": "Soul Sovereignty",
+      "lane": "Soul Dominion",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+50% earned native Soul Energy per rank; multiplicative with ordinary Lich Soul Recovery; max combined 18x native gain.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_soul_gain",
+          "per_rank": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/ravenous_arca",
+      "title": "Ravenous Arca",
+      "lane": "Soul Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+100% native Soul Absorber work throughput per rank; six times native at mastery.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_absorber_speed",
+          "per_rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/infinite_vessel",
+      "title": "Infinite Vessel",
+      "lane": "Soul Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+100% native personal Soul Energy capacity per rank, multiplicative with ordinary Soul Reserve; max combined 18x.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_soul_capacity",
+          "per_rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_refinement",
+      "title": "Soul Refinement",
+      "lane": "Soul Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+20% native sacrificed-item soul yield per rank, not transfers.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_item_soul_yield",
+          "per_rank": 0.2
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/grave_magi",
+      "title": "Grave Magi",
+      "lane": "Undead Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "Verified native servant Soul Bolt and Ice Spike, +20% projectile magnitude per rank.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_grave_magi",
+          "per_rank": 0.2
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/deathless_host",
+      "title": "Deathless Host",
+      "lane": "Undead Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+10 percentage points chance of native servant combat resurrection at 50% HP per rank.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "lich_servant_resurrection",
+          "per_rank": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/spoils_of_the_dead",
+      "title": "Spoils of the Dead",
+      "lane": "Undead Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+1 native servant Looting level per rank.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "lich_servant_looting",
+          "per_rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/soul_harvesters",
+      "title": "Soul Harvesters",
+      "lane": "Undead Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+10 percentage points independent native Malum/Eidolon admission chance per rank.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "lich_servant_soul_harvest",
+          "per_rank": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/unholy_bulwark",
+      "title": "Unholy Bulwark",
+      "lane": "Undead Dominion",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+10 percentage points resistance to verified area damage per rank.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "lich_servant_area_resistance",
+          "per_rank": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/owner_area_immunity",
+      "title": "Master's Mercy",
+      "lane": "Undead Dominion",
+      "description": "Free immunity of native servants to verified owner spell-area damage; not all direct hits or non-damage effects.",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_ranks": [
+        1
+      ],
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "lich_servant_own_area_immunity",
+          "per_rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/black_apotheosis",
+      "title": "Black Apotheosis",
+      "lane": "Black Apotheosis",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "magic_affinity_potency",
+          "target": "tyr_progression:lich_black_apotheosis",
+          "per_rank": 0.5,
+          "params": {
+            "favorable_tags": "tyr_progression:magic/necromancy,tyr_progression:magic/spirit,tyr_progression:magic/umbral,tyr_progression:magic/demonic,tyr_progression:magic/blood",
+            "secondary_tags": "tyr_progression:magic/evocation,tyr_progression:magic/curse,tyr_progression:magic/eldritch,tyr_progression:magic/void,tyr_progression:magic/ill",
+            "secondary_per_rank": 0.3,
+            "opposed_tags": "tyr_progression:magic/holy,tyr_progression:magic/nature,tyr_progression:magic/life",
+            "opposed_per_rank": 0,
+            "neutral_per_rank": 0.2,
+            "exact_actions_only": true
+          }
+        }
+      ],
+      "description": "Additional +50/+30/+20 percentage points primary/secondary/neutral per rank; no extra opposed penalty."
+    },
+    {
+      "id": "tyr_progression:lich/deathless_wellspring",
+      "title": "Deathless Wellspring",
+      "lane": "Black Apotheosis",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "attribute",
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "operation": "add_value",
+          "per_rank": 1.25
+        },
+        {
+          "type": "attribute",
+          "attribute": "irons_spellbooks:mana_regen",
+          "operation": "add_value",
+          "per_rank": 0.5
+        },
+        {
+          "type": "attribute",
+          "attribute": "psi:regen",
+          "operation": "add_value",
+          "per_rank": 12.5
+        },
+        {
+          "type": "attribute",
+          "attribute": "forbidden_arcanus:generic.aureal_regeneration",
+          "operation": "add_value",
+          "per_rank": 1.25
+        },
+        {
+          "type": "magic_resource_recovery",
+          "target": "mahoutsukai:personal_mana",
+          "per_rank": 0.5
+        },
+        {
+          "type": "magic_resource_recovery",
+          "target": "rootsclassic:terra",
+          "per_rank": 0.5
+        }
+      ],
+      "description": "Additional +50% reference magical recovery per rank, native provider limits apply."
+    },
+    {
+      "id": "tyr_progression:lich/endless_reservoir",
+      "title": "Endless Reservoir",
+      "lane": "Black Apotheosis",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "attribute",
+          "attribute": "irons_spellbooks:max_mana",
+          "operation": "add_value",
+          "per_rank": 100
+        },
+        {
+          "type": "attribute",
+          "attribute": "psi:total_psi",
+          "operation": "add_value",
+          "per_rank": 5000
+        },
+        {
+          "type": "magic_resource_capacity",
+          "target": "ars_nouveau:personal_mana",
+          "per_rank": 1
+        },
+        {
+          "type": "magic_resource_capacity",
+          "target": "mahoutsukai:personal_mana",
+          "per_rank": 1
+        },
+        {
+          "type": "magic_resource_capacity",
+          "target": "rootsclassic:terra",
+          "per_rank": 1
+        }
+      ],
+      "description": "Proposed additional +100% reference mana capacity per rank."
+    },
+    {
+      "id": "tyr_progression:lich/fragmented_eternity",
+      "title": "Fragmented Eternity",
+      "lane": "Immortality",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "+1 native phylactery per dimension per rank.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_phylactery_capacity",
+          "per_rank": 1
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/arcane_reconstruction",
+      "title": "Arcane Reconstruction",
+      "lane": "Immortality",
+      "max_rank": 10,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "Toggle resource-funded healing at 0.5 HP/s per rank, 10 native resource units per actual HP. Product example uses Iron's; TMM override uses Mahou.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "resource_funded_healing",
+          "per_rank": 0.5,
+          "target": "mahoutsukai:personal_mana",
+          "params": {
+            "cost_per_hp": 10,
+            "interval_ticks": 20,
+            "max_hp_per_second": 5
+          }
+        }
+      ],
+      "activation": {
+        "mode": "toggle"
+      }
+    },
+    {
+      "id": "tyr_progression:lich/death_denied",
+      "title": "Death Denied",
+      "lane": "Immortality",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "Restore 20% of remaining missing health per rank after successful native resurrection.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_rescue_missing_health",
+          "per_rank": 0.2
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/deaths_retribution",
+      "title": "Death's Retribution",
+      "lane": "Immortality",
+      "max_rank": 5,
+      "base_cost": 1,
+      "step_cost": 0,
+      "description": "After a confirmed greater-soul resurrection (local or remote), gain complete damage immunity and +80% personally attributed damage per rank for 6 seconds per rank. Max 30 seconds, +400% damage; refreshes, never stacks. No additional cooldown or cost.",
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_death_retribution",
+          "per_rank": 0.8,
+          "params": {
+            "duration_ticks_per_rank": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "tyr_progression:lich/death_knows_no_borders",
+      "title": "Death Knows No Borders",
+      "lane": "Immortality",
+      "description": "Free deed: own charged phylacteries in five dimensions. Unlock eligible remote greater and lesser souls in the native greater/Arca/lesser chain.",
+      "max_rank": 1,
+      "base_cost": 0,
+      "auto_achievements": [
+        "tyr_progression:lich/death_knows_no_borders_deed"
+      ],
+      "eligibility": {
+        "type": "flag",
+        "id": "tyr_progression:archlich"
+      },
+      "effects": [
+        {
+          "type": "archlich_remote_phylactery",
+          "per_rank": 1
+        }
+      ]
+    }
+  ]
+}

@@ -23,14 +23,21 @@ jobs:
       - name: Inspect hash-verified native scanner and transaction
         run: |
           set -euo pipefail
+          python3 - <<'PY'
+          import tomllib
+          from pathlib import Path
+          lock=tomllib.loads(Path("mods/mahou-tsukai.pw.toml").read_text())["download"]
+          assert lock["hash-format"]=="sha512"
+          assert lock["hash"]=="0c4f3bc823d681ad9cb00895d348d2b414201c4d397ca3aa6427b45b8d2b369e0bae8c1f354a9541e4205dadb58c49203d3570e2433d772c3eef1227bc8bfa5a", "Mahou changed: new selected-source ABI review required"
+          PY
           curl -fL --retry 3 -o "$RUNNER_TEMP/mahou.jar" 'https://cdn.modrinth.com/data/7jOxn6qJ/versions/GrYWbBFj/mahoutsukai-1.21.1-v1.36.31.jar'
           printf '%s  %s\n' '0c4f3bc823d681ad9cb00895d348d2b414201c4d397ca3aa6427b45b8d2b369e0bae8c1f354a9541e4205dadb58c49203d3570e2433d772c3eef1227bc8bfa5a' "$RUNNER_TEMP/mahou.jar" | sha512sum -c -
           for cls in stepsword.mahoutsukai.tile.AboveChecker stepsword.mahoutsukai.tile.exchange.CatalystExchangeMahoujinTileEntity stepsword.mahoutsukai.tile.MahoujinTickingTileEntity; do
             echo "=== $cls ==="
             javap -p -c -s -classpath "$RUNNER_TEMP/mahou.jar" "$cls"
           done
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-python@v5
         with:
-          gradle-version: '9.2.1'
-      - name: Compile and unit test the native compatibility source (no game)
-        run: gradle -p compat/transformations --no-daemon clean build
+          python-version: '3.12'
+      - name: Verify native Mahou bridge in selected Progression
+        run: python3 scripts/verify_progression_contracts.py transformations

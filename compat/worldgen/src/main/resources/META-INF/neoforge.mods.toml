@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="${mod_license}"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="TMM Safe Spawn"
+description="Configurable safe initial Overworld spawn selection. Preserves world seed and configurable biome exclusion radii."
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,21.1.266)"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="tmm_worldgen.mixins.json"

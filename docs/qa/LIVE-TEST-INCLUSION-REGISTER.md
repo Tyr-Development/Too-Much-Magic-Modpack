@@ -1,5 +1,90 @@
 # Next live-test inclusion register
 
+## December 22 · Quest walkthroughs (#820, #1151, #431, #274)
+
+Include the [24 walkthroughs and migration checks](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Recheck C-QA08, quests.detection, quests.tooltip, quests.categories, quests.localization, quests.combat, quests.magic, quests.tech and quests.rewards. Preserve historical results separately.
+
+- **A** · Compare installed chapter, locale, art and Packwiz hashes with the exact candidate. Run the linked checks. Verify both former progression files are absent after updating an older installation.
+- **B** · Review startup and reload logs for unknown items, duplicate IDs, quest, image or translation errors. No special commands or new privileges needed.
+- **C** · Check a fresh solo save, two teammates at different stages and a copy of an older save. Confirm five groups, the combined Road, visible labels, lane spacing, optional branches and readable controls. Verify all previous progress, no second payment for old claims, one ordinary item retained, a deliberate sale consumed once with the correct coin amount, and a personal gift after relog. Retest both tutorial skips. Check companion access while Newbie and confirm native dimension and boss restrictions remain in force.
+- **C** · Follow one storage delivery and full-destination return, a nondefault Stone offering, one fusion and one Replication order. Verify guide access and one branch per new map including the castle encounter, a Queen deed and an established Abyss crossing. Record unavailable entry or incompatible recipes. Never use a void jump as the test.
+
+## EMI recipe bridge · #1121 / C17 · next authorized build
+
+Include `feature/emi-jemi-1121` with EMI 1.1.24, EMIsemble, ExMI overrides and **JEI 19.64.0.455 on both sides** (Modrinth iv3KiVkE). Check installed hashes against the pin and preserve EMI as the single UI. The observer and research guard are opt-in diagnostics. Neither ships in the pack.
+
+**Type C revalidation pending** for `qol.overlays`, C17 and the recipe views in #1120, #1090, #823 and #713. Follow the [comparison guide](../../scripts/qa-surveys/EMI.md). Capture JEMI first, then swap JEI out for TMRV Updated 0.9.4 on a separate disposable copy. Use a third copy without either bridge. Verify locked and unlocked Recipes, Uses, tree, shaped and shapeless transfer, multiplayer isolation, costs, duplicates, reconnect and search. Keep the family matrix and results in #1121.
+
+## KubeJS callback repairs for next authorized QA (#1129, #548, #911)
+
+Attempt both scripts from `qa/431-pinned-rhino-callbacks`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.
+
+- **BUG-003 / A13, B07, R10** · Check fresh summoned and natural traders. Expect native offers plus six guaranteed and four distinct rotating offers, usable prices, no Seven Deadly Sins Ring and no duplicates after a reload. Check server logs for provider errors.
+- **BUG-073 / B18** · As an operator in a disposable test world, run `/tmm_structure_registry`. Check the server log for a single sorted, nonempty `TMM_STRUCTURE_REGISTRY_JSON=` result with vanilla and modded IDs and no export error. This command only reads the registry.
+
+## December 22 · Monk hostile practice (Tyr-Progression #185)
+
+Check the additive Classic tags from `fix/185-monk-hostile-tags`. Compare Corpse Fish with zombie after First Light and check a ranged Bonescaller, Jungle Creeper and Netherfish. Preserve the Mushroom Creeper and Spinefish negatives. Check neutral and summoned controls with two players. The relationship exclusions and unclassified thirds require updated Progression. After three eligible unclassified finishes expect three general and one of each base style, no paired or strict credit and no extra MXP. Test across a relog. No gameplay pass yet.
+
+## December 22 · Reactive chest loot (#710, C01/C22)
+
+Include the script from `fix/710-reactive-books`. Check installed hashes and fresh Primal and vanilla chests. An ordinary item first must leave the filter running for a second roll. Preserve configured books, unrelated components and compatible enchantments. Verify no recurring filter errors and no changes to existing inventories. Pinned Rhino and mock rolls passed offline. In-game checks pending.
+
+## December 22 · Adventurers’ Shop (#523, SHOP-QA-02)
+
+Include the catalogue on `fix/adventurers-shop-523`. Check `config/qshop/shops/tmm.json` against the receipt in `manifest/quest_shop_catalog.json`. The pack correction works with Q Shop 1.8.5. Online restocking, daily food and Gateway purchases additionally require a released and pinned Tyr Economy containing [#39](https://github.com/Tyr-Development/Tyr-Economy/pull/39). Do not infer those features from an older JAR. No pin or release is requested here.
+
+- **A** · Run the shop tests and historical preview, validate quests and check the actual installed file. Reconcile a matching #47 export with `scripts/generate_adventurer_shop.py` before accepting effective prices. Check component variants against the actual provider. The old server smoke for `shop.catalog` is historical.
+- **C** · Use a disposable fresh world and a copy of a pre-update world. Check `shop.funds`, `shop.catalog`, `shop.ores` and `shop.loops`. Compare diamond and emerald ore prices to actual stack payouts. Verify plain mining loses coins, the first positive expected standard gem return is Fortune IX, and advanced processing still works. Verify the End gate, insufficient funds, exact debit and delivery, personal wallets, Bundle scroll, 16-penny exchange, modded crops and fish, 16 eggs and rejection of a partial lot. Check vanilla and cooked-food exclusions and the absence of direct Artifact and Relic stock.
+- **C with the new module** · Two connected players must see the same 25 meals at sunrise, including sleep, and seven enchanted items every seven played days. Affected tabs stay visible and empty for 200 ticks. Attempt an old selection while empty, verify no debit, browse a fixed tab, then check live refresh and restart recovery. Verify each offered pearl opens the intended encounter, the 10× recipe charge, and the Nether and blaze-rod gates for blaze. Unpriced or mismatched components must stay off sale.
+
+Q Shop copies templates into the world's `serverconfig/qshop`. For an existing installation, stop the server, back up the world and work on a disposable copy. Run `python3 scripts/upgrade_adventurer_shop.py saved-tmm.json new-tmm.json` on a copy of the shop definition. Compare before replacing only `serverconfig/qshop/shops/tmm.json` in the copy. Keep balances and all other world files. A customized or provider-rewritten file can require manual reconciliation. Never overwrite the live world during testing.
+
+## December 22 · Intro quests (#820, #431, #274)
+
+**Required in the next authorized candidate.** Use the integrated `feature/820-getting-started` source recorded in #820. Verify Information (23), Vanilla (13), Tips & Tricks (30), both intro scripts, the personal advancement functions and the sleeping bag table against the Packwiz index. Uses existing FTB Quests, XMod Compat, KubeJS, Progression, Economy and Prefab pins. The starter home contents are a separate change.
+
+The [November 14 results](../USER-TEST-LEDGER-2026-11-14.md) remain historical. Recheck C-QA08 and `quests.intro`, `quests.starter_path`, `quests.starter_items`, `quests.pouch`. Server and player tests are pending.
+
+- **Server** · Inspect startup and reload logs for script, advancement, reward table and FTB errors. On two fresh players confirm the second personal skip or a personal Diamond graduation enables Regular mode and Core once. Check both orders, relog between checks, split the two checks across teammates, and test Claim All. Shared task progress alone must never change anyone’s mode. With a shared check already ticked, claim Confirm for Myself on its page.
+- **Vanilla save** · Look up Iron Ingot in EMI without owning one. Verify R shows Raw Iron smelting and U shows Iron Pickaxe. Try alternative plank and stone materials. Find a diamond without either skip, then use Graduation. Verify one house per player with a full-inventory retry. Check all titles, icons, lines and visible task names.
+- **Skip save** · Without claiming anything else, read each warning and tick both checks. Confirm immediate graduation and no free Vanilla completions or loot. Find a first magic lesson and the Path screen unaided. Claim the Tome and two steaks, one bag color, and a Curio Bag with the 16-coin Bundle budget. Repeat after death, relog and team join. On an upgraded copy check prior log, starter kit, white bag and house receipts for duplicates.
+
+## December 20 Prism candidate (#431, #274)
+
+Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with the two release pins in this change. No other ready handoff appeared in #975. Preserve the existing roster, pack-owned Lich override and Apotheosis overlays. Check the packaged manifest and JAR hashes against `manifest/first-party-runtime.json` before client testing. Use a fresh disposable world.
+
+- **Magic quests** · #1126, 25 chapters and 475 quests. C-QA08 covers chapter visibility, names, prerequisites and rewards. The November 14 player passes for `quests.categories` and `quests.localization` remain in the [original ledger](../USER-TEST-LEDGER-2026-11-14.md). Revalidate both against the expanded book.
+- **Progression** · `v0.1.5-dev` at `b7d224603e40b4b91f6a1e3c9cfd0d64753156dc`. All nine Path definitions checked against source. Revalidate Classic challenge ranks, Unlimited advancement gates and Flying Kick, then verify Lich healing and Botania mana repair. Progression #178 and #179 postdate this release and cannot be certified here.
+- **Tyr Prefab** · `v0.1.1-dev` at `decedb6876a971f14263f7ae5b9d55c30c510a7e` with Prefab 1.0.9. Revalidate starter-house choice and placement with the #1080 bounds fix. Rotate a house containing beds and stairs through all four facings, check both bed halves and stair directions, then reload. Preserve the 18-house catalog. Server boot, client launch and gameplay are separate results.
+
+## Inventory tooltip retest for the next Utilities update (#507, BUG-021)
+
+The owner [confirmed the standalone fix](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/507#issuecomment-7927640222) on Dec 21. Track the FTB hover portion of [Thanksgiving C02](THANKSGIVING-QA-2026-11-24.md) separately from EMI and icon rendering. [Tyr Utilities #46](https://github.com/Tyr-Development/Tyr-Utilities/pull/46) carries the change from `fix/45-inventory-book-draw` at `0e01d7356f836f8ce079697737678305b45dc747`. The December 20 pack selects `tmm_safe_spawn` v0.1.3-dev, which lacks this hook. Pack acceptance depends on a verified Utilities release containing that change.
+
+- **A · Integration** — Verify the selected JAR and its hash against the release and `manifest/first-party-runtime.json`. Check client-only registration against Improvable Skills 21.0.2. Enable `inventoryBookFix = true` in `config/tyr-utilities-compatibility.toml` for the candidate and verify its installed value. Remove the standalone fix and trace JARs and disable both tooltip test packs.
+- **C · Player inventory** — With Ctrl released, check the entire Night, Rain and Claim Manager labels and Shift help with FTB Library 2101.1.40. Compare an ordinary item tooltip. Reopen inventory and verify the Book of Skills icon and hover, locked state and unlocked click behavior. Record the exact build and outcome in #507 and #431. No command test is needed.
+
+## Dec 6 standalone release cutover — pack-only Lich and Monk overlays (#1036/#1045)
+
+Staged for next authorized candidate, not runtime accepted. Exact Progression release source `ab3236c7418f064bdd70696cf5ff625bbb420d70` / v0.1.0-dev: pack-owned Lich Path override changes only Arcane Reconstruction target from Iron's to Mahou personal mana (0.5 HP/s per rank, cost 10 per HP, max 5 HP/s unchanged); effective loaded definition and real healing/debit require B/C. Four native Apotheosis 8.9.0 advancement overlays copied from #1045 head `27de2ecee160dfa85498cf4a2eacd7bd01d51d59`; published Monk Path has four matching criterion grants for 125/300/550/800 ranks. Retain all graduation, invader, Wither and Dragon requirements and normal gear route. A: exact index membership, provider and archive/overlay parity. B/C: actual load, ranks, gate precedence, reload and both routes. No full build authorized.
+
+
+## Dec 1 coherent Progression promotion (including personal Starter House #867)
+
+Required source promotion for next authorized candidate. Provider #852 integrated at 64b2e811bea5789601f8ce09c4ce1b903e3e05b7; #867 integrated into dev/progression at 317181636e72c64c1cb43c423116015a71e321a5. Select exact reviewed module delta from 34ab79e76852f02be0ff6f878161862eaf999542 (304 files, no removals), preserve the independent Dracolich art README and cave-center mesh. Existing runtime engine identity tyr_progression, native Prefab 1.0.9 + tyr_prefab catalog; no new Path draft or quest redesign. See #431 and original merged repair acceptance records. Revalidate affected cases: Newbie personal graduation and protection, regular one-time housing receipt/legacy paper, combat MXP and Creeper friendship, Classic Monk harvest and fire/dimension trials, persistent toggles/native Fortune, full immunity, rank and achievement gates, hunter taxonomy, boss conditions, equipment/clothing/vision and provider-dependent effects. Existing unrelated acceptance preserved when dependencies unchanged. A combined exact source/module checks; B/C not run. No full build or gameplay authorization.
+
+
+## Dec 1 Tyr Prefab #804/#852 and personal reward #867
+
+Required next authorized candidate; source-ready intake, B/C NOT RUN. Exact provider 444604278581aea30b2e53fa04eb2bad03bc7a5e, native catalog artifact 15291613746, asset commit b77112820ba2ce86f5a8db8a50d14643c0a2ad27, 18 houses, 568149 authored entries and 2096 block entities; both MIT notices indexed beside catalog, conversion report retained. Native Prefab 1.0.9 pin unchanged. Module tyr_prefab selected on both sides. #867 must integrate and be promoted before the new reward behavior is accepted; do not redesign quest or re-enable free native first-login gifts. A: exact module identity, provider hash, generated catalog/installed bytes and client/server inclusion. C: all custom/enabled stock selectors and previews, placement/rotation/air/terrain/BE contents, Foundry-only shaft/no chest/-43 bottom, claims including empty chunks, TreeChop, failure/retry, ownership, personal graduation/full inventory/legacy exchange/multiplayer. Native partial failures require operator review. No full build authorized.
+
+
+## Dec 1 Safe Spawn and Infinity Cave correction (#851/#850/#864/#891)
+
+**Required next authorized candidate; source-ready, B/C NOT RUN.** Exact donor `97d0184abe3908ec7a3c4cb1449212e7ef7dd5d2`, module `compat/worldgen` / `tmm_safe_spawn` selected in first-party-runtime manifest; no audit JAR or provider pin change. A: manifest-selected module compilation and exact provider registry tests, verified production mixin and license. Preserve optimized frozen-ocean water-surface scan and explicit non-strict NOT CERTIFIED fallback; no universal spawn guarantee. C: fresh worlds/seeds including positive cold-ocean controls, independent dense generated surface-boundary audit and timings, chest on/off, reload, flat/debug/custom/disabled, strict/fallback, border and player scatter; #864/#837 fresh-chunk C3/Tectonic-only comparison, no repair of old flooded chunks. No full build authorized by this record.
+
+
 ## Nov 26 Monk mining and TreeChop hotfix (#805/#808)
 
 Source merged #810 at `34ab79e76852f02be0ff6f878161862eaf999542`; exact reviewed head `28df2b35da8c7d87e2330ddcda824580c04ab0c1` five quick checks passed. Promote 17 module paths; matching client and server JAR required (passive snapshot protocol 4). A: verify exact compiled module and mixins. C: preserve World 1 backup; compare grounded stone/copper/coal/dirt/sand speed and Jade harvest indicators at same ranks; check relog/equipment/leave and two players. With Otherworld Sight, fell Otherwood and verify native drops versus direct mining; no duplicate loot/XP. Exact TreeChop binary ABI and gameplay remain unverified. No claim of runtime acceptance.

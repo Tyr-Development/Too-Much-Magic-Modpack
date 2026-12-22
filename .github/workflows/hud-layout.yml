@@ -1,0 +1,24 @@
+name: HUD layout source check (#926)
+on:
+  pull_request:
+    paths:
+      - 'config/mahoutsukai-client.toml'
+      - 'config/projectexpansion/client.toml'
+      - 'scripts/validate_hud_layout.py'
+      - '.github/workflows/hud-layout.yml'
+permissions:
+  contents: read
+jobs:
+  hud-layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate_hud_layout.py
+      - name: Inspect two exact pinned archives, no boot
+        run: python scripts/validate_hud_layout.py --verify-jars

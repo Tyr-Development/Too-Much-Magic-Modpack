@@ -1,5 +1,5 @@
 {
-  "comment": "Owner-approved non-transmutable documents: Bountiful's signed decrees and bounty slips. Keep the craftable bountyboard ordinarily priced. Merge existing personal custom-EMC entries rather than overwriting on migration. Owner-approved physical money: one tmm:coin = 64 EMC; deliberately transmutable.",
+  "comment": "Owner-approved non-transmutable documents: Bountiful's signed decrees and bounty slips. Keep the craftable bountyboard ordinarily priced. Merge existing personal custom-EMC entries rather than overwriting on migration. Owner-approved physical money: tmm:coin = 16 EMC, tmm:penny = 1 EMC; both deliberately transmutable. Owner-approved Curious Scroll permanent slot entitlements: shop-only, zero EMC; do not learn or transmute.",
   "entries": [
     {
       "id": "bountiful:decree",
@@ -11,7 +11,95 @@
     },
     {
       "id": "tmm:coin",
-      "emc": 64
+      "emc": 16
+    },
+    {
+      "id": "tmm:penny",
+      "emc": 1
+    },
+    {
+      "id": "tyr_progression:curious_scroll_curio",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_ring",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_body",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_necklace",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_charm",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_head",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_hands",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_belt",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_back",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_feet",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_bracelet",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_an_focus",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_brooch",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_klein_star",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_transmutation_tablet",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_pin",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_mount",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_poppet",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_face",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_pigment_palette",
+      "emc": 0
+    },
+    {
+      "id": "tyr_progression:curious_scroll_bundle",
+      "emc": 0
     }
   ]
 }

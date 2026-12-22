@@ -4,6 +4,9 @@ on:
     paths:
       - 'compat/progression/tools/e6a_ritual_abi.py'
       - '.github/workflows/progression-e6a-ritual-abi.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_specialized_abi.py'
+      - 'docs/qa/provider-refresh-20261204.json'
 permissions:
   contents: read
 jobs:
@@ -12,9 +15,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '21'
       - name: Verify exact JARs and inspect recipe and ritual completion paths
-        run: python3 compat/progression/tools/e6a_ritual_abi.py
+        env:
+          TMM_ABI_API_TOKEN: ${{ github.token }}
+        run: python3 scripts/verify_specialized_abi.py progression-e6a-ritual-abi

@@ -76,6 +76,7 @@
     "dungeon-crawl",
     "dungeons-delight",
     "eidolon-repraised",
+    "einsargen",
     "embers-re-ignited",
     "emi",
     "emisemble",
@@ -83,6 +84,7 @@
     "enchantment-descriptions",
     "enderman-overhaul",
     "enders-delight",
+    "enemy-echelons",
     "enigmatic-legacy-plus",
     "entity-culling",
     "eternal-starlight",
@@ -114,6 +116,7 @@
     "goety",
     "goety-cataclysm",
     "golem-overhaul",
+    "gottschcore",
     "hammerlib",
     "harvest-with-ease",
     "hexcast-neoforged",
@@ -121,10 +124,13 @@
     "huaxia-delight",
     "immediatelyfast",
     "improvable-skills",
+    "infinity-cave",
+    "inkbound",
     "inventory-tweaks-refoxed",
     "irons-lib",
     "irons-spells",
     "jade",
+    "jei",
     "just-zoom",
     "kambrik",
     "keybind-bundles",
@@ -158,7 +164,6 @@
     "more-overlays-updated",
     "mouse-tweaks",
     "mowzies-mobs",
-    "multiplayer-spawners",
     "my-nethers-delight",
     "natures-compass",
     "neovitae",
@@ -214,7 +219,7 @@
     "sons-of-sins",
     "spark",
     "stateobserver",
-    "summoning-rituals",
+    "stronger-mobs-below",
     "supermartijn642-config-lib",
     "supermartijn642-core-lib",
     "sweet-cakes",
@@ -258,10 +263,13 @@
     "yungs-extras"
   ],
   "required_first_party_mod_ids": [
+    "tyr_library",
     "tyr_progression",
     "traders_vengeance",
     "tmm_economy",
-    "tmm_friendship_garden"
+    "tmm_friendship_garden",
+    "tmm_safe_spawn",
+    "tyr_prefab"
   ],
   "candidate_artifacts": [
     {
@@ -366,6 +374,27 @@
       "id": "sweet-cakes",
       "provider": "modrinth",
       "version_id": "CPBGE6mL"
+    },
+    {
+      "id": "inkbound",
+      "provider": "curseforge",
+      "project_id": 1715082,
+      "file_id": 9829878,
+      "filename": "Inbound-1.0.2-Neoforge-1.21.1.jar"
+    },
+    {
+      "id": "einsargen",
+      "provider": "curseforge",
+      "project_id": 1748434,
+      "file_id": 9746090,
+      "filename": "einsargen-1.21.1-neoforge-1.1.9.jar"
+    },
+    {
+      "id": "infinity-cave",
+      "provider": "modrinth",
+      "project_id": "DEq97NAA",
+      "version_id": "6XJT5mi4",
+      "filename": "infinity_cave-0.7-NeoForge-1.21.1.jar"
     }
   ],
   "notes": [
@@ -380,9 +409,8 @@
     "2026-11-22 PR #524: the 19 approved third-party mod pins, including dependency libraries Fragmentum, VillagersTradingPlus, LDLib2, Farm & Charm, Foundation and Ars Conflux, have exact official binary hash verification in targeted Type-A audit and are included in source index/roster. No assembled runtime/client/gameplay result yet. Preserve the Experimental-tested four updated baseline mod pins and newer Unstable source.",
     "OWNER EXCLUSION FOR THIS INTEGRATION: Weeping Angels / #392 deferred; native six-dimension blacklist, claimed-block safety, trap and physical-damage compatibility remain separately pending. Do not mark as installed or silently restore old staged config.",
     "BLOCKED WITHOUT OWNER DESELECTION: Aquamirae & Nouveau 0.1.3 (#404/#406) official publisher file 9470029 returns HTTP 403; no exact binary digest/JAR metadata could be verified in this cycle. Ars Conflux library itself is verified/pinned. Preserve addon for a later exact-file reconciliation; do not fabricate its hash or imply gameplay PASS.",
-    "Cathobb Unified 64x v40 #294 remains separately approved but resource-pack provider/hash/Packwiz new-instance preference handling are not verified in this recovery slice; no automatic redistribution or client QA assertion.",
     "2026-11-22 owner supplied Aquamirae & Nouveau NeoForge 0.1.3 JAR; exact SHA1/ZIP/native metadata verified locally and compatible with pinned Aquamirae + Ars Nouveau + Ars Conflux. Added source-indexed official CurseForge file 9470029, no JAR redistributed; isolated Packwiz installer bootstrap client download and digest verification PASSED Actions run 45074889623; game/client behavior untested.",
-    "2026-11-22 Cathobb Unified 64 v40 official CurseForge project 1771113/file 9411491 exact public 193200750-byte ZIP passed root pack.mcmeta/assets/CRC + SHA1 verification (Actions run 45074548445). Publisher-hosted client-only resourcepacks/cathobb-unified-64.pw.toml indexed; isolated Packwiz installer client downloaded with matching SHA1 and server-side skipped. Fresh Prism QA options seed enables Cathobb only on newly created instances, preserving existing options/preferences. Actual game client and graphical resource pack activation still need QA.",
+    "2026-11-29 owner playtest confirmed Cathobb lit furnace turns into a modern oven; owner withdrew approval. Remove Cathobb distribution and default enablement; no replacement selected. Historical publisher checks remain in PR #528. Fresh-instance and update acceptance pending.",
     "2026-11-22 owner-approved Friendship Garden #428: new standalone first-party NeoForge module tmm_friendship_garden from source policy #453 and runtime PR #537 is INCLUDED for NEXT owner-authorized integration build. Requires module JAR compile/license proof and next-build runtime B/C for binding, 2-high plant, joined/offline/death states, petals and remote potion safety. Explicitly NOT tested in Minecraft yet.",
     "2026-11-22 owner-approved #523: source PR #531 migrates 48 offers to Q Shop 1.8.5 with personal wallets, native tabs and op2 FTB coin command bridge. Test next build only after integration review; old FTB team coin balances are not auto-transferred.",
     "2026-11-23 selected five owner-approved #439/#444 food additions via verified-source #551: Crispy! 1.1, Dungeon's Delight 1.5.3-labeled (filename ends 1.5.2), Ender's Delight 1.3.1, RunicLib 5.0.7 and Huaxia Delight 1.2.0. Four official provider JAR SHA1 checks passed; Huaxia exact SHA1 from owner-uploaded JAR, upstream SHA not independently available (publisher CDN HTTP403). No gameplay pass; Ender's Delight Farmer's Delight version-range parsing and Huaxia installer delivery must be checked at first authorized server/Prism run. New dragon food provenance/classifier remains a separate incomplete runtime workstream; do not copy obsolete #439 diet matrix.",
@@ -391,6 +419,17 @@
     "2026-11-24 Thanksgiving promotion candidate: exact dev/progression 4a027c5f0e78af0cc08bb004e1bbb4ca3688a42a includes #515 internalized Transformations, unified food, admin controls, graduation housing engine #698, #630 strict Wither finale, and other reviewed merged Progression work. Remove standalone tmm_transformations from runtime; retain archived source. Module CI and A/B/C still required; no full build authorization.",
     "2026-11-24 #542: supersedes prior blocked note. Exact official artifact audit run 45543055707 passed for both Lootr add-ons and required pinned providers; both add-on pins indexed on this candidate. Keep personal full-loot, 10-second spawner torches, BetterEnd conversion fallback and Fair Share exclusion. No game test yet.",
     "2026-11-24 #507 source candidate: replace Embeddium with exact verified Sodium 0.8.13; leave ImmediatelyFast native defaults. Artifact hash and loader ranges passed audit run 45543055707; full client roster reverse-dependency audit still required before merging.",
-    "2026-11-24 #593 EMI-only trial replaces JEI/JEP/JER with exact verified EMI 1.1.24, EMIsemble 1.2.1 and Extra Mod Integrations 1.0.3; retains 251 external pins, no JEI bridge or EMI Professions. Native C17 and JER info loss assessment pending; prior server-tested rollback preserved."
-  ]
+    "2026-11-24 #593 EMI-only trial replaces JEI/JEP/JER with exact verified EMI 1.1.24, EMIsemble 1.2.1 and Extra Mod Integrations 1.0.3; retains 251 external pins, no JEI bridge or EMI Professions. Native C17 and JER info loss assessment pending; prior server-tested rollback preserved.",
+    "2026-12-01 #851/#891: owner-directed next authorized test inclusion of tmm_safe_spawn, including the production Infinity Cave fluid-picker correction. Exact source selection and required QA target agree; no full build or runtime acceptance authorized by this record.",
+    "#804/#852: required Tyr Prefab native provider and exact 18-house catalog on client/server. Preserve native Prefab 1.0.9 pin, Custom Addon and LDLib2; #867 reward integration follows provider. B/C not run.",
+    "2026-11-27 #748/#812/#830 supersedes previous personal spawner and Summoning Rituals selections: remove both, preserve native Occultism Perpetual Life, Apothic Spawners, and all Lootr parity. Add verified Stronger Mobs Below 1.0.0, Enemy Echelons API 1.0.0 and GottschCore 2.5.0. Infinity Cave blocked by both exact published JAR native Minecraft ranges; T&T/D&T conditional review only. No build authorization.",
+    "2026-12-05 #905/#898: owner-approved Inkbound 1.0.2 and Einsargen publisher 1.1.9 (native 1.1.8), exact publisher artifact audit run 47547832579. Both-side native declared dependency ranges satisfied; no JAR redistribution. Next authorized fresh-world QA required.",
+    "2026-12-05 #830: exact original Infinity Cave 0.7, native C3 generation via Utilities 0.1.2-dev; loader-range anomaly superseded by actual unmodified C0/C3 runtime evidence #833. Fresh-world QA pending.",
+    "2026-12-07 #1067 owner-approved temporary Safe Spawn disabled for QA recovery; Utilities #32 owns permanent repair. No frozen-ocean spawn certification; all other Utilities features and Infinity compatibility remain enabled. Restore explicit true with reviewed re-enable after correction.",
+    "2026-12-07: owner-approved next comprehensive QA restores Safe Spawn with exact Utilities 0.1.3-dev (60000ms cooperative budget; searchUnderground=false), Economy 0.1.1-dev EMC selector fix, Progression 0.1.3-dev modern Hunter; old disabled exception superseded. Non-strict fallback remains explicitly uncertified. Full client install, fresh-world smoke and client tick-zero acceptance pending.",
+    "2026-12-08 owner-authorized next Prism QA: adopt exact immutable Library 0.2.1, Progression 0.1.4-dev and Economy 0.1.2-dev; align Mahou and Expansion loader metadata gates. Preserve all other roster and configuration. Fresh-world and client runtime acceptance pending.",
+    "2026-12-20 Prism QA includes Progression 0.1.5-dev, Tyr Prefab 0.1.1-dev with native Prefab 1.0.9, and all 25 authored Magic chapters. Keep Library 0.2.1 and Economy 0.1.2-dev. Fresh-world and client checks pending.",
+    "2026-12-22 #1121 supersedes the #593 EMI-only trial. Keep EMI and its two add-ons. Include stable NeoForge JEI 19.64.0.455 on both sides for JEMI. After the first run, swap JEI for TMRV Updated 0.9.4 in a separate disposable copy and compare against an EMI-only control."
+  ],
+  "safe_spawn_enabled": true
 }

@@ -1,0 +1,105 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:glistening_melon",
+          "type": "minecraft:item",
+          "weight": 89
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_refined",
+          "type": "minecraft:item",
+          "weight": 89
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 3,
+                "min": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:leather_treated",
+          "type": "minecraft:item",
+          "weight": 89
+        },
+        {
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "max": 5,
+                "min": 2,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "swem:rivet_netherite",
+          "type": "minecraft:item",
+          "weight": 64
+        },
+        {
+          "name": "swem:adventure_girth_strap",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:all_xp_potion",
+          "type": "minecraft:item",
+          "weight": 64
+        },
+        {
+          "name": "swem:bow_iron",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:health_xp_potion",
+          "type": "minecraft:item",
+          "weight": 64
+        },
+        {
+          "name": "swem:horse_armor_iron",
+          "type": "minecraft:item",
+          "weight": 40
+        },
+        {
+          "name": "swem:shield_gold",
+          "type": "minecraft:item",
+          "weight": 40
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "previous_source": "34ab79e76852f02be0ff6f878161862eaf999542",
+  "source": "317181636e72c64c1cb43c423116015a71e321a5",
+  "source_module_tree": "edcb3adc3c2d2d28e11d866f312e6fc36b5b87a5",
+  "pack_base": "64b2e811bea5789601f8ce09c4ce1b903e3e05b7",
+  "selected_module_tree": "21684442622570c8e35f37d3cdc0c7f5c4f5ef9e",
+  "counts": {
+    "changed": 304,
+    "added": 240,
+    "modified": 64,
+    "removed": 0
+  },
+  "dependencies": [
+    852,
+    867
+  ],
+  "preserved_pack_only": [
+    {
+      "path": "compat/progression/art/dracolich/README.md",
+      "blob": "654de41dec34611709b8707dd5f1e036fd8d989d",
+      "mode": "100644"
+    },
+    {
+      "path": "compat/progression/src/main/resources/assets/tyr_progression/dracolich/cave_center.mesh.json",
+      "blob": "371634d1bc0d99468bb344bbf5c1c1c1c8817133",
+      "mode": "100644"
+    }
+  ],
+  "evidence": "Exact immutable tree identities reproduce complete blob crosswalk using git diff-tree -r between prior source, source, pack base and selected module. #431 and original PRs retain B/C obligations."
+}

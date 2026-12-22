@@ -1,0 +1,41 @@
+name: Infinity Cave local router parity (NO GAME BOOT)
+on:
+  pull_request:
+    branches: [test/full-integration]
+    paths:
+      - 'scripts/generate_infinity_compat.py'
+      - 'scripts/test_generate_infinity_compat.py'
+      - 'manifest/infinity-compat.json'
+      - '.github/workflows/infinity-compat-parity.yml'
+permissions:
+  contents: read
+jobs:
+  local-router:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test original transformation and fail-closed guards
+        run: python3 -m unittest discover -s scripts -p test_generate_infinity_compat.py
+      - name: Download only five exact reviewed publisher inputs to temporary storage
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, urllib.request
+          from urllib.parse import urlsplit
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"infinity-providers"
+          root.mkdir()
+          for row in json.load(open("manifest/infinity-compat.json"))["providers"]:
+              assert urlsplit(row["url"]).hostname=="cdn.modrinth.com"
+              assert pathlib.Path(row["filename"]).name==row["filename"]
+              with urllib.request.urlopen(urllib.request.Request(row["url"],headers={"User-Agent":"TMM exact worldgen parity"}),timeout=90) as f:
+                  data=f.read(250_000_001)
+              assert len(data)<=250_000_000
+              (root/row["filename"]).write_bytes(data)
+          PY
+      - name: Verify exact C3 router digest in memory; do not export upstream data
+        run: python3 scripts/generate_infinity_compat.py --mods "$RUNNER_TEMP/infinity-providers"

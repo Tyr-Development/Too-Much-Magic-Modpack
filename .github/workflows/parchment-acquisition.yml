@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'scripts/verify_parchment_acquisition.py'
+      - 'config/improvableskills.cfg'
+      - 'tests/ParchmentConfigCheck.java'
       - 'tests/test_parchment_fishing.cjs'
       - 'kubejs/server_scripts/parchment_fishing.js'
       - 'kubejs/data/tmm/gateways/mob_irons_*.json'
@@ -31,5 +33,25 @@ jobs:
         run: python3 scripts/verify_parchment_acquisition.py
       - name: Validate ordinary fishing treasure weighting and no bonus pool
         run: node --test tests/test_parchment_fishing.cjs
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Verify exact pinned HammerLib parser without a game boot
+        run: |
+          python3 - <<'PY'
+          import sys, tomllib, os
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          from download_mods import fetch_verified
+          from audit_worldgen_resources import read_pins
+          root = Path(".").resolve()
+          p = "mods/hammer-lib.pw.toml"
+          assert len(read_pins(root, "server", [p])) == 1
+          pin = tomllib.loads((root / p).read_text())
+          (Path(os.environ["RUNNER_TEMP"]) / "hammerlib.jar").write_bytes(fetch_verified(pin))
+          print("HASH VERIFIED:", pin["filename"])
+          PY
+          java --class-path "$RUNNER_TEMP/hammerlib.jar" tests/ParchmentConfigCheck.java config/improvableskills.cfg
       - name: Confirm no Minecraft build or gameplay performed
         run: echo 'Type A source checks only; effective loot and B/C gameplay remain pending.'

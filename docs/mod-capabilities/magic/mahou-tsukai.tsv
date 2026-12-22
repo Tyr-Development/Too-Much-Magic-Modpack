@@ -1,0 +1,34 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+mahoutsukai:attuned_diamond	minecraft:crafting_shapeless	mahoutsukai:attuned_diamond*1	ingredients=mahoutsukai:attuner + ingredients=minecraft:diamond	-
+mahoutsukai:attuned_emerald	minecraft:crafting_shapeless	mahoutsukai:attuned_emerald*1	ingredients=mahoutsukai:attuner + ingredients=minecraft:emerald	-
+mahoutsukai:attuner	minecraft:crafting_shaped	mahoutsukai:attuner*1	4×(minecraft:gold_ingot) + 4×(minecraft:lapis_lazuli)	-
+mahoutsukai:dagger	minecraft:crafting_shaped	mahoutsukai:dagger*1	2×(minecraft:purple_dye) + 2×(minecraft:iron_ingot) + 1×(minecraft:stick) + 2×(minecraft:gold_ingot)	-
+mahoutsukai:faecake	minecraft:crafting_shapeless	mahoutsukai:faecake*1	ingredients=minecraft:sugar + ingredients=minecraft:wheat + ingredients=mahoutsukai:fae_essence + ingredients=minecraft:egg	-
+mahoutsukai:fog_projector	minecraft:crafting_shaped	mahoutsukai:fog_projector*1	6×(mahoutsukai:powdered_eye) + 1×(mahoutsukai:spell_cloth) + 2×(minecraft:redstone)	-
+mahoutsukai:guidebook	minecraft:crafting_shaped	mahoutsukai:guidebook*1	1×(minecraft:leather) + 3×(minecraft:paper) + 5×(minecraft:red_dye)	-
+mahoutsukai:hammer	minecraft:crafting_shaped	mahoutsukai:hammer*1	1×(minecraft:string) + 2×(minecraft:cobblestone) + 2×(minecraft:stick)	-
+mahoutsukai:kodoku	minecraft:crafting_shapeless	mahoutsukai:kodoku*1	ingredients=minecraft:dirt + ingredients=minecraft:carrot + ingredients=minecraft:potato + ingredients=minecraft:poisonous_potato + ingredients=minecraft:rotten_flesh + ingredients=minecraft:nether_wart	-
+mahoutsukai:mahoujin_projector	minecraft:crafting_shaped	mahoutsukai:mahoujin_projector*1	6×(mahoutsukai:powdered_gold) + 1×(mahoutsukai:spell_cloth) + 2×(minecraft:redstone)	-
+mahoutsukai:mana_circuit	minecraft:crafting_shaped	mahoutsukai:mana_circuit*1	1×(mahoutsukai:powdered_emerald) + 8×(mahoutsukai:fae_essence)	-
+mahoutsukai:mana_circuit_magitech	minecraft:crafting_shaped	mahoutsukai:mana_circuit_magitech*1	2×(mahoutsukai:powdered_emerald) + 1×(mahoutsukai:powdered_emerald) + 6×(minecraft:iron_ingot)	-
+mahoutsukai:mortar	minecraft:crafting_shaped	mahoutsukai:mortar*1	2×(minecraft:brick) + 1×(minecraft:diamond)	-
+mahoutsukai:mortar_and_pestle	minecraft:crafting_shapeless	mahoutsukai:mortar_and_pestle*1	ingredients=mahoutsukai:mortar + ingredients=mahoutsukai:pestle	-
+mahoutsukai:mystic_code	minecraft:crafting_shaped	mahoutsukai:mystic_code*1	1×(mahoutsukai:powdered_gold) + 1×(mahoutsukai:powdered_gold) + 1×(mahoutsukai:powdered_gold) + 6×(mahoutsukai:spell_cloth)	-
+mahoutsukai:mystic_code_first_sorcery	minecraft:crafting_shaped	mahoutsukai:mystic_code_first_sorcery*1	1×(mahoutsukai:fae_essence) + 1×(mahoutsukai:powdered_diamond) + 1×(mahoutsukai:fae_essence) + 6×(mahoutsukai:spell_cloth)	-
+mahoutsukai:pestle	minecraft:crafting_shaped	mahoutsukai:pestle*1	3×(minecraft:diamond) + 2×(minecraft:stick)	-
+mahoutsukai:powdered_diamond	minecraft:crafting_shapeless	mahoutsukai:powdered_diamond*1	ingredients=minecraft:diamond + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_diamond_2	minecraft:crafting_shapeless	mahoutsukai:powdered_diamond*2	ingredients=minecraft:diamond + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:powdered_emerald	minecraft:crafting_shapeless	mahoutsukai:powdered_emerald*1	ingredients=minecraft:emerald + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_emerald_2	minecraft:crafting_shapeless	mahoutsukai:powdered_emerald*2	ingredients=minecraft:emerald + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:powdered_ender	minecraft:crafting_shapeless	mahoutsukai:powdered_ender*1	ingredients=minecraft:ender_pearl + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_ender_2	minecraft:crafting_shapeless	mahoutsukai:powdered_ender*2	ingredients=minecraft:ender_pearl + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:powdered_eye	minecraft:crafting_shapeless	mahoutsukai:powdered_eye*1	ingredients=minecraft:ender_eye + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_eye_2	minecraft:crafting_shapeless	mahoutsukai:powdered_eye*2	ingredients=minecraft:ender_eye + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:powdered_gold	minecraft:crafting_shapeless	mahoutsukai:powdered_gold*1	ingredients=minecraft:gold_ingot + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_gold_2	minecraft:crafting_shapeless	mahoutsukai:powdered_gold*2	ingredients=minecraft:gold_ingot + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:powdered_iron	minecraft:crafting_shapeless	mahoutsukai:powdered_iron*1	ingredients=minecraft:iron_ingot + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_iron_2	minecraft:crafting_shapeless	mahoutsukai:powdered_iron*2	ingredients=minecraft:iron_ingot + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:powdered_quartz	minecraft:crafting_shapeless	mahoutsukai:powdered_quartz*1	ingredients=minecraft:quartz + ingredients=mahoutsukai:hammer	-
+mahoutsukai:powdered_quartz_2	minecraft:crafting_shapeless	mahoutsukai:powdered_quartz*2	ingredients=minecraft:quartz + ingredients=mahoutsukai:mortar_and_pestle	-
+mahoutsukai:spell_cloth	minecraft:crafting_shapeless	mahoutsukai:spell_cloth*4	ingredients=minecraft:white_wool + ingredients=mahoutsukai:dagger	-
+mahoutsukai:william_book_cloning	mahoutsukai:william_bookcloning	-	-	-

@@ -17,18 +17,15 @@ permissions:
 jobs:
   compile-and-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
-    defaults:
-      run:
-        working-directory: compat/transformations
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
         with:
-          distribution: temurin
-          java-version: '21'
-      - uses: gradle/actions/setup-gradle@v4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
         with:
-          gradle-version: '9.2.1'
-      - name: Compile and run JAWR-only bridge unit tests
-        run: gradle --no-daemon build
+          python-version: '3.12'
+      - name: Verify selected native transformation module, not archived standalone
+        run: python3 scripts/verify_progression_contracts.py transformations
+      - name: Record separate required product compile or release gate
+        run: echo "Progression selected source or release CI owns native Java build and tests."

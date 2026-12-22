@@ -1,0 +1,631 @@
+recipe	type	candidate_outputs	input_references	gate_fields
+embers:alchemy/adhesive	embers:alchemy	embers:adhesive*6	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/lead + inputs=minecraft:bone_meal + inputs=minecraft:bone_meal + tablet=minecraft:clay_ball	-
+embers:alchemy/aluminum_crystal_seed	embers:alchemy	embers:aluminum_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/copper + inputs=#c:ingots/aluminum + inputs=#c:ingots/aluminum + inputs=#c:ingots/aluminum + tablet=#embers:crystal_seeds	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:nuggets/aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:alchemy/ancient_motive_core	embers:alchemy	embers:ancient_motive_core*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/lead + inputs=embers:archaic_brick + inputs=embers:archaic_brick + inputs=embers:archaic_brick + tablet=embers:ember_shard	-
+embers:alchemy/archaic_brick	embers:alchemy	embers:archaic_brick*5	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + inputs=minecraft:soul_sand + inputs=minecraft:clay_ball + inputs=minecraft:clay_ball + tablet=embers:archaic_brick	-
+embers:alchemy/ashen_fabric	embers:alchemy	embers:ashen_fabric*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/lead + aspects=#embers:aspectus/dawnstone + inputs=#c:dusts/ash + inputs=#c:dusts/ash + inputs=#c:string + inputs=#c:string + tablet=#minecraft:wool	-
+embers:alchemy/blasting_core	embers:alchemy	embers:blasting_core*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + inputs=#c:plates/iron + inputs=#c:plates/iron + inputs=#c:plates/iron + inputs=#c:ingots/copper + tablet=#c:gunpowder	-
+embers:alchemy/catalytic_plug	embers:alchemy	embers:catalytic_plug*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/silver + inputs=embers:fluid_pipe + inputs=#c:glass/silica + inputs=embers:fluid_pipe + tablet=#c:ingots/silver	-
+embers:alchemy/codebreaking_slate	embers:alchemy	embers:codebreaking_slate*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/lead + inputs=embers:caminite_plate + inputs=embers:archaic_brick + inputs=embers:archaic_brick + tablet=embers:ember_grit	-
+embers:alchemy/copper_crystal_seed	embers:alchemy	embers:copper_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/copper + inputs=#c:ingots/copper + inputs=#c:ingots/copper + inputs=#c:ingots/copper + tablet=#embers:crystal_seeds	-
+embers:alchemy/dynamic_crystal_seed	embers:dynamic_metal_seed_alchemy	-	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + tablet=#embers:crystal_seeds	-
+embers:alchemy/eldritch_insignia	embers:alchemy	embers:eldritch_insignia*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/lead + aspects=#embers:aspectus/iron + inputs=#minecraft:coals + inputs=#c:ingots/archaic_brick + inputs=#minecraft:coals + inputs=#c:ingots/archaic_brick + tablet=embers:archaic_circuit	-
+embers:alchemy/ember_crystal_cluster	embers:alchemy	embers:ember_crystal_cluster*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + aspects=#embers:aspectus/dawnstone + inputs=#c:gunpowder + inputs=embers:ember_shard + inputs=embers:ember_shard + inputs=embers:ember_shard + tablet=embers:ember_crystal	-
+embers:alchemy/ember_sightstone	embers:alchemy	embers:ember_sightstone*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/dawnstone + inputs=embers:focal_lens + inputs=create:polished_rose_quartz + inputs=aeronautics:end_stone_powder + inputs=#c:plates/dawnstone + tablet=embers:ember_crystal	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"modid":"aeronautics","type":"neoforge:mod_loaded"}]}
+embers:alchemy/entropic_enumerator	embers:alchemy	embers:entropic_enumerator*1	aspects=#embers:aspectus/lead + aspects=#embers:aspectus/dawnstone + inputs=#c:ingots/copper + inputs=#c:ingots/iron + inputs=#c:ingots/gold + inputs=#c:ingots/lead + inputs=#c:ingots/silver + inputs=#c:ingots/dawnstone + tablet=embers:ashen_tile	-
+embers:alchemy/explosion_charm	embers:alchemy	embers:explosion_charm*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + inputs=embers:archaic_brick + inputs=embers:archaic_brick + inputs=#c:leather + inputs=embers:archaic_brick + tablet=embers:ember_crystal_cluster	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:alchemy/explosion_pedestal	embers:alchemy	embers:explosion_pedestal*1	aspects=#embers:aspectus/silver + inputs=embers:explosion_charm + tablet=embers:alchemy_pedestal	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:alchemy/flame_barrier	embers:alchemy	embers:flame_barrier*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/copper + inputs=#c:plates/dawnstone + inputs=#c:plates/dawnstone + inputs=#c:plates/dawnstone + inputs=#c:ingots/silver + tablet=embers:ember_crystal	-
+embers:alchemy/focal_lens	embers:alchemy	embers:focal_lens*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/dawnstone + inputs=#c:plates/dawnstone + inputs=#c:plates/silver + inputs=#c:plates/dawnstone + inputs=#c:plates/silver + tablet=embers:ember_crystal	-
+embers:alchemy/glimmer_crystal	embers:alchemy	embers:glimmer_crystal*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/dawnstone + inputs=#c:gunpowder + inputs=#c:gunpowder + inputs=embers:ember_shard + inputs=embers:ember_shard + tablet=#c:gems/quartz	-
+embers:alchemy/gold_crystal_seed	embers:alchemy	embers:gold_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/dawnstone + inputs=#c:ingots/gold + inputs=#c:ingots/gold + inputs=#c:ingots/gold + tablet=#embers:crystal_seeds	-
+embers:alchemy/inflictor_gem	embers:alchemy	embers:inflictor_gem*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/lead + inputs=#c:ingots/dawnstone + inputs=#minecraft:coals + inputs=#minecraft:coals + inputs=#minecraft:coals + tablet=#c:gems/diamond	-
+embers:alchemy/intelligent_apparatus	embers:alchemy	embers:intelligent_apparatus*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/lead + aspects=#embers:aspectus/silver + inputs=#c:ingots/copper + inputs=embers:archaic_circuit + inputs=#c:ingots/copper + inputs=embers:archaic_circuit + tablet=#c:plates/copper	-
+embers:alchemy/iron_crystal_seed	embers:alchemy	embers:iron_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + inputs=#c:ingots/iron + inputs=#c:ingots/iron + inputs=#c:ingots/iron + tablet=#embers:crystal_seeds	-
+embers:alchemy/isolated_materia	embers:alchemy	embers:isolated_materia*4	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + aspects=#embers:aspectus/lead + aspects=#embers:aspectus/silver + inputs=#c:gems/quartz + inputs=minecraft:clay_ball + inputs=#c:gems/lapis + tablet=#c:ingots/iron	-
+embers:alchemy/lead_crystal_seed	embers:alchemy	embers:lead_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/lead + inputs=#c:ingots/lead + inputs=#c:ingots/lead + inputs=#c:ingots/lead + tablet=#embers:crystal_seeds	-
+embers:alchemy/netherrack	embers:alchemy	minecraft:netherrack*4	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + inputs=minecraft:cobblestone + inputs=minecraft:cobblestone + inputs=minecraft:cobblestone + inputs=minecraft:cobblestone + tablet=embers:ember_grit	-
+embers:alchemy/nickel_crystal_seed	embers:alchemy	embers:nickel_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/lead + inputs=#c:ingots/nickel + inputs=#c:ingots/nickel + inputs=#c:ingots/nickel + tablet=#embers:crystal_seeds	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:nuggets/nickel","type":"neoforge:tag_empty"}}]}]}
+embers:alchemy/nonbeliever_amulet	embers:alchemy	embers:nonbeliever_amulet*1	aspects=#embers:aspectus/dawnstone + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/lead + aspects=#embers:aspectus/iron + inputs=embers:eldritch_insignia + inputs=embers:archaic_circuit + inputs=embers:archaic_brick + inputs=embers:archaic_circuit + tablet=embers:ashen_amulet	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:alchemy/shifting_scales	embers:alchemy	embers:shifting_scales*1	aspects=#embers:aspectus/lead + aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + inputs=#c:plates/lead + inputs=#c:plates/lead + inputs=#c:plates/lead + inputs=#c:plates/lead + inputs=#c:plates/lead + tablet=embers:ashen_fabric	-
+embers:alchemy/silver_crystal_seed	embers:alchemy	embers:silver_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + inputs=#c:ingots/silver + inputs=#c:ingots/silver + inputs=#c:ingots/silver + tablet=#embers:crystal_seeds	-
+embers:alchemy/soul_sand	embers:alchemy	minecraft:soul_sand*4	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + inputs=minecraft:sand + inputs=minecraft:sand + inputs=minecraft:sand + inputs=minecraft:sand + tablet=embers:ash	-
+embers:alchemy/tin_crystal_seed	embers:alchemy	embers:tin_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + inputs=#c:ingots/tin + inputs=#c:ingots/tin + inputs=#c:ingots/tin + tablet=#embers:crystal_seeds	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:nuggets/tin","type":"neoforge:tag_empty"}}]}]}
+embers:alchemy/tyrfing	embers:alchemy	embers:tyrfing*1	aspects=#embers:aspectus/lead + aspects=#embers:aspectus/silver + inputs=#c:storage_blocks/coal + inputs=#c:obsidian + inputs=#c:ingots/lead + inputs=#c:ingots/lead + tablet=embers:lead_sword	-
+embers:alchemy/wildfire_core	embers:alchemy	embers:wildfire_core*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/iron + aspects=#embers:aspectus/silver + aspects=#embers:aspectus/dawnstone + inputs=#c:ingots/dawnstone + inputs=embers:ember_crystal_cluster + inputs=#c:ingots/dawnstone + inputs=#c:plates/copper + tablet=embers:ancient_motive_core	-
+embers:alchemy/winding_gears	embers:alchemy	embers:winding_gears*1	aspects=#embers:aspectus/copper + aspects=#embers:aspectus/dawnstone + inputs=#c:plates/dawnstone + inputs=#c:plates/dawnstone + inputs=#c:plates/dawnstone + inputs=#c:plates/dawnstone + tablet=#c:ingots/dawnstone	-
+embers:alchemy/zinc_crystal_seed	embers:alchemy	embers:zinc_crystal_seed*1	aspects=#embers:aspectus/iron + aspects=#embers:aspectus/lead + inputs=#c:ingots/zinc + inputs=#c:ingots/zinc + inputs=#c:ingots/zinc + tablet=#embers:crystal_seeds	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ingots/zinc","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:nuggets/zinc","type":"neoforge:tag_empty"}}]}]}
+embers:alchemy_pedestal	minecraft:crafting_shaped	embers:alchemy_pedestal*1	1×(#c:storage_blocks/copper) + 1×(embers:ember_crystal) + 2×(#c:plates/dawnstone) + 2×(#c:ingots/dawnstone) + 2×(embers:caminite_bricks)	-
+embers:alchemy_tablet	minecraft:crafting_shaped	embers:alchemy_tablet*1	1×(#c:plates/dawnstone) + 1×(#c:ingots/dawnstone) + 4×(embers:caminite_bricks) + 1×(#c:plates/copper)	-
+embers:ancient_codex	minecraft:crafting_shaped	embers:ancient_codex*1	1×(embers:ancient_motive_core) + 4×(embers:archaic_brick)	-
+embers:archaic_bricks	minecraft:crafting_shaped	embers:archaic_bricks*1	4×(embers:archaic_brick)	-
+embers:archaic_bricks_2	minecraft:crafting_shaped	embers:archaic_bricks*4	4×(embers:archaic_large_bricks)	-
+embers:archaic_bricks_from_archaic_large_bricks_stonecutting	minecraft:stonecutting	embers:archaic_bricks*1	ingredient=embers:archaic_large_bricks	-
+embers:archaic_bricks_from_archaic_tile_stonecutting	minecraft:stonecutting	embers:archaic_bricks*1	ingredient=embers:archaic_tile	-
+embers:archaic_bricks_slab	minecraft:crafting_shaped	embers:archaic_bricks_slab*6	3×(embers:archaic_bricks)	-
+embers:archaic_bricks_slab_from_archaic_bricks_stonecutting	minecraft:stonecutting	embers:archaic_bricks_slab*1	ingredient=embers:archaic_bricks	-
+embers:archaic_bricks_stairs	minecraft:crafting_shaped	embers:archaic_bricks_stairs*4	6×(embers:archaic_bricks)	-
+embers:archaic_bricks_stairs_from_archaic_bricks_stonecutting	minecraft:stonecutting	embers:archaic_bricks_stairs*1	ingredient=embers:archaic_bricks	-
+embers:archaic_bricks_wall	minecraft:crafting_shaped	embers:archaic_bricks_wall*6	6×(embers:archaic_bricks)	-
+embers:archaic_bricks_wall_from_archaic_bricks_stonecutting	minecraft:stonecutting	embers:archaic_bricks_wall*1	ingredient=embers:archaic_bricks	-
+embers:archaic_circuit	minecraft:crafting_shaped	embers:archaic_circuit*1	4×(embers:archaic_brick) + 1×(#c:ingots/copper)	-
+embers:archaic_edge	minecraft:crafting_shaped	embers:archaic_edge*2	1×(embers:ember_shard) + 8×(embers:archaic_brick)	-
+embers:archaic_large_bricks	minecraft:crafting_shaped	embers:archaic_large_bricks*4	4×(embers:archaic_tile)	-
+embers:archaic_large_bricks_from_archaic_bricks_stonecutting	minecraft:stonecutting	embers:archaic_large_bricks*1	ingredient=embers:archaic_bricks	-
+embers:archaic_large_bricks_from_archaic_tile_stonecutting	minecraft:stonecutting	embers:archaic_large_bricks*1	ingredient=embers:archaic_tile	-
+embers:archaic_large_bricks_slab	minecraft:crafting_shaped	embers:archaic_large_bricks_slab*6	3×(embers:archaic_large_bricks)	-
+embers:archaic_large_bricks_slab_from_archaic_large_bricks_stonecutting	minecraft:stonecutting	embers:archaic_large_bricks_slab*1	ingredient=embers:archaic_large_bricks	-
+embers:archaic_large_bricks_stairs	minecraft:crafting_shaped	embers:archaic_large_bricks_stairs*4	6×(embers:archaic_large_bricks)	-
+embers:archaic_large_bricks_stairs_from_archaic_large_bricks_stonecutting	minecraft:stonecutting	embers:archaic_large_bricks_stairs*1	ingredient=embers:archaic_large_bricks	-
+embers:archaic_light	minecraft:crafting_shaped	embers:archaic_light*1	1×(embers:ember_shard) + 4×(embers:archaic_brick)	-
+embers:archaic_tile	minecraft:crafting_shaped	embers:archaic_tile*4	4×(embers:archaic_bricks)	-
+embers:archaic_tile_from_archaic_bricks_stonecutting	minecraft:stonecutting	embers:archaic_tile*1	ingredient=embers:archaic_bricks	-
+embers:archaic_tile_from_archaic_large_bricks_stonecutting	minecraft:stonecutting	embers:archaic_tile*1	ingredient=embers:archaic_large_bricks	-
+embers:archaic_tile_slab	minecraft:crafting_shaped	embers:archaic_tile_slab*6	3×(embers:archaic_tile)	-
+embers:archaic_tile_slab_from_archaic_tile_stonecutting	minecraft:stonecutting	embers:archaic_tile_slab*1	ingredient=embers:archaic_tile	-
+embers:archaic_tile_stairs	minecraft:crafting_shaped	embers:archaic_tile_stairs*4	6×(embers:archaic_tile)	-
+embers:archaic_tile_stairs_from_archaic_tile_stonecutting	minecraft:stonecutting	embers:archaic_tile_stairs*1	ingredient=embers:archaic_tile	-
+embers:ashen_amulet	minecraft:crafting_shaped	embers:ashen_amulet*1	1×(#c:dusts/ash) + 3×(#c:leather) + 2×(embers:archaic_brick)	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:ashen_boots	minecraft:crafting_shaped	embers:ashen_boots*1	6×(embers:ashen_fabric)	-
+embers:ashen_brick	minecraft:crafting_shaped	embers:ashen_brick*4	1×(#c:dusts/ash) + 4×(#minecraft:stone_bricks)	-
+embers:ashen_brick_2	minecraft:crafting_shaped	embers:ashen_brick*4	4×(embers:ashen_stone)	-
+embers:ashen_brick_from_ashen_stone_stonecutting	minecraft:stonecutting	embers:ashen_brick*1	ingredient=embers:ashen_stone	-
+embers:ashen_brick_from_ashen_tile_stonecutting	minecraft:stonecutting	embers:ashen_brick*1	ingredient=embers:ashen_tile	-
+embers:ashen_brick_slab	minecraft:crafting_shaped	embers:ashen_brick_slab*6	3×(embers:ashen_brick)	-
+embers:ashen_brick_slab_from_ashen_brick_stonecutting	minecraft:stonecutting	embers:ashen_brick_slab*1	ingredient=embers:ashen_brick	-
+embers:ashen_brick_stairs	minecraft:crafting_shaped	embers:ashen_brick_stairs*4	6×(embers:ashen_brick)	-
+embers:ashen_brick_stairs_from_ashen_brick_stonecutting	minecraft:stonecutting	embers:ashen_brick_stairs*1	ingredient=embers:ashen_brick	-
+embers:ashen_brick_wall	minecraft:crafting_shaped	embers:ashen_brick_wall*6	6×(embers:ashen_brick)	-
+embers:ashen_brick_wall_from_ashen_brick_stonecutting	minecraft:stonecutting	embers:ashen_brick_wall*1	ingredient=embers:ashen_brick	-
+embers:ashen_cloak	minecraft:crafting_shaped	embers:ashen_cloak*1	4×(embers:ashen_fabric) + 2×(#c:ingots/dawnstone) + 2×(#c:plates/dawnstone)	-
+embers:ashen_goggles	minecraft:crafting_shaped	embers:ashen_goggles*1	3×(embers:ashen_fabric) + 2×(#c:ingots/dawnstone) + 1×(#c:string)	-
+embers:ashen_leggings	minecraft:crafting_shaped	embers:ashen_leggings*1	3×(embers:ashen_fabric) + 4×(#c:ingots/dawnstone)	-
+embers:ashen_stone	minecraft:crafting_shaped	embers:ashen_stone*4	1×(#c:dusts/ash) + 4×(#c:stone)	-
+embers:ashen_stone_2	minecraft:crafting_shaped	embers:ashen_stone*4	4×(embers:ashen_tile)	-
+embers:ashen_stone_from_ashen_brick_stonecutting	minecraft:stonecutting	embers:ashen_stone*1	ingredient=embers:ashen_brick	-
+embers:ashen_stone_from_ashen_tile_stonecutting	minecraft:stonecutting	embers:ashen_stone*1	ingredient=embers:ashen_tile	-
+embers:ashen_stone_slab	minecraft:crafting_shaped	embers:ashen_stone_slab*6	3×(embers:ashen_stone)	-
+embers:ashen_stone_slab_from_ashen_stone_stonecutting	minecraft:stonecutting	embers:ashen_stone_slab*1	ingredient=embers:ashen_stone	-
+embers:ashen_stone_stairs	minecraft:crafting_shaped	embers:ashen_stone_stairs*4	6×(embers:ashen_stone)	-
+embers:ashen_stone_stairs_from_ashen_stone_stonecutting	minecraft:stonecutting	embers:ashen_stone_stairs*1	ingredient=embers:ashen_stone	-
+embers:ashen_stone_wall	minecraft:crafting_shaped	embers:ashen_stone_wall*6	6×(embers:ashen_stone)	-
+embers:ashen_stone_wall_from_ashen_stone_stonecutting	minecraft:stonecutting	embers:ashen_stone_wall*1	ingredient=embers:ashen_stone	-
+embers:ashen_tile	minecraft:crafting_shaped	embers:ashen_tile*4	4×(embers:ashen_brick)	-
+embers:ashen_tile_from_ashen_brick_stonecutting	minecraft:stonecutting	embers:ashen_tile*1	ingredient=embers:ashen_brick	-
+embers:ashen_tile_from_ashen_stone_stonecutting	minecraft:stonecutting	embers:ashen_tile*1	ingredient=embers:ashen_stone	-
+embers:ashen_tile_slab	minecraft:crafting_shaped	embers:ashen_tile_slab*6	3×(embers:ashen_tile)	-
+embers:ashen_tile_slab_from_ashen_tile_stonecutting	minecraft:stonecutting	embers:ashen_tile_slab*1	ingredient=embers:ashen_tile	-
+embers:ashen_tile_stairs	minecraft:crafting_shaped	embers:ashen_tile_stairs*4	6×(embers:ashen_tile)	-
+embers:ashen_tile_stairs_from_ashen_tile_stonecutting	minecraft:stonecutting	embers:ashen_tile_stairs*1	ingredient=embers:ashen_tile	-
+embers:ashen_tile_wall	minecraft:crafting_shaped	embers:ashen_tile_wall*6	6×(embers:ashen_tile)	-
+embers:ashen_tile_wall_from_ashen_tile_stonecutting	minecraft:stonecutting	embers:ashen_tile_wall*1	ingredient=embers:ashen_tile	-
+embers:atmospheric_bellows	minecraft:crafting_shaped	embers:atmospheric_bellows*1	4×(#c:plates/copper) + 3×(#c:leather) + 2×(embers:sealed_planks)	-
+embers:atmospheric_gauge	minecraft:crafting_shaped	embers:atmospheric_gauge*1	4×(#c:ingots/copper) + 2×(#c:ingots/iron) + 1×(#c:dusts/redstone)	-
+embers:automatic_hammer	minecraft:crafting_shaped	embers:automatic_hammer*1	4×(embers:caminite_bricks) + 1×(#c:storage_blocks/copper) + 1×(#c:ingots/iron) + 1×(#c:storage_blocks/iron)	-
+embers:beam_cannon	minecraft:crafting_shaped	embers:beam_cannon*1	1×(embers:caminite_bricks) + 2×(#c:ingots/dawnstone) + 4×(#c:plates/copper) + 2×(embers:ember_crystal)	-
+embers:beam_splitter	minecraft:crafting_shaped	embers:beam_splitter*1	2×(#c:ingots/copper) + 1×(#c:ingots/dawnstone) + 1×(#c:ingots/iron) + 1×(#c:plates/iron)	-
+embers:bin	minecraft:crafting_shaped	embers:bin*1	6×(#c:ingots/lead) + 1×(#c:plates/lead)	-
+embers:blazing_ray	minecraft:crafting_shaped	embers:blazing_ray*1	2×(#c:ingots/dawnstone) + 1×(#c:ingots/iron) + 2×(#c:plates/dawnstone) + 1×(embers:ember_shard) + 1×(#c:rods/wooden)	-
+embers:boiling/dwarven_gas	embers:boiling	embers:dwarven_gas*1	input=embers:dwarven_oil	-
+embers:boiling/steam	embers:boiling	#c:steam*5	input=#minecraft:water	-
+embers:boring/ember_crystal	embers:boring	embers:ember_crystal*1	dimensions=minecraft:overworld	{"weight":20}
+embers:boring/ember_grit	embers:boring	embers:ember_grit*1	dimensions=minecraft:overworld	{"weight":20}
+embers:boring/ember_shard	embers:boring	embers:ember_shard*1	dimensions=minecraft:overworld	{"weight":60}
+embers:boring/nether/ember_crystal	embers:boring	embers:ember_crystal*1	dimensions=minecraft:the_nether	{"weight":20}
+embers:boring/nether/ember_grit	embers:boring	embers:ember_grit*1	dimensions=minecraft:the_nether	{"weight":20}
+embers:boring/nether/ember_shard	embers:boring	embers:ember_shard*1	dimensions=minecraft:the_nether	{"weight":60}
+embers:caminite_blend	minecraft:crafting_shapeless	embers:caminite_blend*8	ingredients=minecraft:clay_ball + ingredients=minecraft:clay_ball + ingredients=minecraft:clay_ball + ingredients=minecraft:clay_ball + ingredients=#c:sand	-
+embers:caminite_brick	minecraft:smelting	embers:caminite_brick*1	ingredient=embers:caminite_blend	{"experience":0.1}
+embers:caminite_bricks	minecraft:crafting_shaped	embers:caminite_bricks*1	4×(embers:caminite_brick)	-
+embers:caminite_bricks_from_caminite_large_bricks_stonecutting	minecraft:stonecutting	embers:caminite_bricks*1	ingredient=embers:caminite_large_bricks	-
+embers:caminite_bricks_reverse	minecraft:crafting_shaped	embers:caminite_bricks*4	4×(embers:caminite_large_bricks)	-
+embers:caminite_bricks_slab	minecraft:crafting_shaped	embers:caminite_bricks_slab*6	3×(embers:caminite_bricks)	-
+embers:caminite_bricks_slab_from_caminite_bricks_stonecutting	minecraft:stonecutting	embers:caminite_bricks_slab*1	ingredient=embers:caminite_bricks	-
+embers:caminite_bricks_stairs	minecraft:crafting_shaped	embers:caminite_bricks_stairs*4	6×(embers:caminite_bricks)	-
+embers:caminite_bricks_stairs_from_caminite_bricks_stonecutting	minecraft:stonecutting	embers:caminite_bricks_stairs*1	ingredient=embers:caminite_bricks	-
+embers:caminite_bricks_wall	minecraft:crafting_shaped	embers:caminite_bricks_wall*6	6×(embers:caminite_bricks)	-
+embers:caminite_bricks_wall_from_caminite_bricks_stonecutting	minecraft:stonecutting	embers:caminite_bricks_wall*1	ingredient=embers:caminite_bricks	-
+embers:caminite_button	minecraft:crafting_shapeless	embers:caminite_button*1	ingredients=embers:caminite_brick	-
+embers:caminite_gauge	minecraft:crafting_shaped	embers:caminite_gauge*1	6×(embers:caminite_bricks) + 2×(#c:glass/silica)	-
+embers:caminite_large_bricks	minecraft:crafting_shaped	embers:caminite_large_bricks*4	4×(embers:caminite_bricks)	-
+embers:caminite_large_bricks_from_caminite_bricks_stonecutting	minecraft:stonecutting	embers:caminite_large_bricks*1	ingredient=embers:caminite_bricks	-
+embers:caminite_large_bricks_slab	minecraft:crafting_shaped	embers:caminite_large_bricks_slab*6	3×(embers:caminite_large_bricks)	-
+embers:caminite_large_bricks_slab_from_caminite_large_bricks_stonecutting	minecraft:stonecutting	embers:caminite_large_bricks_slab*1	ingredient=embers:caminite_large_bricks	-
+embers:caminite_large_bricks_stairs	minecraft:crafting_shaped	embers:caminite_large_bricks_stairs*4	6×(embers:caminite_large_bricks)	-
+embers:caminite_large_bricks_stairs_from_caminite_large_bricks_stonecutting	minecraft:stonecutting	embers:caminite_large_bricks_stairs*1	ingredient=embers:caminite_large_bricks	-
+embers:caminite_large_tile_from_caminite_tiles_stonecutting	minecraft:stonecutting	embers:caminite_large_tile*1	ingredient=embers:caminite_tiles	-
+embers:caminite_large_tile_reverse	minecraft:crafting_shaped	embers:caminite_large_tile*4	4×(embers:caminite_tiles)	-
+embers:caminite_large_tile_slab	minecraft:crafting_shaped	embers:caminite_large_tile_slab*6	3×(embers:caminite_large_tile)	-
+embers:caminite_large_tile_slab_from_caminite_large_tile_stonecutting	minecraft:stonecutting	embers:caminite_large_tile_slab*1	ingredient=embers:caminite_large_tile	-
+embers:caminite_large_tile_smelting	minecraft:smelting	embers:caminite_large_tile*1	ingredient=embers:raw_caminite_block	{"experience":0.1}
+embers:caminite_large_tile_stairs	minecraft:crafting_shaped	embers:caminite_large_tile_stairs*4	6×(embers:caminite_large_tile)	-
+embers:caminite_large_tile_stairs_from_caminite_large_tile_stonecutting	minecraft:stonecutting	embers:caminite_large_tile_stairs*1	ingredient=embers:caminite_large_tile	-
+embers:caminite_lever	minecraft:crafting_shaped	embers:caminite_lever*4	1×(embers:caminite_plate) + 1×(#c:rods/wooden)	-
+embers:caminite_plate	minecraft:smelting	embers:caminite_plate*1	ingredient=embers:raw_caminite_plate	{"experience":0.1}
+embers:caminite_ring	minecraft:crafting_shaped	embers:caminite_ring*1	8×(embers:caminite_bricks)	-
+embers:caminite_tiles	minecraft:crafting_shaped	embers:caminite_tiles*4	4×(embers:caminite_large_tile)	-
+embers:caminite_tiles_from_caminite_large_tile_stonecutting	minecraft:stonecutting	embers:caminite_tiles*1	ingredient=embers:caminite_large_tile	-
+embers:caminite_tiles_slab	minecraft:crafting_shaped	embers:caminite_tiles_slab*6	3×(embers:caminite_tiles)	-
+embers:caminite_tiles_slab_from_caminite_tiles_stonecutting	minecraft:stonecutting	embers:caminite_tiles_slab*1	ingredient=embers:caminite_tiles	-
+embers:caminite_tiles_stairs	minecraft:crafting_shaped	embers:caminite_tiles_stairs*4	6×(embers:caminite_tiles)	-
+embers:caminite_tiles_stairs_from_caminite_tiles_stonecutting	minecraft:stonecutting	embers:caminite_tiles_stairs*1	ingredient=embers:caminite_tiles	-
+embers:caminite_turngear	minecraft:crafting_shaped	embers:caminite_turngear*1	1×(create:andesite_alloy) + 2×(embers:caminite_plate) + 4×(#c:plates/dawnstone) + 1×(aeronautics:gyroscopic_propeller_bearing) + 1×(create:precision_mechanism)	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"modid":"aeronautics","type":"neoforge:mod_loaded"}]}
+embers:caminite_valve	minecraft:crafting_shaped	embers:caminite_valve*1	6×(embers:caminite_bricks) + 2×(embers:fluid_pipe)	-
+embers:caster_orb	minecraft:crafting_shaped	embers:caster_orb*1	1×(embers:ember_crystal) + 4×(#c:ingots/dawnstone) + 1×(#c:plates/dawnstone)	-
+embers:catalysis/dusts/glowstone	embers:catalysis_combustion	-	input=#c:dusts/glowstone + machine=embers:catalysis_chamber	-
+embers:catalysis/ember_grit	embers:catalysis_combustion	-	input=embers:ember_grit + machine=embers:catalysis_chamber	-
+embers:catalysis/gunpowder	embers:catalysis_combustion	-	input=#c:gunpowder + machine=embers:catalysis_chamber	-
+embers:catalysis_chamber	minecraft:crafting_shaped	embers:catalysis_chamber*1	3×(#c:ingots/silver) + 1×(embers:ember_crystal_cluster) + 1×(embers:mechanical_core) + 2×(#c:plates/silver)	-
+embers:char_instiller	minecraft:crafting_shaped	embers:char_instiller*1	2×(#c:plates/iron) + 6×(embers:sealed_planks)	-
+embers:cinder_jet	minecraft:crafting_shaped	embers:cinder_jet*1	1×(#c:ingots/dawnstone) + 1×(#c:ingots/iron) + 4×(#c:plates/dawnstone) + 1×(embers:ember_shard)	-
+embers:cinder_plinth	minecraft:crafting_shaped	embers:cinder_plinth*1	1×(embers:caminite_bricks) + 1×(minecraft:furnace) + 3×(#c:plates/lead) + 2×(#c:ingots/silver)	-
+embers:cinder_staff	minecraft:crafting_shaped	embers:cinder_staff*1	1×(embers:ember_shard) + 2×(#c:ingots/dawnstone) + 2×(#c:plates/silver) + 2×(#c:rods/wooden)	-
+embers:clockwork_attenuator	minecraft:crafting_shaped	embers:clockwork_attenuator*1	1×(#c:plates/silver) + 1×(minecraft:paper)	-
+embers:clockwork_axe	minecraft:crafting_shaped	embers:clockwork_axe*1	1×(#c:plates/copper) + 2×(#c:ingots/dawnstone) + 2×(#c:plates/dawnstone) + 1×(embers:ember_shard) + 1×(#c:rods/wooden)	-
+embers:clockwork_pickaxe	minecraft:crafting_shaped	embers:clockwork_pickaxe*1	1×(#c:ingots/copper) + 2×(#c:ingots/dawnstone) + 1×(embers:ember_shard) + 1×(#c:rods/wooden)	-
+embers:combustion/blaze_powder	embers:catalysis_combustion	-	input=minecraft:blaze_powder + machine=embers:combustion_chamber	-
+embers:combustion/coals	embers:catalysis_combustion	-	input=#minecraft:coals + machine=embers:combustion_chamber	-
+embers:combustion/ingots/nether_brick	embers:catalysis_combustion	-	input=#c:ingots/nether_brick + machine=embers:combustion_chamber	-
+embers:combustion_chamber	minecraft:crafting_shaped	embers:combustion_chamber*1	3×(#c:ingots/copper) + 1×(embers:ember_crystal_cluster) + 1×(embers:mechanical_core) + 2×(#c:plates/copper)	-
+embers:copper_cell	minecraft:crafting_shaped	embers:copper_cell*1	4×(embers:caminite_bricks) + 1×(#c:storage_blocks/copper) + 4×(#c:ingots/iron)	-
+embers:copper_charger	minecraft:crafting_shaped	embers:copper_charger*1	1×(#c:ingots/copper) + 2×(#c:ingots/dawnstone) + 2×(#c:ingots/iron) + 1×(#c:plates/copper) + 1×(#c:plates/iron)	-
+embers:copper_ingot_to_nugget	minecraft:crafting_shapeless	embers:copper_nugget*9	ingredients=#c:ingots/copper	-
+embers:copper_nugget_to_ingot	minecraft:crafting_shaped	minecraft:copper_ingot*1	9×(#c:nuggets/copper)	-
+embers:copper_plate_hammering	minecraft:crafting_shapeless	embers:copper_plate*1	ingredients=#c:ingots/copper + ingredients=#c:ingots/copper + ingredients=#embers:tinker_hammer	-
+embers:create/crushing/cobbled_deepslate_embers	create:crushing	embers:ember_grit*1 + embers:ember_shard*1 + embers:ember_crystal*1 + embers:ember_crystal_cluster*1	ingredients=minecraft:cobbled_deepslate	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:create/deploying/create_powered_catalytic_plug	create:deploying	embers:create_powered_catalytic_plug*1	ingredients=embers:catalytic_plug + ingredients=create:precision_mechanism	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"embers:experimental_create_mechanics"}]}
+embers:create/deploying/create_powered_mnemonic_inscriber	create:deploying	embers:create_powered_mnemonic_inscriber*1	ingredients=embers:mnemonic_inscriber + ingredients=create:cogwheel	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"embers:experimental_create_mechanics"}]}
+embers:create/deploying/create_powered_wildfire_stirling	create:deploying	embers:create_powered_wildfire_stirling*1	ingredients=embers:wildfire_stirling + ingredients=create:precision_mechanism	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"embers:experimental_create_mechanics"}]}
+embers:create/deploying/tinker_wrench	create:deploying	embers:tinker_wrench*1	ingredients=create:wrench + ingredients=embers:tinker_hammer	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:create/pressing/copper_plate	create:pressing	embers:copper_plate*1	ingredients=#c:ingots/copper	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"neoforge:not","value":{"tag":"c:ingots/copper","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:plates/copper","type":"neoforge:tag_empty"}}]}
+embers:create/pressing/dawnstone_plate	create:pressing	embers:dawnstone_plate*1	ingredients=#c:ingots/dawnstone	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"neoforge:not","value":{"tag":"c:ingots/dawnstone","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:plates/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:create/pressing/dwarven_mithril_plate	create:pressing	embers:mithril_plate*1	ingredients=#c:ingots/dwarven_mithril	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"neoforge:not","value":{"tag":"c:ingots/dwarven_mithril","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:plates/dwarven_mithril","type":"neoforge:tag_empty"}}]}
+embers:create/pressing/iron_plate	create:pressing	embers:iron_plate*1	ingredients=#c:ingots/iron	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"neoforge:not","value":{"tag":"c:ingots/iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:plates/iron","type":"neoforge:tag_empty"}}]}
+embers:create/pressing/lead_plate	create:pressing	embers:lead_plate*1	ingredients=#c:ingots/lead	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"neoforge:not","value":{"tag":"c:ingots/lead","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:plates/lead","type":"neoforge:tag_empty"}}]}
+embers:create/pressing/silver_plate	create:pressing	embers:silver_plate*1	ingredients=#c:ingots/silver	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"type":"neoforge:not","value":{"tag":"c:ingots/silver","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:plates/silver","type":"neoforge:tag_empty"}}]}
+embers:create/splashing/crushed_raw_lead	create:splashing	embers:lead_nugget*9	ingredients=create:crushed_raw_lead	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:create/splashing/crushed_raw_silver	create:splashing	embers:silver_nugget*9	ingredients=create:crushed_raw_silver	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:create_powered_actuator	minecraft:crafting_shaped	embers:create_powered_actuator*1	1×(create:cogwheel) + 1×(embers:mechanical_core) + 1×(create:shaft)	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:crystal_cell	minecraft:crafting_shaped	embers:crystal_cell*1	1×(#c:storage_blocks/dawnstone) + 2×(#c:storage_blocks/copper) + 2×(#c:plates/dawnstone) + 2×(embers:ember_crystal)	-
+embers:dawnstone_anvil	minecraft:crafting_shaped	embers:dawnstone_anvil*1	3×(#c:storage_blocks/dawnstone) + 3×(embers:caminite_bricks) + 1×(#c:ingots/dawnstone)	-
+embers:dawnstone_anvil/blasting_core	embers:tool_augment	-	augment=embers:blasting_core + input=embers:blasting_core	-
+embers:dawnstone_anvil/caster_orb	embers:tool_augment	-	augment=embers:caster_orb + input=embers:caster_orb	-
+embers:dawnstone_anvil/cinder_jet	embers:tool_augment	-	augment=embers:cinder_jet + input=embers:cinder_jet	-
+embers:dawnstone_anvil/core	embers:tool_augment	-	augment=embers:core + input=embers:ancient_motive_core	-
+embers:dawnstone_anvil/diffraction_barrel	embers:tool_augment	-	augment=embers:diffraction_barrel + input=embers:diffraction_barrel + tool=#embers:augmentables/projectiles	-
+embers:dawnstone_anvil/eldritch_insignia	embers:tool_augment	-	augment=embers:eldritch_insignia + input=embers:eldritch_insignia	-
+embers:dawnstone_anvil/flame_barrier	embers:tool_augment	-	augment=embers:flame_barrier + input=embers:flame_barrier	-
+embers:dawnstone_anvil/focal_lens	embers:tool_augment	-	augment=embers:focal_lens + input=embers:focal_lens + tool=#embers:augmentables/projectiles	-
+embers:dawnstone_anvil/intelligent_apparatus	embers:tool_augment	-	augment=embers:intelligent_apparatus + input=embers:intelligent_apparatus	-
+embers:dawnstone_anvil/resonating_bell	embers:tool_augment	-	augment=embers:resonating_bell + input=embers:resonating_bell	-
+embers:dawnstone_anvil/shifting_scales	embers:tool_augment	-	augment=embers:shifting_scales + input=embers:shifting_scales	-
+embers:dawnstone_anvil/smoky_tinker_lens	embers:tool_augment	-	augment=embers:smoky_tinker_lens + input=embers:smoky_tinker_lens	-
+embers:dawnstone_anvil/superheater	embers:tool_augment	-	augment=embers:superheater + input=embers:superheater	-
+embers:dawnstone_anvil/tinker_lens	embers:tool_augment	-	augment=embers:tinker_lens + input=embers:tinker_lens	-
+embers:dawnstone_anvil/tool_augment_remove	embers:tool_augment_remove	-	-	-
+embers:dawnstone_anvil/tool_breakdown	embers:tool_breakdown	-	-	-
+embers:dawnstone_anvil/tool_materia_repair	embers:tool_materia_repair	-	-	-
+embers:dawnstone_anvil/tool_repair	embers:tool_repair	-	-	-
+embers:dawnstone_anvil/winding_gears	embers:tool_augment	-	augment=embers:winding_gears + input=embers:winding_gears	-
+embers:dawnstone_axe	minecraft:crafting_shaped	embers:dawnstone_axe*1	3×(#c:ingots/dawnstone) + 2×(#c:rods/wooden)	-
+embers:dawnstone_axe_blasting	minecraft:blasting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_axe	{"experience":0.1}
+embers:dawnstone_axe_smelting	minecraft:smelting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_axe	{"experience":0.1}
+embers:dawnstone_block_to_ingot	minecraft:crafting_shapeless	embers:dawnstone_ingot*9	ingredients=embers:dawnstone_block	-
+embers:dawnstone_hoe	minecraft:crafting_shaped	embers:dawnstone_hoe*1	2×(#c:ingots/dawnstone) + 2×(#c:rods/wooden)	-
+embers:dawnstone_hoe_blasting	minecraft:blasting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_hoe	{"experience":0.1}
+embers:dawnstone_hoe_smelting	minecraft:smelting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_hoe	{"experience":0.1}
+embers:dawnstone_ingot_to_block	minecraft:crafting_shaped	embers:dawnstone_block*1	8×(#c:ingots/dawnstone) + 1×(embers:dawnstone_ingot)	-
+embers:dawnstone_ingot_to_nugget	minecraft:crafting_shapeless	embers:dawnstone_nugget*9	ingredients=embers:dawnstone_ingot	-
+embers:dawnstone_mail	minecraft:crafting_shaped	embers:dawnstone_mail*1	8×(#c:plates/dawnstone)	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:dawnstone_nugget_to_ingot	minecraft:crafting_shaped	embers:dawnstone_ingot*1	8×(#c:nuggets/dawnstone) + 1×(embers:dawnstone_nugget)	-
+embers:dawnstone_pickaxe	minecraft:crafting_shaped	embers:dawnstone_pickaxe*1	3×(#c:ingots/dawnstone) + 2×(#c:rods/wooden)	-
+embers:dawnstone_pickaxe_blasting	minecraft:blasting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_pickaxe	{"experience":0.1}
+embers:dawnstone_pickaxe_smelting	minecraft:smelting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_pickaxe	{"experience":0.1}
+embers:dawnstone_plate_hammering	minecraft:crafting_shapeless	embers:dawnstone_plate*1	ingredients=#c:ingots/dawnstone + ingredients=#c:ingots/dawnstone + ingredients=#embers:tinker_hammer	-
+embers:dawnstone_shovel	minecraft:crafting_shaped	embers:dawnstone_shovel*1	1×(#c:ingots/dawnstone) + 2×(#c:rods/wooden)	-
+embers:dawnstone_shovel_blasting	minecraft:blasting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_shovel	{"experience":0.1}
+embers:dawnstone_shovel_smelting	minecraft:smelting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_shovel	{"experience":0.1}
+embers:dawnstone_sword	minecraft:crafting_shaped	embers:dawnstone_sword*1	2×(#c:ingots/dawnstone) + 1×(#c:rods/wooden)	-
+embers:dawnstone_sword_blasting	minecraft:blasting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_sword	{"experience":0.1}
+embers:dawnstone_sword_smelting	minecraft:smelting	embers:dawnstone_nugget*1	ingredient=embers:dawnstone_sword	{"experience":0.1}
+embers:diffraction_barrel	minecraft:crafting_shaped	embers:diffraction_barrel*1	1×(#c:ingots/iron) + 1×(#c:plates/iron) + 1×(embers:superheater)	-
+embers:ember_activation/ember_crystal	embers:ember_activation	-	input=embers:ember_crystal	-
+embers:ember_activation/ember_crystal_cluster	embers:ember_activation	-	input=embers:ember_crystal_cluster	-
+embers:ember_activation/ember_grit	embers:ember_activation	-	input=embers:ember_grit	-
+embers:ember_activation/ember_shard	embers:ember_activation	-	input=embers:ember_shard	-
+embers:ember_activator	minecraft:crafting_shaped	embers:ember_activator*1	6×(#c:ingots/copper) + 1×(minecraft:furnace) + 2×(#c:plates/iron)	-
+embers:ember_amulet	minecraft:crafting_shaped	embers:ember_amulet*1	1×(embers:ember_crystal_cluster) + 3×(#c:leather) + 2×(#c:ingots/dawnstone)	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:ember_belt	minecraft:crafting_shaped	embers:ember_belt*1	1×(embers:ember_crystal_cluster) + 1×(#c:ingots/dawnstone) + 4×(#c:leather) + 2×(#c:plates/dawnstone)	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:ember_bore	minecraft:crafting_shaped	embers:ember_bore*1	1×(embers:mechanical_core) + 1×(#c:ingots/copper) + 3×(#c:ingots/iron) + 4×(embers:caminite_bricks)	-
+embers:ember_bulb	minecraft:crafting_shaped	embers:ember_bulb*1	1×(#c:plates/dawnstone) + 3×(#c:glass/silica) + 1×(#c:ingots/lead) + 1×(embers:ember_crystal_cluster)	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:ember_cartridge	minecraft:crafting_shaped	embers:ember_cartridge*1	1×(#c:ingots/copper) + 3×(#c:glass/silica) + 2×(#c:ingots/iron) + 1×(embers:ember_crystal)	-
+embers:ember_crystal_to_shard	minecraft:crafting_shapeless	embers:ember_shard*6	ingredients=embers:ember_crystal	-
+embers:ember_dial	minecraft:crafting_shaped	embers:ember_dial*1	1×(#c:plates/copper) + 1×(minecraft:paper)	-
+embers:ember_ejector	minecraft:crafting_shaped	embers:ember_ejector*1	1×(embers:ember_emitter) + 1×(#c:ingots/iron) + 1×(#c:plates/dawnstone)	-
+embers:ember_emitter	minecraft:crafting_shaped	embers:ember_emitter*4	2×(#c:ingots/copper) + 2×(#c:ingots/iron) + 1×(embers:caminite_plate)	-
+embers:ember_energy_converter	minecraft:crafting_shaped	embers:ember_energy_converter*1	2×(#c:ingots/copper) + 2×(embers:caminite_plate) + 1×(embers:ember_receiver)	-
+embers:ember_funnel	minecraft:crafting_shaped	embers:ember_funnel*1	2×(#c:ingots/copper) + 3×(#c:plates/dawnstone) + 1×(embers:ember_receiver)	-
+embers:ember_injector	minecraft:crafting_shaped	embers:ember_injector*1	2×(embers:caminite_bricks) + 1×(embers:wildfire_core) + 2×(#c:plates/dawnstone) + 1×(#c:plates/silver) + 2×(#c:ingots/silver)	-
+embers:ember_jar	minecraft:crafting_shaped	embers:ember_jar*1	1×(#c:ingots/copper) + 1×(#c:glass/silica) + 2×(#c:ingots/iron) + 1×(embers:ember_shard)	-
+embers:ember_kinetic_generator	minecraft:crafting_shaped	embers:ember_kinetic_generator*1	1×(create:andesite_alloy) + 2×(embers:caminite_plate) + 1×(create:shaft) + 1×(embers:wildfire_stirling)	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:ember_lantern	minecraft:crafting_shaped	embers:ember_lantern*4	1×(embers:ember_shard) + 1×(#c:ingots/iron) + 1×(#c:plates/iron)	-
+embers:ember_receiver	minecraft:crafting_shaped	embers:ember_receiver*4	2×(#c:ingots/copper) + 2×(#c:ingots/iron) + 1×(embers:caminite_plate)	-
+embers:ember_relay	minecraft:crafting_shaped	embers:ember_relay*4	3×(#c:ingots/copper) + 1×(#c:plates/iron)	-
+embers:ember_ring	minecraft:crafting_shaped	embers:ember_ring*1	1×(embers:ember_crystal_cluster) + 4×(#c:ingots/dawnstone)	{"neoforge:conditions":[{"modid":"curios","type":"neoforge:mod_loaded"}]}
+embers:ember_shard_to_crystal	minecraft:crafting_shaped	embers:ember_crystal*1	6×(embers:ember_shard)	-
+embers:ember_siphon	minecraft:crafting_shaped	embers:ember_siphon*1	5×(embers:caminite_brick) + 2×(#c:ingots/copper) + 2×(#c:plates/silver)	-
+embers:engineers_ashen_goggles	minecraft:crafting_shapeless	embers:engineers_ashen_goggles*1	ingredients=create:goggles + ingredients=embers:ashen_goggles	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"}]}
+embers:excavation_buckets	minecraft:crafting_shaped	embers:excavation_buckets*1	1×(#c:storage_blocks/lead) + 1×(#c:ingots/iron) + 7×(#c:plates/lead)	-
+embers:field_chart	minecraft:crafting_shaped	embers:field_chart*1	8×(embers:archaic_brick) + 1×(embers:ember_crystal_cluster)	-
+embers:flat_stamp	minecraft:smelting	embers:flat_stamp*1	ingredient=embers:raw_flat_stamp	{"experience":0.1}
+embers:fluid_dial	minecraft:crafting_shaped	embers:fluid_dial*1	1×(#c:plates/iron) + 1×(minecraft:paper)	-
+embers:fluid_extractor	minecraft:crafting_shaped	embers:fluid_extractor*1	1×(embers:caminite_plate) + 2×(embers:fluid_pipe) + 2×(#c:dusts/redstone)	-
+embers:fluid_pipe	minecraft:crafting_shaped	embers:fluid_pipe*8	2×(#c:ingots/iron) + 1×(#c:plates/iron)	-
+embers:fluid_transfer	minecraft:crafting_shaped	embers:fluid_transfer*3	4×(#c:ingots/iron) + 2×(embers:fluid_pipe) + 2×(#c:plates/iron)	-
+embers:fluid_vessel	minecraft:crafting_shaped	embers:fluid_vessel*1	4×(embers:caminite_brick) + 1×(#c:ingots/iron) + 2×(#c:plates/iron)	-
+embers:gas_fuel/dwarven_gas	embers:gaseous_fuel	-	input=embers:dwarven_gas	-
+embers:gas_fuel/steam	embers:gaseous_fuel	-	input=#c:steam	-
+embers:gear_stamp	minecraft:smelting	embers:gear_stamp*1	ingredient=embers:raw_gear_stamp	{"experience":0.1,"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears","type":"neoforge:tag_empty"}}]}
+embers:gem_socketing	embers:gem_socket	-	ingredient=#c:string	-
+embers:gem_unsocketing	embers:gem_unsocket	-	-	-
+embers:geologic_separator	minecraft:crafting_shaped	embers:geologic_separator*1	1×(#c:storage_blocks/silver) + 2×(embers:caminite_brick) + 1×(embers:fluid_vessel)	-
+embers:glimmer_lamp	minecraft:crafting_shaped	embers:glimmer_lamp*1	1×(embers:glimmer_crystal) + 2×(#c:ingots/iron) + 2×(#c:plates/iron)	-
+embers:grandhammer	minecraft:crafting_shaped	embers:grandhammer*1	2×(#c:storage_blocks/dawnstone) + 1×(#c:ingots/copper) + 1×(#c:ingots/dawnstone) + 1×(#c:rods/wooden)	-
+embers:hearth_coil	minecraft:crafting_shaped	embers:hearth_coil*1	1×(embers:mechanical_core) + 1×(#c:storage_blocks/copper) + 2×(#c:ingots/iron) + 3×(#c:plates/copper)	-
+embers:heat_exchanger	minecraft:crafting_shaped	embers:heat_exchanger*1	2×(#c:ingots/copper) + 4×(#c:ingots/iron) + 2×(#c:plates/copper)	-
+embers:heat_insulation	minecraft:crafting_shaped	embers:heat_insulation*1	1×(#embers:ashen_stone) + 1×(#c:storage_blocks/copper) + 1×(#c:plates/silver)	-
+embers:ignem_reactor	minecraft:crafting_shaped	embers:ignem_reactor*1	1×(embers:caminite_bricks) + 5×(#c:ingots/copper) + 2×(#c:plates/silver) + 1×(embers:wildfire_core)	-
+embers:inferno_forge	minecraft:crafting_shaped	embers:inferno_forge*1	2×(#c:storage_blocks/dawnstone) + 1×(#c:storage_blocks/copper) + 2×(#c:ingots/dawnstone) + 1×(#c:plates/iron) + 2×(embers:caminite_bricks) + 1×(embers:wildfire_core)	-
+embers:ingot_stamp	minecraft:smelting	embers:ingot_stamp*1	ingredient=embers:raw_ingot_stamp	{"experience":0.1}
+embers:iron_plate_hammering	minecraft:crafting_shapeless	embers:iron_plate*1	ingredients=#c:ingots/iron + ingredients=#c:ingots/iron + ingredients=#embers:tinker_hammer	-
+embers:item_dial	minecraft:crafting_shaped	embers:item_dial*1	1×(#c:plates/lead) + 1×(minecraft:paper)	-
+embers:item_dropper	minecraft:crafting_shaped	embers:item_dropper*1	2×(#c:ingots/lead) + 1×(embers:item_pipe)	-
+embers:item_extractor	minecraft:crafting_shaped	embers:item_extractor*1	1×(embers:caminite_plate) + 2×(embers:item_pipe) + 2×(#c:dusts/redstone)	-
+embers:item_pipe	minecraft:crafting_shaped	embers:item_pipe*8	2×(#c:ingots/lead) + 1×(#c:plates/lead)	-
+embers:item_transfer	minecraft:crafting_shaped	embers:item_transfer*3	4×(#c:ingots/lead) + 2×(embers:item_pipe) + 2×(#c:plates/lead)	-
+embers:item_vacuum	minecraft:crafting_shaped	embers:item_vacuum*1	4×(#c:ingots/lead) + 1×(embers:item_pipe)	-
+embers:lead_adhesive	minecraft:crafting_shaped	minecraft:lead*2	1×(#c:slime_balls) + 4×(#c:string)	-
+embers:lead_axe	minecraft:crafting_shaped	embers:lead_axe*1	3×(#c:ingots/lead) + 2×(#c:rods/wooden)	-
+embers:lead_axe_blasting	minecraft:blasting	embers:lead_nugget*1	ingredient=embers:lead_axe	{"experience":0.1}
+embers:lead_axe_smelting	minecraft:smelting	embers:lead_nugget*1	ingredient=embers:lead_axe	{"experience":0.1}
+embers:lead_block_to_ingot	minecraft:crafting_shapeless	embers:lead_ingot*9	ingredients=embers:lead_block	-
+embers:lead_hoe	minecraft:crafting_shaped	embers:lead_hoe*1	2×(#c:ingots/lead) + 2×(#c:rods/wooden)	-
+embers:lead_hoe_blasting	minecraft:blasting	embers:lead_nugget*1	ingredient=embers:lead_hoe	{"experience":0.1}
+embers:lead_hoe_smelting	minecraft:smelting	embers:lead_nugget*1	ingredient=embers:lead_hoe	{"experience":0.1}
+embers:lead_ingot_from_blasting_deepslate_lead_ore	minecraft:blasting	embers:lead_ingot*1	ingredient=embers:deepslate_lead_ore	{"experience":0.7}
+embers:lead_ingot_from_blasting_lead_ore	minecraft:blasting	embers:lead_ingot*1	ingredient=embers:lead_ore	{"experience":0.7}
+embers:lead_ingot_from_blasting_raw_lead	minecraft:blasting	embers:lead_ingot*1	ingredient=embers:raw_lead	{"experience":0.7}
+embers:lead_ingot_from_smelting_deepslate_lead_ore	minecraft:smelting	embers:lead_ingot*1	ingredient=embers:deepslate_lead_ore	{"experience":0.7}
+embers:lead_ingot_from_smelting_lead_ore	minecraft:smelting	embers:lead_ingot*1	ingredient=embers:lead_ore	{"experience":0.7}
+embers:lead_ingot_from_smelting_raw_lead	minecraft:smelting	embers:lead_ingot*1	ingredient=embers:raw_lead	{"experience":0.7}
+embers:lead_ingot_to_block	minecraft:crafting_shaped	embers:lead_block*1	8×(#c:ingots/lead) + 1×(embers:lead_ingot)	-
+embers:lead_ingot_to_nugget	minecraft:crafting_shapeless	embers:lead_nugget*9	ingredients=embers:lead_ingot	-
+embers:lead_nugget_to_ingot	minecraft:crafting_shaped	embers:lead_ingot*1	8×(#c:nuggets/lead) + 1×(embers:lead_nugget)	-
+embers:lead_pickaxe	minecraft:crafting_shaped	embers:lead_pickaxe*1	3×(#c:ingots/lead) + 2×(#c:rods/wooden)	-
+embers:lead_pickaxe_blasting	minecraft:blasting	embers:lead_nugget*1	ingredient=embers:lead_pickaxe	{"experience":0.1}
+embers:lead_pickaxe_smelting	minecraft:smelting	embers:lead_nugget*1	ingredient=embers:lead_pickaxe	{"experience":0.1}
+embers:lead_plate_hammering	minecraft:crafting_shapeless	embers:lead_plate*1	ingredients=#c:ingots/lead + ingredients=#c:ingots/lead + ingredients=#embers:tinker_hammer	-
+embers:lead_raw_block_to_raw	minecraft:crafting_shapeless	embers:raw_lead*9	ingredients=embers:raw_lead_block	-
+embers:lead_raw_to_raw_block	minecraft:crafting_shaped	embers:raw_lead_block*1	8×(#c:raw_materials/lead) + 1×(embers:raw_lead)	-
+embers:lead_shovel	minecraft:crafting_shaped	embers:lead_shovel*1	1×(#c:ingots/lead) + 2×(#c:rods/wooden)	-
+embers:lead_shovel_blasting	minecraft:blasting	embers:lead_nugget*1	ingredient=embers:lead_shovel	{"experience":0.1}
+embers:lead_shovel_smelting	minecraft:smelting	embers:lead_nugget*1	ingredient=embers:lead_shovel	{"experience":0.1}
+embers:lead_sword	minecraft:crafting_shaped	embers:lead_sword*1	2×(#c:ingots/lead) + 1×(#c:rods/wooden)	-
+embers:lead_sword_blasting	minecraft:blasting	embers:lead_nugget*1	ingredient=embers:lead_sword	{"experience":0.1}
+embers:lead_sword_smelting	minecraft:smelting	embers:lead_nugget*1	ingredient=embers:lead_sword	{"experience":0.1}
+embers:mechanical_core	minecraft:crafting_shaped	embers:mechanical_core*1	1×(embers:caminite_bricks) + 4×(#c:ingots/iron) + 1×(#c:plates/lead)	-
+embers:mechanical_pump	minecraft:crafting_shaped	embers:mechanical_pump*1	2×(embers:caminite_brick) + 2×(embers:fluid_pipe) + 1×(embers:fluid_extractor) + 4×(#c:plates/iron)	-
+embers:melter	minecraft:crafting_shaped	embers:melter*1	4×(embers:caminite_bricks) + 1×(#c:ingots/copper) + 1×(minecraft:furnace) + 2×(#c:ingots/iron) + 1×(embers:caminite_plate)	-
+embers:melting/gears/aluminum	embers:melting	#c:molten_aluminum*180	input=#c:gears/aluminum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/aluminum","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/brass	embers:melting	#c:molten_brass*180	input=#c:gears/brass	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/brass","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/bronze	embers:melting	#c:molten_bronze*180	input=#c:gears/bronze	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/bronze","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/constantan	embers:melting	#c:molten_constantan*180	input=#c:gears/constantan	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/constantan","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/copper	embers:melting	#c:molten_copper*180	input=#c:gears/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/copper","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/dawnstone	embers:melting	#c:molten_dawnstone*180	input=#c:gears/dawnstone	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/electrum	embers:melting	#c:molten_electrum*180	input=#c:gears/electrum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/electrum","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/gold	embers:melting	#c:molten_gold*180	input=#c:gears/gold	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/gold","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/invar	embers:melting	#c:molten_invar*180	input=#c:gears/invar	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/invar","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/iron	embers:melting	#c:molten_iron*180	input=#c:gears/iron	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/iron","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/lead	embers:melting	#c:molten_lead*180	input=#c:gears/lead	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/lead","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/nickel	embers:melting	#c:molten_nickel*180	input=#c:gears/nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/nickel","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/platinum	embers:melting	#c:molten_platinum*180	input=#c:gears/platinum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/platinum","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/silver	embers:melting	#c:molten_silver*180	input=#c:gears/silver	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/silver","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/tin	embers:melting	#c:molten_tin*180	input=#c:gears/tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/tin","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/uranium	embers:melting	#c:molten_uranium*180	input=#c:gears/uranium	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/uranium","type":"neoforge:tag_empty"}}]}
+embers:melting/gears/zinc	embers:melting	#c:molten_zinc*180	input=#c:gears/zinc	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/zinc","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/aluminum	embers:melting	#c:molten_aluminum*90	input=#c:ingots/aluminum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/brass	embers:melting	#c:molten_brass*90	input=#c:ingots/brass	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/brass","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/bronze	embers:melting	#c:molten_bronze*90	input=#c:ingots/bronze	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/bronze","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/constantan	embers:melting	#c:molten_constantan*90	input=#c:ingots/constantan	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/constantan","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/copper	embers:melting	#c:molten_copper*90	input=#c:ingots/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/copper","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/dawnstone	embers:melting	#c:molten_dawnstone*90	input=#c:ingots/dawnstone	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/electrum	embers:melting	#c:molten_electrum*90	input=#c:ingots/electrum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/electrum","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/gold	embers:melting	#c:molten_gold*90	input=#c:ingots/gold	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/gold","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/invar	embers:melting	#c:molten_invar*90	input=#c:ingots/invar	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/invar","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/iron	embers:melting	#c:molten_iron*90	input=#c:ingots/iron	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/iron","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/lead	embers:melting	#c:molten_lead*90	input=#c:ingots/lead	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/lead","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/nickel	embers:melting	#c:molten_nickel*90	input=#c:ingots/nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/platinum	embers:melting	#c:molten_platinum*90	input=#c:ingots/platinum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/platinum","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/silver	embers:melting	#c:molten_silver*90	input=#c:ingots/silver	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/silver","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/tin	embers:melting	#c:molten_tin*90	input=#c:ingots/tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/uranium	embers:melting	#c:molten_uranium*90	input=#c:ingots/uranium	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/uranium","type":"neoforge:tag_empty"}}]}
+embers:melting/ingots/zinc	embers:melting	#c:molten_zinc*90	input=#c:ingots/zinc	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/zinc","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/aluminum	embers:melting	#c:molten_aluminum*10	input=#c:nuggets/aluminum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/aluminum","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/brass	embers:melting	#c:molten_brass*10	input=#c:nuggets/brass	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/brass","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/bronze	embers:melting	#c:molten_bronze*10	input=#c:nuggets/bronze	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/bronze","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/constantan	embers:melting	#c:molten_constantan*10	input=#c:nuggets/constantan	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/constantan","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/copper	embers:melting	#c:molten_copper*10	input=#c:nuggets/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/copper","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/dawnstone	embers:melting	#c:molten_dawnstone*10	input=#c:nuggets/dawnstone	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/electrum	embers:melting	#c:molten_electrum*10	input=#c:nuggets/electrum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/electrum","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/gold	embers:melting	#c:molten_gold*10	input=#c:nuggets/gold	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/gold","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/invar	embers:melting	#c:molten_invar*10	input=#c:nuggets/invar	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/invar","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/iron	embers:melting	#c:molten_iron*10	input=#c:nuggets/iron	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/iron","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/lead	embers:melting	#c:molten_lead*10	input=#c:nuggets/lead	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/lead","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/nickel	embers:melting	#c:molten_nickel*10	input=#c:nuggets/nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/nickel","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/platinum	embers:melting	#c:molten_platinum*10	input=#c:nuggets/platinum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/platinum","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/silver	embers:melting	#c:molten_silver*10	input=#c:nuggets/silver	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/silver","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/tin	embers:melting	#c:molten_tin*10	input=#c:nuggets/tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/tin","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/uranium	embers:melting	#c:molten_uranium*10	input=#c:nuggets/uranium	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/uranium","type":"neoforge:tag_empty"}}]}
+embers:melting/nuggets/zinc	embers:melting	#c:molten_zinc*10	input=#c:nuggets/zinc	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/zinc","type":"neoforge:tag_empty"}}]}
+embers:melting/ores/aluminum_iron	embers:melting	#c:molten_aluminum*240	bonus=#c:molten_iron*20 + input=#c:ores/aluminum	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/copper_gold	embers:melting	#c:molten_copper*240	bonus=#c:molten_gold*20 + input=#c:ores/copper	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/copper","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/gold_silver	embers:melting	#c:molten_gold*240	bonus=#c:molten_silver*20 + input=#c:ores/gold	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/gold","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/iron_aluminum	embers:melting	#c:molten_iron*240	bonus=#c:molten_aluminum*20 + input=#c:ores/iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:ores/iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/iron_copper	embers:melting	#c:molten_iron*240	bonus=#c:molten_copper*20 + input=#c:ores/iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"},{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:ores/iron","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/iron_nickel	embers:melting	#c:molten_iron*240	bonus=#c:molten_nickel*20 + input=#c:ores/iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/lead_silver	embers:melting	#c:molten_lead*240	bonus=#c:molten_silver*20 + input=#c:ores/lead	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/lead","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/nickel_iron	embers:melting	#c:molten_nickel*240	bonus=#c:molten_iron*20 + input=#c:ores/nickel	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/nickel","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/platinum_gold	embers:melting	#c:molten_platinum*240	bonus=#c:molten_gold*20 + input=#c:ores/platinum	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/platinum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/silver_lead	embers:melting	#c:molten_silver*240	bonus=#c:molten_lead*20 + input=#c:ores/silver	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/silver","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/tin_lead	embers:melting	#c:molten_tin*240	bonus=#c:molten_lead*20 + input=#c:ores/tin	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/tin","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/uranium_lead	embers:melting	#c:molten_uranium*240	bonus=#c:molten_lead*20 + input=#c:ores/uranium	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/uranium","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/zinc_iron	embers:melting	#c:molten_zinc*240	bonus=#c:molten_iron*20 + input=#c:ores/zinc	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/tin","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:ores/zinc","type":"neoforge:tag_empty"}}]}]}
+embers:melting/ores/zinc_tin	embers:melting	#c:molten_zinc*240	bonus=#c:molten_tin*20 + input=#c:ores/zinc	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:ores/zinc","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}}]}]}
+embers:melting/plates/aluminum	embers:melting	#c:molten_aluminum*90	input=#c:plates/aluminum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/aluminum","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/brass	embers:melting	#c:molten_brass*90	input=#c:plates/brass	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/brass","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/bronze	embers:melting	#c:molten_bronze*90	input=#c:plates/bronze	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/bronze","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/constantan	embers:melting	#c:molten_constantan*90	input=#c:plates/constantan	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/constantan","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/copper	embers:melting	#c:molten_copper*90	input=#c:plates/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/copper","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/dawnstone	embers:melting	#c:molten_dawnstone*90	input=#c:plates/dawnstone	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/electrum	embers:melting	#c:molten_electrum*90	input=#c:plates/electrum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/electrum","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/gold	embers:melting	#c:molten_gold*90	input=#c:plates/gold	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/gold","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/invar	embers:melting	#c:molten_invar*90	input=#c:plates/invar	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/invar","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/iron	embers:melting	#c:molten_iron*90	input=#c:plates/iron	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/iron","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/lead	embers:melting	#c:molten_lead*90	input=#c:plates/lead	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/lead","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/nickel	embers:melting	#c:molten_nickel*90	input=#c:plates/nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/nickel","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/platinum	embers:melting	#c:molten_platinum*90	input=#c:plates/platinum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/platinum","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/silver	embers:melting	#c:molten_silver*90	input=#c:plates/silver	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/silver","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/tin	embers:melting	#c:molten_tin*90	input=#c:plates/tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/tin","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/uranium	embers:melting	#c:molten_uranium*90	input=#c:plates/uranium	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/uranium","type":"neoforge:tag_empty"}}]}
+embers:melting/plates/zinc	embers:melting	#c:molten_zinc*90	input=#c:plates/zinc	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/zinc","type":"neoforge:tag_empty"}}]}
+embers:melting/raw_materials/aluminum_iron	embers:melting	#c:molten_aluminum*120	bonus=#c:molten_iron*10 + input=#c:raw_materials/aluminum	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/copper_gold	embers:melting	#c:molten_copper*120	bonus=#c:molten_gold*10 + input=#c:raw_materials/copper	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/copper","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/gold_silver	embers:melting	#c:molten_gold*120	bonus=#c:molten_silver*10 + input=#c:raw_materials/gold	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/gold","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/iron_aluminum	embers:melting	#c:molten_iron*120	bonus=#c:molten_aluminum*10 + input=#c:raw_materials/iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:raw_materials/iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/iron_copper	embers:melting	#c:molten_iron*120	bonus=#c:molten_copper*10 + input=#c:raw_materials/iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"},{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:raw_materials/iron","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/iron_nickel	embers:melting	#c:molten_iron*120	bonus=#c:molten_nickel*10 + input=#c:raw_materials/iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/lead_silver	embers:melting	#c:molten_lead*120	bonus=#c:molten_silver*10 + input=#c:raw_materials/lead	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/lead","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/nickel_iron	embers:melting	#c:molten_nickel*120	bonus=#c:molten_iron*10 + input=#c:raw_materials/nickel	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/nickel","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/platinum_gold	embers:melting	#c:molten_platinum*120	bonus=#c:molten_gold*10 + input=#c:raw_materials/platinum	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/platinum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/silver_lead	embers:melting	#c:molten_silver*120	bonus=#c:molten_lead*10 + input=#c:raw_materials/silver	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/silver","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/tin_lead	embers:melting	#c:molten_tin*120	bonus=#c:molten_lead*10 + input=#c:raw_materials/tin	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/tin","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/uranium_lead	embers:melting	#c:molten_uranium*120	bonus=#c:molten_lead*10 + input=#c:raw_materials/uranium	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/uranium","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/zinc_iron	embers:melting	#c:molten_zinc*120	bonus=#c:molten_iron*10 + input=#c:raw_materials/zinc	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/tin","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:raw_materials/zinc","type":"neoforge:tag_empty"}}]}]}
+embers:melting/raw_materials/zinc_tin	embers:melting	#c:molten_zinc*120	bonus=#c:molten_tin*10 + input=#c:raw_materials/zinc	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:raw_materials/zinc","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}}]}]}
+embers:melting/snow_melting	embers:melting	minecraft:water*250	input=minecraft:snowball	-
+embers:melting/soul_crude	embers:melting	embers:soul_crude*100	input=minecraft:soul_sand + input=minecraft:soul_soil	-
+embers:melting/storage_blocks/aluminum	embers:melting	#c:molten_aluminum*810	input=#c:storage_blocks/aluminum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/aluminum","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/brass	embers:melting	#c:molten_brass*810	input=#c:storage_blocks/brass	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/brass","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/bronze	embers:melting	#c:molten_bronze*810	input=#c:storage_blocks/bronze	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/bronze","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/constantan	embers:melting	#c:molten_constantan*810	input=#c:storage_blocks/constantan	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/constantan","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/copper	embers:melting	#c:molten_copper*810	input=#c:storage_blocks/copper	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/copper","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/dawnstone	embers:melting	#c:molten_dawnstone*810	input=#c:storage_blocks/dawnstone	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/electrum	embers:melting	#c:molten_electrum*810	input=#c:storage_blocks/electrum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/electrum","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/gold	embers:melting	#c:molten_gold*810	input=#c:storage_blocks/gold	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/gold","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/invar	embers:melting	#c:molten_invar*810	input=#c:storage_blocks/invar	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/invar","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/iron	embers:melting	#c:molten_iron*810	input=#c:storage_blocks/iron	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/iron","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/lead	embers:melting	#c:molten_lead*810	input=#c:storage_blocks/lead	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/lead","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/nickel	embers:melting	#c:molten_nickel*810	input=#c:storage_blocks/nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/nickel","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/platinum	embers:melting	#c:molten_platinum*810	input=#c:storage_blocks/platinum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/platinum","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/raw_aluminum_iron	embers:melting	#c:molten_aluminum*1080	bonus=#c:molten_iron*90 + input=#c:storage_blocks/raw_aluminum	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_copper_gold	embers:melting	#c:molten_copper*1080	bonus=#c:molten_gold*90 + input=#c:storage_blocks/raw_copper	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_copper","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_gold_silver	embers:melting	#c:molten_gold*1080	bonus=#c:molten_silver*90 + input=#c:storage_blocks/raw_gold	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_gold","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_iron_aluminum	embers:melting	#c:molten_iron*1080	bonus=#c:molten_aluminum*90 + input=#c:storage_blocks/raw_iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_iron_copper	embers:melting	#c:molten_iron*1080	bonus=#c:molten_copper*90 + input=#c:storage_blocks/raw_iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"},{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_iron","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_iron_nickel	embers:melting	#c:molten_iron*1080	bonus=#c:molten_nickel*90 + input=#c:storage_blocks/raw_iron	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_iron","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_lead_silver	embers:melting	#c:molten_lead*1080	bonus=#c:molten_silver*90 + input=#c:storage_blocks/raw_lead	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_lead","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_nickel_iron	embers:melting	#c:molten_nickel*1080	bonus=#c:molten_iron*90 + input=#c:storage_blocks/raw_nickel	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_nickel","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_platinum_gold	embers:melting	#c:molten_platinum*1080	bonus=#c:molten_gold*90 + input=#c:storage_blocks/raw_platinum	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_platinum","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_silver_lead	embers:melting	#c:molten_silver*1080	bonus=#c:molten_lead*90 + input=#c:storage_blocks/raw_silver	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_silver","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_tin_lead	embers:melting	#c:molten_tin*1080	bonus=#c:molten_lead*90 + input=#c:storage_blocks/raw_tin	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_tin","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_uranium_lead	embers:melting	#c:molten_uranium*1080	bonus=#c:molten_lead*90 + input=#c:storage_blocks/raw_uranium	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_uranium","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_zinc_iron	embers:melting	#c:molten_zinc*1080	bonus=#c:molten_iron*90 + input=#c:storage_blocks/raw_zinc	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"tag":"c:ingots/tin","type":"neoforge:tag_empty"},{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_zinc","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/raw_zinc_tin	embers:melting	#c:molten_zinc*1080	bonus=#c:molten_tin*90 + input=#c:storage_blocks/raw_zinc	{"neoforge:conditions":[{"type":"neoforge:and","values":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/raw_zinc","type":"neoforge:tag_empty"}},{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}}]}]}
+embers:melting/storage_blocks/silver	embers:melting	#c:molten_silver*810	input=#c:storage_blocks/silver	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/silver","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/tin	embers:melting	#c:molten_tin*810	input=#c:storage_blocks/tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/tin","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/uranium	embers:melting	#c:molten_uranium*810	input=#c:storage_blocks/uranium	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/uranium","type":"neoforge:tag_empty"}}]}
+embers:melting/storage_blocks/zinc	embers:melting	#c:molten_zinc*810	input=#c:storage_blocks/zinc	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/zinc","type":"neoforge:tag_empty"}}]}
+embers:metal_coefficient/exposed_copper	embers:metal_coefficient	-	block_tag=embers:exposed_copper	-
+embers:metal_coefficient/oxidized_copper	embers:metal_coefficient	-	block_tag=embers:oxidized_copper	-
+embers:metal_coefficient/pristine_copper	embers:metal_coefficient	-	block_tag=embers:pristine_copper	-
+embers:metal_coefficient/storage_blocks/aluminum	embers:metal_coefficient	-	block_tag=c:storage_blocks/aluminum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/aluminum","type":"neoforge:tag_empty"}}]}
+embers:metal_coefficient/storage_blocks/bronze	embers:metal_coefficient	-	block_tag=c:storage_blocks/bronze	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/bronze","type":"neoforge:tag_empty"}}]}
+embers:metal_coefficient/storage_blocks/dawnstone	embers:metal_coefficient	-	block_tag=c:storage_blocks/dawnstone	-
+embers:metal_coefficient/storage_blocks/electrum	embers:metal_coefficient	-	block_tag=c:storage_blocks/electrum	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/electrum","type":"neoforge:tag_empty"}}]}
+embers:metal_coefficient/storage_blocks/gold	embers:metal_coefficient	-	block_tag=c:storage_blocks/gold	-
+embers:metal_coefficient/storage_blocks/iron	embers:metal_coefficient	-	block_tag=c:storage_blocks/iron	-
+embers:metal_coefficient/storage_blocks/lead	embers:metal_coefficient	-	block_tag=c:storage_blocks/lead	-
+embers:metal_coefficient/storage_blocks/nickel	embers:metal_coefficient	-	block_tag=c:storage_blocks/nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/nickel","type":"neoforge:tag_empty"}}]}
+embers:metal_coefficient/storage_blocks/silver	embers:metal_coefficient	-	block_tag=c:storage_blocks/silver	-
+embers:metal_coefficient/storage_blocks/tin	embers:metal_coefficient	-	block_tag=c:storage_blocks/tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:storage_blocks/tin","type":"neoforge:tag_empty"}}]}
+embers:metal_coefficient/weathered_copper	embers:metal_coefficient	-	block_tag=embers:weathered_copper	-
+embers:metal_platform	minecraft:crafting_shaped	embers:metal_platform*4	4×(embers:solidified_metal)	-
+embers:metal_platform_from_solidified_metal_stonecutting	minecraft:stonecutting	embers:metal_platform*1	ingredient=embers:solidified_metal	-
+embers:metal_platform_reverse	minecraft:crafting_shaped	embers:metal_platform*1	2×(embers:metal_platform_slab)	-
+embers:metal_platform_slab	minecraft:crafting_shaped	embers:metal_platform_slab*6	3×(embers:metal_platform)	-
+embers:metal_platform_slab_from_metal_platform_stonecutting	minecraft:stonecutting	embers:metal_platform_slab*1	ingredient=embers:metal_platform	-
+embers:mini_boiler	minecraft:crafting_shaped	embers:mini_boiler*1	1×(#c:ingots/copper) + 7×(#c:plates/iron)	-
+embers:mirror_relay	minecraft:crafting_shaped	embers:mirror_relay*4	1×(#c:plates/lead) + 2×(#c:ingots/silver)	-
+embers:mixer_centrifuge	minecraft:crafting_shaped	embers:mixer_centrifuge*1	1×(#c:ingots/copper) + 2×(#c:ingots/iron) + 1×(embers:mechanical_core) + 5×(#c:plates/iron)	-
+embers:mixing/dwarven_oil	embers:mixing	embers:dwarven_oil*30	inputs=embers:soul_crude*10 + inputs=embers:dwarven_gas*5	-
+embers:mixing/dwarven_oil_steam	embers:mixing	embers:dwarven_oil*10	inputs=embers:soul_crude*5 + inputs=#c:steam*20	-
+embers:mixing/molten_brass	embers:mixing	#c:molten_brass*4	inputs=#c:molten_copper*2 + inputs=#c:molten_zinc*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/brass","type":"neoforge:tag_empty"}}]}
+embers:mixing/molten_bronze	embers:mixing	#c:molten_bronze*4	inputs=#c:molten_copper*3 + inputs=#c:molten_tin	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/bronze","type":"neoforge:tag_empty"}}]}
+embers:mixing/molten_constantan	embers:mixing	#c:molten_constantan*4	inputs=#c:molten_copper*2 + inputs=#c:molten_nickel*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/constantan","type":"neoforge:tag_empty"}}]}
+embers:mixing/molten_dawnstone	embers:mixing	#c:molten_dawnstone*4	inputs=#c:molten_copper*2 + inputs=#c:molten_gold*2	-
+embers:mixing/molten_electrum	embers:mixing	#c:molten_electrum*4	inputs=#c:molten_silver*2 + inputs=#c:molten_gold*2	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/electrum","type":"neoforge:tag_empty"}}]}
+embers:mixing/molten_invar	embers:mixing	#c:molten_invar*3	inputs=#c:molten_iron*2 + inputs=#c:molten_nickel	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/invar","type":"neoforge:tag_empty"}}]}
+embers:mnemonic_inscriber	minecraft:crafting_shaped	embers:mnemonic_inscriber*1	1×(embers:intelligent_apparatus) + 1×(embers:ember_crystal)	-
+embers:nugget_stamp	minecraft:smelting	embers:nugget_stamp*1	ingredient=embers:raw_nugget_stamp	{"experience":0.1}
+embers:physics_ashen_goggles	minecraft:crafting_shapeless	embers:physics_ashen_goggles*1	ingredients=createthrusters:physics_goggles + ingredients=embers:ashen_goggles	{"neoforge:conditions":[{"modid":"create","type":"neoforge:mod_loaded"},{"modid":"createthrusters","type":"neoforge:mod_loaded"}]}
+embers:plate_stamp	minecraft:smelting	embers:plate_stamp*1	ingredient=embers:raw_plate_stamp	{"experience":0.1}
+embers:pressure_refinery	minecraft:crafting_shaped	embers:pressure_refinery*1	1×(#c:storage_blocks/copper) + 3×(#c:ingots/copper) + 1×(#c:ingots/dawnstone) + 4×(#c:ingots/iron)	-
+embers:raw_caminite_block	minecraft:crafting_shaped	embers:raw_caminite_block*3	9×(embers:caminite_blend)	-
+embers:raw_caminite_plate	minecraft:crafting_shaped	embers:raw_caminite_plate*1	4×(embers:caminite_blend)	-
+embers:raw_flat_stamp	minecraft:crafting_shaped	embers:raw_flat_stamp*1	8×(embers:caminite_blend)	-
+embers:raw_gear_stamp	minecraft:crafting_shaped	embers:raw_gear_stamp*1	5×(embers:caminite_blend)	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears","type":"neoforge:tag_empty"}}]}
+embers:raw_ingot_stamp	minecraft:crafting_shaped	embers:raw_ingot_stamp*1	4×(embers:caminite_blend)	-
+embers:raw_nugget_stamp	minecraft:crafting_shaped	embers:raw_nugget_stamp*1	4×(embers:caminite_blend)	-
+embers:raw_plate_stamp	minecraft:crafting_shaped	embers:raw_plate_stamp*1	4×(embers:caminite_blend)	-
+embers:reinforced_sealed_planks_from_sealed_wood_keg_stonecutting	minecraft:stonecutting	embers:reinforced_sealed_planks*1	ingredient=embers:sealed_wood_keg	-
+embers:reinforced_sealed_wood	minecraft:crafting_shapeless	embers:reinforced_sealed_planks*1	ingredients=embers:sealed_planks + ingredients=minecraft:iron_bars	-
+embers:reservoir	minecraft:crafting_shaped	embers:reservoir*1	4×(embers:caminite_bricks) + 2×(#c:ingots/iron) + 1×(embers:fluid_vessel)	-
+embers:resonating_bell	minecraft:crafting_shaped	embers:resonating_bell*1	4×(#c:ingots/iron) + 1×(#c:plates/iron) + 1×(#c:ingots/silver) + 1×(#c:plates/silver)	-
+embers:sealed_planks_from_sealed_wood_pillar_stonecutting	minecraft:stonecutting	embers:sealed_planks*1	ingredient=embers:sealed_wood_pillar	-
+embers:sealed_planks_from_sealed_wood_tile_stonecutting	minecraft:stonecutting	embers:sealed_planks*1	ingredient=embers:sealed_wood_tile	-
+embers:sealed_planks_slab	minecraft:crafting_shaped	embers:sealed_planks_slab*6	3×(embers:sealed_planks)	-
+embers:sealed_planks_slab_from_sealed_planks_stonecutting	minecraft:stonecutting	embers:sealed_planks_slab*1	ingredient=embers:sealed_planks	-
+embers:sealed_planks_stairs	minecraft:crafting_shaped	embers:sealed_planks_stairs*4	6×(embers:sealed_planks)	-
+embers:sealed_planks_stairs_from_sealed_planks_stonecutting	minecraft:stonecutting	embers:sealed_planks_stairs*1	ingredient=embers:sealed_planks	-
+embers:sealed_wood	minecraft:crafting_shaped	embers:sealed_planks*8	8×(#minecraft:planks) + 1×(#c:slime_balls)	-
+embers:sealed_wood_keg	minecraft:crafting_shaped	embers:sealed_wood_keg*2	2×(embers:reinforced_sealed_planks)	-
+embers:sealed_wood_keg_from_reinforced_sealed_planks_stonecutting	minecraft:stonecutting	embers:sealed_wood_keg*1	ingredient=embers:reinforced_sealed_planks	-
+embers:sealed_wood_pillar	minecraft:crafting_shaped	embers:sealed_wood_pillar*2	2×(embers:sealed_planks)	-
+embers:sealed_wood_pillar_from_sealed_planks_stonecutting	minecraft:stonecutting	embers:sealed_wood_pillar*1	ingredient=embers:sealed_planks	-
+embers:sealed_wood_pillar_from_sealed_wood_tile_stonecutting	minecraft:stonecutting	embers:sealed_wood_pillar*1	ingredient=embers:sealed_wood_tile	-
+embers:sealed_wood_reverse	minecraft:crafting_shaped	embers:sealed_planks*4	4×(embers:sealed_wood_tile)	-
+embers:sealed_wood_tile	minecraft:crafting_shaped	embers:sealed_wood_tile*4	4×(embers:sealed_planks)	-
+embers:sealed_wood_tile_from_sealed_planks_stonecutting	minecraft:stonecutting	embers:sealed_wood_tile*1	ingredient=embers:sealed_planks	-
+embers:sealed_wood_tile_from_sealed_wood_pillar_stonecutting	minecraft:stonecutting	embers:sealed_wood_tile*1	ingredient=embers:sealed_wood_pillar	-
+embers:sealed_wood_tile_slab	minecraft:crafting_shaped	embers:sealed_wood_tile_slab*6	3×(embers:sealed_wood_tile)	-
+embers:sealed_wood_tile_slab_from_sealed_wood_tile_stonecutting	minecraft:stonecutting	embers:sealed_wood_tile_slab*1	ingredient=embers:sealed_wood_tile	-
+embers:sealed_wood_tile_stairs	minecraft:crafting_shaped	embers:sealed_wood_tile_stairs*4	6×(embers:sealed_wood_tile)	-
+embers:sealed_wood_tile_stairs_from_sealed_wood_tile_stonecutting	minecraft:stonecutting	embers:sealed_wood_tile_stairs*1	ingredient=embers:sealed_wood_tile	-
+embers:silver_axe	minecraft:crafting_shaped	embers:silver_axe*1	3×(#c:ingots/silver) + 2×(#c:rods/wooden)	KubeJS removal {}
+embers:silver_axe_blasting	minecraft:blasting	embers:silver_nugget*1	ingredient=embers:silver_axe	{"experience":0.1}
+embers:silver_axe_smelting	minecraft:smelting	embers:silver_nugget*1	ingredient=embers:silver_axe	{"experience":0.1}
+embers:silver_block_to_ingot	minecraft:crafting_shapeless	embers:silver_ingot*9	ingredients=embers:silver_block	-
+embers:silver_hoe	minecraft:crafting_shaped	embers:silver_hoe*1	2×(#c:ingots/silver) + 2×(#c:rods/wooden)	KubeJS removal {}
+embers:silver_hoe_blasting	minecraft:blasting	embers:silver_nugget*1	ingredient=embers:silver_hoe	{"experience":0.1}
+embers:silver_hoe_smelting	minecraft:smelting	embers:silver_nugget*1	ingredient=embers:silver_hoe	{"experience":0.1}
+embers:silver_ingot_from_blasting_deepslate_silver_ore	minecraft:blasting	embers:silver_ingot*1	ingredient=embers:deepslate_silver_ore	{"experience":0.7}
+embers:silver_ingot_from_blasting_raw_silver	minecraft:blasting	embers:silver_ingot*1	ingredient=embers:raw_silver	{"experience":0.7}
+embers:silver_ingot_from_blasting_silver_ore	minecraft:blasting	embers:silver_ingot*1	ingredient=embers:silver_ore	{"experience":0.7}
+embers:silver_ingot_from_smelting_deepslate_silver_ore	minecraft:smelting	embers:silver_ingot*1	ingredient=embers:deepslate_silver_ore	{"experience":0.7}
+embers:silver_ingot_from_smelting_raw_silver	minecraft:smelting	embers:silver_ingot*1	ingredient=embers:raw_silver	{"experience":0.7}
+embers:silver_ingot_from_smelting_silver_ore	minecraft:smelting	embers:silver_ingot*1	ingredient=embers:silver_ore	{"experience":0.7}
+embers:silver_ingot_to_block	minecraft:crafting_shaped	embers:silver_block*1	8×(#c:ingots/silver) + 1×(embers:silver_ingot)	-
+embers:silver_ingot_to_nugget	minecraft:crafting_shapeless	embers:silver_nugget*9	ingredients=embers:silver_ingot	-
+embers:silver_nugget_to_ingot	minecraft:crafting_shaped	embers:silver_ingot*1	8×(#c:nuggets/silver) + 1×(embers:silver_nugget)	-
+embers:silver_pickaxe	minecraft:crafting_shaped	embers:silver_pickaxe*1	3×(#c:ingots/silver) + 2×(#c:rods/wooden)	KubeJS removal {}
+embers:silver_pickaxe_blasting	minecraft:blasting	embers:silver_nugget*1	ingredient=embers:silver_pickaxe	{"experience":0.1}
+embers:silver_pickaxe_smelting	minecraft:smelting	embers:silver_nugget*1	ingredient=embers:silver_pickaxe	{"experience":0.1}
+embers:silver_plate_hammering	minecraft:crafting_shapeless	embers:silver_plate*1	ingredients=#c:ingots/silver + ingredients=#c:ingots/silver + ingredients=#embers:tinker_hammer	-
+embers:silver_raw_block_to_raw	minecraft:crafting_shapeless	embers:raw_silver*9	ingredients=embers:raw_silver_block	-
+embers:silver_raw_to_raw_block	minecraft:crafting_shaped	embers:raw_silver_block*1	8×(#c:raw_materials/silver) + 1×(embers:raw_silver)	-
+embers:silver_shovel	minecraft:crafting_shaped	embers:silver_shovel*1	1×(#c:ingots/silver) + 2×(#c:rods/wooden)	KubeJS removal {}
+embers:silver_shovel_blasting	minecraft:blasting	embers:silver_nugget*1	ingredient=embers:silver_shovel	{"experience":0.1}
+embers:silver_shovel_smelting	minecraft:smelting	embers:silver_nugget*1	ingredient=embers:silver_shovel	{"experience":0.1}
+embers:silver_sword	minecraft:crafting_shaped	embers:silver_sword*1	2×(#c:ingots/silver) + 1×(#c:rods/wooden)	KubeJS removal {}
+embers:silver_sword_blasting	minecraft:blasting	embers:silver_nugget*1	ingredient=embers:silver_sword	{"experience":0.1}
+embers:silver_sword_smelting	minecraft:smelting	embers:silver_nugget*1	ingredient=embers:silver_sword	{"experience":0.1}
+embers:smoky_tinker_lens	minecraft:crafting_shaped	embers:smoky_tinker_lens*1	4×(#c:dusts/ash) + 1×(embers:tinker_lens)	-
+embers:solidified_metal_from_metal_platform_stonecutting	minecraft:stonecutting	embers:solidified_metal*1	ingredient=embers:metal_platform	-
+embers:stamp_base	minecraft:crafting_shaped	embers:stamp_base*1	1×(minecraft:bucket) + 2×(#c:ingots/iron) + 2×(embers:caminite_brick)	-
+embers:stamper	minecraft:crafting_shaped	embers:stamper*1	1×(#c:storage_blocks/iron) + 1×(#c:ingots/copper) + 6×(embers:caminite_brick)	-
+embers:stamping/ash	embers:stamping	embers:ash*8	input=embers:alchemical_waste + stamp=embers:flat_stamp	-
+embers:stamping/blaze_powder	embers:stamping	minecraft:blaze_powder*4	input=#c:rods/blaze + stamp=embers:flat_stamp	-
+embers:stamping/copper_aspectus	embers:stamping	embers:copper_aspectus*1	fluid=#c:molten_copper*90 + input=embers:ember_shard + stamp=embers:ingot_stamp	-
+embers:stamping/dawnstone_aspectus	embers:stamping	embers:dawnstone_aspectus*1	fluid=#c:molten_dawnstone*90 + input=embers:ember_shard + stamp=embers:ingot_stamp	-
+embers:stamping/ember_grit	embers:stamping	embers:ember_grit*1	input=embers:ember_shard + stamp=embers:flat_stamp	-
+embers:stamping/ember_shard	embers:stamping	embers:ember_shard*6	input=embers:ember_crystal + stamp=embers:flat_stamp	-
+embers:stamping/gears/aluminum	embers:stamping	#c:gears/aluminum*1	fluid=#c:molten_aluminum*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/aluminum","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/brass	embers:stamping	#c:gears/brass*1	fluid=#c:molten_brass*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/brass","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/bronze	embers:stamping	#c:gears/bronze*1	fluid=#c:molten_bronze*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/bronze","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/constantan	embers:stamping	#c:gears/constantan*1	fluid=#c:molten_constantan*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/constantan","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/copper	embers:stamping	#c:gears/copper*1	fluid=#c:molten_copper*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/copper","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/dawnstone	embers:stamping	#c:gears/dawnstone*1	fluid=#c:molten_dawnstone*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/electrum	embers:stamping	#c:gears/electrum*1	fluid=#c:molten_electrum*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/electrum","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/gold	embers:stamping	#c:gears/gold*1	fluid=#c:molten_gold*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/gold","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/invar	embers:stamping	#c:gears/invar*1	fluid=#c:molten_invar*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/invar","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/iron	embers:stamping	#c:gears/iron*1	fluid=#c:molten_iron*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/iron","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/lead	embers:stamping	#c:gears/lead*1	fluid=#c:molten_lead*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/lead","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/nickel	embers:stamping	#c:gears/nickel*1	fluid=#c:molten_nickel*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/nickel","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/platinum	embers:stamping	#c:gears/platinum*1	fluid=#c:molten_platinum*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/platinum","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/silver	embers:stamping	#c:gears/silver*1	fluid=#c:molten_silver*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/silver","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/tin	embers:stamping	#c:gears/tin*1	fluid=#c:molten_tin*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/tin","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/uranium	embers:stamping	#c:gears/uranium*1	fluid=#c:molten_uranium*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/uranium","type":"neoforge:tag_empty"}}]}
+embers:stamping/gears/zinc	embers:stamping	#c:gears/zinc*1	fluid=#c:molten_zinc*180 + stamp=embers:gear_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:gears/zinc","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/aluminum	embers:stamping	#c:ingots/aluminum*1	fluid=#c:molten_aluminum*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/aluminum","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/brass	embers:stamping	#c:ingots/brass*1	fluid=#c:molten_brass*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/brass","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/bronze	embers:stamping	#c:ingots/bronze*1	fluid=#c:molten_bronze*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/bronze","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/constantan	embers:stamping	#c:ingots/constantan*1	fluid=#c:molten_constantan*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/constantan","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/copper	embers:stamping	#c:ingots/copper*1	fluid=#c:molten_copper*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/copper","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/dawnstone	embers:stamping	#c:ingots/dawnstone*1	fluid=#c:molten_dawnstone*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/electrum	embers:stamping	#c:ingots/electrum*1	fluid=#c:molten_electrum*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/electrum","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/gold	embers:stamping	#c:ingots/gold*1	fluid=#c:molten_gold*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/gold","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/invar	embers:stamping	#c:ingots/invar*1	fluid=#c:molten_invar*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/invar","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/iron	embers:stamping	#c:ingots/iron*1	fluid=#c:molten_iron*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/iron","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/lead	embers:stamping	#c:ingots/lead*1	fluid=#c:molten_lead*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/lead","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/nickel	embers:stamping	#c:ingots/nickel*1	fluid=#c:molten_nickel*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/nickel","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/platinum	embers:stamping	#c:ingots/platinum*1	fluid=#c:molten_platinum*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/platinum","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/silver	embers:stamping	#c:ingots/silver*1	fluid=#c:molten_silver*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/silver","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/tin	embers:stamping	#c:ingots/tin*1	fluid=#c:molten_tin*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/tin","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/uranium	embers:stamping	#c:ingots/uranium*1	fluid=#c:molten_uranium*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/uranium","type":"neoforge:tag_empty"}}]}
+embers:stamping/ingots/zinc	embers:stamping	#c:ingots/zinc*1	fluid=#c:molten_zinc*90 + stamp=embers:ingot_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:ingots/zinc","type":"neoforge:tag_empty"}}]}
+embers:stamping/iron_aspectus	embers:stamping	embers:iron_aspectus*1	fluid=#c:molten_iron*90 + input=embers:ember_shard + stamp=embers:ingot_stamp	-
+embers:stamping/lead_aspectus	embers:stamping	embers:lead_aspectus*1	fluid=#c:molten_lead*90 + input=embers:ember_shard + stamp=embers:ingot_stamp	-
+embers:stamping/nuggets/aluminum	embers:stamping	#c:nuggets/aluminum*1	fluid=#c:molten_aluminum*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/aluminum","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/brass	embers:stamping	#c:nuggets/brass*1	fluid=#c:molten_brass*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/brass","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/bronze	embers:stamping	#c:nuggets/bronze*1	fluid=#c:molten_bronze*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/bronze","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/constantan	embers:stamping	#c:nuggets/constantan*1	fluid=#c:molten_constantan*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/constantan","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/copper	embers:stamping	#c:nuggets/copper*1	fluid=#c:molten_copper*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/copper","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/dawnstone	embers:stamping	#c:nuggets/dawnstone*1	fluid=#c:molten_dawnstone*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/electrum	embers:stamping	#c:nuggets/electrum*1	fluid=#c:molten_electrum*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/electrum","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/gold	embers:stamping	#c:nuggets/gold*1	fluid=#c:molten_gold*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/gold","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/invar	embers:stamping	#c:nuggets/invar*1	fluid=#c:molten_invar*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/invar","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/iron	embers:stamping	#c:nuggets/iron*1	fluid=#c:molten_iron*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/iron","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/lead	embers:stamping	#c:nuggets/lead*1	fluid=#c:molten_lead*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/lead","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/nickel	embers:stamping	#c:nuggets/nickel*1	fluid=#c:molten_nickel*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/nickel","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/platinum	embers:stamping	#c:nuggets/platinum*1	fluid=#c:molten_platinum*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/platinum","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/silver	embers:stamping	#c:nuggets/silver*1	fluid=#c:molten_silver*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/silver","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/tin	embers:stamping	#c:nuggets/tin*1	fluid=#c:molten_tin*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/tin","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/uranium	embers:stamping	#c:nuggets/uranium*1	fluid=#c:molten_uranium*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/uranium","type":"neoforge:tag_empty"}}]}
+embers:stamping/nuggets/zinc	embers:stamping	#c:nuggets/zinc*1	fluid=#c:molten_zinc*10 + stamp=embers:nugget_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:nuggets/zinc","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/aluminum	embers:stamping	#c:plates/aluminum*1	fluid=#c:molten_aluminum*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/aluminum","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/brass	embers:stamping	#c:plates/brass*1	fluid=#c:molten_brass*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/brass","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/bronze	embers:stamping	#c:plates/bronze*1	fluid=#c:molten_bronze*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/bronze","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/constantan	embers:stamping	#c:plates/constantan*1	fluid=#c:molten_constantan*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/constantan","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/copper	embers:stamping	#c:plates/copper*1	fluid=#c:molten_copper*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/copper","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/dawnstone	embers:stamping	#c:plates/dawnstone*1	fluid=#c:molten_dawnstone*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/dawnstone","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/electrum	embers:stamping	#c:plates/electrum*1	fluid=#c:molten_electrum*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/electrum","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/gold	embers:stamping	#c:plates/gold*1	fluid=#c:molten_gold*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/gold","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/invar	embers:stamping	#c:plates/invar*1	fluid=#c:molten_invar*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/invar","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/iron	embers:stamping	#c:plates/iron*1	fluid=#c:molten_iron*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/iron","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/lead	embers:stamping	#c:plates/lead*1	fluid=#c:molten_lead*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/lead","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/nickel	embers:stamping	#c:plates/nickel*1	fluid=#c:molten_nickel*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/nickel","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/platinum	embers:stamping	#c:plates/platinum*1	fluid=#c:molten_platinum*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/platinum","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/silver	embers:stamping	#c:plates/silver*1	fluid=#c:molten_silver*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/silver","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/tin	embers:stamping	#c:plates/tin*1	fluid=#c:molten_tin*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/tin","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/uranium	embers:stamping	#c:plates/uranium*1	fluid=#c:molten_uranium*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/uranium","type":"neoforge:tag_empty"}}]}
+embers:stamping/plates/zinc	embers:stamping	#c:plates/zinc*1	fluid=#c:molten_zinc*90 + stamp=embers:plate_stamp	{"neoforge:conditions":[{"type":"neoforge:not","value":{"tag":"c:plates/zinc","type":"neoforge:tag_empty"}}]}
+embers:stamping/sand	embers:stamping	minecraft:sand*1	input=minecraft:gravel + stamp=embers:flat_stamp	-
+embers:stamping/silver_aspectus	embers:stamping	embers:silver_aspectus*1	fluid=#c:molten_silver*90 + input=embers:ember_shard + stamp=embers:ingot_stamp	-
+embers:sticky_piston_adhesive	minecraft:crafting_shaped	minecraft:sticky_piston*1	1×(#c:slime_balls) + 1×(minecraft:piston)	-
+embers:superheater	minecraft:crafting_shaped	embers:superheater*1	4×(#c:ingots/copper) + 1×(#c:plates/dawnstone) + 2×(#c:ingots/dawnstone)	-
+embers:tinker_hammer	minecraft:crafting_shaped	embers:tinker_hammer*1	1×(#c:ingots/lead) + 4×(#c:ingots/iron) + 2×(#c:rods/wooden)	-
+embers:tinker_lens	minecraft:crafting_shaped	embers:tinker_lens*1	2×(#c:ingots/iron) + 3×(#c:nuggets/lead) + 1×(#c:plates/lead) + 1×(#c:glass/silica)	-
+embers:wildfire_stirling	minecraft:crafting_shaped	embers:wildfire_stirling*1	2×(embers:ember_shard) + 2×(#c:storage_blocks/copper) + 1×(embers:wildfire_core) + 4×(#c:plates/dawnstone)	-
+minecraft:boring/flint	embers:excavation	minecraft:flint*1	-	{"weight":5}
+minecraft:boring/gravel	embers:excavation	minecraft:gravel*1	-	{"weight":50}
+minecraft:boring/snowball	embers:excavation	minecraft:snowball*1	-	{"weight":50}

@@ -5,18 +5,29 @@
 	group: "544D103000000000"
 	icon: { id: "minecraft:wither_skeleton_skull" }
 	id: "544D203000800000"
-	images: [ ]
+	images: [
+		{
+			id: "544D7C0703000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 10.0d
+			width: 42.0d
+			height: 42.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 7
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D303000800001"
-			icon: { id: "minecraft:wither_skeleton_skull" }
+			icon: { id: "goety:totem_of_roots" }
 			optional: true
 			rewards: [
 				{ id: "544D903000800001", type: "xp", xp: 2 }
-				{ id: "544DA03000800002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544DA03000800002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
 			]
 			size: 1.5d
 			tasks: [
@@ -24,6 +35,294 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D7C0703000002"
+			icon: { id: "goety:dark_wand" }
+			dependencies: ["544D303000800001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000002", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000002", type: "item", item: { id: "goety:dark_wand", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 3.0d
+		}
+		{
+			id: "544D7C0703000003"
+			icon: { id: "goety:cursed_infuser" }
+			dependencies: ["544D303000800001"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000003", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000003", type: "item", item: { id: "goety:cursed_infuser", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "544D7C0703000004"
+			icon: { id: "goety:totem_of_souls" }
+			dependencies: ["544D7C0703000003"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000004", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000004", type: "item", item: { id: "goety:totem_of_souls", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D7C0703000005"
+			icon: { id: "goety:dark_altar" }
+			dependencies: ["544D7C0703000004"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000005", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000005", type: "item", item: { id: "goety:dark_altar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "544D7C0703000006"
+			icon: { id: "goety:dark_ingot" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000006", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000006", type: "checkmark" }
+			]
+			x: -14.0d
+			y: 12.5d
+		}
+		{
+			id: "544D7C0703000007"
+			icon: { id: "goety:grave_soil" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000007", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000007", type: "checkmark" }
+			]
+			x: 5.0d
+			y: 12.5d
+		}
+		{
+			id: "544D7C0703000008"
+			icon: { id: "goety:soul_jar" }
+			dependencies: ["544D7C0703000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000008", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0706000008", type: "item", item: { id: "minecraft:rotten_flesh", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0704000008", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			id: "544D7C0703000009"
+			icon: { id: "goety:crystal_ball" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000009", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000009", type: "checkmark" }
+			]
+			x: -9.8d
+			y: 13.2d
+		}
+		{
+			id: "544D7C070300000A"
+			icon: { id: "goety:blazing_horn" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C070500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C070600000A", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C070400000A", type: "checkmark" }
+			]
+			x: -6.0d
+			y: 13.5d
+		}
+		{
+			id: "544D7C070300000B"
+			icon: { id: "goety:witch_cauldron" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C070500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C070600000B", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C070400000B", type: "checkmark" }
+			]
+			x: -2.0d
+			y: 12.5d
+		}
+		{
+			id: "544D7C070300000C"
+			icon: { id: "goety:ominous_pyre" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C070500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C070600000C", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C070400000C", type: "checkmark" }
+			]
+			x: 1.5d
+			y: 12.5d
+		}
+		{
+			id: "544D7C070300000D"
+			icon: { id: "goety_cataclysm:cursed_grave_focus" }
+			dependencies: ["544D7C0703000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C070500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C070600000D", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C070400000D", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			id: "544D7C070300000E"
+			icon: { id: "goety_cataclysm:remnant_skull" }
+			dependencies: ["544D7C070300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D7C070500000E", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C070600000E", type: "item", item: { id: "minecraft:prismarine_shard", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C070400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			id: "544D7C070300000F"
+			icon: { id: "goety:arca" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C070500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C070600000F", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C070400000F", type: "item", item: { id: "goety:arca", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 9.6d
+			y: 13.2d
+		}
+		{
+			id: "544D7C0703000010"
+			icon: { id: "goety:soul_absorber" }
+			dependencies: ["544D7C070300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000010", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0706000010", type: "item", item: { id: "minecraft:sculk", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0704000010", type: "checkmark" }
+			]
+			x: 9.1d
+			y: 16.4d
+		}
+		{
+			id: "544D7C0703000011"
+			icon: { id: "goety:forbidden_scroll" }
+			dependencies: ["544D7C0703000007"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000011", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000011", type: "checkmark" }
+			]
+			x: 6.5d
+			y: 17.0d
+		}
+		{
+			id: "544D7C0703000012"
+			icon: { id: "goety:unholy_blood" }
+			dependencies: ["544D7C0703000005"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D7C0706000012", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D7C0704000012", type: "checkmark" }
+			]
+			x: 14.0d
+			y: 12.5d
+		}
+		{
+			id: "544D7C0703000013"
+			icon: { id: "goety:undeath_potion" }
+			dependencies: ["544D7C0703000011", "544D7C070300000F", "544D7C0703000012"]
+			optional: true
+			rewards: [
+				{ id: "544D7C0705000013", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D7C0706000013", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D7C0704000013", type: "checkmark" }
+			]
+			x: 13.0d
+			y: 20.0d
 		}
 	]
 }

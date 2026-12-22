@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "goal": "Every registered item in the actual 1.21.1 NeoForge pack has a positive EMC value, except a short, explicit approved low-value exception list.",
+  "goal": "Every registered item in the actual 1.21.1 NeoForge pack has a positive EMC value, except exact owner-approved low-value and non-transmutable exceptions.",
   "status": "AUDIT_NOT_YET_RUN_AGAINST_FULL_GAME_REGISTRY",
-  "coverage_target": "100% of actual item registry, less approved cheap-glass exceptions and untransmutable task/decree documents",
+  "coverage_target": "100% of actual item registry, less approved cheap-glass exceptions and untransmutable task/decree documents and explicit shop-only entitlement items and the explicit Supremacy combat trophy",
   "valuation_sources": [
     "ProjectE native recipe/conversion mappers",
     "ProjectE native custom_emc.json file (not unverified KubeJS ProjectE addons)",
@@ -28,7 +28,7 @@
     "minecraft:red_stained_glass_pane",
     "minecraft:black_stained_glass_pane"
   ],
-  "exception_policy": "Owner-approved zero-EMC exceptions: original glass panes plus Bountiful's two task/document item types (bountiful:bounty and bountiful:decree). Bountyboard is not excluded. All other missing values remain reportable errors.",
+  "exception_policy": "Owner-approved zero-EMC exceptions: original glass panes plus Bountiful's two task/document item types (bountiful:bounty and bountiful:decree). Bountyboard is not excluded. All other missing values remain reportable errors. All 21 owner-approved Curious Scroll permanent entitlement variants are non-transmutable (zero EMC); no broad namespace or prefix exclusion. Supremacy (apotheosis:sigil_of_supremacy) is an owner-approved earned-only, non-transmutable trophy (#954); no positive EMC.",
   "balancing_and_hazards": [
     "Compute value of every acquired/craftable item at its least-cost reproducible route; resolve cycles and refund exploits.",
     "Boss trophies and high-tier materials should have positive EMC under universal coverage; after learning they can be transmuted, so boss-as-ingredient gates are one-time unlocks per community, NOT kill checks.",
@@ -37,11 +37,39 @@
     "Item variants, durability, spawn eggs, creative/debug artifacts and dynamic loot still appear in coverage census for review; no undocumented exclusions.",
     "Ensure large values fit ProjectE's signed-long/mapper limits; complex Project Expansion EMC BigInteger values may require special policy and native compatibility.",
     "Physical money is intentionally transmutable and replicable; use coin EMC for readable shop/bounty prices, not an anti-minting restriction.",
-    "Never give a generic EMC price to Bountiful signed decree or generated bounty slips; their component-bearing contents and contracts must not be replicated by ProjectE. Verify zero EMC for default and personalized stacks in runtime."
+    "Never give a generic EMC price to Bountiful signed decree or generated bounty slips; their component-bearing contents and contracts must not be replicated by ProjectE. Verify zero EMC for default and personalized stacks in runtime.",
+    "Curious Scrolls are purchasable slot entitlements, never positive EMC or Replication production/matter mapping; check effective native exports and scan/disintegration tests before tab activation. Player gifting and resale remain permitted.",
+    "Malice remains positive at 1,179,648 base EMC before/after; Supremacy must remain zero or absent. Native Economy ApprovedExclusionsMapper owns zero mapping; runtime burn/learn/output denial remains QA."
   ],
   "success_gate": "Export real loaded item registry and post-mapping positive EMC table, compare, assign missing root values, rerun until zero non-exception misses, then test acquisition/transmutation and no-positive-cycle exploits in Prism.",
   "non_transmutable_document_exceptions": [
     "bountiful:decree",
     "bountiful:bounty"
+  ],
+  "non_transmutable_entitlement_exceptions": [
+    "tyr_progression:curious_scroll_curio",
+    "tyr_progression:curious_scroll_ring",
+    "tyr_progression:curious_scroll_body",
+    "tyr_progression:curious_scroll_necklace",
+    "tyr_progression:curious_scroll_charm",
+    "tyr_progression:curious_scroll_head",
+    "tyr_progression:curious_scroll_hands",
+    "tyr_progression:curious_scroll_belt",
+    "tyr_progression:curious_scroll_back",
+    "tyr_progression:curious_scroll_feet",
+    "tyr_progression:curious_scroll_bracelet",
+    "tyr_progression:curious_scroll_an_focus",
+    "tyr_progression:curious_scroll_brooch",
+    "tyr_progression:curious_scroll_klein_star",
+    "tyr_progression:curious_scroll_transmutation_tablet",
+    "tyr_progression:curious_scroll_pin",
+    "tyr_progression:curious_scroll_mount",
+    "tyr_progression:curious_scroll_poppet",
+    "tyr_progression:curious_scroll_face",
+    "tyr_progression:curious_scroll_pigment_palette",
+    "tyr_progression:curious_scroll_bundle"
+  ],
+  "non_transmutable_trophy_exceptions": [
+    "apotheosis:sigil_of_supremacy"
   ]
 }

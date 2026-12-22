@@ -32,12 +32,6 @@ HaooooZhang/Epiphany @ 1cbffb31ef4474fec73d66f1a888b4db27c4a71d
 
 Full original notice: third_party_licenses/Epiphany.txt.
 
-### Oritech — CC0-1.0
-Rearth/Oritech @ 225b182d0f8d2f9eb56a61220569dc32c4461f8e
-- https://github.com/Rearth/Oritech/blob/225b182d0f8d2f9eb56a61220569dc32c4461f8e/common/src/main/java/rearth/oritech/block/entity/augmenter/api/Augment.java
-
-Full original notice: third_party_licenses/Oritech.txt.
-
 ### EverlastingAbilities — MIT
 CyclopsMC/EverlastingAbilities @ 53bc1f1cd9ca835e586bd0fb88d9a88afb85544e
 - https://github.com/CyclopsMC/EverlastingAbilities/blob/53bc1f1cd9ca835e586bd0fb88d9a88afb85544e/loader-common/src/main/java/org/cyclops/everlastingabilities/ability/AbilityTypeSpecialMagnetize.java

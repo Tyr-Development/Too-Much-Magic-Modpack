@@ -4,6 +4,9 @@ on:
     paths:
       - 'compat/progression/tools/e6b_ritual_abi.py'
       - '.github/workflows/progression-e6b-ritual-abi.yml'
+      - 'manifest/first-party-runtime.json'
+      - 'scripts/verify_specialized_abi.py'
+      - 'docs/qa/provider-refresh-20261204.json'
 permissions:
   contents: read
 jobs:
@@ -16,9 +19,14 @@ jobs:
         provider: [enchanted, witchery, eidolon, totemic]
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '21'
       - name: Verify artifact and inspect native ritual paths
-        run: python3 compat/progression/tools/e6b_ritual_abi.py ${{ matrix.provider }}
+        env:
+          TMM_ABI_API_TOKEN: ${{ github.token }}
+        run: python3 scripts/verify_specialized_abi.py progression-e6b-ritual-abi ${{ matrix.provider }}

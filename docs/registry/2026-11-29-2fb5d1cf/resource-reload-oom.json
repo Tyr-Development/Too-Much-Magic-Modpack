@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "case": "RESOURCE-RELOAD-OOM-2026-11-29",
+  "evidence": "A/offline crash and archived-log analysis; no reproduction",
+  "installed_build_sha": "2fb5d1cf11fb7c6e2ccaec5824c36698888ef956",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "java": "Microsoft OpenJDK 21.0.7",
+  "fatal_exception": "java.lang.OutOfMemoryError: Java heap space",
+  "reported_context": "Rendering entity in world",
+  "heap": {
+    "maximum_bytes": 8589934592,
+    "committed_bytes": 8589934592,
+    "free_bytes": 9535016
+  },
+  "reload": {
+    "number": 2,
+    "reason": "manual",
+    "finished": false,
+    "candidate_pack_in_failed_reload_list": false
+  },
+  "timeline_local_america_phoenix": [
+    {
+      "time": "16:23:22.652",
+      "event": "Startup resource reload included 64x candidate"
+    },
+    {
+      "time": "16:23:39.594",
+      "event": "Block atlas created, 8192x8192, mip parameter 4"
+    },
+    {
+      "time": "18:44:25",
+      "event": "Tick-stream registry capture completed; earlier large capture attempts occurred in same session"
+    },
+    {
+      "time": "19:19:21.745",
+      "event": "Manual resource reload began without candidate pack"
+    },
+    {
+      "time": "19:25:23.569",
+      "event": "First recorded heap OOM, player-render event; additional threads exhausted heap"
+    },
+    {
+      "time": "19:27:03.732",
+      "event": "Another ResourceManager reload attempted after resource future OOM"
+    },
+    {
+      "time": "19:27:07",
+      "event": "Crash report generated"
+    }
+  ],
+  "pack_check": {
+    "zip_crc": "PASS",
+    "pack_format": 34,
+    "native_required_resource_format": 34,
+    "png_count": 18100,
+    "all_files_uncompressed_bytes": 192560280,
+    "all_png_pixels_rgba_bytes": 1083211776,
+    "limits": "All-PNG inventory estimate, not actual loaded textures, Java heap, GPU allocation or proof of root cause"
+  },
+  "separate_log_noise": {
+    "invalid_key_minus_one_messages": 211465,
+    "attribution": "Unresolved key polling issue; not demonstrated cause of heap OOM"
+  },
+  "known_render_frames": [
+    "EntityRenderDispatcher.render",
+    "irons_lib transmog wrapper",
+    "Dragon Survival render handler"
+  ],
+  "other_oom_contexts": [
+    "ModernFix watchdog OptionalLong allocation",
+    "ObserverLib cache iterator",
+    "TinyServer keepalive iterator",
+    "resource reload CompletableFuture"
+  ],
+  "interpretation": "Global Java heap exhaustion during an unfinished manual resource reload. Render frames and other failing allocators are not proof of a leaking mod.",
+  "unresolved": [
+    "Reload transient memory peak versus retained caches/leak",
+    "Whether previous registry exports/native getters contributed to retained heap",
+    "Dominant retained object classes; no heap dump or pre-crash GC/JFR recording available"
+  ],
+  "next_isolation": "Owner-run fresh client session with same pack change before surveys; compare resource reload and memory behavior. If reproducible, collect GC/JFR/heap evidence in a separately authorized diagnostic run.",
+  "changes_made": "None to installed settings, JVM heap, resource packs, mods, saves or gameplay. No client launch/reproduction performed.",
+  "privacy": "Only allowlisted facts and hashes uploaded. Raw reports/logs retained owner-local; player name, coordinates, UUID, private paths and full modded stacks excluded.",
+  "sources": {
+    "crash": {
+      "filename": "crash-2026-11-29_19.27.07-client.txt",
+      "bytes": 119454,
+      "sha256": "d41cd0f1f8dfa284c375af83dd6576adb77c017907a7d0917c3221484b2635f1"
+    },
+    "session_log": {
+      "filename": "2026-11-29-2.log.gz",
+      "bytes": 3231317,
+      "sha256": "0ff34dae183a928e70d1a66a58ddf299c9ed9defc774377bd6865d5579f9d6fc"
+    },
+    "texture_pack": {
+      "filename": "cathobbs-Unified-v40-64x-CANDIDATE.zip",
+      "bytes": 193200750,
+      "sha256": "2d766dafda810b8ce0f988d9e0a34654236d5154b8e24c7879ce37de9d467a74"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Canonical weapon categories and Hunter specialization (#951 / BUG-018)
+
+Owner approved 2026-11-30, MC 1.21.1 / NeoForge 21.1.265. #271 Nov27 owner observed vanilla swords work, Manasteel does not; frozen playtest exact installed build unknown. Existing item selector is exact ID or tag lookup, so no Java changes are necessary. Before: vanilla-only sword and axe lists and vanilla-only bow/crossbow selectors. After: stable shared `tyr_progression` item categories:
+
+| Category | Required native roots | Optional compatibility aliases |
+|---|---|---|
+| swords | #minecraft:swords | #c:tools/sword, #c:tools/swords, #forge:tools/swords |
+| axes | #minecraft:axes | #c:tools/axe, #c:tools/axes, #forge:tools/axes |
+| bows | minecraft:bow, #c:tools/bow | #c:tools/bows, #forge:tools/bows |
+| crossbows | minecraft:crossbow, #c:tools/crossbow | #c:tools/crossbows, #forge:tools/crossbows |
+| ranged_weapons | #tyr_progression:bows, #tyr_progression:crossbows | none (union only) |
+| scythes | existing optional common tag roots | unchanged |
+| silver_weapons | existing material-specific entries | unchanged |
+
+All tags replace=false. No inference from names, tool durability, general weapon tags, enchantability or arbitrary use animations. Future Paths may reuse these tags; pack datapacks may append verified missing IDs. Categories may overlap deliberately when a native mod classifies an item in multiple groups; do not silently resolve cross-category overlaps or rebalance. Gun/magic staff/throwing weapons are not automatically bows/crossbows. Ranged hit delivery still uses the weapon captured on the arrow, never currently held item. Existing Fast Hands requires BowItem or CrossbowItem; merely tagged custom use implementations are not supported by this change. Native charge behavior remains provider-owned.
+
+## Targeted source audit
+
+Botania Revived exact pin 2.0.2, SHA1 b333e5ac4fd55b0e8822238ced0b25b193db9628, source commit [5f803227d484598da1f1093a91d5d7cf5cf9600d](https://github.com/Velron-Devs/Botania-Revived/tree/5f803227d484598da1f1093a91d5d7cf5cf9600d). Generated native [swords](https://github.com/Velron-Devs/Botania-Revived/blob/5f803227d484598da1f1093a91d5d7cf5cf9600d/src/generated/resources/data/minecraft/tags/item/swords.json): manasteel_sword, elementium_sword, terra_sword, thunder_sword, star_sword; [axes](https://github.com/Velron-Devs/Botania-Revived/blob/5f803227d484598da1f1093a91d5d7cf5cf9600d/src/generated/resources/data/minecraft/tags/item/axes.json): manasteel_axe, elementium_axe, terra_axe; [bows](https://github.com/Velron-Devs/Botania-Revived/blob/5f803227d484598da1f1093a91d5d7cf5cf9600d/src/generated/resources/data/c/tags/item/tools/bow.json): livingwood_bow, crystal_bow. No explicit duplicate Botania item entries needed. NeoForge 1.21.1 generated [bow](https://github.com/neoforged/NeoForge/blob/1.21.1/src/generated/resources/data/c/tags/item/tools/bow.json) and [crossbow](https://github.com/neoforged/NeoForge/blob/1.21.1/src/generated/resources/data/c/tags/item/tools/crossbow.json) tags include vanilla and optional plural common/legacy aliases. Atlas Eternal Starlight uses minecraft:axes for battleaxe pendant; not a complete weapon registry. Reviewed source dossiers for Ars, Eidolon, Malum, Goety, Aurorian, Starlight; they do not give a complete native category census. Scythe aliases and silver entries retained exactly. No verified untagged weapons identified in this targeted pass; no guessed compatibility entries. Full installed/loaded item-tag census remains pending; use exact candidate registry and tag membership, compare against native item implementation/attack and use contracts, append only verified omissions, review category overlap. Do not claim all installed weapons now covered.
+
+## Validation and QA
+
+A: parse all five tag files, check required roots and optional aliases, ensure four weapon selector replacements only by reverting those four fields and deep-comparing original Hunter JSON; unchanged skills, ranks, damage, delivery, prerequisites and scythe/silver tags. Source evidence establishes ten exact Botania weapons become reachable by category; not a loaded tag test. Quick CI required.
+
+C: same Hunter rank/target/conditions and weapon damage baseline with and without each skill; test vanilla sword and Manasteel sword, other four tagged Botania swords, vanilla and Botania axes, vanilla and Livingwood/Crystal bows (capture arrow weapon when fired, swap before impact), ordinary crossbow and confirmed modded crossbow, scythe and silver controls, unrelated pickaxe or staff no sword bonus, Fast Hands draw/charge for supported native subclass, no duplicate bonus from multiple aliases within one tag. Confirm loaded tags and identify omissions/overlaps from exact candidate. No full build or gameplay authorized.
