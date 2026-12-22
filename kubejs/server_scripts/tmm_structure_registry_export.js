@@ -4,8 +4,8 @@
 // Runtime acceptance: ensure Registry.of resolves data-pack STRUCTURE entries on this KubeJS version.
 ServerEvents.basicCommand('tmm_structure_registry', event => {
   try {
-    const registry = Registry.of('minecraft:worldgen/structure')
-    const ids = []
+    let registry = Registry.of('minecraft:worldgen/structure')
+    let ids = []
     registry.getKeys().forEach(key => ids.push(String(key)))
     ids.sort()
     console.info('TMM_STRUCTURE_REGISTRY_JSON=' + JSON.stringify({ structures: ids }))

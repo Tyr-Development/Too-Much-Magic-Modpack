@@ -1,5 +1,12 @@
 # Next live-test inclusion register
 
+## KubeJS callback repairs for next authorized QA (#1129, #548, #911)
+
+Attempt both scripts from `qa/431-pinned-rhino-callbacks`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.
+
+- **BUG-003 / A13, B07, R10** · Check fresh summoned and natural traders. Expect native offers plus six guaranteed and four distinct rotating offers, usable prices, no Seven Deadly Sins Ring and no duplicates after a reload. Check server logs for provider errors.
+- **BUG-073 / B18** · As an operator in a disposable test world, run `/tmm_structure_registry`. Check the server log for a single sorted, nonempty `TMM_STRUCTURE_REGISTRY_JSON=` result with vanilla and modded IDs and no export error. This command only reads the registry.
+
 ## December 22 · Monk hostile practice (Tyr-Progression #185)
 
 Check the additive Classic tags from `fix/185-monk-hostile-tags`. Compare Corpse Fish with zombie after First Light and check a ranged Bonescaller, Jungle Creeper and Netherfish. Preserve the Mushroom Creeper and Spinefish negatives. Check neutral and summoned controls with two players. The relationship exclusions and unclassified thirds require updated Progression. After three eligible unclassified finishes expect three general and one of each base style, no paired or strict credit and no extra MXP. Test across a relog. No gameplay pass yet.
