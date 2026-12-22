@@ -12,11 +12,11 @@
 	quests: [
 		{
 			id: "544D302000400001"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:enchanted_book" }
 			optional: true
 			rewards: [
-				{ id: "544D902000400001", type: "xp", xp: 2 }
-				{ id: "544DA02000400002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D902000400001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA02000400002", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -31,7 +31,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D607000100001", type: "xp", xp: 10 }
-				{ id: "544D707000100002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 2 }
+				{ id: "544D707000100002", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D807000100000", type: "checkmark" }
@@ -101,7 +101,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D607000600001", type: "xp", xp: 15 }
-				{ id: "544D707000600002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 2 }
+				{ id: "544D707000600002", type: "item", item: { id: "minecraft:target", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D807000600000", type: "checkmark" }

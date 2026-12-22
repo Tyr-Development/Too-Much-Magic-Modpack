@@ -11,7 +11,7 @@
     {
       "name": "Progression",
       "id": "544D102000000000",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Magic",
@@ -21,7 +21,7 @@
     {
       "name": "Exploration & Combat",
       "id": "544D104000000000",
-      "count": 15
+      "count": 21
     },
     {
       "name": "Endgame",
@@ -161,12 +161,11 @@
       "order_index": 2,
       "icon": "minecraft:experience_bottle",
       "mod_ids": [
-        "tyzs-skills",
         "improvable-skills",
         "puffish-attributes",
         "dragon-survival",
-        "witchery-remake",
-        "forbidden-magic",
+        "just-another-witchery-remake",
+        "jawr-forbidden-magic",
         "goety"
       ],
       "overview_quest_id": "544D302000400001",
@@ -186,6 +185,26 @@
       ],
       "overview_quest_id": "544D302000500001",
       "overview_task_id": "544D402000500001"
+    },
+    {
+      "category": "Progression",
+      "group_id": "544D102000000000",
+      "chapter_id": "544D8C1801000000",
+      "name": "Storage & Logistics",
+      "filename": "storage_and_logistics.snbt",
+      "order_index": 4,
+      "icon": "arcanearchives:tome_arcana",
+      "mod_ids": [
+        "arcane-archives-reborn",
+        "occultism",
+        "aura-cascade-reimagined",
+        "ars-nouveau",
+        "neovitae",
+        "botania-revived",
+        "pastel"
+      ],
+      "overview_quest_id": "544D8C1803000001",
+      "overview_task_id": "544D8C1804000001"
     },
     {
       "category": "Magic",
@@ -676,7 +695,7 @@
       "order_index": 6,
       "icon": "minecraft:totem_of_undying",
       "mod_ids": [
-        "enigmatic-legacy-plus"
+        "enigmaticlegacy-plus"
       ],
       "overview_quest_id": "544D304000700001",
       "overview_task_id": "544D404000700001"
@@ -803,6 +822,91 @@
       "overview_task_id": "544D8C1104000001"
     },
     {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1201000000",
+      "name": "The Aether",
+      "filename": "aether.snbt",
+      "order_index": 15,
+      "icon": "minecraft:glowstone",
+      "mod_ids": [
+        "aether"
+      ],
+      "overview_quest_id": "544D8C1203000001",
+      "overview_task_id": "544D8C1204000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1301000000",
+      "name": "Aquamirae",
+      "filename": "aquamirae.snbt",
+      "order_index": 16,
+      "icon": "aquamirae:logbook",
+      "mod_ids": [
+        "aquamirae",
+        "aquamirae-nouveau"
+      ],
+      "overview_quest_id": "544D8C1303000001",
+      "overview_task_id": "544D8C1304000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1401000000",
+      "name": "The Aurorian",
+      "filename": "aurorian.snbt",
+      "order_index": 17,
+      "icon": "theaurorian:aurorian_portal_frame",
+      "mod_ids": [
+        "the-aurorian-unofficial-port"
+      ],
+      "overview_quest_id": "544D8C1403000001",
+      "overview_task_id": "544D8C1404000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1501000000",
+      "name": "Eternal Starlight",
+      "filename": "eternal_starlight.snbt",
+      "order_index": 18,
+      "icon": "eternal_starlight:orb_of_prophecy",
+      "mod_ids": [
+        "eternal-starlight"
+      ],
+      "overview_quest_id": "544D8C1503000001",
+      "overview_task_id": "544D8C1504000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1601000000",
+      "name": "Dive Into the Abyss",
+      "filename": "dive_into_the_abyss.snbt",
+      "order_index": 19,
+      "icon": "minecraft:sculk",
+      "mod_ids": [
+        "dive-into-the-abyss"
+      ],
+      "overview_quest_id": "544D8C1603000001",
+      "overview_task_id": "544D8C1604000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1701000000",
+      "name": "Voidscape",
+      "filename": "voidscape.snbt",
+      "order_index": 20,
+      "icon": "minecraft:bedrock",
+      "mod_ids": [
+        "voidscape"
+      ],
+      "overview_quest_id": "544D8C1703000001",
+      "overview_task_id": "544D8C1704000001"
+    },
+    {
       "category": "Endgame",
       "group_id": "544D105000000000",
       "chapter_id": "544D205000100000",
@@ -907,6 +1011,34 @@
     "The Bumblezone": {
       "count": 16,
       "subtitle": "Earn the hive’s trust and an audience with its Queen."
+    },
+    "The Aether": {
+      "count": 14,
+      "subtitle": "Land safely, raise a Moa and open the three dungeon treasures."
+    },
+    "Aquamirae": {
+      "count": 14,
+      "subtitle": "Navigate the Ice Maze by ship, Shellback and spell."
+    },
+    "The Aurorian": {
+      "count": 13,
+      "subtitle": "Find the three keys and work metal by moonlight."
+    },
+    "Eternal Starlight": {
+      "count": 17,
+      "subtitle": "Open a diamond of stars, wake the Forge and tend its heat."
+    },
+    "Dive Into the Abyss": {
+      "count": 16,
+      "subtitle": "Listen to the wind and prepare for the choice beyond the Citadel."
+    },
+    "Voidscape": {
+      "count": 15,
+      "subtitle": "Budget your time, secure a portal and take the Null Servant through three upgrades."
+    },
+    "Storage & Logistics": {
+      "count": 19,
+      "subtitle": "Find what you own, put deliveries away and request a stack from across the room."
     }
   }
 }

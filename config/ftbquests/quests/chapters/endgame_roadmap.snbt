@@ -41,8 +41,8 @@
 			icon: { id: "minecraft:enchanted_book" }
 			optional: true
 			rewards: [
-				{ id: "544D604000D00001", type: "xp", xp: 15 }
-				{ id: "544D704000D00002", type: "item", item: { id: "minecraft:lapis_lazuli", count: 1 }, count: 2 }
+				{ id: "544D604000D00001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D704000D00002", type: "item", item: { id: "minecraft:blue_candle", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D804000D00000", type: "checkmark" }
@@ -190,8 +190,8 @@
 			icon: { id: "minecraft:hopper" }
 			optional: true
 			rewards: [
-				{ id: "544D605000100001", type: "xp", xp: 15 }
-				{ id: "544D705000100002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1 }
+				{ id: "544D605000100001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D705000100002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D805000100000", type: "checkmark" }
@@ -205,7 +205,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D605000200001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D705000200002", type: "item", item: { id: "minecraft:lapis_lazuli", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D705000200002", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -265,7 +265,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D605000600001", type: "xp", xp: 45, team_reward: false }
-				{ id: "544D705000600002", type: "item", item: { id: "minecraft:ender_pearl", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D705000600002", type: "item", item: { id: "minecraft:purple_candle", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -309,8 +309,8 @@
 			icon: { id: "minecraft:golden_apple" }
 			optional: true
 			rewards: [
-				{ id: "544D605000A00001", type: "xp", xp: 20 }
-				{ id: "544D705000A00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 4 }
+				{ id: "544D605000A00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D705000A00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D805000A00000", type: "checkmark" }
@@ -338,8 +338,8 @@
 			icon: { id: "minecraft:diamond_pickaxe" }
 			optional: true
 			rewards: [
-				{ id: "544D606000100001", type: "xp", xp: 10 }
-				{ id: "544D706000100002", type: "item", item: { id: "minecraft:map", count: 1 }, count: 1 }
+				{ id: "544D606000100001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000100002", type: "item", item: { id: "minecraft:map", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000100000", type: "checkmark" }
@@ -352,8 +352,8 @@
 			icon: { id: "minecraft:ender_eye" }
 			optional: true
 			rewards: [
-				{ id: "544D606000200001", type: "xp", xp: 10 }
-				{ id: "544D706000200002", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4 }
+				{ id: "544D606000200001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000200002", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000200000", type: "checkmark" }
@@ -366,8 +366,8 @@
 			icon: { id: "cataclysm:abyssal_egg" }
 			optional: true
 			rewards: [
-				{ id: "544D606000300001", type: "xp", xp: 10 }
-				{ id: "544D706000300002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2 }
+				{ id: "544D606000300001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000300002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000300000", type: "checkmark" }
@@ -380,8 +380,8 @@
 			icon: { id: "occultism:miner_ancient_eldritch" }
 			optional: true
 			rewards: [
-				{ id: "544D606000400001", type: "xp", xp: 10 }
-				{ id: "544D706000400002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2 }
+				{ id: "544D606000400001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000400002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000400000", type: "checkmark" }
@@ -394,8 +394,8 @@
 			icon: { id: "draconicevolution:chaos_shard" }
 			optional: true
 			rewards: [
-				{ id: "544D606000500001", type: "xp", xp: 10 }
-				{ id: "544D706000500002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1 }
+				{ id: "544D606000500001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000500002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000500000", type: "checkmark" }
@@ -408,8 +408,8 @@
 			icon: { id: "projecte:transmutation_table" }
 			optional: true
 			rewards: [
-				{ id: "544D606000600001", type: "xp", xp: 10 }
-				{ id: "544D706000600002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2 }
+				{ id: "544D606000600001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000600002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000600000", type: "checkmark" }

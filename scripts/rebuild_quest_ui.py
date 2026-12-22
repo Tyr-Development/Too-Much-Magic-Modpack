@@ -184,11 +184,11 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     skills = [
         "Read the Two Skill Systems", "Open the Skill Interface", "Understand Attributes",
         "Experiment with Improvable Skills", "Inspect Cooldown and Casting Perks",
-        "Plan for Practical Attribute Caps", "Choose One Specialization",
+        "Plan for Practical Attribute Caps", "Check Path Compatibility",
     ]
-    put("Skills & Factions", "Chapter Overview", 0, 0)
+    put("Skills & Factions", "Where Your Experience Goes", 0, 0)
     for i, title in enumerate(skills):
-        put("Skills & Factions", title, *((6, 12) if title == "Choose One Specialization" else ((i % 3) * 4, 4 + (i // 3) * 4)))
+        put("Skills & Factions", title, *((6, 12) if title == "Check Path Compatibility" else ((i % 3) * 4, 4 + (i // 3) * 4)))
 
     # Ownership and compact positions for the consolidated orientation guides.
     put("Skills & Factions", "The Monk Path", 0, 16)
@@ -202,7 +202,7 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Skills & Factions", "The Archlich", 4, 24)
     put("Skills & Factions", "The Dracolich", 8, 24)
     tech = "A Sufficiently Advanced Magic"
-    put(tech, "Chapter Overview", 0, 0)
+    put(tech, "A Little Power First", 0, 0)
     put(tech, "Tech Overview: Energy Without a Tech Pack", 4, 0)
     energy = [
         "Craft a Draconic Generator", "Craft the Draconic Energy Core",
@@ -245,7 +245,7 @@ SUBTITLE = {
     "Tips & Tricks": "Guides, controls, crafting, survival comfort and useful magical shortcuts.",
     "Food & Fishing": "Farming, fishing, food preparation and modular kitchens.",
     "Alcohol is Magic": "Fermentation, cocktails, tropical bars and beverage effects.",
-    "Skills & Factions": "Universal Core Magic and Improvable Skills; choose one specialization, with explicit combination exceptions.",
+    "Skills & Factions": "Compare Core, professions, transformations and Improvable Skills.",
     "A Sufficiently Advanced Magic": "Draconic generation, energy storage, FE crystals, reactor safety and future approved technology.",
 }
 

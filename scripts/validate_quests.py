@@ -30,7 +30,7 @@ except ModuleNotFoundError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTS = ROOT / "config" / "ftbquests" / "quests"
-EXPECTED = {"Introduction": 4, "Progression": 4, "Magic": 27, "Exploration & Combat": 15, "Endgame": 3}
+EXPECTED = {"Introduction": 4, "Progression": 5, "Magic": 27, "Exploration & Combat": 21, "Endgame": 3}
 ID_RE = re.compile(r"^[0-9A-F]{16}$")
 
 
@@ -138,6 +138,13 @@ def main() -> None:
         "The End",
         "The Twilight Forest",
         "The Bumblezone",
+        "The Aether",
+        "Aquamirae",
+        "The Aurorian",
+        "Eternal Starlight",
+        "Dive Into the Abyss",
+        "Voidscape",
+        "Storage & Logistics",
     }, "Walkthrough inventory drift")
     walkthroughs = {**magic, **additional}
     walkthrough_counts = {name: spec["count"] for name, spec in walkthroughs.items()}
@@ -182,8 +189,7 @@ def main() -> None:
     ensure(scriptor.count('image: "') == 1 and f'image: "tmm:{background}"' in scriptor
            and (ROOT / "kubejs/assets/tmm" / background).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Scriptor requires one installed chapter illustration")
-    # Skills and the energy chapter still have their original overview.
-    authored_count = sum(chapter_counts.values()) - 2
+    authored_count = sum(chapter_counts.values())
     ensure(len(authored["quests"]) == len(resolved["quests"]) == authored_count, "Unexpected authored quest count")
     ensure([q["title"] for q in authored["quests"]] == [q["title"] for q in resolved["quests"]], "Authored/resolved quest order differs")
     names = {c["name"] for c in chapters}

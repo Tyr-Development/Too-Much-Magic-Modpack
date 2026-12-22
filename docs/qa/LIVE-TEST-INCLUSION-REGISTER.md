@@ -1,5 +1,14 @@
 # Next live-test inclusion register
 
+## December 22 · Quest walkthroughs (#820, #1151, #431, #274)
+
+Include the [24 walkthroughs and migration checks](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Recheck C-QA08, quests.detection, quests.tooltip, quests.categories, quests.localization, quests.combat, quests.magic, quests.tech and quests.rewards. Preserve historical results separately.
+
+- **A** · Compare installed chapter, locale, art and Packwiz hashes with the exact candidate. Run the linked checks. Verify both former progression files are absent after updating an older installation.
+- **B** · Review startup and reload logs for unknown items, duplicate IDs, quest, image or translation errors. No special commands or new privileges needed.
+- **C** · Check a fresh solo save, two teammates at different stages and a copy of an older save. Confirm five groups, the combined Road, visible labels, lane spacing, optional branches and readable controls. Verify all previous progress, no second payment for old claims, one ordinary item retained, a deliberate sale consumed once with the correct coin amount, and a personal gift after relog. Retest both tutorial skips. Check companion access while Newbie and confirm native dimension and boss restrictions remain in force.
+- **C** · Follow one storage delivery and full-destination return, a nondefault Stone offering, one fusion and one Replication order. Verify guide access and one branch per new map including the castle encounter, a Queen deed and an established Abyss crossing. Record unavailable entry or incompatible recipes. Never use a void jump as the test.
+
 ## EMI recipe bridge · #1121 / C17 · next authorized build
 
 Include `feature/emi-jemi-1121` with EMI 1.1.24, EMIsemble, ExMI overrides and **JEI 19.64.0.455 on both sides** (Modrinth iv3KiVkE). Check installed hashes against the pin and preserve EMI as the single UI. The observer and research guard are opt-in diagnostics. Neither ships in the pack.

@@ -1382,7 +1382,7 @@
       "description": "Tell me one thing you wish you could do. Light a cave without torches? Try Ars Nouveau. Turn a handful of ore into a serious supply? Read Occultism, One Ingot in Each Bowl. Grow materials instead? Start Botania Revived. Open one chapter and pick a first experiment. You may change your mind. Often, I hope.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:lapis_lazuli",
+        "item": "minecraft:blue_candle",
         "count": 2
       },
       "depends": null,
@@ -1460,7 +1460,7 @@
         "id": "minecraft:lapis_lazuli",
         "count": 8
       },
-      "description": "Bring eight lapis lazuli. It supports enchantment and an assortment of magical recipes; JEI shows the exact uses in this pack.",
+      "description": "Set aside eight lapis for enchanting. Press U over lapis in EMI to see what else you can make with it.",
       "reward": {
         "xp": 15,
         "item": "minecraft:candle",
@@ -1642,7 +1642,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Before building another machine, watch one stack travel. Where does it pile up? For storage see Occultism, An Entire Room in a Block. For hauling see The Workshop Has Opinions. Try a single transfer into an empty destination before leaving a worker unattended. Keep a manual way to recover the contents.",
+      "description": "Before building another machine, watch one stack travel. Where does it pile up? See Storage & Logistics for a warehouse, remote access and sorting. For hauling see The Workshop Has Opinions. Try a single transfer into an empty destination before leaving a worker unattended. Keep a manual way to recover the contents.",
       "reward": {
         "xp": 15,
         "item": "minecraft:compass",
@@ -1672,7 +1672,7 @@
       "description": "Craft an enchanting table, add bookshelves when convenient, and compare enchantments to spellcasting upgrades. Apotheosis has deeper enchantment mechanics in its own chapter.",
       "reward": {
         "xp": 30,
-        "item": "minecraft:lapis_lazuli",
+        "item": "minecraft:leather",
         "count": 4
       },
       "depends": null,
@@ -1777,10 +1777,10 @@
         "id": "minecraft:ender_chest",
         "count": 1
       },
-      "description": "Craft an Ender Chest for vanilla portable access to a personal inventory. Occultism remains the pack's featured expandable magical storage path, and generic item logistics networks remain excluded.",
+      "description": "Place an Ender Chest at home and one in the field. Put a tool in one and retrieve it from the other. For a larger warehouse see Storage & Logistics and Occultism.",
       "reward": {
         "xp": 45,
-        "item": "minecraft:ender_pearl",
+        "item": "minecraft:purple_candle",
         "count": 2
       },
       "depends": null,
@@ -2031,10 +2031,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Every character has access to Core Magic through Tyz's Skills in Regular Mode. Core is universal and does not occupy a specialization slot. Improvable Skills 3 uses ordinary experience separately and is also available to everyone. Graduate from Newbie Mode before earning MXP or joining a faction.",
+      "description": "Find Tyr Progression in Controls and open its screen. Look at Core, your Path experience (MXP) and the entry requirements for another Path. MXP starts after graduation. Open Improvable Skills separately and compare the ordinary experience cost there.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:item_frame",
         "count": 2
       },
       "depends": null,
@@ -2051,7 +2051,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Assign the Tyz's Skills key in Options > Controls > Key Binds and open the skill interface. Core Magic is the universal tree; any additional specialization is contingent on enrollment or native form acquisition. Available trees and effects depend on current integrated data. This is orientation, not proof of a purchase.",
+      "description": "Assign a free key to Tyr Progression. Open Core, pick a node and read its cost, prerequisites and effect. Check the available points before leaving the screen. Try opening the same tree again after your next milestone.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -2091,7 +2091,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Use the Improvable Skills guidebook from your Akashic Tome, or locate the guide in JEI if needed. Its ordinary experience-powered perks are separate from Tyz's shared skill points and MXP.",
+      "description": "Open the Improvable Skills guide from your Tome or look up the book in EMI. Choose a perk and compare its cost with your ordinary experience. Leave enough for your next enchantment. Buying a perk here leaves your MXP alone.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lapis_lazuli",
@@ -2111,7 +2111,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Core Magic is a universal tree, not a specialization choice. Read the Tyz node requirements and effects before investing; potency, resource efficiency, reservoir and recovery only work where a real mod adapter exists. No quest grants a skill bonus.",
+      "description": "Read a casting upgrade in Core. Use the same spell on the same target before and after your next purchase. Compare the cooldown, resource cost and damage separately. Which one actually changed?",
       "reward": {
         "xp": 15,
         "item": "minecraft:glowstone_dust",
@@ -2134,7 +2134,7 @@
       "description": "Read the configured skill ranks and test actual effects. Individual attributes have their own limits, and cross-mod interactions may differ. This is a reference check, not an attribute grant.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:target",
         "count": 2
       },
       "depends": null,
@@ -2147,11 +2147,11 @@
     },
     {
       "chapter": "Skills & Factions",
-      "title": "Choose One Specialization",
+      "title": "Check Path Compatibility",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Core Magic is available to everyone, with Improvable Skills 3 separate. You may remain unspecialized or choose ONE specialization from the same pool: Monk, Hunter, Gilded, Vampire, Werewolf, a Cave/Forest/Sea Dragon, or either Lich route. Human disciplines and supernatural forms are not independent slots. Only explicitly authorized combinations are exceptions: Archlich joins both lich routes; Dracolich joins a dragon and exactly one lich route. Vampire/Werewolf Abomination is an approved planned hybrid, not yet fully implemented. Monk plus any dragon is prohibited. Other planned exceptions are Revenant (Hunter first, then either or both lichdoms), Golden Dragon (Gilded and Cave Dragon, either order), and Blood Immortal (Monk first, then the actual Lilith ritual). Unlisted combinations are not allowed by default. Read freely; checkmarks never enroll you, and the native acquisition/Progression engine enforces eligibility. An additional owner-approved design exception is Piglich: a character must enroll as Gilded first, then obtain either or both lichdoms. A preexisting lich cannot join Gilded. This exception is planned, not currently implemented.",
+      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.",
       "reward": {
         "xp": 15,
         "item": "minecraft:golden_carrot",
@@ -2193,7 +2193,7 @@
         "id": "draconicevolution:generator",
         "count": 1
       },
-      "description": "Draconic Evolution supplies a basic generator for starting its FE network. This path can be explored independently of nuclear generation; JEI confirms the fuel and exact recipe in this installed build.",
+      "description": "Open the Draconic Evolution Generator recipe in EMI. Place the generator beside a machine that accepts FE and add fuel. Watch both buffers. If only the generator fills, check the receiving face and the connection.",
       "reward": {
         "xp": 30,
         "item": "minecraft:coal",
@@ -2282,7 +2282,7 @@
       "description": "Assemble the Energy Core and four stabilizers, consult the core's Build Guide and tier controls, activate the completed structure, and configure one pylon as input and another as output. Connect a source and consumer; verify stored FE increases and decreases. Never dismantle a charged core without first checking loss behavior.",
       "reward": {
         "xp": 50,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:redstone_torch",
         "count": 3
       },
       "depends": "Build Input and Output Pylons",
@@ -2856,7 +2856,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Welcome to the Magic of Alcohol",
-      "description": "This chapter teaches three DIFFERENT installed drink systems: Brewin' and Chewin' ferments liquids and foods in a Keg; Cocktails Delight adds spirits and mixed drinks, some conditional on other food mods; Beachparty mixes tropical cocktails at a Palm Bar, with a Mini Fridge for ice. Food & Fishing covers farms and meals, while Advanced Progression covers the vanilla Brewing Stand. No separate brewmaster book is required. Read the branches, then check this orientation quest. Task: manual acknowledgment, not a recipe check.",
+      "description": "This chapter teaches three DIFFERENT installed drink systems: Brewin' and Chewin' ferments liquids and foods in a Keg; Cocktails Delight adds spirits and mixed drinks, some conditional on other food mods; Beachparty mixes tropical cocktails at a Palm Bar, with a Mini Fridge for ice. Food & Fishing covers farms and meals, while Road to the Endgame covers the vanilla Brewing Stand. No separate brewmaster book is required. Read the branches, then check this orientation quest. Task: manual acknowledgment, not a recipe check.",
       "criterion": {
         "type": "checkmark"
       },
@@ -5398,7 +5398,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Monks cultivate unarmed combat, movement and survival through class trials. Consult the Monk path in the skill interface and follow its current initiation requirements; the intended sunset initiation and reserved fist slot are subject to the integrated path data. Claiming this guide does not enroll you.",
+      "description": "Open Monk and check its current initiation and equipment rules. Empty your fighting hand and compare an unarmed strike with and without armor. Pick a training objective from the tree and check your progress after practice. Read the restrictions on Unlimited Monk before choosing another Path.",
       "reward": {
         "xp": 10,
         "item": "minecraft:stick",
@@ -5418,7 +5418,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Hunters specialize against creature families and gain progression through qualifying kills. The intended initiation uses poison while regeneration is active; follow the current path requirements and then choose a specialization. Mutagenic Brews and permanent mutations are separate progression milestones; verify implemented recipes and effects in JEI. This guide does not enroll you.",
+      "description": "Check Hunter’s initiation in Tyr Progression. Look at the creature families, choose one you actually encounter and note the qualifying kills. After a hunt, compare progress with a different family. Check the Mutagenic Brew recipes in EMI before preparing a batch.",
       "reward": {
         "xp": 10,
         "item": "minecraft:arrow",
@@ -5438,7 +5438,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Gilded is a planned TMM character path using the shared Progression engine. Inspect the available path definitions in your build. If no Gilded enrollment or tree is exposed, it is not yet available; this guide does not imply any implemented requirements or powers. Gilded-first lichdom (Piglich) is an approved future exception: enroll as Gilded before acquiring one or both native lich forms. Existing liches cannot enroll retroactively. Runtime implementation and testing are pending.",
+      "description": "Look for Gilded in your Path list. If available, check its entry conditions before trying a transformation. Read how it treats gold equipment, food and travel. The intended Piglich order starts with Gilded and adds lichdom afterward. Check eligibility first.",
       "reward": {
         "xp": 10,
         "item": "minecraft:gold_nugget",
@@ -5458,7 +5458,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form.",
+      "description": "JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form.",
       "reward": {
         "xp": 10,
         "item": "minecraft:redstone",
@@ -5478,7 +5478,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger.",
+      "description": "JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger.",
       "reward": {
         "xp": 10,
         "item": "minecraft:bone",
@@ -5498,7 +5498,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter.",
+      "description": "Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter.",
       "reward": {
         "xp": 10,
         "item": "minecraft:golden_carrot",
@@ -5518,7 +5518,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Tyz category after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor.",
+      "description": "JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Path after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -5538,7 +5538,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is one of the mutually exclusive specialization choices, not a second class or species slot. Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest.",
+      "description": "Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest.",
       "reward": {
         "xp": 10,
         "item": "minecraft:bone",
@@ -5558,7 +5558,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Archlich combines the two distinct lich paths, with JAWR phylactery-first resurrection and Goety Arca fallback. This compatibility is experimental; do not treat it as a third independent lich source or assume untested death behavior. No transformation or resurrection is granted here. A Gilded-first character may also acquire both lich forms as a Piglich. That additional exception is approved design only; the runtime enrollment policy must be extended and tested.",
+      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. Archlich combines the two lich routes. Check your eligibility for the second before beginning another ritual. Keep track of where each anchor is and how to supply it.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -5578,7 +5578,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "This is an explicit exception to the one-specialization rule, not a separate slot or permission to combine arbitrary paths. The intended Dracolich combines one Dragon Survival form with exactly one lich source, not both. Dragon growth and the chosen native resurrection anchor should be retained. The integration is experimental; confirm current build support before attempting it. This guide cannot change species or create an anchor.",
+      "description": "A Dracolich combines a dragon form with one source of lichdom. Look at the restrictions on your current form and check the chosen ritual in its own guide. If the combination is unavailable, keep your existing form and anchor intact.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -15177,8 +15177,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:blaze_powder",
-        "count": 2
+        "item": "minecraft:redstone",
+        "count": 6
       },
       "depends": null,
       "optional": true,
@@ -15347,7 +15347,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:end_stone",
+        "item": "minecraft:white_concrete",
         "count": 8
       },
       "depends": "A Circle of Wyverns",
@@ -15513,8 +15513,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:chorus_fruit",
-        "count": 3
+        "item": "minecraft:purple_stained_glass",
+        "count": 6
       },
       "depends": null,
       "optional": true,
@@ -15615,7 +15615,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:end_stone",
+        "item": "minecraft:yellow_concrete",
         "count": 16
       },
       "depends": null,
@@ -15887,7 +15887,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_log",
+        "item": "minecraft:oak_sign",
         "count": 4
       },
       "depends": "A Chest and a Color",
@@ -15973,8 +15973,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:raw_iron_block",
-        "count": 1
+        "item": "minecraft:sand",
+        "count": 16
       },
       "depends": "Fuel Becomes Matter",
       "optional": true,
@@ -16203,7 +16203,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_log",
+        "item": "minecraft:oak_sign",
         "count": 4
       },
       "depends": null,
@@ -16759,7 +16759,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:sculk",
+        "item": "minecraft:cyan_candle",
         "count": 4
       },
       "depends": "A Library of Fire or Sea",
@@ -16903,8 +16903,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:lapis_block",
-        "count": 1
+        "item": "minecraft:blue_dye",
+        "count": 4
       },
       "depends": "Three Different Numbers",
       "optional": true,
@@ -16983,7 +16983,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:chorus_fruit",
+        "item": "minecraft:purple_wool",
         "count": 4
       },
       "depends": null,
@@ -17297,7 +17297,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:end_stone",
+        "item": "minecraft:white_concrete",
         "count": 8
       },
       "depends": "Metal From the End",
@@ -17319,8 +17319,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:ender_eye",
-        "count": 2
+        "item": "minecraft:purple_candle",
+        "count": 4
       },
       "depends": "Six Different Answers",
       "optional": true,
@@ -17419,7 +17419,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:ender_eye",
+        "item": "minecraft:soul_lantern",
         "count": 1
       },
       "depends": null,
@@ -17653,8 +17653,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 6
+        "item": "minecraft:item_frame",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -17759,7 +17759,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
+        "item": "minecraft:oak_slab",
         "count": 12
       },
       "depends": null,
@@ -17779,7 +17779,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:end_stone",
+        "item": "minecraft:white_concrete",
         "count": 8
       },
       "depends": null,
@@ -18153,8 +18153,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:soul_sand",
-        "count": 4
+        "item": "minecraft:brown_carpet",
+        "count": 6
       },
       "depends": null,
       "optional": true,
@@ -18178,7 +18178,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Before you bring home a horse, make a paddock with a wide gate, shelter, grass and a clear path to water. Search @swem in EMI. You can learn to ride here without finishing another chapter. Unicorn care has its own page in Friendship Is Magic.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Before you bring home a horse, make a paddock with a wide gate, shelter, grass and a clear path to water. Search @swem in EMI. You can learn to ride here without finishing another chapter. Unicorn care has its own page in Friendship is Magic.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
       "position": [
         -4.0,
         0.0
@@ -18393,7 +18393,7 @@
     },
     {
       "chapter": "But I Want to Be a Horse Girl",
-      "title": "A Very Low Ceiling",
+      "title": "Practice at Low Altitude",
       "criterion": {
         "type": "checkmark"
       },
@@ -18461,7 +18461,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
+        "item": "minecraft:oak_slab",
         "count": 12
       },
       "depends": null,
@@ -19075,7 +19075,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
+        "item": "minecraft:oak_slab",
         "count": 8
       },
       "depends": null,
@@ -19497,7 +19497,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:end_stone",
+        "item": "minecraft:yellow_concrete",
         "count": 16
       },
       "depends": "Bring a Bottle",
@@ -19669,8 +19669,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:lapis_block",
-        "count": 1
+        "item": "minecraft:blue_dye",
+        "count": 4
       },
       "depends": "A Ring of Eight",
       "optional": true,
@@ -20262,7 +20262,7 @@
       },
       "depends": "A Royal Audience",
       "optional": true,
-      "description": "Track Journey’s End in the native advancements. The first six deeds cover six nests or hives, eight honey bottles drunk, 48 bee feedings, eight babies bred, twelve stingers restored and 128 successful trades. You can work on several during one visit.",
+      "description": "Track Journey’s End in the native advancements. Six of the deeds cover six nests or hives, eight honey bottles drunk, 48 bee feedings, eight babies bred, twelve stingers restored and 128 successful trades. You can work on several during one visit.",
       "position": [
         8.0,
         -2.0
@@ -20430,6 +20430,2292 @@
         6.0
       ],
       "icon": "the_bumblezone:bee_cannon"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "A Window in the Clouds",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Build an upright glowstone frame with a clear opening two blocks wide and three tall. Place a water source inside. Once you can travel, secure the arrival platform, mark the portal and try a return trip. Keep a wide margin between you and the edge.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:glowstone"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Read the Fine Print",
+      "criterion": {
+        "type": "item",
+        "id": "aether:book_of_lore",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start with Skyroot wood and tools, then Holystone. Look up the Book of Lore and try a tool in it. Try the book itself while you are at it. Some early Skyroot tools give extra drops on suitable blocks. Compare a pair of natural blocks before upgrading.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "aether:book_of_lore"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "A Light Lunch",
+      "criterion": {
+        "type": "item",
+        "id": "aether:ambrosium_shard",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stick",
+        "count": 8
+      },
+      "depends": "Read the Fine Print",
+      "optional": true,
+      "description": "Mine Ambrosium for torches and keep a few shards for your Altar. Try a Holystone tool on local stone and watch for bonus Ambrosium. Collect berries and use Skyroot buckets for local fluids. Try enchanted berries once the Altar is running.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "aether:ambrosium_shard"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Better With Age",
+      "criterion": {
+        "type": "item",
+        "id": "aether:zanite_gemstone",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": "A Light Lunch",
+      "optional": true,
+      "description": "Make a Zanite tool. Compare how it works when fresh and when worn. Leave a little durability for the trip back. Look up its repair recipe before replacing it. Remember the glove slot when comparing armor sets here.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "aether:zanite_gemstone"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "A Different Kind of Enchanting",
+      "criterion": {
+        "type": "item",
+        "id": "aether:altar",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Fuel the Altar with Ambrosium. Start with a berry, then try a damaged item listed in the Altar’s repair recipes. Check the enchantments after repair. Save Gravitite Ore for the Altar to make Enchanted Gravitite.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "aether:altar"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Upward Mobility",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:feather",
+        "count": 8
+      },
+      "depends": "A Different Kind of Enchanting",
+      "optional": true,
+      "description": "Approach floating ore from above or give it a ceiling. Try the block-lifting ability of a Gravitite tool on a loose block. For the jump bonus equip all five pieces including gloves, then test it well away from the edge.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "aether:enchanted_gravitite"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Cold Storage",
+      "criterion": {
+        "type": "item",
+        "id": "aether:freezer",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use Holystone, Icestone and Skyroot planks for a Freezer. Feed it Icestone and freeze a water bucket. Save the empty bucket. Try a suitable ring or pendant next. For automation put input above, fuel on the side and collect the product and empty buckets below.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "aether:freezer"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Landing Lessons",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make a parachute and practice a short descent above a wide island. Compare a Blue Aercloud bounce, an Aerbunny and a Golden Feather when you find them. Try a Phyg or Flying Cow before risking a long crossing.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "aether:cold_parachute"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Keep the Egg Warm",
+      "criterion": {
+        "type": "item",
+        "id": "aether:incubator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hay_block",
+        "count": 2
+      },
+      "depends": "Landing Lessons",
+      "optional": true,
+      "description": "Find a Moa Egg. Surround an Ambrosium Torch with eight Holystone for an Incubator. Insert the egg and fuel it with two Ambrosium Torches. Allow about fifty seconds and keep the hatchling’s area enclosed.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "aether:incubator"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "A Hungry Hatchling",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": "Keep the Egg Warm",
+      "optional": true,
+      "description": "Bring Aechor Petals. Feed the baby three times, waiting for hunger each time. Saddle the grown Moa. Count the jumps you can make before landing and leave one in reserve. Different colors give you different distances.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "aether:aechor_petal"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Bronze and Stone",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring a pickaxe inside the Slider’s room. Strike with the pick and move out of its path between hits. Open the matching treasure chest with the key. Agree who takes what before opening it. Look for a Valkyrie Lance or a Hammer of Kingbdogz.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "aether:bronze_dungeon_key"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Ten Victories",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Challenge the ordinary Valkyries in a Silver Dungeon. Bring ten Victory Medals to challenge their Queen. Spend the Silver Key on the matching chest. Look for a Regeneration Stone and work toward five Valkyrie armor pieces for flight.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "aether:victory_medal"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "Return to Sender",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "In the Gold Dungeon, send the Sun Spirit’s ice crystal back at him. Attack during the brief frozen window and deal with the fire minion. Unlock the treasure with the Gold Key. Check whether night and sleep are available after the battle.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "aether:gold_dungeon_key"
+    },
+    {
+      "chapter": "The Aether",
+      "title": "A Little More Life",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Return to Sender",
+      "optional": true,
+      "description": "Look for Life Shards in Gold treasure. Using one adds a heart up to the Aether limit, normally ten shards. Compare the Phoenix set’s fire ability with the Obsidian set before getting the Phoenix pieces wet. A Sun Altar changes the sky for others too.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "aether:life_shard"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "The Ice Maze",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search the Overworld’s Deep Frozen Ocean and Deep Cold Ocean. Bring extra air, a boat, food and blocks for a dry refuge. Mark a path between shelters before a blizzard hides the shore. Check the pirate structures for a Logbook.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "aquamirae:logbook"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "Raid the Pirates",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search pirate shelters, ships, outposts and wrecks. Open a Pirate Pouch and compare its contents with the next one. Look for fins, fangs, bones and Esca. Watch below the ice for Anglerfish. Keep a clear way back to air.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "aquamirae:terrible_fang"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "Call the Captain",
+      "criterion": {
+        "type": "item",
+        "id": "aquamirae:shell_horn",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 6
+      },
+      "depends": "Raid the Pirates",
+      "optional": true,
+      "description": "Take a Shell Horn from a Maze Captain. Ready your equipment, find open space in the Ice Maze and sound it. Give the call several seconds. A sound alone can mean the site failed, so check whether the horn was spent before trying again.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "aquamirae:shell_horn"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "A Single Turn",
+      "criterion": {
+        "type": "item",
+        "id": "aquamirae:frozen_key",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "Call the Captain",
+      "optional": true,
+      "description": "Fight Captain Cornelia and recover a Frozen Key. Find a Frozen Chest and use the key on it. The lock takes the key and the chest changes. Check your loot before planning a second trip. Seasonal weapons are a bonus.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "aquamirae:frozen_key"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "A Longer Dive",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:prismarine_crystals",
+        "count": 6
+      },
+      "depends": "A Single Turn",
+      "optional": true,
+      "description": "Keep Cornelia’s Salvager Helmet. Craft the suit, waders and boots to complete it. Test near shelter. The full set refills depleted air and protects you from the Ice Maze’s special freezing while swimming. Keep a route out of the water.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "aquamirae:salvager_helmet"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "A Ship With Opinions",
+      "criterion": {
+        "type": "item",
+        "id": "aquamirae:jellyfish_jelly",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dried_kelp",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Feed Jellyfish Jelly to a Scuttler to grow a Shellback. Be its first rider to tame it. Fit a saddle and try a short trip between two landmarks. Leave space on either side at the dock.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "aquamirae:jellyfish_jelly"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "Port and Starboard",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 4
+      },
+      "depends": "A Ship With Opinions",
+      "optional": true,
+      "description": "Attach a chest to each of the four side positions. Open each part separately. Each holds 27 slots. Put food at the front and treasure at the back, then try retrieving one of each. Empty a chest before removing it with shears.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "minecraft:saddle"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "The Galley",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bowl",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Cook a Spinefish and check the Esca Skewer, Sea Stew and Poseidon Breakfast. Read the effects and check your Path’s diet before choosing a meal. Bring an ordinary fallback. Some of the finest loot comes with an unpleasant aftertaste.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "aquamirae:cooked_spinefish"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "A Terrible Idea",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Copy the Terrible template before smithing. Compare wearing two and four pieces. Try a Terrible Blade while watching poison, then throw a Chakram across clear ground and find out how to recover it before aiming out to sea.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "aquamirae:terrible_upgrade_smithing_template"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "Deep Blue",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:prismarine_shard",
+        "count": 6
+      },
+      "depends": "A Terrible Idea",
+      "optional": true,
+      "description": "Hunt the eel and Maze Mother for materials and watch for scrolls. Follow the upgrade from Terrible to Abyssal template in EMI. Compare the Heaume and Tiara before committing. Try a Shatterblade against a tough target to see its stacks build.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "aquamirae:abyssal_amethyst"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "Read Before Wearing",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Deep Blue",
+      "optional": true,
+      "description": "The full set with Tiara can postpone a fatal hit. Crystallization weakens you and its removal can kill you, even if you clear it early. Check the effect description and choose your helmet now. Leave that particular demonstration out of the fitting room.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "aquamirae:abyssal_tiara"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "A Spell From the Sea",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the Scribe’s Table from Ars Nouveau with the matching item and Source Gem. Try Armor Shatter up to five stacks, then Armor Burst. Health Burst uses Shatterblade stacks. Compare the Chakram and Maze Rose carriers. Keep an eye on mana when sustaining Eel Roar or Cornelia Vortex.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "aquamirae:terrible_chakram"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "Something in the Water",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_boat",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find Echo and make an Echo Compass. Use it to watch for a Shipbreaker. The encounter comes on its own schedule. Learn the warning at a distance and make a route to shelter. No reward here requires taking a hit.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "aquamirae:echo_compass"
+    },
+    {
+      "chapter": "Aquamirae",
+      "title": "After the Storm",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": "Something in the Water",
+      "optional": true,
+      "description": "If you earned a Maelstrom Vestige by surviving the encounter, trace Dreadwake in EMI. Charge belongs to that weapon. Follow it through 250, 500 and 1,000 qualifying kills. Look for shards at the second tier. Keep your escape plan even with the best gear.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "aquamirae:dreadwake"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "A Frame for Midnight",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint_and_steel",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine stone and white, blue and black dyes for each frame block. Build a standing rectangle with a two by three opening. Ten frames cover it if you leave the corners out. Use flint and steel on a frame, travel when permitted and mark the return side.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "theaurorian:aurorian_portal_frame"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "Ask the Mirror",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:mirror_of_guidance",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use four frames and glass for a Mirror of Guidance. Explore the steps inside. Make a start with Silentwood sticks and local stone tools. Save Aurorian Cobblestone to smelt back into stone. Eight stones make fourteen more frames.",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "icon": "theaurorian:mirror_of_guidance"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "A Taller Chimney",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:cerulean_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": "Ask the Mirror",
+      "optional": true,
+      "description": "Gather Aurorian Coal, Crystal, Moonstone and Cerulean. Smelt some metal and look up the Aurorian Furnace. Compare a plain furnace with six contiguous chimney sections directly above it. You should get more work out of one fuel item. Time a single smelt as a separate test.",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "icon": "theaurorian:cerulean_ingot"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "Tea at Midnight",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 4
+      },
+      "depends": "A Taller Chimney",
+      "optional": true,
+      "description": "Make a sickle and harvest plant fiber and Lavender. Plant Lavender or Silkberry on farmland and try Lavender Bread or a jam sandwich. Look up the four teas and choose an effect for your next trip underground.",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "icon": "theaurorian:silentwood_sickle"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "Follow the Sparks",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:dungeon_locator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Fit four Cerulean Nuggets and four Moonstone Nuggets around Aurorian Glass. Sneak and use the Locator to select Runestone, then use it to follow the particles. Check the ruins and urns for a Runestone Key. Bring spare lockpicks for smaller locks.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "theaurorian:dungeon_locator"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "The First Keeper",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "Follow the Sparks",
+      "optional": true,
+      "description": "Use the right key at the Runestone gate and work through the dungeon to the Keeper. Check the loot for an amulet and a separate loot key. Keep the Keeper’s Amulet for Darkstone. A trophy can upgrade a Silentwood Bow.",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "icon": "theaurorian:keepers_amulet"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "In the Web",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:darkstone_key",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:shears",
+        "count": 1
+      },
+      "depends": "The First Keeper",
+      "optional": true,
+      "description": "Use the Keeper’s Amulet for the Darkstone Key. Change the Locator target and search for the Spider Mother. Bring light, watch for webs and take the Dark Amulet home. Compare Spectral Silk and Umbra equipment before choosing a chest piece.",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "icon": "theaurorian:darkstone_key"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "A Cell on Each Side",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:moon_temple_key",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "In the Web",
+      "optional": true,
+      "description": "Combine a Moon Gem with the Dark Amulet. Find the Moon Temple with the Locator and open the outer gate. Search the cells for two key fragments. Combine them for the Interior Key before heading deeper.",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "icon": "theaurorian:moon_temple_key"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "An Audience With the Queen",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": "A Cell on Each Side",
+      "optional": true,
+      "description": "Unlock the interior gate and challenge the Moon Queen. Decide where to spend a trophy. A Moonstone Shield becomes a Moon Shield, while an Aurorian Steel Pickaxe leads to the Queen’s Chipper. You need a separate trophy for each.",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "icon": "theaurorian:moon_temple_interior_key"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "Secondhand Metal",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:scrapper",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Build a Scrapper from five Cerulean Ingots, three stones and an Aurorian Furnace. Supply a Crystal per operation and use an eligible spare with less than a quarter of its durability spent. Worn tools can yield nothing. A Crystal block above speeds it up but can break.",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "icon": "theaurorian:scrapper"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "A Clear View of the Moon",
+      "criterion": {
+        "type": "item",
+        "id": "theaurorian:moonlight_forge",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 8
+      },
+      "depends": "Secondhand Metal",
+      "optional": true,
+      "description": "Make a Moonlight Forge with a Moon Gem, two Moonstone Ingots and four stones. Place it high with clear sky above at night. Check the base item and catalyst together in EMI. Use fresh Cerulean or Moonstone equipment so an upgrade won’t cost you a treasured enchantment.",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "icon": "theaurorian:moonlight_forge"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "Steel That Learns",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": "A Clear View of the Moon",
+      "optional": true,
+      "description": "Trace all five inputs for a batch of two Aurorian Steel Ingots. Enchant a piece with an enchantment below its maximum. Use it normally and watch the experience on the item. It takes more wear to earn each improvement and the enchantment still has a ceiling.",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "icon": "theaurorian:aurorian_steel_ingot"
+    },
+    {
+      "chapter": "The Aurorian",
+      "title": "Something for the Trip Back",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Inspect the Sapphire Amulet, Slime Boots and Moon Shield. Check which goes in a Curios slot and which replaces your equipment. Test movement over level ground. Take your chosen set to the portal and leave a spare route marked on the far side.",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "icon": "theaurorian:sapphire_amulet"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "A Challenge at the Ruins",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search the Overworld for portal ruins and speak to the Gatekeeper. Take part in the challenge yourself and stay for your loot. Look for the Orb of Prophecy and the Tablet on your first victory. Keep both safe. Repeat battles have different rewards.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "eternal_starlight:orb_of_prophecy"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "Five Empty Spaces",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:chiseled_voidstone",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Restore a vertical diamond with Chiseled Voidstone. The smallest frame is five blocks tall and five wide, with eight blocks in the outline and a plus-shaped opening. Use the Orb on the frame. Mark both sides once you can travel.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "eternal_starlight:chiseled_voidstone"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "Follow That Eye",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:seeking_eye",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "Five Empty Spaces",
+      "optional": true,
+      "description": "Craft a Seeking Eye and select a target from its menu. Try a short throw, note its bearing and call it back. Eyes can shatter. Pack spares and mark your last bearing before heading for the Golem Forge or the Cursed Garden.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "eternal_starlight:seeking_eye"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "A New Tool Rack",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:deepsilver_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stick",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Mine and smelt Deepsilver and search for Starlit Diamond. Use a scythe at harvest time. Try a hammer’s critical strike against a group of enemies with your companions out of range. Keep some food for when the effects of Silver Pungency Fruit wear off.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "eternal_starlight:deepsilver_ingot"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "A Little Patience",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": "A New Tool Rack",
+      "optional": true,
+      "description": "Strip Torreya logs for raw Amaramber. Check the ingot recipes and make a tool. Use it, keep it with you and watch the durability over a few minutes. Look for Thermal Springstone from giant plants touched by fire. Choose a site where the fire cannot spread.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "eternal_starlight:amaramber_ingot"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "The Crystallized Desert",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Plant Crinoa and look for Thirst Walkers. Try blocking an attack for a Tooth of Hunger. Trace the Dagger of Hunger and watch the food bar when wielding a pair. Tame a Crystallized Moth with meat and try Cactus Gel for Shivering Gel.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "eternal_starlight:crinoa_seeds"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "Mark the Work Site",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:crystalborn_catalyst",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "The Crystallized Desert",
+      "optional": true,
+      "description": "Find the Catalyst’s crystal shard inputs in EMI. Choose a small site where digging is welcome. Feed it shards and apply redstone. Check what disappears from the ground as you collect the drops. The Catalyst harvests existing material, so move it when the site is empty.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "eternal_starlight:crystalborn_catalyst"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "An Ether Sample",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for Ether and mine Thioquartz for an Alchemist Mask and Etheric Eye. Follow a conversion recipe with one spare item. Try attaching a Butterfly Wings Amulet to compatible equipment. Check the free slots on that piece before making another accessory.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "eternal_starlight:etheric_eye"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "Leave a Few Seeds",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:pumpkin_seeds",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Place seeds in a Starfire Bird nest, come back for gifts and look up an aviary. Throw Starfire on Twilight Sand to make Flowglaze. Compare the upgrade recipes with what you already carry. In the water below, look for Rookfish and air sacs before diving deeper.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "eternal_starlight:starfire"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "After a Meteor Shower",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:aethersent_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for fallen Aethersent after a meteor shower and smelt it. A Creteor hide leads to the Galactic Quiver. Check the Aetherstrike Rocket before calling a shower and pick open country away from builds. Try an Aethersent Golem against airborne enemies.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "eternal_starlight:aethersent_ingot"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "A Cold Trail",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:snow_block",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Visit the permafrost forest. Collect Glacite Shards for arrows and cooling. Watch for Aurora Deer antlers and check the Yeti’s shearing and breeding options. Set the Seeking Eye for the Golem Forge and pack a ranged weapon.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "eternal_starlight:glacite_shard"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "Wake the Forge",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:frozen_tube",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "A Cold Trail",
+      "optional": true,
+      "description": "Defeat Permafrost and collect Frozen Tubes. Use one on the Starlight Golem. During the charge, break off your attack and deactivate the Energy Blocks. Everyone who wants personal loot should participate and stay for the finish.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "eternal_starlight:frozen_tube"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "Mind the Gauge",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:alloy_furnace",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": "Wake the Forge",
+      "optional": true,
+      "description": "Recover an Alloy Furnace and examine the Golem Steel recipes. Load ingredients in the grid, fuel and coolant in their own slots and clear all three outputs. Watch heat through one batch. Coolant only slows the rise. Let the fuel run out and the machine cool well before it fills.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "eternal_starlight:alloy_furnace"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "A Controlled Batch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 8
+      },
+      "depends": "Mind the Gauge",
+      "optional": true,
+      "description": "Compare an ore batch with a metal alloy in EMI. Count what reaches each output. Explore the Energy Transmitter and Accumulator, make a local link and try redstone control. Check which equipment you can make with Golem Steel before putting it all back into the furnace.",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "icon": "eternal_starlight:golem_steel_ingot"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "The Cursed Garden",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring fire to the Garden. Ignite the Lunar Monstrosity’s shell and fight for your share of Soul Dew. Check the Crescent Spear and Pendant. Fit the pendant to compatible equipment and check repair and protection on the host item.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "eternal_starlight:soul_dew"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "A Suit of Starlight",
+      "criterion": {
+        "type": "item",
+        "id": "eternal_starlight:unrealium_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:amethyst_block",
+        "count": 1
+      },
+      "depends": "The Cursed Garden",
+      "optional": true,
+      "description": "Plan the Unrealium batch in the Alloy Furnace with coolant and output room. Look at the whole suit before choosing the first piece. Compare your chest accessory slots and try the Seeds Launcher’s special ammunition well away from your gardens.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "eternal_starlight:unrealium_ingot"
+    },
+    {
+      "chapter": "Eternal Starlight",
+      "title": "One Last Walk",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try growing Nocturnal Millet and the Forgotten crop using Dusted Gravel. Read the Oblivion warning before eating. Look for a Stranghoul den and try bartering for Malarite. Check your biome list back at the portal. You can return for the rest at your leisure.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "eternal_starlight:dusted_shard"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Two Different Hearts",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start in the Deep Dark. Look for Stealth books in Ancient City loot and check boots, leggings or a chest piece at the anvil. The Warden Heart used here is different from the Heart of the Deep used by Deeper and Darker. Standing on bedrock belongs to Voidscape.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:sculk"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "A Vessel for the Journey",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "A Warden may drop a Warden Heart. You can split one into nine Corrupted Essence and combine nine back into a heart. Save some for a Corrupted Vessel. The Pale Shards and Darktree wood for your Diver come from the Abyss. Plan your way out before entering.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "wardentools:warden_heart"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "The First Whisper",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use an established crossing if one is available to you. Never count on surviving a fall into the void. Once inside, open the Wind Journal and switch between the whispers and tasks. Explore the Deep Forest, White Forest, Crystal Cave and Waste Land. Mark where you arrived.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "wardentools:wind_journal"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "A Return Ticket",
+      "criterion": {
+        "type": "item",
+        "id": "wardentools:abyss_diver",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "The First Whisper",
+      "optional": true,
+      "description": "Combine four glass, four Pale Shards and a Corrupted Essence for the vessel. Use two Dark Sticks with it for the Diver. Dismount and use the Diver on sculk for the Overworld from here, or the Abyss from outside. It spends durability even on an attempt. Keep Deep Fragments for repairs.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "wardentools:abyss_diver"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Voices on the Wind",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": "A Return Ticket",
+      "optional": true,
+      "description": "Make a Wind Whisperer and check your journal again in different surroundings. Match the tasks to places you have seen and mark an explorer’s house or the Citadel for another trip. A whisper can arrive while you are busy with something else.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "wardentools:wind_whisperer"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Two Kinds of Light",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Collect Deep and Radiance Fragments separately. Arrange five matching fragments in a cross for a crystal, then smelt it for an ingot. Compare the Deep and Radiant sets. Make a scythe or spear only after checking the health cost and healing rules.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "wardentools:deep_fragment"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Six Directions",
+      "criterion": {
+        "type": "item",
+        "id": "wardentools:crystal_resonator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "Two Kinds of Light",
+      "optional": true,
+      "description": "Collect Amethyst, Citrine, Echo, Ruby, Malachite and Pale crystals. Use five matching fragments for a jewel or nine for a storage block. Bring four matching jewels and a Resonator to a natural Crystal Infuser. Let it finish and follow the direction to that jewel’s temple.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "wardentools:crystal_resonator"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "A Jewel for Each Temple",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 6
+      },
+      "depends": "Six Directions",
+      "optional": true,
+      "description": "Mark your first temple. Repeat the attunement with other colors to search for the rest. Reserve one jewel of each type for the final arena. Watch for Soul Spawners and look up the Sonic Blaster to try its knockback near a crystal with redstone.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "wardentools:citrine_fragment"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Fill It All the Way",
+      "criterion": {
+        "type": "item",
+        "id": "wardentools:radiance_catalyst",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make a Radiant Core with a White Seed and eight Radiance Fragments. Add four glass and four iron ingots for the Catalyst. Fuel it with Radiance Fragments or crystals. Fill the buffer to 1,000, insert Corrupted Essence and leave room in the output. Allow about ten seconds after it fills.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "wardentools:radiance_catalyst"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Time Between Batches",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_slab",
+        "count": 8
+      },
+      "depends": "Fill It All the Way",
+      "optional": true,
+      "description": "Purify a Corrupted Vessel for a Pure Vessel. Check the output before changing recipes. Even a small job waits for a full buffer again. Compare purifying a Warden Heart with making a Protector Heart from nine Pure Essence.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "wardentools:pure_vessel"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "A Heart With a Home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 4
+      },
+      "depends": "Time Between Batches",
+      "optional": true,
+      "description": "Make the Protector Invoker from a Pure Vessel, glass, two Dark Sticks and a Whitetree plank. Allow space and insert a Protector Heart. The guardian is linked to this Invoker. Use the Catalyst to restore a Dying Heart and keep track of which guardian it belongs to.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "wardentools:protector_heart"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "A Friend Above the Trees",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Mix Deep Fruit, sugar and Blue Glow Berries. Bring several treats to a Noctilure. Once it accepts you, try the whistle and a short ride. Watch the sprint reserve during flight and leave enough to get down safely.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "wardentools:noctilure_treat"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "A Door in the Deep",
+      "criterion": {
+        "type": "item",
+        "id": "wardentools:radiant_staff",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine a Pure Vessel and two Dark Sticks. Find reinforced deepslate with clear air above and try your staff at a free site. Check the destination before entering. Leave any existing Otherside portal intact. Keep the Diver handy for the return.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "wardentools:radiant_staff"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "The Six Sockets",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "At the natural arena, find the Dysfunctionning Catalyst. Put a matching jewel in each of the six slots. Leave them in place while the individual gauges and then the center fill. The summoning spends one of each. Get everyone ready before the last jewel goes in.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "wardentools:dysfunctionning_catalyst"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "After the Last Blow",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": "The Six Sockets",
+      "optional": true,
+      "description": "Defeat the Contagion Incarnation. Break the fallen body yourself for the skull. Enter the victory portal and read both choices. Wearing armor alone cannot choose your allegiance. The two routes below are alternatives.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "wardentools:contagion_incarnation_skull"
+    },
+    {
+      "chapter": "Dive Into the Abyss",
+      "title": "Corruption or Radiance",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": "After the Last Blow",
+      "optional": true,
+      "description": "For Corruption, wear the full Deep set after choosing that allegiance and use the Warden Heart. For Radiance, choose that path, wear the full Radiant set and watch for Tempers. Check your Wind Journal for the pieces of the story you missed.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "wardentools:corrupted_essence"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "The Floor of the World",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring a netherite pickaxe, food and building blocks. Where travel is permitted, stand on bedrock within the lowest sixteen layers of the world. Transfer advances on random checks, so stay put. Step off if you change your mind. You can keep solid ground under both feet.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:bedrock"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "The Price of Staying",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Watch both meters. Infusion raises voidic damage and resistance at the cost of maximum health. Paranoia brings its own visitor. Outside, paranoia clears and infusion ebbs. Missing health still needs healing. Keep the first trip short and work on your exit first.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "voidscape:voidic_crystal"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "Where Crystals Grow",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:voidic_template",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "The Price of Staying",
+      "optional": true,
+      "description": "Look for crystals forming in bedrock. Mine them with your netherite pick and check the bedrock left behind. Make a Voidic Template and copy it before smithing. Prioritize a Voidic pickaxe. Save more crystals for a portal frame.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "voidscape:voidic_template"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "A Door You Can Count On",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:charred_bone",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:polished_blackstone",
+        "count": 12
+      },
+      "depends": "Where Crystals Grow",
+      "optional": true,
+      "description": "Watch for the charged explosion of Void’s Wrath. Hunt for a Charred Bone. Frame a clear two by three opening with Voidic Crystal Blocks or their fragile variant. Use the bone to activate it. Stay in the portal as it charges and check the return route. Death is a poor substitute.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "voidscape:charred_bone"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "Changing the Bedrock",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Hunt infused creatures for Ethereal Essence and check its use on bedrock. Look for Voidlings in the Thunder Forest. Compare Spider Eggs and the Fang upgrade before spending them. A Charred Warhammer clears a three by three face, so try it far away from your portal.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "voidscape:ethereal_essence"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "The First Offering",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:titanite_chunk",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use a Voidic pickaxe on Titanite Ore and follow the Chunk recipe. Find a Null Servant and use the Chunk on it. Defeat the augmented foe for the next material. Upgrade your Voidic pickaxe to Titanite. Check the hoe separately because it begins with netherite.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "voidscape:titanite_chunk"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "A Star in the Smithy",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:ichor",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blaze_powder",
+        "count": 3
+      },
+      "depends": "The First Offering",
+      "optional": true,
+      "description": "Mine Flesh Ore with Titanite. In a smithing table use a Nether Star as the template, a Flesh Chunk as the base and Ethereal Nether Fruit as the addition. Budget a whole star. Offer the Ichor to another Null Servant and win the Ichor Crystal to upgrade your pickaxe.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "voidscape:ichor"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "A Different Pearl",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 8
+      },
+      "depends": "A Star in the Smithy",
+      "optional": true,
+      "description": "Mine Strange Ore and take the Strange Pearl to an End Crystal in a clear area. Throw it at the crystal for Astral Shards. Use the shards on Antirock and wait for lightning to crack the resulting Astralrock. Mine it with an Ichor tool for Astral Essence.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "voidscape:strange_pearl"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "The Third Offering",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:astral_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "A Different Pearl",
+      "optional": true,
+      "description": "Offer Astral Essence to a Null Servant and defeat it for the Astral Crystal. Check the upgrade for your pickaxe and the direct netherite route for a shovel. Compare the Elytra chest option with the armor you already wear. Leave a unique dragon egg safe until you know its cost.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "voidscape:astral_crystal"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "One Book Becomes Four",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:ichor_tome",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Smith a book with an Ichor Crystal and Voidic Template. Charge for about a second and release a bolt. Each use costs durability. Make a separate Ichor Tome for each branch you want to keep. Even the Voidic Tome starts here.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "voidscape:ichor_tome"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "Choose Your Spell",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:feather",
+        "count": 8
+      },
+      "depends": "One Book Becomes Four",
+      "optional": true,
+      "description": "Use the template with a Voidic Crystal for an aura, a Titanite Shard for Fortified or a Tendril for the Corrupt Tome. Try the leap and slow fall over flat ground. For the aura, compare the plain cast with a potion. Check the duration on the result.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "voidscape:corrupt_tome"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "Your Shadow Moves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "If paranoia reaches its limit, watch for a Corrupted Pawn coming for you. Defeat it for Tendrils and check the meter afterward. A complete Corrupt set can halt ordinary paranoia gain. Save eight Tendrils for the workshop and check how each Ethereal Fruit affects the meters before eating.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "voidscape:tendril"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "A Better Camp",
+      "criterion": {
+        "type": "item",
+        "id": "voidscape:machine_core",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Surround redstone with eight Tendrils. Use one core for the Liquifier, then make another for a Defuser. Each crystal supplies 250 mB of liquid. Route four crystals’ worth to a neighboring container and fill a Voidic Bucket. Try the Defuser near camp to reduce infusion.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "voidscape:machine_core"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "A Working Outpost",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 8
+      },
+      "depends": "A Better Camp",
+      "optional": true,
+      "description": "Test a Collector with a neighboring inventory and watch what happens when it fills. Try the Germinator with bone meal for local plants. Connect the Well to a water consumer. Keep the Infuser separate from your safe area. It pushes the meter the other way.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "voidscape:machine_collector"
+    },
+    {
+      "chapter": "Voidscape",
+      "title": "Egg Arithmetic",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hay_block",
+        "count": 3
+      },
+      "depends": "A Working Outpost",
+      "optional": true,
+      "description": "Try redstone control on a Coop. For a Hatchery, smith one with an Astral Crystal and a Dragon Head as the template. One egg takes 100,000 mB, or 400 crystals before other uses. Budget another Hatchery for the next egg and compare the cost of one armor upgrade per piece.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "voidscape:machine_coop"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Where Did I Put That?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Sort a mining trip into mixed gear, bulk blocks and items you need within reach. Start with Arcane Archives for a searchable storeroom. Skip to the lower rows for portable storage, remote crafting or sorting by magic. Keep a clear place for deliveries that do not fit.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "arcanearchives:tome_arcana"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Grow Your First Shelf",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:radiant_resonator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_pane",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make the Tome Arcana from a book and a gold nugget. Place a Radiant Resonator with air above it and stay nearby for about five minutes. Break the cluster normally for Raw Radiant Quartz. Silk Touch keeps the cluster. Leave the space clear for the next one.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "arcanearchives:radiant_resonator"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "One Quartz, Four Stacks",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:radiant_chest",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_slab",
+        "count": 8
+      },
+      "depends": "Grow Your First Shelf",
+      "optional": true,
+      "description": "Combine a Raw Quartz with a wooden chest or surround it with eight planks. Fill a Radiant Chest slot with a familiar building block. At ordinary settings you have 54 slots and each can hold four normal stacks. Check a tool separately.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "arcanearchives:radiant_chest"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Put It on the Table",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:gemcutters_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "One Quartz, Four Stacks",
+      "optional": true,
+      "description": "Open the Gem Cutter’s Table and move materials into its eighteen storage slots. Select a lit recipe. Try one Raw Quartz for two Radiant Dust and two Raw Quartz for one Shaped Quartz. The Radiant Crafting Table can hold a nine-slot project and remember recipes.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "arcanearchives:gemcutters_table"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "A Mountain in a Drawer",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:radiant_trove",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "Put It on the Table",
+      "optional": true,
+      "description": "Follow Inlay to Material Interface, then make Troves and set the first filter. One base Trove holds 32,768 of one item. Upgrade with Matrix Brace, Material Interface and Shaped Quartz Block in order. Add a Radiant Key to remember a filter even after the last item leaves.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "arcanearchives:radiant_trove"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Count the Buckets",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:radiant_tank",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      "depends": "A Mountain in a Drawer",
+      "optional": true,
+      "description": "Make a Containment Field and look up the four Tanks it can produce. Try water in one. The base holds sixteen buckets. Apply a Brace, a Field and a Shaped Quartz Block to reach 48, 96 and 160. Bind a Radiant Amphora and try drawing and placing a source while the Tank stays loaded.",
+      "position": [
+        16.0,
+        -6.0
+      ],
+      "icon": "arcanearchives:radiant_tank"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "I Know It’s Here Somewhere",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:manifest",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open the Manifest and search by item name, @mod or #tag. Choose a result and follow the line to its container. Stop tracking when you find it. Loaded stores across dimensions can appear in the list. Walk to the chest to collect the item.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "arcanearchives:manifest"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Include the Old Chests",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:monitoring_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": "I Know It’s Here Somewhere",
+      "optional": true,
+      "description": "Sneak and use a Monitoring Crystal on an external chest. Check its contents in the Manifest and inspect the highlighted slots. Set up a Manifest Lectern and try opening the list from either half. Unload a distant store and compare your search.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "arcanearchives:monitoring_crystal"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "A Door for Deliveries",
+      "criterion": {
+        "type": "item",
+        "id": "arcanearchives:brazier_of_hoarding",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hopper",
+        "count": 1
+      },
+      "depends": "Include the Old Chests",
+      "optional": true,
+      "description": "Stand near your loaded stores in the same dimension. Feed the Brazier by hand, dropped stack or hopper. Try a matching Trove and a mixed chest. An empty unassigned Trove takes nothing. Check a stocked Gem Cutter or existing-items-only chest first if a delivery seems to vanish.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "arcanearchives:brazier_of_hoarding"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Measure Twice",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "A Door for Deliveries",
+      "optional": true,
+      "description": "Read the capacity with the Revelation Scepter. Use Manipulation to label the chest and set the Brazier’s horizontal reach. It normally starts at 150 blocks. Try moving a loaded device you own within 64 blocks with Translocation. Check both contents and filter after the move.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "arcanearchives:scepter_manipulation"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "The Last Place You Look",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:item_frame",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read the Devouring Charm controls before setting any of its six disposal slots. Test only with disposable blocks. Pickup and overflow deletion can be permanent. For sharing use a signed Letter of Invitation, confirm access with a friend and read the resignation and expulsion documents before using them.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "arcanearchives:devouring_charm"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "What Fits in a Pocket?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start with the Curio Bag in Information. Compare a Bundle of loose ingredients with an Occultism Satchel and Ender Satchel. Test one ordinary stack outside any other container. Keep bags separate while you learn what each can hold.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "minecraft:bundle"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "A Library You Can Empty",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_slab",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read A Library of Things in Aura Cascade. Compare Basic, Dense and Light Storage Books. Use a book on a bookshelf, leave line of sight to a powered Coordinator and retrieve a measured amount. If a shelf goes missing, check the sightline first.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "minecraft:bookshelf"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "A Warehouse You Can Reach",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:purple_wool",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "See An Entire Room in a Block and A Longer Reach in Occultism. Build the Controller, aim a Stabilizer above it and bind the Storage Remote. Try a Stable Wormhole for machine access. Check storage capacity and chunk loading before you leave.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "minecraft:ender_chest"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Bring a Crafting Table Along",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open Craft from a Magical Library in Ars Nouveau. Link an inventory to the Storage Lectern with the Dominion Wand and craft using its contents. Add a Repository and a Warp Index. For filtered pickup into a bound inventory try the Handy Haversack.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "minecraft:lectern"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "One Stack, One Destination",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Put a sample stack in one chest and route it to a second. Try an Ars Starbuncle, an Occultism transporter or Neo Vitae Routing Nodes. Make the destination full. Find the remainder, clear a slot and watch delivery resume before trusting the route with valuables.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "minecraft:hopper"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Leave Room for the Next Batch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:comparator",
+        "count": 1
+      },
+      "depends": "One Stack, One Destination",
+      "optional": true,
+      "description": "Separate input, output and container returns. Use a hopper on a Radiant Chest and read fullness with a comparator. Try a fluid connection at a Tank. For a bound remote inventory look up Neo Vitae’s Sigil of Bound Treasures and keep its destination loaded.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "minecraft:comparator"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Ask for Exactly Eight",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open Ask the Warehouse in Botania Revived. Connect inventories with Corporea Sparks and one Master Spark. Use an Index to request eight blocks by name. Compare requesting a stack with pushing one into the Brazier. Test a missing item and look at the response.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "minecraft:ender_eye"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Collect at the Source",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up Pastel’s Black Hole Chest and place an ordinary drop within its local collection range. Compare collection with a filtered route to a distant destination. Before expanding, watch one delivery through shutdown and restart. Check the source, the destination and the overflow chest.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "minecraft:redstone_torch"
+    },
+    {
+      "chapter": "Skills & Factions",
+      "title": "Where Your Experience Goes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Welcome, champion. Start with Read the Two Skill Systems. The upper rows cover ordinary experience and MXP. Below them are professions and transformations. These checkmarks let you keep notes. Only the actual entry conditions can put you on a Path.",
+      "icon": "minecraft:enchanted_book",
+      "position": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "chapter": "A Sufficiently Advanced Magic",
+      "title": "A Little Power First",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:redstone_torch",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try one generator and one machine. Follow the middle rows for storage and distribution. The lower rows cover the optional reactor. You can keep using simpler power sources for fusion. See Draconic Evolution for injectors and equipment.",
+      "icon": "minecraft:redstone_block",
+      "position": [
+        0.0,
+        0.0
+      ]
     }
   ]
 }

@@ -15,8 +15,8 @@
 			icon: { id: "minecraft:redstone_block" }
 			optional: true
 			rewards: [
-				{ id: "544D902000500001", type: "xp", xp: 2 }
-				{ id: "544DA02000500002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D902000500001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA02000500002", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -101,7 +101,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D608001900001", type: "xp", xp: 50 }
-				{ id: "544D708001900002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 3 }
+				{ id: "544D708001900002", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 3 }
 			]
 			tasks: [
 				{ id: "544D808001900000", type: "checkmark" }
