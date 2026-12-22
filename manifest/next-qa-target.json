@@ -1,6 +1,240 @@
 {
   "schema": 1,
   "scope": "2026-11-22 owner-approved recovery intake — source pins, NOT full-build authorization",
+  "scheduled_mods": {
+    "lithosphere": {
+      "issue": 837,
+      "owner": "Worldgen integration",
+      "status": "pending",
+      "reason": "Prepare the fresh-world terrain trial with the reviewed cave repair. Compare against the separate Tectonic baseline.",
+      "side": "both",
+      "filename": "lithosphere-1.9.jar",
+      "replaces": "tectonic",
+      "requires": [
+        "infinity-cave",
+        "alexs-caves-continued",
+        "lithostitched"
+      ],
+      "hash": "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a"
+    },
+    "streams-reflowing": {
+      "issue": 837,
+      "owner": "Worldgen integration",
+      "status": "pending",
+      "reason": "Resolve the separate Streams Reflowing 2.17.4 trial (7KEOHG7c) before freezing this candidate. Keep the baseline separate.",
+      "side": "both",
+      "hash": "51c87a6011ee8fae6c29c695a5c11bdd6f160e820b2a1029a8fde242763368b2d2a505177fb4dba8f75293bce136bad9a93652c6861be09d0e3cfcc5cae17521"
+    },
+    "masterful-botany": {
+      "issue": 1084,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Verify Botania and Extra Botany compatibility and Alfheim access.",
+      "side": "both",
+      "filename": "MasterfulBotany-1.21.1-1.0.3-NeoForge.jar",
+      "requires": [
+        "libx",
+        "botania-revived",
+        "extra-botany-revived"
+      ]
+    },
+    "libx": {
+      "issue": 1084,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Confirm the Masterful Botany dependency against the publisher.",
+      "side": "both",
+      "filename": "LibX-1.21.1-6.0.15.jar"
+    },
+    "alshanex-familiars": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-01 companion and spell integration.",
+      "side": "both",
+      "filename": "alshanex_familiars-1.21.1_v5.1.jar",
+      "requires": [
+        "familiarslib",
+        "irons-spells"
+      ]
+    },
+    "familiarslib": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-01 companion library.",
+      "side": "both",
+      "filename": "familiarslib-1.21.1-2.1.jar"
+    },
+    "reliquified-ars-nouveau": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-02 preserve purchased Curios slots.",
+      "side": "both",
+      "filename": "reliquified_ars_nouveau-1.21.1-0.8.2.jar",
+      "requires": [
+        "ars-nouveau",
+        "relics",
+        "curios-api"
+      ]
+    },
+    "cataclysm-spellbooks": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-03 verify boss gates and spell compatibility.",
+      "side": "both",
+      "filename": "cataclysm_spellbooks-1.1.15-1.21.jar",
+      "requires": [
+        "cataclysm",
+        "irons-spells",
+        "azurelib",
+        "aces-spell-utils"
+      ]
+    },
+    "azurelib": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Shared prerequisite for ADD-03 and ADD-04.",
+      "side": "both",
+      "filename": "azurelib-neo-1.21.1-3.1.16.jar"
+    },
+    "aces-spell-utils": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Shared prerequisite for ADD-03 and ADD-04.",
+      "side": "both",
+      "filename": "aces_spell_utils-1.2.7.5-1.21.1.jar"
+    },
+    "discerning-the-eldritch": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-04 retain the reviewed insanity default.",
+      "side": "both",
+      "filename": "discerning_the_eldritch-1.4.6-1.21.jar",
+      "requires": [
+        "irons-spells",
+        "azurelib",
+        "aces-spell-utils"
+      ]
+    },
+    "gtbcs-geomancy-plus": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-05 verify terrain and protection interactions.",
+      "side": "both",
+      "filename": "gtbcs_geomancy_plus-1.1.0-1.21.1.jar",
+      "requires": [
+        "mowzies-mobs",
+        "irons-spells",
+        "gtbcs-spell-lib"
+      ]
+    },
+    "gtbcs-spell-lib": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-05 spell library.",
+      "side": "both",
+      "filename": "gtbcs_spell_lib-1.3.1-1.21.1.jar"
+    },
+    "winds-spellbooks": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-07 verify movement and flight interactions.",
+      "side": "both",
+      "filename": "wind_spellbooks-1.0.5.jar",
+      "requires": [
+        "irons-spells"
+      ]
+    },
+    "occultism-v26-backport": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "ADD-11 verify native ritual and economy compatibility.",
+      "side": "both",
+      "filename": "occultism_backport-1.21.1-neoforge-1.1.1.jar",
+      "requires": [
+        "occultism"
+      ]
+    },
+    "vanilla-backport": {
+      "issue": 1086,
+      "owner": "Vanilla Backport compatibility",
+      "status": "blocked",
+      "reason": "Suppress backported pearl chunk tickets while preserving teleportation.",
+      "side": "both",
+      "filename": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "requires": [
+        "platform"
+      ]
+    },
+    "platform": {
+      "issue": 1086,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Verify the Vanilla Backport dependency.",
+      "side": "both",
+      "filename": "Platform-neoforge-1.21.1-1.4.2.jar"
+    },
+    "thaumaturge": {
+      "issue": 1087,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Verify publisher bytes for file 9815157 independently of Additions.",
+      "side": "both",
+      "filename": "thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "hash": "4709549ec4f0dc3b185095a8f4f7d30bd8108675"
+    },
+    "thaumaturge-additions": {
+      "issue": 1087,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Verify publisher bytes for file 10092608 and Lazy Cat.",
+      "side": "both",
+      "filename": "thaumaturgeadditions-1.2.4-NeoForge-1.21.1.jar",
+      "requires": [
+        "thaumaturge",
+        "lazycat"
+      ],
+      "hash": "42aa1d382595cd5f57a6844633fe9b4e38c8a0ff"
+    },
+    "lazycat": {
+      "issue": 1087,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Verify publisher bytes for file 9881805.",
+      "side": "both",
+      "filename": "lazycat-1.4.5-NeoForge-1.21.1.jar",
+      "hash": "35595e6ea99604271dd9cdcbc31d7178f7ede930"
+    },
+    "magical-psi-revival": {
+      "issue": 1094,
+      "owner": "Psi compatibility",
+      "status": "pending",
+      "reason": "Verify cosmetic-only 1.21.1-1.1.0.7 (HG2KUol9) without recipe or progression changes.",
+      "side": "client",
+      "requires": [
+        "psi",
+        "psi-tweaks"
+      ]
+    },
+    "tmm_safe_spawn": {
+      "issue": 507,
+      "owner": "Utilities release and pack integration",
+      "status": "blocked",
+      "reason": "Release Utilities with #46, enable inventoryBookFix and remove the temporary workaround.",
+      "side": "both",
+      "supersedes": "tmm_safe_spawn-0.1.3-dev.jar"
+    }
+  },
   "required_mod_ids": [
     "aether",
     "akashic-tome",

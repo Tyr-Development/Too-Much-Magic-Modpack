@@ -4,11 +4,12 @@ import zipfile
 import json
 from pathlib import Path
 import sys
+import subprocess
 import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from verify_qa_inventory import inventory, target_report, for_side, verify_directory, verify_unique_native_ids, verify_utilities_defaults
+from verify_qa_inventory import inventory, scheduled_report, target_report, for_side, verify_directory, verify_unique_native_ids, verify_utilities_defaults
 
 
 def jar_bytes(mid=None, nested=False):
@@ -21,6 +22,71 @@ def jar_bytes(mid=None, nested=False):
         if nested:
             jar.writestr(zipfile.ZipInfo("META-INF/jarjar/library.jar"), jar_bytes("nested_library"))
     return buffer.getvalue()
+
+
+class ScheduledRosterTest(unittest.TestCase):
+    def setUp(self):
+        self.jar = dict(filename="terrain-1.9.jar", side="both", hash="a"*128)
+        self.entry = dict(self.jar, status="included", issue=837, owner="Worldgen",
+                          reason="Fresh-world trial", replaces="tectonic", requires=["library"],
+                          evidence="https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/837#issuecomment-123")
+        self.target = dict(scheduled_mods={"terrain": self.entry},
+                           required_mod_ids=["terrain", "library"], required_first_party_mod_ids=[])
+        self.rows = [dict(self.jar, mod_id="terrain"), dict(mod_id="library", side="both")]
+
+    def report(self):
+        return scheduled_report(self.target, self.rows, [])
+
+    def test_included_requires_exact_pin_and_dependencies(self):
+        self.assertEqual(len(self.report()["included"]), 1)
+        for field, changed in (("filename", "terrain-old.jar"), ("side", "client"), ("hash", "b"*128)):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "mismatched"):
+                scheduled_report(self.target, [dict(self.rows[0], **{field: changed}), self.rows[1]], [])
+        with self.assertRaisesRegex(ValueError, "mismatched"):
+            scheduled_report(self.target, self.rows[1:], [])
+        self.rows[1]["side"] = "client"
+        with self.assertRaisesRegex(ValueError, "requires library"):
+            self.report()
+        self.rows.pop()
+        with self.assertRaisesRegex(ValueError, "requires library"):
+            self.report()
+
+    def test_terrain_replacement_excludes_old_provider(self):
+        self.rows.append(dict(mod_id="tectonic"))
+        with self.assertRaisesRegex(ValueError, "must replace tectonic"):
+            self.report()
+
+    def test_first_party_update_cannot_use_previous_release(self):
+        self.entry.update(supersedes="old.jar", requires=[])
+        self.target.update(required_mod_ids=[], required_first_party_mod_ids=["terrain"])
+        module = dict(mod_id="terrain", release=dict(filename=self.jar["filename"], sha256=self.jar["hash"]))
+        self.assertEqual(len(scheduled_report(self.target, [], [module])["included"]), 1)
+        module["release"]["filename"] = self.entry["filename"] = "old.jar"
+        with self.assertRaisesRegex(ValueError, "mismatched"):
+            scheduled_report(self.target, [], [module])
+
+    def test_deferral_needs_decision_and_must_match_roster(self):
+        self.entry["status"] = "owner-deferred"
+        with self.assertRaisesRegex(ValueError, "active"):
+            self.report()
+        self.rows.pop(0)
+        self.target["required_mod_ids"].remove("terrain")
+        self.assertEqual(len(self.report()["owner-deferred"]), 1)
+        self.entry.pop("evidence")
+        with self.assertRaisesRegex(ValueError, "evidence"):
+            self.report()
+
+    def test_unknown_state_or_lost_selection(self):
+        self.entry["status"] = "ready"
+        with self.assertRaisesRegex(ValueError, "disposition"):
+            self.report()
+        for state in ("pending", "blocked"):
+            self.entry["status"] = state
+            with self.assertRaisesRegex(ValueError, "removed"):
+                scheduled_report(dict(self.target, scheduled_mods={}), [], [], self.target)
+        del self.target["scheduled_mods"]
+        with self.assertRaisesRegex(ValueError, "scheduled_mods"):
+            self.report()
 
 
 class InventoryTest(unittest.TestCase):
@@ -55,7 +121,7 @@ class InventoryTest(unittest.TestCase):
                  "kubejs/data/tmm/tags/entity_type/replication_blacklist.json",
                  "kubejs/data/tmm/tags/item/non_nestable_embedded_containers.json",
                  "kubejs/data/tmm/tags/item/reference_backed_storage.json"]
-        if not any(m.get("mod_id") == "tmm_safe_spawn" and m.get("release", {}).get("repository") == "heatwaveqc/Tyr-Utilities" for m in modules):
+        if not any(m.get("mod_id") == "tmm_safe_spawn" and m.get("release") for m in modules):
             self.skipTest("No selected Utilities release")
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -64,6 +130,10 @@ class InventoryTest(unittest.TestCase):
                 path = root / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(source / name, path)
+            # Exercise the previous configuration even after the update lands.
+            common = root / names[0]
+            common.write_text("".join(line for line in common.read_text().splitlines(keepends=True)
+                                      if not line.strip().startswith("inventoryBookFix")))
             def set_case(expected, server, global_server, extra_change=False):
                 for name, value in zip(names[1:3], (server, global_server)):
                     path = root / name
@@ -105,6 +175,15 @@ class InventoryTest(unittest.TestCase):
                 lock.write_text(lock.read_text().replace(old_hash, hashlib.sha256(config.read_bytes()).hexdigest(), 1))
                 with self.assertRaisesRegex(ValueError, "Safe Spawn defaults differ"):
                     verify_utilities_defaults(root, modules)
+
+            scheduled = {"scheduled_mods": {"tmm_safe_spawn": {"status": "included"}}}
+            set_case(scheduled, True, True)
+            with self.assertRaisesRegex(ValueError, "compatibility defaults"):
+                verify_utilities_defaults(root, modules)
+            with (root / names[0]).open("a") as config:
+                config.write("\ninventoryBookFix = true\n")
+            set_case(scheduled, True, True)
+            self.assertEqual(verify_utilities_defaults(root, modules), [])
 
     def test_native_duplicate_even_with_different_filenames(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -210,14 +289,31 @@ class InventoryTest(unittest.TestCase):
             (root / "pack.toml").write_text('[index]\nfile = "index.toml"\nhash-format = "sha256"\nhash = "' + hashlib.sha256(index.read_bytes()).hexdigest() + '"\n')
             (root / "manifest/mods.json").write_text(json.dumps({"mods": rows + [{"id":"missing", "desired":True, "enabled_in_pack":False}]}))
             (root / "manifest/first-party-runtime.json").write_text('{"modules":[{"mod_id":"custom"}]}')
-            target = {"schema":1, "required_mod_ids":["dragon","hearts","serveronly","missing"],"required_first_party_mod_ids":["custom"]}
+            target = {"schema":1, "required_mod_ids":["dragon","hearts","serveronly","missing"],"required_first_party_mod_ids":["custom"], "scheduled_mods":{}}
             (root / "manifest/next-qa-target.json").write_text(json.dumps(target))
             self.assertEqual(target_report(root)["missing"], ["missing"])
             with self.assertRaises(ValueError):
                 target_report(root, True)
             target["required_mod_ids"].remove("missing")
             (root / "manifest/next-qa-target.json").write_text(json.dumps(target))
-            target_report(root, True)
+            self.assertTrue(target_report(root, True)["ready"])
+            output = root / "step-output"
+            cli = [sys.executable, str(Path(__file__).resolve().parents[1] / "scripts/verify_qa_inventory.py"),
+                   "--root", str(root), "--readiness-output", str(output)]
+            subprocess.run(cli, check=True, capture_output=True)
+            self.assertEqual(output.read_text(), "ready=true\n")
+            for state in ("pending", "blocked"):
+                target["scheduled_mods"] = {"new-mod": dict(issue=431, owner="Intake", status=state,
+                                                         reason="Awaiting provider", side="both")}
+                (root / "manifest/next-qa-target.json").write_text(json.dumps(target))
+                report = target_report(root)
+                self.assertFalse(report["ready"])
+                self.assertIn("Awaiting provider", report["scheduled_mods"]["holds"][0])
+                with self.assertRaisesRegex(ValueError, "Scheduled mods unresolved: new-mod"):
+                    target_report(root, True)
+            subprocess.run(cli, check=True, capture_output=True)
+            self.assertEqual(output.read_text(), "ready=true\nready=false\n")
+            self.assertNotEqual(subprocess.run(cli + ["--strict-target"], capture_output=True).returncode, 0)
             mods = root / "installed"
             mods.mkdir()
             extra = root / "custom.jar"
