@@ -42,6 +42,27 @@ class ConversionTests(unittest.TestCase):
             else: candidate['tileEntities'].append(outside)
             with self.subTest(kind=kind),self.assertRaisesRegex(ValueError,kind):
                 validate_construction_bounds(candidate)
+    def test_house_glass_substitution_is_scoped(self):
+        import json
+        names = ["minecraft:glass", "minecraft:red_stained_glass", "minecraft:glass_pane",
+                 "minecraft:blue_stained_glass_pane", "minecraft:tinted_glass",
+                 "neovitae:blood_stained_glass"]
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "windows.nbt"
+            n.File({
+                "DataVersion": n.Int(3955), "size": n.List[n.Int]([len(names), 2, 2]),
+                "palette": n.List[n.Compound]([{"Name": n.String(name)} for name in names]),
+                "blocks": n.List[n.Compound]([
+                    {"pos": n.List[n.Int]([x, 0, 0]), "state": n.Int(x)} for x in range(len(names))
+                ]),
+            }).save(path, gzipped=True)
+            clear = "crystalix:clear_crystalix_glass"
+            for glass, expected in [(None, names), (clear, [clear, clear] + names[2:])]:
+                data, _ = convert(path, "Workshop", 0, "north", window_glass=glass)
+                house = json.loads(gzip.decompress(data))
+                self.assertEqual(house["name"], "Workshop")
+                self.assertEqual([b["blockDomain"] + ":" + b["blockName"] for b in house["blocks"]], expected)
+
     def test_sparse_furnished(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"test.nbt"
@@ -112,7 +133,9 @@ class StarterKitTests(unittest.TestCase):
                         tiles.remove(tile)
                     else:
                         tile["entityNBTData"] = data.snbt(compact=True)
-                self.assertEqual(preserved_content_digest(asset), frozen["tmm:" + name]["preserved_content_sha256"])
+                original = frozen["tmm:" + name]
+                self.assertEqual(preserved_content_digest(asset, original.get("original_windows")),
+                                 original["preserved_content_sha256"])
 
     def test_missing_or_occupied_container_rejected(self):
         from starter_kits import stock
