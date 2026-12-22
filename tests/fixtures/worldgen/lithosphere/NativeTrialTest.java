@@ -13,8 +13,7 @@ import net.minecraft.world.level.dimension.LevelStem;
 import net.minecraft.world.level.levelgen.*;
 import net.minecraft.world.level.validation.DirectoryValidator;
 import net.neoforged.fml.ModList;
-import net.neoforged.fml.config.ConfigTracker;
-import net.neoforged.fml.config.ModConfig;
+import net.neoforged.neoforge.common.ModConfigSpec;
 import net.neoforged.fml.loading.FMLPaths;
 import io.github.heatwaveqc.tyr.utilities.CompatibilityConfig;
 import net.minecraft.server.level.ServerLevel;
@@ -38,35 +37,33 @@ public final class NativeTrialTest {
             assertTrue(mods.isLoaded(id),id);
         assertFalse(mods.isLoaded("tectonic"));
         var pearl=Class.forName("com.blackgear.vanillabackport.common.api.modules.ender_pearl_persistance.EnderPearlLoaderModule");
-        verifyTicketSwitch(pearl);
         Path config=FMLPaths.CONFIGDIR.get().resolve(InfinityRouterPack.CONFIG);
         Files.createDirectories(config.getParent());
         Files.copy(Path.of(System.getProperty("trial.contract")),config);
-        try {
-            for(int attempt=0;attempt<2;attempt++) verify();
-        } finally { Files.delete(config); }
-    }
-
-    private void verifyTicketSwitch(Class<?> pearl) throws Exception {
+        // Keep the loader's other COMMON configs intact for registry loading.
+        ModConfigSpec.BooleanValue tickets=CompatibilityConfig.SPEC.getValues().get("disableBackportPearlTickets");
+        ModConfigSpec.BooleanValue tooltips=CompatibilityConfig.SPEC.getValues().get("inventoryBookFix");
+        boolean previousTickets=tickets.get(), previousTooltips=tooltips.get();
         var place=pearl.getMethod("placeEnderPearlTicket",ServerLevel.class,ChunkPos.class);
         // A null level catches any attempt to touch the chunk source. The exact
         // provider's first instruction sequence calls level.getChunkSource().
         var chunk=new ChunkPos(3,7);
-        var folder=Files.createTempDirectory(packs,"config");
-        Files.writeString(folder.resolve("tyr-utilities-compatibility.toml"),
-                "disableBackportPearlTickets = true\ninventoryBookFix = true\n");
         try {
-            ConfigTracker.INSTANCE.loadConfigs(ModConfig.Type.COMMON,folder);
+            tickets.set(false);
+            var original=assertThrows(java.lang.reflect.InvocationTargetException.class,()->place.invoke(null,null,chunk));
+            assertInstanceOf(NullPointerException.class,original.getCause());
+            tickets.set(true);
+            tooltips.set(true);
             assertTrue(CompatibilityConfig.inventoryBookFix());
             assertTrue(CompatibilityConfig.disableBackportPearlTickets());
             assertEquals(40L,place.invoke(null,null,chunk));
+            System.out.println("PEARL_SWITCH_PASS enabled returns 40 without chunk access, disabled reaches provider");
+            for(int attempt=0;attempt<2;attempt++) verify();
         } finally {
-            ConfigTracker.INSTANCE.unloadConfigs(ModConfig.Type.COMMON);
+            tickets.set(previousTickets);
+            tooltips.set(previousTooltips);
+            Files.delete(config);
         }
-        assertFalse(CompatibilityConfig.disableBackportPearlTickets());
-        var original=assertThrows(java.lang.reflect.InvocationTargetException.class,()->place.invoke(null,null,chunk));
-        assertInstanceOf(NullPointerException.class,original.getCause());
-        System.out.println("PEARL_SWITCH_PASS enabled returns 40 without chunk access, unloaded reaches provider");
     }
 
     private void verify() throws Exception {
