@@ -145,6 +145,8 @@ def main() -> None:
         "Dive Into the Abyss",
         "Voidscape",
         "Storage & Logistics",
+        "L_Ender's Cataclysm",
+        "Deeper and Darker",
     }, "Walkthrough inventory drift")
     walkthroughs = {**magic, **additional}
     walkthrough_counts = {name: spec["count"] for name, spec in walkthroughs.items()}

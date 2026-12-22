@@ -1,5 +1,13 @@
 # Questbook handoff for #820
 
+## December 22 follow-up · two encounter chapters
+
+The book now has **1,126 entries, 1,125 authored** across 60 chapters. [Cataclysm](mod-capabilities/mods/cataclysm.md) has 38 quests and [Deeper and Darker](mod-capabilities/mods/deeper-and-darker.md) has 30. They replace two overviews in place. Gateways to Eternity is the remaining overview. No decision to move or remove its saved IDs is part of this change.
+
+The eight Cataclysm hunts work independently. The native crafting-table root is orientation only. The Otherside route distinguishes a first portal from an existing crossing. Together these chapters use 31 native advancement tasks, 12 non-consuming inventory checks and 25 manual lessons. No automatic task requires a checkmark or another claim. The two original paper and XP claims retain their ordered IDs. All 66 new quests award personal XP and ordinary supplies. The three ProjectE and Occultism offering groups discussed here remain gameplay costs. See the [live checks](qa/LIVE-TEST-INCLUSION-REGISTER.md).
+
+## Earlier checkpoint
+
 At [#1151](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1151), the book grows from 691 to 1,060 entries. There are 1,057 authored quests and three single-page placeholders. This is an authoring checkpoint. Player acceptance remains open under #431 and #274.
 
 ## Coverage
@@ -24,7 +32,7 @@ Of the 24 maps above, 16 are new chapters. Five former overviews and two short c
 - Read [Draconic Evolution](mod-capabilities/mods/draconic-evolution.md), [ProjectE](mod-capabilities/mods/projecte.md) and [Replication](mod-capabilities/mods/replication.md) alongside the current recipes. The Stone lesson uses the Marid ritual and twelve groups of alternatives. Red Power Flowers require Chaos. A manual lesson neither settles a kill nor creates a trophy. The generator and energy bank are separate from a working reactor.
 - See [Arcane Archives](mod-capabilities/mods/arcane-archives-reborn.md), [SWEM](mod-capabilities/mods/swem.md), [the equestrian addons](mod-capabilities/mods/equestrian-addons.md) and the related Atlas dossiers. The branches teach representative setups and alternatives. They confer no Newbie exception or permission. The companion maps reuse the Friendship art and other maps reuse the Magic background. Check text, icons and links in the client.
 - The [Abyss](mod-capabilities/mods/dive-into-the-abyss.md) page covers preparation, an established crossing and travel after obtaining local materials. A safe, independent first crossing still needs confirmation. Keep the two Warden drops and the [Voidscape](mod-capabilities/mods/voidscape.md) bedrock route distinct. Do not require a void fall, intentional death or shared portal replacement.
-- Cataclysm, Deeper and Darker and Gateways to Eternity retain their overview tasks pending complete encounter, portal or gateway instructions. Proposed chapters outside the current inventory remain separate scope. The historical [player results](USER-TEST-LEDGER-2026-11-14.md) do not establish detection or tooltip acceptance for this book.
+- At #1151 Cataclysm, Deeper and Darker and Gateways to Eternity retained overview tasks. The follow-up above supersedes the first two. Proposed chapters outside the current inventory remain separate scope. The historical [player results](USER-TEST-LEDGER-2026-11-14.md) do not establish detection or tooltip acceptance for this book.
 
 ## Migration and checks
 

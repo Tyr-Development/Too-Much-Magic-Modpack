@@ -110,3 +110,40 @@ class WalkthroughTests(unittest.TestCase):
         for name in self.names:
             for mod in self.chapters[name]["mod_ids"]:
                 self.assertIn(f"mods/{mod}.pw.toml", files, mod)
+
+    def test_hunts_and_otherside_keep_native_credit_independent(self):
+        # All displayed advancements except Cataclysm's generic crafting-table root.
+        expected = {
+            "L_Ender's Cataclysm": ("cataclysm:", """
+                find_acropolis find_ancient_factory find_burning_arena find_cursed_pyramid
+                find_frosted_prison find_ruined_citadel find_soul_black_smith find_sunken_city
+                kill_all_bosses kill_clawdian kill_ender_golem kill_ender_guardian kill_harbinger
+                kill_ignis kill_leviathan kill_maledictus kill_monstrosity kill_remnant
+                kill_revenant kill_scylla
+            """),
+            "Deeper and Darker": ("deeperdarker:main/", """
+                root find_ancient_city kill_warden enter_otherside explore_otherside
+                find_ancient_temple obtain_reinforced_echo_shard obtain_sculk_transmitter
+                obtain_sonorous_staff warden_armor kill_all_sculk_mobs
+            """),
+        }
+        for name, (prefix, paths) in expected.items():
+            rows = [q for q in self.rows if q["chapter"] == name]
+            self.assertEqual({prefix + p for p in paths.split()},
+                             {q["criterion"]["id"] for q in rows
+                              if q["criterion"]["type"] == "advancement"})
+            for q in rows:
+                if q["criterion"]["type"] != "checkmark":
+                    self.assertNotIn("dependencies:", self.blocks[q["quest_id"]])
+                self.assertTrue(q["reward"]["item"].startswith("minecraft:"))
+
+    def test_hunt_overviews_keep_spent_claims_and_their_tasks(self):
+        for i, name in enumerate(("L_Ender's Cataclysm", "Deeper and Darker"), 1):
+            qid = f"544D304000{i}00001"
+            self.assertEqual(self.chapters[name]["overview_quest_id"], qid)
+            row = next(q for q in self.rows if q["quest_id"] == qid)
+            self.assertEqual(row["criterion"], {"type": "checkmark"})
+            self.assertEqual(row["task_id"], f"544D404000{i}00001")
+            self.assertEqual(row["xp_reward_id"], f"544D904000{i}00001")
+            self.assertEqual(row["item_reward_id"], f"544DA04000{i}00002")
+            self.assertEqual(row["reward"], {"xp": 2, "item": "minecraft:paper", "count": 1})

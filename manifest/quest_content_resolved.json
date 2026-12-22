@@ -21443,6 +21443,1285 @@
       "xp_reward_id": "544D902000500001",
       "item_reward_id": "544DA02000500002",
       "task_id": "544D402000500001"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Which eye did you bring?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:paper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D304000100001",
+      "xp_reward_id": "544D904000100001",
+      "item_reward_id": "544DA04000100002",
+      "task_id": "544D404000100001"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A compass made of iron",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_ancient_factory"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000002",
+      "task_id": "544D8C1904000002",
+      "xp_reward_id": "544D8C1905000002",
+      "item_reward_id": "544D8C1906000002"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The most expensive on switch",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_harbinger"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000003",
+      "task_id": "544D8C1904000003",
+      "xp_reward_id": "544D8C1905000003",
+      "item_reward_id": "544D8C1906000003"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Six of your nine ingots",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:mechanical_fusion_anvil",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000004",
+      "task_id": "544D8C1904000004",
+      "xp_reward_id": "544D8C1905000004",
+      "item_reward_id": "544D8C1906000004"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Redstone goes in the gun",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000005",
+      "task_id": "544D8C1904000005",
+      "xp_reward_id": "544D8C1905000005",
+      "item_reward_id": "544D8C1906000005"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Four buckets of lava",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_soul_black_smith"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000006",
+      "task_id": "544D8C1904000006",
+      "xp_reward_id": "544D8C1905000006",
+      "item_reward_id": "544D8C1906000006"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Pick a fight with the furnace",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_monstrosity"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000007",
+      "task_id": "544D8C1904000007",
+      "xp_reward_id": "544D8C1905000007",
+      "item_reward_id": "544D8C1906000007"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "One horn, one helmet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": "Pick a fight with the furnace",
+      "optional": true,
+      "quest_id": "544D8C1903000008",
+      "task_id": "544D8C1904000008",
+      "xp_reward_id": "544D8C1905000008",
+      "item_reward_id": "544D8C1906000008"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Fifteen little pockets",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000009",
+      "task_id": "544D8C1904000009",
+      "xp_reward_id": "544D8C1905000009",
+      "item_reward_id": "544D8C1906000009"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "An entirely different fire",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_burning_arena"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300000A",
+      "task_id": "544D8C190400000A",
+      "xp_reward_id": "544D8C190500000A",
+      "item_reward_id": "544D8C190600000A"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Sweep up after the Revenant",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_revenant"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300000B",
+      "task_id": "544D8C190400000B",
+      "xp_reward_id": "544D8C190500000B",
+      "item_reward_id": "544D8C190600000B"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Return to sender",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_ignis"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300000C",
+      "task_id": "544D8C190400000C",
+      "xp_reward_id": "544D8C190500000C",
+      "item_reward_id": "544D8C190600000C"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Three ingots, four pieces",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 3
+      },
+      "depends": "Return to sender",
+      "optional": true,
+      "quest_id": "544D8C190300000D",
+      "task_id": "544D8C190400000D",
+      "xp_reward_id": "544D8C190500000D",
+      "item_reward_id": "544D8C190600000D"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A signal in the outer End",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_ruined_citadel"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:ladder",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300000E",
+      "task_id": "544D8C190400000E",
+      "xp_reward_id": "544D8C190500000E",
+      "item_reward_id": "544D8C190600000E"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The smaller of two problems",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_ender_golem"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300000F",
+      "task_id": "544D8C190400000F",
+      "xp_reward_id": "544D8C190500000F",
+      "item_reward_id": "544D8C190600000F"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Six blocks from trouble",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_ender_guardian"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000010",
+      "task_id": "544D8C1904000010",
+      "xp_reward_id": "544D8C1905000010",
+      "item_reward_id": "544D8C1906000010"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Put the base on the left",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000011",
+      "task_id": "544D8C1904000011",
+      "xp_reward_id": "544D8C1905000011",
+      "item_reward_id": "544D8C1906000011"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Bring air for two dives",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_sunken_city"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000012",
+      "task_id": "544D8C1904000012",
+      "xp_reward_id": "544D8C1905000012",
+      "item_reward_id": "544D8C1906000012"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Dinner before the dive",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:blessed_amethyst_crab_meat",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000013",
+      "task_id": "544D8C1904000013",
+      "xp_reward_id": "544D8C1905000013",
+      "item_reward_id": "544D8C1906000013"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A very expensive dinner",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:abyssal_sacrifice",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000014",
+      "task_id": "544D8C1904000014",
+      "xp_reward_id": "544D8C1905000014",
+      "item_reward_id": "544D8C1906000014"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Leave the water in",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_leviathan"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000015",
+      "task_id": "544D8C1904000015",
+      "xp_reward_id": "544D8C1905000015",
+      "item_reward_id": "544D8C1906000015"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "An egg is a decision",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      "depends": "Leave the water in",
+      "optional": true,
+      "quest_id": "544D8C1903000016",
+      "task_id": "544D8C1904000016",
+      "xp_reward_id": "544D8C1905000016",
+      "item_reward_id": "544D8C1906000016"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A brush beats a pickaxe",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_cursed_pyramid"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000017",
+      "task_id": "544D8C1904000017",
+      "xp_reward_id": "544D8C1905000017",
+      "item_reward_id": "544D8C1906000017"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The necklace under the sand",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:necklace_of_the_desert",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000018",
+      "task_id": "544D8C1904000018",
+      "xp_reward_id": "544D8C1905000018",
+      "item_reward_id": "544D8C1906000018"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Let sleeping fossils lie?",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_remnant"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000019",
+      "task_id": "544D8C1904000019",
+      "xp_reward_id": "544D8C1905000019",
+      "item_reward_id": "544D8C1906000019"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A much smaller fossil",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lead",
+        "count": 1
+      },
+      "depends": "Let sleeping fossils lie?",
+      "optional": true,
+      "quest_id": "544D8C190300001A",
+      "task_id": "544D8C190400001A",
+      "xp_reward_id": "544D8C190500001A",
+      "item_reward_id": "544D8C190600001A"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Take the cold road",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_frosted_prison"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300001B",
+      "task_id": "544D8C190400001B",
+      "xp_reward_id": "544D8C190500001B",
+      "item_reward_id": "544D8C190600001B"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Knock once and step back",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_maledictus"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300001C",
+      "task_id": "544D8C190400001C",
+      "xp_reward_id": "544D8C190500001C",
+      "item_reward_id": "544D8C190600001C"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Five health is a head start",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": "Knock once and step back",
+      "optional": true,
+      "quest_id": "544D8C190300001D",
+      "task_id": "544D8C190400001D",
+      "xp_reward_id": "544D8C190500001D",
+      "item_reward_id": "544D8C190600001D"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Dress for the walk home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300001E",
+      "task_id": "544D8C190400001E",
+      "xp_reward_id": "544D8C190500001E",
+      "item_reward_id": "544D8C190600001E"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Lightning over warm water",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_acropolis"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C190300001F",
+      "task_id": "544D8C190400001F",
+      "xp_reward_id": "544D8C190500001F",
+      "item_reward_id": "544D8C190600001F"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Clawdian's right hook",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_clawdian"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000020",
+      "task_id": "544D8C1904000020",
+      "xp_reward_id": "544D8C1905000020",
+      "item_reward_id": "544D8C1906000020"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Mind the parry",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_scylla"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000021",
+      "task_id": "544D8C1904000021",
+      "xp_reward_id": "544D8C1905000021",
+      "item_reward_id": "544D8C1906000021"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "One storm, two shapes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:prismarine_shard",
+        "count": 3
+      },
+      "depends": "Mind the parry",
+      "optional": true,
+      "quest_id": "544D8C1903000022",
+      "task_id": "544D8C1904000022",
+      "xp_reward_id": "544D8C1905000022",
+      "item_reward_id": "544D8C1906000022"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Set one trophy aside",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000023",
+      "task_id": "544D8C1904000023",
+      "xp_reward_id": "544D8C1905000023",
+      "item_reward_id": "544D8C1906000023"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The other three fusions",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000024",
+      "task_id": "544D8C1904000024",
+      "xp_reward_id": "544D8C1905000024",
+      "item_reward_id": "544D8C1906000024"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "One eye for a rematch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000025",
+      "task_id": "544D8C1904000025",
+      "xp_reward_id": "544D8C1905000025",
+      "item_reward_id": "544D8C1906000025"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Eight names in the book",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_all_bosses"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1903000026",
+      "task_id": "544D8C1904000026",
+      "xp_reward_id": "544D8C1905000026",
+      "item_reward_id": "544D8C1906000026"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Listen before you dig",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:paper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D304000200001",
+      "xp_reward_id": "544D904000200001",
+      "item_reward_id": "544DA04000200002",
+      "task_id": "544D404000200001"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "The floor is listening",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/root"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000002",
+      "task_id": "544D8C1A04000002",
+      "xp_reward_id": "544D8C1A05000002",
+      "item_reward_id": "544D8C1A06000002"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Find the frame",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/find_ancient_city"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000003",
+      "task_id": "544D8C1A04000003",
+      "xp_reward_id": "544D8C1A05000003",
+      "item_reward_id": "544D8C1A06000003"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "When you mean to make noise",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/kill_warden"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000004",
+      "task_id": "544D8C1A04000004",
+      "xp_reward_id": "544D8C1A05000004",
+      "item_reward_id": "544D8C1A06000004"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "The heart has three jobs",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:heart_of_the_deep",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000005",
+      "task_id": "544D8C1A04000005",
+      "xp_reward_id": "544D8C1A05000005",
+      "item_reward_id": "544D8C1A06000005"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Light the inside edge",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/enter_otherside"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000006",
+      "task_id": "544D8C1A04000006",
+      "xp_reward_id": "544D8C1A05000006",
+      "item_reward_id": "544D8C1A06000006"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "The most important ten steps",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": "Light the inside edge",
+      "optional": true,
+      "quest_id": "544D8C1A03000007",
+      "task_id": "544D8C1A04000007",
+      "xp_reward_id": "544D8C1A05000007",
+      "item_reward_id": "544D8C1A06000007"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Four places to get lost",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/explore_otherside"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000008",
+      "task_id": "544D8C1A04000008",
+      "xp_reward_id": "544D8C1A05000008",
+      "item_reward_id": "544D8C1A06000008"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "An echo on the water",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000009",
+      "task_id": "544D8C1A04000009",
+      "xp_reward_id": "544D8C1A05000009",
+      "item_reward_id": "544D8C1A06000009"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Four carapaces for a compass",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:ancient_compass",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300000A",
+      "task_id": "544D8C1A0400000A",
+      "xp_reward_id": "544D8C1A0500000A",
+      "item_reward_id": "544D8C1A0600000A"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Temple in the Deeplands",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/find_ancient_temple"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:ladder",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300000B",
+      "task_id": "544D8C1A0400000B",
+      "xp_reward_id": "544D8C1A0500000B",
+      "item_reward_id": "544D8C1A0600000B"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A room behind the room",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/obtain_sculk_transmitter"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300000C",
+      "task_id": "544D8C1A0400000C",
+      "xp_reward_id": "544D8C1A0500000C",
+      "item_reward_id": "544D8C1A0600000C"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Did I leave that at home?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": "A room behind the room",
+      "optional": true,
+      "quest_id": "544D8C1A0300000D",
+      "task_id": "544D8C1A0400000D",
+      "xp_reward_id": "544D8C1A0500000D",
+      "item_reward_id": "544D8C1A0600000D"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Four corners of a bad night",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/obtain_reinforced_echo_shard"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300000E",
+      "task_id": "544D8C1A0400000E",
+      "xp_reward_id": "544D8C1A0500000E",
+      "item_reward_id": "544D8C1A0600000E"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Copy the pattern first",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300000F",
+      "task_id": "544D8C1A0400000F",
+      "xp_reward_id": "544D8C1A0500000F",
+      "item_reward_id": "544D8C1A0600000F"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "See through the dark",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": "Copy the pattern first",
+      "optional": true,
+      "quest_id": "544D8C1A03000010",
+      "task_id": "544D8C1A04000010",
+      "xp_reward_id": "544D8C1A05000010",
+      "item_reward_id": "544D8C1A06000010"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A suit for the whole expedition",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/warden_armor"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000011",
+      "task_id": "544D8C1A04000011",
+      "xp_reward_id": "544D8C1A05000011",
+      "item_reward_id": "544D8C1A06000011"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Listen for the Sludge",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:resonarium",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000012",
+      "task_id": "544D8C1A04000012",
+      "xp_reward_id": "544D8C1A05000012",
+      "item_reward_id": "544D8C1A06000012"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Two animals, one plate",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:resonarium_plate",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000013",
+      "task_id": "544D8C1A04000013",
+      "xp_reward_id": "544D8C1A05000013",
+      "item_reward_id": "544D8C1A06000013"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A pattern closer to home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000014",
+      "task_id": "544D8C1A04000014",
+      "xp_reward_id": "544D8C1A05000014",
+      "item_reward_id": "544D8C1A06000014"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Try it on a spare",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": "A pattern closer to home",
+      "optional": true,
+      "quest_id": "544D8C1A03000015",
+      "task_id": "544D8C1A04000015",
+      "xp_reward_id": "544D8C1A05000015",
+      "item_reward_id": "544D8C1A06000015"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "What the Shattered leave behind",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:sculk_bone",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000016",
+      "task_id": "544D8C1A04000016",
+      "xp_reward_id": "544D8C1A05000016",
+      "item_reward_id": "544D8C1A06000016"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "If the vase blinks",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:soul_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000017",
+      "task_id": "544D8C1A04000017",
+      "xp_reward_id": "544D8C1A05000017",
+      "item_reward_id": "544D8C1A06000017"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Give the Warden an echo",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/obtain_sonorous_staff"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000018",
+      "task_id": "544D8C1A04000018",
+      "xp_reward_id": "544D8C1A05000018",
+      "item_reward_id": "544D8C1A06000018"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A second wind",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:soul_elytra",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:firework_rocket",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A03000019",
+      "task_id": "544D8C1A04000019",
+      "xp_reward_id": "544D8C1A05000019",
+      "item_reward_id": "544D8C1A06000019"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Something inside the amber",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300001A",
+      "task_id": "544D8C1A0400001A",
+      "xp_reward_id": "544D8C1A0500001A",
+      "item_reward_id": "544D8C1A0600001A"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Watch your step",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300001B",
+      "task_id": "544D8C1A0400001B",
+      "xp_reward_id": "544D8C1A0500001B",
+      "item_reward_id": "544D8C1A0600001B"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Nine names in the dark",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/kill_all_sculk_mobs"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300001C",
+      "task_id": "544D8C1A0400001C",
+      "xp_reward_id": "544D8C1A0500001C",
+      "item_reward_id": "544D8C1A0600001C"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A quieter kind of invisibility",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300001D",
+      "task_id": "544D8C1A0400001D",
+      "xp_reward_id": "544D8C1A0500001D",
+      "item_reward_id": "544D8C1A0600001D"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Shear a lamp",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:gleam_gel",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1A0300001E",
+      "task_id": "544D8C1A0400001E",
+      "xp_reward_id": "544D8C1A0500001E",
+      "item_reward_id": "544D8C1A0600001E"
     }
   ]
 }
