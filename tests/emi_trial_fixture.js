@@ -6,6 +6,12 @@ var tick, login, logout, onBake, emi, reloads = 0, reports = [], pages = []
 var ClientEvents = {loggedIn: f => login = f, loggedOut: f => logout = f, tick: f => tick = f}
 var RecipeViewerEvents = {removeCategories: f => onBake = f}
 var Item = {of: x => x}
+var loaded = profile === 'stock' ? {} : (profile === 'tmrv'
+  ? {jei: '19.70.0.469', toomanyrecipeviewers: '0.9.4+mc.21.1'} : {jei: '19.64.0.455'})
+var Platform = {
+  isLoaded: id => !!loaded[id],
+  getInfo: id => ({getVersion: () => loaded[id]})
+}
 var console = {info: x => {}}
 var JsonIO = {read: path => ({schema: 1, profile: profile}), write: (path, data) => {
   if (data.error) throw Error(data.error)
@@ -99,6 +105,12 @@ function exercise() {
   check(before.arcane === 0, 'initial state')
   if (profile === 'stock') {
     check(before.problems.some(x => x.indexOf('Gemcutting coverage') === 0), 'missed missing station')
+    logout()
+    loaded.jei = '19.64.0.455'
+    login()
+    let rejected = false
+    try { run() } catch (e) { rejected = String(e).indexOf('Wrong loaded bridge') >= 0 }
+    check(rejected, 'accepted stock with JEI restored by launcher')
     return
   }
   let guard = profile === 'guarded'
