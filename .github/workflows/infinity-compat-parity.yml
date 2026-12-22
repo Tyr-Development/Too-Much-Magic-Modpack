@@ -6,6 +6,8 @@ on:
       - 'scripts/generate_infinity_compat.py'
       - 'scripts/test_generate_infinity_compat.py'
       - 'manifest/infinity-compat.json'
+      - 'docs/qa/trials/lithosphere/**'
+      - 'tests/fixtures/worldgen/lithosphere/**'
       - '.github/workflows/infinity-compat-parity.yml'
 permissions:
   contents: read
@@ -39,3 +41,42 @@ jobs:
           PY
       - name: Verify exact C3 router digest in memory; do not export upstream data
         run: python3 scripts/generate_infinity_compat.py --mods "$RUNNER_TEMP/infinity-providers"
+      - name: Check isolated trial pins and independent Lithosphere router
+        run: |
+          python3 - <<'PY'
+          import hashlib, os, pathlib, shutil, tomllib, urllib.request
+          root = pathlib.Path(os.environ["RUNNER_TEMP"])
+          trial = root / "trial-inputs"
+          trial.mkdir()
+          for jar in (root / "infinity-providers").glob("*.jar"):
+              if not jar.name.startswith(("tectonic-", "lithosphere-")):
+                  shutil.copyfile(jar, trial/jar.name)
+          for file in pathlib.Path("docs/qa/trials/lithosphere").glob("*.pw.toml"):
+              pin = tomllib.loads(file.read_text())
+              target, source = pin["filename"], pin["download"]
+              assert pathlib.Path(target).name == target and target.endswith(".jar") and pin["side"] == "both"
+              assert source["url"].startswith(("https://cdn.modrinth.com/data/iv9jp2k9/", "https://mediafilez.forgecdn.net/files/9318/"))
+              with urllib.request.urlopen(source["url"],timeout=90) as stream:
+                  data = stream.read(80_000_001)
+              assert len(data) <= 80_000_000 and hashlib.new(source["hash-format"],data).hexdigest() == source["hash"]
+              (trial/target).write_bytes(data)
+          assert len(list(trial.glob("*.jar"))) == 7
+          PY
+          python3 scripts/generate_infinity_compat.py --mods "$RUNNER_TEMP/trial-inputs" --contract docs/qa/trials/lithosphere/infinity-compat.json
+      - uses: actions/checkout@v4
+        with:
+          repository: Tyr-Development/Tyr-Utilities
+          ref: 93b97ae7c202e7acc72257d5e6c28cbcf6329205
+          path: trial-utilities
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
+          cache-read-only: true
+      - name: Load seven trial providers in an isolated NeoForge unit test (no server)
+        run: |
+          gradle --no-daemon -p trial-utilities -I "$GITHUB_WORKSPACE/tests/fixtures/worldgen/lithosphere/trial.gradle" test --tests '*NativeTrialTest'

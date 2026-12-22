@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "source_audit": "354268bb4e5bc0f8fec84d0145f953db592d9aa1",
+  "expected_router_sha256": "018c885f7354b8262f4a0bf594d166622cb3435e4f3c7138e5273341f64349ed",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "target": "data/infinity_cave/worldgen/noise_settings/overworld.json",
+  "transition": [
+    -64,
+    -48
+  ],
+  "providers": [
+    {
+      "slug": "infinity-cave",
+      "filename": "infinity_cave-0.7-NeoForge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/DEq97NAA/versions/6XJT5mi4/infinity_cave-0.7-NeoForge-1.21.1.jar",
+      "sha512": "e96cb77cf8fb3ff1fa6af7bd08a57e5cad017be3917b91b3ecec781d5886f7c137d84a3e4f3bb90d2d7500e9ff2d678663dea3060fa803e024a439a26a4125a3"
+    },
+    {
+      "slug": "lithosphere",
+      "filename": "lithosphere-1.9.jar",
+      "url": "https://cdn.modrinth.com/data/iv9jp2k9/versions/U5WCfdKO/lithosphere-1.9.jar",
+      "sha512": "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a"
+    },
+    {
+      "slug": "lithostitched",
+      "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+      "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57"
+    },
+    {
+      "slug": "alexs-caves-continued",
+      "filename": "alexscaves-1.1.2-neoforge+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/cO2CvXug/versions/wSeCJMlI/alexscaves-1.1.2-neoforge%2B1.21.1.jar",
+      "sha512": "5682a99122d65df204d76e56795b5d11940fb4a387fe3b605f69086ce9bd7f94887d5b1f7bc3d7aeb709f644360edfc9f29c4cb7d7d016731f92e8bf931e21bc"
+    },
+    {
+      "slug": "codxlib",
+      "filename": "codxlib-1.5.1-neoforge+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/FW5ZWCXm/codxlib-1.5.1-neoforge%2B1.21.1.jar",
+      "sha512": "d3b71224c1514c9b055c3a73e07cc7c4c240b02a99f1e05f8a9d67b1007a56f3b87b2e4a2b3df55760202896b8f550602af8b7bd4cf691a8c73672d28826fc70"
+    }
+  ],
+  "excluded_mod_ids": [
+    "terralith",
+    "mr_clifftree",
+    "clifftree",
+    "tectonic"
+  ],
+  "expected_semantic_sha256": "5f15e4d9985f860e8d1507dcb8b7807226d87f076d1c3d9feb2ebffdae4e7dc5",
+  "terrain": "lithosphere",
+  "a4_run": 48894270161,
+  "a4_artifact": 16581425814
+}

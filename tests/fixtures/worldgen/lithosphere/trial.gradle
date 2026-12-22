@@ -1,0 +1,13 @@
+// Add only the seven checked archives to the pinned Utilities unit-test process.
+gradle.beforeProject { project ->
+    if (project.parent != null) return
+    project.pluginManager.withPlugin('java') {
+        def inputsDir = new File(System.getenv('RUNNER_TEMP'), 'trial-inputs')
+        def checkout = new File(System.getenv('GITHUB_WORKSPACE'))
+        project.sourceSets.test.java.srcDir(new File(checkout, 'tests/fixtures/worldgen/lithosphere'))
+        project.dependencies.add('testRuntimeOnly', project.fileTree(inputsDir) { include '*.jar' })
+        project.tasks.named('test').configure {
+            systemProperty 'trial.contract', new File(checkout,'docs/qa/trials/lithosphere/infinity-compat.json').absolutePath
+        }
+    }
+}
