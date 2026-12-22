@@ -10,6 +10,13 @@ The [November 14 results](../USER-TEST-LEDGER-2026-11-14.md) remain historical. 
 - **Vanilla save** · Look up Iron Ingot in EMI without owning one. Verify R shows Raw Iron smelting and U shows Iron Pickaxe. Try alternative plank and stone materials. Find a diamond without either skip, then use Graduation. Verify one house per player with a full-inventory retry. Check all titles, icons, lines and visible task names.
 - **Skip save** · Without claiming anything else, read each warning and tick both checks. Confirm immediate graduation and no free Vanilla completions or loot. Find a first magic lesson and the Path screen unaided. Claim the Tome and two steaks, one bag color, and a Curio Bag with the 16-coin Bundle budget. Repeat after death, relog and team join. On an upgraded copy check prior log, starter kit, white bag and house receipts for duplicates.
 
+## December 22 · Thaumaturge (#1130, #1087, #431, #274)
+
+Include with the first authorized candidate containing the base provider on both sides. Match the quest source in #1130, chapter, locale and Packwiz hashes to the selected build. The [Atlas](../mod-comprehension/mods/thaumaturge.md) covers 1.1.1 (SHA-1 `4709549ec4f0dc3b185095a8f4f7d30bd8108675`). Recheck changed pins. The 35 lessons require neither Additions nor a starter house. No runtime pass yet.
+
+- **Server and client** · Check the loaded registry, startup and reload logs, all Magic titles, lines, icons and reward stacks. Run the [separate control and survival cases](../mod-comprehension/handoffs/thaumaturge.md#acceptance-on-the-selected-build). Keep the operator control out of the survival save.
+- **Fresh survival** · Compare teammates’ individual crystal pickups, dreams, dust and first scans. Check the research table, Nitor, a jar transfer, the two height discoveries, a cast, altar activation and a floor-to-chest delivery. Verify checkmarks give no research, item tasks leave stacks intact and personal rewards survive Claim All and relog. Check old receipts on an upgraded copy. Record dimension access separately for the elective expedition.
+
 ## December 20 Prism candidate (#431, #274)
 
 Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with the two release pins in this change. No other ready handoff appeared in #975. Preserve the existing roster, pack-owned Lich override and Apotheosis overlays. Check the packaged manifest and JAR hashes against `manifest/first-party-runtime.json` before client testing. Use a fresh disposable world.

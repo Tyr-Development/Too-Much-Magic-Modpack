@@ -14644,6 +14644,746 @@
       "first_log": false,
       "overview": false,
       "icon": "comforts:sleeping_bag_blue"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Dream You Can Hold",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "I sent you looking for magic. You found a pretty rock and went to bed. Excellent work. That last part matters.\n\nBreak a colored crystal cluster in a cave or pick up a dropped Vis Crystal yourself. Sleep in a bed and wake up. Look for a written dream journal in your inventory or at your feet. If a teammate made the discovery, pick up a loose crystal and try another night.\n\nCheck this when you have the journal. Set aside three different crystal aspects for your first batch of dust. Tick the action lessons yourself. Item checks look in your inventory and leave the items with you.",
+      "position": [
+        -24,
+        0
+      ],
+      "icon": "thaumaturge:crystal_aer"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Library in One Book",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:thaumonomicon",
+        "count": 1
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:redstone",
+        "count": 2
+      },
+      "depends": "A Dream You Can Hold",
+      "optional": true,
+      "description": "Use a bowl, flint, redstone dust and three Vis Crystals of different aspects, each in its own crafting slot. Three of the same aspect won’t work. Keep the bowl and flint for another batch.\n\nAfter your dream, use Salis Mundus on a bookshelf. Pick up the Thaumonomicon and right-click it. Open Basics → First Steps. EMI can show a recipe while the book still has a lock on it. Follow your own requirements page.",
+      "position": [
+        -20,
+        0
+      ],
+      "icon": "thaumaturge:thaumonomicon"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Six Sockets and a Lens",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:thaumometer",
+        "count": 1
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:glass",
+        "count": 3
+      },
+      "depends": "A Library in One Book",
+      "optional": true,
+      "description": "Make another Salis Mundus. With First Steps open in your research, use the dust on a crafting table to form an Arcane Workbench. Return to the book and advance the page.\n\nAt the bench put a glass pane in the center and a gold ingot on each of its four sides. Load one crystal of each primal aspect in the six sockets. The Thaumometer takes 20 local vis. Give the aura time to recover if the bench comes up short.",
+      "position": [
+        -16,
+        0
+      ],
+      "icon": "thaumaturge:thaumometer"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Two Desks, One Experiment",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": "Six Sockets and a Lens",
+      "optional": true,
+      "description": "Hold Use with the Thaumometer on something new until the scan finishes. Try paper or a dropped book. A missing component message is a clue. Let’s give you a desk to work it out.\n\nRead Research in the Thaumonomicon. Put two Wood Tables side by side. Each takes three wooden slabs over two outside planks. For eight Glass Phials, place glass blocks at middle left, middle right and bottom center with a clay ball at top center. Combine a phial, black dye and a feather for Scribing Tools. Use them on one table. Check this once the pair opens as a Research Table.",
+      "position": [
+        -12,
+        0
+      ],
+      "icon": "thaumaturge:table_wood"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "What the Lens Missed",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:ink_sac",
+        "count": 3
+      },
+      "depends": "Two Desks, One Experiment",
+      "optional": true,
+      "description": "First Steps needs two Praecantatio and two Cognitio. These come from your personal research pool. You start with points in all six primals. Try combining these pairs at the table and repeat intermediate pairs if needed.\n\nOrdo + Ignis makes Potentia. Add Aer for Praecantatio. Terra + Aqua makes Victus. Mix Victus with Perditio for Mortuus. Victus + Mortuus makes Spiritus. Add Ignis for Cognitio. Scan fresh examples once you know their components.\n\nWhen a later page asks for a theory, carry paper and ink, click the theory and insert the note at the table. Connect all the outer symbols using neighbors related as component and compound. Right-click the solved note. For now, check this when First Steps is complete.",
+      "position": [
+        -8,
+        0
+      ],
+      "icon": "thaumaturge:scribing_tools"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Cauldron with Ambition",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:coal",
+        "count": 3
+      },
+      "depends": "What the Lens Missed",
+      "optional": true,
+      "description": "Open Discovering Alchemy. For Alkimia combine Praecantatio with Aqua. Save two Alkimia and two Aqua for the page. Use Salis Mundus on an empty cauldron when the book asks for your Crucible. Advance the page again.\n\nPut fire or lava under the Crucible, fill it with water and wait for bubbles. Use a fireproof work area away from your house. Check this when it boils. Keep the first batch separate from every other experiment.",
+      "position": [
+        -4,
+        0
+      ],
+      "icon": "thaumaturge:crucible"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Light That Boils Water",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:nitor_yellow",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "description": "I’d like a light that keeps the next pot boiling. Read the Yellow Nitor recipe in Discovering Alchemy.\n\nIn a fresh bubbling Crucible add one coal or charcoal for 10 Potentia and 10 Ignis, then two torches for 10 Lux. Drop in one glowstone dust LAST. Collect the Yellow Nitor before placing it beneath the pot.\n\nIf the catalyst dissolves, stop and check your research and the aspect amounts. Adding more glowstone to a failed batch makes a very expensive soup.",
+      "position": [
+        0,
+        3
+      ],
+      "icon": "thaumaturge:nitor_yellow"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Save the Last Drop",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:nugget_quartz",
+        "count": 1
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:quartz",
+        "count": 3
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "description": "Open Basic Alchemy. You can practice with Yellow Nitor first or go straight to recovery. Craft a piece of quartz into nine Quartz Slivers. Keep the slivers in hand for this task, then try a single-aspect batch in the bubbling Crucible.\n\nEach sliver can bind two matching points of essentia into one Vis Crystal. For example, a torch supplies five Lux. Two slivers can recover four of those points. Watch the water level. A sneak-click with an empty hand dumps the residue into your surroundings.",
+      "position": [
+        0,
+        0
+      ],
+      "icon": "thaumaturge:nugget_quartz"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Better Kind of Coal",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:alumentum",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:charcoal",
+        "count": 4
+      },
+      "depends": "Save the Last Drop",
+      "optional": true,
+      "description": "Open Alumentum under Alchemy and pay the research cost. Prepare 10 Ignis, 10 Potentia and 5 Perditio in a fresh Crucible. One coal supplies the first two. Scan your Perditio source before adding it.\n\nUse a second coal as the catalyst and catch the Alumentum. Try one as furnace fuel. Save some ordinary coal and visit Brass Before Thaumium before starting Essentia Smelting.",
+      "position": [
+        4,
+        0
+      ],
+      "icon": "thaumaturge:alumentum"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Brass Before Thaumium",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:ingot_brass",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:flint",
+        "count": 3
+      },
+      "depends": "Save the Last Drop",
+      "optional": true,
+      "description": "Open Alchemical Metallurgy. One flint supplies the five Instrumentum you need. Dissolve it, then use a copper ingot as the catalyst. Pick up the Alchemical Brass Ingot and return to the page.\n\nIf a component is unfamiliar, open Aspects of Magic. Terra + Ordo makes Metallum. Combine Metallum with Potentia for Instrumentum. Brass opens a path toward Artifice as well as the next metal.",
+      "position": [
+        4,
+        5
+      ],
+      "icon": "thaumaturge:ingot_brass"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Metal in the Stone",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:ingot_thaumium",
+        "count": 1
+      },
+      "reward": {
+        "xp": 14,
+        "item": "minecraft:clay_ball",
+        "count": 4
+      },
+      "depends": "Brass Before Thaumium",
+      "optional": true,
+      "description": "On the next Alchemical Metallurgy page, prepare five Praecantatio and five Terra. Add an iron ingot last. Carry the Thaumium Ingot and complete the requested theory at your Research Table.\n\nLook at Metal Purification next. For an iron trial use five Metallum and five Ordo with raw iron as the catalyst. Smelt the cluster and compare the yield. Keep a plain sample for comparison.",
+      "position": [
+        8,
+        8
+      ],
+      "icon": "thaumaturge:ingot_thaumium"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Six Colors, Then Ten",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:smelter_basic",
+        "count": 1
+      },
+      "reward": {
+        "xp": 16,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "prerequisites": [
+        "A Better Kind of Coal",
+        "Brass Before Thaumium"
+      ],
+      "description": "Complete Alumentum and advance Alchemical Metallurgy through brass. Essentia Smelting asks you to hand in six primal crystals, then ten more. These are spent. Keep spares for the bench.\n\nUse the sliver method for Vacuos, Lux, Motus, Gelum, Vitreus, Metallum, Victus, Mortuus, Potentia and Permutatio. Match the aspect on each crystal to the book. Craft the Essentia Smeltery at the bench when its page opens. Keep it in hand before placing it, then finish the research.",
+      "position": [
+        8,
+        0
+      ],
+      "icon": "thaumaturge:smelter_basic"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "One Jar per Aspect",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:jar_normal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:glass_pane",
+        "count": 8
+      },
+      "depends": "Six Colors, Then Ten",
+      "optional": true,
+      "description": "Set an Arcane Alembic directly on top of the Essentia Smeltery. Add fuel and a single scanned material. See Essentia Smelting for the stack. Watch one aspect collect overhead. Stack another alembic if you need to separate a second kind.\n\nOpen Warded Jars. Make a Warded Jar with glass panes and a wooden slab at the bench. Use the jar on the alembic to transfer its contents. Label it. A Glass Phial moves ten units at a time. Reserve a full phial of Aer for Infusion.",
+      "position": [
+        12,
+        0
+      ],
+      "icon": "thaumaturge:jar_normal"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Which Way Does It Flow?",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:tube",
+        "count": 1
+      },
+      "reward": {
+        "xp": 14,
+        "item": "minecraft:glass",
+        "count": 4
+      },
+      "depends": "One Jar per Aspect",
+      "optional": true,
+      "description": "Essentia Tubes asks for four full phials. Prepare ten units each of Vitium, Vinculum, Alienis and Alkimia in separate phials for the hand-in. Finish the page and make a tube.\n\nConnect an alembic to one matching destination first. Check the line with an Essentia Resonator. If competing jars pull against each other, isolate one branch with a valve or filter. Add an Essentia Centrifuge when you want component aspects back.",
+      "position": [
+        16,
+        0
+      ],
+      "icon": "thaumaturge:tube"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Crucible with a Memory",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "Which Way Does It Flow?",
+      "optional": true,
+      "description": "Follow Essentia Centrifuge and the thaumium smeltery upgrade to Alchemical Automation. Use the diagram in that entry. Stack two Alchemical Constructs vertically on a heated Crucible and apply Salis Mundus. The Thaumatorium still needs heat, but you can retire the water bucket.\n\nInsert a catalyst, choose a known formula, supply its essentia through tubes and put an inventory at the front. Check this after collecting a result. A Mnemonic Matrix adds two more formula slots. Advanced Essentia Transport opens after Infusion as well.",
+      "position": [
+        20,
+        0
+      ],
+      "icon": "thaumaturge:thaumatorium"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Chest That Catches",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:hungry_chest",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:hopper",
+        "count": 1
+      },
+      "depends": "Brass Before Thaumium",
+      "optional": true,
+      "description": "In Discovering Artifice, look for Sensus and Machina. Try scanning lapis and a clock. At your desk, Aer + Spiritus makes Sensus. Aer + Ordo makes Motus. Motus + Instrumentum makes Machina.\n\nFinish the page, then open Hungry Chest. Bring a wooden chest and hopper for the hand-in. Make the Hungry Chest at the bench. Place it and toss a single spare item nearby. Check inside before trusting it with your valuables. I’ve met less discerning adventurers.",
+      "position": [
+        8,
+        12
+      ],
+      "icon": "thaumaturge:hungry_chest"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Long Way Up",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:iron_nugget",
+        "count": 5
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "description": "After Discovering Alchemy, start Discovering Auromancy BEFORE you travel. Its first page listens for a visit within the lowest ten blocks and another above two fifths of the world’s build ceiling.\n\nIn an ordinary Overworld, aim for Y -55 or lower and Y 129 or higher. Find safe footing and wait for each discovery. Either order works. Check this after both appear in the book.",
+      "position": [
+        0,
+        -5
+      ],
+      "icon": "thaumaturge:wand_cap_iron"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Six Little Reservoirs",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:wand",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:stick",
+        "count": 4
+      },
+      "depends": "A Long Way Up",
+      "optional": true,
+      "description": "The wand page of Discovering Auromancy shows the diagonal assembly. Make two Iron Caps, each with three iron nuggets above two outside nuggets. Put a wooden stick between the opposite caps. Carry the finished wand and advance your research.\n\nWith the focus slot empty, hold Use away from a node. Watch the six primal reserves fill slowly. The wood core holds 25 of each. Pointing at a safe node draws directly from it instead.",
+      "position": [
+        4,
+        -5
+      ],
+      "icon": "thaumaturge:wand"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Leave a Little Magic",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": "Six Little Reservoirs",
+      "optional": true,
+      "description": "Read Auras and Nodes before tapping anything. If loose items rush toward a point in the air, retreat. A hungry node can pull you in, hurt you and eat blocks. I would move the workshop.\n\nStop drawing while the node has reserves. After Basic Auromancy, compare the Greatwood core and gold caps. Follow Advanced Node Tapping to Node Preserver. Plain wood and iron are too crude for that safeguard. Crouching can override it.\n\nCheck this once you have charged safely. Later, follow Recharge Pedestal to Workbench Charger or Node Stabilizer to Node in a Jar. Check the glass shell diagram and wand cost before trying to move a node.",
+      "position": [
+        8,
+        -10
+      ],
+      "icon": "thaumaturge:arcane_workbench_charger"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Crystal with Room to Think",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:focus_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 14,
+        "item": "minecraft:glass",
+        "count": 4
+      },
+      "depends": "Six Little Reservoirs",
+      "optional": true,
+      "description": "In Basic Auromancy, open the Blank Lesser Focus recipe. Choose ingredients by their scanned aspects. Prepare 20 Vitreus, 10 Praecantatio and 5 Auram in the Crucible. Praecantatio + Aer teaches Auram at your table. Try scanning amethyst once you know its components.\n\nThe catalyst must be an Ordo Vis Crystal. Catch the blank and advance the book before trying the next experiment.",
+      "position": [
+        8,
+        -5
+      ],
+      "icon": "thaumaturge:focus_1"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "My First Singed Sleeve",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:baked_potato",
+        "count": 4
+      },
+      "depends": "A Crystal with Room to Think",
+      "optional": true,
+      "description": "After the blank focus page, Basic Auromancy checks for actual fire damage. Have water and a clear escape ready. If you already took a hit earlier, look at the current page before trying again.\n\nBuild the Focal Manipulator from the book’s Stone Table and Vis Resonator recipe. Reserve Terra and Aqua crystals and 100 vis. Insert the blank and select Root → Touch → Fire. Supply the displayed crystals, aura and experience, then finish the imprint.\n\nBind Change Wand Focus in Controls. Hold that binding with the wand, select the focus and use the wand on a close target away from anything flammable. Sneak with the binding to remove it. Check this after a successful cast.",
+      "position": [
+        12,
+        -5
+      ],
+      "icon": "thaumaturge:focal_manipulator"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "An Altar in Balance",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": "One Jar per Aspect",
+      "optional": true,
+      "description": "For Discovering Infusion, find Auram and Praecantatio. Read Basic Infusion. Bring stone, a feather and a full phial of Aer to Infusion. Have jars ready. Make the Runic Matrix with Arcane Stone Bricks in the four corners and Nitor in the center, all six primal crystals and 150 vis.\n\nOpen the diagram. Center an Arcane Pedestal on a 3×3 floor. Stack two Arcane Stone blocks at each corner. Suspend the matrix over the pedestal with one block of air between them. Use Salis Mundus to form the pillars.\n\nActivate the matrix with a wand. Add outer pedestals in opposite pairs. Keep the candles balanced too. Check this once the altar is active. An unbalanced infusion can throw ingredients and hurt people. I prefer an empty room for the first attempt.",
+      "position": [
+        16,
+        -5
+      ],
+      "icon": "thaumaturge:infusion_matrix"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "One Focus, Four Offerings",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:focus_2",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": "An Altar in Balance",
+      "optional": true,
+      "description": "Finish Basic Auromancy and Infusion. Open Advanced Foci and make a spare blank Lesser Focus for the center pedestal. I’d like you to keep your working spell.\n\nPlace two quicksilver gems, a diamond and an ender pearl on four outer pedestals. Bring jars totaling 25 Praecantatio and 50 Ordo close to the altar. Start the infusion with your wand. Watch for missing offerings or an empty jar if it stalls.\n\nPick up the new blank before taking it to the Focal Manipulator. Look up Infusion Stabilization before your next ambitious project.",
+      "position": [
+        20,
+        -5
+      ],
+      "icon": "thaumaturge:focus_2"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Boots Made for Exploring",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:traveller_boots",
+        "count": 1
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": "An Altar in Balance",
+      "optional": true,
+      "description": "Follow Recharge Pedestal and Infusion to Boots of the Traveler. Discover Motus and earn an Infusion theory. The book checks your travel statistics periodically. Walk over 1,600 blocks, sprint over 800, swim over 80 and jump more than 500 times.\n\nCenter leather boots on the altar. Arrange two Aer crystals, two Enchanted Fabric, a feather and a fish outside. Stock 100 Volatus and 100 Motus. Pick up the finished pair, put them on and take a run. Look for the elemental tools next.",
+      "position": [
+        20,
+        -10
+      ],
+      "icon": "thaumaturge:traveller_boots"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Mind of Its Own",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 16,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": "Six Colors, Then Ten",
+      "optional": true,
+      "description": "Open all three discoveries for Artifice, Auromancy and Infusion. Scan an iron or snow golem. Follow Discovering Golemancy to Basic Golemancy. Clockwork Minds also needs Essentia Smelting and Hedge Alchemy. Follow all three Hedge pages, from tallow and leather through the lava bucket.\n\nDiscover Cognitio and Victus. Prepare Artifice and Golemancy theories. When the Golem Press diagram appears, face a 2×2 floor. Put a cauldron and anvil in the back row. Put an upward piston and a Stone Table in front. Add iron bars above the piston.\n\nUse Salis Mundus on the assembly. Check this once the press opens.",
+      "position": [
+        12,
+        5
+      ],
+      "icon": "thaumaturge:golem_builder"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Some Assembly Required",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:golem",
+        "count": 1
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:red_dye",
+        "count": 3
+      },
+      "depends": "A Mind of Its Own",
+      "optional": true,
+      "description": "Choose a mind, body and limbs at the Golem Press. Start with a simple worker capable of carrying items. Compare the traits with the requirements in Control Seals before spending anything.\n\nBring every part shown on the right, start the job and supply Machina through the lower ports. Budget two units per trait. Take the finished golem into your inventory before placing it near the work area.",
+      "position": [
+        16,
+        5
+      ],
+      "icon": "thaumaturge:golem"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "From Floor to Chest",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:barrel",
+        "count": 1
+      },
+      "depends": "Some Assembly Required",
+      "optional": true,
+      "description": "Follow Control Seals to Collect and Store. Make two Blank Seals. Use one with 10 Desiderium for Collect and the other with 10 Aversio for Store.\n\nPlace Collect by a clear patch of floor. Mount Store directly on a chest. On a wall it can leave the goods on the ground. Hold the Golemancer’s Bell to see your seals and inspect their areas and filters.\n\nDrop a stick. Check this once you find that stick inside the chest. If it stays on the floor, compare the worker’s traits and color with the seals and clear a path between them.",
+      "position": [
+        20,
+        5
+      ],
+      "icon": "thaumaturge:seal_pickup"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Let the Workshop Work",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:carrot",
+        "count": 6
+      },
+      "depends": "From Floor to Chest",
+      "optional": true,
+      "description": "Give that worker a second job. Try Harvest beside a small crop plot or use Empty to move supplies from an input chest. Adjust the areas and priorities with the bell. Keep input and output separate or your golem may spend eternity relocating a single carrot.\n\nCheck this once you have seen two jobs finish without your help. For requests instead of routine deliveries, explore Provide and stocking. For excavation, study Infusion, Basic Turret and Break before building an Arcane Bore. Aim it well away from your house.",
+      "position": [
+        24,
+        5
+      ],
+      "icon": "thaumaturge:golem_bell"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "When the Air Goes Wrong",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "description": "Use the Thaumometer to inspect the air around your Crucible. Lost essentia can raise local flux. Stop the loss first. Move sensitive work if the area gets dangerous. Read Flux Cleanup when it opens.\n\nA Flux Condenser needs a lattice above it, essentia other than Vitium through the sides and a way to drain its output. Check for clogged filters. A Flux Scrubber spends Aer vis on physical goo and gas within 16 blocks. Spreading taint calls for finding its seeds and clearing the growth too.\n\nCheck this once you have inspected your work area. Please don’t create a disaster for the sake of a checkmark.",
+      "position": [
+        -4,
+        6
+      ],
+      "icon": "thaumaturge:flux_scrubber"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Price You Keep",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:honey_bottle",
+        "count": 2
+      },
+      "depends": "When the Air Goes Wrong",
+      "optional": true,
+      "description": "Flux stays in the area. Warp travels with you. Look for warnings on forbidden research before you commit. Temporary warp fades. Purifying Bath Salts can give you relief and Sanity Soap can reduce ordinary warp. Permanent warp stays.\n\nCheck this when you understand the cost. You can stop here and keep using your workshop. The Crimson Trail leads to research that asks you to live with those consequences.",
+      "position": [
+        -4,
+        11
+      ],
+      "icon": "thaumaturge:sanity_soap"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Closing a Wound",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": "When the Air Goes Wrong",
+      "optional": true,
+      "description": "If a rift appears, move workers and storage away. Scan it from a distance. Study Closing Flux Rifts before taking a Causality Collapser near one. Clear the area first. The collapse itself can do damage.\n\nCheck this after a safe closure. Void Seeds depend on the rift. You can follow the Crimson Trail with a seed found elsewhere. A Void Siphon comes later, after Void Seeds and Infusion.",
+      "position": [
+        0,
+        6
+      ],
+      "icon": "thaumaturge:causality_collapser"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Crimson Trail",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:void_seed",
+        "count": 1
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:gold_nugget",
+        "count": 8
+      },
+      "depends": "A Price You Keep",
+      "optional": true,
+      "description": "Scan a Crimson Knight or Cleric. Recover the cult’s book and bring it to The Crimson Rites page. Find a Void Seed from a rift, pick it up and scan it. You don’t have to close that rift yourself.\n\nDelving into the Eldritch also needs Auromancy. Finish Metallurgy and the theories on Void Seeds to work void metal. Follow the research warnings. The next discovery can trigger during a warp event when ordinary and permanent warp together exceed 50. Temporary warp alone won’t get you there.",
+      "position": [
+        0,
+        11
+      ],
+      "icon": "thaumaturge:void_seed"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Four Eyes on the Door",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:eldritch_eye",
+        "count": 1
+      },
+      "reward": {
+        "xp": 22,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "The Crimson Trail",
+      "optional": true,
+      "description": "Follow Void Seeds and the major warp discovery into the Oculus theory. Infuse an Eye of Ender with a Void Seed and a gold ingot. Each eye takes 64 Alienis and 16 each of Vacuos, Tenebrae and Motus. The quest sees the first eye. The altar needs four.\n\nFind a cult altar with its node intact. Pack food, blocks, light and a charged wand. Check that you can travel to another dimension. Set the four eyes, use your wand on the altar and stay within eight blocks. If the channel fails, check the node, local vis and whether the gate is already in use.",
+      "position": [
+        0,
+        16
+      ],
+      "icon": "thaumaturge:eldritch_eye"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Maze Remembers",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 24,
+        "item": "minecraft:torch",
+        "count": 24
+      },
+      "depends": "Four Eyes on the Door",
+      "optional": true,
+      "description": "Mark the entrance to the Outer Lands. Scan unfamiliar stone and glowing crust for Outer Revelations. Leave a trail of lights as you explore. I’m counting on you to find the way back.\n\nFollow the Outer Lands entry in your book. Find the key reliquary and defeat its guardians. Take its Runed Tablet to the boss lock in this same maze. A tablet from another expedition won’t fit. Check this when you open the lock. The encounter needs a difficulty above Peaceful.",
+      "position": [
+        5,
+        16
+      ],
+      "icon": "thaumaturge:runed_tablet"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Bring the Sky Home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:experience_bottle",
+        "count": 6
+      },
+      "depends": "The Maze Remembers",
+      "optional": true,
+      "description": "Stay in the hall and help defeat the guardian. The boss reliquary checks each adventurer’s participation. Have everyone collect their own loot before leaving through the victory rift.\n\nCheck this when you are home with a Primordial Pearl. Look up Primordial Pearls and Greater Foci before you spend it. I remember when you brought me a rock and a dream. Now you can fit a piece of another world in your pocket.",
+      "position": [
+        10,
+        16
+      ],
+      "icon": "thaumaturge:primordial_pearl"
     }
   ]
 }

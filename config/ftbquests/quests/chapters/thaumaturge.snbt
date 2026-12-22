@@ -1,0 +1,592 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "thaumaturge"
+	group: "544D103000000000"
+	icon: { id: "thaumaturge:thaumonomicon" }
+	id: "544D113002000000"
+	images: [
+		{
+			id: "544D113007000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 0.0d
+			y: 3.0d
+			width: 53.0d
+			height: 53.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 25
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D113003000001"
+			icon: { id: "thaumaturge:crystal_aer" }
+			shape: "hexagon"
+			optional: true
+			rewards: [
+				{ id: "544D113005000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D113006000001", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D113004000001", type: "checkmark" }
+			]
+			x: -24.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000002"
+			icon: { id: "thaumaturge:thaumonomicon" }
+			dependencies: ["544D113003000001"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000002", type: "xp", xp: 8, team_reward: false }
+				{ id: "544D113006000002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000002", type: "item", item: { id: "thaumaturge:thaumonomicon", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -20.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000003"
+			icon: { id: "thaumaturge:thaumometer" }
+			dependencies: ["544D113003000002"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D113006000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000003", type: "item", item: { id: "thaumaturge:thaumometer", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -16.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000004"
+			icon: { id: "thaumaturge:table_wood" }
+			dependencies: ["544D113003000003"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000004", type: "xp", xp: 8, team_reward: false }
+				{ id: "544D113006000004", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000004", type: "checkmark" }
+			]
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000005"
+			icon: { id: "thaumaturge:scribing_tools" }
+			dependencies: ["544D113003000004"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000005", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D113006000005", type: "item", item: { id: "minecraft:ink_sac", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000005", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000006"
+			icon: { id: "thaumaturge:crucible" }
+			dependencies: ["544D113003000005"]
+			shape: "hexagon"
+			optional: true
+			rewards: [
+				{ id: "544D113005000006", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D113006000006", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D113004000006", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000007"
+			icon: { id: "thaumaturge:nitor_yellow" }
+			dependencies: ["544D113003000006"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000007", type: "xp", xp: 12, team_reward: false }
+				{ id: "544D113006000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000007", type: "item", item: { id: "thaumaturge:nitor_yellow", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "544D113003000008"
+			icon: { id: "thaumaturge:nugget_quartz" }
+			dependencies: ["544D113003000006"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000008", type: "xp", xp: 8, team_reward: false }
+				{ id: "544D113006000008", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000008", type: "item", item: { id: "thaumaturge:nugget_quartz", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000009"
+			icon: { id: "thaumaturge:alumentum" }
+			dependencies: ["544D113003000008"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000009", type: "xp", xp: 12, team_reward: false }
+				{ id: "544D113006000009", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000009", type: "item", item: { id: "thaumaturge:alumentum", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D11300300000A"
+			icon: { id: "thaumaturge:ingot_brass" }
+			dependencies: ["544D113003000008"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500000A", type: "xp", xp: 12, team_reward: false }
+				{ id: "544D11300600000A", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400000A", type: "item", item: { id: "thaumaturge:ingot_brass", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "544D11300300000B"
+			icon: { id: "thaumaturge:ingot_thaumium" }
+			dependencies: ["544D11300300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500000B", type: "xp", xp: 14, team_reward: false }
+				{ id: "544D11300600000B", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400000B", type: "item", item: { id: "thaumaturge:ingot_thaumium", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "544D11300300000C"
+			icon: { id: "thaumaturge:smelter_basic" }
+			dependencies: ["544D113003000009", "544D11300300000A"]
+			shape: "gear"
+			optional: true
+			rewards: [
+				{ id: "544D11300500000C", type: "xp", xp: 16, team_reward: false }
+				{ id: "544D11300600000C", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D11300400000C", type: "item", item: { id: "thaumaturge:smelter_basic", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D11300300000D"
+			icon: { id: "thaumaturge:jar_normal" }
+			dependencies: ["544D11300300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500000D", type: "xp", xp: 12, team_reward: false }
+				{ id: "544D11300600000D", type: "item", item: { id: "minecraft:glass_pane", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400000D", type: "item", item: { id: "thaumaturge:jar_normal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D11300300000E"
+			icon: { id: "thaumaturge:tube" }
+			dependencies: ["544D11300300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500000E", type: "xp", xp: 14, team_reward: false }
+				{ id: "544D11300600000E", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400000E", type: "item", item: { id: "thaumaturge:tube", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "544D11300300000F"
+			icon: { id: "thaumaturge:thaumatorium" }
+			dependencies: ["544D11300300000E"]
+			shape: "gear"
+			optional: true
+			rewards: [
+				{ id: "544D11300500000F", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D11300600000F", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D11300400000F", type: "checkmark" }
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			id: "544D113003000010"
+			icon: { id: "thaumaturge:hungry_chest" }
+			dependencies: ["544D11300300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000010", type: "xp", xp: 12, team_reward: false }
+				{ id: "544D113006000010", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000010", type: "item", item: { id: "thaumaturge:hungry_chest", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "544D113003000011"
+			icon: { id: "thaumaturge:wand_cap_iron" }
+			dependencies: ["544D113003000006"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000011", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D113006000011", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 5, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000011", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			id: "544D113003000012"
+			icon: { id: "thaumaturge:wand" }
+			dependencies: ["544D113003000011"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000012", type: "xp", xp: 12, team_reward: false }
+				{ id: "544D113006000012", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000012", type: "item", item: { id: "thaumaturge:wand", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			id: "544D113003000013"
+			icon: { id: "thaumaturge:arcane_workbench_charger" }
+			dependencies: ["544D113003000012"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000013", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D113006000013", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000013", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -10.0d
+		}
+		{
+			id: "544D113003000014"
+			icon: { id: "thaumaturge:focus_1" }
+			dependencies: ["544D113003000012"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000014", type: "xp", xp: 14, team_reward: false }
+				{ id: "544D113006000014", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000014", type: "item", item: { id: "thaumaturge:focus_1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			id: "544D113003000015"
+			icon: { id: "thaumaturge:focal_manipulator" }
+			dependencies: ["544D113003000014"]
+			shape: "hexagon"
+			optional: true
+			rewards: [
+				{ id: "544D113005000015", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D113006000015", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D113004000015", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			id: "544D113003000016"
+			icon: { id: "thaumaturge:infusion_matrix" }
+			dependencies: ["544D11300300000D"]
+			shape: "hexagon"
+			optional: true
+			rewards: [
+				{ id: "544D113005000016", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D113006000016", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D113004000016", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -5.0d
+		}
+		{
+			id: "544D113003000017"
+			icon: { id: "thaumaturge:focus_2" }
+			dependencies: ["544D113003000016"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000017", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D113006000017", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000017", type: "item", item: { id: "thaumaturge:focus_2", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -5.0d
+		}
+		{
+			id: "544D113003000018"
+			icon: { id: "thaumaturge:traveller_boots" }
+			dependencies: ["544D113003000016"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000018", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D113006000018", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000018", type: "item", item: { id: "thaumaturge:traveller_boots", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -10.0d
+		}
+		{
+			id: "544D113003000019"
+			icon: { id: "thaumaturge:golem_builder" }
+			dependencies: ["544D11300300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000019", type: "xp", xp: 16, team_reward: false }
+				{ id: "544D113006000019", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000019", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			id: "544D11300300001A"
+			icon: { id: "thaumaturge:golem" }
+			dependencies: ["544D113003000019"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500001A", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D11300600001A", type: "item", item: { id: "minecraft:red_dye", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400001A", type: "item", item: { id: "thaumaturge:golem", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			id: "544D11300300001B"
+			icon: { id: "thaumaturge:seal_pickup" }
+			dependencies: ["544D11300300001A"]
+			shape: "gear"
+			optional: true
+			rewards: [
+				{ id: "544D11300500001B", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D11300600001B", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D11300400001B", type: "checkmark" }
+			]
+			x: 20.0d
+			y: 5.0d
+		}
+		{
+			id: "544D11300300001C"
+			icon: { id: "thaumaturge:golem_bell" }
+			dependencies: ["544D11300300001B"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500001C", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D11300600001C", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400001C", type: "checkmark" }
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			id: "544D11300300001D"
+			icon: { id: "thaumaturge:flux_scrubber" }
+			dependencies: ["544D113003000006"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500001D", type: "xp", xp: 8, team_reward: false }
+				{ id: "544D11300600001D", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400001D", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D11300300001E"
+			icon: { id: "thaumaturge:sanity_soap" }
+			dependencies: ["544D11300300001D"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500001E", type: "xp", xp: 8, team_reward: false }
+				{ id: "544D11300600001E", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400001E", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 11.0d
+		}
+		{
+			id: "544D11300300001F"
+			icon: { id: "thaumaturge:causality_collapser" }
+			dependencies: ["544D11300300001D"]
+			optional: true
+			rewards: [
+				{ id: "544D11300500001F", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D11300600001F", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D11300400001F", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D113003000020"
+			icon: { id: "thaumaturge:void_seed" }
+			dependencies: ["544D11300300001E"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000020", type: "xp", xp: 18, team_reward: false }
+				{ id: "544D113006000020", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000020", type: "item", item: { id: "thaumaturge:void_seed", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			id: "544D113003000021"
+			icon: { id: "thaumaturge:eldritch_eye" }
+			dependencies: ["544D113003000020"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000021", type: "xp", xp: 22, team_reward: false }
+				{ id: "544D113006000021", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000021", type: "item", item: { id: "thaumaturge:eldritch_eye", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			id: "544D113003000022"
+			icon: { id: "thaumaturge:runed_tablet" }
+			dependencies: ["544D113003000021"]
+			optional: true
+			rewards: [
+				{ id: "544D113005000022", type: "xp", xp: 24, team_reward: false }
+				{ id: "544D113006000022", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 24, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D113004000022", type: "checkmark" }
+			]
+			x: 5.0d
+			y: 16.0d
+		}
+		{
+			id: "544D113003000023"
+			icon: { id: "thaumaturge:primordial_pearl" }
+			dependencies: ["544D113003000022"]
+			shape: "octagon"
+			optional: true
+			rewards: [
+				{ id: "544D113005000023", type: "xp", xp: 30, team_reward: false }
+				{ id: "544D113006000023", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.8d
+			tasks: [
+				{ id: "544D113004000023", type: "checkmark" }
+			]
+			x: 10.0d
+			y: 16.0d
+		}
+	]
+}
