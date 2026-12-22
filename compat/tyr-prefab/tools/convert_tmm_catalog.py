@@ -17,7 +17,7 @@ builder=importlib.util.module_from_spec(spec); spec.loader.exec_module(builder)
 def run(output):
     if output.exists(): raise FileExistsError(output)
     # Preserve source IDs, current approved generators and canonical choice titles.
-    _,houses=builder.load_catalog()
+    _,houses=builder.load_catalog(native=True)
     meta=json.loads(Path(__file__).with_name("tmm-house-anchors.json").read_text())
     choices={x["house"]:x["title"] for x in json.loads((ROOT/"manifest/starter_home_choices.json").read_text())["choices"]}
     kits=json.loads((DONORS/"starter-kits.json").read_text())
@@ -43,7 +43,7 @@ def run(output):
                     bottomLadder=relative(policy["templateBottomLadder"]),
                     ladderFacing=policy["ladderFacing"],includeChest=False)
             reports.append(dict(id=key,**report,anchor_evidence=anchor["evidence"]))
-        if len(entries)!=18 or sum(x["expanded_bytes"] for x in reports)>192*1024*1024:
+        if len(entries)!=len(houses) or sum(x["expanded_bytes"] for x in reports)>192*1024*1024:
             raise ValueError("Catalog limit exceeded")
         (config/"houses.json").write_text(json.dumps(dict(schema=1,houses=entries),indent=2)+"\n")
         (dest/"conversion-report.json").write_text(json.dumps(dict(status="OFFLINE_CONVERSION_ONLY",houses=reports,

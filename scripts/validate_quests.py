@@ -616,7 +616,10 @@ def main() -> None:
     housing = json.loads((ROOT / "manifest/starter_home_choices.json").read_text(encoding="utf-8"))
     ensure(housing["quest_id"] == "544D309000100001", "Wrong housing quest")
     entries = housing["choices"]
-    expected_houses = ["generic","adventurers_inn","arcane_forge","arcane_sanctum","castaways_retreat","celestial_observatory","chromatic_manor","dark_citadel","dwarven_foundry","elven_garden","farmers_homestead","hearthkeeper","mages_academy","summoners_lodge","sanguine_temple","spirit_shrine","witch_cottage","witchs_manor","wizards_tower"]
+    legacy_houses = ["generic","adventurers_inn","arcane_forge","arcane_sanctum","castaways_retreat","celestial_observatory","chromatic_manor","dark_citadel","dwarven_foundry","elven_garden","farmers_homestead","hearthkeeper","mages_academy","summoners_lodge","sanguine_temple","spirit_shrine","witch_cottage","witchs_manor","wizards_tower"]
+    catalog = json.loads((ROOT / "config/tyr_prefab/houses.json").read_text())["houses"]
+    expected_houses = ["generic"] + [row["id"].removeprefix("tmm:") for row in catalog]
+    ensure(expected_houses[:len(legacy_houses)] == legacy_houses, "Legacy housing order changed")
     ensure([x["house"] for x in entries] == expected_houses, "Wrong housing choices or order")
     table_id = housing["table_id"]
     reward_id = housing["reward_id"]
@@ -626,18 +629,20 @@ def main() -> None:
     ensure(housing_quest.count(choice) == 1, "Missing personal housing choice")
     table = (ROOT / "config/ftbquests/quests/reward_tables/starter_homes.snbt").read_text(encoding="utf-8")
     table_ids = [table_id] + [x["id"] for x in entries]
-    ensure(len(set(table_ids)) == 20 and not set(table_ids) & global_ids, "Housing table ID collision")
+    ensure(len(set(table_ids)) == len(entries) + 1 and not set(table_ids) & global_ids, "Housing table ID collision")
     ensure(all(re.fullmatch(r"[0-7][0-9A-F]{15}", ident) for ident in table_ids), "Invalid housing IDs")
     ensure(f'id: "{table_id}"' in table and "loot_size: 1" in table, "Housing table format")
-    ensure(table.count('type: "command"') == 19, "Housing must have exactly 19 choices")
+    ensure(table.count('type: "command"') == len(entries), "Wrong housing command count")
     for entry in entries:
-        line = (f'{{ id: "{entry["id"]}", type: "command", command: "tmmhome reward {entry["house"]}", '
+        # Progression accepts only legacy names. New houses use the native selector.
+        suffix = " " + entry["house"] if entry["house"] in legacy_houses else ""
+        line = (f'{{ id: "{entry["id"]}", type: "command", command: "tmmhome reward{suffix}", '
                 f'permission_level: 2, team_reward: false, icon: {{ id: "{entry["icon"]}" }} }}')
         ensure(table.count(line) == 1, f"Invalid housing entry: {entry['house']}")
         ensure(f'reward.{entry["id"]}.title:' in lang_text, "Missing housing choice translation")
     ensure(f'reward.{reward_id}.title:' in lang_text and f'reward_table.{table_id}.title:' in lang_text,
            "Missing housing reward/table title")
-    print("PASS: 19 personal graduation choices with stable IDs and trusted reward commands")
+    print(f"PASS: {len(entries)} personal graduation choices with stable IDs and trusted reward commands")
     print("PASS: Theurgy 20-node/5-panel layout and stable dependency/reward IDs validated")
     print(f"PASS: five groups, {len(chapters)} chapters, {len(all_blocks)} quests; all give XP; explicit XP-only exceptions; others grant fixed items or justified coin")
     print("PASS: shared item criteria restricted to intentional copper/iron/emerald/diamond sales; no item reward completes a task")
