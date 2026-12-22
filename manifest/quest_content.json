@@ -4,18 +4,18 @@
   "rules": {
     "each_quest_requires": "Positive XP and meaningful items/approved coins except narrowly scoped Ars orientation, which gives five XP only.",
     "reward_shortcuts": "no fixed item reward equals another authored item criterion; shop purchases intentionally bypass bad-luck but cannot bypass progression locks",
-    "criteria_reuse": "Never duplicate an objective by accident; eight explicitly designated copper/iron/emerald/diamond sale-tier item IDs are intentionally reused with different counts and item consumption.",
+    "criteria_reuse": "Eight commodity IDs have consuming sale tiers. Material lessons use non-consuming filters or personal vanilla advancements.",
     "overview_placeholders": "until authored, minimal paper + XP checkmark rewards",
     "progression_chapters": "56 authored progression quests; Skills & Factions replaces stale Pufferfish skill guidance and owns class and transformation orientation.",
-    "onboarding": "Seven added Getting Started quests beyond iron, guiding first spell/ritual and exploration; no specific magical school required.",
+    "onboarding": "Information owns the personal supplies and graduation. Vanilla is optional. First magic has no survival prerequisite.",
     "new_tips": "Four optional practical Tips: Scriptor fuel-free automatic smelting, Occultism/Mahou ore processing, broom alternatives, and Vengeance Pickaxe.",
     "ars_pilot": "82-node Ars v5 runtime source: manifest/quest_drafts/runtime/ars_nouveau_runtime.json. Four owner-approved XP-only exceptions; all other fixed item rewards personal. Historical 49-node pilot retained as evidence."
   },
   "quests": [
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Welcome to Too Much Magic",
-      "description": "Too Much Magic puts magic first. Visit Tips & Tricks to claim your personal Akashic Tome, two steaks and a Comforts sleeping bag, then follow this chapter's short central path to early magic. You may also explore optional mining, storage and library branches. This Welcome reward gives an Unwitnessed Amulet and a cursed Enigmatic Legacy ring; inspect the ring before equipping it. Neither gift commits you to a specialty Path.",
+      "description": "I called you here to help me face the Invasion. I should probably have sent a picnic basket with you. Start at Claim Your Starter Supplies for food and your guides.\n\nA checkmark means you confirm the lesson yourself. An item task checks what you have, even if a friend made it. Claim each gift separately. Read the curse warning before equipping the optional ring.\n\nPick Your First Magic is open now. To graduate, find one diamond or use both skip checkmarks on the right. Put me in Coach! and I'm ready to play! are available immediately. The second check ends Newbie mode. You can stay a Newbie while you explore.",
       "criterion": {
         "type": "checkmark"
       },
@@ -27,29 +27,31 @@
       "depends": null,
       "optional": true,
       "overview": true,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:nether_star"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Choose Your Magic Controls",
-      "description": "Open Options > Controls and use Controlling to find duplicate keybinds. Assign only the spells, inventory controls and other actions you want to use. KeySets and KeyBind Bundles may help manage alternatives; Tips & Tricks explains them in more detail. This is a personal convenience tip, not a required step or a reset of your controls.",
+      "description": "Open Options → Controls → Key Binds. Search for the mod you want to try. Bind just the actions you need, then search by key for conflicts. Tips & Tricks covers profiles and controls you can keep across updates.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:paper",
-        "count": 1
+        "item": "minecraft:redstone",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": true,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:lever"
     },
     {
-      "chapter": "Getting Started",
-      "title": "I'm Ready for Regular Mode",
-      "description": "You begin in the Newbie baseline Path and cannot earn MXP while Newbie. When YOU want full survival progression, use this personal reward to graduate to Normie. Shared Core skills and MXP do not belong to a specialist Path; joining a specialty or acquiring a native transformation is separate. Graduation may change death and travel behavior and may be one-way without administrator assistance. Your teammates are not graduated by your choice. Choose one free home in the housing reward. Generic gives a native Prefab blueprint; custom homes give a personal paper blueprint. Find a suitable site and right-click the top of a block to build. You need not enter any commands. Choose carefully; lost items are not replaced automatically.",
+      "chapter": "Information",
+      "title": "Graduation",
+      "description": "If you found a diamond, tick this task and click Graduate to Normie when you’re ready to lose Newbie protection. If you checked both skips yourself, you’ve already graduated. Core progression is open.\n\nLeave a slot free and choose your one Starter House. The house entries all give the native blueprint. Right-click it at a clear site, choose the design in Prefab and check the preview before you build.\n\nI’ll still be here when you need me.",
       "criterion": {
         "type": "checkmark"
       },
@@ -61,12 +63,19 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "prerequisites": [
+        "Put me in Coach!",
+        "I'm ready to play!",
+        "Diamond"
+      ],
+      "dependency_requirement": "one_completed",
+      "icon": "prefab:item_house"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Punch a Tree",
-      "description": "Collect any qualifying log or stem to claim the separate 27-slot Curios pouch and 10 XP. This is an actual item-tag objective, not a fake first-log advancement. Avoid nesting portable bags. The Tome, two steaks and sleeping bag come from Tips & Tricks instead; completing this step does not force you to progress through every mining tier.",
+      "description": "Hold any log or stem. A log makes planks in the small crafting grid in your inventory. Save a few planks for sticks. Your Curio Bag is yours to collect in Information even if you skip this lesson.",
       "criterion": {
         "type": "item_tag",
         "id": "minecraft:logs",
@@ -74,18 +83,19 @@
       },
       "reward": {
         "xp": 10,
-        "item": "ars_elemental:curio_bag",
-        "count": 1
+        "item": "minecraft:stick",
+        "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "overview": false,
-      "first_log": true
+      "first_log": false,
+      "icon": "minecraft:oak_log"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Make a Crafting Table",
-      "description": "Get a crafting table and keep it nearby. Its 3x3 grid is enough to begin exploring many magical recipes, so the center branch now leads toward your first magic immediately. Take the optional conventional survival routes if you need materials or equipment.",
+      "description": "Fill the four squares of your inventory crafting grid with planks. Place the table and right-click it for a larger grid. Try two planks in a column to make sticks.",
       "criterion": {
         "type": "item",
         "id": "minecraft:crafting_table",
@@ -93,37 +103,39 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:bowl",
+        "item": "minecraft:charcoal",
         "count": 2
       },
       "depends": "Punch a Tree",
-      "optional": false,
+      "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:crafting_table"
     },
     {
-      "chapter": "Getting Started",
-      "title": "Make a Wooden Pickaxe",
-      "description": "Craft a wooden pickaxe if you want conventional Minecraft mining. This is a rewarded survival side quest, not an iron-tool requirement for unlocking the magical guide.",
+      "chapter": "Vanilla",
+      "title": "Wooden Materials",
+      "description": "Hold one plank of any wood. At a crafting table, put three planks across the top and two sticks down the middle for your first pickaxe. Use it to mine exposed stone.",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:wooden_pickaxe",
-        "count": 1
+        "type": "item_tag",
+        "id": "minecraft:planks",
+        "filter": "ftbfiltersystem"
       },
       "reward": {
         "xp": 10,
         "item": "minecraft:stick",
         "count": 2
       },
-      "depends": "Make a Crafting Table",
+      "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:oak_planks"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Gather Stone",
-      "description": "Collect sixteen cobblestone for tools, shelter or a furnace. This survival branch is optional; magical material processing can provide alternative approaches later.",
+      "description": "Mine stone with a pickaxe and gather 16 cobblestone. The torches will help you mark a safe path. Put them on one side as you head in so you can follow the other side out.",
       "criterion": {
         "type": "item",
         "id": "minecraft:cobblestone",
@@ -134,34 +146,36 @@
         "item": "minecraft:torch",
         "count": 8
       },
-      "depends": "Make a Wooden Pickaxe",
+      "depends": "Make a Crafting Table",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:cobblestone"
     },
     {
-      "chapter": "Getting Started",
-      "title": "Upgrade to Stone",
-      "description": "Make a stone pickaxe when conventional mining calls for it. You can begin learning magic without completing this entire tool ladder.",
+      "chapter": "Vanilla",
+      "title": "Stone Materials",
+      "description": "Hold one cobblestone, cobbled deepslate or blackstone. Replace the three planks in a wooden pickaxe recipe with stone material. Take the stone pickaxe to mine iron.",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:stone_pickaxe",
-        "count": 1
+        "type": "item_tag",
+        "id": "minecraft:stone_tool_materials",
+        "filter": "ftbfiltersystem"
       },
       "reward": {
         "xp": 15,
         "item": "minecraft:cooked_porkchop",
         "count": 2
       },
-      "depends": "Gather Stone",
+      "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:cobbled_deepslate"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "A Place for Your Things",
-      "description": "Craft a chest when you need basic local storage. Prefab may already provide an early house, and Occultism eventually supplies magical storage; neither requires a generic technology storage network.",
+      "description": "Make a ring of eight planks around an empty center for a chest. Place it at your base and leave room for the lid. Store a spare light and food before going underground.",
       "criterion": {
         "type": "item",
         "id": "minecraft:chest",
@@ -175,12 +189,13 @@
       "depends": "Make a Crafting Table",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:chest"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Light the Furnace",
-      "description": "Craft a furnace to smelt ordinary materials. Smelting remains useful beside magic; Tips & Tricks also introduces Scriptor Magicae's fuel-free alternative.",
+      "description": "Place eight cobblestone around an empty center. Set down the furnace. Put the material to smelt above the fuel and collect the result on the right.",
       "criterion": {
         "type": "item",
         "id": "minecraft:furnace",
@@ -194,12 +209,13 @@
       "depends": "Gather Stone",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:furnace"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Find Your First Iron",
-      "description": "Collect three raw iron when you decide to advance conventional tools. Iron is useful, but this objective no longer blocks your first spell, magical device or ritual.",
+      "description": "Mine iron ore with a stone pickaxe or better. Collect three Raw Iron for this task. Before smelting, see Double Raw Ore in Tips & Tricks for crushing options. You can also just put Raw Iron in a furnace above coal.",
       "criterion": {
         "type": "item",
         "id": "minecraft:raw_iron",
@@ -210,34 +226,35 @@
         "item": "minecraft:coal",
         "count": 3
       },
-      "depends": "Upgrade to Stone",
+      "depends": "Gather Stone",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:raw_iron"
     },
     {
-      "chapter": "Getting Started",
-      "title": "Iron Pickaxe",
-      "description": "An iron pickaxe is a useful mining milestone, not a ticket into the magic chapters. Complete this optional survival route when it fits your play style.",
+      "chapter": "Vanilla",
+      "title": "Iron Materials",
+      "description": "Hold one Iron Ingot. Smelting Raw Iron makes one. Three ingots across the top of the crafting grid and two sticks down the middle make an iron pickaxe. Take one to mine diamonds.",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:iron_pickaxe",
-        "count": 1
+        "type": "advancement",
+        "id": "minecraft:story/smelt_iron"
       },
       "reward": {
         "xp": 30,
         "item": "minecraft:baked_potato",
         "count": 2
       },
-      "depends": "Find Your First Iron",
+      "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:iron_ingot"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Begin a Library",
-      "description": "Craft a separate book for research, spellwork or crafting materials. Your starter Akashic Tome organizes compatible guides, but it cannot replace every functional magic book or unlock.",
+      "description": "Grow sugar cane beside water. Make paper from a row of three cane, then combine three paper and leather to craft a book. Keep the Akashic Tome for reading.",
       "criterion": {
         "type": "item",
         "id": "minecraft:book",
@@ -251,12 +268,13 @@
       "depends": "Make a Crafting Table",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:book"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Tips & Tricks Index",
-      "description": "Welcome to the TMM starter and convenience hub. Start by claiming your personal supplies, then browse the independent groups: books and discovery, controls and interface, inventory/crafting, comfort and survival, and practical magic shortcuts. Nothing here is required for specialization or endgame progress.",
+      "description": "Open Introduction → Information for starter supplies, the EMI exercise and graduation. Here you can jump straight to a useful trick. Try the ore comparison before smelting your first raw iron.",
       "criterion": {
         "type": "checkmark"
       },
@@ -271,21 +289,22 @@
       "first_log": false
     },
     {
-      "chapter": "Tips & Tricks",
-      "title": "Find Recipes with JEI",
-      "description": "Use Just Enough Items to explore recipes and item usages. Check both directions before assuming a resource has only one way to obtain it.",
+      "chapter": "Information",
+      "title": "Magic Instead • EMI",
+      "description": "Open your inventory and search EMI for Iron Ingot. Hover over the result and press R (Recipes). Find the furnace recipe that smelts Raw Iron. Return to the ingot and press U (Uses). Find the Iron Pickaxe. You can do all of this with empty hands.\n\nThose are the default keys. Check Controls if you rebound them. Try the same search with a magical tool. For a missing ritual or custom process, check the school’s quest and guide before giving up. Try an Occultism spirit for crushing ore.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:paper",
-        "count": 1
+        "item": "minecraft:charcoal",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:iron_ingot"
     },
     {
       "chapter": "Tips & Tricks",
@@ -358,7 +377,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Gather Your Guidebooks",
-      "description": "Your starting Akashic Tome is supplied by the personal Starter Supplies quest. TMM's separate guidebook integration is preparing a populated Tome with eligible introductory manuals, including Occultism and Roots Classic. Open the Tome's selector and switch among the books actually present. Some guides are gameplay tools or research-gated books rather than eligible starter manuals; don't assume every book is preloaded.",
+      "description": "Open Information → Claim Your Starter Supplies. Right-click your filled Akashic Tome to choose a guide. Some books still require a discovery or a crafted item. Check the first quest of the school you want to learn.",
       "criterion": {
         "type": "checkmark"
       },
@@ -373,9 +392,9 @@
       "first_log": false
     },
     {
-      "chapter": "Tips & Tricks",
-      "title": "Curios and Portable Bags",
-      "description": "Curios provides extra equipment slots. Never nest portable bags: Ars Elemental has a partial blacklist, but Occultism and ProjectE require more complete safeguards before survival release.",
+      "chapter": "Information",
+      "title": "Curious Purchases",
+      "description": "Check the Curios panel beside your inventory. A Curious Scroll adds capacity for the slot named on it. In the shop, choose Curious Scrolls and read the slot name before buying. Hold the scroll and right-click to use it. A successful use consumes the scroll.\n\nSome equipment has its own requirements. Start with Your First Bag before spending your coins.",
       "criterion": {
         "type": "checkmark"
       },
@@ -387,7 +406,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:gold_ingot"
     },
     {
       "chapter": "Tips & Tricks",
@@ -887,9 +907,9 @@
       "first_log": false
     },
     {
-      "chapter": "Tips & Tricks",
-      "title": "Use the Quest Shop",
-      "description": "Use /qshop open tmm to browse the Too Much Magic shop. Choose a tab for supplies, magical materials, ores, exploration, artifacts or food. Shop coins belong to your personal Q Shop wallet, not your FTB Team; resource-sale quests grant coins and Bountiful contract payments are being integrated separately.",
+      "chapter": "Information",
+      "title": "The Magic Market",
+      "description": "Click the Adventurers’ Shop button in the questbook. Browse a tab and check the price and quantity on an offer. You can close it without buying anything.\n\nPhysical coins and the balance shown here are different until you exchange them. Use the currency tab to move coins between the two.",
       "criterion": {
         "type": "checkmark"
       },
@@ -902,7 +922,8 @@
       "optional": true,
       "overview": false,
       "first_log": false,
-      "purpose": "shop-introduction"
+      "purpose": "shop-introduction",
+      "icon": "minecraft:emerald"
     },
     {
       "chapter": "Food & Fishing",
@@ -1441,26 +1462,26 @@
       "first_log": false
     },
     {
-      "chapter": "Basic Progression",
-      "title": "Upgrade to Diamond Mining",
+      "chapter": "Vanilla",
+      "title": "Diamond",
       "criterion": {
-        "type": "item",
-        "id": "minecraft:diamond_pickaxe",
-        "count": 1
+        "type": "advancement",
+        "id": "minecraft:story/mine_diamond"
       },
-      "description": "Craft a diamond pickaxe when you are ready to move beyond iron. It is a practical exploration baseline, not a requirement to pursue all magic schools.",
+      "description": "Explore deep caves with an iron pickaxe or better. Mine diamond ore or find a loose diamond in loot. Get one diamond into your inventory for the Diamonds! advancement. A diamond pickaxe is optional.\n\nReturn to Information → Graduation whenever you choose. Keeping the diamond is up to you. I won’t take it as tuition.",
       "reward": {
         "xp": 35,
         "item": "minecraft:golden_carrot",
         "count": 2
       },
       "depends": null,
-      "optional": false,
+      "optional": true,
       "role": "equipment",
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:diamond"
     },
     {
       "chapter": "Basic Progression",
@@ -2239,9 +2260,9 @@
       "first_log": false
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "Build a Bookshelf",
-      "description": "Craft a bookshelf when enchanting, Scriptor Magicae or your chosen magical study needs one. This is a research-side objective, not a prerequisite for choosing a magical school.",
+      "description": "Place three books across the center of a crafting table with a row of planks above and below. Leave an air gap between bookshelves and a vanilla enchanting table.",
       "criterion": {
         "type": "item",
         "id": "minecraft:bookshelf",
@@ -2255,12 +2276,13 @@
       "depends": "Begin a Library",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:bookshelf"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Pick Your First Magic",
-      "description": "Choose one magic tradition to investigate: Ars Nouveau spells, Occultism spirits, Theurgy alchemy, Roots nature magic, or another available school. Find its dedicated Magic chapter and in-game guide, then check its first ingredients in JEI. You can start before iron, and choosing a school does NOT enroll you into an exclusive Progression Path.",
+      "description": "Want a spell you can shape yourself? Open Magic → Ars Nouveau → Three Ways to Begin. Prefer a helper? Open Magic → Occultism → What the Grass Conceals and choose the Dictionary of Spirits in your Akashic Tome. Or try Scriptor Magicae → The Words We Lost if you love the idea of speaking a spell aloud.\n\nPick one lesson to try. You can come back and learn the others. For a character Path, start with Choose Your Destiny above.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2269,15 +2291,16 @@
         "item": "minecraft:experience_bottle",
         "count": 2
       },
-      "depends": "Make a Crafting Table",
+      "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "ars_nouveau:novice_spell_book"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Find an Everyday Magical Shortcut",
-      "description": "Try a magical convenience that interests you: Ars lighting or breaking, Scriptor smelting, Occultism processing, or a broom when it becomes available. Use Tips & Tricks and the relevant mod chapter for recipes and operating steps. This is a manual orientation check, not an automatic magic-use detector.",
+      "description": "Pick a chore you would gladly hand to a spirit. Look up a Foliot Crusher in Occultism for ore processing or visit Scriptor Magicae for a smelting lectern. Tips & Tricks compares early options. Try one that fits your supplies.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2289,12 +2312,13 @@
       "depends": "Pick Your First Magic",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:blaze_powder"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Try a First Spell or Ritual",
-      "description": "Perform a real introductory magical action using the in-game guide for your chosen school. Cast a spell, complete a safe ritual or operate an early magical device; inspect its JEI recipe and tutorial beforehand. Since TMM has many unrelated schools, this quest is a manual checkmark rather than pretending one automatic task covers every mod. It does not grant or lock a specialist Path.",
+      "description": "Follow the first casting or summoning lesson in the school you chose. Test a light spell in a dim room or summon a helper somewhere safe. Watch the result and check what the cast cost before repeating it.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2306,12 +2330,13 @@
       "depends": "Find an Everyday Magical Shortcut",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:amethyst_shard"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Vanilla",
       "title": "A Little Protection",
-      "description": "Craft an iron chestplate if your style uses armor and you want safer exploration. This branch is optional; Monk, Bare Zerker and other armor-restricted play styles should feel free to skip it without missing magical progression.",
+      "description": "Make an iron chestplate with eight ingots, leaving the top middle space empty. Equip it before the next trip. Keep food and a clear path back to daylight.",
       "criterion": {
         "type": "item",
         "id": "minecraft:iron_chestplate",
@@ -2322,15 +2347,16 @@
         "item": "minecraft:arrow",
         "count": 16
       },
-      "depends": "Iron Pickaxe",
+      "depends": "Find Your First Iron",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:iron_chestplate"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "Take Your Magic Into the World",
-      "description": "Explore for magical materials, unusual biomes, structures or a first field adventure. Nature's Compass, FTB Chunks, and the exploration chapters help. You do not need an iron pickaxe or any specific specialty Path just to choose an exploratory route.",
+      "description": "Mark your base on the map. Pack food, a light source and a way back. Take your new spell or helper into the field and find one use for it outside your workshop.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2342,12 +2368,13 @@
       "depends": "Pick Your First Magic",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:spyglass"
     },
     {
-      "chapter": "Getting Started",
+      "chapter": "Information",
       "title": "The Rest of the Pack Is Yours",
-      "description": "Your opening route is complete. Claim supplies in Tips & Tricks, choose a magical school, and follow the relevant mod chapter; Basic Progression covers shared needs, while Food & Fishing and Exploration & Combat provide other directions. This orientation capstone does not finish the pack, require all side branches or force Normie graduation.",
+      "description": "I once asked a champion to save the world. She planted an orchard. It fed a village through the winter.\n\nChoose your next project. Food & Fishing can get a farm started, Skills & Factions explains Paths, and Magic has more schools whenever you’re curious.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2359,7 +2386,8 @@
       "depends": "Try a First Spell or Ritual",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:compass"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2398,7 +2426,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Need Early Flight? Compare Brooms",
-      "description": "EvilCraft has a modular blood-powered broom. Hexerei has a different witch's broom. Both offer mobility before finding an Elytra, but have distinct recipes, fuels and handling. Check JEI and the appropriate Magic chapter; don't assume unlimited fuel or identical controls.",
+      "description": "EvilCraft has a modular blood-powered broom. Hexerei has a different witch's broom. Both offer mobility before finding an Elytra, but have distinct recipes, fuels and handling. Check EMI and the appropriate Magic chapter; don't assume unlimited fuel or identical controls.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2430,9 +2458,9 @@
       "first_log": false
     },
     {
-      "chapter": "Tips & Tricks",
+      "chapter": "Information",
       "title": "Claim Your Starter Supplies",
-      "description": "This is TMM's one-time personal starting-kit claim. Claim it to receive one Akashic Tome, two ordinary steaks and one white Comforts sleeping bag. The Tome is being populated with all eligible introductory guidebooks through the separate source-verified starter-guide project; this quest uses that same starter-kit function. Your Prefab house and existing first-log Curios reward remain separate. Claim once per player; no Eternal Steak, boss resources or special powers are granted.",
+      "description": "A little late, but here’s that picnic. Tick the box and claim the supplies icon for two steaks and a filled Akashic Tome. Hold the Tome and right-click to choose a guide. Some schools still ask you to earn their books.\n\nRest Easy offers a sleeping bag. Your First Bag has your pouch and slot money. Each is a separate personal choice.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2443,12 +2471,13 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "akashictome:tome"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Comforts: Sleep Away from Home",
-      "description": "A Comforts sleeping bag lets you sleep while travelling without setting a new respawn location. Its hammocks serve a different purpose: using daytime rest to advance toward night, subject to the current config and time restrictions. Start with the free white sleeping bag from the Starter Supplies quest; keep a normal bed at home to control your spawn point.",
+      "description": "Choose your sleeping bag in Information → Rest Easy. Use it at night while traveling to keep your existing respawn point. A bed sets a new one.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2478,7 +2507,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Where Do Ores and Villager Trades Come From?",
-      "description": "Just Enough Resources (JER) complements JEI with world resources and mob-drop information, while Just Enough Professions (JEP) helps identify which villager profession can offer an item. Search an item and inspect the available usages/categories. Worldgen and trade displays are informational; TMM's actual datapacks and server gates determine obtainability.",
+      "description": "Start with the item in EMI. Check the available sources and uses, then consult the relevant quest or guide for world generation and special trades. Check the profession and trade level on the actual villager before you plan around an offer.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2538,7 +2567,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "TrashSlot: Delete Only What You Mean To",
-      "description": "TrashSlot provides a convenient place to dispose of unwanted items. Keep rare magical reagents and items with components out of the trash until you've checked JEI; trashing an item is not the same as exchanging it for EMC, coins or mana. Verify the exact open/close and delete controls in-game.",
+      "description": "TrashSlot provides a convenient place to dispose of unwanted items. Keep rare magical reagents and items with components out of the trash until you've checked EMI; trashing an item is not the same as exchanging it for EMC, coins or mana. Verify the exact open/close and delete controls in-game.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2598,7 +2627,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Prefab: A Head Start on Housing",
-      "description": "Prefab provides prebuilt structures and an optional mining-shaft feature. TMM currently allows the native starter-house grant and its ordinary bonus resources; nothing in Tips & Tricks removes it. Check terrain and placement before consuming a house item. A free starter kit from this chapter does not confer a second free Prefab house.",
+      "description": "Graduation in Information grants one free Starter House. Leave a slot open, claim the house and right-click the blueprint at a clear building site. Check the preview, chest and optional mine shaft before confirming placement.",
       "criterion": {
         "type": "checkmark"
       },
@@ -7196,7 +7225,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I hung the stars quite high. I’m pleased you brought a ladder. Open the Astral Tome in your Akashic Tome (Tips & Tricks), or look up its replacement in EMI. Find Welcome and Ores. Dig Aquamarine Shale in waterways with a shovel and search deep stone for marble and Rock Crystal Ore with an iron pick. Stand close to catch the crystals.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "I hung the stars quite high. I’m pleased you brought a ladder. Open the Astral Tome in your Akashic Tome (Information), or look up its replacement in EMI. Find Welcome and Ores. Dig Aquamarine Shale in waterways with a shovel and search deep stone for marble and Rock Crystal Ore with an iron pick. Stand close to catch the crystals.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
       "position": [
         0.0,
         0.0
@@ -7918,7 +7947,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I left you space for a second opinion. Open Ars Ecclesia in your Akashic Tome (Tips & Tricks) or make the Codex through EMI. Find Nature and Artifice. Take an iron pick for lead and silver. Combine lead and iron into two Pewter Blend and smelt them.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "I left you space for a second opinion. Open Ars Ecclesia in your Akashic Tome (Information) or make the Codex through EMI. Find Nature and Artifice. Take an iron pick for lead and silver. Combine lead and iron into two Pewter Blend and smelt them.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
       "position": [
         3.7,
         0.0
@@ -8506,7 +8535,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find Origins of Darkness in your Akashic Tome (Tips & Tricks) or dungeon loot. There’s another way. Mine Dark Ore with iron, craft a Darkened Apple with a Dark Gem, give it to an animal and throw a book through the brief portal when Paling kills it. I do prefer the library. Open First Age.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Find Origins of Darkness in your Akashic Tome (Information) or dungeon loot. There’s another way. Mine Dark Ore with iron, craft a Darkened Apple with a Dark Gem, give it to an animal and throw a book through the brief portal when Paling kills it. I do prefer the library. Open First Age.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
       "position": [
         0.0,
         0.0
@@ -10339,7 +10368,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open the Knowledge Compendium in your Akashic Tome (Tips & Tricks) or craft it with red dye, leather and paper. Find Performing Magic and Catalysts. Make the Dagger with purple dye, iron, gold and a stick. Locate Draw Mahoujin in Controls, usually M.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open the Knowledge Compendium in your Akashic Tome (Information) or craft it with red dye, leather and paper. Find Performing Magic and Catalysts. Make the Dagger with purple dye, iron, gold and a stick. Locate Draw Mahoujin in Controls, usually M.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
       "position": [
         1.6,
         0.0
@@ -10641,7 +10670,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open Encyclopedia Arcana in your Akashic Tome (Tips & Tricks) or an undead drop. You can also smelt Raw Soulstone and combine one Refined Soulstone with a book. Find Scythes, Spirit Altar and Rites. I’m going to ask you to pay attention to what survives a battle.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open Encyclopedia Arcana in your Akashic Tome (Information) or an undead drop. You can also smelt Raw Soulstone and combine one Refined Soulstone with a book. Find Scythes, Spirit Altar and Rites. I’m going to ask you to pay attention to what survives a battle.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
       "position": [
         1.1,
         0.0
@@ -10895,7 +10924,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open Scriptura Vitae in your Akashic Tome (Tips & Tricks) or look up its book recipe in EMI. Find Ara Vitae and the tier diagrams. Mine iron and deepslate, save a diamond and bring food. I would like you to finish this lesson with a pulse.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open Scriptura Vitae in your Akashic Tome (Information) or look up its book recipe in EMI. Find Ara Vitae and the tier diagrams. Mine iron and deepslate, save a diamond and bring food. I would like you to finish this lesson with a pulse.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
       "position": [
         0.0,
         0.0
@@ -14419,6 +14448,202 @@
         10.0
       ],
       "icon": "reliquary:alkahestry_tome"
+    },
+    {
+      "chapter": "Information",
+      "title": "Being a Newbie",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "I can keep your belongings and experience safe when you die as a Newbie. Set a home with /sethome and return with /home. You also have /back and /rtp. The Nether and the End come after graduation.\n\nYou can learn magic now. Path experience (MXP) waits until you graduate, when these protections and travel commands end.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:feather"
+    },
+    {
+      "chapter": "Information",
+      "title": "Choose Your Destiny",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:experience_bottle",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open Progression → Skills & Factions and start with Read the Two Skill Systems. Search Controls for Tyr Progression to find your skill screen. Inspect a Path’s entry conditions before committing.\n\nGraduation starts you as a Normie with Core access. You can leave the choice of profession or transformation for later. Learning a spell from a book is a separate matter.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "chapter": "Information",
+      "title": "Making Money",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "A sale spends the goods you submit. In Basic Progression, open Sell Copper I and check the quantity before offering anything. The coin reward goes to your own wallet. Keep the copper for your workshop if you need it.\n\nYou can also sell eligible goods in the shop. Compare the count and the price there before making a trade.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:copper_ingot"
+    },
+    {
+      "chapter": "Information",
+      "title": "Bounty Boards",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for a Bounty Board in a village. A decree sets the sorts of jobs on offer. Inspect the requested goods or kills, reward and time limit before taking a bounty. Carry the contract as you work, then use the completed bounty on the board to collect.\n\nTaking a hunting job won’t enroll you in the Hunter Path.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:oak_sign"
+    },
+    {
+      "chapter": "Information",
+      "title": "Your First Bag",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "ars_elemental:curio_bag",
+        "count": 1,
+        "slot_coins": 16
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Claim your Curio Bag and the 16 coins for a Bundle scroll here. If you need the slot, open Adventurers’ Shop → Curious Scrolls, buy Bundle and right-click the scroll. Equip the bag in that slot. Keep other bags outside it.\n\nYou may save the coins. Neither a purchase nor equipping the bag is required to graduate.",
+      "first_log": false,
+      "overview": false,
+      "icon": "ars_elemental:curio_bag"
+    },
+    {
+      "chapter": "Information",
+      "title": "Playing Together",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "A teammate can finish a shared task while you are away. You still decide when to graduate and collect your own supplies. A team checkmark never ends your Newbie protection by itself.\n\nAsk before claiming land around a shared base in FTB Chunks. When you find a Lootr chest, let each friend open it for their own loot. Use the sign to label a shared chest.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:player_head"
+    },
+    {
+      "chapter": "Information",
+      "title": "A Dangerous World",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "I can return your gear. I can’t promise the cave is empty. Light a way out and keep blocks on hand to close a tunnel behind you. Check the world tier before taking on an Apotheosis challenge.\n\nAfter graduation, set a safe respawn and make a plan for recovering your gear before a dangerous trip.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:shield"
+    },
+    {
+      "chapter": "Information",
+      "title": "Food and Physiology",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Steaks from Claim Your Starter Supplies make a good first meal. The hunger preview shows what a meal will restore. A new body can change your diet, so check the form’s rules and pack suitable food before transforming.\n\nFood & Fishing has a simple first farm. I’d start it before my last meal.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:apple"
+    },
+    {
+      "chapter": "Information",
+      "title": "Put me in Coach!",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "command": "advancement grant @s only tmm:tutorial_skip coach"
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Skip the Vanilla tutorial? This and I'm ready to play! are the two confirmations. Check them in either order. The second ends Newbie mode immediately. You lose Newbie inventory, XP and travel protections. Skipped lessons give no free rewards.\n\nIf a teammate already ticked this box, click Confirm for Myself here. Otherwise the checkmark is enough.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:writable_book"
+    },
+    {
+      "chapter": "Information",
+      "title": "I'm ready to play!",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "command": "advancement grant @s only tmm:tutorial_skip ready"
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Warning! This skips the tutorial together with Put me in Coach! As soon as both are checked for you, your Newbie protections end. You can die and leave gear behind. You can still play Vanilla later to earn its rewards.\n\nA shared checkmark? Click Confirm for Myself. After graduation, collect your house at Graduation.",
+      "first_log": false,
+      "overview": false,
+      "icon": "minecraft:iron_sword"
+    },
+    {
+      "chapter": "Information",
+      "title": "Rest Easy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "sleep_choice": "544D820600000002"
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Choose one sleeping bag in your favorite color. Place it and use it at night to sleep on the road without moving your respawn. Pick it up before you leave. If you already received the white bag in an older starter kit, that was your choice.",
+      "first_log": false,
+      "overview": false,
+      "icon": "comforts:sleeping_bag_blue"
     }
   ]
 }

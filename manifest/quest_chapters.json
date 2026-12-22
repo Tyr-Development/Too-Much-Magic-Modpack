@@ -11,7 +11,7 @@
     {
       "name": "Progression",
       "id": "544D102000000000",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Magic",
@@ -34,10 +34,10 @@
       "category": "Introduction",
       "group_id": "544D101000000000",
       "chapter_id": "544D4D1000000001",
-      "name": "Getting Started",
+      "name": "Information",
       "filename": "intro.snbt",
       "order_index": 0,
-      "icon": "minecraft:oak_log",
+      "icon": "minecraft:nether_star",
       "mod_ids": [
         "ftb-quests"
       ],
@@ -131,10 +131,22 @@
     {
       "category": "Progression",
       "group_id": "544D102000000000",
+      "chapter_id": "544D820000000001",
+      "name": "Vanilla",
+      "filename": "vanilla.snbt",
+      "order_index": 0,
+      "icon": "minecraft:diamond",
+      "mod_ids": [],
+      "overview_quest_id": "544D4D1100000001",
+      "overview_task_id": "544D4D1200000001"
+    },
+    {
+      "category": "Progression",
+      "group_id": "544D102000000000",
       "chapter_id": "544D202000100000",
       "name": "Basic Progression",
       "filename": "basic_progression.snbt",
-      "order_index": 0,
+      "order_index": 1,
       "icon": "minecraft:crafting_table",
       "mod_ids": [],
       "overview_quest_id": "544D302000100001",
@@ -146,7 +158,7 @@
       "chapter_id": "544D202000200000",
       "name": "Advanced Progression",
       "filename": "advanced_progression.snbt",
-      "order_index": 1,
+      "order_index": 2,
       "icon": "minecraft:enchanting_table",
       "mod_ids": [],
       "overview_quest_id": "544D302000200001",
@@ -158,7 +170,7 @@
       "chapter_id": "544D202000300000",
       "name": "Endgame Roadmap",
       "filename": "endgame_roadmap.snbt",
-      "order_index": 2,
+      "order_index": 3,
       "icon": "minecraft:ender_eye",
       "mod_ids": [],
       "overview_quest_id": "544D302000300001",
@@ -170,7 +182,7 @@
       "chapter_id": "544D202000400000",
       "name": "Skills & Factions",
       "filename": "skills_advancement.snbt",
-      "order_index": 3,
+      "order_index": 4,
       "icon": "minecraft:experience_bottle",
       "mod_ids": [
         "tyzs-skills",
@@ -190,7 +202,7 @@
       "chapter_id": "544D202000500000",
       "name": "A Sufficiently Advanced Magic",
       "filename": "a_sufficiently_advanced_magic.snbt",
-      "order_index": 4,
+      "order_index": 5,
       "icon": "draconicevolution:generator",
       "mod_ids": [
         "draconic-evolution",

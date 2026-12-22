@@ -6,7 +6,7 @@
 	icon: { id: "minecraft:crafting_table" }
 	id: "544D202000100000"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -327,19 +327,6 @@
 				{ id: "544D804001300000", type: "item", item: { id: "minecraft:shield", count: 1 } }
 			]
 			x: 0.0d
-			y: 8.0d
-		}
-		{
-			id: "544D504001400000"
-			icon: { id: "minecraft:diamond_pickaxe" }
-			rewards: [
-				{ id: "544D604001400001", type: "xp", xp: 35 }
-				{ id: "544D704001400002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D804001400000", type: "item", item: { id: "minecraft:diamond_pickaxe", count: 1 } }
-			]
-			x: 3.0d
 			y: 8.0d
 		}
 		{
