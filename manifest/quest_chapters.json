@@ -16,12 +16,12 @@
     {
       "name": "Magic",
       "id": "544D103000000000",
-      "count": 25
+      "count": 27
     },
     {
       "name": "Exploration & Combat",
       "id": "544D104000000000",
-      "count": 8
+      "count": 15
     },
     {
       "name": "Endgame",
@@ -550,6 +550,34 @@
       "overview_task_id": "544D403001900001"
     },
     {
+      "category": "Magic",
+      "group_id": "544D103000000000",
+      "chapter_id": "544D8C0901000000",
+      "name": "Aura Cascade",
+      "filename": "aura_cascade.snbt",
+      "order_index": 25,
+      "icon": "aura:encyclopedia_aura",
+      "mod_ids": [
+        "aura-cascade-reimagined"
+      ],
+      "overview_quest_id": "544D8C0903000001",
+      "overview_task_id": "544D8C0904000001"
+    },
+    {
+      "category": "Magic",
+      "group_id": "544D103000000000",
+      "chapter_id": "544D8C0A01000000",
+      "name": "Corail Tombstone",
+      "filename": "corail_tombstone.snbt",
+      "order_index": 26,
+      "icon": "tombstone:grave_dust",
+      "mod_ids": [
+        "corail-tombstone"
+      ],
+      "overview_quest_id": "544D8C0A03000001",
+      "overview_task_id": "544D8C0A04000001"
+    },
+    {
       "category": "Exploration & Combat",
       "group_id": "544D104000000000",
       "chapter_id": "544D204000100000",
@@ -669,6 +697,112 @@
       "source_manifest": "manifest/friendship_is_magic_quest_pilot.json"
     },
     {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0B01000000",
+      "name": "But I Want to Be a Horse Girl",
+      "filename": "horse_girl.snbt",
+      "order_index": 8,
+      "icon": "swem:english_saddle_black",
+      "mod_ids": [
+        "swem",
+        "swem-addendum",
+        "scarlet-springs-equestrian-decor-ssed"
+      ],
+      "overview_quest_id": "544D8C0B03000001",
+      "overview_task_id": "544D8C0B04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0C01000000",
+      "name": "Disney Princess",
+      "filename": "disney_princess.snbt",
+      "order_index": 9,
+      "icon": "crittersandcompanions:acorn",
+      "mod_ids": [
+        "critters-and-companions",
+        "ribbits",
+        "ghost"
+      ],
+      "overview_quest_id": "544D8C0C03000001",
+      "overview_task_id": "544D8C0C04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0D01000000",
+      "name": "Friends Like These",
+      "filename": "friends_like_these.snbt",
+      "order_index": 10,
+      "icon": "minecraft:carved_pumpkin",
+      "mod_ids": [
+        "winter-overhaul",
+        "golem-overhaul"
+      ],
+      "overview_quest_id": "544D8C0D03000001",
+      "overview_task_id": "544D8C0D04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0E01000000",
+      "name": "Alex's Caves",
+      "filename": "alexs_caves.snbt",
+      "order_index": 11,
+      "icon": "alexscaves:cave_book",
+      "mod_ids": [
+        "alexs-caves-continued"
+      ],
+      "overview_quest_id": "544D8C0E03000001",
+      "overview_task_id": "544D8C0E04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0F01000000",
+      "name": "The End",
+      "filename": "the_end.snbt",
+      "order_index": 12,
+      "icon": "minecraft:ender_eye",
+      "mod_ids": [
+        "betterend-new-dawn",
+        "yungs-better-end-island"
+      ],
+      "overview_quest_id": "544D8C0F03000001",
+      "overview_task_id": "544D8C0F04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1001000000",
+      "name": "The Twilight Forest",
+      "filename": "twilight_forest.snbt",
+      "order_index": 13,
+      "icon": "twilightforest:magic_map",
+      "mod_ids": [
+        "twilight-forest",
+        "twilight-lootr",
+        "twilight-forest-final-boss-remake"
+      ],
+      "overview_quest_id": "544D8C1003000001",
+      "overview_task_id": "544D8C1004000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1101000000",
+      "name": "The Bumblezone",
+      "filename": "bumblezone.snbt",
+      "order_index": 14,
+      "icon": "minecraft:beehive",
+      "mod_ids": [
+        "the-bumblezone"
+      ],
+      "overview_quest_id": "544D8C1103000001",
+      "overview_task_id": "544D8C1104000001"
+    },
+    {
       "category": "Endgame",
       "group_id": "544D105000000000",
       "chapter_id": "544D205000100000",
@@ -745,6 +879,34 @@
     "Enigmatic Legacy+": {
       "count": 17,
       "subtitle": "Explore the ordinary relics first. The Seven Curses are entirely optional."
+    },
+    "But I Want to Be a Horse Girl": {
+      "count": 18,
+      "subtitle": "From a first bridle to a horse that can fly."
+    },
+    "Disney Princess": {
+      "count": 16,
+      "subtitle": "Make friends in the woods, the swamp and the dark."
+    },
+    "Friends Like These": {
+      "count": 13,
+      "subtitle": "Give a scarecrow a job and a snowman a wardrobe."
+    },
+    "Alex's Caves": {
+      "count": 16,
+      "subtitle": "One tablet, six possible expeditions."
+    },
+    "The End": {
+      "count": 15,
+      "subtitle": "From the stronghold to a working forge on the outer islands."
+    },
+    "The Twilight Forest": {
+      "count": 17,
+      "subtitle": "Follow the map, then follow the three branches of the forest."
+    },
+    "The Bumblezone": {
+      "count": 16,
+      "subtitle": "Earn the hive’s trust and an audience with its Queen."
     }
   }
 }

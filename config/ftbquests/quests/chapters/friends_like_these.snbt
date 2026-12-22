@@ -1,0 +1,221 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "friends_like_these"
+	group: "544D104000000000"
+	icon: { id: "minecraft:carved_pumpkin" }
+	id: "544D8C0D01000000"
+	images: [
+		{
+			id: "544D8C0D02000000"
+			image: "tmm:textures/questpics/friendship_is_magic/background.png"
+			x: 2.0d
+			y: 0.0d
+			width: 18.0d
+			height: 18.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 10
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C0D03000001"
+			icon: { id: "minecraft:carved_pumpkin" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000001", type: "item", item: { id: "minecraft:pumpkin", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C0D04000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0D03000002"
+			icon: { id: "minecraft:snow_block" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000002", type: "item", item: { id: "minecraft:snow_block", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0D04000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0D03000003"
+			icon: { id: "winteroverhaul:cyan_scarf" }
+			dependencies: ["544D8C0D03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000003", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0D04000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0D03000004"
+			icon: { id: "winteroverhaul:skates" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000004", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D04000004", type: "item", item: { id: "winteroverhaul:skates", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0D03000005"
+			icon: { id: "golemoverhaul:candle_golem_block" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000005", type: "item", item: { id: "minecraft:honeycomb", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0D04000005", type: "item", item: { id: "golemoverhaul:candle_golem_block", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0D03000006"
+			icon: { id: "golemoverhaul:clay_golem_statue" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000006", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D04000006", type: "item", item: { id: "golemoverhaul:clay_golem_statue", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0D03000007"
+			icon: { id: "golemoverhaul:coal_golem" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000007", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D04000007", type: "item", item: { id: "golemoverhaul:coal_golem", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0D03000008"
+			icon: { id: "minecraft:hay_block" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000008", type: "item", item: { id: "minecraft:oak_fence", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0D04000008", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0D03000009"
+			icon: { id: "minecraft:sea_lantern" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D06000009", type: "item", item: { id: "minecraft:kelp", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D04000009", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0D0300000A"
+			icon: { id: "minecraft:ancient_debris" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D0600000A", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D0400000A", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0D0300000B"
+			icon: { id: "minecraft:barrel" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D0600000B", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0D0400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0D0300000C"
+			icon: { id: "golemoverhaul:honey_blob" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D0600000C", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D0400000C", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0D0300000D"
+			icon: { id: "minecraft:slime_ball" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0D0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0D0600000D", type: "item", item: { id: "minecraft:lily_pad", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0D0400000D", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

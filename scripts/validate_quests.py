@@ -30,7 +30,7 @@ except ModuleNotFoundError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTS = ROOT / "config" / "ftbquests" / "quests"
-EXPECTED = {"Introduction": 4, "Progression": 4, "Magic": 25, "Exploration & Combat": 8, "Endgame": 3}
+EXPECTED = {"Introduction": 4, "Progression": 4, "Magic": 27, "Exploration & Combat": 15, "Endgame": 3}
 ID_RE = re.compile(r"^[0-9A-F]{16}$")
 
 
@@ -131,6 +131,13 @@ def main() -> None:
         "Apotheosis",
         "Artifacts",
         "Enigmatic Legacy+",
+        "But I Want to Be a Horse Girl",
+        "Disney Princess",
+        "Friends Like These",
+        "Alex's Caves",
+        "The End",
+        "The Twilight Forest",
+        "The Bumblezone",
     }, "Walkthrough inventory drift")
     walkthroughs = {**magic, **additional}
     walkthrough_counts = {name: spec["count"] for name, spec in walkthroughs.items()}

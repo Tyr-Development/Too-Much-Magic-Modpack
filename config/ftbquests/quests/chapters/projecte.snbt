@@ -270,13 +270,12 @@
 		{
 			id: "544D8C0403000011"
 			icon: { id: "projecte:repair_talisman" }
-			dependencies: ["544D8C0403000010"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000011", type: "xp", xp: 5, team_reward: false }
 				{ id: "544D8C0406000011", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
 			]
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{ id: "544D8C0404000011", type: "checkmark" }
 			]

@@ -15415,7 +15415,7 @@
         "item": "minecraft:grindstone",
         "count": 1
       },
-      "depends": "A Little Prospecting",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C0403000011",
       "task_id": "544D8C0404000011",
@@ -16669,6 +16669,2714 @@
       "task_id": "544D8C0804000011",
       "xp_reward_id": "544D8C0805000011",
       "item_reward_id": "544D8C0806000011"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A River in a Crystal",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_nugget",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000001",
+      "task_id": "544D8C0904000001",
+      "xp_reward_id": "544D8C0905000001",
+      "item_reward_id": "544D8C0906000001"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "The Downhill Test",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000002",
+      "task_id": "544D8C0904000002",
+      "xp_reward_id": "544D8C0905000002",
+      "item_reward_id": "544D8C0906000002"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Send It Back Up",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node_pump",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 8
+      },
+      "depends": "The Downhill Test",
+      "optional": true,
+      "quest_id": "544D8C0903000003",
+      "task_id": "544D8C0904000003",
+      "xp_reward_id": "544D8C0905000003",
+      "item_reward_id": "544D8C0906000003"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Pulse You Can See",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:comparator",
+        "count": 1
+      },
+      "depends": "Send It Back Up",
+      "optional": true,
+      "quest_id": "544D8C0903000004",
+      "task_id": "544D8C0904000004",
+      "xp_reward_id": "544D8C0905000004",
+      "item_reward_id": "544D8C0906000004"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "What Color Is the Weather?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000005",
+      "task_id": "544D8C0904000005",
+      "xp_reward_id": "544D8C0905000005",
+      "item_reward_id": "544D8C0906000005"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Iron and Wool",
+      "criterion": {
+        "type": "item",
+        "id": "aura:consumer_block_ore",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000006",
+      "task_id": "544D8C0904000006",
+      "xp_reward_id": "544D8C0905000006",
+      "item_reward_id": "544D8C0906000006"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "The Four Pedestals",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node_crafting_center",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:yellow_wool",
+        "count": 4
+      },
+      "depends": "Iron and Wool",
+      "optional": true,
+      "quest_id": "544D8C0903000007",
+      "task_id": "544D8C0904000007",
+      "xp_reward_id": "544D8C0905000007",
+      "item_reward_id": "544D8C0906000007"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Every Color Once",
+      "criterion": {
+        "type": "item",
+        "id": "aura:arcane_prism",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:red_wool",
+        "count": 4
+      },
+      "depends": "The Four Pedestals",
+      "optional": true,
+      "quest_id": "544D8C0903000008",
+      "task_id": "544D8C0904000008",
+      "xp_reward_id": "544D8C0905000008",
+      "item_reward_id": "544D8C0906000008"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Little Electricity",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node_flux",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000009",
+      "task_id": "544D8C0904000009",
+      "xp_reward_id": "544D8C0905000009",
+      "item_reward_id": "544D8C0906000009"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "The Garden Above",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C090300000A",
+      "task_id": "544D8C090400000A",
+      "xp_reward_id": "544D8C090500000A",
+      "item_reward_id": "544D8C090600000A"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Library of Things",
+      "criterion": {
+        "type": "item",
+        "id": "aura:basic_storage_book",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C090300000B",
+      "task_id": "544D8C090400000B",
+      "xp_reward_id": "544D8C090500000B",
+      "item_reward_id": "544D8C090600000B"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Librarian With a View",
+      "criterion": {
+        "type": "item",
+        "id": "aura:bookshelf_coordinator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "A Library of Things",
+      "optional": true,
+      "quest_id": "544D8C090300000C",
+      "task_id": "544D8C090400000C",
+      "xp_reward_id": "544D8C090500000C",
+      "item_reward_id": "544D8C090600000C"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Fairy’s Job",
+      "criterion": {
+        "type": "item",
+        "id": "aura:ring_of_binding",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honey_bottle",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C090300000D",
+      "task_id": "544D8C090400000D",
+      "xp_reward_id": "544D8C090500000D",
+      "item_reward_id": "544D8C090600000D"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Three Become One",
+      "criterion": {
+        "type": "item",
+        "id": "aura:angelsteel_ingot_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C090300000E",
+      "task_id": "544D8C090400000E",
+      "xp_reward_id": "544D8C090500000E",
+      "item_reward_id": "544D8C090600000E"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Colors in Pairs",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:orange_wool",
+        "count": 4
+      },
+      "depends": "Three Become One",
+      "optional": true,
+      "quest_id": "544D8C090300000F",
+      "task_id": "544D8C090400000F",
+      "xp_reward_id": "544D8C090500000F",
+      "item_reward_id": "544D8C090600000F"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "An Honest Copy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000010",
+      "task_id": "544D8C0904000010",
+      "xp_reward_id": "544D8C0905000010",
+      "item_reward_id": "544D8C0906000010"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Before You Pull the Lever",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000011",
+      "task_id": "544D8C0904000011",
+      "xp_reward_id": "544D8C0905000011",
+      "item_reward_id": "544D8C0906000011"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Change of Scenery",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0903000012",
+      "task_id": "544D8C0904000012",
+      "xp_reward_id": "544D8C0905000012",
+      "item_reward_id": "544D8C0906000012"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Place to Remember",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:poppy",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000001",
+      "task_id": "544D8C0A04000001",
+      "xp_reward_id": "544D8C0A05000001",
+      "item_reward_id": "544D8C0A06000001"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Quiet Minute",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:ankh_of_prayer",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lantern",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000002",
+      "task_id": "544D8C0A04000002",
+      "xp_reward_id": "544D8C0A05000002",
+      "item_reward_id": "544D8C0A06000002"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Point of Your Own",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": "A Quiet Minute",
+      "optional": true,
+      "quest_id": "544D8C0A03000003",
+      "task_id": "544D8C0A04000003",
+      "xp_reward_id": "544D8C0A05000003",
+      "item_reward_id": "544D8C0A06000003"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "If You Find a Key",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000004",
+      "task_id": "544D8C0A04000004",
+      "xp_reward_id": "544D8C0A05000004",
+      "item_reward_id": "544D8C0A06000004"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Ink and a Soul",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:strange_scroll",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:feather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000005",
+      "task_id": "544D8C0A04000005",
+      "xp_reward_id": "544D8C0A05000005",
+      "item_reward_id": "544D8C0A06000005"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "What a Soul Can Copy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "Ink and a Soul",
+      "optional": true,
+      "quest_id": "544D8C0A03000006",
+      "task_id": "544D8C0A04000006",
+      "xp_reward_id": "544D8C0A05000006",
+      "item_reward_id": "544D8C0A06000006"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Something Worth Keeping",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:book_of_soulbound",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000007",
+      "task_id": "544D8C0A04000007",
+      "xp_reward_id": "544D8C0A05000007",
+      "item_reward_id": "544D8C0A06000007"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Save the Enchantment",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:book_of_disenchantment",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000008",
+      "task_id": "544D8C0A04000008",
+      "xp_reward_id": "544D8C0A05000008",
+      "item_reward_id": "544D8C0A06000008"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Where Is Home?",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:strange_tablet",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000009",
+      "task_id": "544D8C0A04000009",
+      "xp_reward_id": "544D8C0A05000009",
+      "item_reward_id": "544D8C0A06000009"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Little Company",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone",
+        "count": 4
+      },
+      "depends": "Where Is Home?",
+      "optional": true,
+      "quest_id": "544D8C0A0300000A",
+      "task_id": "544D8C0A0400000A",
+      "xp_reward_id": "544D8C0A0500000A",
+      "item_reward_id": "544D8C0A0600000A"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "An Emergency Reserve",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:voodoo_poppet",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A0300000B",
+      "task_id": "544D8C0A0400000B",
+      "xp_reward_id": "544D8C0A0500000B",
+      "item_reward_id": "544D8C0A0600000B"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "For a Missing Friend",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:receptacle_of_familiar",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A0300000C",
+      "task_id": "544D8C0A0400000C",
+      "xp_reward_id": "544D8C0A0500000C",
+      "item_reward_id": "544D8C0A0600000C"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Whom You Choose to Help",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A0300000D",
+      "task_id": "544D8C0A0400000D",
+      "xp_reward_id": "544D8C0A0500000D",
+      "item_reward_id": "544D8C0A0600000D"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Trade at the Graveside",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:rotten_flesh",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A0300000E",
+      "task_id": "544D8C0A0400000E",
+      "xp_reward_id": "544D8C0A0500000E",
+      "item_reward_id": "544D8C0A0600000E"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Four Verses",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_lantern",
+        "count": 1
+      },
+      "depends": "Trade at the Graveside",
+      "optional": true,
+      "quest_id": "544D8C0A0300000F",
+      "task_id": "544D8C0A0400000F",
+      "xp_reward_id": "544D8C0A0500000F",
+      "item_reward_id": "544D8C0A0600000F"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "The Coral Chant",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sea_pickle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000010",
+      "task_id": "544D8C0A04000010",
+      "xp_reward_id": "544D8C0A05000010",
+      "item_reward_id": "544D8C0A06000010"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Nights of Nour",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_sand",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0A03000011",
+      "task_id": "544D8C0A04000011",
+      "xp_reward_id": "544D8C0A05000011",
+      "item_reward_id": "544D8C0A06000011"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Room for Two",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_fence",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000001",
+      "task_id": "544D8C0B04000001",
+      "xp_reward_id": "544D8C0B05000001",
+      "item_reward_id": "544D8C0B06000001"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Meet Your Horse",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000002",
+      "task_id": "544D8C0B04000002",
+      "xp_reward_id": "544D8C0B05000002",
+      "item_reward_id": "544D8C0B06000002"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Take the Reins",
+      "criterion": {
+        "type": "item",
+        "id": "swem:english_bridle_black",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 3
+      },
+      "depends": "Meet Your Horse",
+      "optional": true,
+      "quest_id": "544D8C0B03000003",
+      "task_id": "544D8C0B04000003",
+      "xp_reward_id": "544D8C0B05000003",
+      "item_reward_id": "544D8C0B06000003"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Walk Before You Gallop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hay_block",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000004",
+      "task_id": "544D8C0B04000004",
+      "xp_reward_id": "544D8C0B05000004",
+      "item_reward_id": "544D8C0B06000004"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Pack for the Trail",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "Walk Before You Gallop",
+      "optional": true,
+      "quest_id": "544D8C0B03000005",
+      "task_id": "544D8C0B04000005",
+      "xp_reward_id": "544D8C0B05000005",
+      "item_reward_id": "544D8C0B06000005"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "The Morning Rounds",
+      "criterion": {
+        "type": "item",
+        "id": "swem:water_trough",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000006",
+      "task_id": "544D8C0B04000006",
+      "xp_reward_id": "544D8C0B05000006",
+      "item_reward_id": "544D8C0B06000006"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Good Scratch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 3
+      },
+      "depends": "The Morning Rounds",
+      "optional": true,
+      "quest_id": "544D8C0B03000007",
+      "task_id": "544D8C0B04000007",
+      "xp_reward_id": "544D8C0B05000007",
+      "item_reward_id": "544D8C0B06000007"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Bigger Paddock",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000008",
+      "task_id": "544D8C0B04000008",
+      "xp_reward_id": "544D8C0B05000008",
+      "item_reward_id": "544D8C0B06000008"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Mind the Hind Feet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000009",
+      "task_id": "544D8C0B04000009",
+      "xp_reward_id": "544D8C0B05000009",
+      "item_reward_id": "544D8C0B06000009"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Leave the Buds",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B0300000A",
+      "task_id": "544D8C0B0400000A",
+      "xp_reward_id": "544D8C0B0500000A",
+      "item_reward_id": "544D8C0B0600000A"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Suit of Stars",
+      "criterion": {
+        "type": "item",
+        "id": "swem:horse_armor_amethyst",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Leave the Buds",
+      "optional": true,
+      "quest_id": "544D8C0B0300000B",
+      "task_id": "544D8C0B0400000B",
+      "xp_reward_id": "544D8C0B0500000B",
+      "item_reward_id": "544D8C0B0600000B"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Very Low Ceiling",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:feather",
+        "count": 6
+      },
+      "depends": "A Suit of Stars",
+      "optional": true,
+      "quest_id": "544D8C0B0300000C",
+      "task_id": "544D8C0B0400000C",
+      "xp_reward_id": "544D8C0B0500000C",
+      "item_reward_id": "544D8C0B0600000C"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Paint the Night Sky",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B0300000D",
+      "task_id": "544D8C0B0400000D",
+      "xp_reward_id": "544D8C0B0500000D",
+      "item_reward_id": "544D8C0B0600000D"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "The Milky Way",
+      "criterion": {
+        "type": "item",
+        "id": "swem:gallaxia_offering",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glow_ink_sac",
+        "count": 3
+      },
+      "depends": "Paint the Night Sky",
+      "optional": true,
+      "quest_id": "544D8C0B0300000E",
+      "task_id": "544D8C0B0400000E",
+      "xp_reward_id": "544D8C0B0500000E",
+      "item_reward_id": "544D8C0B0600000E"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Scarlet Saddlery",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B0300000F",
+      "task_id": "544D8C0B0400000F",
+      "xp_reward_id": "544D8C0B0500000F",
+      "item_reward_id": "544D8C0B0600000F"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Place for Everything",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_slab",
+        "count": 8
+      },
+      "depends": "Scarlet Saddlery",
+      "optional": true,
+      "quest_id": "544D8C0B03000010",
+      "task_id": "544D8C0B04000010",
+      "xp_reward_id": "544D8C0B05000010",
+      "item_reward_id": "544D8C0B06000010"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "The Stud Book",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000011",
+      "task_id": "544D8C0B04000011",
+      "xp_reward_id": "544D8C0B05000011",
+      "item_reward_id": "544D8C0B06000011"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Perfect Stable Manners",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:moss_block",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0B03000012",
+      "task_id": "544D8C0B04000012",
+      "xp_reward_id": "544D8C0B05000012",
+      "item_reward_id": "544D8C0B06000012"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Pocketful of Snacks",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000001",
+      "task_id": "544D8C0C04000001",
+      "xp_reward_id": "544D8C0C05000001",
+      "item_reward_id": "544D8C0C06000001"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "An Expert Excavator",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:carrot",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000002",
+      "task_id": "544D8C0C04000002",
+      "xp_reward_id": "544D8C0C05000002",
+      "item_reward_id": "544D8C0C06000002"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Small Red Watchman",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bamboo",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000003",
+      "task_id": "544D8C0C04000003",
+      "xp_reward_id": "544D8C0C05000003",
+      "item_reward_id": "544D8C0C06000003"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Traveling Infirmary",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:brown_mushroom",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000004",
+      "task_id": "544D8C0C04000004",
+      "xp_reward_id": "544D8C0C05000004",
+      "item_reward_id": "544D8C0C06000004"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Very Small Army",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:string",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000005",
+      "task_id": "544D8C0C04000005",
+      "xp_reward_id": "544D8C0C05000005",
+      "item_reward_id": "544D8C0C06000005"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Handle With Care",
+      "criterion": {
+        "type": "item",
+        "id": "crittersandcompanions:silk_cocoon",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:shears",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000006",
+      "task_id": "544D8C0C04000006",
+      "xp_reward_id": "544D8C0C05000006",
+      "item_reward_id": "544D8C0C06000006"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Eight Little Feet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:string",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000007",
+      "task_id": "544D8C0C04000007",
+      "xp_reward_id": "544D8C0C05000007",
+      "item_reward_id": "544D8C0C06000007"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Take It Slowly",
+      "criterion": {
+        "type": "item",
+        "id": "crittersandcompanions:snail_slime_bottle",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000008",
+      "task_id": "544D8C0C04000008",
+      "xp_reward_id": "544D8C0C05000008",
+      "item_reward_id": "544D8C0C06000008"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "The Otter’s Workshop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dried_kelp",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000009",
+      "task_id": "544D8C0C04000009",
+      "xp_reward_id": "544D8C0C05000009",
+      "item_reward_id": "544D8C0C06000009"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Tide Pool",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sea_pickle",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C0300000A",
+      "task_id": "544D8C0C0400000A",
+      "xp_reward_id": "544D8C0C0500000A",
+      "item_reward_id": "544D8C0C0600000A"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Where the Music Comes From",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lily_pad",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C0300000B",
+      "task_id": "544D8C0C0400000B",
+      "xp_reward_id": "544D8C0C0500000B",
+      "item_reward_id": "544D8C0C0600000B"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Join the Band",
+      "criterion": {
+        "type": "item",
+        "id": "ribbits:maraca",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:note_block",
+        "count": 1
+      },
+      "depends": "Where the Music Comes From",
+      "optional": true,
+      "quest_id": "544D8C0C0300000C",
+      "task_id": "544D8C0C0400000C",
+      "xp_reward_id": "544D8C0C0500000C",
+      "item_reward_id": "544D8C0C0600000C"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Someone in the Trees",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C0300000D",
+      "task_id": "544D8C0C0400000D",
+      "xp_reward_id": "544D8C0C0500000D",
+      "item_reward_id": "544D8C0C0600000D"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Light My Way",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 8
+      },
+      "depends": "Someone in the Trees",
+      "optional": true,
+      "quest_id": "544D8C0C0300000E",
+      "task_id": "544D8C0C0400000E",
+      "xp_reward_id": "544D8C0C0500000E",
+      "item_reward_id": "544D8C0C0600000E"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "An Unusual Appetite",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": "Light My Way",
+      "optional": true,
+      "quest_id": "544D8C0C0300000F",
+      "task_id": "544D8C0C0400000F",
+      "xp_reward_id": "544D8C0C0500000F",
+      "item_reward_id": "544D8C0C0600000F"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "The Night Gardeners",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:birch_sapling",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0C03000010",
+      "task_id": "544D8C0C04000010",
+      "xp_reward_id": "544D8C0C05000010",
+      "item_reward_id": "544D8C0C06000010"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Some Assembly Required",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:pumpkin",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000001",
+      "task_id": "544D8C0D04000001",
+      "xp_reward_id": "544D8C0D05000001",
+      "item_reward_id": "544D8C0D06000001"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Do You Want to Build a Snowman?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:snow_block",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000002",
+      "task_id": "544D8C0D04000002",
+      "xp_reward_id": "544D8C0D05000002",
+      "item_reward_id": "544D8C0D06000002"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Dressed for the Weather",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": "Do You Want to Build a Snowman?",
+      "optional": true,
+      "quest_id": "544D8C0D03000003",
+      "task_id": "544D8C0D04000003",
+      "xp_reward_id": "544D8C0D05000003",
+      "item_reward_id": "544D8C0D06000003"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Turn on the Ice",
+      "criterion": {
+        "type": "item",
+        "id": "winteroverhaul:skates",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000004",
+      "task_id": "544D8C0D04000004",
+      "xp_reward_id": "544D8C0D05000004",
+      "item_reward_id": "544D8C0D06000004"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Light on Little Legs",
+      "criterion": {
+        "type": "item",
+        "id": "golemoverhaul:candle_golem_block",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honeycomb",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000005",
+      "task_id": "544D8C0D04000005",
+      "xp_reward_id": "544D8C0D05000005",
+      "item_reward_id": "544D8C0D06000005"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Out of the Kiln",
+      "criterion": {
+        "type": "item",
+        "id": "golemoverhaul:clay_golem_statue",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:clay_ball",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000006",
+      "task_id": "544D8C0D04000006",
+      "xp_reward_id": "544D8C0D05000006",
+      "item_reward_id": "544D8C0D06000006"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Four Short Shifts",
+      "criterion": {
+        "type": "item",
+        "id": "golemoverhaul:coal_golem",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000007",
+      "task_id": "544D8C0D04000007",
+      "xp_reward_id": "544D8C0D05000007",
+      "item_reward_id": "544D8C0D06000007"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Scarecrow That Walks",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_fence",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000008",
+      "task_id": "544D8C0D04000008",
+      "xp_reward_id": "544D8C0D05000008",
+      "item_reward_id": "544D8C0D06000008"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Keeper of the Reef",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:kelp",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D03000009",
+      "task_id": "544D8C0D04000009",
+      "xp_reward_id": "544D8C0D05000009",
+      "item_reward_id": "544D8C0D06000009"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "An Expensive Friend",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_ingot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D0300000A",
+      "task_id": "544D8C0D0400000A",
+      "xp_reward_id": "544D8C0D0500000A",
+      "item_reward_id": "544D8C0D0600000A"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "The Traveling Shop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D0300000B",
+      "task_id": "544D8C0D0400000B",
+      "xp_reward_id": "544D8C0D0500000B",
+      "item_reward_id": "544D8C0D0600000B"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Follow the Bees",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D0300000C",
+      "task_id": "544D8C0D0400000C",
+      "xp_reward_id": "544D8C0D0500000C",
+      "item_reward_id": "544D8C0D0600000C"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Friend in the Marsh",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lily_pad",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0D0300000D",
+      "task_id": "544D8C0D0400000D",
+      "xp_reward_id": "544D8C0D0500000D",
+      "item_reward_id": "544D8C0D0600000D"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Six Worlds Underfoot",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E03000001",
+      "task_id": "544D8C0E04000001",
+      "xp_reward_id": "544D8C0E05000001",
+      "item_reward_id": "544D8C0E06000001"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "A Little Translation",
+      "criterion": {
+        "type": "item",
+        "id": "alexscaves:spelunkery_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E03000002",
+      "task_id": "544D8C0E04000002",
+      "xp_reward_id": "544D8C0E05000002",
+      "item_reward_id": "544D8C0E06000002"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Wait for the Ink",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "A Little Translation",
+      "optional": true,
+      "quest_id": "544D8C0E03000003",
+      "task_id": "544D8C0E04000003",
+      "xp_reward_id": "544D8C0E05000003",
+      "item_reward_id": "544D8C0E06000003"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Magnetic Caves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E03000004",
+      "task_id": "544D8C0E04000004",
+      "xp_reward_id": "544D8C0E05000004",
+      "item_reward_id": "544D8C0E06000004"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Four Corners",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 3
+      },
+      "depends": "Magnetic Caves",
+      "optional": true,
+      "quest_id": "544D8C0E03000005",
+      "task_id": "544D8C0E04000005",
+      "xp_reward_id": "544D8C0E05000005",
+      "item_reward_id": "544D8C0E06000005"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Primordial Caves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:fern",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E03000006",
+      "task_id": "544D8C0E04000006",
+      "xp_reward_id": "544D8C0E05000006",
+      "item_reward_id": "544D8C0E06000006"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "A Much Bigger Appetite",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone",
+        "count": 6
+      },
+      "depends": "Primordial Caves",
+      "optional": true,
+      "quest_id": "544D8C0E03000007",
+      "task_id": "544D8C0E04000007",
+      "xp_reward_id": "544D8C0E05000007",
+      "item_reward_id": "544D8C0E06000007"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Toxic Caves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E03000008",
+      "task_id": "544D8C0E04000008",
+      "xp_reward_id": "544D8C0E05000008",
+      "item_reward_id": "544D8C0E06000008"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Somewhere for the Waste",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:iron_bars",
+        "count": 8
+      },
+      "depends": "Toxic Caves",
+      "optional": true,
+      "quest_id": "544D8C0E03000009",
+      "task_id": "544D8C0E04000009",
+      "xp_reward_id": "544D8C0E05000009",
+      "item_reward_id": "544D8C0E06000009"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Abyssal Chasm",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dried_kelp",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E0300000A",
+      "task_id": "544D8C0E0400000A",
+      "xp_reward_id": "544D8C0E0500000A",
+      "item_reward_id": "544D8C0E0600000A"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "An Underwater Embassy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:prismarine_shard",
+        "count": 6
+      },
+      "depends": "Abyssal Chasm",
+      "optional": true,
+      "quest_id": "544D8C0E0300000B",
+      "task_id": "544D8C0E0400000B",
+      "xp_reward_id": "544D8C0E0500000B",
+      "item_reward_id": "544D8C0E0600000B"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Forlorn Hollows",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E0300000C",
+      "task_id": "544D8C0E0400000C",
+      "xp_reward_id": "544D8C0E0500000C",
+      "item_reward_id": "544D8C0E0600000C"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "After Dark",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:black_wool",
+        "count": 4
+      },
+      "depends": "Forlorn Hollows",
+      "optional": true,
+      "quest_id": "544D8C0E0300000D",
+      "task_id": "544D8C0E0400000D",
+      "xp_reward_id": "544D8C0E0500000D",
+      "item_reward_id": "544D8C0E0600000D"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Candy Cavity",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0E0300000E",
+      "task_id": "544D8C0E0400000E",
+      "xp_reward_id": "544D8C0E0500000E",
+      "item_reward_id": "544D8C0E0600000E"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "A Caramel Bridle",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": "Candy Cavity",
+      "optional": true,
+      "quest_id": "544D8C0E0300000F",
+      "task_id": "544D8C0E0400000F",
+      "xp_reward_id": "544D8C0E0500000F",
+      "item_reward_id": "544D8C0E0600000F"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "The Confection Oven",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cookie",
+        "count": 8
+      },
+      "depends": "A Caramel Bridle",
+      "optional": true,
+      "quest_id": "544D8C0E03000010",
+      "task_id": "544D8C0E04000010",
+      "xp_reward_id": "544D8C0E05000010",
+      "item_reward_id": "544D8C0E06000010"
+    },
+    {
+      "chapter": "The End",
+      "title": "The Last Few Eyes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F03000001",
+      "task_id": "544D8C0F04000001",
+      "xp_reward_id": "544D8C0F05000001",
+      "item_reward_id": "544D8C0F06000001"
+    },
+    {
+      "chapter": "The End",
+      "title": "Bring a Bottle",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F03000002",
+      "task_id": "544D8C0F04000002",
+      "xp_reward_id": "544D8C0F05000002",
+      "item_reward_id": "544D8C0F06000002"
+    },
+    {
+      "chapter": "The End",
+      "title": "Across the Gap",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 16
+      },
+      "depends": "Bring a Bottle",
+      "optional": true,
+      "quest_id": "544D8C0F03000003",
+      "task_id": "544D8C0F04000003",
+      "xp_reward_id": "544D8C0F05000003",
+      "item_reward_id": "544D8C0F06000003"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Home Under Strange Stars",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:purple_stained_glass",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F03000004",
+      "task_id": "544D8C0F04000004",
+      "xp_reward_id": "544D8C0F05000004",
+      "item_reward_id": "544D8C0F06000004"
+    },
+    {
+      "chapter": "The End",
+      "title": "Two Ways to Keep an Ore",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:thallasium_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F03000005",
+      "task_id": "544D8C0F04000005",
+      "xp_reward_id": "544D8C0F05000005",
+      "item_reward_id": "544D8C0F06000005"
+    },
+    {
+      "chapter": "The End",
+      "title": "An Extra Ingot",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:end_stone_smelter",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal_block",
+        "count": 1
+      },
+      "depends": "Two Ways to Keep an Ore",
+      "optional": true,
+      "quest_id": "544D8C0F03000006",
+      "task_id": "544D8C0F04000006",
+      "xp_reward_id": "544D8C0F05000006",
+      "item_reward_id": "544D8C0F06000006"
+    },
+    {
+      "chapter": "The End",
+      "title": "Dust to Metal",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:terminite_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": "An Extra Ingot",
+      "optional": true,
+      "quest_id": "544D8C0F03000007",
+      "task_id": "544D8C0F04000007",
+      "xp_reward_id": "544D8C0F05000007",
+      "item_reward_id": "544D8C0F06000007"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Hammer Worth Keeping",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:aeternium_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stick",
+        "count": 8
+      },
+      "depends": "Dust to Metal",
+      "optional": true,
+      "quest_id": "544D8C0F03000008",
+      "task_id": "544D8C0F04000008",
+      "xp_reward_id": "544D8C0F05000008",
+      "item_reward_id": "544D8C0F06000008"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Flower Under Water",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:hydralux_petal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F03000009",
+      "task_id": "544D8C0F04000009",
+      "xp_reward_id": "544D8C0F05000009",
+      "item_reward_id": "544D8C0F06000009"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Ring of Eight",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:infusion_pedestal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone_bricks",
+        "count": 8
+      },
+      "depends": "A Flower Under Water",
+      "optional": true,
+      "quest_id": "544D8C0F0300000A",
+      "task_id": "544D8C0F0400000A",
+      "xp_reward_id": "544D8C0F0500000A",
+      "item_reward_id": "544D8C0F0600000A"
+    },
+    {
+      "chapter": "The End",
+      "title": "What to Infuse Next",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lapis_block",
+        "count": 1
+      },
+      "depends": "A Ring of Eight",
+      "optional": true,
+      "quest_id": "544D8C0F0300000B",
+      "task_id": "544D8C0F0400000B",
+      "xp_reward_id": "544D8C0F0500000B",
+      "item_reward_id": "544D8C0F0600000B"
+    },
+    {
+      "chapter": "The End",
+      "title": "The Other Way Home",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:eternal_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F0300000C",
+      "task_id": "544D8C0F0400000C",
+      "xp_reward_id": "544D8C0F0500000C",
+      "item_reward_id": "544D8C0F0600000C"
+    },
+    {
+      "chapter": "The End",
+      "title": "Check Both Ends",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "The Other Way Home",
+      "optional": true,
+      "quest_id": "544D8C0F0300000D",
+      "task_id": "544D8C0F0400000D",
+      "xp_reward_id": "544D8C0F0500000D",
+      "item_reward_id": "544D8C0F0600000D"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Small Silk Farm",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:shears",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F0300000E",
+      "task_id": "544D8C0F0400000E",
+      "xp_reward_id": "544D8C0F0500000E",
+      "item_reward_id": "544D8C0F0600000E"
+    },
+    {
+      "chapter": "The End",
+      "title": "Wings for the Outer Islands",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:firework_rocket",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C0F0300000F",
+      "task_id": "544D8C0F0400000F",
+      "xp_reward_id": "544D8C0F0500000F",
+      "item_reward_id": "544D8C0F0600000F"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Pool in a Clearing",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:poppy",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000001",
+      "task_id": "544D8C1004000001",
+      "xp_reward_id": "544D8C1005000001",
+      "item_reward_id": "544D8C1006000001"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Here Be Serpents",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:magic_map_focus",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000002",
+      "task_id": "544D8C1004000002",
+      "xp_reward_id": "544D8C1005000002",
+      "item_reward_id": "544D8C1006000002"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Courtyard",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": "Here Be Serpents",
+      "optional": true,
+      "quest_id": "544D8C1003000003",
+      "task_id": "544D8C1004000003",
+      "xp_reward_id": "544D8C1005000003",
+      "item_reward_id": "544D8C1006000003"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Six Shields",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "The Courtyard",
+      "optional": true,
+      "quest_id": "544D8C1003000004",
+      "task_id": "544D8C1004000004",
+      "xp_reward_id": "544D8C1005000004",
+      "item_reward_id": "544D8C1006000004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Leave a Little Light",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000005",
+      "task_id": "544D8C1004000005",
+      "xp_reward_id": "544D8C1005000005",
+      "item_reward_id": "544D8C1006000005"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Swamp Route",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bowl",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000006",
+      "task_id": "544D8C1004000006",
+      "xp_reward_id": "544D8C1005000006",
+      "item_reward_id": "544D8C1006000006"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Count the Heads",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 6
+      },
+      "depends": "The Swamp Route",
+      "optional": true,
+      "quest_id": "544D8C1003000007",
+      "task_id": "544D8C1004000007",
+      "xp_reward_id": "544D8C1005000007",
+      "item_reward_id": "544D8C1006000007"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Dark Forest Route",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000008",
+      "task_id": "544D8C1004000008",
+      "xp_reward_id": "544D8C1005000008",
+      "item_reward_id": "544D8C1006000008"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Trap in the Tower",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 3
+      },
+      "depends": "The Dark Forest Route",
+      "optional": true,
+      "quest_id": "544D8C1003000009",
+      "task_id": "544D8C1004000009",
+      "xp_reward_id": "544D8C1005000009",
+      "item_reward_id": "544D8C1006000009"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Snow Route",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:snowball",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C100300000A",
+      "task_id": "544D8C100400000A",
+      "xp_reward_id": "544D8C100500000A",
+      "item_reward_id": "544D8C100600000A"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Above the Glacier",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "The Snow Route",
+      "optional": true,
+      "quest_id": "544D8C100300000B",
+      "task_id": "544D8C100400000B",
+      "xp_reward_id": "544D8C100500000B",
+      "item_reward_id": "544D8C100600000B"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Three Roads Meet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C100300000C",
+      "task_id": "544D8C100400000C",
+      "xp_reward_id": "544D8C100500000C",
+      "item_reward_id": "544D8C100600000C"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Back Underground",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "Three Roads Meet",
+      "optional": true,
+      "quest_id": "544D8C100300000D",
+      "task_id": "544D8C100400000D",
+      "xp_reward_id": "544D8C100500000D",
+      "item_reward_id": "544D8C100600000D"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Castle Keeper",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C100300000E",
+      "task_id": "544D8C100400000E",
+      "xp_reward_id": "544D8C100500000E",
+      "item_reward_id": "544D8C100600000E"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Very Clean Cut",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:quartz",
+        "count": 8
+      },
+      "depends": "The Castle Keeper",
+      "optional": true,
+      "quest_id": "544D8C100300000F",
+      "task_id": "544D8C100400000F",
+      "xp_reward_id": "544D8C100500000F",
+      "item_reward_id": "544D8C100600000F"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Before the Chest Fades",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000010",
+      "task_id": "544D8C1004000010",
+      "xp_reward_id": "544D8C1005000010",
+      "item_reward_id": "544D8C1006000010"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Things Fall Apart",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1003000011",
+      "task_id": "544D8C1004000011",
+      "xp_reward_id": "544D8C1005000011",
+      "item_reward_id": "544D8C1006000011"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Mind Your Head",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honey_bottle",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1103000001",
+      "task_id": "544D8C1104000001",
+      "xp_reward_id": "544D8C1105000001",
+      "item_reward_id": "544D8C1106000001"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Ask Before Harvesting",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1103000002",
+      "task_id": "544D8C1104000002",
+      "xp_reward_id": "544D8C1105000002",
+      "item_reward_id": "544D8C1106000002"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Little Dust",
+      "criterion": {
+        "type": "item",
+        "id": "the_bumblezone:pollen_puff",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sunflower",
+        "count": 3
+      },
+      "depends": "Ask Before Harvesting",
+      "optional": true,
+      "quest_id": "544D8C1103000003",
+      "task_id": "544D8C1104000003",
+      "xp_reward_id": "544D8C1105000003",
+      "item_reward_id": "544D8C1106000003"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Saddle With Wings",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 8
+      },
+      "depends": "A Little Dust",
+      "optional": true,
+      "quest_id": "544D8C1103000004",
+      "task_id": "544D8C1104000004",
+      "xp_reward_id": "544D8C1105000004",
+      "item_reward_id": "544D8C1106000004"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Honey That Hops",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1103000005",
+      "task_id": "544D8C1104000005",
+      "xp_reward_id": "544D8C1105000005",
+      "item_reward_id": "544D8C1106000005"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Map Made of Honey",
+      "criterion": {
+        "type": "item",
+        "id": "the_bumblezone:honey_compass",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1103000006",
+      "task_id": "544D8C1104000006",
+      "xp_reward_id": "544D8C1105000006",
+      "item_reward_id": "544D8C1106000006"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Royal Audience",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honey_bottle",
+        "count": 3
+      },
+      "depends": "A Map Made of Honey",
+      "optional": true,
+      "quest_id": "544D8C1103000007",
+      "task_id": "544D8C1104000007",
+      "xp_reward_id": "544D8C1105000007",
+      "item_reward_id": "544D8C1106000007"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "The Queen’s Ledger",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": "A Royal Audience",
+      "optional": true,
+      "quest_id": "544D8C1103000008",
+      "task_id": "544D8C1104000008",
+      "xp_reward_id": "544D8C1105000008",
+      "item_reward_id": "544D8C1106000008"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Sixteen Deeds",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 6
+      },
+      "depends": "The Queen’s Ledger",
+      "optional": true,
+      "quest_id": "544D8C1103000009",
+      "task_id": "544D8C1104000009",
+      "xp_reward_id": "544D8C1105000009",
+      "item_reward_id": "544D8C1106000009"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "An Empty Hand",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Sixteen Deeds",
+      "optional": true,
+      "quest_id": "544D8C110300000A",
+      "task_id": "544D8C110400000A",
+      "xp_reward_id": "544D8C110500000A",
+      "item_reward_id": "544D8C110600000A"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Red or Blue",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C110300000B",
+      "task_id": "544D8C110400000B",
+      "xp_reward_id": "544D8C110500000B",
+      "item_reward_id": "544D8C110600000B"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Green or Purple",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C110300000C",
+      "task_id": "544D8C110400000C",
+      "xp_reward_id": "544D8C110500000C",
+      "item_reward_id": "544D8C110600000C"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Yellow or White",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C110300000D",
+      "task_id": "544D8C110400000D",
+      "xp_reward_id": "544D8C110500000D",
+      "item_reward_id": "544D8C110600000D"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Flower That Reads",
+      "criterion": {
+        "type": "item",
+        "id": "the_bumblezone:crystalline_flower",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C110300000E",
+      "task_id": "544D8C110400000E",
+      "xp_reward_id": "544D8C110500000E",
+      "item_reward_id": "544D8C110600000E"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "An Apiarist’s Armor",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:yellow_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C110300000F",
+      "task_id": "544D8C110400000F",
+      "xp_reward_id": "544D8C110500000F",
+      "item_reward_id": "544D8C110600000F"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Strange Kind of Ammunition",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 5
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D8C1103000010",
+      "task_id": "544D8C1104000010",
+      "xp_reward_id": "544D8C1105000010",
+      "item_reward_id": "544D8C1106000010"
     }
   ]
 }

@@ -16040,7 +16040,7 @@
         "item": "minecraft:grindstone",
         "count": 1
       },
-      "depends": "A Little Prospecting",
+      "depends": null,
       "optional": true,
       "description": "The Repair Talisman here takes an Eternal Stella and an Iesnium Anvil. Look up both first. Compare the durability of one eligible tool before and after carrying the talisman. Check Alchemical Chest and Bag contents separately. It cannot promise a second life for every trinket.",
       "position": [
@@ -17430,6 +17430,3006 @@
         4.0
       ],
       "icon": "enigmaticlegacyplus:storage_crystal"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A River in a Crystal",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_nugget",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up Encyclopedia Aura in EMI and open its Aura Basics entry. Surround an amethyst shard with eight gold nuggets for two White crystals. A crystal adds 1,000 Aura to a node. Open the encyclopedia again as you discover things. Its own rewards are separate from mine.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "aura:encyclopedia_aura"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "The Downhill Test",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Place an upper node and a lower receiver in a straight vertical line a few blocks apart. Leave the gap clear. Feed a White crystal into the upper node. Watch the reserves change. Work accumulates where Aura falls. A full reservoir and useful work are two different readings.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "aura:aura_node"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Send It Back Up",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node_pump",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 8
+      },
+      "depends": "The Downhill Test",
+      "optional": true,
+      "description": "Read Pumps in the encyclopedia. At the bottom extend sideways to a burning pump, put a node above it and close the top of the rectangle. Fuel the pump. Keep links clear and remove redstone until the loop runs. Watch both vertical legs. Try a light or projectile pump for a different fuel.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "aura:aura_node_pump"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Pulse You Can See",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:comparator",
+        "count": 1
+      },
+      "depends": "Send It Back Up",
+      "optional": true,
+      "description": "Signal an ordinary node to halt outgoing flow while it still receives. A signal pauses a pump. Try a Capacitor at its lowest threshold and watch a burst. The Conserving Node passes along its level. A Monitor reading 15 can mean empty fuel or no valid work. Check the adjacent block first.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "aura:aura_node_capacitor"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "What Color Is the Weather?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read Aura Colors. Try blue lift in rain and dry weather, then green by day and night. Yellow climbs quickly but decays. Violet can multiply or disappear at the extremes. Keep a White loop for comparison. Black will not power a fall. Orange travels horizontally. Check Red’s special lift rules before experimenting.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "aura:aura_crystal_blue"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Iron and Wool",
+      "criterion": {
+        "type": "item",
+        "id": "aura:consumer_block_ore",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Put a Processor against a node receiving falling power. Drop an iron ingot and wool at the machine. Pick up an Arcane Ingot and compare colors. Try an eligible ore with a matching dust. Look for two dust before adding a Smelter. Clear unrelated drops if the machine keeps waiting.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "aura:consumer_block_ore"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "The Four Pedestals",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node_crafting_center",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:yellow_wool",
+        "count": 4
+      },
+      "depends": "Iron and Wool",
+      "optional": true,
+      "description": "Copy the Vortex diagram in Encyclopedia Aura. Set four pedestals around the controller at the compass points. Drop a diamond on one and one matching Arcane Ingot on each other pedestal. Supply 60,000 White work to the diamond and 20,000 to each ingot. Inspect individual receipts if the gem stalls.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "aura:aura_node_crafting_center"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Every Color Once",
+      "criterion": {
+        "type": "item",
+        "id": "aura:arcane_prism",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:red_wool",
+        "count": 4
+      },
+      "depends": "The Four Pedestals",
+      "optional": true,
+      "description": "Make one gem of each of the eight colors. Drop the complete set at the ordinary Processor for a Prism. Follow the Prismatic Processor recipe in EMI. Test a supported ore for three dust or use white wool for bone meal. A missing matching dust can leave the input untouched.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "aura:arcane_prism"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Little Electricity",
+      "criterion": {
+        "type": "item",
+        "id": "aura:aura_node_flux",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine a node with two red Arcane Ingots. Give it falling work and attach one compatible receiver face to face. Look for energy after a second. Each unit of work can provide 15 FE. Use at most four receivers. A fifth stalls the group.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "aura:aura_node_flux"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "The Garden Above",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Put a crop exactly two blocks above the powered Grower. For the Fisher make a four by four water area one level below, extending one block toward negative coordinates and two toward positive on each axis. Leave room for drops. Try the Colorer near a sheep and a water bottle at the Brewer.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "aura:consumer_block_plant"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Library of Things",
+      "criterion": {
+        "type": "item",
+        "id": "aura:basic_storage_book",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open a Storage Book and put one stack in, then take some back. Basic holds 27 kinds in stacks of 64. Dense favors quantities, Light favors variety. Compare the mineral, farming, mob and single-mod filters before committing. Keep filled books out of other bags.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "aura:basic_storage_book"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Librarian With a View",
+      "criterion": {
+        "type": "item",
+        "id": "aura:bookshelf_coordinator",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "A Library of Things",
+      "optional": true,
+      "description": "Use a Storage Book on a vanilla bookshelf to convert it. Place the Coordinator with clear sight to the shelves and a powered node alongside. Search, withdraw a specific amount, then deposit from hand. If actions stop, check power, obstructions and loaded shelves before assuming the contents vanished.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "aura:bookshelf_coordinator"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Fairy’s Job",
+      "criterion": {
+        "type": "item",
+        "id": "aura:ring_of_binding",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honey_bottle",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "At the Vortex supply a Diamond Block with Blue, obsidian with White, a Gold Block with Yellow and a Redstone Block with Red. Each needs 50,000. Open Aura’s accessory menu through Controls. Bind a role charm, try Fetcher on a dropped item and sneak-use to release. Each ring holds fifteen. Compare Lighter, Glider and the protective amulets.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "aura:ring_of_binding"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Three Become One",
+      "criterion": {
+        "type": "item",
+        "id": "aura:angelsteel_ingot_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the powered Synthesizer with no input. Drop three matching Angelsteel ingots together onto the floor for the next tier. Repeat up to twelve. Compare the random bonuses on two tools. For a sword inspect the color’s curse. A violet swap in a crowded room may give us both a fright.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "aura:angelsteel_ingot_1"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Colors in Pairs",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:orange_wool",
+        "count": 4
+      },
+      "depends": "Three Become One",
+      "optional": true,
+      "description": "Use the Vortex’s four Black gems recipe for the Enchanter. Each try spends one colored ingot even on a miss. Compare Red for Silk Touch and Yellow for Fortune. Blue and Violet add splash. Red and Green together slow you down. Test on a spare tool before risking your favorite.",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "icon": "aura:consumer_block_enchant"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "An Honest Copy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Select opposite corners of a tiny wall, copy and move to a clear destination. Carry matching blocks before pasting. The Wand reads the live source and counts air toward its 512 cells. Keep both areas loaded. It spends materials and cannot restore machine contents or undo your handiwork.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "aura:prismatic_wand"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "Before You Pull the Lever",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the Processor’s End Stone recipes to build a fortified enclosure. Read the Miner entry, contain its singularity and supply continuous work. Wait for at least 21 charge before the release signal. Collect ore, then shut down. For loot versus live monsters compare the four Yellow gem Looter and four Violet gem Spawner recipes.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "aura:consumer_block_miner"
+    },
+    {
+      "chapter": "Aura Cascade",
+      "title": "A Change of Scenery",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read both large ritual entries before building anything. The Nether and End devices transform terrain and biomes for roughly 150 blocks around them. Check the area with your neighbors. The Nether recipe uses four Red gems. Read the End variant separately. Mark a remote site on a map. That is all I ask here.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "aura:ritual_nether"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Place to Remember",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:poppy",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Seek Grave Dust from undead or treasure. Search EMI for Tombstone’s marble, then choose a decorative grave recipe. Find Knowledge of Death in Controls and open its perk and alignment display. You can learn this entire craft without anyone in your party having to die.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "tombstone:grave_dust"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Quiet Minute",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:ankh_of_prayer",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lantern",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make the Ankh with four Grave Dust, four wooden rods and a gold ingot. Set a decorative grave in a quiet spot. Hold use near it until the prayer completes. Check your effect and Knowledge of Death. A cooldown separates successful prayers. A visible soul on a grave is a separate resource.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "tombstone:ankh_of_prayer"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Point of Your Own",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": "A Quiet Minute",
+      "optional": true,
+      "description": "At two Knowledge open the perk screen and spend your first point. Check parent requirements and invest five points in one branch to reach its second tier. Inspect mastery at ten and twenty points. The Book of Oblivion resets allocation with a cooldown. It leaves your other progression alone.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "tombstone:book_of_oblivion"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "If You Find a Key",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "A death grave belongs to a particular recovery. Read the key, mark the site and approach safely. Use the grave or sneak over it as your settings allow. A charged key may take you there. Check the destination before using a soul. Your current inventory rules matter. Tick after reading, even if you never need a key.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "tombstone:grave_key"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Ink and a Soul",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:strange_scroll",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:feather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft the blank in EMI and follow its uses to a spell such as Feather Fall. Wait for a soul above a decorative grave and use the scroll there. Check the charged state. Cast in a safe place and watch the effect. Compare Purification for cleansing with Preservation for keeping effects.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "tombstone:strange_scroll"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "What a Soul Can Copy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": "Ink and a Soul",
+      "optional": true,
+      "description": "Hold the original scroll in your main hand and a Book of Scribe in the other. Use a grave soul and inspect the copy. A Scroll of Knowledge handles ordinary XP instead. Test a small deposit and withdrawal and look at the loss before storing a large sum.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "tombstone:book_of_scribe"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Something Worth Keeping",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:book_of_soulbound",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Put an eligible unstackable item in your main hand and the book in your offhand. Use a grave with a soul. Check the new Soulbound marking. The book and soul are spent. Try the Book of Repairing with damaged gear using the same hand order. Check durability before and after.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "tombstone:book_of_soulbound"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Save the Enchantment",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:book_of_disenchantment",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the offhand book and a grave soul with an expendable enchanted item in your main hand. Collect the extracted books. Recycling recovers eligible recipe ingredients instead. Magic Impregnation improves suitable gear. Read each result before deciding which part of an item you want back.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "tombstone:book_of_disenchantment"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Where Is Home?",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:strange_tablet",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up Home and Recall in EMI. Choose a tablet and enchant it with a grave soul. Home follows your respawn. Recall links to a decorative grave. Sneak near another grave to change the link. Check the target before traveling and wait for the cooldown before counting on a return.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "tombstone:strange_tablet"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "A Little Company",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone",
+        "count": 4
+      },
+      "depends": "Where Is Home?",
+      "optional": true,
+      "description": "Compare Guard’s temporary spectral wolf with Assistance, which needs a named player. Ask first. For a more uncertain journey inspect Cupidity and the Lost Tablet. Let a Lost Tablet discover its structure, then activate it with a soul. Take a separate way back.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "tombstone:tablet_of_guard"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "An Emergency Reserve",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:voodoo_poppet",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Activate the poppet at a grave soul and keep the charged item in inventory. Compare a Receptacle of Soul’s capture, protection and release options. These are finite safeguards. Check the charge and the Witch Doctor perk. I will take your word for it. There is no need to test a lethal hit.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "tombstone:voodoo_poppet"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "For a Missing Friend",
+      "criterion": {
+        "type": "item",
+        "id": "tombstone:receptacle_of_familiar",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "If a bonded familiar has already fallen, preserve its identity in the receptacle. Nourish it with vital essence, then use a grave soul for restoration. A Gemstone of Familiar can attempt the last revival directly. Read both options before a journey. You need never lose a companion for this lesson.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "tombstone:receptacle_of_familiar"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Whom You Choose to Help",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Read alignment before using the Ankh on a creature. Nonnegative alignment supports exorcism of zombie villagers. At +2 look for Empathy with eligible unowned creatures. At −2 an eligible unowned undead may come under your control. Hold the prayer to completion. A Bone Scepter can tell a bound undead to sit. One path is enough.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "tombstone:bone_scepter"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Trade at the Graveside",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:rotten_flesh",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring bones and rotten flesh to a Grave Guardian and check the offered trades. Look up the Rod of Misadventure, charge it at a soul and try fishing for unusual finds. Watch for readable fragments. Each Watcher story has four parts. Read them in order before using the Ritual Flute.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "tombstone:fishing_rod_of_misadventure"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Four Verses",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_lantern",
+        "count": 1
+      },
+      "depends": "Trade at the Graveside",
+      "optional": true,
+      "description": "Choose a mystery. For Silent Bond collect the undead fragments, crouch at a decorative grave and play. For Elyra’s Diary find three parts from undead and the fourth from the Wither, then offer the star to a strong grave soul. For Remanence use marked Lost Scrolls of Erdos and play at a lectern.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "tombstone:ritual_flute"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "The Coral Chant",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sea_pickle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search a waterlogged abandoned grave or fish with Misadventure. Restore dead coral with the flute. Plant healed coral close to naturally living coral, keeping ahead on restorations. Check your first and tenth qualifying placements for fragments. Play at naturally living coral when you have read all four.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "tombstone:readable_scroll"
+    },
+    {
+      "chapter": "Corail Tombstone",
+      "title": "Nights of Nour",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_sand",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Enter a desert pyramid, then seek the remaining fragments from Husks. Keep Sarheed’s special lamp. An ordinary soul lantern will not work. Offer the lamp at a strong grave soul to unlock the carpet. Check travel permissions, watch charge and rest it or recharge above Soul Sand before another trip.",
+      "position": [
+        16.0,
+        6.0
+      ],
+      "icon": "tombstone:flying_carpet"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Room for Two",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_fence",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Before you bring home a horse, make a paddock with a wide gate, shelter, grass and a clear path to water. Search @swem in EMI. You can learn to ride here without finishing another chapter. Unicorn care has its own page in Friendship Is Magic.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "swem:english_saddle_black"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Meet Your Horse",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find a SWEM horse and tame it. If you have a Cantazarite Potion you can also use it on a vanilla horse. Strip the gear first. The potion replaces the horse, so check ownership before leaving the pen. Keep a favorite vanilla horse just as she is if you like her that way.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "swem:cantazarite_potion"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Take the Reins",
+      "criterion": {
+        "type": "item",
+        "id": "swem:english_bridle_black",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 3
+      },
+      "depends": "Meet Your Horse",
+      "optional": true,
+      "description": "Fit a bridle for steering, then a blanket, saddle and girth strap in that order. The girth keeps you in the saddle. Try a turn and a stop inside the paddock. This tack lesson checks for the black English bridle. The other styles are welcome on the trail.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "swem:english_bridle_black"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Walk Before You Gallop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:hay_block",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find the SWEM gait controls in Options. Ride a short loop at a walk, increase one gait at a time and watch stamina. Drop back to a walk before it empties. Lay out a low jump and a wide landing lane. Clear the bar cleanly before raising it.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "swem:western_girth_strap_black"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Pack for the Trail",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "Walk Before You Gallop",
+      "optional": true,
+      "description": "Finish the tack with a breast collar and saddlebag. Open the horse inventory and stow supplies for a day away. Check the separate speed, jump, health and affinity readings. Ride the same course again after training and see which numbers changed.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "swem:saddle_bag_black"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "The Morning Rounds",
+      "criterion": {
+        "type": "item",
+        "id": "swem:water_trough",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Set out fresh water and a feeder where the horse can walk right up. Dismount, untether and remove the bridle for daytime grazing on grass. Watch an adult eat and drink. There is room for two drinks a day. Repeated missed drinks can cost your horse health.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "swem:water_trough"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Good Scratch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 3
+      },
+      "depends": "The Morning Rounds",
+      "optional": true,
+      "description": "Brush your horse and look at affinity. The first brushing each day gives the largest gain. Stop after seven successes. Let tomorrow’s grooming do the rest. A well cared for horse is easier to handle.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "swem:brush"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Bigger Paddock",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine sweet feed and a rose bush. Offer rose feed to two tame, fertile adults of opposite sexes and the same kind, within reach of each other. Check cooldowns if one refuses. Give the foal space to grow and compare its coat with both parents.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "swem:scoop_rose"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Mind the Hind Feet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Once you have a fully equipped mount, check the attack bindings. At affinity VII, VIII and IX try the bite, kick and stomp respectively at a walk. Practice facing away from your stable and keep friends and livestock well clear.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "swem:english_breast_collar_black"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Leave the Buds",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Mark a geode and leave the budding blocks in place. Give their faces room. Some clusters shine when they finish growing. Harvest the shining ones and come back for another crop. Down in the stone, look for Cantazarite around Y 0 to 30 for the seven blocks of its anvil.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "swem:shining_amethyst_shard"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Suit of Stars",
+      "criterion": {
+        "type": "item",
+        "id": "swem:horse_armor_amethyst",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Leave the Buds",
+      "optional": true,
+      "description": "Fit all the tack before armor. Check the SWEM horse armor recipes in EMI. Upgrade diamond with six netherite rivets, then surround the netherite armor with eight shining shards for the amethyst tier. Put it on your horse before the flying lesson.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "swem:horse_armor_amethyst"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Very Low Ceiling",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:feather",
+        "count": 6
+      },
+      "depends": "A Suit of Stars",
+      "optional": true,
+      "description": "Practice on level grass. Check your flight, wings, rise and dive bindings first. SWEM defaults to J, period, Space and left Shift. Toggle flight, rise a little and land inside the field. The Flight Feather recipe uses your armor, so read its inputs before cutting anything off.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "swem:feather_flight"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Paint the Night Sky",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use EMI to make Earth, Life, Ocean, Vibrant and Nova Offerings. Combine them with Nova at the center. Enchant the Gallaxorium Offering and wait for Gallaxium to appear in your inventory. Take it up to a safe platform at Y 250 or higher and select it.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "swem:gallaxorium_offering"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "The Milky Way",
+      "criterion": {
+        "type": "item",
+        "id": "swem:gallaxia_offering",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glow_ink_sac",
+        "count": 3
+      },
+      "depends": "Paint the Night Sky",
+      "optional": true,
+      "description": "Use the Gallaxia Offering on a tame adult SWEM horse you can manage. This spends the offering and changes the coat. Compare the horse’s training before and after. Keep the armor for flying.",
+      "position": [
+        16.0,
+        2.0
+      ],
+      "icon": "swem:gallaxia_offering"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Scarlet Saddlery",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use four planks and red dye for a Scarlet Saddlery. Try a ribbon or a bridle hook from its menu. Sneak and use an empty hand on a figure to change its pose. My favorite is the tiny horse jumping a very serious obstacle.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "minecraft:red_dye"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "A Place for Everything",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_slab",
+        "count": 8
+      },
+      "depends": "Scarlet Saddlery",
+      "optional": true,
+      "description": "Set up a tack room beside a working feed station. Stack up to three decorative feed bags and add a plank shelf. Make a separate space for real feed and mark the way to your course with flags.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "swem:tack_box_black"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "The Stud Book",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look through SWEM Addendum’s breeds. If you meet one, compare its markings, tack and training with your first horse. Record the breed and coat separately. Even a very impressive silhouette is a poor way to test for flight. Start on flat ground.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "minecraft:name_tag"
+    },
+    {
+      "chapter": "But I Want to Be a Horse Girl",
+      "title": "Perfect Stable Manners",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:moss_block",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find the SWEM Pet Rock recipes in EMI. Pick a stone you like and give your new companion a place of honor beside the stable. I can promise you this one will never complain about the height of the fence.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "swem:pet_rock_stone"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Pocketful of Snacks",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring a few of each treat. An animal that follows you for food might need several offers before it trusts you. Once you have a friend, learn what it eats when hurt. With these little creatures the two shopping lists can be quite different.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "crittersandcompanions:acorn"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "An Expert Excavator",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:carrot",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Offer rabbit to a ferret. Keep chicken to feed it later. Give your adult ferret room on the ground and have it stand. As its owner, offer rabbit for a dig. Collect what it finds and give it about five minutes before asking again. Your garden survives the search.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "minecraft:rabbit"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Small Red Watchman",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bamboo",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Win over a red panda with sweet berries. Feed an injured one bamboo. Watch how nearby creatures behave around your new friend. Leave an escape route while you learn which ones will keep their distance.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "minecraft:sweet_berries"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Traveling Infirmary",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:brown_mushroom",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Befriend a ladybug with mushrooms. Let it travel with another pet that needs healing and watch that pet’s health. Try the same treat on a roly poly, then bring a chest for storage and a dead bush for food.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "minecraft:red_mushroom"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Very Small Army",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:string",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try acorns with a weevil and berries with a stag beetle. Watch where each stands when trouble finds you. For a quieter walk try seeds with a shima enaga or leaves with a stick bug. Stay a while for the dance.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "crittersandcompanions:acorn_hat"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Handle With Care",
+      "criterion": {
+        "type": "item",
+        "id": "crittersandcompanions:silk_cocoon",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:shears",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for silk cocoons in forests, jungles and lush caves. Use shears to keep one intact. Collect loose silk from another and check EMI for the Silk Lead and Grappling Hook. Try your hook only a few blocks above a safe landing.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "crittersandcompanions:silk_cocoon"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Eight Little Feet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:string",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "A dragonfly wing is the treat for a jumping spider. Offer one if you have it and take your little hunter out for a walk. Prefer to leave the dragonflies alone? Keep the cocoon and silk projects as your souvenir of this trip.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "crittersandcompanions:dragonfly_wing"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Take It Slowly",
+      "criterion": {
+        "type": "item",
+        "id": "crittersandcompanions:snail_slime_bottle",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Offer leaves to a snail. Carry a carrot for later. Collect slime with a glass bottle and follow the brewing recipe for Resistance in EMI. Check the effect on the finished potion before going out to meet anything large.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "crittersandcompanions:snail_slime_bottle"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "The Otter’s Workshop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dried_kelp",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find an otter and bring a clam. Watch for a pearl after it opens the shell. Fish will feed the otters. Look up the three Pearl Necklaces and compare their effects before spending your collection.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "crittersandcompanions:clam"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "A Tide Pool",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sea_pickle",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Scoop up a sea bunny with a water bucket. Make a sheltered pool and release it. Try a bottle for its slime and check uses for the slime block. With more pools you can bring home koi and dumbo octopuses too.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "crittersandcompanions:sea_bunny_bucket"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Where the Music Comes From",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lily_pad",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Listen for a Ribbit village in a swamp. Find the gardener, fisherman, merchant and sorcerer. Watch a gardener near crops, see what the fisherman will trade and visit the sorcerer for a surprise.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "ribbits:swamp_lantern"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Join the Band",
+      "criterion": {
+        "type": "item",
+        "id": "ribbits:maraca",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:note_block",
+        "count": 1
+      },
+      "depends": "Where the Music Comes From",
+      "optional": true,
+      "description": "Bring your maraca to the musicians and play along. Listen to the parts together. If you want a Ribbit to settle somewhere, use an amethyst shard to set its home. Give your neighbor dry ground and a way back to the water.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "ribbits:maraca"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Someone in the Trees",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Take glow berries to a forest. Offer a few to a full-sized ghost until it accepts you. Have it follow you and try switching its behavior. A small ghost has its own plans for the forest.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "minecraft:glow_berries"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "Light My Way",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 8
+      },
+      "depends": "Someone in the Trees",
+      "optional": true,
+      "description": "Give your standing, following ghost torches or soul torches and select mode 1. Walk through a dark stretch of cave with solid floor and room to place lights. Check the supply after a few placements. Carry your own backup.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "minecraft:soul_torch"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "An Unusual Appetite",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:grindstone",
+        "count": 1
+      },
+      "depends": "Light My Way",
+      "optional": true,
+      "description": "Try a spare enchanted item. A ghost can turn ordinary enchantments into experience. Check for curses first and keep precious gear away. Look at the totem-carrying option before deciding what your ghost should hold on a dangerous trip.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "minecraft:enchanted_book"
+    },
+    {
+      "chapter": "Disney Princess",
+      "title": "The Night Gardeners",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:birch_sapling",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Leave a sapling near a small ghost on suitable ground and watch where it plants it. After dark, look in forests for Kodama. Bring amethyst shards to trade for saplings. Plant one on the way home for the next visitor.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "minecraft:oak_sapling"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Some Assembly Required",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:pumpkin",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Clear a patch of ground and leave air around the shape you are building. The golem diagrams in EMI show arrangements in the world. For the little candle and clay statues, start at the crafting table and bring a lever. You can take any of these friends home on their own.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:carved_pumpkin"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Do You Want to Build a Snowman?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:snow_block",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Stack two snow blocks in a cool, sheltered place. Set a carved pumpkin on top. Shear off the pumpkin and try a hat, a scarf and a carrot nose. Leave the golem a clear line of sight and a way to stay out of the rain.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "minecraft:snow_block"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Dressed for the Weather",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": "Do You Want to Build a Snowman?",
+      "optional": true,
+      "description": "Red increases snowball damage, cyan speeds up throwing and green improves reach. Try a matching pair or mix colors. Yellow gives fire resistance. A top hat helps with health and rain. Give your sentry a carrot to slow targets or a golden carrot to weaken them too.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "winteroverhaul:cyan_scarf"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Turn on the Ice",
+      "criterion": {
+        "type": "item",
+        "id": "winteroverhaul:skates",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_dye",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make Winter Overhaul skates, try a dye and take a lap on a frozen pond. Give yourself plenty of stopping room. Look for robins on the way home and offer sweet berries to a pair to breed them.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "winteroverhaul:skates"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Light on Little Legs",
+      "criterion": {
+        "type": "item",
+        "id": "golemoverhaul:candle_golem_block",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honeycomb",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft six honeycomb with string. Place the candle golem block well away from timber and give it a redstone signal. Light your new friend with flint and steel. Sneak and interact to have it sit. Keep wax handy for repairs.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "golemoverhaul:candle_golem_block"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Out of the Kiln",
+      "criterion": {
+        "type": "item",
+        "id": "golemoverhaul:clay_golem_statue",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:clay_ball",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Shape two clay blocks and two clay balls into a statue. Place it and power it to wake a terracotta golem. Try a cactus or dead bush for its head, then use shears to change the arrangement.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "golemoverhaul:clay_golem_statue"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Four Short Shifts",
+      "criterion": {
+        "type": "item",
+        "id": "golemoverhaul:coal_golem",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Arrange eight pieces of coal around an empty center. Throw one of the four little golems and see who it follows into battle. These helpers last about two minutes. Keep the others in reserve for your next fight.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "golemoverhaul:coal_golem"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Scarecrow That Walks",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_fence",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Stand a hay bale on a wooden fence. Put a fence on each side of the bale and a carved pumpkin on top. Leave the lower corners empty. Bring wheat along to mend your field hand.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "minecraft:hay_block"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Keeper of the Reef",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:kelp",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Place a dried kelp block below a sea lantern and one on either side. Leave the top clear. Get the golem into water within range of an active conduit and watch for the charged state. The conduit helps it hit harder, heal and resist damage. Carry kelp for repairs.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "minecraft:sea_lantern"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "An Expensive Friend",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:gold_ingot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Set four ancient debris blocks in a T with a carved pumpkin on top. Before smelting your whole supply, decide whether you want a golem that takes netherite scrap to repair. Offer a lava bucket to charge it and a gold ingot to gild it. Shears remove the gilding.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "minecraft:ancient_debris"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "The Traveling Shop",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_planks",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Watch for a barrel golem in a village. Wait until it opens and its hand is free. Offer an emerald and wait for the trade to finish. The result varies. Bring spare planks if the merchant needs repairs.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "minecraft:barrel"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "Follow the Bees",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Watch bees return to a honey golem in a forest. Give them flowers and time. When the hive is full, shear it for honey blobs and honeycomb. Give the bees some space and save a honey bottle to heal the golem.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "golemoverhaul:honey_blob"
+    },
+    {
+      "chapter": "Friends Like These",
+      "title": "A Friend in the Marsh",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lily_pad",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Take slime balls into a swamp and watch for a slime golem. Look for both sizes. If one has been hurt, use a slime ball to patch it up. Leave a clear path through the reeds for the bigger one.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "minecraft:slime_ball"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Six Worlds Underfoot",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search underground for a cabin and recover a Cave Tablet. Look up the Cave Book in EMI and read the section for the cave you find. All six are here in the Overworld. A map to one is reason enough to start an expedition.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "alexscaves:cave_book"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "A Little Translation",
+      "criterion": {
+        "type": "item",
+        "id": "alexscaves:spelunkery_table",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Put a Cave Tablet and paper into the Spelunkery Table. Work through its clues to translate the tablet and collect a Cave Codex. Check the biome before making the map. Save your other tablets for different trips.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "alexscaves:spelunkery_table"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Wait for the Ink",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "A Little Translation",
+      "optional": true,
+      "description": "Follow the Cave Map recipe for your codex. Wait for the survey to finish, follow the map and take a safe route down. Mark a way out. Try the corresponding pair of lessons below in whichever order the maps come to you.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "alexscaves:cave_map"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Magnetic Caves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Collect both colors of raw neodymium and smelt them. Make a magnet in either color and power it with redstone. Test it on a loose magnetic block, adjust its reach with neodymium and try the other polarity. Keep machinery outside the test line.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "alexscaves:azure_neodymium_ingot"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Four Corners",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 3
+      },
+      "depends": "Magnetic Caves",
+      "optional": true,
+      "description": "Hunt a Boundroid for a Heavyweight. Use it for the Smasher and check the Quarry in your book. Mark a small rectangle with four Magnetic Lights and position the Smasher. Inspect the entire cut before starting. Watch it finish and collect the output.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "alexscaves:magnetic_light"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Primordial Caves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:fern",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Observe a dinosaur from cover. Find Tree Stars for breeding Grottoceratops and Fiddleheads for Serene Salad. To befriend a Vallumraptor, offer a Dinosaur Nugget, wait for it to relax and bring out the salad. Keep an eye on your belongings.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "alexscaves:primordial_helmet"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "A Much Bigger Appetite",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone",
+        "count": 6
+      },
+      "depends": "Primordial Caves",
+      "optional": true,
+      "description": "Try a Primitive Club to stun a Tremorsaurus before feeding it Serene Salad. Bring extra helpings. Later, read about the Ominous Catalyst and the volcano before taking on Luxtructosaurus. Take a limestone painting home to remember the day.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "alexscaves:cave_painting_footprint"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Toxic Caves",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Scout from the edge. Feed a Gammaroach for Toxic Paste and trace Polymer Plates in EMI. Finish the mask, chestplate, leggings and boots before going deeper. Catch a Radgill for a Raycat and watch how it handles radiation.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "alexscaves:hazmat_mask"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Somewhere for the Waste",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:iron_bars",
+        "count": 8
+      },
+      "depends": "Toxic Caves",
+      "optional": true,
+      "description": "Find uranium and study the Nucleeper and Brainiac entries. Read the Nuclear Furnace page before assembling its eight pieces. Plan separate paths for input, fuel and waste. Check that the waste has somewhere to go before adding fuel. Leave explosive experiments out of your base.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "alexscaves:hazmat_chestplate"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Abyssal Chasm",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:dried_kelp",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Start with air, light and a retreat to the surface. Try a Deep Sea Sushi Roll for Deepsight. Bring a bucket for a Lanternfish or a Sea Pig. Search the ruins for Mine Guardians and work toward all four diving pieces. Bring copper for submarine repairs.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "alexscaves:diving_helmet"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "An Underwater Embassy",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:prismarine_shard",
+        "count": 6
+      },
+      "depends": "Abyssal Chasm",
+      "optional": true,
+      "description": "Harvest and cook mussels for a chance at a pearl. Leave one on a Deep One altar and give the locals space to trade. Keep relations peaceful as you move through Neutral to Helpful. Check the Magic Conch, Sea Staff, Ortholance and Gazing Pearl in the book.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "alexscaves:diving_boots"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Forlorn Hollows",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for guano and Gloomoths, then make a Moth Ball. Watch the Underzealots from a safe distance. Read about the Forsaken Idol before approaching the ritual. Shadow Silk leads to the Dreadbow and the two pieces of shadow armor.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "alexscaves:shadow_silk"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "After Dark",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:black_wool",
+        "count": 4
+      },
+      "depends": "Forlorn Hollows",
+      "optional": true,
+      "description": "Fit both pieces, let them charge in darkness and test shadow flight above level ground. Check the Darkened Apple to extend your time. For remote scouting, track a Watcher and follow the Beholder entry to bind a viewpoint.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "alexscaves:cave_book"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "Candy Cavity",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try the rock candy underfoot and sample a sweet for Sugar Rush. Hunt a Caniac and look up the Candy Cane Hook. Practice grappling across a small gap before trusting it with a long drop. Save a Gummy Ring of each color for Rainbounce Boots.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "alexscaves:gummy_ring_red"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "A Caramel Bridle",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:apple",
+        "count": 4
+      },
+      "depends": "Candy Cavity",
+      "optional": true,
+      "description": "Bucket a Sweetish Fish and look up gelatin and caramel. Make a Caramel Apple and offer it to a Candicorn. Try a sundae with a Gummy Bear. Save a jelly bean for later and look for the path to Gingerbread Town.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "alexscaves:gummy_ring_blue"
+    },
+    {
+      "chapter": "Alex's Caves",
+      "title": "The Confection Oven",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cookie",
+        "count": 8
+      },
+      "depends": "A Caramel Bridle",
+      "optional": true,
+      "description": "Find crumbs in town and check the Confection Oven recipe. Try a small batch and compare team colors. Your soldiers are temporary. A trip to the Licowitch Tower leads to Radiant Essence and the Conversion Crucible. Read what it does to a biome before binding a treat.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "alexscaves:gummy_ring_pink"
+    },
+    {
+      "chapter": "The End",
+      "title": "The Last Few Eyes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Carry spare Eyes of Ender, building blocks, water and a ranged weapon. Follow several throws from different positions, search the stronghold and mark the portal room. Fill the empty sockets once you can travel. The exit from the central island may take a dragon fight.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:ender_eye"
+    },
+    {
+      "chapter": "The End",
+      "title": "Bring a Bottle",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Secure a route off the arrival platform. Break the crystals feeding the dragon, watch for breath on the ground and attack when she perches. Use a bottle at the edge of a breath cloud. Mark the exit fountain and a gateway after the fight.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "minecraft:dragon_breath"
+    },
+    {
+      "chapter": "The End",
+      "title": "Across the Gap",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone",
+        "count": 16
+      },
+      "depends": "Bring a Bottle",
+      "optional": true,
+      "description": "Use a pearl through the gateway and mark both ends. Explore an End City with cover against levitation and a way to arrest a fall. Bring back shells for boxes and check a ship for Elytra. Leave space for the return trip.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "minecraft:shulker_shell"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Home Under Strange Stars",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:purple_stained_glass",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Gather amber in Amber Land. Bring six Amber Gems to a Respawn Obelisk if you want a local spawn. Check your intended return route before changing it. Look in Dust Wastelands or Glowing Grasslands for villages and in ruins for smithing templates. Copy the ones you need.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "betterend:amber_gem"
+    },
+    {
+      "chapter": "The End",
+      "title": "Two Ways to Keep an Ore",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:thallasium_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:charcoal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Smelt raw Thallasium. If you also practice Occultism, save a whole Thallasium Ore block with Silk Touch. Spirit Fire can turn the intact block into Iesnium Ore. See Occultism for the ritual. Raw chunks belong in the smelter.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "betterend:thallasium_ingot"
+    },
+    {
+      "chapter": "The End",
+      "title": "An Extra Ingot",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:end_stone_smelter",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal_block",
+        "count": 1
+      },
+      "depends": "Two Ways to Keep an Ore",
+      "optional": true,
+      "description": "Use a long-burning fuel and both ore inputs for a batch of three ingots. Compare the output with ordinary smelting. Follow the hammer recipe, then fit a Thallasium Anvil with a suitable hammer and metal. Select a plate or tool head and watch the hammer wear.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "betterend:end_stone_smelter"
+    },
+    {
+      "chapter": "The End",
+      "title": "Dust to Metal",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:terminite_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": "An Extra Ingot",
+      "optional": true,
+      "description": "Forge Ender Dust from a shard or pearl. Alloy it with iron or Thallasium. Make a Terminite Anvil and use a diamond-tier hammer to forge a component. For a sword, plan both the blade and handle. Use your template to assemble or upgrade a piece.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "betterend:terminite_ingot"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Hammer Worth Keeping",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:aeternium_ingot",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stick",
+        "count": 8
+      },
+      "depends": "Dust to Metal",
+      "optional": true,
+      "description": "Alloy Terminite with a netherite ingot. Upgrade the anvil with Aeternium and the matching template. Use a netherite-tier hammer and one ingot per forged component. Check the leather-wrapped stick and template before choosing your first tool.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "betterend:aeternium_ingot"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Flower Under Water",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:hydralux_petal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for Hydralux in Sulphur Springs. Replant underwater on its sulphuric substrate and keep petals for infusion. Find Aurora Crystal shards in Aurora caves. Read the BetterEnd ritual guide and bring four shards for a first trial.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "betterend:hydralux_petal"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Ring of Eight",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:infusion_pedestal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:end_stone_bricks",
+        "count": 8
+      },
+      "depends": "A Flower Under Water",
+      "optional": true,
+      "description": "Set the Infusion Pedestal in the middle. On the same level put four pedestals three blocks out along the axes. Put the other four two blocks out in both directions on the diagonals. Follow the guide for one petal or membrane and four shards. Collect the infused result.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "betterend:infusion_pedestal"
+    },
+    {
+      "chapter": "The End",
+      "title": "What to Infuse Next",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lapis_block",
+        "count": 1
+      },
+      "depends": "A Ring of Eight",
+      "optional": true,
+      "description": "Look up Mending, Fortune and Resonance infusion patterns. Compare the catalysts with your Enchanted Petal and lapis. Try Resonance on a BetterEnd hammer far from your workshop. Sneak for a single block. For Crystalite armor use spare pieces because the output replaces the input.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "betterend:ender_dust"
+    },
+    {
+      "chapter": "The End",
+      "title": "The Other Way Home",
+      "criterion": {
+        "type": "item",
+        "id": "betterend:eternal_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find an Eternal Portal structure. Inspect its frame before spending materials. Repair the missing Runed Flavolite and bring six Eternal Crystals. Place the crystals on the six pedestals and wait about three seconds. Look for the active portal before stepping in.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "betterend:eternal_crystal"
+    },
+    {
+      "chapter": "The End",
+      "title": "Check Both Ends",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": "The Other Way Home",
+      "optional": true,
+      "description": "Dismount, cross and record the destination. The nearest suitable site can influence where you arrive. Check the return journey before moving cargo. Keep the original gateway marked until you know both routes.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "minecraft:ender_eye"
+    },
+    {
+      "chapter": "The End",
+      "title": "A Small Silk Farm",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:shears",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Shear a mature Silk Moth Nest. Look up the hive recipe using matrix and Tenanea. Let the moths return and shear the filled hive for silk. Turn some into string. Plant local berries or End Lilies nearby on their native soil for a longer stay.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "betterend:silk_moth_hive"
+    },
+    {
+      "chapter": "The End",
+      "title": "Wings for the Outer Islands",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:firework_rocket",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Compare a Crystalite Elytra infusion using enchanted membranes with the Aeternium smithing upgrade. Check armor, durability and the effects you lose when replacing a chest piece. Take a short test flight over solid ground where flight is available.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "minecraft:elytra"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Pool in a Clearing",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:poppy",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Make a two by two pool of water in the ground and surround it with plants. Toss in a diamond and stand back. When travel is open to you, step through and mark your way home. Follow the Twilight Forest advancements for protected regions. A check here cannot lift a curse.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "twilightforest:magic_map"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Here Be Serpents",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:magic_map_focus",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine a Raven Feather, Torchberries and Glowstone Dust. Surround the focus with paper and use your Magic Map. Mark the hedge mazes, hollow hills and the Naga Courtyard. Try a small hill before taking on a tower.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "twilightforest:magic_map_focus"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Courtyard",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": "Here Be Serpents",
+      "optional": true,
+      "description": "Draw out the Naga’s charge. Block it and press the attack while she is stunned. Keep the scales for armor and save a boss trophy for the Dark Forest. Check your own Naga advancement before approaching the Lich Tower.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "twilightforest:naga_scale"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Six Shields",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "The Courtyard",
+      "optional": true,
+      "description": "Send the Lich’s bolts back at the shielded caster. Break all six shields, deal with the summons and close in for the last phase. Claim a scepter and check your Lich advancement. The swamp, forest and snow routes are now independent. Each party member should check their own progress.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "twilightforest:twilight_scepter"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Leave a Little Light",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for a Moonworm Queen in hill loot and recharge her with Torchberries. Try lighting a wall across a gap. In a Quest Grove, feed the ram one wool of each of the sixteen colors. Try its Crumble Horn on a spare wall away from home.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "twilightforest:moonworm_queen"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Swamp Route",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bowl",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find a Labyrinth in the swamp after the Lich. Use a Maze Map Focus to map the passages. Track down the Minoshroom and eat the Meef Stroganoff. Carrying the bowl still leaves you vulnerable to the Fire Swamp.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "twilightforest:meef_stroganoff"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Count the Heads",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 6
+      },
+      "depends": "The Swamp Route",
+      "optional": true,
+      "description": "Attack the Hydra’s open mouths and keep moving between volleys. Collect Fiery Blood and check the Hydra advancement. Try a fiery pick on an ore you can afford to smelt. Save your Silk Touch pick for blocks you want intact.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "twilightforest:fiery_blood"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Dark Forest Route",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Take a boss trophy to the pedestal at the Knight Stronghold. Place it after the Lich and enter the tomb. Defeat the whole Knight Phantom squad. Check the chest for Knightmetal gear and your advancements for access to the Dark Tower.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "twilightforest:knight_phantom_trophy"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Trap in the Tower",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 3
+      },
+      "depends": "The Dark Forest Route",
+      "optional": true,
+      "description": "Follow the keys and tower devices up to the Ur-Ghast. Let three Carminite Ghastlings die near a trap to charge it. Trigger it with redstone to pull the boss down. Take shelter during a tantrum, recharge and repeat. Look for Fiery Tears.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "twilightforest:fiery_tears"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Snow Route",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:snowball",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "After the Lich, find the Yeti Cave. Save your arrows while the Alpha Yeti shrugs off projectiles. Dodge the rampage and close in when he tires. Take the fur and confirm access to the glacier.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "twilightforest:alpha_yeti_fur"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Above the Glacier",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": "The Snow Route",
+      "optional": true,
+      "description": "Climb the Aurora Palace to the Snow Queen. Clear the summons, step aside when she drops and make the most of her beam phase. Check for a bow and trophy. A Glass Sword from the palace is a spectacularly short-lived souvenir.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "twilightforest:snow_queen_trophy"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Three Roads Meet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Check Hydra, Knight Phantoms and Ur-Ghast, then Alpha Yeti and Snow Queen in your advancements. The Highlands need all three routes. Search the Troll Caves for Magic Beans. Plant them on Uberous Soil under the clouds and climb.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "twilightforest:magic_beans"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Back Underground",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": "Three Roads Meet",
+      "optional": true,
+      "description": "Defeat a giant and bring the Giant Pickaxe down to the giant obsidian vault in the caves. Retrieve the Lamp of Cinders. Try it on thorns to open a path to the Final Plateau. Take the lamp along to the castle.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "twilightforest:giant_pickaxe"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Castle Keeper",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_apple",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Climb to the top of the Final Castle. There really is someone up here. Clear the Keeper’s living summons before attacking him yourself. Swap arrows for direct blows in the later phases. After the fight give the chest about ten seconds to appear.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "twilightforest:cube_talisman"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Very Clean Cut",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:quartz",
+        "count": 8
+      },
+      "depends": "The Castle Keeper",
+      "optional": true,
+      "description": "Check the Cube of Annihilation recipe using the Cube Talisman, Block and Chain and Lamp of Cinders. Choose a clear test site. Check the space behind your target before using the cube. It would be a shame to lose the castle on your way out.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "twilightforest:cube_of_annihilation"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Before the Chest Fades",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "At each boss, have everyone who took part open their own eligible loot promptly. A personal chest can disappear in three minutes. Compare the tiers of Keeping and Life charms before your next trip. There is no need to die for this lesson.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "twilightforest:charm_of_keeping_1"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Things Fall Apart",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "If you have a spare Maze Map Focus, look up the Uncrafting Table. Compare the cost of repairing and recrafting a simple tool in its preview. Try the local leather treatment and drying recipes for wearable gear, then inspect a modifier before fitting it.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "twilightforest:maze_map_focus"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Mind Your Head",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honey_bottle",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find a hive or nest. When you can travel, throw an Ender Pearl at it or let a piston push you into it. Bring bottles, a bucket and a way to climb. Mark the arrival point. For the trip back, cross above Y 255 or below Y −2. I prefer building up to the ceiling.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:beehive"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Ask Before Harvesting",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine a bucket with a honey block or four honey bottles. Feed the bees and brood until you have Protection of the Hive. Check the effect before harvesting. Raiding brood or taking honey without protection can bring the whole hive down on you.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "the_bumblezone:honey_bucket"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Little Dust",
+      "criterion": {
+        "type": "item",
+        "id": "the_bumblezone:pollen_puff",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sunflower",
+        "count": 3
+      },
+      "depends": "Ask Before Harvesting",
+      "optional": true,
+      "description": "Wash a pollen-covered bee with water. Throw a Pollen Puff at an unpollinated bee, then at a tall flower. Try a brush on suspicious pollen. Mix a puff with a honey bottle for Bee Bread and try feeding a bee several helpings.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "the_bumblezone:pollen_puff"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Saddle With Wings",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 8
+      },
+      "depends": "A Little Dust",
+      "optional": true,
+      "description": "Bring honey buckets to a Beehemoth. Tame it, fit a saddle and try a short flight. Keep feeding your friend toward 1,000 friendship. For smaller passengers try a Buzzing Briefcase. Use it to capture, sneak and use it to inspect, then left-click to release.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "the_bumblezone:bee_bread"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Honey That Hops",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Pour honey from a bucket onto an ordinary slime. Bottle the coating and use sugar to breed honey slimes. Put a sugar water source beside a cane farm. Try it beside a little flowing lava far away from your hive.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "the_bumblezone:sugar_water_bucket"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Map Made of Honey",
+      "criterion": {
+        "type": "item",
+        "id": "the_bumblezone:honey_compass",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Check EMI for the Honey Compass using a honey bucket, crystal shards and pollen. Use the compass to begin a search. Head into a Cell Maze with protection or the proper headwear. Search the cocoons for a compass bound to the Queen’s throne.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "the_bumblezone:honey_compass"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Royal Audience",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:honey_bottle",
+        "count": 3
+      },
+      "depends": "A Map Made of Honey",
+      "optional": true,
+      "description": "Face a calm Queen with an accepted trade in your main hand. Check her hints and the trade list. A successful offer starts the Queen’s Desire. A bonus request can triple a return. Check your own advancements after your first trade before automating anything.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "the_bumblezone:royal_jelly_bottle"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "The Queen’s Ledger",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:writable_book",
+        "count": 1
+      },
+      "depends": "A Royal Audience",
+      "optional": true,
+      "description": "Track Journey’s End in the native advancements. The first six deeds cover six nests or hives, eight honey bottles drunk, 48 bee feedings, eight babies bred, twelve stingers restored and 128 successful trades. You can work on several during one visit.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "the_bumblezone:bee_stinger"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Sixteen Deeds",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 6
+      },
+      "depends": "The Queen’s Ledger",
+      "optional": true,
+      "description": "Use pollen on 24 creatures and to make eight flowers. Breed six honey slimes and fire 32 stingers. Hunt 32 ordinary spiders, sixteen cave spiders, eight silverfish and four endermites. The last two deeds call for defeating the Wither with a Stinger Spear and the Ender Dragon in full bee armor.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "the_bumblezone:stinger_spear"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "An Empty Hand",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "Sixteen Deeds",
+      "optional": true,
+      "description": "Once all sixteen deeds register, return to the Queen with an empty main hand. Claim and consume the Essence of the Bees. This attunes you to the hive. Find a colored Sanctum with a structure compass when you are ready to try its event.",
+      "position": [
+        16.0,
+        -2.0
+      ],
+      "icon": "the_bumblezone:essence_of_the_bees"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Red or Blue",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "With attunement, choose a Sanctum. Red tests you against a hundred enemies. Blue calls for fifty aquatic foes, so bring breathing gear. Equip the essence you earn in your offhand and read its charge before the next fight. The colors can be attempted independently.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "the_bumblezone:essence_raging"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Green or Purple",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "In Green, learn to return a Rootmin’s pellet and defeat the encounter. Try the Life essence near crops. In Purple, watch the floor and keep out of the spikes until time runs out. Try the Knowing essence to find what is around you.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "the_bumblezone:essence_life"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "Yellow or White",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glowstone_dust",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Fly through a hundred rings in Yellow and try the Radiance essence in sunlight. In White, fight all six Cosmic Crystals. Inspect the Continuity essence in your offhand. Leave it charged for a real emergency.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "the_bumblezone:essence_continuity"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Flower That Reads",
+      "criterion": {
+        "type": "item",
+        "id": "the_bumblezone:crystalline_flower",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:paper",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find a Crystalline Flower in a Hanging Garden. Set it on a suitable crystal and offer spare items or experience to raise its tier. Try for tier seven. Bring a book and compare enchantments. Budget at least five tiers for an enchantment.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "the_bumblezone:crystalline_flower"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "An Apiarist’s Armor",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:yellow_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Try the bee helmet while crouching, then compare the chest piece’s powered jump, the leggings’ pollen and the boots’ burrowing. Land to recharge. Make a shield from seven shards and repair it at an anvil. Keep it clear of fire and explosions.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "the_bumblezone:honey_crystal_shield"
+    },
+    {
+      "chapter": "The Bumblezone",
+      "title": "A Strange Kind of Ammunition",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 5
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Compare a bow loaded with stingers to a Bee Cannon carrying three bees. Try the Crystal Cannon upgrade with crystals. Find a Stinger Spear through exploration or barter and practice a charged throw. Stingers or flint can repair it.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "the_bumblezone:bee_cannon"
     }
   ]
 }
