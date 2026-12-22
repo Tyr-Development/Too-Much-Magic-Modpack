@@ -18,11 +18,28 @@ def preserved_content_digest(asset, original_windows=()):
     value=copy.deepcopy(asset)
     if original_windows:
         names = (name for name, count in original_windows for _ in range(count))
+        colored = [{"name": "transparent", "value": "false"}]
         windows = (b for b in value["blocks"] if b["blockDomain"] == "crystalix"
-                   and b["blockName"] == "clear_crystalix_glass" and not b["properties"])
+                   and b["blockName"] == "clear_crystalix_glass" and b["properties"] in ([], colored))
+        tinted = []
         for block, name in zip(windows, names, strict=True):
+            if name != "glass":
+                tinted.append(block["startingPosition"])
+            if block["properties"] != ([] if name == "glass" else colored):
+                raise ValueError("Crystalix texture differs from the original window")
             block["blockDomain"] = "minecraft"
             block["blockName"] = name
+            block["properties"] = []
+        # The converter emits color tiles in block order. The SNBT tests verify their RGB values.
+        original_tiles, tint_positions = [], []
+        for tile in value["tileEntities"]:
+            if (tile["entityDomain"], tile["entityName"]) == ("crystalix", "glass_tile"):
+                tint_positions.append(tile["startingPosition"])
+            else:
+                original_tiles.append(tile)
+        if tint_positions != tinted:
+            raise ValueError("Crystalix tint positions differ from the stained windows")
+        value["tileEntities"] = original_tiles
     del value['clearSpace']['startingPosition']
     return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 

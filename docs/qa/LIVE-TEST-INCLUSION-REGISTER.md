@@ -1,5 +1,13 @@
 # Next live-test inclusion register
 
+## December 22 · Monk hostile practice (Tyr-Progression #185)
+
+Check the additive Classic tags from `fix/185-monk-hostile-tags`. Compare Corpse Fish with zombie after First Light and check a ranged Bonescaller, Jungle Creeper and Netherfish. Preserve the Mushroom Creeper and Spinefish negatives. Check neutral and summoned controls with two players. The relationship exclusions and unclassified thirds require updated Progression. After three eligible unclassified finishes expect three general and one of each base style, no paired or strict credit and no extra MXP. Test across a relog. No gameplay pass yet.
+
+## December 22 · Reactive chest loot (#710, C01/C22)
+
+Include the script from `fix/710-reactive-books`. Check installed hashes and fresh Primal and vanilla chests. An ordinary item first must leave the filter running for a second roll. Preserve configured books, unrelated components and compatible enchantments. Verify no recurring filter errors and no changes to existing inventories. Pinned Rhino and mock rolls passed offline. In-game checks pending.
+
 ## December 22 · Adventurers’ Shop (#523, SHOP-QA-02)
 
 Include the catalogue on `fix/adventurers-shop-523`. Check `config/qshop/shops/tmm.json` against the receipt in `manifest/quest_shop_catalog.json`. The pack correction works with Q Shop 1.8.5. Online restocking, daily food and Gateway purchases additionally require a released and pinned Tyr Economy containing [#39](https://github.com/Tyr-Development/Tyr-Economy/pull/39). Do not infer those features from an older JAR. No pin or release is requested here.
