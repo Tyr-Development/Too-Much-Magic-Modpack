@@ -57,11 +57,20 @@ class ConversionTests(unittest.TestCase):
                 ]),
             }).save(path, gzipped=True)
             clear = "crystalix:clear_crystalix_glass"
-            for glass, expected in [(None, names), (clear, [clear, clear] + names[2:])]:
-                data, _ = convert(path, "Workshop", 0, "north", window_glass=glass)
+            for enabled, expected in [(False, names), (True, [clear, clear] + names[2:])]:
+                data, _ = convert(path, "Workshop", 0, "north", crystalix_windows=enabled)
                 house = json.loads(gzip.decompress(data))
                 self.assertEqual(house["name"], "Workshop")
                 self.assertEqual([b["blockDomain"] + ":" + b["blockName"] for b in house["blocks"]], expected)
+                self.assertEqual(len(house["tileEntities"]), int(enabled))
+                if enabled:
+                    plain, stained = house["blocks"][:2]
+                    self.assertEqual(plain["properties"], [])
+                    self.assertEqual(stained["properties"], [{"name": "transparent", "value": "false"}])
+                    tile, = house["tileEntities"]
+                    self.assertEqual(tile["startingPosition"], stained["startingPosition"])
+                    self.assertEqual(n.parse_nbt(tile["entityNBTData"]),
+                                     n.parse_nbt('{id:"crystalix:glass_tile",color:11546150,x:1,y:0,z:0}'))
 
     def test_sparse_furnished(self):
         with tempfile.TemporaryDirectory() as d:
@@ -77,6 +86,28 @@ class ConversionTests(unittest.TestCase):
             self.assertIn(b"Slot:0b",gzip.decompress(data))
 
 class StarterKitTests(unittest.TestCase):
+    def test_installed_stained_windows_keep_their_dye_colors(self):
+        import json
+        root = Path(__file__).resolve().parents[3]
+        frozen = json.loads((root / "docs/qa/bug059-native-house-bounds/preservation.json").read_text())
+        rgb = {"red": 0xB02E26, "purple": 0x8932B8, "orange": 0xF9801D,
+               "lime": 0x80C71F, "gray": 0x474F52, "cyan": 0x169C9C}
+        for house, source in frozen["houses"].items():
+            if "original_windows" not in source:
+                continue
+            with self.subTest(house=house):
+                path = root / "config/tyr_prefab" / source["metadata"]["file"]
+                asset = json.loads(gzip.decompress(path.read_bytes()))
+                colors = [rgb[name.removesuffix("_stained_glass")] for name, count in source["original_windows"]
+                          if name != "glass" for _ in range(count)]
+                tiles = [t for t in asset["tileEntities"] if t["entityDomain"] == "crystalix"]
+                for tile, color in zip(tiles, colors, strict=True):
+                    tag = n.parse_nbt(tile["entityNBTData"])
+                    self.assertEqual(tag["id"], "crystalix:glass_tile")
+                    self.assertIsInstance(tag["color"], n.Int)
+                    self.assertEqual(tag["color"], color)
+                    self.assertEqual(set(tag), {"id", "color", "x", "y", "z"})
+
     def test_equipment_is_the_only_change_to_frozen_houses(self):
         """Undo only the declared additions and recover the original BUG-059 digests."""
         import json
