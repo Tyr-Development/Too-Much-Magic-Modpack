@@ -292,6 +292,8 @@ class InventoryTest(unittest.TestCase):
             target = {"schema":1, "required_mod_ids":["dragon","hearts","serveronly","missing"],"required_first_party_mod_ids":["custom"], "scheduled_mods":{}}
             (root / "manifest/next-qa-target.json").write_text(json.dumps(target))
             self.assertEqual(target_report(root)["missing"], ["missing"])
+            with self.assertRaisesRegex(ValueError, "target incomplete"):
+                target_report(root, strict_pins=True)
             with self.assertRaises(ValueError):
                 target_report(root, True)
             target["required_mod_ids"].remove("missing")
@@ -311,7 +313,7 @@ class InventoryTest(unittest.TestCase):
                 self.assertIn("Awaiting provider", report["scheduled_mods"]["holds"][0])
                 with self.assertRaisesRegex(ValueError, "Scheduled mods unresolved: new-mod"):
                     target_report(root, True)
-            subprocess.run(cli, check=True, capture_output=True)
+            subprocess.run(cli + ["--strict-pins"], check=True, capture_output=True)
             self.assertEqual(output.read_text(), "ready=true\nready=false\n")
             self.assertNotEqual(subprocess.run(cli + ["--strict-target"], capture_output=True).returncode, 0)
             mods = root / "installed"

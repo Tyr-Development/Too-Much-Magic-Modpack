@@ -184,7 +184,7 @@ def scheduled_report(target, rows, modules, previous=None):
     return result
 
 
-def target_report(root=ROOT, strict=False, previous=None):
+def target_report(root=ROOT, strict=False, previous=None, *, strict_pins=False):
     rows = inventory(root)
     target = read_json(root / "manifest/next-qa-target.json")
     required = target["required_mod_ids"]
@@ -206,14 +206,15 @@ def target_report(root=ROOT, strict=False, previous=None):
     report["scheduled_mods"] = scheduled
     if utilities_holds:
         report["utilities_cutover_holds"] = utilities_holds
-    report["ready"] = not (scheduled["holds"] or utilities_holds or any(
+    pins_ready = not (utilities_holds or any(
         report[k] for k in ("missing", "unreviewed_additions", "missing_first_party", "unreviewed_first_party")))
+    report["ready"] = pins_ready and not scheduled["holds"]
     print(json.dumps(report, indent=2))
     if strict and scheduled["holds"]:
         raise ValueError("Scheduled mods unresolved: " + " | ".join(scheduled["holds"]))
-    if strict and utilities_holds:
+    if (strict or strict_pins) and utilities_holds:
         raise ValueError("Utilities cutover blocked: " + "; ".join(utilities_holds))
-    if strict and not report["ready"]:
+    if (strict or strict_pins) and not pins_ready:
         raise ValueError("QA inclusion target incomplete; reconcile pins/dependencies or record explicit owner scope change")
     return report
 
@@ -301,7 +302,9 @@ def verify_directory(directory, rows):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--root", type=Path, default=ROOT)
-    p.add_argument("--strict-target", action="store_true")
+    checks = p.add_mutually_exclusive_group()
+    checks.add_argument("--strict-target", action="store_true", help="Require pins and full build clearance")
+    checks.add_argument("--strict-pins", action="store_true", help="Source CI only. Enforce active pins and report pending intake")
     p.add_argument("--previous-target", type=Path, help="PR base target for outstanding selection checks")
     p.add_argument("--readiness-output", type=Path, help="Append a boolean ready step output")
     p.add_argument("--mods-dir", type=Path)
@@ -309,7 +312,8 @@ def main():
     p.add_argument("--extra", type=Path, action="append", default=[])
     args = p.parse_args()
     report = target_report(args.root, args.strict_target,
-                           read_json(args.previous_target) if args.previous_target else None)
+                           read_json(args.previous_target) if args.previous_target else None,
+                           strict_pins=args.strict_pins)
     if args.readiness_output:
         with args.readiness_output.open("a", encoding="utf-8") as output:
             print("ready=" + str(report["ready"]).lower(), file=output)

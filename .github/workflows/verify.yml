@@ -51,10 +51,14 @@ jobs:
         run: node scripts/test_reactive_loot_books.js
       - name: Verify quick QA starter rewards and recipe fixes (source-only)
         run: python3 scripts/verify_quick_repairs.py
-      - name: Verify single Unified Progression XP authority and exact QA target
+      - name: Verify single Unified Progression XP authority and active QA pins
         run: |
           python3 scripts/verify_unified_progression.py
-          python3 scripts/verify_qa_inventory.py --strict-target
+          if [[ "${{ inputs.full_smoke }}" == true ]]; then
+            python3 scripts/verify_qa_inventory.py --strict-target
+          else
+            python3 scripts/verify_qa_inventory.py --strict-pins
+          fi
       - name: Validate CC Eldritch gate and Iesnium Spirit Fire source
         run: python3 scripts/validate_cc_iesnium_pilot.py
       - uses: actions/setup-go@v5
