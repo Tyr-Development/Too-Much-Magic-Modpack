@@ -1,5 +1,9 @@
 # Next live-test inclusion register
 
+## December 22 · Monk hostile practice (Tyr-Progression #185)
+
+Check the additive Classic tags from `fix/185-monk-hostile-tags`. Compare Corpse Fish with zombie after First Light and check a ranged Bonescaller, Jungle Creeper and Netherfish. Preserve the Mushroom Creeper and Spinefish negatives. Check neutral and summoned controls with two players. The relationship exclusions and unclassified thirds require updated Progression. After three eligible unclassified finishes expect three general and one of each base style, no paired or strict credit and no extra MXP. Test across a relog. No gameplay pass yet.
+
 ## December 22 · Reactive chest loot (#710, C01/C22)
 
 Include the script from `fix/710-reactive-books`. Check installed hashes and fresh Primal and vanilla chests. An ordinary item first must leave the filter running for a second roll. Preserve configured books, unrelated components and compatible enchantments. Verify no recurring filter errors and no changes to existing inventories. Pinned Rhino and mock rolls passed offline. In-game checks pending.
