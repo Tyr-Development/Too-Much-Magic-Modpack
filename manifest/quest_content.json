@@ -22716,6 +22716,1421 @@
         0.0,
         0.0
       ]
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Which eye did you bring?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:paper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Pick one of the eight hunts below. Search for its Eye in EMI, open the recipe and build it around an Eye of Ender. Use it outdoors in the right dimension, follow its flight and try again after three seconds. You keep the locator. Mark the site before you go inside. For ProjectE, save a trophy before trying a fusion. See Set one trophy aside below.\n\nFight within reach. These bosses limit incoming damage over short intervals and distant hits can fade to nothing. If the health bar stops moving, close the gap or wait out a guard or transformation. You can start any hunt without finishing another.\n\nOpen Advancements to check your progress. Tick the practical lessons yourself. Inventory checks leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:ender_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A compass made of iron",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_ancient_factory"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Put an Eye of Ender between four iron ingots with redstone blocks in the corners. Follow the Eye of Mech in the Overworld, then dig a staircase to the underground Ancient Factory. Bring a Nether Star. Leave it in your pocket until you know where the EMP is.",
+      "position": [
+        0.0,
+        -16.0
+      ],
+      "icon": "cataclysm:mech_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The most expensive on switch",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_harbinger"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find an EMP block and arrange a redstone signal. Use one Nether Star on the dormant Harbinger to wake it. Bring it within five blocks of the EMP, back out of the blast and power the block. Aim for a stun between death lasers. When the boss powers up at half health, switch away from arrows and finish the fight.",
+      "position": [
+        4.0,
+        -16.0
+      ],
+      "icon": "cataclysm:witherite_block"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Six of your nine ingots",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:mechanical_fusion_anvil",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone_torch",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "If you plan to offer the whole block to ProjectE, keep it intact. Otherwise break the Witherite Block down in a crafting grid. Lay three Witherite Ingots across the top and three across the bottom. Put an anvil between two redstone blocks in the middle. Place the Mechanical Fusion Anvil somewhere safe. The last three ingots can fund a weapon.",
+      "position": [
+        8.0,
+        -16.0
+      ],
+      "icon": "cataclysm:mechanical_fusion_anvil"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Redstone goes in the gun",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look up the Laser Gatling, Meat Shredder and Wither Assault Shoulder Weapon in EMI. Each costs two Witherite Ingots. Build and test one. For the Gatling, hold use to fire and keep redstone dust in your inventory for reloads. Give the beam room beyond your target.",
+      "position": [
+        12.0,
+        -16.0
+      ],
+      "icon": "cataclysm:laser_gatling"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Four buckets of lava",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_soul_black_smith"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Take the Eye of Monstrous to the Nether. Make it with four lava buckets, two netherite scraps, two blackstone and an Eye of Ender. Search the Nether Wastes, either Nether forest or a Soul Sand Valley for the Soul Blacksmith. Bring fire resistance and find a way back up before going down.",
+      "position": [
+        0.0,
+        -12.0
+      ],
+      "icon": "cataclysm:monstrous_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Pick a fight with the furnace",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_monstrosity"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Hit the dormant Netherite Monstrosity to start. Aim for the head when it lowers, move off the landing spot and keep it away from fresh lava when you can. Kill it, then collect the Infernal Forge, horn and Lava Power Cells. Save the forge until you have compared both fusions.",
+      "position": [
+        4.0,
+        -12.0
+      ],
+      "icon": "cataclysm:infernal_forge"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "One horn, one helmet",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": "Pick a fight with the furnace",
+      "optional": true,
+      "description": "For a single armor upgrade, use a Netherite Upgrade template, netherite helmet and Monstrous Horn at a smithing table. Try the helm or inspect its tooltip and save your template for a different armor project. Mark your choice here.",
+      "position": [
+        8.0,
+        -12.0
+      ],
+      "icon": "cataclysm:monstrous_helm"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Fifteen little pockets",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft a Netherite Effigy with a Totem of Undying, netherite ingot, gold, nether bricks and a redstone block. Use the effigy and feed the Ministrosity a Lava Power Cell. As its owner, use an empty hand while standing to open three rows of five. Stow a coal, take it back and sneak when feeding coal to a hurt pet.",
+      "position": [
+        12.0,
+        -12.0
+      ],
+      "icon": "cataclysm:netherite_effigy"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "An entirely different fire",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_burning_arena"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "For the Burning Arena in the Nether Wastes, make the Eye of Flame with blaze powder, netherite scrap, soul sand and an Eye of Ender. Walk the edge of the arena before approaching the center. Keep your supplies away from the altar.",
+      "position": [
+        0.0,
+        -8.0
+      ],
+      "icon": "cataclysm:flame_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Sweep up after the Revenant",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_revenant"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Circle the Ignited Revenant and strike between attacks. Kill it and pick up its Burning Ashes. One portion buys one attempt at summoning Ignis. Find the Altar of Fire and make sure everyone is ready before inserting anything.",
+      "position": [
+        4.0,
+        -8.0
+      ],
+      "icon": "cataclysm:burning_ashes"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Return to sender",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_ignis"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Insert Burning Ashes into the empty Altar of Fire, then move away. Let Ignis finish a counter stance before committing to a swing. Bat the abyss fireballs back to damage the shield. Dodge through the phase changes and finish the fight when the guard opens. Collect the Ignitium.",
+      "position": [
+        8.0,
+        -8.0
+      ],
+      "icon": "cataclysm:ignitium_ingot"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Three ingots, four pieces",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 3
+      },
+      "depends": "Return to sender",
+      "optional": true,
+      "description": "Ignis normally drops three ingots. A whole suit needs four. Copy a Netherite Upgrade before converting one with four nether brick blocks and four blaze powder. Smith the Ignitium Upgrade, a netherite armor piece and one ingot. Try one piece or spend two ingots on the Incinerator or Bulwark of the Flame instead.",
+      "position": [
+        12.0,
+        -8.0
+      ],
+      "icon": "cataclysm:ignitium_chestplate"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A signal in the outer End",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_ruined_citadel"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:ladder",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring purpur blocks and pillars, two shulker shells, end stone bricks and an Eye of Ender together for the Eye of Void. Follow it through the outer End to a Ruined Citadel. Try the Highlands, Midlands or BetterEnd terrain such as Amber Land. Build a safe bridge before following it over a gap.",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "icon": "cataclysm:void_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The smaller of two problems",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_ender_golem"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find and kill an Ender Golem in the Citadel. Take the Void Core. EMI shows two uses at the fusion anvil worth comparing, a Void Forge and a Void Assault Shoulder Weapon. The core is yours to keep until you choose. The Guardian has its own trigger.",
+      "position": [
+        4.0,
+        -4.0
+      ],
+      "icon": "cataclysm:void_core"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Six blocks from trouble",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_ender_guardian"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Get within six blocks of the Altar of Void on a combat difficulty to call the Ender Guardian. It takes no offering. The helmet stops direct arrows until about half health. Step clear of the floor smash and resume attacking after the protected animation. Claim the Gauntlet of Guard and try its pull away from friends.",
+      "position": [
+        8.0,
+        -4.0
+      ],
+      "icon": "cataclysm:gauntlet_of_guard"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Put the base on the left",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "At the Mechanical Fusion Anvil, put the base in the first input and the addition in the second. Preview one combination before collecting a result. Infernal Forge plus Void Core gives Void Forge. Swap the core for Astrape to see Brontes instead. Collecting the output spends the parts. Keep your base if neither suits you.",
+      "position": [
+        12.0,
+        -4.0
+      ],
+      "icon": "cataclysm:void_forge"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Bring air for two dives",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_sunken_city"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Surround an Eye of Ender with four obsidian and four crying obsidian. Follow the Eye of Abyss over deep ocean. Pack breathing and light, mark a surface exit and enter the Sunken City. Locate both the Altar of Amethyst and the Altar of Abyss before offering anything.",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "icon": "cataclysm:abyss_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Dinner before the dive",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:blessed_amethyst_crab_meat",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for an Amethyst Nest in Lush Caves. Bring Amethyst Crab Meat back to the city's Altar of Amethyst. Insert the meat, wait about six seconds and collect the blessed food. Eat it when hungry just before the hunt for about 90 seconds of relief from Darkness, Abyssal Burn and Abyssal Fear.",
+      "position": [
+        4.0,
+        0.0
+      ],
+      "icon": "cataclysm:blessed_amethyst_crab_meat"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A very expensive dinner",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:abyssal_sacrifice",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Collect an Athame from a Deepling Priest or Warlock and a nautilus shell from a Deepling. Add a Coral Chunk or craft Crystallized Coral from four Coral Golem fragments. Combine these with a Heart of the Sea and a block each of iron, gold, diamond, emerald and amethyst. Hold the offering until the arena is clear.",
+      "position": [
+        8.0,
+        0.0
+      ],
+      "icon": "cataclysm:abyssal_sacrifice"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Leave the water in",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_leviathan"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Insert an Abyssal Sacrifice into the Altar of Abyss in the Sunken City. Move clear and fight the Leviathan underwater. Draining the arena can make it immune. Dodge the rush, watch for a stun and wait out the phase change. Kill it, then try the Tidal Claws as a grappling hook over open water.",
+      "position": [
+        12.0,
+        0.0
+      ],
+      "icon": "cataclysm:tidal_claws"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "An egg is a decision",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      "depends": "Leave the water in",
+      "optional": true,
+      "description": "Occultism's Ancient Eldritch Miner ritual consumes one Abyssal Egg. Reserve it or hatch a spare beside a pool. A placed egg cracks in stages. Feed the baby tropical fish. Taming can start on fish eleven. Bring 31 to cover a streak of bad luck. Store a ritual egg or care for a hatchling. See Small for a Leviathan in Goety for the adult rite.",
+      "position": [
+        16.0,
+        0.0
+      ],
+      "icon": "cataclysm:abyssal_egg"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A brush beats a pickaxe",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_cursed_pyramid"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use EMI to build the Eye of Desert around an Eye of Ender. Pack a brush before following it to a desert Cursed Pyramid. Look closely at the sand as you climb and descend. Breaking suspicious sand destroys the find, and digging out its support can cost you the same prize.",
+      "position": [
+        0.0,
+        4.0
+      ],
+      "icon": "cataclysm:desert_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The necklace under the sand",
+      "criterion": {
+        "type": "item",
+        "id": "cataclysm:necklace_of_the_desert",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Hold the brush on suspicious sand until its contents emerge. Some of the pyramid's sand hides the Necklace of the Desert. Pick it up and let the inventory check register before giving it to the sleeper. Clear a path to dodge a charge first.",
+      "position": [
+        4.0,
+        4.0
+      ],
+      "icon": "cataclysm:necklace_of_the_desert"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Let sleeping fossils lie?",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_remnant"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the Necklace of the Desert on the sleeping Ancient Remnant. It takes the necklace. Wait until it wakes, sidestep the charges and move out between stomps. Kill it and take the bottle. At the fusion anvil a Gauntlet of Guard takes it for Maelstrom, while a Cursed Bow takes it for Wrath of the Desert. You only get to spend it once.",
+      "position": [
+        8.0,
+        4.0
+      ],
+      "icon": "cataclysm:sandstorm_in_a_bottle"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "A much smaller fossil",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:lead",
+        "count": 1
+      },
+      "depends": "Let sleeping fossils lie?",
+      "optional": true,
+      "description": "Set aside a Sniffer Egg first. Use the Remnant Skull on open ground to call a Modern Remnant, then feed it the egg. Check that the new pet responds to you before bringing it outside. For the metal branch, unpack the boss's Ancient Metal Block and look up the Ancient Spear in EMI.",
+      "position": [
+        12.0,
+        4.0
+      ],
+      "icon": "cataclysm:remnant_skull"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Take the cold road",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_frosted_prison"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "For the Eye of Curse, put gold in the corners, phantom membranes to either side of the eye, bone above and rotten flesh below. Search snowy plains for the Frosted Prison. Watch for Draugr and keep Black Steel for the Cursium Upgrade. Look for a tombstone with room above it.",
+      "position": [
+        0.0,
+        8.0
+      ],
+      "icon": "cataclysm:cursed_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Knock once and step back",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_maledictus"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Use the ready Cursed Tombstone with an empty hand, then clear the space above it and step away. Avoid the grabs and phantom attacks. Wait out protected transitions and kill Maledictus. The tombstone can return at its home. Give it about a minute of loaded time on default settings before trying again.",
+      "position": [
+        4.0,
+        8.0
+      ],
+      "icon": "cataclysm:cursed_tombstone"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Five health is a head start",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": "Knock once and step back",
+      "optional": true,
+      "description": "Save a Cursium Ingot if you plan to make the Ancient Eldritch Miner. Convert a spare Netherite Upgrade with six gold and two Black Steel Ingots. Smith that template, a netherite chestplate and one Cursium Ingot, or compare the Soul Render before spending.\n\nThe chestplate can catch a fatal hit at five health. Use the few seconds of Ghost Form to get out. Ghost Sickness normally lasts six minutes and blocks another rescue. Never count on it against damage that bypasses invulnerability.",
+      "position": [
+        8.0,
+        8.0
+      ],
+      "icon": "cataclysm:cursium_chestplate"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Dress for the walk home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search abandoned structures on snowy plains for treasure. If you find Sturdy Boots, look for a matching feet slot in Curios and test them on shallow powdered snow. Compare the hand slots for Blazing Grips and Chitin Claw. Equip one accessory that fits your available slots and check its tooltip.",
+      "position": [
+        12.0,
+        8.0
+      ],
+      "icon": "cataclysm:sturdy_boots"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Lightning over warm water",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:find_acropolis"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search EMI for Eye of Storm. Bring prismarine shards and crystals, diamonds, a lightning rod, a water bucket and an Eye of Ender. Use the result over warm ocean and land at the Acropolis. Scout a route out of the waves before waking anything.",
+      "position": [
+        0.0,
+        12.0
+      ],
+      "icon": "cataclysm:storm_eye"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Clawdian's right hook",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_clawdian"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_cod",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Hunt Clawdian in the Acropolis. Leave space to step sideways between attacks. Kill it, then check the drops for Chitin Claw and Lacrima. Keep the Lacrima for storm weapons. You can approach Scylla independently.",
+      "position": [
+        4.0,
+        12.0
+      ],
+      "icon": "cataclysm:chitin_claw"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Mind the parry",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_scylla"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Interact with dormant Scylla at the Acropolis to start the fight. No offering is needed. Stop swinging into a raised guard, circle her and attack when she commits. Move clear of the anchor, lightning and waves. Finish the fight and collect Essence of the Storm.",
+      "position": [
+        8.0,
+        12.0
+      ],
+      "icon": "cataclysm:essence_of_the_storm"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "One storm, two shapes",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:prismarine_shard",
+        "count": 3
+      },
+      "depends": "Mind the parry",
+      "optional": true,
+      "description": "Combine three Lacrima and two Essence of the Storm. Check the pattern in EMI for Astrape or Ceraunus before crafting. Charge and release the spear or try the anchor with a clear stretch ahead. The Mechanical Fusion Anvil can also take an Infernal Forge and Astrape to make Brontes.",
+      "position": [
+        12.0,
+        12.0
+      ],
+      "icon": "cataclysm:astrape"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Set one trophy aside",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open On Other Shores in ProjectE. Its Titans of Destruction offering accepts an Infernal Forge, Gauntlet of Guard, Witherite Block or Ignitium Ingot. For Fallen Sovereigns, a Cursium Ingot or Essence of the Storm also works. Reserve one choice for each group you still need, or mark this after choosing to spend your trophies elsewhere.",
+      "position": [
+        0.0,
+        16.0
+      ],
+      "icon": "cataclysm:cursium_ingot"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "The other three fusions",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Now compare the remaining anvil recipes. An Ignitium Chestplate takes Elytra for flight. The Annihilator takes an Ignitium Ingot for the Immolator. The Gauntlet of Guard takes a Bulwark of the Flame for the Gauntlet of Bulwark. Look at one result in EMI and trace both parts back to their hunts before you spend them.",
+      "position": [
+        4.0,
+        16.0
+      ],
+      "icon": "cataclysm:ignitium_elytra_chestplate"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "One eye for a rematch",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Return to the boss's home. If a respawner appeared for the Guardian, Monstrosity, Harbinger, Remnant or Scylla, use the matching locator on it. Match Void, Monstrous, Mech, Desert or Storm in that order. This spends the eye. Stay within nine blocks on a combat difficulty.\n\nFor Ignis or the Leviathan, supply fresh ashes or a fresh sacrifice at the surviving altar. Maledictus uses the returning tombstone. Check this after planning or making one rematch.",
+      "position": [
+        8.0,
+        16.0
+      ],
+      "icon": "cataclysm:altar_of_fire"
+    },
+    {
+      "chapter": "L_Ender's Cataclysm",
+      "title": "Eight names in the book",
+      "criterion": {
+        "type": "advancement",
+        "id": "cataclysm:kill_all_bosses"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Open the Cataclysm advancements and check the eight kills. Guardian, Monstrosity, Ignis, Harbinger, Leviathan, Ancient Remnant, Maledictus and Scylla all count. The Golem, Revenant and Clawdian have their own entries. A borrowed trophy cannot fill in a missing kill. Revisit the hunt you still need.",
+      "position": [
+        12.0,
+        16.0
+      ],
+      "icon": "minecraft:dragon_head"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Listen before you dig",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:paper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Your first destination is an Ancient City in the Overworld. Bring wool, a hoe, food, light and a way to mark a route home. Keep a compass handy. If you only want the gear, read the two smithing routes before you spend anything.\n\nThe Heart of the Deep opens the way to the Otherside. The similarly named Warden Heart belongs to Dive Into the Abyss. Check the mod name in EMI when sorting your loot.\n\nOpen Advancements to check your progress. Tick the practical lessons yourself. Inventory checks leave the item with you.",
+      "position": [
+        -4.0,
+        0.0
+      ],
+      "icon": "minecraft:echo_shard"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "The floor is listening",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/root"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Descend under mountain country and watch for patches of sculk. Enter the Deep Dark. Sneak before crossing it. Wool makes a quiet path and a wool barrier between a noisy job and a sensor can intercept the vibration. Leave yourself a quiet exit as well.",
+      "position": [
+        0.0,
+        -14.0
+      ],
+      "icon": "minecraft:sculk_sensor"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Find the frame",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/find_ancient_city"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:white_wool",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for the long ruined halls of an Ancient City. Mark the great frame of reinforced deepslate at its center. Take care around shriekers while you search the chests for Echo Shards, Warden Carapaces and upgrade templates. Treasure varies. Leave the frame intact.",
+      "position": [
+        4.0,
+        -14.0
+      ],
+      "icon": "minecraft:reinforced_deepslate"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "When you mean to make noise",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/kill_warden"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "A city visit can be quiet. This branch needs a Warden kill. Come back equipped, move away from anyone still looting and let naturally generated shriekers build warnings. Once a Warden surfaces, its sonic attack can reach through cover. Fight with room to move. Leave if you lose your way in the dark.",
+      "position": [
+        8.0,
+        -14.0
+      ],
+      "icon": "minecraft:sculk_shrieker"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "The heart has three jobs",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:heart_of_the_deep",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Pick up the Warden's Heart of the Deep and any carapaces. Put the heart aside for a portal if you still need one. The Sonorous Staff takes another heart. Occultism's Ancient Eldritch Miner takes one more, along with a Soul Crystal. A friend with an open portal can save you the first expense. A Very Long Shift in Occultism lists the rest of the miner ritual.",
+      "position": [
+        12.0,
+        -14.0
+      ],
+      "icon": "deeperdarker:heart_of_the_deep"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Light the inside edge",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/enter_otherside"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Clear the entire opening inside the Ancient City's reinforced deepslate frame. Leave air all the way across. Use a Heart of the Deep on an inward-facing side so the space you target lies inside the frame. Lighting it spends the heart in survival. Step through to the Otherside when your character can travel.",
+      "position": [
+        0.0,
+        -10.0
+      ],
+      "icon": "deeperdarker:echo_log"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "The most important ten steps",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": "Light the inside edge",
+      "optional": true,
+      "description": "Turn around before you go anywhere. Write down the arrival coordinates and dimension, light the landing and put a sign beside the portal. Step back through, note where you emerge and cross again. Tick this once you can get home without a rescue command.",
+      "position": [
+        4.0,
+        -10.0
+      ],
+      "icon": "minecraft:compass"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Four places to get lost",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/explore_otherside"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Visit the Deeplands, Echoing Forest, Blooming Caverns and Overcast Columns. Check the biome name as you go. Mark the route back at each turn. Gather Echo Logs in the forest and look in the Blooming Caverns for Sludges and water life. The temple search belongs in the Deeplands.",
+      "position": [
+        8.0,
+        -10.0
+      ],
+      "icon": "deeperdarker:sculk_stone"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "An echo on the water",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Turn an Echo Log into planks. Lay five in a U to make an Echo Boat. Take it out on a stretch of water or use the wood to mark your route. Try Sculk Stone and Gloomslate in a stonecutter for a more permanent landing.",
+      "position": [
+        12.0,
+        -10.0
+      ],
+      "icon": "deeperdarker:echo_boat"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Four carapaces for a compass",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:ancient_compass",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Place a Warden Carapace on each side of a compass, leaving the corners empty. Wardens supply carapaces and Ancient City chests can supplement them. Four spent here could also reinforce an Echo Shard. Carry the Ancient Compass into the Otherside so it can look for a temple there.",
+      "position": [
+        0.0,
+        -6.0
+      ],
+      "icon": "deeperdarker:ancient_compass"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Temple in the Deeplands",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/find_ancient_temple"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:ladder",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Follow the Ancient Compass to an Ancient Temple in the Deeplands. The compass saves its first search, even a miss. If it finds nothing, travel farther and bring a fresh compass into your inventory there. Mark your entrance. Search high for supplies, look by the fountain for soul materials and descend carefully for hidden rooms. If you enter with Bad Omen it can turn into Sculk Omen and change the odds of trouble from a vase.",
+      "position": [
+        4.0,
+        -6.0
+      ],
+      "icon": "deeperdarker:ancient_vase"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A room behind the room",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/obtain_sculk_transmitter"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search the basement aisles for a concealed side room. Watch for cracks in the masonry and listen for sensors beyond the wall. Check secret chests for a Sculk Transmitter. Another temple may be necessary. Pick up the plain transmitter before dyeing it so the native advancement sees it.",
+      "position": [
+        8.0,
+        -6.0
+      ],
+      "icon": "deeperdarker:sculk_transmitter"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Did I leave that at home?",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": "A room behind the room",
+      "optional": true,
+      "description": "Put one named, expendable item in a barrel. Use the unlinked transmitter on the barrel. Walk away and use it again while standing to open the remote inventory. Retrieve the item and check the barrel. Sneak-use on another compatible block to change the link or in the air to clear it.\n\nTry the same test across dimensions. An ordinary chest is a good second target. A modded container needs compatible tags and a working menu. Test yours before depending on it.",
+      "position": [
+        12.0,
+        -6.0
+      ],
+      "icon": "minecraft:barrel"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Four corners of a bad night",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/obtain_reinforced_echo_shard"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Keep an Echo Shard from an Ancient City. Hunt Phantoms in the Overworld for four membranes. In a crafting grid put the shard in the center, membranes in the corners and Warden Carapaces in the remaining four slots. Each piece of Warden gear takes a fresh Reinforced Echo Shard.",
+      "position": [
+        0.0,
+        -2.0
+      ],
+      "icon": "deeperdarker:reinforced_echo_shard"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Copy the pattern first",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:coal",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for a Warden Upgrade in Ancient City chests or a temple's secret room. Copy it before smithing. Set the template above a block of sculk in the center of a crafting grid and fill the other seven spaces with diamonds. The recipe returns two. Keep one as your master copy.",
+      "position": [
+        4.0,
+        -2.0
+      ],
+      "icon": "deeperdarker:warden_upgrade_smithing_template"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "See through the dark",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": "Copy the pattern first",
+      "optional": true,
+      "description": "At a smithing table combine a Warden Upgrade, a netherite helmet and a Reinforced Echo Shard. Wear the result and watch for Blindness and Darkness clearing. The same route takes netherite tools and weapons if you prefer. Warden Boots dampen footsteps, landings, swimming and splashes. Keep using wool when you open a chest. Check this after using your first upgrade.",
+      "position": [
+        8.0,
+        -2.0
+      ],
+      "icon": "deeperdarker:warden_helmet"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A suit for the whole expedition",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/warden_armor"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Bring together the Warden helmet, chestplate, leggings and boots. The advancement checks all four at once. From scratch, budget four templates, four netherite armor pieces, four Echo Shards, sixteen membranes and sixteen carapaces. A tool or a spare helmet will not fill another slot.",
+      "position": [
+        12.0,
+        -2.0
+      ],
+      "icon": "deeperdarker:warden_chestplate"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Listen for the Sludge",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:resonarium",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Hunt Sludges in the Blooming Caverns and gather Resonarium. This branch starts from diamond gear and has its own template. If you have just a few pieces, save one Resonarium for copying the template before you press any plates.",
+      "position": [
+        0.0,
+        2.0
+      ],
+      "icon": "deeperdarker:resonarium"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Two animals, one plate",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:resonarium_plate",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:leather",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Combine four Resonarium with four scutes in a crafting grid. Armadillo and turtle scutes both qualify. Brush an armadillo or collect a scute when a baby turtle grows up. One plate upgrades one piece of diamond equipment.",
+      "position": [
+        4.0,
+        2.0
+      ],
+      "icon": "deeperdarker:resonarium_plate"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A pattern closer to home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search Ancient City chests, stronghold corridors or common Trial Chamber rewards for the Resonarium Upgrade. The temple apex is another chance. Put one Resonarium in the center, the template above and seven diamonds around them to copy it. Leave one copy at home.",
+      "position": [
+        8.0,
+        2.0
+      ],
+      "icon": "deeperdarker:resonarium_upgrade_smithing_template"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Try it on a spare",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 2
+      },
+      "depends": "A pattern closer to home",
+      "optional": true,
+      "description": "Smith a Resonarium Upgrade, diamond equipment and a Resonarium Plate. Try a spare piece before committing your best armor. Resonarium armor avoids ordinary combat wear but excludes Mending and the four ordinary Protection variants. Compare the result against your Warden option and choose what you want to wear.",
+      "position": [
+        12.0,
+        2.0
+      ],
+      "icon": "deeperdarker:resonarium_chestplate"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "What the Shattered leave behind",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:sculk_bone",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:soul_torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Hunt Shattered in the Echoing Forest or Deeplands and pick up Sculk Bones. Temple apex and basement loot can help. Keep two bones for a staff or four for wings. Snappers and Leeches can supply Soul Dust for the wings.",
+      "position": [
+        0.0,
+        6.0
+      ],
+      "icon": "deeperdarker:sculk_bone"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "If the vase blinks",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:soul_crystal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:cooked_beef",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Search temple fountain loot for Soul Crystals. A Stalker can also drop one. Approach Ancient Vases one at a time with a clear retreat. Breaking a dangerous vase can release a Stalker or Leeches. Keep a crystal for the Ancient Eldritch Miner if that ritual is on your list.",
+      "position": [
+        4.0,
+        6.0
+      ],
+      "icon": "deeperdarker:soul_crystal"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Give the Warden an echo",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/obtain_sonorous_staff"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Craft the Sonorous Staff from a spare Heart of the Deep, two Soul Crystals and two Sculk Bones using the EMI pattern. Hold use, aim down an open lane and release. Watch the knockback and pause between blasts. Volume increases damage and Reverberation extends reach.",
+      "position": [
+        8.0,
+        6.0
+      ],
+      "icon": "deeperdarker:sonorous_staff"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A second wind",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:soul_elytra",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:firework_rocket",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Set Elytra between two Soul Dust in the middle row. Put a Soul Crystal above and four Sculk Bones in the corners. Equip your Soul Elytra. Find Boost Soul Elytra in Controls, start gliding over open terrain and press the key. Check the cooldown and save a rocket for the return.",
+      "position": [
+        12.0,
+        6.0
+      ],
+      "icon": "deeperdarker:soul_elytra"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Something inside the amber",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Look for fossilized Crystallized Amber. Break it without Silk Touch and be ready for a Leech instead of treasure. Save Gloomsherds from your finds. Try four sherds in a crafting grid, one above, below and to either side of the empty center, to make a Gloomslate Pot.",
+      "position": [
+        0.0,
+        10.0
+      ],
+      "icon": "deeperdarker:crystallized_amber"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Watch your step",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Prepare a lit retreat before testing Infested Sculk. Stepping on a patch can spring a Shriek Worm and turn the block into ordinary sculk. Breaking a different patch without Silk Touch can release a Sculk Leech. Try one encounter at a time. Sculk Smite helps against sculk enemies. Catalysis can spread sculk where you make kills.",
+      "position": [
+        4.0,
+        10.0
+      ],
+      "icon": "deeperdarker:infested_sculk"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Nine names in the dark",
+      "criterion": {
+        "type": "advancement",
+        "id": "deeperdarker:main/kill_all_sculk_mobs"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:golden_carrot",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Check Sculk Slayer in Advancements. Hunt a Phantom and a Warden in the Overworld. Look for Angler Fish in Blooming Caverns water, Sculk Centipedes in the Deeplands, and Sculk Snappers and Shattered in the Echoing Forest. Seek a Sculk Leech and a Shriek Worm at Infested Sculk, then a Stalker among temple vases. Each of the nine needs kill credit. No pot creatures are required.",
+      "position": [
+        8.0,
+        10.0
+      ],
+      "icon": "deeperdarker:sculk_jaw"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "A quieter kind of invisibility",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "description": "At a brewing stand, add Soul Dust to a Potion of Invisibility to brew Sculk Affinity. A Soul Crystal in an Awkward Potion also works. Redstone extends the effect. Compare a short walk past an isolated sensor before and after drinking. Vibration suppression still leaves you visible to enemies.",
+      "position": [
+        0.0,
+        14.0
+      ],
+      "icon": "minecraft:potion"
+    },
+    {
+      "chapter": "Deeper and Darker",
+      "title": "Shear a lamp",
+      "criterion": {
+        "type": "item",
+        "id": "deeperdarker:gleam_gel",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_bottle",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "description": "Find Porous Sculk Gleam and wait for it to fill with gel. Use shears on the full block to collect Gleam Gel. Brew some into an Awkward Potion for Glowing. For an easy meal on the way home, cook an Angler Fish over a campfire.",
+      "position": [
+        4.0,
+        14.0
+      ],
+      "icon": "deeperdarker:gleam_gel"
     }
   ]
 }

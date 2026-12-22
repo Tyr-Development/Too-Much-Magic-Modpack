@@ -1,5 +1,15 @@
 # Next live-test inclusion register
 
+## December 22 · Eight hunts and the Otherside (#820, #970, #431, #274)
+
+Include [the two encounter chapters](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Add to C-QA08 and quests.combat, quests.detection, quests.tooltip, quests.categories, quests.localization and quests.rewards. Keep earlier outcomes separate.
+
+- **A** · Match installed versions and chapter, locale and artwork hashes. Compare 38 and 30 entries, native advancement IDs, personal supplies, optional branches and retained overview receipts. Check the two original overviews on an upgraded save.
+- **B** · On the candidate server confirm both mods, loaded advancement definitions, loot modifiers, valid task and reward stacks, recipe visibility inputs and BetterEnd Citadel biome additions. Inspect logs for missing references and portal or task errors. Confirm claims, Newbie travel rules and transmitter permissions still apply.
+- **C** · Try a solo player, two teammates with different credit and an older save. Read both maps at normal and reduced zoom. Open the book before and after direct kills and previously earned advancements. Check an assist, a traded trophy and a legitimate kill, then relog. Confirm reported credit against native tabs, retain ordinary inventory samples and claim a reward individually. No second payment for earlier claims.
+- **C** · Follow a locator, spend a star, test EMP range, brush a necklace and compare one paid respawn, a repeat altar and the tombstone cooldown. Exercise the eight-kill capstone, fusion consumption, Ministrosity inventory and armor rescue in a disposable save. Check that the questbook grants no ritual components.
+- **C** · Compare both Warden drops. Test a blocked and cleared city frame, heart cost, first crossing, existing portal and return on Newbie and graduated characters. Try a fresh compass after a miss, search a temple, exercise a tagged barrel locally and across dimensions and verify a rejected block. Compare both gear routes, a staff shot, wings, Sculk Affinity and the nine Sculk Slayer targets. Record candidate hash, character state, actual outcomes and logs.
+
 ## December 22 · Quest walkthroughs (#820, #1151, #431, #274)
 
 Include the [24 walkthroughs and migration checks](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Recheck C-QA08, quests.detection, quests.tooltip, quests.categories, quests.localization, quests.combat, quests.magic, quests.tech and quests.rewards. Preserve historical results separately.
