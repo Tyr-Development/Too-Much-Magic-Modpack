@@ -1,5 +1,15 @@
 # Next live-test inclusion register
 
+## December 22 · Adventurers’ Shop (#523, SHOP-QA-02)
+
+Include the catalogue on `fix/adventurers-shop-523`. Check `config/qshop/shops/tmm.json` against the receipt in `manifest/quest_shop_catalog.json`. The pack correction works with Q Shop 1.8.5. Online restocking, daily food and Gateway purchases additionally require a released and pinned Tyr Economy containing [#39](https://github.com/Tyr-Development/Tyr-Economy/pull/39). Do not infer those features from an older JAR. No pin or release is requested here.
+
+- **A** · Run the shop tests and historical preview, validate quests and check the actual installed file. Reconcile a matching #47 export with `scripts/generate_adventurer_shop.py` before accepting effective prices. Check component variants against the actual provider. The old server smoke for `shop.catalog` is historical.
+- **C** · Use a disposable fresh world and a copy of a pre-update world. Check `shop.funds`, `shop.catalog`, `shop.ores` and `shop.loops`. Compare diamond and emerald ore prices to actual stack payouts. Verify plain mining loses coins, the first positive expected standard gem return is Fortune IX, and advanced processing still works. Verify the End gate, insufficient funds, exact debit and delivery, personal wallets, Bundle scroll, 16-penny exchange, modded crops and fish, 16 eggs and rejection of a partial lot. Check vanilla and cooked-food exclusions and the absence of direct Artifact and Relic stock.
+- **C with the new module** · Two connected players must see the same 25 meals at sunrise, including sleep, and seven enchanted items every seven played days. Affected tabs stay visible and empty for 200 ticks. Attempt an old selection while empty, verify no debit, browse a fixed tab, then check live refresh and restart recovery. Verify each offered pearl opens the intended encounter, the 10× recipe charge, and the Nether and blaze-rod gates for blaze. Unpriced or mismatched components must stay off sale.
+
+Q Shop copies templates into the world's `serverconfig/qshop`. For an existing installation, stop the server, back up the world and work on a disposable copy. Run `python3 scripts/upgrade_adventurer_shop.py saved-tmm.json new-tmm.json` on a copy of the shop definition. Compare before replacing only `serverconfig/qshop/shops/tmm.json` in the copy. Keep balances and all other world files. A customized or provider-rewritten file can require manual reconciliation. Never overwrite the live world during testing.
+
 ## December 22 · Intro quests (#820, #431, #274)
 
 **Required in the next authorized candidate.** Use the integrated `feature/820-getting-started` source recorded in #820. Verify Information (23), Vanilla (13), Tips & Tricks (30), both intro scripts, the personal advancement functions and the sleeping bag table against the Packwiz index. Uses existing FTB Quests, XMod Compat, KubeJS, Progression, Economy and Prefab pins. The starter home contents are a separate change.

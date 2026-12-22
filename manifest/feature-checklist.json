@@ -253,19 +253,19 @@
     {
       "id": "shop.catalog",
       "area": "Shop and economy",
-      "title": "Useful supplies, magic materials, artifacts and food",
-      "state": "server_smoked",
-      "acceptance": "All five categories and every entry use actual item IDs; prices and delivery verified in UI",
+      "title": "Adventurers’ Shop tabs and wholesale lots",
+      "state": "source_ready",
+      "acceptance": "Buy gear and sell full raw stacks, including modded goods. Confirm fixed scrolls, component offers, day and week refresh, no ordinary artifact or relic trade.",
       "source": "manifest/quest_shop_catalog.json",
       "evidence": ""
     },
     {
       "id": "shop.ores",
       "area": "Shop and economy",
-      "title": "Vanilla ore block market entries",
+      "title": "Prospector’s Supplies and gemstone returns",
       "state": "source_ready",
-      "acceptance": "All 18 ore listings appear, deliver correct ore, prices cannot print net-positive currency with Fortune",
-      "source": "manifest/integration-sources.json",
+      "acceptance": "Check actual ore charges and mineral payouts, End gate and mining yields. Standard single-drop gems first have positive expected shop returns at Fortune IX.",
+      "source": "manifest/adventurer-shop-policy.json",
       "evidence": ""
     },
     {
