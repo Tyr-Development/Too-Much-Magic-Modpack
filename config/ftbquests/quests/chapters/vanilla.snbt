@@ -1,0 +1,212 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "vanilla"
+	group: "544D102000000000"
+	icon: { id: "minecraft:diamond" }
+	id: "544D820000000001"
+	images: [
+		{ image: "minecraft:textures/item/iron_pickaxe.png", x: -4.0d, y: -9.0d, width: 2.5d, height: 2.5d },
+		{ image: "minecraft:textures/item/book.png", x: -8.0d, y: 9.0d, width: 2.5d, height: 2.5d },
+		{ image: "minecraft:textures/item/coal.png", x: 5.0d, y: 5.0d, width: 2.5d, height: 2.5d }
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D4D1100000001"
+			icon: { id: "minecraft:oak_log" }
+			optional: true
+			shape: "hexagon"
+			size: 1.6d
+			rewards: [
+				{ id: "544D601000200001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D82040000000C", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D4D1200000001", type: "item", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, count: 1L, consume_items: false }
+			]
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D501000300000"
+			icon: { id: "minecraft:crafting_table" }
+			optional: true
+			dependencies: ["544D4D1100000001"]
+			rewards: [
+				{ id: "544D601000300001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D701000300002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000300000", type: "item", item: { id: "minecraft:crafting_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D501000400000"
+			icon: { id: "minecraft:oak_planks" }
+			optional: true
+			rewards: [
+				{ id: "544D601000400001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D701000400002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000400000", type: "item", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, count: 1L, consume_items: false }
+			]
+			x: -12.0d
+			y: -5.0d
+		}
+		{
+			id: "544D501000500000"
+			icon: { id: "minecraft:cobblestone" }
+			optional: true
+			dependencies: ["544D501000300000"]
+			rewards: [
+				{ id: "544D601000500001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D701000500002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000500000", type: "item", item: { id: "minecraft:cobblestone", count: 1 }, count: 16L, consume_items: false }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D501000600000"
+			icon: { id: "minecraft:cobbled_deepslate" }
+			optional: true
+			rewards: [
+				{ id: "544D601000600001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D701000600002", type: "item", item: { id: "minecraft:cooked_porkchop", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000600000", type: "item", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:stone_tool_materials)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			id: "544D501000700000"
+			icon: { id: "minecraft:chest" }
+			optional: true
+			dependencies: ["544D501000300000"]
+			rewards: [
+				{ id: "544D601000700001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D701000700002", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000700000", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 5.0d
+		}
+		{
+			id: "544D501000800000"
+			icon: { id: "minecraft:furnace" }
+			optional: true
+			dependencies: ["544D501000500000"]
+			rewards: [
+				{ id: "544D601000800001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701000800002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000800000", type: "item", item: { id: "minecraft:furnace", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "544D501000900000"
+			icon: { id: "minecraft:raw_iron" }
+			optional: true
+			dependencies: ["544D501000500000"]
+			rewards: [
+				{ id: "544D601000900001", type: "xp", xp: 25, team_reward: false }
+				{ id: "544D701000900002", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000900000", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 3L, consume_items: false }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544D501000A00000"
+			icon: { id: "minecraft:iron_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D601000A00001", type: "xp", xp: 30, team_reward: false }
+				{ id: "544D701000A00002", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000A00000", type: "advancement", advancement: "minecraft:story/smelt_iron" }
+			]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			id: "544D501001000000"
+			icon: { id: "minecraft:iron_chestplate" }
+			optional: true
+			dependencies: ["544D501000900000"]
+			rewards: [
+				{ id: "544D601001000001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701001000002", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 16, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801001000000", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D501000B00000"
+			icon: { id: "minecraft:book" }
+			optional: true
+			dependencies: ["544D501000300000"]
+			rewards: [
+				{ id: "544D601000B00001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D701000B00002", type: "item", item: { id: "minecraft:lapis_lazuli", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000B00000", type: "item", item: { id: "minecraft:book", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			id: "544D501000C00000"
+			icon: { id: "minecraft:bookshelf" }
+			optional: true
+			dependencies: ["544D501000B00000"]
+			rewards: [
+				{ id: "544D601000C00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701000C00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000C00000", type: "item", item: { id: "minecraft:bookshelf", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			id: "544D504001400000"
+			icon: { id: "minecraft:diamond" }
+			optional: true
+			shape: "hexagon"
+			size: 1.6d
+			rewards: [
+				{ id: "544D604001400001", type: "xp", xp: 35, team_reward: false }
+				{ id: "544D704001400002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D804001400000", type: "advancement", advancement: "minecraft:story/mine_diamond" }
+			]
+			x: 5.0d
+			y: -5.0d
+		}
+	]
+}

@@ -6,6 +6,26 @@
   },
   "providers": [
     {
+      "slug": "improvable-skills",
+      "filename": "ImprovableSkills-1.21-21.0.2.jar",
+      "algorithm": "sha512",
+      "digest": "5a1190af80038cd2169871923a08b5cad6180754af3e970c0ba5f18a5b8f8f381ad308724cdebdd117ce7dd8b3ab33c1154a40a41d4fa45d62d268f14816a9bd",
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/5685/129/ImprovableSkills-1.21-21.0.2.jar",
+        "https://edge.forgecdn.net/files/5685/129/ImprovableSkills-1.21-21.0.2.jar"
+      ],
+      "compile": true,
+      "sourceBlob": "00fd2e63ee13d49dfbbc17bd5f73121e77a3951f",
+      "source": {
+        "repository": "Tyr-Development/Too-Much-Magic-Modpack",
+        "commit": "c133a649af05fa726f75bc576c268d1e0caeda11",
+        "path": "mods/improvable-skills.pw.toml"
+      },
+      "publisherHashes": {
+        "sha1": "b082c298dafdf74dbe96cdfb5422d262b3499643"
+      }
+    },
+    {
       "slug": "goety",
       "filename": "goety-3.2.3.jar",
       "algorithm": "sha512",
@@ -225,6 +245,22 @@
       ],
       "compile": false,
       "sourceBlob": "f778b4e8ff880090cf5743e540c8fc6472ed2c54"
+    },
+    {
+      "slug": "vanilla-backport",
+      "filename": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "algorithm": "sha256",
+      "digest": "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089",
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9318/571/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+        "https://edge.forgecdn.net/files/9318/571/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
+      ],
+      "compile": false,
+      "sourceBlob": "b65c9679ef3b9e518fac32b590d494ff2cfe9c1c",
+      "source": {
+        "artifact": "Git blob ID of verified publisher JAR, CurseForge file 9318571",
+        "issue": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/1086"
+      }
     }
   ]
 }

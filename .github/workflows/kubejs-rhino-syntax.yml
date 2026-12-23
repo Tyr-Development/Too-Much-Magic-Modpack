@@ -5,6 +5,9 @@ on:
     paths:
       - 'kubejs/**/*.js'
       - 'mods/rhino.pw.toml'
+      - 'mods/kubejs.pw.toml'
+      - 'mods/lootjs.pw.toml'
+      - 'tests/rhino/**'
       - 'scripts/verify_kubejs_rhino_syntax.py'
       - 'tests/ParseKubeJSSyntax.java'
       - 'tests/ReactiveRhinoRegistration.java'
@@ -13,6 +16,9 @@ on:
     paths:
       - 'kubejs/**/*.js'
       - 'mods/rhino.pw.toml'
+      - 'mods/kubejs.pw.toml'
+      - 'mods/lootjs.pw.toml'
+      - 'tests/rhino/**'
       - 'scripts/verify_kubejs_rhino_syntax.py'
       - 'tests/ParseKubeJSSyntax.java'
       - 'tests/ReactiveRhinoRegistration.java'
@@ -32,5 +38,5 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Parse all scripts and execute isolated Reactive registration with pinned Rhino
+      - name: Run pinned Rhino syntax, callback and Reactive registration tests
         run: python3 scripts/verify_kubejs_rhino_syntax.py --download --reactive-regression

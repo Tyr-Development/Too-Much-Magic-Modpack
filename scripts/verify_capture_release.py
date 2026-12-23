@@ -58,7 +58,7 @@ def mode(root=ROOT):
     pin=release_pins(root).get("tmm_safe_spawn")
     if not pin:
         return "legacy"
-    require(pin["repository"]=="heatwaveqc/Tyr-Utilities","Unexpected Utilities release owner")
+    require(pin["repository"]=="Tyr-Development/Tyr-Utilities","Unexpected Utilities release owner")
     row=next(x for x in selected(root) if x[1]=="tmm_safe_spawn")
     require(row[0]==root/"compat/tyr-utilities","Unexpected Utilities runtime directory")
     return "release"

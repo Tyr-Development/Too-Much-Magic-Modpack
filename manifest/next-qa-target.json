@@ -5,8 +5,8 @@
     "lithosphere": {
       "issue": 837,
       "owner": "Worldgen integration",
-      "status": "pending",
-      "reason": "Prepare the fresh-world terrain trial with the reviewed cave repair. Compare against the separate Tectonic baseline.",
+      "status": "included",
+      "reason": "Lithosphere 1.9 replaces Tectonic for the fresh-world terrain trial.",
       "side": "both",
       "filename": "lithosphere-1.9.jar",
       "replaces": "tectonic",
@@ -15,7 +15,8 @@
         "alexs-caves-continued",
         "lithostitched"
       ],
-      "hash": "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a"
+      "hash": "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7999649330"
     },
     "streams-reflowing": {
       "issue": 837,
@@ -229,10 +230,66 @@
     "tmm_safe_spawn": {
       "issue": 507,
       "owner": "Utilities release and pack integration",
-      "status": "blocked",
-      "reason": "Release Utilities with #46, enable inventoryBookFix and remove the temporary workaround.",
+      "status": "included",
+      "reason": "Utilities 0.1.4-dev includes the terrain repair and enables inventoryBookFix in this pack.",
       "side": "both",
-      "supersedes": "tmm_safe_spawn-0.1.3-dev.jar"
+      "supersedes": "tmm_safe_spawn-0.1.3-dev.jar",
+      "filename": "tmm_safe_spawn-0.1.4-dev.jar",
+      "hash": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7999649330"
+    },
+    "gleam": {
+      "issue": 1145,
+      "owner": "Client rendering",
+      "status": "pending",
+      "reason": "Verify Gleam, hardware opt-out and native Ars rendering without forcing a shader pack.",
+      "side": "client",
+      "filename": "Gleam-1.21.1-1.1.0.0-NeoForge.jar"
+    },
+    "tyr_library": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "pending",
+      "reason": "Verify tyr_library 0.3.0 and its consumer dependencies before the next package.",
+      "side": "both",
+      "filename": "tyr_library-0.3.0.jar",
+      "supersedes": "tyr_library-0.2.1.jar"
+    },
+    "tyr_progression": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "pending",
+      "reason": "Verify tyr_progression 0.1.7-dev and its consumer dependencies before the next package.",
+      "side": "both",
+      "filename": "tyr_progression-0.1.7-dev.jar",
+      "supersedes": "tyr_progression-0.1.5-dev.jar"
+    },
+    "tmm_economy": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "pending",
+      "reason": "Verify tmm_economy 0.1.5-dev and its consumer dependencies before the next package.",
+      "side": "both",
+      "filename": "tmm_economy-0.1.5-dev.jar",
+      "supersedes": "tmm_economy-0.1.2-dev.jar"
+    },
+    "tyr_prefab": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "pending",
+      "reason": "Verify tyr_prefab 0.1.2-dev and its consumer dependencies before the next package.",
+      "side": "both",
+      "filename": "tyr_prefab-0.1.2-dev.jar",
+      "supersedes": "tyr_prefab-0.1.1-dev.jar"
+    },
+    "traders_vengeance": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "pending",
+      "reason": "Verify traders_vengeance 0.1.2-dev and its consumer dependencies before the next package.",
+      "side": "both",
+      "filename": "traders_vengeance-0.1.2-dev.jar",
+      "supersedes": "traders_vengeance-0.1.1-dev.jar"
     }
   },
   "required_mod_ids": [
@@ -364,6 +421,7 @@
     "irons-lib",
     "irons-spells",
     "jade",
+    "jei",
     "just-zoom",
     "kambrik",
     "keybind-bundles",
@@ -382,6 +440,7 @@
     "lets-do-furniture",
     "lets-do-herbalbrews",
     "lionfish-api",
+    "lithosphere",
     "lithostitched",
     "lodestone",
     "lootjs",
@@ -459,7 +518,6 @@
     "swem",
     "swem-addendum",
     "swing-through-grass",
-    "tectonic",
     "the-aurorian-unofficial-port",
     "the-bumblezone",
     "the-graveyard",
@@ -661,7 +719,9 @@
     "2026-12-07 #1067 owner-approved temporary Safe Spawn disabled for QA recovery; Utilities #32 owns permanent repair. No frozen-ocean spawn certification; all other Utilities features and Infinity compatibility remain enabled. Restore explicit true with reviewed re-enable after correction.",
     "2026-12-07: owner-approved next comprehensive QA restores Safe Spawn with exact Utilities 0.1.3-dev (60000ms cooperative budget; searchUnderground=false), Economy 0.1.1-dev EMC selector fix, Progression 0.1.3-dev modern Hunter; old disabled exception superseded. Non-strict fallback remains explicitly uncertified. Full client install, fresh-world smoke and client tick-zero acceptance pending.",
     "2026-12-08 owner-authorized next Prism QA: adopt exact immutable Library 0.2.1, Progression 0.1.4-dev and Economy 0.1.2-dev; align Mahou and Expansion loader metadata gates. Preserve all other roster and configuration. Fresh-world and client runtime acceptance pending.",
-    "2026-12-20 Prism QA includes Progression 0.1.5-dev, Tyr Prefab 0.1.1-dev with native Prefab 1.0.9, and all 25 authored Magic chapters. Keep Library 0.2.1 and Economy 0.1.2-dev. Fresh-world and client checks pending."
+    "2026-12-20 Prism QA includes Progression 0.1.5-dev, Tyr Prefab 0.1.1-dev with native Prefab 1.0.9, and all 25 authored Magic chapters. Keep Library 0.2.1 and Economy 0.1.2-dev. Fresh-world and client checks pending.",
+    "2026-12-22 #1121 supersedes the #593 EMI-only trial. Keep EMI and its two add-ons. Include stable NeoForge JEI 19.64.0.455 on both sides for JEMI. After the first run, swap JEI for TMRV Updated 0.9.4 in a separate disposable copy and compare against an EMI-only control.",
+    "2026-12-23 #837 / #1134 · Fresh-world trial replaces Tectonic with Lithosphere 1.9 on both sides. Use Utilities 0.1.4-dev and the matching Infinity Cave contract. Retest #507 with inventoryBookFix enabled. Streams and #1086 remain separate."
   ],
   "safe_spawn_enabled": true
 }

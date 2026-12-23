@@ -29,7 +29,8 @@ def release_pins(root=ROOT):
         if (not isinstance(pin, dict)
                 or set(pin) != {"repository", "tag", "source_commit", "filename", "sha256", "size"}
                 or not all(isinstance(pin[k], str) for k in ("repository", "tag", "source_commit", "filename", "sha256"))
-                or not re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", pin["repository"])
+                or not (pin["repository"] == "Tyr-Development/Tyr-Utilities" if mod == "tmm_safe_spawn"
+                        else re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", pin["repository"]))
                 or not re.fullmatch(r"v[A-Za-z0-9][A-Za-z0-9._-]*", pin["tag"])
                 or not re.fullmatch(r"[0-9a-f]{40}", pin["source_commit"])
                 or not re.fullmatch(r"[0-9a-f]{64}", pin["sha256"])

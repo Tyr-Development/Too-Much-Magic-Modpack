@@ -1,0 +1,284 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "corail_tombstone"
+	group: "544D103000000000"
+	icon: { id: "tombstone:grave_dust" }
+	id: "544D8C0A01000000"
+	images: [
+		{
+			id: "544D8C0A02000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 26
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C0A03000001"
+			icon: { id: "tombstone:grave_dust" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000001", type: "item", item: { id: "minecraft:poppy", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C0A04000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0A03000002"
+			icon: { id: "tombstone:ankh_of_prayer" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A04000002", type: "item", item: { id: "tombstone:ankh_of_prayer", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0A03000003"
+			icon: { id: "tombstone:book_of_oblivion" }
+			dependencies: ["544D8C0A03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000003", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A04000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0A03000004"
+			icon: { id: "tombstone:grave_key" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000004", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A04000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0A03000005"
+			icon: { id: "tombstone:strange_scroll" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000005", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A04000005", type: "item", item: { id: "tombstone:strange_scroll", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0A03000006"
+			icon: { id: "tombstone:book_of_scribe" }
+			dependencies: ["544D8C0A03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000006", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A04000006", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0A03000007"
+			icon: { id: "tombstone:book_of_soulbound" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000007", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A04000007", type: "item", item: { id: "tombstone:book_of_soulbound", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0A03000008"
+			icon: { id: "tombstone:book_of_disenchantment" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000008", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A04000008", type: "item", item: { id: "tombstone:book_of_disenchantment", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0A03000009"
+			icon: { id: "tombstone:strange_tablet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000009", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A04000009", type: "item", item: { id: "tombstone:strange_tablet", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0A0300000A"
+			icon: { id: "tombstone:tablet_of_guard" }
+			dependencies: ["544D8C0A03000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0A0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A0600000A", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A0400000A", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0A0300000B"
+			icon: { id: "tombstone:voodoo_poppet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A0600000B", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A0400000B", type: "item", item: { id: "tombstone:voodoo_poppet", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0A0300000C"
+			icon: { id: "tombstone:receptacle_of_familiar" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A0600000C", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A0400000C", type: "item", item: { id: "tombstone:receptacle_of_familiar", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0A0300000D"
+			icon: { id: "tombstone:bone_scepter" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A0600000D", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A0400000D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0A0300000E"
+			icon: { id: "tombstone:fishing_rod_of_misadventure" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A0600000E", type: "item", item: { id: "minecraft:rotten_flesh", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A0400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0A0300000F"
+			icon: { id: "tombstone:ritual_flute" }
+			dependencies: ["544D8C0A0300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0A0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A0600000F", type: "item", item: { id: "minecraft:soul_lantern", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0A0400000F", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0A03000010"
+			icon: { id: "tombstone:readable_scroll" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000010", type: "item", item: { id: "minecraft:sea_pickle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A04000010", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0A03000011"
+			icon: { id: "tombstone:flying_carpet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0A05000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0A06000011", type: "item", item: { id: "minecraft:brown_carpet", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0A04000011", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+	]
+}

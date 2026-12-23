@@ -5,25 +5,269 @@
 	group: "544D104000000000"
 	icon: { id: "minecraft:enchanted_golden_apple" }
 	id: "544D204000500000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0602000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D304000500001"
-			icon: { id: "minecraft:enchanted_golden_apple" }
+			icon: { id: "apotheosis:gem" }
 			optional: true
 			rewards: [
-				{ id: "544D904000500001", type: "xp", xp: 2 }
-				{ id: "544DA04000500002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D904000500001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA04000500002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 10, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D404000500001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -4.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C0603000002"
+			icon: { id: "minecraft:iron_helmet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0603000003"
+			icon: { id: "apotheosis:timeworn_fabric" }
+			dependencies: ["544D8C0603000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000003", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0603000004"
+			icon: { id: "apotheosis:godforged_pearl" }
+			dependencies: ["544D8C0603000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000004", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0603000005"
+			icon: { id: "apotheosis:salvaging_table" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000005", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 5, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000005", type: "item", item: { id: "apotheosis:salvaging_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0603000006"
+			icon: { id: "apotheosis:simple_reforging_table" }
+			dependencies: ["544D8C0603000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000006", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000006", type: "item", item: { id: "apotheosis:simple_reforging_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0603000007"
+			icon: { id: "apotheosis:augmenting_table" }
+			dependencies: ["544D8C0603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000007", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000007", type: "item", item: { id: "apotheosis:augmenting_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0603000008"
+			icon: { id: "apotheosis:gem_cutting_table" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000008", type: "item", item: { id: "minecraft:amethyst_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0604000008", type: "item", item: { id: "apotheosis:gem_cutting_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0603000009"
+			icon: { id: "apotheosis:sigil_of_socketing" }
+			dependencies: ["544D8C0603000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000009", type: "item", item: { id: "minecraft:smithing_table", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0604000009", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C060300000A"
+			icon: { id: "apothic_enchanting:basic_bookshelf" }
+			optional: true
+			rewards: [
+				{ id: "544D8C060500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C060600000A", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C060400000A", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C060300000B"
+			icon: { id: "apothic_enchanting:hellshelf" }
+			dependencies: ["544D8C060300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C060500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C060600000B", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C060400000B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C060300000C"
+			icon: { id: "apothic_enchanting:dormant_deepshelf" }
+			dependencies: ["544D8C060300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C060500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C060600000C", type: "item", item: { id: "minecraft:cyan_candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C060400000C", type: "item", item: { id: "apothic_enchanting:dormant_deepshelf", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C060300000D"
+			icon: { id: "apothic_enchanting:infused_breath" }
+			dependencies: ["544D8C060300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D8C060500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C060600000D", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C060400000D", type: "item", item: { id: "apothic_enchanting:infused_breath", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C060300000E"
+			icon: { id: "apothic_enchanting:library" }
+			optional: true
+			rewards: [
+				{ id: "544D8C060500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C060600000E", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C060400000E", type: "item", item: { id: "apothic_enchanting:library", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C060300000F"
+			icon: { id: "apotheosis:potion_charm" }
+			optional: true
+			rewards: [
+				{ id: "544D8C060500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C060600000F", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C060400000F", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0603000010"
+			icon: { id: "minecraft:spawner" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0605000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0606000010", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0604000010", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
 		}
 	]
 }

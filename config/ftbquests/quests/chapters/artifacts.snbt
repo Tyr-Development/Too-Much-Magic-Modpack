@@ -5,53 +5,218 @@
 	group: "544D104000000000"
 	icon: { id: "minecraft:heart_of_the_sea" }
 	id: "544D204000600000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0702000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D304000600001"
-			icon: { id: "minecraft:heart_of_the_sea" }
+			icon: { id: "artifacts:cloud_in_a_bottle" }
 			optional: true
 			rewards: [
-				{ id: "544D904000600001", type: "xp", xp: 2 }
-				{ id: "544DA04000600002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D904000600001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA04000600002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D404000600001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -4.0d
 			y: 0.0d
 		}
 		{
 			id: "544DB1000000000B"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "relics:springy_boot" }
 			optional: true
 			rewards: [
-				{ id: "544DB3000000000B", type: "xp", xp: 10 }
-				{ id: "544DB4000000000B", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 2 }
+				{ id: "544DB3000000000B", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DB4000000000B", type: "item", item: { id: "minecraft:spyglass", count: 1 }, count: 1, team_reward: false }
 			]
+			size: 1.0d
 			tasks: [
 				{ id: "544DB2000000000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0703000003"
+			icon: { id: "relics:relic_experience_bottle" }
+			dependencies: ["544DB1000000000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0705000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0706000003", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0704000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0703000004"
+			icon: { id: "relics:experience_disperser" }
+			dependencies: ["544D8C0703000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0705000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0706000004", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0704000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0703000005"
+			icon: { id: "relics:hunting_belt" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0705000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0706000005", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0704000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544DB1000000000C"
+			icon: { id: "artifacts:crystal_heart" }
+			optional: true
+			rewards: [
+				{ id: "544DB3000000000C", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DB4000000000C", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DB2000000000C", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0703000007"
+			icon: { id: "artifacts:running_shoes" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0705000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0706000007", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0704000007", type: "checkmark" }
 			]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			id: "544DB1000000000C"
-			icon: { id: "minecraft:experience_bottle" }
+			id: "544D8C0703000008"
+			icon: { id: "relics:cut_glass_boot" }
 			optional: true
 			rewards: [
-				{ id: "544DB3000000000C", type: "xp", xp: 10 }
-				{ id: "544DB4000000000C", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4 }
+				{ id: "544D8C0705000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0706000008", type: "item", item: { id: "minecraft:kelp", count: 1 }, count: 6, team_reward: false }
 			]
+			size: 1.2d
 			tasks: [
-				{ id: "544DB2000000000C", type: "checkmark" }
+				{ id: "544D8C0704000008", type: "checkmark" }
 			]
 			x: 8.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C0703000009"
+			icon: { id: "relics:chorus_staff" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0705000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0706000009", type: "item", item: { id: "minecraft:purple_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0704000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C070300000A"
+			icon: { id: "artifacts:digging_claws" }
+			optional: true
+			rewards: [
+				{ id: "544D8C070500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C070600000A", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 10, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C070400000A", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C070300000B"
+			icon: { id: "relics:midnight_mantle" }
+			optional: true
+			rewards: [
+				{ id: "544D8C070500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C070600000B", type: "item", item: { id: "minecraft:black_wool", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C070400000B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C070300000C"
+			icon: { id: "artifacts:vampiric_glove" }
+			optional: true
+			rewards: [
+				{ id: "544D8C070500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C070600000C", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C070400000C", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C070300000D"
+			icon: { id: "artifacts:eternal_steak" }
+			optional: true
+			rewards: [
+				{ id: "544D8C070500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C070600000D", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C070400000D", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 4.0d
 		}
 	]
 }

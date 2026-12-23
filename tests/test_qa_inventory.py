@@ -130,10 +130,6 @@ class InventoryTest(unittest.TestCase):
                 path = root / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(source / name, path)
-            # Exercise the previous configuration even after the update lands.
-            common = root / names[0]
-            common.write_text("".join(line for line in common.read_text().splitlines(keepends=True)
-                                      if not line.strip().startswith("inventoryBookFix")))
             def set_case(expected, server, global_server, extra_change=False):
                 for name, value in zip(names[1:3], (server, global_server)):
                     path = root / name
@@ -147,9 +143,22 @@ class InventoryTest(unittest.TestCase):
                 (root / "index.toml").write_text('hash-format = "sha256"\n' + "\n".join(
                     f'[[files]]\nfile = "{name}"\nhash = "{hashlib.sha256((root/name).read_bytes()).hexdigest()}"\n'
                     for name in names))
+            common = root / names[0]
+            original = "".join(line for line in common.read_text().splitlines(keepends=True)
+                               if not line.strip().startswith("disableBackportPearlTickets"))
+            common.write_text(original)
             for target, enabled in (({}, True), ({"safe_spawn_enabled": True}, True), ({"safe_spawn_enabled": False}, False)):
                 set_case(target, enabled, enabled)
                 self.assertEqual(verify_utilities_defaults(root, modules), [])
+            backport = {"required_mod_ids": ["vanilla-backport"]}
+            set_case(backport, True, True)
+            with self.assertRaisesRegex(ValueError, "compatibility defaults"):
+                verify_utilities_defaults(root, modules)
+            with common.open("a") as config:
+                config.write("\ndisableBackportPearlTickets = true\n")
+            set_case(backport, True, True)
+            self.assertEqual(verify_utilities_defaults(root, modules), [])
+            common.write_text(original)
             for target, server, global_server, drift in (
                 ({}, False, False, False),
                 ({"safe_spawn_enabled": False}, True, False, False),
@@ -176,6 +185,15 @@ class InventoryTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "Safe Spawn defaults differ"):
                     verify_utilities_defaults(root, modules)
 
+            # Exercise the previous configuration even after the update lands.
+            common = root / names[0]
+            common.write_text("".join(line for line in common.read_text().splitlines(keepends=True)
+                                      if not line.strip().startswith("inventoryBookFix")))
+            previous = [{"mod_id":"tmm_safe_spawn", "release":{"tag":"v0.1.3-dev"}}]
+            set_case({}, True, True)
+            self.assertEqual(verify_utilities_defaults(root, previous), [])
+            with self.assertRaisesRegex(ValueError, "compatibility defaults"):
+                verify_utilities_defaults(root, modules)
             scheduled = {"scheduled_mods": {"tmm_safe_spawn": {"status": "included"}}}
             set_case(scheduled, True, True)
             with self.assertRaisesRegex(ValueError, "compatibility defaults"):

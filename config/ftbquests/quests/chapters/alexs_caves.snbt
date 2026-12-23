@@ -1,0 +1,273 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "alexs_caves"
+	group: "544D104000000000"
+	icon: { id: "alexscaves:cave_book" }
+	id: "544D8C0E01000000"
+	images: [
+		{
+			id: "544D8C0E02000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 11
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C0E03000001"
+			icon: { id: "alexscaves:cave_book" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000001", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C0E04000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0E03000002"
+			icon: { id: "alexscaves:spelunkery_table" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000002", type: "item", item: { id: "alexscaves:spelunkery_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0E03000003"
+			icon: { id: "alexscaves:cave_map" }
+			dependencies: ["544D8C0E03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000003", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0E03000004"
+			icon: { id: "alexscaves:azure_neodymium_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000004", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0E04000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0E03000005"
+			icon: { id: "alexscaves:magnetic_light" }
+			dependencies: ["544D8C0E03000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000005", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0E03000006"
+			icon: { id: "alexscaves:primordial_helmet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000006", type: "item", item: { id: "minecraft:fern", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000006", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0E03000007"
+			icon: { id: "alexscaves:cave_painting_footprint" }
+			dependencies: ["544D8C0E03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000007", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0E03000008"
+			icon: { id: "alexscaves:hazmat_mask" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000008", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0E04000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0E03000009"
+			icon: { id: "alexscaves:hazmat_chestplate" }
+			dependencies: ["544D8C0E03000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000009", type: "item", item: { id: "minecraft:iron_bars", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0E0300000A"
+			icon: { id: "alexscaves:diving_helmet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E0600000A", type: "item", item: { id: "minecraft:dried_kelp", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E0400000A", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0E0300000B"
+			icon: { id: "alexscaves:diving_boots" }
+			dependencies: ["544D8C0E0300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E0600000B", type: "item", item: { id: "minecraft:prismarine_shard", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E0400000B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0E0300000C"
+			icon: { id: "alexscaves:shadow_silk" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E0600000C", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0E0400000C", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0E0300000D"
+			icon: { id: "alexscaves:cave_book" }
+			dependencies: ["544D8C0E0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E0600000D", type: "item", item: { id: "minecraft:black_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E0400000D", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0E0300000E"
+			icon: { id: "alexscaves:gummy_ring_red" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0E0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E0600000E", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E0400000E", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0E0300000F"
+			icon: { id: "alexscaves:gummy_ring_blue" }
+			dependencies: ["544D8C0E0300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E0600000F", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E0400000F", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0E03000010"
+			icon: { id: "alexscaves:gummy_ring_pink" }
+			dependencies: ["544D8C0E0300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0E05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0E06000010", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0E04000010", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

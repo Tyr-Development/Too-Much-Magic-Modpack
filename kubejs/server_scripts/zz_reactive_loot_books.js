@@ -19,7 +19,7 @@
     // Holder.is(...) is overloaded too; compare the unwrapped registered key instead.
     let isReactive = holder => {
       let key = holder.unwrapKey()
-      return key.isPresent() && key.get().location().equals(TMMReactiveId)
+      return key.isPresent() && String(key.get().location()) === String(TMMReactiveId)
     }
 
     LootJS.modifiers(event => {
@@ -35,7 +35,7 @@
             let it = loot.iterator()
             while (it.hasNext()) {
               let stack = it.next()
-              if (!stack.getItem().equals(TMMReactiveItems.ENCHANTED_BOOK)) continue
+              if (stack.getItem() !== TMMReactiveItems.ENCHANTED_BOOK) continue
               // If the optional component cannot be resolved, fail closed.
               if (caster == null || stack.has(caster)) continue
               let stored = stack.get(TMMReactiveComponents.STORED_ENCHANTMENTS)
