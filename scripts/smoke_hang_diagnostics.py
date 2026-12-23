@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded Linux/JDK startup diagnostics for the already-authorized QA server.
+"""Bounded Linux/JDK hang diagnostics for the already-authorized QA server.
 
 Never attach to unrelated processes, inspect command lines/environments/heaps,
 extend the smoke deadline, or infer runtime acceptance from diagnostics.
@@ -63,7 +63,8 @@ def server_excerpt(path):
 
 class StartupDiagnostics:
     def __init__(self, directory, group, start, deadline, *,
-                 first=90, interval=120, attach_timeout=8):
+                 first=90, interval=120, attach_timeout=8, phase="startup"):
+        self.phase = phase
         self.directory = directory
         self.group = group
         self.start = start
@@ -101,7 +102,7 @@ class StartupDiagnostics:
                       exit=status, dump_bytes=path.stat().st_size, native_dump_header=verified)
         record["server_thread"], record["java_deadlock_reported"] = server_excerpt(path)
         self._write_record(record_path, record)
-        print(f"Startup diagnostic {record['sample']}: {record['outcome']}; "
+        print(f"{self.phase} diagnostic {record['sample']}: {record['outcome']}; "
               f"PID={record['java']['pid']}; bytes={record['dump_bytes']}", flush=True)
 
     def _begin(self, now, last_progress):
@@ -110,14 +111,14 @@ class StartupDiagnostics:
         stem = self.directory / f"sample-{self.count:02d}"
         path, record_path = stem.with_suffix(".txt"), stem.with_suffix(".json")
         record = {"sample": self.count, "utc": datetime.now(timezone.utc).isoformat(),
-                  "startup_seconds": round(now - self.start, 2),
+                  "phase": self.phase, f"{self.phase}_seconds": round(now - self.start, 2),
                   "last_server_thread_log": last_progress,
                   "outcome": "pending"}
         candidates = java_processes(self.group)
         if len(candidates) != 1:
             record.update(outcome="no_unique_java_process", candidate_pids=[x["pid"] for x in candidates])
             self._write_record(record_path, record)
-            print(f"Startup diagnostic {self.count}: no unique Java process", flush=True)
+            print(f"{self.phase} diagnostic {self.count}: no unique Java process", flush=True)
             return
         java = candidates[0]
         record["java"] = {k: v for k, v in java.items() if k != "jcmd"}
@@ -172,11 +173,11 @@ class StartupDiagnostics:
                 self._begin(now, last_progress)
         except (OSError, ValueError) as exc:
             self.disabled = True
-            print("Startup diagnostics unavailable: " + str(exc)[:250], flush=True)
+            print(f"{self.phase} diagnostics unavailable: " + str(exc)[:250], flush=True)
 
     def close(self):
         if self.active is not None:
             try:
                 self._finish(None if self.active[0].poll() is not None else "supervisor_finished")
             except (OSError, ValueError) as exc:
-                print("Startup diagnostic cleanup: " + str(exc)[:250], flush=True)
+                print(f"{self.phase} diagnostic cleanup: " + str(exc)[:250], flush=True)
