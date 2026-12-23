@@ -335,11 +335,16 @@
     "traders_vengeance": {
       "issue": 431,
       "owner": "Pack integration",
-      "status": "pending",
-      "reason": "Verify traders_vengeance 0.1.2-dev and its consumer dependencies before the next package.",
+      "status": "included",
+      "reason": "Verified v0.1.2-dev and exact native Iron’s Spells lock. Test in conjunction with the #1129 script.",
       "side": "both",
       "filename": "traders_vengeance-0.1.2-dev.jar",
-      "supersedes": "traders_vengeance-0.1.1-dev.jar"
+      "supersedes": "traders_vengeance-0.1.1-dev.jar",
+      "hash": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+      "requires": [
+        "irons-spells"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089"
     }
   },
   "required_mod_ids": [
