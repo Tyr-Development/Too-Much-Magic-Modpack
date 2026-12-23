@@ -1,13 +1,12 @@
-# First Lithosphere trial and companion pin handoff
+# Lithosphere QA trial and companion checks
 
-These are inactive Packwiz inputs for [#837](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/837#issuecomment-7673467654), #1086 and #507. No copied world data or JARs. Keep December 20's Tectonic package unchanged. All world tests require separate authorization and disposable new worlds.
+[Terrain trial #837](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/837) selects Lithosphere 1.9 in place of Tectonic on both sides. The December 20 Tectonic package remains the historical baseline. Use disposable new worlds. Streams is a separate variable.
 
-## Activation prerequisites
+## Selected inputs
 
-1. Confirm a published immutable Tyr Utilities release containing [the tooltip repair](https://github.com/Tyr-Development/Tyr-Utilities/pull/46), [the pearl hook](https://github.com/Tyr-Development/Tyr-Utilities/pull/48) and [the terrain repair](https://github.com/Tyr-Development/Tyr-Utilities/pull/49). Verify actual release manifest, commit ancestry, asset name, SHA256, size and public verification. Refresh the first-party pin and receipt together. Do not use a CI JAR. Verify the actual release's native Lithosphere audit on its commit. The audit must name Lithosphere and Lithostitched, include the Infinity Cave pin, confirm the semantic router digest in the trial contract and report dimension min_y -128, height 640, logical_height 640. A Tectonic audit alone cannot certify this.
-2. For the terrain comparison replace Tectonic with Lithosphere 1.9 (Modrinth iv9jp2k9 / U5WCfdKO, native mr_lithosphere). Use this directory's infinity-compat.json for both manifest and indexed config/tyr-infinity-compat.json. Keep the existing four other providers unchanged. Check the old provider is absent. Keep Streams as a separate variable. Reconcile scope with #431 before launch.
-3. For #1086 take VanillaBackport 1.2.2 (CF file 9318571) with Platform 1.4.2 (9318519) on both sides. In config/tyr-utilities-compatibility.toml preserve all existing flags and set disableBackportPearlTickets = true. For #507 set inventoryBookFix = true with Improvable Skills 21.0.2. Remove the standalone tooltip test JARs and diagnostic packs from the test instance.
-4. Record exact pins in manifest/mods.json, mods/ and required_mod_ids. Reconcile the scheduled entries under #1132 with the linked acceptance evidence and the new Utilities release. Relock index.toml and pack.toml. Re-run receipt, installer, source and inventory checks. Unresolved selections still hold dispatch.
+- [Utilities v0.1.4-dev](https://github.com/Tyr-Development/Tyr-Utilities/releases/tag/v0.1.4-dev) supplies the in-memory climate graph, dimension and inventory hook. [Release verification](https://github.com/Tyr-Development/Tyr-Utilities/actions/runs/51374594955) and [TMM native terrain test](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/actions/runs/51374954713/job/158729358804) passed on the same source. The upstream registry control uses Tectonic. Only the separate Lithosphere test demonstrates native loading for this selection.
+- The indexed pin and both Infinity Cave contracts match the terrain fixtures here. Keep the four companion worldgen pins unchanged. The effective floor is −128 and both heights are 640. Retest #507 with `inventoryBookFix = true` and Improvable Skills 21.0.2. Remove temporary test JARs and diagnostic packs.
+- **Inactive #1086** — The separate seven-provider test adds VanillaBackport 1.2.2 (CF 9318571) and Platform 1.4.2 (9318519). For their own approved activation, install both on both sides, update the roster and target, set `disableBackportPearlTickets = true` alongside existing flags, regenerate locks, then rerun receipt, installer, source and inventory checks.
 
 ## Offline reproduction
 

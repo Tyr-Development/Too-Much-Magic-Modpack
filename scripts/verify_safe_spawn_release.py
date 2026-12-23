@@ -38,7 +38,7 @@ def selection(root=ROOT):
     if pin is None and directory == root / "compat/worldgen":
         return "legacy", directory, jar, pin
     if (pin and directory == root / "compat/tyr-utilities"
-            and pin["repository"] == "heatwaveqc/Tyr-Utilities"):
+            and pin["repository"] == "Tyr-Development/Tyr-Utilities"):
         return "release", directory, jar, pin
     raise ValueError("Unreviewed Safe Spawn selection; no fallback to donor compilation")
 
@@ -113,6 +113,12 @@ def verify_receipt(root, pin):
     cave_paths = sorted(path for path in (root / "mods").glob("*.pw.toml")
                         if tomllib.loads(path.read_text()).get("filename", "").lower().startswith(("infinity_cave", "infinity-cave")))
     verify_local_generation(root, receipt, cave_paths)
+    local = audit.get("local_generation") or {}
+    if local.get("terrain") == "lithosphere":
+        # Upstream main covers the router but loads Tectonic for its native control.
+        if not all(type(local.get(k)) is int and local[k] > 0
+                   for k in ("native_registry_run", "native_registry_job")):
+            raise ValueError("Missing separate native Lithosphere trial")
     for path, expected in audit["providers"].items():
         metadata = tomllib.loads((root / path).read_text())
         actual = {"filename": metadata["filename"],

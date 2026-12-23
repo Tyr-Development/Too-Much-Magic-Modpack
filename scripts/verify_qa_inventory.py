@@ -78,10 +78,10 @@ def verify_utilities_defaults(root, modules):
     legacy Economy ownership before authorized assembly.
     """
     util = next((m for m in modules if m.get("mod_id") == "tmm_safe_spawn"
-                 and m.get("release", {}).get("repository") == "heatwaveqc/Tyr-Utilities"), None)
+                 and m.get("release", {}).get("repository") == "Tyr-Development/Tyr-Utilities"), None)
     if not util:
         return []
-    expected_flags = ["charmRecipe","charmRepair","evilcraftCapture","reliquaryCapture","goetySoulAbsorber","storageSafety","flaskProtection","qshopRegistryCodec"]
+    expected_flags = ["charmRecipe","charmRepair","evilcraftCapture","reliquaryCapture","goetySoulAbsorber","storageSafety","flaskProtection","qshopRegistryCodec","inventoryBookFix"]
     # The independently approved QA target owns the temporary feature toggle.
     # Absent override retains the normal enabled policy; reject invalid values.
     spawn_enabled = read_json(root / "manifest/next-qa-target.json").get("safe_spawn_enabled", True)

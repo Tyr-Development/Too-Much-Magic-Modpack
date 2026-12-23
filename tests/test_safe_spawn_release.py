@@ -23,8 +23,21 @@ class SafeSpawnReleaseTest(unittest.TestCase):
         with patch("verify_safe_spawn_release.selected", return_value=[(root / "compat/tyr-utilities", "tmm_safe_spawn", jar)]), patch("verify_safe_spawn_release.release_pins", return_value={}):
             with self.assertRaises(ValueError):
                 selection(root)
-        with patch("verify_safe_spawn_release.selected", return_value=[(root / "compat/tyr-utilities", "tmm_safe_spawn", jar)]), patch("verify_safe_spawn_release.release_pins", return_value={"tmm_safe_spawn": {"repository": "heatwaveqc/Tyr-Utilities"}}):
+        with patch("verify_safe_spawn_release.selected", return_value=[(root / "compat/tyr-utilities", "tmm_safe_spawn", jar)]), patch("verify_safe_spawn_release.release_pins", return_value={"tmm_safe_spawn": {"repository": "Tyr-Development/Tyr-Utilities"}}):
             self.assertEqual(selection(root)[0], "release")
+
+    def test_utilities_release_owner_is_exact(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "manifest/first-party-runtime.json"
+            data = json.loads((ROOT / path).read_text())
+            (root / "manifest").mkdir()
+            pin = next(m["release"] for m in data["modules"] if m["mod_id"] == "tmm_safe_spawn")
+            for wrong in ("Tyr-Development/Tyr-Library", "heatwaveqc/Tyr-Utilities"):
+                pin["repository"] = wrong
+                (root / path).write_text(json.dumps(data))
+                with self.assertRaises(ValueError):
+                    release_pins(root)
 
     def test_receipt_and_provider_drift(self):
         pin = release_pins().get("tmm_safe_spawn")
@@ -53,6 +66,13 @@ class SafeSpawnReleaseTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify_receipt(root, pin)
             (root / report_path).write_text(json.dumps(report))
+            if terrain == "lithosphere":
+                missing = copy.deepcopy(report)
+                del missing["first_party_release_receipts"]["tmm_safe_spawn"]["worldgen_registry_audit"]["local_generation"]["native_registry_job"]
+                (root / report_path).write_text(json.dumps(missing))
+                with self.assertRaisesRegex(ValueError, "native Lithosphere trial"):
+                    verify_receipt(root, pin)
+                (root / report_path).write_text(json.dumps(report))
             path = root / "mods" / (terrain + ".pw.toml")
             path.write_text(path.read_text().replace('filename = "', 'filename = "wrong-', 1))
             with self.assertRaises(ValueError):
@@ -75,6 +95,11 @@ class SafeSpawnReleaseTest(unittest.TestCase):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(ROOT / path, target)
             self.assertGreater(verify_receipt(root, pin), 0)
+            conflict = root / "mods/tectonic.pw.toml"
+            conflict.write_text('filename = "tectonic.jar"')
+            with self.assertRaisesRegex(ValueError, "Conflicting terrain pins"):
+                verify_receipt(root, pin)
+            conflict.unlink()
             (root / "config/tyr-infinity-compat.json").unlink()
             with self.assertRaises(ValueError):
                 verify_receipt(root, pin)
