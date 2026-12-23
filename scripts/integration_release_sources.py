@@ -33,7 +33,7 @@ RULES = {
         "release_paths": []
     }
 }
-REPOS = {"tmm_safe_spawn":"heatwaveqc/Tyr-Utilities",
+REPOS = {"tmm_safe_spawn":"Tyr-Development/Tyr-Utilities",
          **{mod: "Tyr-Development/" + TRANSFERRED[mod] for mod in PRODUCTS}}
 
 def retired_path(path, retired):

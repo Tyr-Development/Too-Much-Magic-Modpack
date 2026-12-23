@@ -61,10 +61,15 @@ class ExtractedProductsTest(unittest.TestCase):
             data = json.loads((ROOT / "manifest/first-party-runtime.json").read_text())
             pins = {row["mod_id"]: row["release"] for row in data["modules"] if "release" in row}
             for owner in ("heatwaveqc", "Tyr-Development"):
-                for mod in ("tyr_library", "tyr_progression", "tmm_economy"):
+                for mod in ("tyr_library", "tyr_progression", "tmm_economy", "traders_vengeance", "tyr_prefab"):
                     pins[mod]["repository"] = owner + "/" + pins[mod]["repository"].split("/")[1]
                 path.write_text(json.dumps(data))
                 self.assertEqual(mode(root), "release")
+            pins["tmm_safe_spawn"]["repository"] = "heatwaveqc/Tyr-Utilities"
+            path.write_text(json.dumps(data))
+            with self.assertRaises(ValueError):
+                release_pins(root)
+            pins["tmm_safe_spawn"]["repository"] = "Tyr-Development/Tyr-Utilities"
             for repo in ("Tyr-Development/Tyr-Economy", "other/Tyr-Library", "heatwaveqc/unrelated"):
                 pins["tyr_library"]["repository"] = repo
                 path.write_text(json.dumps(data))

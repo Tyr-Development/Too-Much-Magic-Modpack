@@ -47,11 +47,12 @@ def preserved_content_digest(asset, original_windows=()):
 def verify(root=ROOT):
     catalog=root/'config/tyr_prefab'
     entries=json.loads((catalog/'houses.json').read_text())['houses']
-    authored=json.loads((root/'research/prefab-donors/houses-qa-v1.json').read_text())['custom_houses']
+    donors=json.loads((root/'research/prefab-donors/houses-qa-v1.json').read_text())
+    authored=donors['custom_houses'] + donors['native_only']
     baseline=json.loads((root/'docs/qa/bug059-native-house-bounds/preservation.json').read_text())
     expected={'tmm:'+row['id'] for row in authored}
     ids=[row['id'] for row in entries]
-    if len(ids)!=len(set(ids)) or set(ids)!=expected or set(baseline['houses'])!=expected:
+    if len(ids)!=len(expected) or len(ids)!=len(authored) or set(ids)!=expected or set(baseline['houses'])!=expected:
         raise ValueError('Catalog/donor/frozen preservation identities differ')
     count=0
     for row in entries:

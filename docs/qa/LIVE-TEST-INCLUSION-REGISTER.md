@@ -1,5 +1,21 @@
 # Next live-test inclusion register
 
+## December 23 · Prism preflight (#431, #274)
+
+[Exact scheduled selections and evidence](../../manifest/next-qa-target.json) govern the candidate. This checkpoint records source review. No installation, server run or client acceptance is implied. Check the latest push for an affirmative scheduled-roster step before requesting a run.
+
+| Source | December 23 review | Remaining check |
+|---|---|---|
+| #1134, #507, #837 | Utilities 0.1.4-dev, inventory book fix, Lithosphere replacing Tectonic. Both native registry profiles passed. | Compare fresh worlds, matched seeds, Safe Spawn, caves, relog and readable inventory tooltips. Keep Streams separate pending disposition. |
+| #1154, #1084, #1085 | [Publisher and dependency review](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353). Thirteen add-ons and dependencies. Preserve zero free slots and suppress the new Alshanex dragon reward. | Check native mixins, spells, summons, wearables, generic slot bonuses and dragon loot. Revisit alternative acquisition separately. |
+| #1087, #1140, #1142 | Thaumaturge 1.1.1, Additions 1.2.4 and Lazy Cat 1.4.5 with the Cloister and 35 lessons. | Verify the house kit, personal choice and research path below. Check 20 choices, 61 chapters, 1,161 quests, existing worlds and fresh players. |
+| #1129, #1155 | Trader stock script merged. [Trader’s Vengeance release proof](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089). Match the actual release pin and installed JAR to the schedule. | Check regular and upgraded stock together, blacklist, combat, holstering and relog. |
+| #1153 | Library 0.3.0 and Progression 0.1.7-dev verified. Economy 0.1.5-dev staged. All three must be selected together after publication. | Match all three receipts and JARs. Check Lone Druid, Monk grants, Curios, shops, Gateway prices and recurring purchases. |
+| Tyr-Prefab #45 and #46 | Corrected 0.1.2-dev version passed main CI after the first staging attempt stopped. Recheck publication and consumer pin before claiming the new behavior. | Inspect pane joins, bed colors, clear glass, kit supplies and saved placements. |
+| #1086, #1094, #1145 | Exact archives inspected. Reconcile the pearl suppression switch and Platform together. Check Revival’s 40 recipe files and Gleam’s OpenGL 4.3 requirement before selection. | Verify vanilla pearl travel, chunk unloading, FTB tickets, solo recipes and the renderer on supported hardware as applicable. Preserve native Ars visual effects. |
+
+The four #1045 advancement overlays already match integration byte for byte. #1136 lacks the required tier-weighted salvage award. Keep its partial changes together until complete. #1121 is a separate disposable EMI comparison. Historical branch deferrals are documented below. No blanket deferral or build approval.
+
 ## December 22 · Eight hunts and the Otherside (#820, #970, #431, #274)
 
 Include [the two encounter chapters](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Add to C-QA08 and quests.combat, quests.detection, quests.tooltip, quests.categories, quests.localization and quests.rewards. Keep earlier outcomes separate.
@@ -60,6 +76,13 @@ The [November 14 results](../USER-TEST-LEDGER-2026-11-14.md) remain historical. 
 - **Vanilla save** · Look up Iron Ingot in EMI without owning one. Verify R shows Raw Iron smelting and U shows Iron Pickaxe. Try alternative plank and stone materials. Find a diamond without either skip, then use Graduation. Verify one house per player with a full-inventory retry. Check all titles, icons, lines and visible task names.
 - **Skip save** · Without claiming anything else, read each warning and tick both checks. Confirm immediate graduation and no free Vanilla completions or loot. Find a first magic lesson and the Path screen unaided. Claim the Tome and two steaks, one bag color, and a Curio Bag with the 16-coin Bundle budget. Repeat after death, relog and team join. On an upgraded copy check prior log, starter kit, white bag and house receipts for duplicates.
 
+## December 22 · Thaumaturge (#1130, #1087, #431, #274)
+
+Include with the first authorized candidate containing the base provider on both sides. Match the quest source in #1130, chapter, locale and Packwiz hashes to the selected build. The [Atlas](../mod-comprehension/mods/thaumaturge.md) covers 1.1.1 (SHA-1 `4709549ec4f0dc3b185095a8f4f7d30bd8108675`). Recheck changed pins. The 35 lessons require neither Additions nor a starter house. No runtime pass yet.
+
+- **Server and client** · Check the loaded registry, startup and reload logs, all Magic titles, lines, icons and reward stacks. Run the [separate control and survival cases](../mod-comprehension/handoffs/thaumaturge.md#acceptance-on-the-selected-build). Keep the operator control out of the survival save.
+- **Fresh survival** · Compare teammates’ individual crystal pickups, dreams, dust and first scans. Check the research table, Nitor, a jar transfer, the two height discoveries, a cast, altar activation and a floor-to-chest delivery. Verify checkmarks give no research, item tasks leave stacks intact and personal rewards survive Claim All and relog. Check old receipts on an upgraded copy. Record dimension access separately for the elective expedition.
+
 ## December 20 Prism candidate (#431, #274)
 
 Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with the two release pins in this change. No other ready handoff appeared in #975. Preserve the existing roster, pack-owned Lich override and Apotheosis overlays. Check the packaged manifest and JAR hashes against `manifest/first-party-runtime.json` before client testing. Use a fresh disposable world.
@@ -67,6 +90,14 @@ Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with t
 - **Magic quests** · #1126, 25 chapters and 475 quests. C-QA08 covers chapter visibility, names, prerequisites and rewards. The November 14 player passes for `quests.categories` and `quests.localization` remain in the [original ledger](../USER-TEST-LEDGER-2026-11-14.md). Revalidate both against the expanded book.
 - **Progression** · `v0.1.5-dev` at `b7d224603e40b4b91f6a1e3c9cfd0d64753156dc`. All nine Path definitions checked against source. Revalidate Classic challenge ranks, Unlimited advancement gates and Flying Kick, then verify Lich healing and Botania mana repair. Progression #178 and #179 postdate this release and cannot be certified here.
 - **Tyr Prefab** · `v0.1.1-dev` at `decedb6876a971f14263f7ae5b9d55c30c510a7e` with Prefab 1.0.9. Revalidate starter-house choice and placement with the #1080 bounds fix. Rotate a house containing beds and stairs through all four facings, check both bed halves and stair directions, then reload. Preserve the 18-house catalog. Server boot, client launch and gameplay are separate results.
+
+## Scheduled mod delivery after the December 20 build (#431)
+
+Use [the scheduled entries in the next QA target](../../manifest/next-qa-target.json) and [the selection audit](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7933962749). Research owners carry each entry through verified pins and pack integration. Keep #1092 deferred.
+
+- **A · QA431-roster** — Run `python3 scripts/verify_qa_inventory.py` for the complete hold list. The strict check must reject every unresolved entry and every mismatched inclusion. Review evidence links against the decisions before dispatch. Record exact integration commit and package in #431, then verify the installed client and server inventories, sides and hashes. Source tests alone cannot certify installation.
+- **B/C · QA431-terrain** — Pending. Use a fresh world for the repaired Lithosphere trial (#837, #1089). Verify Lithosphere present and Tectonic absent, check cave generation and compare with the separate December 20 Tectonic baseline using the same seed. Keep the Streams variable distinct. Record exact settings and observed results before deciding the permanent terrain provider.
+- **B/C · QA431-additions** — Pending. Reconcile #1084–#1087 and #1094 against their issue criteria, including pearl teleportation without persistent chunk loading and cosmetic-only Psi behavior. Use the #507 retest below for the Utilities update. Record blocked or owner-deferred items separately from passes.
 
 ## Inventory tooltip retest for the next Utilities update (#507, BUG-021)
 

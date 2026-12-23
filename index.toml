@@ -317,6 +317,10 @@ file = "config/ftbquests/quests/chapters/storage_and_logistics.snbt"
 hash = "39ff2c3a956819ab9d4ef25d17c45f385f45e0cc7d0d8290de296b6a55e1bebe"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
+hash = "2f1d10742fdc8568e21a2f217df75cbac8689eb5a98839db589689f5ed70b01b"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/the_end.snbt"
 hash = "4fc3ab7f343b1060efb45480d4166946ae54f69741ae46bf76e9b00e106d72a0"
 
@@ -350,7 +354,7 @@ hash = "33d8c6b1f48c0df711adf6fb53e7fa39ccaaa4c0f0218eb0fb31cdf58bfeded9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cb19e8636c78285d80607e773f6c76bf6cac36133f48d98835a70dac8341927c"
+hash = "09bac0dcfccfbf5a1a03225009b2ee4967019c951c22e2e8d86a87613498328c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/sleeping_bags.snbt"
@@ -358,7 +362,7 @@ hash = "9635f6a621567c8f38634c01d2405d723c3887edd90f0d0d30235387b71e62ba"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/starter_homes.snbt"
-hash = "eae0377a7bf2e90f01048612a150606a544870e809984c46066f1d4e6241b35a"
+hash = "b6c4f454f5517273daf6327ab5c0fa25f92bfedb47fa4a982b3ec30224abe17a"
 
 [[files]]
 file = "config/improvableskills.cfg"
@@ -414,11 +418,11 @@ hash = "010cd168de3fc5207387c018c7de0969a0b3fdfc79c2e76a0017695779d29d20"
 
 [[files]]
 file = "config/tyr-infinity-compat.json"
-hash = "536ef4f1d5073a20c0b0d96fda664d96881d5bb0d413fb55c2443f1736aa2094"
+hash = "d5ab747727f191a2ec400cc53ed04618a770ed2a62c049ec632887d77f28351b"
 
 [[files]]
 file = "config/tyr-utilities-compatibility.toml"
-hash = "19bde1d16e83bccccf8adc0a8d2c58ce60ff4489c9cb17c08602bc1922cd40d5"
+hash = "24a5603df18b8d7c5f3e267128253e1e97f188dcca3d7d5cf01708f13d1081a5"
 
 [[files]]
 file = "config/tyr_prefab/adventurers_inn.gz"
@@ -466,7 +470,7 @@ hash = "fe25870045fd988a20c47c11a363346d3d99023e1fd3b8c20fa7cd5985dfe6e2"
 
 [[files]]
 file = "config/tyr_prefab/houses.json"
-hash = "148e61b6185f37ea1c30ba110c8f630b3d9d92b3958eae1b305712c07877e64c"
+hash = "21d2d80311051c7a54341c45b781e8c946b93b48fe7c4d8ffd45b0e242e14944"
 
 [[files]]
 file = "config/tyr_prefab/licenses/arcane-forge-MIT.txt"
@@ -491,6 +495,10 @@ hash = "075381b9f7ed7af3fd8854364eed6588082722fbdbe4eee29b83413111376aac"
 [[files]]
 file = "config/tyr_prefab/summoners_lodge.gz"
 hash = "809fd8bcbacfb3e5002cd034f5b52d255b510e56f69c6563d065f8dd41f1e3f4"
+
+[[files]]
+file = "config/tyr_prefab/thaumaturges_cloister.gz"
+hash = "db4869037d297c911bc1c82c38700cdaf66b8331561a13e2f05e275f1559385f"
 
 [[files]]
 file = "config/tyr_prefab/witch_cottage.gz"
@@ -611,6 +619,14 @@ hash = "a98b0c0b02b13dc13a1bd90d064034505985837a6ae20d5b3bc9b3283f16921f"
 [[files]]
 file = "kubejs/assets/tmm/textures/questpics/scriptor_magicae/background.png"
 hash = "1dbc6c0da03539c3eaff09bb1f979f39b0ee05a5289fb70223ee40f90306a744"
+
+[[files]]
+file = "kubejs/data/aces_spell_utils/curios/slots/sheath.json"
+hash = "c2a261f4610d1740691372bd52f177fec303868ae7b76ac5e0577573a57905be"
+
+[[files]]
+file = "kubejs/data/alshanex_familiars/loot_table/entities/additional_dragon_loot.json"
+hash = "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
 
 [[files]]
 file = "kubejs/data/apotheosis/advancement/progression/ascent.json"
@@ -1021,6 +1037,10 @@ file = "kubejs/data/curios/tags/item/bundle.json"
 hash = "f9ffaafaad32dd4fafaa862ba15e1a6acb3a0db629d33fc538db97a24ae2a46a"
 
 [[files]]
+file = "kubejs/data/discerning_the_eldritch/curios/slots/artifact.json"
+hash = "ab0811469f16e4a3e1d753b6116a0349a5669a8604835f12f2252ef10ff8c515"
+
+[[files]]
 file = "kubejs/data/draconicevolution/neoforge/biome_modifier/end_comet.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -1059,6 +1079,10 @@ hash = "3c8fad2ab104258b3376d336126c2967234fdbae48279256d6ec10b8ca269bfa"
 [[files]]
 file = "kubejs/data/endersdelight/recipe/chorus_pie_slice.json"
 hash = "12a0d9fa3ce6a3d6e8d908734f55573ec6a85b857e280d5def6e0d0f84b700e8"
+
+[[files]]
+file = "kubejs/data/familiarslib/curios/slots/familiar_trinket.json"
+hash = "217e190f5f56cfe6a40691d1d8e2cf7b0afabee97707229909f30689ef34e63d"
 
 [[files]]
 file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_overworld.json"
@@ -2877,6 +2901,11 @@ file = "kubejs/startup_scripts/vanilla_item_qol.js"
 hash = "bfc1c97ba840aa0d5972db08b5ed074ca2d02c27ed7e50691b7a1c5615673d7c"
 
 [[files]]
+file = "mods/aces-spell-utils.pw.toml"
+hash = "d6afdbeead0fe247db4fe8842dc29e85a131113c30c2127720e75d1483ec5175"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
@@ -2894,6 +2923,11 @@ metafile = true
 [[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
+metafile = true
+
+[[files]]
+file = "mods/alshanex-familiars.pw.toml"
+hash = "37cf00ba1992b2b59edef5bc9bed5504fd6724f9333f6dd6f9aad70a4778e2e1"
 metafile = true
 
 [[files]]
@@ -3017,6 +3051,11 @@ hash = "b3d5c4c37cc8becafa382fd7d8abc2fb910d63ec3306769f55ad80656a4ee8dd"
 metafile = true
 
 [[files]]
+file = "mods/azurelib.pw.toml"
+hash = "192e7c5f4b7896a5a618206e74b0d7253cfd92f04c812080e1f6872f4e4c577d"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
@@ -3079,6 +3118,11 @@ metafile = true
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "86cf2ae835b8f3d981af2e88a4d19fdc3dc4f5aa3904c6ba30e25d77d3e9fcbb"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "9d659409c9f97ee93c35a322fb35493dab6bb56946c5172d62b59046f2ecc115"
 metafile = true
 
 [[files]]
@@ -3212,6 +3256,11 @@ hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
 metafile = true
 
 [[files]]
+file = "mods/discerning-the-eldritch.pw.toml"
+hash = "717b52deced87f5da968db40c395395c8b41c8eb47a4f8ad7a2c910adcd973b9"
+metafile = true
+
+[[files]]
 file = "mods/dive-into-the-abyss.pw.toml"
 hash = "285503fbd050f19c1351879215cbef9d077cfbf5eec3d5db3096586e2247aa68"
 metafile = true
@@ -3324,6 +3373,11 @@ metafile = true
 [[files]]
 file = "mods/extreme-sound-muffler.pw.toml"
 hash = "8babbd9434008158cabb000d44ad5c54df1a60f2dfab019687fb5a3d37ebd13a"
+metafile = true
+
+[[files]]
+file = "mods/familiarslib.pw.toml"
+hash = "ad72e2e060e165fda51cecf56e7214c8af71cf1b2b7b40406011144d37edb9cf"
 metafile = true
 
 [[files]]
@@ -3444,6 +3498,16 @@ metafile = true
 [[files]]
 file = "mods/gottschcore.pw.toml"
 hash = "755bc9064030aa89f4625bfe864e5fb85e4e8be041eef2ca2e1efa792360cfa1"
+metafile = true
+
+[[files]]
+file = "mods/gtbcs-geomancy-plus.pw.toml"
+hash = "e7092b1579714b5a800ad8bba20029565f0825d17c30e1390a1081ce8512a897"
+metafile = true
+
+[[files]]
+file = "mods/gtbcs-spell-lib.pw.toml"
+hash = "9df5d654f3e881f6343b53d57a0f630fe0859dd83bd0be12c63b6f66a9dd905b"
 metafile = true
 
 [[files]]
@@ -3572,6 +3636,11 @@ hash = "a35f98abe79767c8306731d76cd02c5a87ac1645c99a8007a89d8bf66c3f9cc9"
 metafile = true
 
 [[files]]
+file = "mods/lazycat.pw.toml"
+hash = "d4230a4ff726b7063b25a2e975add269d4819737d695ed6e7b9926ceeb87728a"
+metafile = true
+
+[[files]]
 file = "mods/ldlib2.pw.toml"
 hash = "912118c5ec94c27183b134db192f95b06ce94d6de8a73ce7ff0456995319db05"
 metafile = true
@@ -3617,8 +3686,18 @@ hash = "07fc69a01793756af0af13d5fafaab08f7d548f9ee2d38662c4b58b3872a292b"
 metafile = true
 
 [[files]]
+file = "mods/libx.pw.toml"
+hash = "27697fa50e1da08f2229a6be7829c80d4dd442a831c82fec5c3ac8cdfd8474ea"
+metafile = true
+
+[[files]]
 file = "mods/lionfish-api.pw.toml"
 hash = "64acab1580ca6edd8b1dd185e914aeee7aa551a88a7cd7f0f9370a82aaadfef6"
+metafile = true
+
+[[files]]
+file = "mods/lithosphere.pw.toml"
+hash = "2d3b7874537657f387396fd2345eee98b4429d9d816febddedf61b2f026d9f1f"
 metafile = true
 
 [[files]]
@@ -3654,6 +3733,11 @@ metafile = true
 [[files]]
 file = "mods/malum.pw.toml"
 hash = "0213b6ecb4784b9f57bf3d66444c61ce357b365c8bef2d10363d0c7f20b86e58"
+metafile = true
+
+[[files]]
+file = "mods/masterful-botany.pw.toml"
+hash = "5c3e1fc413618e019c211af02272673c07f35d92a7b5459f5bb83e1fdc895ab4"
 metafile = true
 
 [[files]]
@@ -3729,6 +3813,11 @@ metafile = true
 [[files]]
 file = "mods/occult-cooking.pw.toml"
 hash = "336012b59c5f539d9c916b86be2259a20394e7abca79c65527e8a3d61d591ca5"
+metafile = true
+
+[[files]]
+file = "mods/occultism-v26-backport.pw.toml"
+hash = "6be144a8fff49fd0ff93a9124963598beb6d36e0a6ed420b1bea57e2dec98a79"
 metafile = true
 
 [[files]]
@@ -3882,6 +3971,11 @@ hash = "f3720fcdcd5288faec7b0371f2978bfbfb8198dbf7fc38f673c0723bc3ce46f5"
 metafile = true
 
 [[files]]
+file = "mods/reliquified-ars-nouveau.pw.toml"
+hash = "7a12df6a368f1ac4217509e80737eaf38ae1f1c955d90cda97c9035fede874fb"
+metafile = true
+
+[[files]]
 file = "mods/reliquified-artifacts.pw.toml"
 hash = "6332130dba21e2ee04b9fae4ecc88a652a5bb39fc7423f14723362969badece5"
 metafile = true
@@ -4007,8 +4101,13 @@ hash = "8cdd17d2be1b0d82ddde15630f8aa741785edcc9d6c011a2bf5772b6e49ed414"
 metafile = true
 
 [[files]]
-file = "mods/tectonic.pw.toml"
-hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
+file = "mods/thaumaturge-additions.pw.toml"
+hash = "e77ae01d1b9d21055c99d1ac59a41ce1b43a5de10b2346e30d793b74ac75206b"
+metafile = true
+
+[[files]]
+file = "mods/thaumaturge.pw.toml"
+hash = "83a524c6d1709150bc596bc58cd7566ce67d2c16a6bf8a7c0770164378e6ca66"
 metafile = true
 
 [[files]]
@@ -4089,6 +4188,11 @@ metafile = true
 [[files]]
 file = "mods/voidscape.pw.toml"
 hash = "b5de0d9da27c96dd83f2843372d3022801163636d3399851616072da2e80e319"
+metafile = true
+
+[[files]]
+file = "mods/winds-spellbooks.pw.toml"
+hash = "c6bda002b28612c2bf8ccb6d579d4b1b27e9bd5e48a0dc389c1ae96a1daabda3"
 metafile = true
 
 [[files]]

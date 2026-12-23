@@ -17,12 +17,15 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "manifest/first-party-runtime.json"
 
-# Only the reviewed Library and paired consumers move to organization URLs.
+# Restrict transferred projects to their reviewed owner and repository pairs.
 TRANSFERRED = {"tyr_library": "Tyr-Library", "tyr_progression": "Tyr-Progression",
-               "tmm_economy": "Tyr-Economy"}
+               "tmm_economy": "Tyr-Economy", "traders_vengeance": "Traders-Vengeance",
+               "tyr_prefab": "Tyr-Prefab"}
 
 
 def release_repository(mod, repository):
+    if mod == "tmm_safe_spawn":
+        return repository == "Tyr-Development/Tyr-Utilities"
     if mod in TRANSFERRED:
         name = TRANSFERRED[mod]
         return repository in (f"heatwaveqc/{name}", f"Tyr-Development/{name}")

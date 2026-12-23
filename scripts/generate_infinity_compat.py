@@ -98,35 +98,73 @@ def mod_ids(root):
             ids.update(visit(z, 0))
     return ids
 
+def lithosphere_settings(infinity, upper):
+    """Independent A4 oracle for the router. Utilities supplies vanilla aliases in memory."""
+    if (upper["noise"]!={"min_y":-64,"height":576,"size_horizontal":1,"size_vertical":2}
+            or set(upper["noise_router"])!=FIELDS):
+        raise ValueError("unreviewed Lithosphere settings")
+    deep=copy.deepcopy(infinity)
+    climate=deep["noise_router"]
+    for field in ("continents","erosion","ridges","depth"):
+        if climate[field]!="minecraft:overworld/"+field:
+            raise ValueError("unexpected deep climate field "+field)
+        climate[field]="tyr_utilities:infinity/overworld/"+field
+    temperature=climate["temperature"]
+    for field in ("shift_x","shift_z"):
+        if temperature[field]!="minecraft:"+field:
+            raise ValueError("unexpected temperature shift")
+        temperature[field]="tyr_utilities:infinity/"+field
+    if temperature["noise"]!="minecraft:temperature":
+        raise ValueError("unexpected temperature noise")
+    temperature["noise"]="tyr_utilities:infinity_temperature"
+    normalized=copy.deepcopy(upper)
+    normalized["noise"]["height"]=384
+    normalized["noise_router"]["preliminary_surface_level"]=None
+    normalized["spawn_target"]=deep["spawn_target"]
+    combined=make_settings(deep,normalized)
+    combined["spawn_target"]=upper["spawn_target"]
+    combined["noise"]["height"]=640
+    return combined
+
 def generate_bytes(root, contract):
+    terrain=contract.get("terrain","tectonic")
     rows=contract["providers"]
     providers={row["slug"]:row for row in rows}
     if (contract["schema"]!=1 or contract["transition"]!=[LOW,HIGH]
             or contract["target"]!=TARGET or len(rows)!=5
-            or set(providers)!={"infinity-cave","tectonic","lithostitched","alexs-caves-continued","codxlib"}):
-        raise ValueError("unreviewed C3 provider contract")
+            or terrain not in {"tectonic","lithosphere"}
+            or set(providers)!={"infinity-cave",terrain,"lithostitched","alexs-caves-continued","codxlib"}):
+        raise ValueError("unreviewed terrain provider contract")
     for row in rows:
         if Path(row["filename"]).name!=row["filename"]:
             raise ValueError("invalid provider filename")
         verify(root/row["filename"],row["sha512"])
-    if mod_ids(root) & set(contract["excluded_mod_ids"]):
-        raise ValueError("unsupported conditional Tectonic overlay provider")
+    ids=mod_ids(root)
+    conflict="tectonic" if terrain=="lithosphere" else "mr_lithosphere"
+    if conflict in ids or ids & set(contract["excluded_mod_ids"]):
+        raise ValueError("conflicting terrain provider")
     with zipfile.ZipFile(root/providers["infinity-cave"]["filename"]) as z:
         infinity=json.loads(z.read("resourcepacks/infinity_cave/"+TARGET))
         dim=json.loads(z.read("resourcepacks/infinity_cave/data/minecraft/dimension_type/overworld.json"))
         if (dim["min_y"],dim["height"],dim["logical_height"])!=(-128,448,448):
             raise ValueError("unexpected extended dimension")
-    with zipfile.ZipFile(root/providers["tectonic"]["filename"]) as z:
+    with zipfile.ZipFile(root/providers[terrain]["filename"]) as z:
         path="data/minecraft/worldgen/noise_settings/overworld.json"
-        tectonic=json.loads(z.read("resourcepacks/tectonic/"+path))
-        overlays=[n for n in z.namelist() if n.startswith("resourcepacks/tectonic/overlay.") and n.endswith("/"+path)]
-        reviewed={"overlay.26_1","overlay.26_2","overlay.clifftree","overlay.terratonic","overlay.terratonic_26_2"}
-        if any(n.split("/")[2] not in reviewed for n in overlays):
-            raise ValueError("unreviewed noise settings root overlay")
-    raw=(json.dumps(make_settings(infinity,tectonic),indent=2,sort_keys=True)+"\n").encode("utf-8")
+        if terrain=="lithosphere":
+            if "mr_lithosphere" not in ids:
+                raise ValueError("missing Lithosphere provider")
+            settings=lithosphere_settings(infinity,json.loads(z.read(path)))
+        else:
+            tectonic=json.loads(z.read("resourcepacks/tectonic/"+path))
+            overlays=[n for n in z.namelist() if n.startswith("resourcepacks/tectonic/overlay.") and n.endswith("/"+path)]
+            reviewed={"overlay.26_1","overlay.26_2","overlay.clifftree","overlay.terratonic","overlay.terratonic_26_2"}
+            if any(n.split("/")[2] not in reviewed for n in overlays):
+                raise ValueError("unreviewed noise settings root overlay")
+            settings=make_settings(infinity,tectonic)
+    raw=(json.dumps(settings,indent=2,sort_keys=True)+"\n").encode("utf-8")
     digest=hashlib.sha256(raw).hexdigest()
     if digest!=contract["expected_router_sha256"]:
-        raise ValueError("generated router differs from validated C3 digest: "+digest)
+        raise ValueError("generated router differs from validated digest: "+digest)
     return raw
 
 def write_local(output, raw):
@@ -146,15 +184,18 @@ def write_local(output, raw):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mods",type=Path,required=True)
+    parser.add_argument("--contract",type=Path,default=CONTRACT)
     parser.add_argument("--output",type=Path,help="optional new local datapack directory; never distribute generated files")
     args=parser.parse_args()
-    contract=json.loads(CONTRACT.read_text())
+    contract=json.loads(args.contract.read_text())
     raw=generate_bytes(args.mods,contract)
     if args.output:
+        if contract.get("terrain")=="lithosphere":
+            raise ValueError("Lithosphere requires the Utilities in-memory dimension and climate resources")
         if args.output.resolve().is_relative_to(ROOT.resolve()):
             raise ValueError("local output must be outside repository checkout")
         write_local(args.output,raw)
-    print("PASS exact C3 router SHA256 "+hashlib.sha256(raw).hexdigest())
+    print("PASS exact "+contract.get("terrain","tectonic")+" router SHA256 "+hashlib.sha256(raw).hexdigest())
 
 if __name__=="__main__":
     main()

@@ -1,5 +1,7 @@
 # Tyr Progression — reusable player progression engine
 
+> TMM selects the immutable `tyr_progression` JAR from [Tyr-Progression](https://github.com/Tyr-Development/Tyr-Progression) in the [runtime manifest](../../manifest/first-party-runtime.json). Check the [release receipts](../../docs/qa/provider-refresh-20261204.json) and [Library selection](../tyr-library/README.md) before updating the pair. The implementation notes below describe the original pack module.
+
 > **Identity:** Player-facing name **Tyr Progression**; NeoForge mod ID and resource namespace `tyr_progression`; Java package root `io.github.heatwaveqc.tyr.progression`. The reusable engine belongs to the Tyr family; Too Much Magic remains the modpack name.
 >
 > **Unified migration:** The approved single-engine cutover in PR #376 removes Tyz and standalone MXP runtime selection from the integration target. This module remains the one Progression engine; no separate `tyr_mxp` module is part of the design. Keep the documented implementation status and remaining QA gates below accurate; source compilation does not establish gameplay acceptance.
