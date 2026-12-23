@@ -1,6 +1,6 @@
 {
   "original_pack_baseline": "56a903b5e40ebb43808976ef793f8ac7092f7690",
-  "purpose": "Frozen BUG-059 authored content and metadata; only clear starting corner may change",
+  "purpose": "Original BUG-059 content digests exclude the clear corner. Equipped digests include #1137 inventories. Removing only declared additions must recover each original.",
   "houses": {
     "tmm:adventurers_inn": {
       "original_sha256": "858964a6535ce3b35b9a88e8225599adc065b8e85a65cd216a3defa5ddbbd592",
@@ -25,7 +25,14 @@
         "file": "adventurers_inn.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "d3b7afeb1eb0c49531e5290fd13194cf7a34a8aa6d5d1de6a900251f1b423fd4",
+      "original_windows": [
+        [
+          "glass",
+          116
+        ]
+      ]
     },
     "tmm:arcane_forge": {
       "original_sha256": "fb8661953812e509605e72dd3e9b2317db302e3d1342b2f086baf0eb6012df90",
@@ -50,7 +57,14 @@
         "file": "arcane_forge.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "1d92a713798a0a6514b93e630a36a126113e75ae89cabf77ad7b675c4d3869b7",
+      "original_windows": [
+        [
+          "glass",
+          46
+        ]
+      ]
     },
     "tmm:arcane_sanctum": {
       "original_sha256": "02dd5bfd0c0551a8873be63f5f96c00c56d98d2c945af10cbd90d0a615a72cff",
@@ -75,7 +89,14 @@
         "file": "arcane_sanctum.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "506bf7c0bc2ecec5e87ed59673fbda2549264ec8d10cddbb59f870f10eaec0ea",
+      "original_windows": [
+        [
+          "orange_stained_glass",
+          37
+        ]
+      ]
     },
     "tmm:castaways_retreat": {
       "original_sha256": "8c7033bb1ec79758afd115aa39e047fc16239eff080136da03fdd29d7b3ac8b0",
@@ -100,7 +121,13 @@
         "file": "castaways_retreat.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "original_windows": [
+        [
+          "glass",
+          24
+        ]
+      ]
     },
     "tmm:celestial_observatory": {
       "original_sha256": "e9ddfd66c7e38dc5eb3c53cbad80a4177826bef4b68459c57a88f78d8b71a407",
@@ -125,7 +152,14 @@
         "file": "celestial_observatory.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "f0a121f2978841e44379c9b6ad3a851880af88989a6768b5a4fa641c84f4586c",
+      "original_windows": [
+        [
+          "cyan_stained_glass",
+          137
+        ]
+      ]
     },
     "tmm:chromatic_manor": {
       "original_sha256": "ec8e467c409db8120ce49a1281666156579505565049a6aa0a17375b47087361",
@@ -150,7 +184,14 @@
         "file": "chromatic_manor.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "31c7f3f1b4ecd864a7f05c48e6dd8b0ab95eee305d770365d861056cd30a4bfc",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          855
+        ]
+      ]
     },
     "tmm:dark_citadel": {
       "original_sha256": "fdc16f0fcb8d7c6f43b96c6dbdc02ce2334c24f89bd67aad49cd8e369a636cda",
@@ -175,7 +216,14 @@
         "file": "dark_citadel.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "d282c87bb81f2632d2805b64a548a6876c4a059c6be9761e553d94f2ee80b021",
+      "original_windows": [
+        [
+          "red_stained_glass",
+          124
+        ]
+      ]
     },
     "tmm:dwarven_foundry": {
       "original_sha256": "6ae9d2ddadd45e0b95e87a45cad55e413aab2a488a911057d0cae4d83c08e6cb",
@@ -214,7 +262,8 @@
           "ladderFacing": "south",
           "includeChest": false
         }
-      }
+      },
+      "equipped_content_sha256": "9f5e1df23fc526dc5b9e704a467d20019d137e5b67ecbd8eddd8ac7241b10200"
     },
     "tmm:elven_garden": {
       "original_sha256": "2ae2bd5fe7565791f15fbea53a565528af03ef2cb008199f51ce6fdd68609eb6",
@@ -239,7 +288,14 @@
         "file": "elven_garden.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "e59b7503cbf55e2539b4395cc409ded5f735e927a466c3acbc9c8329b7621fe3",
+      "original_windows": [
+        [
+          "lime_stained_glass",
+          341
+        ]
+      ]
     },
     "tmm:farmers_homestead": {
       "original_sha256": "5e17d1a870c59aefa0999ee75a890ff477123cef9f725fb014b6aefa0c4df0c5",
@@ -264,7 +320,14 @@
         "file": "farmers_homestead.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "c8f9990125db81f7a0c2c79f9439fd2b92e7a852365cecad40897831b53c11ba",
+      "original_windows": [
+        [
+          "glass",
+          32
+        ]
+      ]
     },
     "tmm:hearthkeeper": {
       "original_sha256": "fe5aa472c344fb3d40209434957330cddebe7af16fc23d51f063d1a6cb451944",
@@ -289,7 +352,8 @@
         "file": "hearthkeeper.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "bbfce4b4b91a7e334b09d1da56f82b27834904e83e3ad1b71cb6442191130111"
     },
     "tmm:mages_academy": {
       "original_sha256": "338ab661933de0c1a210986dcb2256f7533c4dc613bc8fb3afa6900c530210bd",
@@ -314,7 +378,14 @@
         "file": "mages_academy.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "333a5ccc57cd47679060c7a7ff132dc2d1e9addc6b84e7b0263a8024b02a92e5",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          580
+        ]
+      ]
     },
     "tmm:summoners_lodge": {
       "original_sha256": "56ef5b5162b0be580490a24b58a1a118bdbe6f98638f461cef50927a773be730",
@@ -339,7 +410,8 @@
         "file": "summoners_lodge.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "5b521261e33a685e2c56f69bf513693652a92cc4adf22669665a1712433cf076"
     },
     "tmm:sanguine_temple": {
       "original_sha256": "0348ab5e1df6c07e82d56ac3e64097d39d0ef195caaa9714c0d76d2da5e06dfa",
@@ -364,7 +436,14 @@
         "file": "sanguine_temple.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "98ad9813ee215c96208850a8acc2e436fd6e03574882fb229e35e1c1c83ffda9",
+      "original_windows": [
+        [
+          "red_stained_glass",
+          612
+        ]
+      ]
     },
     "tmm:spirit_shrine": {
       "original_sha256": "e35ac9d10bb4365026313042a0ca978c3d4332f798ece868e14023bb7e5618cd",
@@ -389,7 +468,14 @@
         "file": "spirit_shrine.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "3d630811de63ee9aa5ec1394b9f55b7b5cf3ea34b9aa988a4702ad99e16548c5",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          119
+        ]
+      ]
     },
     "tmm:witch_cottage": {
       "original_sha256": "70a4c0cab5976c3b9fb30e6610d91df6eb8ff21cb7a1361c56505ecd805d1ef8",
@@ -414,7 +500,8 @@
         "file": "witch_cottage.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "4c6bd5986d039fe2a795846fb1ca4e836bc6575482418a2645323aa424e40519"
     },
     "tmm:witchs_manor": {
       "original_sha256": "4162f4c1952bf5c47c9c65c210423fbbd8034bd2be18cf32206f0bd1b2515d2a",
@@ -439,7 +526,34 @@
         "file": "witchs_manor.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "7fbbf8ce854e5f5d2ddf7285826d391cbfd4e68bd331d7d1de9e36c5e1c5e630",
+      "original_windows": [
+        [
+          "glass",
+          38
+        ],
+        [
+          "gray_stained_glass",
+          76
+        ],
+        [
+          "glass",
+          34
+        ],
+        [
+          "gray_stained_glass",
+          86
+        ],
+        [
+          "glass",
+          127
+        ],
+        [
+          "gray_stained_glass",
+          74
+        ]
+      ]
     },
     "tmm:wizards_tower": {
       "original_sha256": "b09464f4fb6de5d64c0998184e4540d7e79f565e9755e4239ae80aa158222838",
@@ -464,7 +578,45 @@
         "file": "wizards_tower.gz",
         "picture": "prefab:textures/item/item_house.png",
         "preserveOmitted": true
-      }
+      },
+      "equipped_content_sha256": "15d6df1d3196469a270a9a4a6e1d0cd3faa215970d8673daa5b27ae2171121b5",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          544
+        ]
+      ]
+    },
+    "tmm:thaumaturges_cloister": {
+      "regression_clear_start": {
+        "northOffset": 29,
+        "southOffset": 0,
+        "eastOffset": 18,
+        "westOffset": 0,
+        "heightOffset": 0
+      },
+      "corrected_clear_start": {
+        "northOffset": 1,
+        "southOffset": 0,
+        "eastOffset": 0,
+        "westOffset": 18,
+        "heightOffset": 0
+      },
+      "preserved_content_sha256": "eabad1ff7bf3931dd036684c62d0dafe4d0e7f41f4d4b1adaacdc136efb08824",
+      "metadata": {
+        "id": "tmm:thaumaturges_cloister",
+        "name": "Thaumaturge's Cloister",
+        "file": "thaumaturges_cloister.gz",
+        "picture": "prefab:textures/item/item_house.png",
+        "preserveOmitted": true
+      },
+      "equipped_content_sha256": "4e20fefb98eedf12f6c13b783f15b866c9cb82a19044eb0492be63a11f0ea4d0",
+      "original_windows": [
+        [
+          "purple_stained_glass",
+          112
+        ]
+      ]
     }
   }
 }

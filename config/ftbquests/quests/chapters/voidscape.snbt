@@ -1,0 +1,258 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "voidscape"
+	group: "544D104000000000"
+	icon: { id: "minecraft:bedrock" }
+	id: "544D8C1701000000"
+	images: [
+		{
+			id: "544D8C1702000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 20
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1703000001"
+			icon: { id: "minecraft:bedrock" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000001", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1704000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1703000002"
+			icon: { id: "voidscape:voidic_crystal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1703000003"
+			icon: { id: "voidscape:voidic_template" }
+			dependencies: ["544D8C1703000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000003", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000003", type: "item", item: { id: "voidscape:voidic_template", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1703000004"
+			icon: { id: "voidscape:charred_bone" }
+			dependencies: ["544D8C1703000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000004", type: "item", item: { id: "minecraft:polished_blackstone", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000004", type: "item", item: { id: "voidscape:charred_bone", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1703000005"
+			icon: { id: "voidscape:ethereal_essence" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000005", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1704000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1703000006"
+			icon: { id: "voidscape:titanite_chunk" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000006", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000006", type: "item", item: { id: "voidscape:titanite_chunk", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1703000007"
+			icon: { id: "voidscape:ichor" }
+			dependencies: ["544D8C1703000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000007", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000007", type: "item", item: { id: "voidscape:ichor", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1703000008"
+			icon: { id: "voidscape:strange_pearl" }
+			dependencies: ["544D8C1703000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000008", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1703000009"
+			icon: { id: "voidscape:astral_crystal" }
+			dependencies: ["544D8C1703000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1705000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1706000009", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1704000009", type: "item", item: { id: "voidscape:astral_crystal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C170300000A"
+			icon: { id: "voidscape:ichor_tome" }
+			optional: true
+			rewards: [
+				{ id: "544D8C170500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C170600000A", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C170400000A", type: "item", item: { id: "voidscape:ichor_tome", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C170300000B"
+			icon: { id: "voidscape:corrupt_tome" }
+			dependencies: ["544D8C170300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C170500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C170600000B", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C170400000B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C170300000C"
+			icon: { id: "voidscape:tendril" }
+			optional: true
+			rewards: [
+				{ id: "544D8C170500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C170600000C", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C170400000C", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C170300000D"
+			icon: { id: "voidscape:machine_core" }
+			optional: true
+			rewards: [
+				{ id: "544D8C170500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C170600000D", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C170400000D", type: "item", item: { id: "voidscape:machine_core", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C170300000E"
+			icon: { id: "voidscape:machine_collector" }
+			dependencies: ["544D8C170300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C170500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C170600000E", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C170400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C170300000F"
+			icon: { id: "voidscape:machine_coop" }
+			dependencies: ["544D8C170300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C170500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C170600000F", type: "item", item: { id: "minecraft:hay_block", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C170400000F", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

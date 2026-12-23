@@ -36,11 +36,12 @@ def main():
     assert intro.count('id: "enigmaticlegacyplus:cursed_ring"') == 1
     assert intro.count('id: "ars_elemental:curio_bag"') == 2 # icon + reward
     assert not (ROOT / "kubejs/data/tmm/function/rewards/first_log.mcfunction").exists()
-    log_quest = intro.split('id: "544D4D1100000001"', 1)[1].split("\n\t\t}", 1)[0]
-    assert 'id: "544D701000200003"' in log_quest
+    vanilla = read("config/ftbquests/quests/chapters/vanilla.snbt")
+    log_quest = vanilla.split('id: "544D4D1100000001"', 1)[1].split("\n\t\t}", 1)[0]
+    assert 'id: "544D701000200003"' in intro and 'ars_elemental:curio_bag' not in log_quest
     assert 'id: "minecraft:torch"' not in log_quest
     assert not (ROOT / "kubejs/data/tmm/advancement/first_log.json").exists()
-    assert 'advancement: "tmm:first_log"' not in intro
+    assert 'advancement: "tmm:first_log"' not in vanilla
     assert 'item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }' in log_quest
     assert 'task.544D4D1200000001.title: "Any Log or Stem"' in read("config/ftbquests/quests/lang/en_us.snbt")
     pin = read("mods/ftb-filter-system.pw.toml")
@@ -48,11 +49,11 @@ def main():
     authored = json.loads(read("manifest/quest_content.json"))["quests"]
     resolved = json.loads(read("manifest/quest_content_resolved.json"))["quests"]
     for records in (authored, resolved):
-        welcome = next(v for v in records if v["chapter"] == "Getting Started" and v["title"] == "Welcome to Too Much Magic")
+        welcome = next(v for v in records if v["chapter"] == "Information" and v["title"] == "Welcome to Too Much Magic")
         assert welcome["reward"]["item"] == "enigmaticlegacyplus:unwitnessed_amulet"
     for rec in authored:
-        if rec["title"] == "Punch a Tree" and rec["chapter"] == "Getting Started":
-            assert rec["reward"] == {"xp": 10, "item": "ars_elemental:curio_bag", "count": 1}
+        if rec["title"] == "Punch a Tree" and rec["chapter"] == "Vanilla":
+            assert rec["reward"] == {"xp": 10, "item": "minecraft:stick", "count": 2}
             assert rec["criterion"] == {"type": "item_tag", "id": "minecraft:logs", "filter": "ftbfiltersystem"}
     dragon = read("defaultconfigs/dragonsurvival-server.toml")
     for s in ("start_with_dragon_choice = false", "allow_dragon_choice_from_inventory = false",
@@ -80,7 +81,7 @@ def main():
             from first_party_runtime import release_pins, selected
             pins = release_pins(ROOT)
             assert "traders_vengeance" in pins
-            assert pins["traders_vengeance"]["repository"] == "heatwaveqc/Traders-Vengeance"
+            assert pins["traders_vengeance"]["repository"] == "Tyr-Development/Traders-Vengeance"
             assert any(mod == "traders_vengeance" for _, mod, _ in selected(ROOT))
             assert not (ROOT / "compat/traders-vengeance/src").exists()
             assert any("TRADER'S VENGEANCE" in s and "pending" in s
@@ -95,6 +96,7 @@ def main():
     index, pack = read("index.toml"), read("pack.toml")
     assert f'hash = "{hashlib.sha256(index.encode()).hexdigest()}"' in pack
     files = ("config/ftbquests/quests/chapters/intro.snbt",
+             "config/ftbquests/quests/chapters/vanilla.snbt",
              "config/ftbquests/quests/lang/en_us.snbt",
              "mods/ftb-filter-system.pw.toml",
              "defaultconfigs/dragonsurvival-server.toml",

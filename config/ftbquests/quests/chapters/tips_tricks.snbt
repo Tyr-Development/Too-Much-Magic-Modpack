@@ -32,20 +32,6 @@
 			y: 0.0d
 		}
 		{
-			id: "544D502000200000"
-			icon: { id: "minecraft:crafting_table" }
-			optional: true
-			rewards: [
-				{ id: "544D602000200001", type: "xp", xp: 5 }
-				{ id: "544D702000200002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D802000200000", type: "checkmark" }
-			]
-			x: -20.0d
-			y: -10.0d
-		}
-		{
 			id: "544D502000300000"
 			icon: { id: "minecraft:spyglass" }
 			optional: true
@@ -114,20 +100,6 @@
 			]
 			x: -12.0d
 			y: -10.0d
-		}
-		{
-			id: "544D502000800000"
-			icon: { id: "minecraft:ender_chest" }
-			optional: true
-			rewards: [
-				{ id: "544D602000800001", type: "xp", xp: 5 }
-				{ id: "544D702000800002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D802000800000", type: "checkmark" }
-			]
-			x: -8.0d
-			y: 6.0d
 		}
 		{
 			id: "544D502000900000"
@@ -228,18 +200,6 @@
 			y: -10.0d
 		}
 		{
-			id: "544D502001000000"
-			icon: { id: "minecraft:emerald" }
-			optional: true
-			rewards: [
-				{ id: "544D602001000001", type: "xp", xp: 10 }
-				{ id: "544D702001000002", type: "item", item: { id: "minecraft:clock", count: 1 }, count: 1 }
-			]
-			tasks: [{ id: "544D802001000000", type: "checkmark" }]
-			x: -8.0d
-			y: 19.0d
-		}
-		{
 			id: "544D502001100000"
 			icon: { id: "minecraft:furnace" }
 			optional: true
@@ -294,23 +254,7 @@
 			]
 			x: 8.0d
 			y: 19.0d
-		},
-		{
-			id: "544D502001500000"
-			icon: { id: "minecraft:book" }
-			optional: true
-			shape: "gear"
-			size: 1.7d
-			rewards: [
-				{ id: "544D602001500001", type: "xp", xp: 10, team_reward: false },
-				{ id: "544D702001500002", type: "command", command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D802001500000", type: "checkmark" }
-			]
-			x: 4.0d
-			y: 0.0d
-		},
+		},,
 		{
 			id: "544D502001600000"
 			icon: { id: "minecraft:book" }

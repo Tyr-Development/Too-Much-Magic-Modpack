@@ -12,9 +12,34 @@ sys.path.insert(0,str(ROOT/'compat/tyr-prefab/tools'))
 from native_geometry import validate_construction_bounds
 
 
-def preserved_content_digest(asset):
-    # Only the defective clear-space starting corner is allowed to change.
+def preserved_content_digest(asset, original_windows=()):
+    # Undo only the approved palette substitutions in original block order.
+    # Existing lit Crystalix (Summoner's Lodge) has its own authored properties.
     value=copy.deepcopy(asset)
+    if original_windows:
+        names = (name for name, count in original_windows for _ in range(count))
+        colored = [{"name": "transparent", "value": "false"}]
+        windows = (b for b in value["blocks"] if b["blockDomain"] == "crystalix"
+                   and b["blockName"] == "clear_crystalix_glass" and b["properties"] in ([], colored))
+        tinted = []
+        for block, name in zip(windows, names, strict=True):
+            if name != "glass":
+                tinted.append(block["startingPosition"])
+            if block["properties"] != ([] if name == "glass" else colored):
+                raise ValueError("Crystalix texture differs from the original window")
+            block["blockDomain"] = "minecraft"
+            block["blockName"] = name
+            block["properties"] = []
+        # The converter emits color tiles in block order. The SNBT tests verify their RGB values.
+        original_tiles, tint_positions = [], []
+        for tile in value["tileEntities"]:
+            if (tile["entityDomain"], tile["entityName"]) == ("crystalix", "glass_tile"):
+                tint_positions.append(tile["startingPosition"])
+            else:
+                original_tiles.append(tile)
+        if tint_positions != tinted:
+            raise ValueError("Crystalix tint positions differ from the stained windows")
+        value["tileEntities"] = original_tiles
     del value['clearSpace']['startingPosition']
     return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
 
@@ -22,11 +47,12 @@ def preserved_content_digest(asset):
 def verify(root=ROOT):
     catalog=root/'config/tyr_prefab'
     entries=json.loads((catalog/'houses.json').read_text())['houses']
-    authored=json.loads((root/'research/prefab-donors/houses-qa-v1.json').read_text())['custom_houses']
+    donors=json.loads((root/'research/prefab-donors/houses-qa-v1.json').read_text())
+    authored=donors['custom_houses'] + donors['native_only']
     baseline=json.loads((root/'docs/qa/bug059-native-house-bounds/preservation.json').read_text())
     expected={'tmm:'+row['id'] for row in authored}
     ids=[row['id'] for row in entries]
-    if len(ids)!=len(set(ids)) or set(ids)!=expected or set(baseline['houses'])!=expected:
+    if len(ids)!=len(expected) or len(ids)!=len(authored) or set(ids)!=expected or set(baseline['houses'])!=expected:
         raise ValueError('Catalog/donor/frozen preservation identities differ')
     count=0
     for row in entries:
@@ -38,7 +64,7 @@ def verify(root=ROOT):
             raise ValueError('Catalog asset digest differs: '+row['id'])
         asset=json.loads(gzip.decompress(raw))
         frozen=baseline['houses'][row['id']]
-        if preserved_content_digest(asset)!=frozen['preserved_content_sha256']:
+        if preserved_content_digest(asset, frozen.get("original_windows"))!=frozen.get('equipped_content_sha256', frozen['preserved_content_sha256']):
             raise ValueError('BUG-059 authored content changed: '+row['id'])
         metadata={key:value for key,value in row.items() if key!='sha256'}
         if metadata!=frozen['metadata']:

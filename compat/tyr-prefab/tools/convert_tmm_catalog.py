@@ -17,9 +17,11 @@ builder=importlib.util.module_from_spec(spec); spec.loader.exec_module(builder)
 def run(output):
     if output.exists(): raise FileExistsError(output)
     # Preserve source IDs, current approved generators and canonical choice titles.
-    _,houses=builder.load_catalog()
+    _,houses=builder.load_catalog(native=True)
     meta=json.loads(Path(__file__).with_name("tmm-house-anchors.json").read_text())
     choices={x["house"]:x["title"] for x in json.loads((ROOT/"manifest/starter_home_choices.json").read_text())["choices"]}
+    kits=json.loads((DONORS/"starter-kits.json").read_text())
+    if set(kits)!=set(meta): raise ValueError("Starter kit inventory drift")
     if set(meta)!=set(h["id"] for h in houses): raise ValueError("Anchor inventory drift")
     with tempfile.TemporaryDirectory(prefix="tyr-prefab-convert-") as tmp:
         work=Path(tmp)/"donors"
@@ -29,7 +31,8 @@ def run(output):
         entries=[]; reports=[]
         for source in sources:
             key=source["id"]; anchor=meta[key]
-            data,report=convert(source["_nbt_path"],choices[key],anchor["grade"],anchor["front"])
+            data,report=convert(source["_nbt_path"],choices[key],anchor["grade"],anchor["front"],
+                                kits=kits[key],crystalix_windows=True)
             if report["raw_nbt_sha256"]!=source["raw_sha256"]: raise ValueError("Input changed")
             filename=key+".gz"; (config/filename).write_bytes(data)
             entries.append(dict(id="tmm:"+key,name=choices[key],file=filename,
@@ -41,7 +44,7 @@ def run(output):
                     bottomLadder=relative(policy["templateBottomLadder"]),
                     ladderFacing=policy["ladderFacing"],includeChest=False)
             reports.append(dict(id=key,**report,anchor_evidence=anchor["evidence"]))
-        if len(entries)!=18 or sum(x["expanded_bytes"] for x in reports)>192*1024*1024:
+        if len(entries)!=len(houses) or sum(x["expanded_bytes"] for x in reports)>192*1024*1024:
             raise ValueError("Catalog limit exceeded")
         (config/"houses.json").write_text(json.dumps(dict(schema=1,houses=entries),indent=2)+"\n")
         (dest/"conversion-report.json").write_text(json.dumps(dict(status="OFFLINE_CONVERSION_ONLY",houses=reports,

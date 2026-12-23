@@ -11,9 +11,9 @@ import re
 import tomllib
 import zipfile
 from pathlib import Path
-from first_party_runtime import ROOT, release_pins, selected, fetch_release_jar, verify_release_jar, git_blob_sha
+from first_party_runtime import ROOT, release_pins, release_repository, selected, fetch_release_jar, verify_release_jar, git_blob_sha
 
-PRODUCTS = {"tmm_economy": "heatwaveqc/Tyr-Economy", "tyr_progression": "heatwaveqc/Tyr-Progression"}
+PRODUCTS = ("tmm_economy", "tyr_progression")
 ENCHANTING = {"ApothicPersonalFilterMixin", "EidolonPersonalFilterMixin", "PortableEnchantingOpenMixin",
               "PortableEnchantingLegacyMenuMixin", "PortableEnchantingLegacyBooksMixin", "PortableAnvilOpenMixin"}
 CORE = {"MxpArsResolverMixin","MxpIronsCastMixin","ForgeRitualManagerMixin",
@@ -32,7 +32,7 @@ def mode(root=ROOT):
         return "legacy"
     if present != set(PRODUCTS):
         raise ValueError("Economy and Progression must be selected as a reviewed pair")
-    if any(pins[mod]["repository"] != repo for mod,repo in PRODUCTS.items()):
+    if any(not release_repository(mod, pins[mod]["repository"]) for mod in PRODUCTS):
         raise ValueError("Unexpected extracted product release repository")
     return "release"
 
@@ -45,8 +45,15 @@ def verify_pack_resource_retention(root=ROOT):
     if receipt.get("schema") != 1 or len(rows) != 29 or len({row["pack_path"] for row in rows}) != 29:
         raise ValueError("Missing or duplicate reviewed Economy pack resource retention evidence")
     indexed = {row["file"]: row for row in tomllib.loads((root / "index.toml").read_text())["files"]}
+    revisions = receipt.get("pack_revisions", {})
     for row in rows:
         path = row["pack_path"]
+        expected = row["donor_blob"]
+        if path in revisions:
+            revision = revisions[path]
+            if revision["replaces"] != expected or not path.startswith("kubejs/data/tmm/tags/item/shop/"):
+                raise ValueError("Mismatched Economy shop donor: " + path)
+            expected = revision["pack_blob"]
         if not path.startswith("kubejs/data/") or ".." in Path(path).parts:
             raise ValueError("Invalid retained pack resource path")
         file = root / path
@@ -54,7 +61,7 @@ def verify_pack_resource_retention(root=ROOT):
             raise ValueError("Missing retained Economy pack resource: " + path)
         data = file.read_bytes()
         lock = indexed.get(path, {})
-        if (git_blob_sha(data) != row["donor_blob"] or lock.get("metafile")
+        if (git_blob_sha(data) != expected or lock.get("metafile")
                 or lock.get("hash") != hashlib.sha256(data).hexdigest()):
             raise ValueError("Changed or unindexed retained Economy pack resource: " + path)
 
@@ -67,13 +74,16 @@ def verify_receipts(root=ROOT):
     verify_pack_resource_retention(root)
     report = json.loads((root / "docs/qa/provider-refresh-20261204.json").read_text())
     library = pins["tyr_library"]
-    for mod in PRODUCTS:
+    for mod in ("tyr_library", *PRODUCTS):
         receipt = report["first_party_release_receipts"][mod]
         if (any(receipt.get(k) != v for k,v in pins[mod].items()) or receipt.get("immutable") is not True
                 or type(receipt.get("main_ci")) is not int or receipt["main_ci"] <= 0
                 or type(receipt.get("staging_run")) is not int or receipt["staging_run"] <= 0
-                or receipt.get("library_sha256") != library["sha256"]):
+                or type(receipt.get("public_verification_run")) is not int or receipt["public_verification_run"] <= 0
+                or (mod in PRODUCTS and receipt.get("library_sha256") != library["sha256"])):
             raise ValueError("Unreviewed or mismatched extracted release receipt: "+mod)
+        if mod == "tyr_library":
+            continue
         review = receipt.get("pack_cutover_review", {})
         # Links are evidence pointers, not boolean substitutes for independent review.
         if set(review) != REVIEW_FIELDS or any(not isinstance(v,str) or not v.startswith("https://github.com/") for v in review.values()):
@@ -152,16 +162,30 @@ def verify_storage_archive(z, root=ROOT):
             raise ValueError("Released Economy storage tag differs from retained pack copy: " + name)
 
 
+def verify_library_dependency(dependencies, tag):
+    """Retain legacy exact pins and the reviewed minimum for stable Library releases."""
+    library = [d for d in dependencies if d["modId"] == "tyr_library"]
+    if (len(library) != 1 or library[0].get("type") != "required"
+            or library[0].get("side") != "BOTH" or library[0].get("ordering") != "AFTER"):
+        raise ValueError("Expected one required Tyr Library dependency on both sides")
+    version = tag.removeprefix("v")
+    declared = library[0].get("versionRange")
+    if declared == f"[{version}]":
+        return
+    # Only the audited floor is allowed. Native dependency closure also checks
+    # the actual selected JARs with Maven's range semantics before assembly.
+    if (declared != "[0.2.1,)" or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version)
+            or tuple(map(int, version.split("."))) < (0, 2, 1)):
+        raise ValueError("Extracted product Library dependency differs from selected release")
+
+
 def verify_product_jar(jar, mod, pins, *, path_blobs=None):
     verify_release_jar(jar,pins[mod])
     with zipfile.ZipFile(jar) as z:
         metadata = tomllib.loads(z.read("META-INF/neoforge.mods.toml").decode())
         if [m["modId"] for m in metadata["mods"]] != [mod]:
             raise ValueError("Unexpected extracted product native ID")
-        expected = "["+pins["tyr_library"]["tag"].removeprefix("v")+"]"
-        library = [d for d in metadata["dependencies"][mod] if d["modId"] == "tyr_library"]
-        if len(library)!=1 or library[0].get("type")!="required" or library[0].get("side")!="BOTH" or library[0].get("versionRange")!=expected:
-            raise ValueError("Extracted product Library dependency differs from selected release")
+        verify_library_dependency(metadata["dependencies"][mod], pins["tyr_library"]["tag"])
         if any(n.startswith("io/github/heatwaveqc/tyr/library/") and n.endswith(".class") for n in z.namelist()):
             raise ValueError("Bundled duplicate Library classes")
         verify_scroll_ownership(z, metadata, mod)

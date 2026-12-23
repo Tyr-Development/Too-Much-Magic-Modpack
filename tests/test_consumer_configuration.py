@@ -33,8 +33,13 @@ class ConsumerConfigurationTest(unittest.TestCase):
             self.assertIs(actual["replace"], False)
             self.assertEqual(row["values"], actual["values"])
     def test_shop_tags(self):
-        self.assertEqual(17, len(E["shop_tag_receipts"]))
+        root = ROOT / "kubejs/data/tmm/tags/item/shop"
+        paths = [r["path"] for r in E["shop_tag_receipts"]]
+        self.assertCountEqual(paths, [p.relative_to(ROOT).as_posix() for p in root.rglob("*.json")])
+        replacements = {"buy/food.json", "sell/animal_products.json"}
         for row in E["shop_tag_receipts"]:
             data = json.loads((ROOT / row["path"]).read_text())
-            self.assertIs(data["replace"], False)
+            relative = (ROOT / row["path"]).relative_to(root).as_posix()
+            self.assertIs(data["replace"], relative in replacements)
+            self.assertIs(data["replace"], row.get("replace", False))
             self.assertEqual(row["entries"],len(data["values"]))

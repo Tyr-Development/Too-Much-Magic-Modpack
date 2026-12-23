@@ -1,0 +1,271 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "bumblezone"
+	group: "544D104000000000"
+	icon: { id: "minecraft:beehive" }
+	id: "544D8C1101000000"
+	images: [
+		{
+			id: "544D8C1102000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 14
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1103000001"
+			icon: { id: "minecraft:beehive" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000001", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1104000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1103000002"
+			icon: { id: "the_bumblezone:honey_bucket" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000002", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1103000003"
+			icon: { id: "the_bumblezone:pollen_puff" }
+			dependencies: ["544D8C1103000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000003", type: "item", item: { id: "minecraft:sunflower", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000003", type: "item", item: { id: "the_bumblezone:pollen_puff", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1103000004"
+			icon: { id: "the_bumblezone:bee_bread" }
+			dependencies: ["544D8C1103000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1103000005"
+			icon: { id: "the_bumblezone:sugar_water_bucket" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000005", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1104000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1103000006"
+			icon: { id: "the_bumblezone:honey_compass" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000006", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000006", type: "item", item: { id: "the_bumblezone:honey_compass", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1103000007"
+			icon: { id: "the_bumblezone:royal_jelly_bottle" }
+			dependencies: ["544D8C1103000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000007", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1103000008"
+			icon: { id: "the_bumblezone:bee_stinger" }
+			dependencies: ["544D8C1103000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000008", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1103000009"
+			icon: { id: "the_bumblezone:stinger_spear" }
+			dependencies: ["544D8C1103000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000009", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1104000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C110300000A"
+			icon: { id: "the_bumblezone:essence_of_the_bees" }
+			dependencies: ["544D8C1103000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C110500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C110600000A", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C110400000A", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C110300000B"
+			icon: { id: "the_bumblezone:essence_raging" }
+			optional: true
+			rewards: [
+				{ id: "544D8C110500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C110600000B", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C110400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C110300000C"
+			icon: { id: "the_bumblezone:essence_life" }
+			optional: true
+			rewards: [
+				{ id: "544D8C110500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C110600000C", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C110400000C", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C110300000D"
+			icon: { id: "the_bumblezone:essence_continuity" }
+			optional: true
+			rewards: [
+				{ id: "544D8C110500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C110600000D", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C110400000D", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C110300000E"
+			icon: { id: "the_bumblezone:crystalline_flower" }
+			optional: true
+			rewards: [
+				{ id: "544D8C110500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C110600000E", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C110400000E", type: "item", item: { id: "the_bumblezone:crystalline_flower", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C110300000F"
+			icon: { id: "the_bumblezone:honey_crystal_shield" }
+			optional: true
+			rewards: [
+				{ id: "544D8C110500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C110600000F", type: "item", item: { id: "minecraft:yellow_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C110400000F", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1103000010"
+			icon: { id: "the_bumblezone:bee_cannon" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1105000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1106000010", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 5, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1104000010", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

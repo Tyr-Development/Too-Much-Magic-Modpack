@@ -1,11 +1,387 @@
 {
   "schema": 1,
   "scope": "2026-11-22 owner-approved recovery intake — source pins, NOT full-build authorization",
+  "scheduled_mods": {
+    "lithosphere": {
+      "issue": 837,
+      "owner": "Worldgen integration",
+      "status": "included",
+      "reason": "Lithosphere 1.9 replaces Tectonic for the fresh-world terrain trial.",
+      "side": "both",
+      "filename": "lithosphere-1.9.jar",
+      "replaces": "tectonic",
+      "requires": [
+        "infinity-cave",
+        "alexs-caves-continued",
+        "lithostitched"
+      ],
+      "hash": "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7999649330"
+    },
+    "streams-reflowing": {
+      "issue": 837,
+      "owner": "Worldgen integration",
+      "status": "included",
+      "reason": "Include with Lithosphere. Prior native registry controls did not include Streams. Verify fresh generation and reload.",
+      "side": "both",
+      "hash": "51c87a6011ee8fae6c29c695a5c11bdd6f160e820b2a1029a8fde242763368b2d2a505177fb4dba8f75293bce136bad9a93652c6861be09d0e3cfcc5cae17521",
+      "filename": "StreamsReflowing-1.21.1-neoforge-2.17.4.jar",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001840525",
+      "requires": [
+        "lithosphere"
+      ]
+    },
+    "masterful-botany": {
+      "issue": 1084,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "MasterfulBotany-1.21.1-1.0.3-NeoForge.jar",
+      "requires": [
+        "libx",
+        "botania-revived",
+        "extra-botany-revived",
+        "patchouli",
+        "curios-api"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "cd4b4ba6a4b96377cfa7c54f901bd2e91cf0206139e81da19dc3db7d715cba7ebda20a69fd380ef7495738b1aadca325e31f57c7bf5688b0a6ef38867d04e572",
+      "reason": "Masterful Botany 1.0.3 selected for QA. Verify Botania and Extra Botany compatibility and Alfheim access."
+    },
+    "libx": {
+      "issue": 1084,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "LibX-1.21.1-6.0.15.jar",
+      "requires": [],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "944dd7834cfb88b15de9527c302dc7206d7e8b1e449d97cc605fb6e7225619c68d05ea5ba934f1d1da1bf5ff2a7e79bb990870e886293dc336deeea537e07382",
+      "reason": "LibX 1.21.1-6.0.15 selected for QA. Confirm the Masterful Botany dependency against the publisher."
+    },
+    "alshanex-familiars": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "alshanex_familiars-1.21.1_v5.1.jar",
+      "requires": [
+        "familiarslib",
+        "irons-spells"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "c1dc9961ceda64514fc18b4211a4595339ee624cdd9f7fddfd57c48ec3f9c1f0db7dc7068ed4c0b1c6b18832f5facad9623327a4125683b336f5f4adbf37fe82",
+      "reason": "Alshanex's Familiars Mod 1.21.1_v5.1 selected for QA. ADD-01 companion and spell integration."
+    },
+    "familiarslib": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "familiarslib-1.21.1-2.1.jar",
+      "requires": [],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "45649889fda1303171fffabe3b0f455d920f4167f8c4e76b3898b89aa2e18fb1226006a01b9292098673f0f87dd0ad10a9e99b2b376b155397f6a1f87f7645f5",
+      "reason": "FamiliarsLib 1.21.1-2.1 selected for QA. ADD-01 companion library."
+    },
+    "reliquified-ars-nouveau": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "reliquified_ars_nouveau-1.21.1-0.8.2.jar",
+      "requires": [
+        "ars-nouveau",
+        "relics",
+        "curios-api",
+        "octolib"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "d42b2740e1c67c89103d7804c152540955887714b292c19f5ab4e2b2e3527bf99b5cac588caefb26e2f680481b0ebd20424e1fcc69e28373e32ceef9bf0323f2",
+      "reason": "Reliquified Ars Nouveau 0.8.2 selected for QA. ADD-02 preserve purchased Curios slots."
+    },
+    "cataclysm-spellbooks": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "cataclysm_spellbooks-1.1.15-1.21.jar",
+      "requires": [
+        "cataclysm",
+        "irons-spells",
+        "azurelib",
+        "aces-spell-utils"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "358e87690ea1b1a341d6edfe3b0ec145acc0e668a4872e32f3c0530b466303f645fd5a572af27fca740e5ce1b9bc4c74c6e0b2ca31b08588c36dac4f46e4fa6c",
+      "reason": "Cataclysm: Spellbooks 1.1.15-1.21 selected for QA. ADD-03 verify boss gates and spell compatibility."
+    },
+    "azurelib": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "azurelib-neo-1.21.1-3.1.16.jar",
+      "requires": [],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "cb63fbeba4630f2766f549808aceb913e73c075f80015628221728180a445ad127b337910917046d077d8382463c14dbfcf933c81b184ded63d6ddffed41848d",
+      "reason": "AzureLib 3.1.16 selected for QA. Shared prerequisite for ADD-03 and ADD-04."
+    },
+    "aces-spell-utils": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "aces_spell_utils-1.2.7.5-1.21.1.jar",
+      "requires": [],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "b521273ca9500caee79b5b8a71aafaca2ceeb110dbe8e5ccde9b5f5c80c36838bcf730887a35b030c864521696fba539d3bd6762f69e82c4ee7e12707f8c85af",
+      "reason": "Ace's Spell Utils 1.2.7.5-1.21.1 selected for QA. Shared prerequisite for ADD-03 and ADD-04."
+    },
+    "discerning-the-eldritch": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "discerning_the_eldritch-1.4.6-1.21.jar",
+      "requires": [
+        "irons-spells",
+        "azurelib",
+        "aces-spell-utils"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "37aa2c5cd7b1d240d9f606c4bf7541a9549515810ac6dc3072fb84b5d736f8a00e5589fb4101c18c157d873db7c3ef52a08f1ce555811062b1fa96814ab85aaa",
+      "reason": "Discerning The Eldritch 1.4.6-1.21 selected for QA. ADD-04 retain the reviewed insanity default."
+    },
+    "gtbcs-geomancy-plus": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "gtbcs_geomancy_plus-1.1.0-1.21.1.jar",
+      "requires": [
+        "mowzies-mobs",
+        "irons-spells",
+        "gtbcs-spell-lib"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "3231b38f7f69450dcd814b41f492814e716befd5b6529d7391b60387ebd7eedf8ba2f9547a36a70c67a783590e59e90a48792ea5c1525bfa16f4eea526e53c2f",
+      "reason": "GTBC's Geomancy Plus 1.1.0-1.21.1 selected for QA. ADD-05 verify terrain and protection interactions."
+    },
+    "gtbcs-spell-lib": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "gtbcs_spell_lib-1.3.1-1.21.1.jar",
+      "requires": [
+        "irons-spells",
+        "geckolib"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "bfe28bf86857b4d8545f19fce7fb3d8beb69812647fd443b718fec005408c53b781874279ccf4ad6363d1b83e88f87511284b38bd926bcc945fa2d921e8eb843",
+      "reason": "GTBC's SpellLib 1.3.1-1.21.1 selected for QA. ADD-05 spell library."
+    },
+    "winds-spellbooks": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "wind_spellbooks-1.0.5.jar",
+      "requires": [
+        "irons-spells"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "fcef32cb54a1dcc2f3cfa304b9a8161bb3e3a0f2c9d25a15cb36d594245c6f34753abbf3ad592854a8c32d5a94b32a4c1032a1d2eed5293c398e786a130103c2",
+      "reason": "Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon 1.0.5 selected for QA. ADD-07 verify movement and flight interactions."
+    },
+    "occultism-v26-backport": {
+      "issue": 1085,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "occultism_backport-1.21.1-neoforge-1.1.1.jar",
+      "requires": [
+        "occultism"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "status": "included",
+      "hash": "0d42e15c69bedcf6c23d689be362738378114dc3db1dc4cdf43fdb314ecf9f6b60325b22a0cd79b870f49c8cfb1e49906ade271527445b3902eed245226ee27c",
+      "reason": "Occultism: v26 Backport 1.1.1 selected for QA. ADD-11 verify native ritual and economy compatibility."
+    },
+    "vanilla-backport": {
+      "issue": 1086,
+      "owner": "Vanilla Backport compatibility",
+      "status": "included",
+      "reason": "Vanilla Backport 1.2.2 with Utilities pearl ticket suppression. Verify teleport, unloading, login and FTB Chunks.",
+      "side": "both",
+      "filename": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "requires": [
+        "platform",
+        "tmm_safe_spawn"
+      ],
+      "hash": "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001818432"
+    },
+    "platform": {
+      "issue": 1086,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Platform 1.4.2 verified with Vanilla Backport.",
+      "side": "both",
+      "filename": "Platform-neoforge-1.21.1-1.4.2.jar",
+      "hash": "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001818432"
+    },
+    "thaumaturge": {
+      "issue": 1087,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Thaumaturge 1.1.1 verified for #1087 and the Thaumaturge content handoff.",
+      "side": "both",
+      "filename": "thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "hash": "4709549ec4f0dc3b185095a8f4f7d30bd8108675",
+      "requires": [
+        "lithostitched",
+        "curios-api"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353"
+    },
+    "thaumaturge-additions": {
+      "issue": 1087,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Thaumaturge Additions 1.2.4 verified for #1087 and the Thaumaturge content handoff.",
+      "side": "both",
+      "filename": "thaumaturgeadditions-1.2.4-NeoForge-1.21.1.jar",
+      "requires": [
+        "thaumaturge",
+        "lazycat"
+      ],
+      "hash": "42aa1d382595cd5f57a6844633fe9b4e38c8a0ff",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353"
+    },
+    "lazycat": {
+      "issue": 1087,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Lazy Cat 1.4.5 verified for #1087 and the Thaumaturge content handoff.",
+      "side": "both",
+      "filename": "lazycat-1.4.5-NeoForge-1.21.1.jar",
+      "hash": "35595e6ea99604271dd9cdcbc31d7178f7ede930",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353"
+    },
+    "magical-psi-revival": {
+      "issue": 1094,
+      "owner": "Psi compatibility",
+      "status": "included",
+      "reason": "Approved magical visuals and recipe overrides on both sides. Verify solo and dedicated recipes and CAD models.",
+      "side": "both",
+      "requires": [
+        "psi",
+        "psi-tweaks"
+      ],
+      "filename": "magipsi-1.21.1-neoforge-1.1.0.7.jar",
+      "hash": "dbe6d00c1d4597fe2bf4ec671395ef83c5626d1e06c35aca2dc8ad11ec065710c2c78bb945bfb31fd2a66efcd14edec8689c2447ab2b9d1414c2ef1f0d7f9495",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001840525"
+    },
+    "tmm_safe_spawn": {
+      "issue": 507,
+      "owner": "Utilities release and pack integration",
+      "status": "included",
+      "reason": "Utilities 0.1.4-dev includes the terrain repair and enables inventoryBookFix in this pack.",
+      "side": "both",
+      "supersedes": "tmm_safe_spawn-0.1.3-dev.jar",
+      "filename": "tmm_safe_spawn-0.1.4-dev.jar",
+      "hash": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7999649330"
+    },
+    "gleam": {
+      "issue": 1145,
+      "owner": "Client rendering",
+      "status": "included",
+      "reason": "Required QA client on OpenGL 4.3 or newer. Verify Sodium and native Ars rendering. No Iris.",
+      "side": "client",
+      "filename": "Gleam-1.21.1-1.1.0.0-NeoForge.jar",
+      "hash": "c6a37b766024c7daa776e998f48e25d627f3fe97a81a27ee1b3c9b2de5111684ceba09f4446d959431b11f552ba7fcb4041064ca9092b7df0ea3b418ec09af06",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001818432"
+    },
+    "tyr_library": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "included",
+      "reason": "Immutable v0.3.0 verified with the coupled #1153 Library and consumer selection.",
+      "side": "both",
+      "filename": "tyr_library-0.3.0.jar",
+      "supersedes": "tyr_library-0.2.1.jar",
+      "requires": [],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
+      "hash": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c"
+    },
+    "tyr_progression": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "included",
+      "reason": "Immutable v0.1.7-dev verified with the coupled #1153 Library and consumer selection.",
+      "side": "both",
+      "filename": "tyr_progression-0.1.7-dev.jar",
+      "supersedes": "tyr_progression-0.1.5-dev.jar",
+      "requires": [
+        "tyr_library"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
+      "hash": "1c034a3201e10faababaecb76452e95d5a35d5a8d15eb971f2ebc9f77bf23119"
+    },
+    "tmm_economy": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "included",
+      "reason": "Immutable v0.1.5-dev verified with the coupled #1153 Library and consumer selection.",
+      "side": "both",
+      "filename": "tmm_economy-0.1.5-dev.jar",
+      "supersedes": "tmm_economy-0.1.2-dev.jar",
+      "requires": [
+        "tyr_library",
+        "projecte"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
+      "hash": "e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4"
+    },
+    "tyr_prefab": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "included",
+      "reason": "Published 0.1.2-dev validated for the native catalog. Check pane joins and bed colors.",
+      "side": "both",
+      "filename": "tyr_prefab-0.1.2-dev.jar",
+      "supersedes": "tyr_prefab-0.1.1-dev.jar",
+      "requires": [
+        "prefab"
+      ],
+      "hash": "fb280f2b88ee2c2eaaaa1f6dc8ac8ccb85f83d2b2b5c904bb9816dc849a2715f",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001981515"
+    },
+    "traders_vengeance": {
+      "issue": 431,
+      "owner": "Pack integration",
+      "status": "included",
+      "reason": "Verified v0.1.2-dev and exact native Iron’s Spells lock. Test in conjunction with the #1129 script.",
+      "side": "both",
+      "filename": "traders_vengeance-0.1.2-dev.jar",
+      "supersedes": "traders_vengeance-0.1.1-dev.jar",
+      "hash": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+      "requires": [
+        "irons-spells"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089"
+    }
+  },
   "required_mod_ids": [
+    "aces-spell-utils",
     "aether",
     "akashic-tome",
     "alexs-caves-continued",
     "almostunified",
+    "alshanex-familiars",
     "apotheosis",
     "apothic-attributes",
     "apothic-enchanting",
@@ -30,6 +406,7 @@
     "astral-sorcery",
     "attributefix",
     "aura-cascade-reimagined",
+    "azurelib",
     "balm",
     "bclib-new-dawn",
     "better-advanced-tooltips",
@@ -44,6 +421,7 @@
     "brewin-and-chewin",
     "caelus",
     "cataclysm",
+    "cataclysm-spellbooks",
     "cc-tweaked",
     "cloth-config",
     "clumps",
@@ -70,6 +448,7 @@
     "databank",
     "deeper-darker",
     "default-options",
+    "discerning-the-eldritch",
     "dive-into-the-abyss",
     "draconic-evolution",
     "dragon-survival",
@@ -93,6 +472,7 @@
     "extra-botany-revived",
     "extra-mod-integrations",
     "extreme-sound-muffler",
+    "familiarslib",
     "farmers-delight",
     "farming-for-blockheads",
     "ferritecore",
@@ -113,10 +493,13 @@
     "geckolib",
     "get-it-together-drops",
     "ghost",
+    "gleam",
     "goety",
     "goety-cataclysm",
     "golem-overhaul",
     "gottschcore",
+    "gtbcs-geomancy-plus",
+    "gtbcs-spell-lib",
     "hammerlib",
     "harvest-with-ease",
     "hexcast-neoforged",
@@ -130,6 +513,7 @@
     "irons-lib",
     "irons-spells",
     "jade",
+    "jei",
     "just-zoom",
     "kambrik",
     "keybind-bundles",
@@ -138,6 +522,7 @@
     "kotlin-for-forge",
     "kubejs",
     "lava-fishing",
+    "lazycat",
     "ldlib2",
     "leaves-be-gone",
     "lets-do-bakery",
@@ -147,14 +532,18 @@
     "lets-do-foundation",
     "lets-do-furniture",
     "lets-do-herbalbrews",
+    "libx",
     "lionfish-api",
+    "lithosphere",
     "lithostitched",
     "lodestone",
     "lootjs",
     "lootr",
     "lootr-liaison",
+    "magical-psi-revival",
     "mahou-tsukai",
     "malum",
+    "masterful-botany",
     "mezzconfig",
     "modernfix",
     "modonomicon",
@@ -171,6 +560,7 @@
     "observerlib",
     "occult-cooking",
     "occultism",
+    "occultism-v26-backport",
     "octolib",
     "oracle-index",
     "owo-lib",
@@ -182,6 +572,7 @@
     "patchouli",
     "paucal",
     "placebo",
+    "platform",
     "playeranimator",
     "polymorph",
     "prefab",
@@ -200,6 +591,7 @@
     "rechiseled",
     "relics",
     "reliquary-reincarnations",
+    "reliquified-ars-nouveau",
     "reliquified-artifacts",
     "replication",
     "resourceful-config",
@@ -218,6 +610,7 @@
     "sons-of-sins",
     "spark",
     "stateobserver",
+    "streams-reflowing",
     "stronger-mobs-below",
     "supermartijn642-config-lib",
     "supermartijn642-core-lib",
@@ -225,7 +618,8 @@
     "swem",
     "swem-addendum",
     "swing-through-grass",
-    "tectonic",
+    "thaumaturge",
+    "thaumaturge-additions",
     "the-aurorian-unofficial-port",
     "the-bumblezone",
     "the-graveyard",
@@ -241,8 +635,10 @@
     "unfocused",
     "unicorn-academy-bonded-magic-unofficial",
     "valhelsia-core",
+    "vanilla-backport",
     "villagerstradingplus",
     "voidscape",
+    "winds-spellbooks",
     "winter-overhaul",
     "witchery-remake",
     "worldweaver-new-dawn",
@@ -427,7 +823,12 @@
     "2026-12-07 #1067 owner-approved temporary Safe Spawn disabled for QA recovery; Utilities #32 owns permanent repair. No frozen-ocean spawn certification; all other Utilities features and Infinity compatibility remain enabled. Restore explicit true with reviewed re-enable after correction.",
     "2026-12-07: owner-approved next comprehensive QA restores Safe Spawn with exact Utilities 0.1.3-dev (60000ms cooperative budget; searchUnderground=false), Economy 0.1.1-dev EMC selector fix, Progression 0.1.3-dev modern Hunter; old disabled exception superseded. Non-strict fallback remains explicitly uncertified. Full client install, fresh-world smoke and client tick-zero acceptance pending.",
     "2026-12-08 owner-authorized next Prism QA: adopt exact immutable Library 0.2.1, Progression 0.1.4-dev and Economy 0.1.2-dev; align Mahou and Expansion loader metadata gates. Preserve all other roster and configuration. Fresh-world and client runtime acceptance pending.",
-    "2026-12-20 Prism QA includes Progression 0.1.5-dev, Tyr Prefab 0.1.1-dev with native Prefab 1.0.9, and all 25 authored Magic chapters. Keep Library 0.2.1 and Economy 0.1.2-dev. Fresh-world and client checks pending."
+    "2026-12-20 Prism QA includes Progression 0.1.5-dev, Tyr Prefab 0.1.1-dev with native Prefab 1.0.9, and all 25 authored Magic chapters. Keep Library 0.2.1 and Economy 0.1.2-dev. Fresh-world and client checks pending.",
+    "2026-12-22 #1121 supersedes the #593 EMI-only trial. Keep EMI and its two add-ons. Include stable NeoForge JEI 19.64.0.455 on both sides for JEMI. After the first run, swap JEI for TMRV Updated 0.9.4 in a separate disposable copy and compare against an EMI-only control.",
+    "2026-12-23 #837 / #1134 · Fresh-world trial replaces Tectonic with Lithosphere 1.9 on both sides. Use Utilities 0.1.4-dev and the matching Infinity Cave contract. Retest #507 with inventoryBookFix enabled. Streams and #1086 remain separate.",
+    "December 23 #1154 · Publisher audit 51389130624. Scheduled dispositions supersede older selection notes. No extra free Curios slots or Alshanex dragon pool. Verify inherited API resolution, equipment, progression and terrain in a fresh world.",
+    "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate.",
+    "December 23 · OpenGL 4.3+ required for QA clients. Include Gleam on the client only. Include Streams with Lithosphere and Magical Psi Revival with its recipes on both sides. Enable Utilities pearl ticket suppression with Vanilla Backport and Platform. Recheck all combined behavior on a fresh world."
   ],
   "safe_spawn_enabled": true
 }

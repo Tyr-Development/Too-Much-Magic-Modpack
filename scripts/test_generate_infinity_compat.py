@@ -16,6 +16,29 @@ class RouterTests(unittest.TestCase):
         t={"noise":{"min_y":-64,"height":384,"size_horizontal":1,"size_vertical":2},"noise_router":{**{k:2 for k in gen.FIELDS},"preliminary_surface_level":3},"surface_rule":{"sequence":[floor,{"test":3},{"test":4}]},"sea_level":63}
         return i,t
 
+    def test_lithosphere_preserves_upper_spawn_and_private_deep_climate(self):
+        deep,upper=self.settings()
+        deep["spawn_target"]=["original"]
+        upper["spawn_target"]=["upper"]
+        upper["noise"]["height"]=576
+        del upper["noise_router"]["preliminary_surface_level"]
+        for field in ("continents","erosion","ridges","depth"):
+            deep["noise_router"][field]="minecraft:overworld/"+field
+        deep["noise_router"]["temperature"]=dict(shift_x="minecraft:shift_x",shift_z="minecraft:shift_z",
+                                                   noise="minecraft:temperature")
+        original=copy.deepcopy((deep,upper))
+        out=gen.lithosphere_settings(deep,upper)
+        self.assertEqual((deep,upper),original)
+        self.assertEqual(out["noise"]["height"],640)
+        self.assertEqual(out["spawn_target"],["upper"])
+        router=out["noise_router"]
+        self.assertEqual(router["depth"]["when_in_range"],"tyr_utilities:infinity/overworld/depth")
+        self.assertEqual(router["temperature"]["when_in_range"]["noise"],"tyr_utilities:infinity_temperature")
+        self.assertEqual(router["temperature"]["when_out_of_range"]["when_out_of_range"],2)
+        deep["noise_router"]["depth"]="example:wrong"
+        with self.assertRaisesRegex(ValueError,"deep climate"):
+            gen.lithosphere_settings(deep,upper)
+
     def test_exact_blend_structure(self):
         i,t=self.settings()
         before=copy.deepcopy((i,t))
