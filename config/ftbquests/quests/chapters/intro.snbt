@@ -3,12 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "intro"
 	group: "544D101000000000"
-	icon: { id: "minecraft:oak_log" }
+	icon: { id: "minecraft:nether_star" }
 	id: "544D4D1000000001"
 	images: [
-		{ image: "minecraft:textures/item/book.png", x: -3.0d, y: -13.0d, width: 2.5d, height: 2.5d },
-		{ image: "minecraft:textures/item/iron_pickaxe.png", x: 8.0d, y: 16.0d, width: 2.5d, height: 2.5d },
-		{ image: "minecraft:textures/item/ender_eye.png", x: 6.0d, y: -13.0d, width: 2.5d, height: 2.5d }
+		{ image: "minecraft:textures/item/bread.png", x: -16.0d, y: -11.0d, width: 2.5d, height: 2.5d },
+		{ image: "minecraft:textures/item/book.png", x: -16.0d, y: -2.0d, width: 2.5d, height: 2.5d },
+		{ image: "minecraft:textures/item/amethyst_shard.png", x: -16.0d, y: 7.0d, width: 2.5d, height: 2.5d },
+		{ image: "minecraft:textures/item/diamond.png", x: 11.0d, y: -7.0d, width: 2.5d, height: 2.5d }
 	]
 	order_index: 0
 	progression_mode: "flexible"
@@ -16,312 +17,347 @@
 	quests: [
 		{
 			id: "544D301000100001"
-			icon: { id: "minecraft:enchanted_book" }
+			icon: { id: "minecraft:nether_star" }
 			optional: true
 			shape: "gear"
-			size: 1.7d
+			size: 1.6d
 			rewards: [
-				{ id: "544D601000100001", type: "xp", xp: 5 }
-				{ id: "544D701000100002", type: "item", item: { id: "enigmaticlegacyplus:unwitnessed_amulet", count: 1 }, count: 1 }
-				{ id: "544D701000100003", type: "item", item: { id: "enigmaticlegacyplus:cursed_ring", count: 1 }, count: 1 }
+				{ id: "544D601000100001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D701000100002", type: "item", item: { id: "enigmaticlegacyplus:unwitnessed_amulet", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D701000100003", type: "item", item: { id: "enigmaticlegacyplus:cursed_ring", count: 1 }, count: 1, team_reward: false, exclude_from_claim_all: true }
 			]
 			tasks: [
 				{ id: "544D401000100001", type: "checkmark" }
 			]
-			x: -16.0d
+			x: -12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D502000200000"
+			icon: { id: "minecraft:iron_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D602000200001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D702000200002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D802000200000", type: "checkmark" }
+			]
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D820100000001"
+			icon: { id: "minecraft:feather" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000001", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D820100000002"
+			icon: { id: "minecraft:experience_bottle" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D820100000003"
+			icon: { id: "minecraft:copper_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000003", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000003", type: "checkmark" }
+			]
+			x: -12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D502001000000"
+			icon: { id: "minecraft:emerald" }
+			optional: true
+			rewards: [
+				{ id: "544D602001000001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D702001000002", type: "item", item: { id: "minecraft:clock", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D802001000000", type: "checkmark" }
+			]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D820100000004"
+			icon: { id: "minecraft:oak_sign" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000004", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000004", type: "checkmark" }
+			]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D502000800000"
+			icon: { id: "minecraft:gold_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D602000800001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D702000800002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D802000800000", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D820100000005"
+			icon: { id: "ars_elemental:curio_bag" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D701000200003", type: "item", item: { id: "ars_elemental:curio_bag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D820500000005", type: "command", command: "qshop currency give {p} coins 16", permission_level: 2, team_reward: false, icon: { id: "tmm:coin" } }
+			]
+			tasks: [
+				{ id: "544D820200000005", type: "checkmark" }
+			]
+			x: -12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D820100000006"
+			icon: { id: "minecraft:player_head" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000006", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000006", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D820100000007"
+			icon: { id: "minecraft:shield" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 6, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000007", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D820100000008"
+			icon: { id: "minecraft:apple" }
+			optional: true
+			rewards: [
+				{ id: "544D820300000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820400000008", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D820200000008", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D820100000009"
+			icon: { id: "minecraft:writable_book" }
+			optional: true
+			shape: "hexagon"
+			size: 1.6d
+			rewards: [
+				{ id: "544D820300000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820500000009", type: "command", command: "advancement grant @s only tmm:tutorial_skip coach", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "minecraft:writable_book" }, tags: ["tmm_skip"] }
+			]
+			tasks: [
+				{ id: "544D820200000009", type: "checkmark" }
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			id: "544D82010000000A"
+			icon: { id: "minecraft:iron_sword" }
+			optional: true
+			shape: "hexagon"
+			size: 1.6d
+			rewards: [
+				{ id: "544D82030000000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D82050000000A", type: "command", command: "advancement grant @s only tmm:tutorial_skip ready", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "minecraft:iron_sword" }, tags: ["tmm_skip"] }
+			]
+			tasks: [
+				{ id: "544D82020000000A", type: "checkmark" }
+			]
+			x: 6.0d
 			y: 0.0d
+		}
+		{
+			id: "544D309000100001"
+			icon: { id: "prefab:item_house" }
+			optional: true
+			shape: "octagon"
+			size: 1.6d
+			dependencies: ["544D820100000009", "544D82010000000A", "544D504001400000"]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{ id: "544D609000100001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D709000100001", type: "command", command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "prefab:item_house" } }
+				{ id: "544D7A0000000001", type: "choice", table_id: 6074645612811255810L, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D409000100001", type: "checkmark" }
+			]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			id: "544D502001500000"
+			icon: { id: "akashictome:tome" }
+			optional: true
+			shape: "gear"
+			size: 1.6d
+			rewards: [
+				{ id: "544D602001500001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D702001500002", type: "command", command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "akashictome:tome" } }
+			]
+			tasks: [
+				{ id: "544D802001500000", type: "checkmark" }
+			]
+			x: -12.0d
+			y: -11.0d
+		}
+		{
+			id: "544D82010000000B"
+			icon: { id: "comforts:sleeping_bag_blue" }
+			optional: true
+			rewards: [
+				{ id: "544D82030000000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D820600000001", type: "choice", table_id: 6074654434674081794L, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D82020000000B", type: "checkmark" }
+			]
+			x: -8.0d
+			y: -11.0d
 		}
 		{
 			id: "544D301000110001"
 			icon: { id: "minecraft:lever" }
 			optional: true
 			rewards: [
-				{ id: "544D601000110001", type: "xp", xp: 5 }
-				{ id: "544D701000110001", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D601000110001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D701000110001", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D401000110001", type: "checkmark" }
 			]
-			x: -16.0d
-			y: -8.0d
-		}
-
-		{
-			id: "544D309000100001"
-			icon: { id: "minecraft:iron_sword" }
-			optional: true
-			shape: "octagon"
-			size: 1.5d
-			rewards: [
-				{ id: "544D609000100001", type: "xp", xp: 5 }
-				{ id: "544D709000100001", type: "command", command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false }
-				{ id: "544D7A0000000001", type: "choice", table_id: 6074645612811255810L, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D409000100001", type: "checkmark" }
-			]
-			x: 12.0d
-			y: -8.0d
-		}
-		{
-			id: "544D4D1100000001"
-			icon: { id: "ars_elemental:curio_bag" }
-			rewards: [
-				{ id: "544D601000200001", type: "xp", xp: 10 }
-				{ id: "544D701000200003", type: "item", item: { id: "ars_elemental:curio_bag", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D4D1200000001", type: "item", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" } }
-			]
-			x: -12.0d
-			y: 0.0d
-		}
-		{
-			id: "544D501000300000"
-			icon: { id: "minecraft:crafting_table" }
-			dependencies: ["544D4D1100000001"]
-			shape: "hexagon"
-			size: 1.3d
-			rewards: [
-				{ id: "544D601000300001", type: "xp", xp: 10 }
-				{ id: "544D701000300002", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D801000300000", type: "item", item: { id: "minecraft:crafting_table", count: 1 } }
-			]
-			x: -8.0d
-			y: 0.0d
-		}
-		{
-			id: "544D501000400000"
-			icon: { id: "minecraft:wooden_pickaxe" }
-			optional: true
-			dependencies: ["544D501000300000"]
-			rewards: [
-				{ id: "544D601000400001", type: "xp", xp: 10 }
-				{ id: "544D701000400002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D801000400000", type: "item", item: { id: "minecraft:wooden_pickaxe", count: 1 } }
-			]
-			x: -8.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501000500000"
-			icon: { id: "minecraft:cobblestone" }
-			optional: true
-			dependencies: ["544D501000400000"]
-			rewards: [
-				{ id: "544D601000500001", type: "xp", xp: 15 }
-				{ id: "544D701000500002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
-			]
-			tasks: [
-				{ id: "544D801000500000", type: "item", item: { id: "minecraft:cobblestone", count: 1 }, count: 16L }
-			]
 			x: -4.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501000600000"
-			icon: { id: "minecraft:stone_pickaxe" }
-			optional: true
-			dependencies: ["544D501000500000"]
-			rewards: [
-				{ id: "544D601000600001", type: "xp", xp: 15 }
-				{ id: "544D701000600002", type: "item", item: { id: "minecraft:cooked_porkchop", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D801000600000", type: "item", item: { id: "minecraft:stone_pickaxe", count: 1 } }
-			]
-			x: 0.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501000700000"
-			icon: { id: "minecraft:chest" }
-			optional: true
-			dependencies: ["544D501000300000"]
-			rewards: [
-				{ id: "544D601000700001", type: "xp", xp: 15 }
-				{ id: "544D701000700002", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D801000700000", type: "item", item: { id: "minecraft:chest", count: 1 } }
-			]
-			x: -12.0d
-			y: 12.0d
-		}
-		{
-			id: "544D501000800000"
-			icon: { id: "minecraft:furnace" }
-			optional: true
-			dependencies: ["544D501000500000"]
-			rewards: [
-				{ id: "544D601000800001", type: "xp", xp: 20 }
-				{ id: "544D701000800002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 3 }
-			]
-			tasks: [
-				{ id: "544D801000800000", type: "item", item: { id: "minecraft:furnace", count: 1 } }
-			]
-			x: -4.0d
-			y: 12.0d
-		}
-		{
-			id: "544D501000900000"
-			icon: { id: "minecraft:raw_iron" }
-			optional: true
-			dependencies: ["544D501000600000"]
-			rewards: [
-				{ id: "544D601000900001", type: "xp", xp: 25 }
-				{ id: "544D701000900002", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 3 }
-			]
-			tasks: [
-				{ id: "544D801000900000", type: "item", item: { id: "minecraft:raw_iron", count: 1 }, count: 3L }
-			]
-			x: 4.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501000A00000"
-			icon: { id: "minecraft:iron_pickaxe" }
-			optional: true
-			dependencies: ["544D501000900000"]
-			rewards: [
-				{ id: "544D601000A00001", type: "xp", xp: 30 }
-				{ id: "544D701000A00002", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D801000A00000", type: "item", item: { id: "minecraft:iron_pickaxe", count: 1 } }
-			]
-			x: 8.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501000B00000"
-			icon: { id: "minecraft:book" }
-			optional: true
-			dependencies: ["544D501000300000"]
-			rewards: [
-				{ id: "544D601000B00001", type: "xp", xp: 15 }
-				{ id: "544D701000B00002", type: "item", item: { id: "minecraft:lapis_lazuli", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D801000B00000", type: "item", item: { id: "minecraft:book", count: 1 } }
-			]
-			x: -8.0d
-			y: -8.0d
-		}
-		{
-			id: "544D501000C00000"
-			icon: { id: "minecraft:bookshelf" }
-			dependencies: ["544D501000B00000"]
-			optional: true
-			rewards: [
-				{ id: "544D601000C00001", type: "xp", xp: 20 }
-				{ id: "544D701000C00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D801000C00000", type: "item", item: { id: "minecraft:bookshelf", count: 1 } }
-			]
-			x: -4.0d
-			y: -8.0d
+			y: -11.0d
 		}
 		{
 			id: "544D501000D00000"
-			icon: { id: "minecraft:amethyst_shard" }
-			dependencies: ["544D501000300000"]
+			icon: { id: "ars_nouveau:novice_spell_book" }
 			optional: true
 			shape: "hexagon"
 			size: 1.6d
 			rewards: [
-				{ id: "544D601000D00001", type: "xp", xp: 20 }
-				{ id: "544D701000D00002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 2 }
+				{ id: "544D601000D00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701000D00002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000D00000", type: "checkmark" }
 			]
-			x: -4.0d
-			y: 0.0d
+			x: -12.0d
+			y: 7.0d
 		}
 		{
 			id: "544D501000E00000"
-			icon: { id: "minecraft:glowstone_dust" }
-			dependencies: ["544D501000D00000"]
+			icon: { id: "minecraft:blaze_powder" }
 			optional: true
+			dependencies: ["544D501000D00000"]
 			rewards: [
-				{ id: "544D601000E00001", type: "xp", xp: 20 }
-				{ id: "544D701000E00002", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 4 }
+				{ id: "544D601000E00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701000E00002", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000E00000", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -8.0d
+			y: 7.0d
 		}
 		{
 			id: "544D501000F00000"
-			icon: { id: "minecraft:enchanting_table" }
-			dependencies: ["544D501000E00000"]
+			icon: { id: "minecraft:amethyst_shard" }
 			optional: true
-			shape: "hexagon"
-			size: 1.5d
+			dependencies: ["544D501000E00000"]
 			rewards: [
-				{ id: "544D601000F00001", type: "xp", xp: 30 }
-				{ id: "544D701000F00002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2 }
+				{ id: "544D601000F00001", type: "xp", xp: 30, team_reward: false }
+				{ id: "544D701000F00002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000F00000", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 0.0d
-		}
-		{
-			id: "544D501001000000"
-			icon: { id: "minecraft:iron_chestplate" }
-			dependencies: ["544D501000A00000"]
-			optional: true
-			rewards: [
-				{ id: "544D601001000001", type: "xp", xp: 20 }
-				{ id: "544D701001000002", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 16 }
-			]
-			tasks: [
-				{ id: "544D801001000000", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 } }
-			]
-			x: 12.0d
-			y: 12.0d
-		}
-		{
-			id: "544D501001100000"
-			icon: { id: "minecraft:filled_map" }
-			dependencies: ["544D501000D00000"]
-			optional: true
-			rewards: [
-				{ id: "544D601001100001", type: "xp", xp: 25 }
-				{ id: "544D701001100002", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4 }
-			]
-			tasks: [
-				{ id: "544D801001100000", type: "checkmark" }
-			]
-			x: 0.0d
-			y: -8.0d
+			x: -4.0d
+			y: 7.0d
 		}
 		{
 			id: "544D501001200000"
 			icon: { id: "minecraft:compass" }
-			dependencies: ["544D501000F00000"]
 			optional: true
-			shape: "octagon"
-			size: 1.7d
+			dependencies: ["544D501000F00000"]
 			rewards: [
-				{ id: "544D601001200001", type: "xp", xp: 30 }
-				{ id: "544D701001200002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1 }
+				{ id: "544D601001200001", type: "xp", xp: 30, team_reward: false }
+				{ id: "544D701001200002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
 			]
+			size: 1.5d
 			tasks: [
 				{ id: "544D801001200000", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "544D501001100000"
+			icon: { id: "minecraft:spyglass" }
+			optional: true
+			dependencies: ["544D501000D00000"]
+			rewards: [
+				{ id: "544D601001100001", type: "xp", xp: 25, team_reward: false }
+				{ id: "544D701001100002", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801001100000", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 11.0d
 		}
 	]
 }

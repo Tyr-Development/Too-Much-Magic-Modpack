@@ -45,8 +45,15 @@ def verify_pack_resource_retention(root=ROOT):
     if receipt.get("schema") != 1 or len(rows) != 29 or len({row["pack_path"] for row in rows}) != 29:
         raise ValueError("Missing or duplicate reviewed Economy pack resource retention evidence")
     indexed = {row["file"]: row for row in tomllib.loads((root / "index.toml").read_text())["files"]}
+    revisions = receipt.get("pack_revisions", {})
     for row in rows:
         path = row["pack_path"]
+        expected = row["donor_blob"]
+        if path in revisions:
+            revision = revisions[path]
+            if revision["replaces"] != expected or not path.startswith("kubejs/data/tmm/tags/item/shop/"):
+                raise ValueError("Mismatched Economy shop donor: " + path)
+            expected = revision["pack_blob"]
         if not path.startswith("kubejs/data/") or ".." in Path(path).parts:
             raise ValueError("Invalid retained pack resource path")
         file = root / path
@@ -54,7 +61,7 @@ def verify_pack_resource_retention(root=ROOT):
             raise ValueError("Missing retained Economy pack resource: " + path)
         data = file.read_bytes()
         lock = indexed.get(path, {})
-        if (git_blob_sha(data) != row["donor_blob"] or lock.get("metafile")
+        if (git_blob_sha(data) != expected or lock.get("metafile")
                 or lock.get("hash") != hashlib.sha256(data).hexdigest()):
             raise ValueError("Changed or unindexed retained Economy pack resource: " + path)
 

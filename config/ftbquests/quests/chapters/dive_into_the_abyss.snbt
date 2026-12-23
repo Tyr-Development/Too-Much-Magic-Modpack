@@ -1,0 +1,273 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "dive_into_the_abyss"
+	group: "544D104000000000"
+	icon: { id: "minecraft:sculk" }
+	id: "544D8C1601000000"
+	images: [
+		{
+			id: "544D8C1602000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 19
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1603000001"
+			icon: { id: "minecraft:sculk" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000001", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1604000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1603000002"
+			icon: { id: "wardentools:warden_heart" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000002", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1603000003"
+			icon: { id: "wardentools:wind_journal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1604000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1603000004"
+			icon: { id: "wardentools:abyss_diver" }
+			dependencies: ["544D8C1603000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000004", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000004", type: "item", item: { id: "wardentools:abyss_diver", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1603000005"
+			icon: { id: "wardentools:wind_whisperer" }
+			dependencies: ["544D8C1603000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000005", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1603000006"
+			icon: { id: "wardentools:deep_fragment" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000006", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000006", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1603000007"
+			icon: { id: "wardentools:crystal_resonator" }
+			dependencies: ["544D8C1603000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000007", type: "item", item: { id: "wardentools:crystal_resonator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1603000008"
+			icon: { id: "wardentools:citrine_fragment" }
+			dependencies: ["544D8C1603000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000008", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1603000009"
+			icon: { id: "wardentools:radiance_catalyst" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000009", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000009", type: "item", item: { id: "wardentools:radiance_catalyst", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C160300000A"
+			icon: { id: "wardentools:pure_vessel" }
+			dependencies: ["544D8C1603000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C160500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C160600000A", type: "item", item: { id: "minecraft:oak_slab", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C160400000A", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C160300000B"
+			icon: { id: "wardentools:protector_heart" }
+			dependencies: ["544D8C160300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C160500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C160600000B", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C160400000B", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C160300000C"
+			icon: { id: "wardentools:noctilure_treat" }
+			optional: true
+			rewards: [
+				{ id: "544D8C160500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C160600000C", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C160400000C", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C160300000D"
+			icon: { id: "wardentools:radiant_staff" }
+			optional: true
+			rewards: [
+				{ id: "544D8C160500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C160600000D", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C160400000D", type: "item", item: { id: "wardentools:radiant_staff", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C160300000E"
+			icon: { id: "wardentools:dysfunctionning_catalyst" }
+			optional: true
+			rewards: [
+				{ id: "544D8C160500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C160600000E", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C160400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C160300000F"
+			icon: { id: "wardentools:contagion_incarnation_skull" }
+			dependencies: ["544D8C160300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C160500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C160600000F", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C160400000F", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1603000010"
+			icon: { id: "wardentools:corrupted_essence" }
+			dependencies: ["544D8C160300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1605000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1606000010", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1604000010", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+}

@@ -1273,14 +1273,14 @@
       "id": "jei",
       "name": "Just Enough Items",
       "category": "qol",
-      "desired": false,
+      "desired": true,
       "version": "jei-1.21.1-neoforge-19.64.0.455",
       "release_status": "verified_release",
-      "source": "https://modrinth.com/mod/u6dRKJwZ",
-      "enabled_in_pack": false,
-      "dependencies_verified": false,
+      "source": "https://modrinth.com/mod/jei/version/iv3KiVkE",
+      "enabled_in_pack": true,
+      "dependencies_verified": true,
       "packwiz_slug": "jei",
-      "note": "Pinned stable upstream release instead of the B2 preexisting beta, to honor no-beta gameplay policy. Owner-approved #593 EMI-only trial: retired from active roster (not deleted from historical catalog); retain prior tested rollback. JER ore/loot information replacement deferred until C17."
+      "note": "Owner-approved #1121. Stable JEI on both sides provides native plugins and server transfer for EMI 1.1.24 via bundled JEMI. NeoForge >=21.1.238 and bundled mezz_config 0.6.6 verified. Keep JER, JEP and TMRV out. Compare TMRV Updated separately after the first run."
     },
     {
       "id": "just-enough-resources-jer",
@@ -3351,7 +3351,7 @@
       "enabled_in_pack": true,
       "dependencies_verified": false,
       "packwiz_slug": "emi",
-      "note": "Owner-approved #593 EMI-only trial. Exact official binary downloaded, provider hash verified and top-level native metadata inspected in run 45550178507. Native NeoForge requirement met; both sides to enable optional server features. Client C17, category duplication and reverse-dependency acceptance pending."
+      "note": "Retained from #593 alongside the #1121 JEMI bridge. Exact official binary downloaded, provider hash verified and top-level native metadata inspected in run 45550178507. Native NeoForge requirement met; both sides to enable optional server features. Client C17, category duplication and reverse-dependency acceptance pending."
     },
     {
       "id": "extra-mod-integrations",
@@ -3364,7 +3364,7 @@
       "enabled_in_pack": true,
       "dependencies_verified": false,
       "packwiz_slug": "extra-mod-integrations",
-      "note": "Owner-approved #593 EMI-only trial. Exact official binary downloaded, provider hash verified and top-level native metadata inspected in run 45550178507. Client-only all-in-one addon; nested compatibility modules checked in candidate CI. Client C17, category duplication and reverse-dependency acceptance pending."
+      "note": "Retained from #593 alongside the #1121 JEMI bridge. Exact official binary downloaded, provider hash verified and top-level native metadata inspected in run 45550178507. Client-only all-in-one addon; nested compatibility modules checked in candidate CI. Client C17, category duplication and reverse-dependency acceptance pending."
     },
     {
       "id": "emisemble",
@@ -3377,7 +3377,7 @@
       "enabled_in_pack": true,
       "dependencies_verified": false,
       "packwiz_slug": "emisemble",
-      "note": "Owner-approved #593 EMI-only trial. Exact official binary downloaded, provider hash verified and top-level native metadata inspected in run 45550178507. CurseForge bytes match publisher GitHub v1.2.1 SHA256; native requires NeoForge >=21.1.265. Client-only. Client C17, category duplication and reverse-dependency acceptance pending."
+      "note": "Retained from #593 alongside the #1121 JEMI bridge. Exact official binary downloaded, provider hash verified and top-level native metadata inspected in run 45550178507. CurseForge bytes match publisher GitHub v1.2.1 SHA256; native requires NeoForge >=21.1.265. Client-only. Client C17, category duplication and reverse-dependency acceptance pending."
     },
     {
       "id": "lets-do-bakery",

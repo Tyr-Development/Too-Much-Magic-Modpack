@@ -1,0 +1,257 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_end"
+	group: "544D104000000000"
+	icon: { id: "minecraft:ender_eye" }
+	id: "544D8C0F01000000"
+	images: [
+		{
+			id: "544D8C0F02000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 12
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C0F03000001"
+			icon: { id: "minecraft:ender_eye" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000001", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C0F04000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0F03000002"
+			icon: { id: "minecraft:dragon_breath" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000002", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0F03000003"
+			icon: { id: "minecraft:shulker_shell" }
+			dependencies: ["544D8C0F03000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000003", type: "item", item: { id: "minecraft:yellow_concrete", count: 1 }, count: 16, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0F03000004"
+			icon: { id: "betterend:amber_gem" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000004", type: "item", item: { id: "minecraft:purple_stained_glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0F04000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0F03000005"
+			icon: { id: "betterend:thallasium_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000005", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000005", type: "item", item: { id: "betterend:thallasium_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0F03000006"
+			icon: { id: "betterend:end_stone_smelter" }
+			dependencies: ["544D8C0F03000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000006", type: "item", item: { id: "minecraft:coal_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000006", type: "item", item: { id: "betterend:end_stone_smelter", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0F03000007"
+			icon: { id: "betterend:terminite_ingot" }
+			dependencies: ["544D8C0F03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000007", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000007", type: "item", item: { id: "betterend:terminite_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0F03000008"
+			icon: { id: "betterend:aeternium_ingot" }
+			dependencies: ["544D8C0F03000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000008", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000008", type: "item", item: { id: "betterend:aeternium_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0F03000009"
+			icon: { id: "betterend:hydralux_petal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F06000009", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F04000009", type: "item", item: { id: "betterend:hydralux_petal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0F0300000A"
+			icon: { id: "betterend:infusion_pedestal" }
+			dependencies: ["544D8C0F03000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F0600000A", type: "item", item: { id: "minecraft:end_stone_bricks", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F0400000A", type: "item", item: { id: "betterend:infusion_pedestal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0F0300000B"
+			icon: { id: "betterend:ender_dust" }
+			dependencies: ["544D8C0F0300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F0600000B", type: "item", item: { id: "minecraft:blue_dye", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F0400000B", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0F0300000C"
+			icon: { id: "betterend:eternal_crystal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F0600000C", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F0400000C", type: "item", item: { id: "betterend:eternal_crystal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0F0300000D"
+			icon: { id: "minecraft:ender_eye" }
+			dependencies: ["544D8C0F0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0F0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F0600000D", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0F0400000D", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0F0300000E"
+			icon: { id: "betterend:silk_moth_hive" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F0600000E", type: "item", item: { id: "minecraft:shears", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0F0400000E", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0F0300000F"
+			icon: { id: "minecraft:elytra" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0F0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0F0600000F", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0F0400000F", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+}

@@ -3,7 +3,7 @@
   "project": "Too Much Magic",
   "minecraft": "1.21.1",
   "loader": "NeoForge",
-  "updated": "2026-11-14",
+  "updated": "2026-12-22",
   "policy": {
     "planned": "Approved or proposed goal only; no runtime assertion",
     "in_progress": "Implementation or review actively underway; no runtime assertion",
@@ -119,46 +119,46 @@
       "id": "quests.starter_path",
       "area": "Introduction and quests",
       "title": "Starter choice branching and no duplicate claims",
-      "state": "player_partial",
-      "acceptance": "Choose each option, receive exactly one reward, persist across logout/death; test multiplayer and Claim All",
-      "source": "docs/USER-TEST-LEDGER-2026-11-14.md",
-      "evidence": "docs/USER-TEST-LEDGER-2026-11-14.md"
+      "state": "source_ready",
+      "acceptance": "Check personal Welcome choices and one home after graduation. Retry a full inventory. Test teammates, relog, death and Claim All.",
+      "source": "docs/qa/LIVE-TEST-INCLUSION-REGISTER.md",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874"
     },
     {
       "id": "quests.starter_items",
       "area": "Introduction and quests",
-      "title": "Akashic Tome, 2 cooked beef and Improvable access",
+      "title": "Akashic Tome, two steaks, sleeping bag choice and Improvable access",
       "state": "source_ready",
-      "acceptance": "Exactly once per player; survives relogs; no extra copies on old worlds, death or multiplayer join",
-      "source": "docs/USER-TEST-LEDGER-2026-11-14.md",
-      "evidence": ""
+      "acceptance": "Claim supplies and choose a color independently. Preserve old food, Tome and white bag receipts across upgrades, multiplayer, relog and death.",
+      "source": "docs/qa/LIVE-TEST-INCLUSION-REGISTER.md",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874"
     },
     {
       "id": "quests.pouch",
       "area": "Introduction and quests",
-      "title": "One-time first-log Trinkets Pouch",
-      "state": "player_partial",
-      "acceptance": "One pouch per player on first true log; not awarded again by quest claim, relog, or new inventory code",
-      "source": "docs/QUEST-DESIGN-RULES.md",
-      "evidence": ""
+      "title": "Your First Bag and Bundle slot budget",
+      "state": "source_ready",
+      "acceptance": "One personal Curio Bag and 16 coins in Information. Old log reward receipts prevent a second bag. No repeat on relog or team join.",
+      "source": "docs/qa/LIVE-TEST-INCLUSION-REGISTER.md",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874"
     },
     {
       "id": "quests.intro",
       "area": "Introduction and quests",
-      "title": "Getting Started beyond iron and optional first magic",
-      "state": "player_pass",
-      "acceptance": "New player reaches magic/farming/exploration choices without forcing a particular magic school",
-      "source": "docs/QUEST-CLIENT-QA-FIX.md",
-      "evidence": "docs/USER-TEST-LEDGER-2026-11-14.md"
+      "title": "Information, optional Vanilla through Diamond and first magic",
+      "state": "source_ready",
+      "acceptance": "Start magic independently. Either skip order ends Newbie on the second personal check. Diamond allows personal graduation without either skip. No tutorial reward windfall.",
+      "source": "docs/qa/LIVE-TEST-INCLUSION-REGISTER.md",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874"
     },
     {
       "id": "quests.magic",
       "area": "Introduction and quests",
       "title": "Complete original magic-school quest lines",
       "state": "source_ready",
-      "acceptance": "Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school",
+      "acceptance": "Check every installed school for accurate tasks, links, guide access and meaningful rewards",
       "source": "manifest/quest_chapters.json",
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1126"
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "quests.evilcraft",
@@ -182,10 +182,10 @@
       "id": "quests.combat",
       "area": "Introduction and quests",
       "title": "Exploration and Combat boss progression quests",
-      "state": "planned",
+      "state": "in_progress",
       "acceptance": "Meaningful ordered navigation through structures and bosses; no quest grants gated materials on claim",
       "source": "docs/QUEST-ARCHITECTURE.md",
-      "evidence": ""
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "quests.rewards",
@@ -209,19 +209,19 @@
       "id": "quests.detection",
       "area": "Introduction and quests",
       "title": "Task completion/consumption and quest reward delivery",
-      "state": "player_partial",
+      "state": "source_ready",
       "acceptance": "Test every kind of task, multiple claims, xp and item rewards, consumption and team ownership",
       "source": "docs/USER-TEST-LEDGER-2026-11-14.md",
-      "evidence": ""
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "quests.tooltip",
       "area": "Introduction and quests",
-      "title": "Sensible icons/links/client experience for 45 chapters",
-      "state": "player_partial",
+      "title": "Sensible icons, links and controls across the questbook",
+      "state": "source_ready",
       "acceptance": "No obscured labels, overlapping lines, broken guides, bogus translations or unreadable reward controls",
       "source": "docs/QUEST-CLIENT-QA-FIX.md",
-      "evidence": ""
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "shop.button",
@@ -253,19 +253,19 @@
     {
       "id": "shop.catalog",
       "area": "Shop and economy",
-      "title": "Useful supplies, magic materials, artifacts and food",
-      "state": "server_smoked",
-      "acceptance": "All five categories and every entry use actual item IDs; prices and delivery verified in UI",
+      "title": "Adventurers’ Shop tabs and wholesale lots",
+      "state": "source_ready",
+      "acceptance": "Buy gear and sell full raw stacks, including modded goods. Confirm fixed scrolls, component offers, day and week refresh, no ordinary artifact or relic trade.",
       "source": "manifest/quest_shop_catalog.json",
       "evidence": ""
     },
     {
       "id": "shop.ores",
       "area": "Shop and economy",
-      "title": "Vanilla ore block market entries",
+      "title": "Prospector’s Supplies and gemstone returns",
       "state": "source_ready",
-      "acceptance": "All 18 ore listings appear, deliver correct ore, prices cannot print net-positive currency with Fortune",
-      "source": "manifest/integration-sources.json",
+      "acceptance": "Check actual ore charges and mineral payouts, End gate and mining yields. Standard single-drop gems first have positive expected shop returns at Fortune IX.",
+      "source": "manifest/adventurer-shop-policy.json",
       "evidence": ""
     },
     {

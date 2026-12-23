@@ -13,6 +13,11 @@ permissions:
   contents: read
 jobs:
   local-router:
+    strategy:
+      matrix:
+        profile: [terrain, companions]
+    env:
+      TRIAL_PROFILE: ${{ matrix.profile }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -51,7 +56,10 @@ jobs:
           for jar in (root / "infinity-providers").glob("*.jar"):
               if not jar.name.startswith(("tectonic-", "lithosphere-")):
                   shutil.copyfile(jar, trial/jar.name)
+          companions = os.environ["TRIAL_PROFILE"] == "companions"
           for file in pathlib.Path("docs/qa/trials/lithosphere").glob("*.pw.toml"):
+              if not companions and file.name != "lithosphere.pw.toml":
+                  continue
               pin = tomllib.loads(file.read_text())
               target, source = pin["filename"], pin["download"]
               assert pathlib.Path(target).name == target and target.endswith(".jar") and pin["side"] == "both"
@@ -60,13 +68,13 @@ jobs:
                   data = stream.read(80_000_001)
               assert len(data) <= 80_000_000 and hashlib.new(source["hash-format"],data).hexdigest() == source["hash"]
               (trial/target).write_bytes(data)
-          assert len(list(trial.glob("*.jar"))) == 7
+          assert len(list(trial.glob("*.jar"))) == (7 if companions else 5)
           PY
           python3 scripts/generate_infinity_compat.py --mods "$RUNNER_TEMP/trial-inputs" --contract docs/qa/trials/lithosphere/infinity-compat.json
       - uses: actions/checkout@v4
         with:
           repository: Tyr-Development/Tyr-Utilities
-          ref: 93b97ae7c202e7acc72257d5e6c28cbcf6329205
+          ref: ea7c772a73a8cf270a3b781d6d5aa821a28634a1
           path: trial-utilities
           persist-credentials: false
       - uses: actions/setup-java@v4
@@ -77,6 +85,6 @@ jobs:
         with:
           gradle-version: '9.2.1'
           cache-read-only: true
-      - name: Load seven trial providers in an isolated NeoForge unit test (no server)
+      - name: Load selected trial providers in an isolated NeoForge unit test (no server)
         run: |
           gradle --no-daemon -p trial-utilities -I "$GITHUB_WORKSPACE/tests/fixtures/worldgen/lithosphere/trial.gradle" test --tests '*NativeTrialTest'

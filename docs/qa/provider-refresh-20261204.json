@@ -1913,7 +1913,7 @@
         "tyr_progression:curious_scroll_transmutation_tablet"
       ]
     },
-    "shop_tags": "17/17 copied byte-identical additive tags; final release must reconcile any upstream duplicate contributions; no pricing change or active feature donor merge.",
+    "shop_tags": "17 additive tags were imported unchanged in the initial cutover. #523 revises four pack copies, explicitly replacing food and animal product membership, and adds the pack-owned monster drops tag. See the preserved donor and successor blob evidence.",
     "emc_residual": "#954 retained pack-only donor; reconcile with current exact owner scope",
     "shop_tag_receipts": [
       {
@@ -1933,16 +1933,20 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/food.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/buy/food.json",
-        "blob": "645a58d8ec17571049a6138f6ef489166388d5a4",
-        "hash": "675de5d04db38e87e105bf15bbf46ea06e439c8f821c723bb8a814f7472981de",
-        "entries": 36
+        "blob": "56f6e3426d2ace5f1837725aff95533515f415b9",
+        "hash": "a4ae372db635f60ecbc6bf1a4846032c9e25165d9d2a1b08dee88bab8b438a14",
+        "entries": 132,
+        "donor_blob": "645a58d8ec17571049a6138f6ef489166388d5a4",
+        "replace": true
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/iron_gear.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/buy/iron_gear.json",
-        "blob": "15da1bc393771c70ffe931bb5d9f48ce5b16979b",
-        "hash": "457172906ae1cc66916adf606ebd11a0c94025e206f4f59524f430886056954b",
-        "entries": 7
+        "blob": "50bf1cab9e44f6f5dfe43b3b20b0ed14191fdfd3",
+        "hash": "d60a33ffb4f263f2a1b031f782fdc63ba85892dc9c106204ebfb54f47bd5a07b",
+        "entries": 9,
+        "donor_blob": "15da1bc393771c70ffe931bb5d9f48ce5b16979b",
+        "replace": false
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/ores.json",
@@ -1996,9 +2000,11 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/eligible/overworld.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/eligible/overworld.json",
-        "blob": "81b75d83714f10812b5d423fecba2ade589158a4",
-        "hash": "e3c29eb0446768075f701c4386c5961be47f18858854c95aac33c271fad95127",
-        "entries": 148
+        "blob": "7a5ae99cb0fb44f04b79e4a9fb8bd6122bf924bf",
+        "hash": "170301775b2e4fa044b2cfe5401385dc3f9de8da0808ef3a77f98a1fa7d81048",
+        "entries": 150,
+        "donor_blob": "81b75d83714f10812b5d423fecba2ade589158a4",
+        "replace": false
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/excluded.json",
@@ -2010,9 +2016,11 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/sell/animal_products.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/sell/animal_products.json",
-        "blob": "44ee5a821818693f55c86007624b931576bb1429",
-        "hash": "f70cd4d6efcd62ffa712975e3729ee627bef4a151f0860f00635c3d4cf587367",
-        "entries": 27
+        "blob": "818942496a3be7d16ec0eb0f627883760f0bf650",
+        "hash": "625ef2efd608ae80c06bce64c972eb0cf49905ab57572ad0f4fba6a1dab56139",
+        "entries": 18,
+        "donor_blob": "44ee5a821818693f55c86007624b931576bb1429",
+        "replace": true
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/sell/gems.json",
@@ -2034,6 +2042,14 @@
         "blob": "f59e17c7a2176c42cb939407758374470a2fa922",
         "hash": "d34083edf46c2b8c7925243ab1214e00e341f8a6269fc52918bc02acbc1754e1",
         "entries": 14
+      },
+      {
+        "path": "kubejs/data/tmm/tags/item/shop/sell/monster_drops.json",
+        "source": "TMM #523",
+        "blob": "68910ed0a47d3a064df641be53d958b06a0a2303",
+        "hash": "60e7357d3cf460619b284c11f529de60d61cc8304a4f7a6a0b3aa3aa154beb04",
+        "entries": 7,
+        "replace": false
       }
     ],
     "curious_layout": {

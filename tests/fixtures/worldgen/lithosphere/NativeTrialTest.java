@@ -33,13 +33,25 @@ public final class NativeTrialTest {
 
     @Test void trial() throws Exception {
         var mods=ModList.get();
-        for(String id:List.of("infinity_cave","mr_lithosphere","lithostitched","alexscaves","codxlib","vanillabackport","platform"))
+        for(String id:List.of("infinity_cave","mr_lithosphere","lithostitched","alexscaves","codxlib"))
             assertTrue(mods.isLoaded(id),id);
         assertFalse(mods.isLoaded("tectonic"));
-        var pearl=Class.forName("com.blackgear.vanillabackport.common.api.modules.ender_pearl_persistance.EnderPearlLoaderModule");
+        boolean companions = "companions".equals(System.getenv("TRIAL_PROFILE"));
+        assertEquals(companions,mods.isLoaded("vanillabackport"));
+        assertEquals(companions,mods.isLoaded("platform"));
         Path config=FMLPaths.CONFIGDIR.get().resolve(InfinityRouterPack.CONFIG);
         Files.createDirectories(config.getParent());
         Files.copy(Path.of(System.getProperty("trial.contract")),config);
+        try {
+            if (companions) checkCompanions();
+            for(int attempt=0;attempt<2;attempt++) verify();
+        } finally {
+            Files.delete(config);
+        }
+    }
+
+    private void checkCompanions() throws Exception {
+        var pearl=Class.forName("com.blackgear.vanillabackport.common.api.modules.ender_pearl_persistance.EnderPearlLoaderModule");
         // Keep the loader's other COMMON configs intact for registry loading.
         ModConfigSpec.BooleanValue tickets=CompatibilityConfig.SPEC.getValues().get("disableBackportPearlTickets");
         ModConfigSpec.BooleanValue tooltips=CompatibilityConfig.SPEC.getValues().get("inventoryBookFix");
@@ -58,11 +70,9 @@ public final class NativeTrialTest {
             assertTrue(CompatibilityConfig.disableBackportPearlTickets());
             assertEquals(40L,place.invoke(null,null,chunk));
             System.out.println("PEARL_SWITCH_PASS enabled returns 40 without chunk access, disabled reaches provider");
-            for(int attempt=0;attempt<2;attempt++) verify();
         } finally {
             tickets.set(previousTickets);
             tooltips.set(previousTooltips);
-            Files.delete(config);
         }
     }
 
@@ -83,6 +93,7 @@ public final class NativeTrialTest {
             var stem = access.lookupOrThrow(Registries.LEVEL_STEM).getOrThrow(LevelStem.OVERWORLD).value();
             assertEquals(-128,stem.type().value().minY());
             assertEquals(640,stem.type().value().height());
+            assertEquals(640,stem.type().value().logicalHeight());
             var generator = assertInstanceOf(NoiseBasedChunkGenerator.class,stem.generator());
             assertEquals(net.minecraft.resources.ResourceKey.create(Registries.NOISE_SETTINGS,ResourceLocation.parse("infinity_cave:overworld")),generator.generatorSettings().unwrapKey().orElseThrow());
             var settings = generator.generatorSettings().value();
@@ -110,7 +121,7 @@ public final class NativeTrialTest {
                 for(int y:new int[]{-120,-65,-64,-56,-48,64,320,511})
                     assertTrue(Double.isFinite(router.finalDensity().compute(new DensityFunction.SinglePointContext(37,y,-71))));
             }
-            System.out.println("TMM_TRIAL_PASS native bounds, cave biomes, picker, density and pearl transformation");
+            System.out.println("TMM_TRIAL_PASS native bounds, cave biomes, picker, density");
         }
     }
 }

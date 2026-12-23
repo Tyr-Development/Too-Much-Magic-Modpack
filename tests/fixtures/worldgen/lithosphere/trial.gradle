@@ -1,4 +1,4 @@
-// Add only the seven checked archives to the pinned Utilities unit-test process.
+// Add only the selected checked archives to the pinned Utilities unit-test process.
 gradle.beforeProject { project ->
     if (project.parent != null) return
     project.pluginManager.withPlugin('java') {

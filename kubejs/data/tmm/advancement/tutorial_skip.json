@@ -1,0 +1,9 @@
+{
+  "criteria": {
+    "coach": { "trigger": "minecraft:impossible" },
+    "ready": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [["coach"], ["ready"]],
+  "rewards": { "function": "tmm:rewards/tutorial_skip" },
+  "sends_telemetry_event": false
+}

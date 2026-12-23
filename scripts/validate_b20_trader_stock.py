@@ -56,7 +56,8 @@ def main():
                   "chosen.map(x => x.offer)", "data.putInt(", "B20 stock spawn handler registered"]:
         assert token in script, "Missing implementation contract: " + token
     assert "INK_COMMON.get()" not in script
-    assert script.index("tmmPurgeForbiddenTraderOffers(trader);") < script.index("const data = trader.getPersistentData();", script.index("EntityEvents.spawned('minecraft:wandering_trader'"))
+    handler = script[script.index("EntityEvents.spawned('minecraft:wandering_trader'"):]
+    assert handler.index("tmmPurgeForbiddenTraderOffers(trader);") < handler.index("trader.getPersistentData()")
     # Regression guard: never let the configured disallowed ID disappear from
     # both the runtime hard-denylist and policy silently.
     assert script.count("relics:ring_of_the_seven_deadly_sins") >= 1
