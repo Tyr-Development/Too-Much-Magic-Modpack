@@ -77,11 +77,12 @@ def verify_utilities_defaults(root, modules):
     Ordinary CI reports a held cutover. Strict QA refuses active duplicate
     legacy Economy ownership before authorized assembly.
     """
+    # Repository identity is checked by release_pins. Never skip config checks after a transfer.
     util = next((m for m in modules if m.get("mod_id") == "tmm_safe_spawn"
-                 and m.get("release", {}).get("repository") == "heatwaveqc/Tyr-Utilities"), None)
+                 and m.get("release")), None)
     if not util:
         return []
-    expected_flags = ["charmRecipe","charmRepair","evilcraftCapture","reliquaryCapture","goetySoulAbsorber","storageSafety","flaskProtection","qshopRegistryCodec"]
+    expected_flags = ["charmRecipe","charmRepair","evilcraftCapture","reliquaryCapture","goetySoulAbsorber","storageSafety","flaskProtection","qshopRegistryCodec","inventoryBookFix"]
     # The independently approved QA target owns the temporary feature toggle.
     # Absent override retains the normal enabled policy; reject invalid values.
     spawn_enabled = read_json(root / "manifest/next-qa-target.json").get("safe_spawn_enabled", True)
@@ -109,6 +110,8 @@ def verify_utilities_defaults(root, modules):
         if len(rows) != 1 or rows[0].get("metafile") or not path.is_file() or digest(path, "sha256") != rows[0]["hash"]:
             raise ValueError("Missing/stale Utilities pack resource: " + name)
     flags = tomllib.loads((root / common).read_text(encoding="utf-8"))
+    if "vanilla-backport" in read_json(root / "manifest/next-qa-target.json").get("required_mod_ids", []):
+        expected_flags.append("disableBackportPearlTickets")
     if set(flags) != set(expected_flags) or any(flags[k] is not True for k in expected_flags):
         raise ValueError("Utilities compatibility defaults do not preserve approved features")
     spawn = tomllib.loads((root / server).read_text(encoding="utf-8"))

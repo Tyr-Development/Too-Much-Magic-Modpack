@@ -55,7 +55,7 @@ class InventoryTest(unittest.TestCase):
                  "kubejs/data/tmm/tags/entity_type/replication_blacklist.json",
                  "kubejs/data/tmm/tags/item/non_nestable_embedded_containers.json",
                  "kubejs/data/tmm/tags/item/reference_backed_storage.json"]
-        if not any(m.get("mod_id") == "tmm_safe_spawn" and m.get("release", {}).get("repository") == "heatwaveqc/Tyr-Utilities" for m in modules):
+        if not any(m.get("mod_id") == "tmm_safe_spawn" and m.get("release") for m in modules):
             self.skipTest("No selected Utilities release")
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -77,9 +77,22 @@ class InventoryTest(unittest.TestCase):
                 (root / "index.toml").write_text('hash-format = "sha256"\n' + "\n".join(
                     f'[[files]]\nfile = "{name}"\nhash = "{hashlib.sha256((root/name).read_bytes()).hexdigest()}"\n'
                     for name in names))
+            common = root / names[0]
+            original = "".join(line for line in common.read_text().splitlines(keepends=True)
+                               if not line.strip().startswith("disableBackportPearlTickets"))
+            common.write_text(original)
             for target, enabled in (({}, True), ({"safe_spawn_enabled": True}, True), ({"safe_spawn_enabled": False}, False)):
                 set_case(target, enabled, enabled)
                 self.assertEqual(verify_utilities_defaults(root, modules), [])
+            backport = {"required_mod_ids": ["vanilla-backport"]}
+            set_case(backport, True, True)
+            with self.assertRaisesRegex(ValueError, "compatibility defaults"):
+                verify_utilities_defaults(root, modules)
+            with common.open("a") as config:
+                config.write("\ndisableBackportPearlTickets = true\n")
+            set_case(backport, True, True)
+            self.assertEqual(verify_utilities_defaults(root, modules), [])
+            common.write_text(original)
             for target, server, global_server, drift in (
                 ({}, False, False, False),
                 ({"safe_spawn_enabled": False}, True, False, False),
