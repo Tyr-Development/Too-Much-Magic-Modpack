@@ -188,5 +188,15 @@
     "grant": false,
     "automatic_upload": false,
     "free_build": false
-  }
+  },
+  "native_only": [
+    {
+      "id": "thaumaturges_cloister",
+      "source_dir": "thaumaturges-cloister-v1",
+      "generator": "build.py",
+      "filename": "thaumaturges_cloister.nbt",
+      "grant": false,
+      "addon_required": false
+    }
+  ]
 }

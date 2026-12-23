@@ -32,15 +32,19 @@ def require_safe_filename(value: str, suffix: str) -> str:
     return value
 
 
-def load_catalog() -> tuple[dict, list[dict]]:
+def load_catalog(*, native=False) -> tuple[dict, list[dict]]:
     obj = json.loads(CATALOG.read_text(encoding="utf-8"))
     if obj.get("schema") != 1 or obj.get("status") != "qa_preview_only":
         raise ValueError("Refusing non-QA catalog")
     homes = obj.get("custom_houses")
     if not isinstance(homes, list) or len(homes) != 18:
         raise ValueError("Exactly 18 custom homes required")
+    # Historical Custom Addon previews stay separate from new native-only houses.
+    previews = len(homes)
+    if native:
+        homes = homes + obj["native_only"]
     ids, filenames = set(), set()
-    for h in homes:
+    for index, h in enumerate(homes):
         name = require_safe_filename(h.get("filename"), ".nbt")
         source = h.get("source_dir")
         if not (isinstance(source, str) and source.endswith(("-v1", "-v2")) and Path(source).name == source and ".." not in source):
@@ -49,7 +53,7 @@ def load_catalog() -> tuple[dict, list[dict]]:
         if not (isinstance(generator, str) and Path(generator).name == generator
                 and generator.endswith((".py", ".mjs"))):
             raise ValueError(f"Unsafe generator: {generator!r}")
-        if h.get("grant") is not False or h.get("addon_required") is not True:
+        if h.get("grant") is not False or h.get("addon_required") is not (index < previews):
             raise ValueError(f"Unexpected entitlement in {h.get('id')}")
         if h["id"] in ids or name in filenames:
             raise ValueError("Duplicate home ID or NBT filename")
