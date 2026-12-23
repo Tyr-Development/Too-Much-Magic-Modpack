@@ -28,7 +28,7 @@ jobs:
       - name: Verify exact Packwiz root index, mod JAR roster and client-only pack metadata
         run: |
           python3 scripts/validate.py
-          python3 scripts/verify_qa_inventory.py --strict-target
+          python3 scripts/verify_qa_inventory.py --strict-pins
           python3 scripts/validate_integration_sources.py
       - name: Verify official publisher download exactly matches owner-supplied Aquamirae Nouveau digest
         run: python3 scripts/test_packwiz_single_publisher_download.py aquamirae-nouveau --side client
