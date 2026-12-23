@@ -5,7 +5,18 @@
 	group: "544D104000000000"
 	icon: { id: "minecraft:echo_shard" }
 	id: "544D204000200000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C1A02000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 34.0d
+			height: 34.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -15,15 +26,454 @@
 			icon: { id: "minecraft:echo_shard" }
 			optional: true
 			rewards: [
-				{ id: "544D904000200001", type: "xp", xp: 2 }
-				{ id: "544DA04000200002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D904000200001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA04000200002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D404000200001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -4.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C1A03000002"
+			icon: { id: "minecraft:sculk_sensor" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000002", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000002", type: "advancement", advancement: "deeperdarker:main/root", criterion: "" }
+			]
+			x: 0.0d
+			y: -14.0d
+		}
+		{
+			id: "544D8C1A03000003"
+			icon: { id: "minecraft:reinforced_deepslate" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000003", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000003", type: "advancement", advancement: "deeperdarker:main/find_ancient_city", criterion: "" }
+			]
+			x: 4.0d
+			y: -14.0d
+		}
+		{
+			id: "544D8C1A03000004"
+			icon: { id: "minecraft:sculk_shrieker" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000004", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000004", type: "advancement", advancement: "deeperdarker:main/kill_warden", criterion: "" }
+			]
+			x: 8.0d
+			y: -14.0d
+		}
+		{
+			id: "544D8C1A03000005"
+			icon: { id: "deeperdarker:heart_of_the_deep" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000005", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000005", type: "item", item: { id: "deeperdarker:heart_of_the_deep", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -14.0d
+		}
+		{
+			id: "544D8C1A03000006"
+			icon: { id: "deeperdarker:echo_log" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000006", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000006", type: "advancement", advancement: "deeperdarker:main/enter_otherside", criterion: "" }
+			]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C1A03000007"
+			icon: { id: "minecraft:compass" }
+			dependencies: ["544D8C1A03000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C1A03000008"
+			icon: { id: "deeperdarker:sculk_stone" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000008", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000008", type: "advancement", advancement: "deeperdarker:main/explore_otherside", criterion: "" }
+			]
+			x: 8.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C1A03000009"
+			icon: { id: "deeperdarker:echo_boat" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000009", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -10.0d
+		}
+		{
+			id: "544D8C1A0300000A"
+			icon: { id: "deeperdarker:ancient_compass" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600000A", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400000A", type: "item", item: { id: "deeperdarker:ancient_compass", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1A0300000B"
+			icon: { id: "deeperdarker:ancient_vase" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600000B", type: "item", item: { id: "minecraft:ladder", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A0400000B", type: "advancement", advancement: "deeperdarker:main/find_ancient_temple", criterion: "" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1A0300000C"
+			icon: { id: "deeperdarker:sculk_transmitter" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A0400000C", type: "advancement", advancement: "deeperdarker:main/obtain_sculk_transmitter", criterion: "" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1A0300000D"
+			icon: { id: "minecraft:barrel" }
+			dependencies: ["544D8C1A0300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600000D", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A0400000D", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1A0300000E"
+			icon: { id: "deeperdarker:reinforced_echo_shard" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600000E", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400000E", type: "advancement", advancement: "deeperdarker:main/obtain_reinforced_echo_shard", criterion: "" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1A0300000F"
+			icon: { id: "deeperdarker:warden_upgrade_smithing_template" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600000F", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400000F", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1A03000010"
+			icon: { id: "deeperdarker:warden_helmet" }
+			dependencies: ["544D8C1A0300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000010", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000010", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1A03000011"
+			icon: { id: "deeperdarker:warden_chestplate" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000011", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000011", type: "advancement", advancement: "deeperdarker:main/warden_armor", criterion: "" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1A03000012"
+			icon: { id: "deeperdarker:resonarium" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000012", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000012", type: "item", item: { id: "deeperdarker:resonarium", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C1A03000013"
+			icon: { id: "deeperdarker:resonarium_plate" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000013", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000013", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000013", type: "item", item: { id: "deeperdarker:resonarium_plate", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C1A03000014"
+			icon: { id: "deeperdarker:resonarium_upgrade_smithing_template" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000014", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000014", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000014", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C1A03000015"
+			icon: { id: "deeperdarker:resonarium_chestplate" }
+			dependencies: ["544D8C1A03000014"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000015", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000015", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000015", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C1A03000016"
+			icon: { id: "deeperdarker:sculk_bone" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000016", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000016", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000016", type: "item", item: { id: "deeperdarker:sculk_bone", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1A03000017"
+			icon: { id: "deeperdarker:soul_crystal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000017", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000017", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000017", type: "item", item: { id: "deeperdarker:soul_crystal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1A03000018"
+			icon: { id: "deeperdarker:sonorous_staff" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000018", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000018", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1A04000018", type: "advancement", advancement: "deeperdarker:main/obtain_sonorous_staff", criterion: "" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1A03000019"
+			icon: { id: "deeperdarker:soul_elytra" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A05000019", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A06000019", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A04000019", type: "item", item: { id: "deeperdarker:soul_elytra", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1A0300001A"
+			icon: { id: "deeperdarker:crystallized_amber" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500001A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600001A", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400001A", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "544D8C1A0300001B"
+			icon: { id: "deeperdarker:infested_sculk" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500001B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600001B", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400001B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			id: "544D8C1A0300001C"
+			icon: { id: "deeperdarker:sculk_jaw" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500001C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600001C", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400001C", type: "advancement", advancement: "deeperdarker:main/kill_all_sculk_mobs", criterion: "" }
+			]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			id: "544D8C1A0300001D"
+			icon: { id: "minecraft:potion" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500001D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600001D", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400001D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			id: "544D8C1A0300001E"
+			icon: { id: "deeperdarker:gleam_gel" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1A0500001E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1A0600001E", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1A0400001E", type: "item", item: { id: "deeperdarker:gleam_gel", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 14.0d
 		}
 	]
 }

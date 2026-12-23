@@ -42,6 +42,36 @@ class ConversionTests(unittest.TestCase):
             else: candidate['tileEntities'].append(outside)
             with self.subTest(kind=kind),self.assertRaisesRegex(ValueError,kind):
                 validate_construction_bounds(candidate)
+    def test_house_glass_substitution_is_scoped(self):
+        import json
+        names = ["minecraft:glass", "minecraft:red_stained_glass", "minecraft:glass_pane",
+                 "minecraft:blue_stained_glass_pane", "minecraft:tinted_glass",
+                 "neovitae:blood_stained_glass"]
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "windows.nbt"
+            n.File({
+                "DataVersion": n.Int(3955), "size": n.List[n.Int]([len(names), 2, 2]),
+                "palette": n.List[n.Compound]([{"Name": n.String(name)} for name in names]),
+                "blocks": n.List[n.Compound]([
+                    {"pos": n.List[n.Int]([x, 0, 0]), "state": n.Int(x)} for x in range(len(names))
+                ]),
+            }).save(path, gzipped=True)
+            clear = "crystalix:clear_crystalix_glass"
+            for enabled, expected in [(False, names), (True, [clear, clear] + names[2:])]:
+                data, _ = convert(path, "Workshop", 0, "north", crystalix_windows=enabled)
+                house = json.loads(gzip.decompress(data))
+                self.assertEqual(house["name"], "Workshop")
+                self.assertEqual([b["blockDomain"] + ":" + b["blockName"] for b in house["blocks"]], expected)
+                self.assertEqual(len(house["tileEntities"]), int(enabled))
+                if enabled:
+                    plain, stained = house["blocks"][:2]
+                    self.assertEqual(plain["properties"], [])
+                    self.assertEqual(stained["properties"], [{"name": "transparent", "value": "false"}])
+                    tile, = house["tileEntities"]
+                    self.assertEqual(tile["startingPosition"], stained["startingPosition"])
+                    self.assertEqual(n.parse_nbt(tile["entityNBTData"]),
+                                     n.parse_nbt('{id:"crystalix:glass_tile",color:11546150,x:1,y:0,z:0}'))
+
     def test_sparse_furnished(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"test.nbt"
@@ -56,6 +86,28 @@ class ConversionTests(unittest.TestCase):
             self.assertIn(b"Slot:0b",gzip.decompress(data))
 
 class StarterKitTests(unittest.TestCase):
+    def test_installed_stained_windows_keep_their_dye_colors(self):
+        import json
+        root = Path(__file__).resolve().parents[3]
+        frozen = json.loads((root / "docs/qa/bug059-native-house-bounds/preservation.json").read_text())
+        rgb = {"red": 0xB02E26, "purple": 0x8932B8, "orange": 0xF9801D,
+               "lime": 0x80C71F, "gray": 0x474F52, "cyan": 0x169C9C}
+        for house, source in frozen["houses"].items():
+            if "original_windows" not in source:
+                continue
+            with self.subTest(house=house):
+                path = root / "config/tyr_prefab" / source["metadata"]["file"]
+                asset = json.loads(gzip.decompress(path.read_bytes()))
+                colors = [rgb[name.removesuffix("_stained_glass")] for name, count in source["original_windows"]
+                          if name != "glass" for _ in range(count)]
+                tiles = [t for t in asset["tileEntities"] if t["entityDomain"] == "crystalix"]
+                for tile, color in zip(tiles, colors, strict=True):
+                    tag = n.parse_nbt(tile["entityNBTData"])
+                    self.assertEqual(tag["id"], "crystalix:glass_tile")
+                    self.assertIsInstance(tag["color"], n.Int)
+                    self.assertEqual(tag["color"], color)
+                    self.assertEqual(set(tag), {"id", "color", "x", "y", "z"})
+
     def test_equipment_is_the_only_change_to_frozen_houses(self):
         """Undo only the declared additions and recover the original BUG-059 digests."""
         import json
@@ -112,7 +164,9 @@ class StarterKitTests(unittest.TestCase):
                         tiles.remove(tile)
                     else:
                         tile["entityNBTData"] = data.snbt(compact=True)
-                self.assertEqual(preserved_content_digest(asset), frozen["tmm:" + name]["preserved_content_sha256"])
+                original = frozen["tmm:" + name]
+                self.assertEqual(preserved_content_digest(asset, original.get("original_windows")),
+                                 original["preserved_content_sha256"])
 
     def test_missing_or_occupied_container_rejected(self):
         from starter_kits import stock

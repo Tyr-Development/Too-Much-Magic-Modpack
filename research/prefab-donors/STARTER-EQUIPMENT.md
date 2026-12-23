@@ -4,6 +4,8 @@ A personal graduation grants one native blueprint. Read the focus labels in the 
 
 [Starter kits](starter-kits.json) specifies each addition by local XYZ, item ID and quantity. A named barrel uses an empty barrel block. The other entries extend authored chests. The empty list for Castaway’s Retreat preserves its stocked fishing kit byte for byte. Use the [current catalog](../../config/tyr_prefab/houses.json) for the installed names and the [choice manifest](../../manifest/starter_home_choices.json) for the quest labels.
 
+Full-block vanilla windows use unlit, solid clear Crystalix. Plain windows keep the transparent default. For stained windows, [Crystalix 3.0.3 selects the translucent colored texture](https://github.com/SathLabs/Crystalix/blob/83caab31c9336fa2c5a3dd189b16ad0811a72be9/src/generated/resources/assets/crystalix/blockstates/clear_crystalix_glass.json) with `transparent=false`. Each `crystalix:glass_tile` stores the original dye's RGB as an integer in `color`. Thin panes, Neo Vitae blood glass and the Lodge’s illuminated glass keep their original states. The preservation fixture records the original materials in block order. During C04 check the mixed plain and gray windows at Witch’s Manor, tint after relog, visibility, collision, night lighting and the Forge pane joins.
+
 ## Coverage and first action
 
 | House | What to try and what to earn |
@@ -23,6 +25,7 @@ A personal graduation grants one native blueprint. Read the focus labels in the 
 | Summoner’s Lodge | Make a basic Psi CAD at the assembler and convert the dust. Use the Occultism knife and flint and steel for tallow and Spirit Fire. Earn Third Eye. |
 | Sanguine Temple | Use Mahou Tsukai’s hammer and dagger. Neo Vitae begins at the installed Ara Vitae. Mine a Dark Gem and craft EvilCraft’s extractor. Einsargen shares the blood workshop provisionally. |
 | Spirit Shrine | Bring Refined Soulstone to the supplied iron and sticks for Malum’s Crude Scythe. Gaze shares the spirit altar. |
+| [Thaumaturge’s Cloister](design/thaumaturges-cloister-v1/README.md) | Join the two Wood Tables with Scribing Tools. Keep the spare set for notes. Discover crystals, dream and convert the shelf and workbench yourself. |
 | Witch’s Cottage | Collect fumes in fired Enchanted jars. Use the separate HerbalBrews kettle, stove and cauldron for tea and infusion. |
 | Witch’s Manor | Take fired Witchery jars to the iron oven and the bone needle to the taglock route. Forbidden Magic shares this start. Set up the east wing’s Hexerei cauldron with heat below it. |
 | Wizard’s Tower | Cast from the Ars Nouveau Novice Spell Book. The scribe’s table, imbuement chamber and two source jars support the base mod and its add-ons. |

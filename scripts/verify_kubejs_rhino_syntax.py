@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check KubeJS syntax with exact hash-pinned Rhino; optional isolated Reactive registration regression.
+"""Parse and exercise KubeJS callbacks with hash-pinned Rhino; optional isolated Reactive registration regression.
 
 Run locally using the installed Rhino JAR:
   python3 scripts/verify_kubejs_rhino_syntax.py --jar /path/to/rhino-2101.2.7-build.85.jar
@@ -80,10 +80,10 @@ def run_parser(root: Path, jar: Path, java: str) -> int:
     if not helper.is_file():
         raise ValueError("Missing Rhino parser source helper")
     command = [java, "-Xmx256m", "-cp", str(jar), str(helper), *(str(p) for p in sources)]
-    print(f"Rhino 2101.2.7: syntax-only parsing {len(sources)} KubeJS scripts", flush=True)
+    print(f"Rhino 2101.2.7: parsing and exercising {len(sources)} KubeJS scripts", flush=True)
     result = subprocess.run(command, cwd=root, check=False, timeout=120)
     if result.returncode != 0:
-        print(f"Rhino syntax validation failed: exit {result.returncode}", file=sys.stderr)
+        print(f"Rhino callback or syntax validation failed: exit {result.returncode}", file=sys.stderr)
     return result.returncode
 
 
@@ -106,7 +106,7 @@ def main() -> int:
     parser.add_argument("--root", type=Path, default=ROOT, help="Repository root")
     parser.add_argument("--java", default="java", help="Java 21 command")
     parser.add_argument("--reactive-regression", action="store_true",
-                        help="Also execute only Reactive registration with stubbed KubeJS globals (no game)")
+                        help="Also test repeated and disabled Reactive registration with stubbed KubeJS globals (no game)")
     args = parser.parse_args()
     try:
         root = args.root.resolve()
@@ -121,7 +121,7 @@ def main() -> int:
             download_pinned_jar(pin["download"]["url"], jar, expected)
             return run_checks(root, jar, args.java, args.reactive_regression)
     except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
-        print(f"PINNED RHINO SYNTAX CHECK FAIL: {exc}", file=sys.stderr)
+        print(f"PINNED RHINO CHECK FAIL: {exc}", file=sys.stderr)
         return 1
 
 

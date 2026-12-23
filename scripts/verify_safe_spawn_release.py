@@ -11,7 +11,25 @@ import zipfile
 from first_party_runtime import ROOT, selected, release_pins, fetch_release_jar
 
 MOD = "tmm_safe_spawn"
-PROVIDERS = {"mods/tectonic.pw.toml", "mods/lithostitched.pw.toml"}
+LITHOSPHERE_HASH = "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a"
+LITHOSPHERE_ROUTER = "5f15e4d9985f860e8d1507dcb8b7807226d87f076d1c3d9feb2ebffdae4e7dc5"
+
+
+def terrain_provider(contract, audit):
+    terrain = contract.get("terrain", "tectonic")
+    if terrain not in {"tectonic", "lithosphere"}:
+        raise ValueError("Unknown terrain provider")
+    expected = {f"mods/{terrain}.pw.toml", "mods/lithostitched.pw.toml"}
+    if set(audit["providers"]) != expected:
+        raise ValueError("Missing reviewed worldgen provider pins")
+    if terrain == "lithosphere":
+        local = audit.get("local_generation") or {}
+        if (audit["providers"]["mods/lithosphere.pw.toml"]["hash"] != LITHOSPHERE_HASH
+                or local.get("semantic_sha256") != LITHOSPHERE_ROUTER
+                or local.get("terrain") != terrain
+                or local.get("dimension") != {"min_y": -128, "height": 640, "logical_height": 640}):
+            raise ValueError("Missing Lithosphere tall cave evidence")
+    return terrain
 
 
 def selection(root=ROOT):
@@ -20,7 +38,7 @@ def selection(root=ROOT):
     if pin is None and directory == root / "compat/worldgen":
         return "legacy", directory, jar, pin
     if (pin and directory == root / "compat/tyr-utilities"
-            and pin["repository"] == "heatwaveqc/Tyr-Utilities"):
+            and pin["repository"] == "Tyr-Development/Tyr-Utilities"):
         return "release", directory, jar, pin
     raise ValueError("Unreviewed Safe Spawn selection; no fallback to donor compilation")
 
@@ -30,6 +48,7 @@ def verify_local_generation(root, receipt, cave_paths):
     local = audit.get("local_generation")
     config_path = root / "config/tyr-infinity-compat.json"
     if not local:
+        terrain_provider({}, audit)
         if cave_paths or config_path.exists():
             raise ValueError("Infinity Cave installed without exact local generation evidence")
         return
@@ -45,7 +64,11 @@ def verify_local_generation(root, receipt, cave_paths):
             or contract.get("target") != "data/infinity_cave/worldgen/noise_settings/overworld.json"):
         raise ValueError("Invalid local Infinity generation contract")
     providers = {row["slug"]: row for row in contract["providers"]}
-    if len(contract["providers"]) != 5 or set(providers) != {"infinity-cave", "tectonic", "lithostitched", "alexs-caves-continued", "codxlib"}:
+    terrain = terrain_provider(contract, audit)
+    conflict = "tectonic" if terrain == "lithosphere" else "lithosphere"
+    if (root / f"mods/{conflict}.pw.toml").exists():
+        raise ValueError("Conflicting terrain pins")
+    if len(contract["providers"]) != 5 or set(providers) != {"infinity-cave", terrain, "lithostitched", "alexs-caves-continued", "codxlib"}:
         raise ValueError("Unreviewed local generation providers")
     if providers["infinity-cave"]["filename"] != audit["test_only_infinity_cave"]["filename"] or providers["infinity-cave"]["sha512"] != audit["test_only_infinity_cave"]["sha512"]:
         raise ValueError("Infinity Cave differs from exact audited provider")
@@ -87,8 +110,15 @@ def verify_receipt(root, pin):
             or audit.get("job") != "tectonic-registry-check"
             or audit.get("conclusion") != "success"):
         raise ValueError("Missing exact successful upstream registry audit")
-    if set(audit["providers"]) != PROVIDERS:
-        raise ValueError("Missing reviewed worldgen provider pins")
+    cave_paths = sorted(path for path in (root / "mods").glob("*.pw.toml")
+                        if tomllib.loads(path.read_text()).get("filename", "").lower().startswith(("infinity_cave", "infinity-cave")))
+    verify_local_generation(root, receipt, cave_paths)
+    local = audit.get("local_generation") or {}
+    if local.get("terrain") == "lithosphere":
+        # Upstream main covers the router but loads Tectonic for its native control.
+        if not all(type(local.get(k)) is int and local[k] > 0
+                   for k in ("native_registry_run", "native_registry_job")):
+            raise ValueError("Missing separate native Lithosphere trial")
     for path, expected in audit["providers"].items():
         metadata = tomllib.loads((root / path).read_text())
         actual = {"filename": metadata["filename"],
@@ -100,13 +130,10 @@ def verify_receipt(root, pin):
     if (not re.fullmatch(r"infinity_cave-[A-Za-z0-9._+-]+[.]jar", cave["filename"])
             or not re.fullmatch(r"[0-9a-f]{128}", cave["sha512"])):
         raise ValueError("Missing Infinity Cave test-only audit pin")
-    cave_paths = sorted(path for path in (root / "mods").glob("*.pw.toml")
-                        if tomllib.loads(path.read_text()).get("filename", "").lower().startswith(("infinity_cave", "infinity-cave")))
-    verify_local_generation(root, receipt, cave_paths)
     return audit["run"]
 
 
-def verify_contents(jar, local_generation=False):
+def verify_contents(jar, local_generation=False, *, lithosphere=False, flags=None):
     with zipfile.ZipFile(jar) as z:
         names = z.namelist()
         required = {"io/github/heatwaveqc/tmm/worldgen/SafeSpawnMod.class",
@@ -117,12 +144,30 @@ def verify_contents(jar, local_generation=False):
                              "io/github/heatwaveqc/tyr/utilities/worldgen/InfinityRouterPack.class"})
             if any(p.endswith("data/infinity_cave/worldgen/noise_settings/overworld.json") for p in names):
                 raise ValueError("Generated terrain resource bundled in release")
+        features = {}
+        if lithosphere:
+            required.add("io/github/heatwaveqc/tyr/utilities/worldgen/LithosphereRouter.class")
+            required.add("io/github/heatwaveqc/tmm/worldgen/mixin/PreserveInfinityTemperatureSeedMixin.class")
+            features["tmm_worldgen.mixins.json"] = ("mixins", {"PreserveInfinityTemperatureSeedMixin"})
+        for key, config, side, members in (
+            ("inventoryBookFix", "inventory_book", "client", {"InventoryBookAccess", "InventoryBookDrawMixin"}),
+            ("disableBackportPearlTickets", "pearls", "mixins", {"BackportPearlTicketMixin"}),
+        ):
+            if (flags or {}).get(key) is True:
+                features[f"tyr_utilities_{config}.mixins.json"] = (side, members)
+                required.update("io/github/heatwaveqc/tyr/utilities/mixin/" + m + ".class" for m in members)
+        required.update(features)
         if any(names.count(p) != 1 for p in required):
             raise ValueError("Missing or duplicate Safe Spawn runtime content")
         if any(p.endswith(("AuditHarnessMod.class", "TectonicRegistryControl.class", ".jar")) for p in names):
             raise ValueError("Test harness or nested JAR in Utilities release")
         mixins = json.loads(z.read("tmm_worldgen.mixins.json"))
         metadata = tomllib.loads(z.read("META-INF/neoforge.mods.toml").decode())
+        for config, (side, members) in features.items():
+            data = json.loads(z.read(config))
+            if ([m.get("config") for m in metadata.get("mixins", [])].count(config) != 1
+                    or data.get("required") is not True or not members.issubset(data.get(side, []))):
+                raise ValueError("Missing selected Utilities mixin registration: " + config)
         if (mixins.get("required") is not True
                 or "RestoreInfinityFluidPickerMixin" not in mixins.get("mixins", [])
                 or [m.get("config") for m in metadata.get("mixins", [])].count("tmm_worldgen.mixins.json") != 1):
@@ -142,7 +187,9 @@ def main():
     run = verify_receipt(ROOT, pin)
     fetch_release_jar(directory, MOD, jar, pin)
     receipt = json.loads((ROOT / 'docs/qa/provider-refresh-20261204.json').read_text())['first_party_release_receipts'][MOD]
-    verify_contents(jar, bool(receipt['worldgen_registry_audit'].get('local_generation')))
+    local = receipt['worldgen_registry_audit'].get('local_generation') or {}
+    flags = tomllib.loads((ROOT / "config/tyr-utilities-compatibility.toml").read_text())
+    verify_contents(jar, bool(local), lithosphere=local.get("terrain") == "lithosphere", flags=flags)
     print(f"PASS: exact Utilities artifact and pack provider parity with upstream audit {run}; no game boot")
 
 

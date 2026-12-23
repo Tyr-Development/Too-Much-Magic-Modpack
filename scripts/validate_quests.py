@@ -30,7 +30,7 @@ except ModuleNotFoundError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTS = ROOT / "config" / "ftbquests" / "quests"
-EXPECTED = {"Introduction": 4, "Progression": 6, "Magic": 26, "Exploration & Combat": 8, "Endgame": 3}
+EXPECTED = {"Introduction": 4, "Progression": 5, "Magic": 28, "Exploration & Combat": 21, "Endgame": 3}
 ID_RE = re.compile(r"^[0-9A-F]{16}$")
 
 
@@ -119,12 +119,40 @@ def main() -> None:
     ars_v5 = len(ars_rows) == 82
     ars_delta = len(ars_rows) - 49
     magic = json.loads((ROOT / "manifest/magic_walkthroughs.json").read_text(encoding="utf-8"))
-    magic_counts = {name: spec["count"] for name, spec in magic.items()}
     ensure(set(magic) == {c["name"] for c in chapters_spec["chapters"] if c["category"] == "Magic"}
            - {"Ars Nouveau", "Theurgy", "Scriptor Magicae"}, "Missing Magic walkthrough")
+    additional = chapters_spec["walkthroughs"]
+    ensure(set(additional) == {
+        "Road to the Endgame",
+        "Replication",
+        "Draconic Evolution",
+        "ProjectE",
+        "Feywild",
+        "Apotheosis",
+        "Artifacts",
+        "Enigmatic Legacy+",
+        "But I Want to Be a Horse Girl",
+        "Disney Princess",
+        "Friends Like These",
+        "Alex's Caves",
+        "The End",
+        "The Twilight Forest",
+        "The Bumblezone",
+        "The Aether",
+        "Aquamirae",
+        "The Aurorian",
+        "Eternal Starlight",
+        "Dive Into the Abyss",
+        "Voidscape",
+        "Storage & Logistics",
+        "L_Ender's Cataclysm",
+        "Deeper and Darker",
+    }, "Walkthrough inventory drift")
+    walkthroughs = {**magic, **additional}
+    walkthrough_counts = {name: spec["count"] for name, spec in walkthroughs.items()}
     image = "textures/questpics/magic/background.png"
     ensure((ROOT / "kubejs/assets/tmm" / image).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
-           "Missing Magic map artwork")
+           "Missing walkthrough map artwork")
     scriptor_count = 27
     ars_xp_only = ({"544DB13000230000", "544DB13000410000", "544DB13000490000", "544DB130004E0000"}
                    if ars_v5 else {"544D303000100001"})
@@ -137,11 +165,10 @@ def main() -> None:
     ensure(len(groups) == 5 and len(chapters) == sum(EXPECTED.values()), "Chapter inventory mismatch")
     # Count each chapter once. Unwritten chapters carry a single overview.
     chapter_counts = {
-        **magic_counts, "Information": 23, "Vanilla": 13, "Tips & Tricks": 30,
+        **walkthrough_counts, "Information": 23, "Vanilla": 13, "Tips & Tricks": 30,
         "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
-        "Basic Progression": 26, "Advanced Progression": 10, "Endgame Roadmap": 7,
         "Skills & Factions": 18, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
-        "Friendship is Magic": 21, "Artifacts": 3, "ProjectE": 2, "A Sufficiently Advanced Magic": 14,
+        "Friendship is Magic": 21, "A Sufficiently Advanced Magic": 14,
     }
     ensure(chapter_counts.keys() <= {c["name"] for c in chapters}, "Missing authored chapter")
     quest_count = sum(chapter_counts.get(c["name"], 1) for c in chapters)
@@ -164,8 +191,7 @@ def main() -> None:
     ensure(scriptor.count('image: "') == 1 and f'image: "tmm:{background}"' in scriptor
            and (ROOT / "kubejs/assets/tmm" / background).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Scriptor requires one installed chapter illustration")
-    # Seven partially authored chapters still have their original overview.
-    authored_count = sum(chapter_counts.values()) - 7
+    authored_count = sum(chapter_counts.values())
     ensure(len(authored["quests"]) == len(resolved["quests"]) == authored_count, "Unexpected authored quest count")
     ensure([q["title"] for q in authored["quests"]] == [q["title"] for q in resolved["quests"]], "Authored/resolved quest order differs")
     names = {c["name"] for c in chapters}
@@ -234,12 +260,15 @@ def main() -> None:
             global_ids.add(ident)
         blocks = quest_blocks(text, path.name)
         ensure(blocks, f"Empty quest chapter: {path.name}")
-        if c["name"] in magic:
-            ensure(text.count("image: ") == 1 and f'image: "tmm:{image}"' in text,
-                   f"Expected one Magic map in {path.name}")
-            subtitle = quote_quest_text(magic[c["name"]]["subtitle"])
+        if c["name"] in walkthroughs:
+            art = ("textures/questpics/friendship_is_magic/background.png"
+                   if c["name"] in {"But I Want to Be a Horse Girl", "Disney Princess", "Friends Like These"}
+                   else image)
+            ensure(text.count("image: ") == 1 and f'image: "tmm:{art}"' in text,
+                   f"Expected one walkthrough map in {path.name}")
+            subtitle = quote_quest_text(walkthroughs[c["name"]]["subtitle"])
             ensure(f'chapter.{c["chapter_id"]}.chapter_subtitle: [{subtitle}]' in lang_text,
-                   f"Magic subtitle drift in {path.name}")
+                   f"Walkthrough subtitle drift in {path.name}")
         expected = chapter_counts.get(c["name"], 1)
         ensure(len(blocks) == expected, f"Wrong quest count in {path.name}: got {len(blocks)} expected {expected}")
         coords = set()
@@ -263,7 +292,7 @@ def main() -> None:
                 desc = authored_record["description"]
                 ensure(isinstance(desc, str) and bool(desc.strip()), f"Empty authoring description for {qid}")
                 wanted_desc = f'quest.{qid}.quest_desc: [{quote_quest_text(desc)}]'
-                if c["name"] in magic or c["name"] in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"}:
+                if c["name"] in walkthroughs or c["name"] in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"}:
                     wanted_desc = f'quest.{qid}.quest_desc: [' + ", ".join(quote_quest_text(x) for x in desc.split("\n\n")) + "]"
                 ensure(wanted_desc in lang_text, f"Quest description differs from its authoring source: {qid}")
             ensure(qid not in all_blocks, f"Duplicate quest ID: {qid}")
@@ -365,8 +394,7 @@ def main() -> None:
             for advance in re.findall(r'advancement: "([^"]+)"', tasks):
                 ensure(advance not in advancement_tasks, f"Accidental repeated advancement criterion {advance}")
                 advancement_tasks[advance] = qid
-            if c["name"] not in magic and c["name"] not in {"Information", "Vanilla", "Tips & Tricks", "Food & Fishing", "Alcohol is Magic", "Basic Progression",
-                                 "Advanced Progression", "Endgame Roadmap", "Skills & Factions", "Artifacts", "ProjectE", "A Sufficiently Advanced Magic", "Ars Nouveau", "Theurgy", "Friendship is Magic", "Scriptor Magicae"}:
+            if c["name"] not in chapter_counts:
                 ensure(qid == c["overview_quest_id"], f"Unexpected nonintro quest in {path.name}")
                 ensure("optional: true" in block and 'type: "checkmark"' in tasks, f"Unapproved placeholder objective in {path.name}")
             if qid == c["overview_quest_id"]:
@@ -401,18 +429,18 @@ def main() -> None:
             info_xp_only = q["chapter"] == "Tips & Tricks" and qid.startswith("544D50200") and int(qid[9:11], 16) in range(0x16, 0x23)
             ensure((qid in ars_xp_only and q["chapter"] == "Ars Nouveau" and set(q["reward"]) == {"xp"}) or info_xp_only,
                    "Unexpected XP-only quest reward")
-        if q["chapter"] in magic:
+        if q["chapter"] in walkthroughs and qid not in coin_quests:
             titles = q.get("prerequisites", [q["depends"]] if q.get("depends") else [])
             deps = [x["quest_id"] for title in titles for x in resolved["quests"]
                     if x["chapter"] == q["chapter"] and x["title"] == title]
             ensure(len(deps) == len(titles) and len(set(deps)) == len(titles),
-                   f"Ambiguous Magic prerequisite for {qid}")
+                   f"Ambiguous walkthrough prerequisite for {qid}")
             ensure((f"dependencies: {json.dumps(deps)}" in block if deps else "dependencies:" not in block),
-                   f"Magic prerequisites changed for {qid}")
+                   f"walkthrough prerequisites changed for {qid}")
             ensure(q["criterion"]["type"] != "item" or "consume_items: false" in block,
-                   f"Consuming lesson in Magic for {qid}")
+                   f"Consuming lesson in walkthrough for {qid}")
             ensure('icon: { id: "' + authored_by_key[q["chapter"], q["title"]]["icon"] + '" }' in block,
-                   f"Magic icon drift for {qid}")
+                   f"Walkthrough icon drift for {qid}")
         if q.get("depends"):
             match = next((x for x in resolved["quests"] if x["chapter"] == q["chapter"] and x["title"] == q["depends"]), None)
             ensure(match is not None and f'dependencies: ["{match["quest_id"]}"]' in block, f"Broken prerequisite {q['title']}")
@@ -462,11 +490,13 @@ def main() -> None:
     ensure([q["quest_id"] for q in resolved["quests"] if q["criterion"]["type"] == "item_tag"] == list(material_tags),
            "Wrong native material tag filters")
     progression = json.loads((ROOT / "manifest" / "progression_quest_content.json").read_text(encoding="utf-8"))
-    planned = {"Vanilla": 1, "Basic Progression": 9, "Advanced Progression": 9, "Endgame Roadmap": 6,
+    planned = {"Vanilla": 1, "Road to the Endgame": 24,
                "Skills & Factions": 17, "A Sufficiently Advanced Magic": 13}
     ensure(len(progression["quests"]) == 55 and progression["counts"] == planned,
            "Full Progression source count or chapter distribution drift")
-    ensure(all(x["criterion"]["type"] == "checkmark" for x in progression["quests"] if x["chapter"] == "Endgame Roadmap"),
+    guides = [q for q in progression["quests"] if q["chapter"] == "Road to the Endgame"
+              and q["role"] == "guide"]
+    ensure(len(guides) == 9 and all(q["criterion"]["type"] == "checkmark" for q in guides),
            "Roadmap must not duplicate boss/material progression tasks")
     tech_items = {x["criterion"].get("id") for x in progression["quests"]
                   if x["chapter"] == "A Sufficiently Advanced Magic"}
@@ -522,10 +552,8 @@ def main() -> None:
         shop_policy = json.loads((ROOT / "manifest/adventurer-shop-policy.json").read_text())
         for entry in all_entries:
             item = entry["item"]["item"]
-            theme = shop_policy["relic_theme_gates"].get(item)
-            if theme:
-                ensure(entry.get("requiredStages") == [shop_policy["dimensions"][theme]],
-                       "Relic merchant progression gate missing: " + item)
+            ensure(not item.startswith(("artifacts:", "relics:", "reliquified_artifacts:")),
+                   "Exploration equipment must stay out of the commodity shop: " + item)
             if entry["type"] == "BUY":
                 ns, path = item.split(":", 1)
                 ensure(not ns in ("projecte", "projectexpansion", "reavaritia", "extendedcrafting")
@@ -550,7 +578,7 @@ def main() -> None:
     exchange = qshop["tabs"][-1]
     ensure(exchange["uuid"] == "tmm-currency", "Missing coin exchange")
     ensure({(e["type"], e["item"]["item"], e["item"]["count"], e["price"], e["currency"]) for e in exchange["entries"]} == {("BUY", "tmm:coin", 1, 1, "coins"), ("SELL", "tmm:coin", 1, 1, "coins"), ("BUY", "tmm:penny", 16, 1, "coins"), ("SELL", "tmm:penny", 16, 1, "coins")}, "Coin exchange must match physical currency parity")
-    scroll_tab=qshop["tabs"][-2]
+    scroll_tab = next(tab for tab in qshop["tabs"] if tab["uuid"] == "tmm-curious-scrolls")
     policy=json.loads((ROOT/"manifest/emc-coverage-policy.json").read_text())
     expected_scrolls=set(policy["non_transmutable_entitlement_exceptions"])
     ensure(scroll_tab["uuid"]=="tmm-curious-scrolls" and len(scroll_tab["entries"])==21,"Missing exact entitlement tab")
@@ -616,7 +644,10 @@ def main() -> None:
     housing = json.loads((ROOT / "manifest/starter_home_choices.json").read_text(encoding="utf-8"))
     ensure(housing["quest_id"] == "544D309000100001", "Wrong housing quest")
     entries = housing["choices"]
-    expected_houses = ["generic","adventurers_inn","arcane_forge","arcane_sanctum","castaways_retreat","celestial_observatory","chromatic_manor","dark_citadel","dwarven_foundry","elven_garden","farmers_homestead","hearthkeeper","mages_academy","summoners_lodge","sanguine_temple","spirit_shrine","witch_cottage","witchs_manor","wizards_tower"]
+    legacy_houses = ["generic","adventurers_inn","arcane_forge","arcane_sanctum","castaways_retreat","celestial_observatory","chromatic_manor","dark_citadel","dwarven_foundry","elven_garden","farmers_homestead","hearthkeeper","mages_academy","summoners_lodge","sanguine_temple","spirit_shrine","witch_cottage","witchs_manor","wizards_tower"]
+    catalog = json.loads((ROOT / "config/tyr_prefab/houses.json").read_text())["houses"]
+    expected_houses = ["generic"] + [row["id"].removeprefix("tmm:") for row in catalog]
+    ensure(expected_houses[:len(legacy_houses)] == legacy_houses, "Legacy housing order changed")
     ensure([x["house"] for x in entries] == expected_houses, "Wrong housing choices or order")
     table_id = housing["table_id"]
     reward_id = housing["reward_id"]
@@ -626,18 +657,20 @@ def main() -> None:
     ensure(housing_quest.count(choice) == 1, "Missing personal housing choice")
     table = (ROOT / "config/ftbquests/quests/reward_tables/starter_homes.snbt").read_text(encoding="utf-8")
     table_ids = [table_id] + [x["id"] for x in entries]
-    ensure(len(set(table_ids)) == 20 and not set(table_ids) & global_ids, "Housing table ID collision")
+    ensure(len(set(table_ids)) == len(entries) + 1 and not set(table_ids) & global_ids, "Housing table ID collision")
     ensure(all(re.fullmatch(r"[0-7][0-9A-F]{15}", ident) for ident in table_ids), "Invalid housing IDs")
     ensure(f'id: "{table_id}"' in table and "loot_size: 1" in table, "Housing table format")
-    ensure(table.count('type: "command"') == 19, "Housing must have exactly 19 choices")
+    ensure(table.count('type: "command"') == len(entries), "Wrong housing command count")
     for entry in entries:
-        line = (f'{{ id: "{entry["id"]}", type: "command", command: "tmmhome reward {entry["house"]}", '
+        # Progression accepts only legacy names. New houses use the native selector.
+        suffix = " " + entry["house"] if entry["house"] in legacy_houses else ""
+        line = (f'{{ id: "{entry["id"]}", type: "command", command: "tmmhome reward{suffix}", '
                 f'permission_level: 2, team_reward: false, icon: {{ id: "{entry["icon"]}" }} }}')
         ensure(table.count(line) == 1, f"Invalid housing entry: {entry['house']}")
         ensure(f'reward.{entry["id"]}.title:' in lang_text, "Missing housing choice translation")
     ensure(f'reward.{reward_id}.title:' in lang_text and f'reward_table.{table_id}.title:' in lang_text,
            "Missing housing reward/table title")
-    print("PASS: 19 personal graduation choices with stable IDs and trusted reward commands")
+    print(f"PASS: {len(entries)} personal graduation choices with stable IDs and trusted reward commands")
     print("PASS: Theurgy 20-node/5-panel layout and stable dependency/reward IDs validated")
     print(f"PASS: five groups, {len(chapters)} chapters, {len(all_blocks)} quests; all give XP; explicit XP-only exceptions; others grant fixed items or justified coin")
     print("PASS: shared item criteria restricted to intentional copper/iron/emerald/diamond sales; no item reward completes a task")

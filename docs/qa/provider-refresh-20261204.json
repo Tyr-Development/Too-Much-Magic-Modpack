@@ -1249,78 +1249,61 @@
       }
     },
     "tmm_safe_spawn": {
-      "repository": "heatwaveqc/Tyr-Utilities",
-      "tag": "v0.1.3-dev",
-      "source_commit": "efda2ed9b492c1434be417ecdc958a926c753dae",
-      "filename": "tmm_safe_spawn-0.1.3-dev.jar",
-      "sha256": "f9a7db595cc86cdfa35b8bd293115ab7633840ca4a0be8f12b0527711d8a7f65",
-      "size": 123596,
-      "release_id": 472732751,
-      "asset_id": 846871079,
+      "repository": "Tyr-Development/Tyr-Utilities",
+      "tag": "v0.1.4-dev",
+      "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
+      "filename": "tmm_safe_spawn-0.1.4-dev.jar",
+      "sha256": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
+      "size": 136722,
+      "release_id": 493499727,
+      "asset_id": 923814143,
       "immutable": true,
-      "main_ci": 47884352714,
-      "staging_run": 47891018123,
-      "staging_artifact": 16091567007,
-      "staging_archive_sha256": "ad87c5abb56e1e589c2eebfa987dd0c6b3204b45f4ac02df13533adc11cfe7cc",
+      "main_ci": 51161997040,
+      "staging_run": 51163299051,
+      "staging_artifact": 17592231171,
+      "staging_archive_sha256": "af230c9e362d290528bb7ce9ad3ec0c28f6fdedb6ecc52083a8e6877d56759ac",
       "native_minecraft": "[1.21.1]",
       "native_neoforge": "[21.1.265,21.1.266)",
-      "tests": 29,
-      "provider_locks_matched": 16,
+      "tests": 32,
+      "provider_locks_matched": 17,
       "worldgen_registry_audit": {
-        "source_commit": "efda2ed9b492c1434be417ecdc958a926c753dae",
-        "run": 47884352714,
+        "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
+        "run": 51161997040,
         "job": "tectonic-registry-check",
         "conclusion": "success",
         "providers": {
-          "mods/tectonic.pw.toml": {
-            "filename": "tectonic-3.0.28-neoforge-21.1.jar",
-            "hash-format": "sha512",
-            "hash": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81"
-          },
           "mods/lithostitched.pw.toml": {
             "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
             "hash-format": "sha512",
             "hash": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57"
+          },
+          "mods/lithosphere.pw.toml": {
+            "filename": "lithosphere-1.9.jar",
+            "hash-format": "sha512",
+            "hash": "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a"
           }
         },
         "test_only_infinity_cave": {
           "filename": "infinity_cave-0.7-NeoForge-1.21.1.jar",
           "sha512": "e96cb77cf8fb3ff1fa6af7bd08a57e5cad017be3917b91b3ecec781d5886f7c137d84a3e4f3bb90d2d7500e9ff2d678663dea3060fa803e024a439a26a4125a3"
         },
-        "job_id": 146857278155,
+        "job_id": 158009437143,
         "local_generation": {
-          "source_contract": "e0aba75bee627622614feadfc6fa62dd2c5dd573",
-          "semantic_sha256": "4cce18979a8ffc44339a748e35b6e2079499ec93d2491db89b8aa356d457f878",
+          "terrain": "lithosphere",
+          "source_contract": "6ce6c8d65d18bf9f36469296c24cfab11305ed26",
+          "semantic_sha256": "5f15e4d9985f860e8d1507dcb8b7807226d87f076d1c3d9feb2ebffdae4e7dc5",
           "native_registry": "success",
-          "scope": "five exact test-only provider archives; no server boot",
-          "runtime_activation": "selected original five pins and indexed both-side config; full-roster acceptance pending",
-          "safe_spawn_native": {
-            "budget_ms": 60000,
-            "mode": "surface default; legacy optimized frozen-ocean water sampling preserved",
-            "seeds": [
-              {
-                "seed": 42,
-                "status": "FOUND",
-                "elapsed_ms": 21923
-              },
-              {
-                "seed": 424242,
-                "status": "FOUND",
-                "elapsed_ms": 23173
-              },
-              {
-                "seed": 8675309,
-                "status": "FOUND",
-                "elapsed_ms": 24896
-              }
-            ],
-            "full_height_control": "TIME_BUDGET_EXHAUSTED 60000ms",
-            "native_terrain_precheck_only": true,
-            "final_chunk_validation": "pending full pack smoke"
-          }
+          "native_registry_run": 51374954713,
+          "native_registry_job": 158729358804,
+          "dimension": {
+            "min_y": -128,
+            "height": 640,
+            "logical_height": 640
+          },
+          "scope": "TMM local-router (terrain), exact Utilities release source, five providers, two native registry loads. No server or chunk generation."
         },
-        "diagnostic_artifact": 16088462697,
-        "diagnostic_archive_sha256": "10e5499bb574510560874c793aa241a16f755f92744e621cd80caeab1532794b"
+        "diagnostic_artifact": 17591691242,
+        "diagnostic_archive_sha256": "9d11d3727adaeffc939fab21d9c4521a3826a63cbf57305e884fce7377137ddc"
       },
       "transferred_mixins": [
         "ApotheosisPotionCharmEligibilityMixin",
@@ -1345,22 +1328,17 @@
       ],
       "goety_capability": true,
       "runtime_acceptance": false,
-      "cutover_hold": "Prior duplicate Economy activation hold satisfied by selected released pair; retain all compatibility switches and exact native provider checks. Fresh-world Safe Spawn runtime acceptance pending.",
+      "cutover_hold": "Fresh-world, Safe Spawn and inventory tooltip QA pending. Vanilla Backport is outside this trial.",
       "previous": {
         "repository": "heatwaveqc/Tyr-Utilities",
-        "tag": "v0.1.2-dev",
-        "source_commit": "4da3141f18d430486af2938ab2a3bded660eee91",
-        "filename": "tmm_safe_spawn-0.1.2-dev.jar",
-        "sha256": "573266333d9d4cba3d1a193e9af10946116a7062983c10d78c56100cba5a4b65",
-        "size": 113126
+        "tag": "v0.1.3-dev",
+        "source_commit": "efda2ed9b492c1434be417ecdc958a926c753dae",
+        "filename": "tmm_safe_spawn-0.1.3-dev.jar",
+        "sha256": "f9a7db595cc86cdfa35b8bd293115ab7633840ca4a0be8f12b0527711d8a7f65",
+        "size": 123596
       },
-      "public_verification_run": 47891617980,
-      "prior_worldgen_source_review": {
-        "source_commit": "bd3f3a1fd8d754687d95d75264b70de9f8ada8d1",
-        "identical": 18,
-        "reviewed": 20
-      },
-      "cutover_status": "Exact immutable published release; downloaded staging ZIP digest and inner JAR SHA256/size verified against public release asset metadata; upstream exact-source CI, staging and public verification successful. Consumer exact CI and fresh-world acceptance pending."
+      "public_verification_run": 51374594955,
+      "cutover_status": "Verified immutable release and exact source. The Utilities CI checks the router and Tectonic control. The linked TMM native job verifies the five Lithosphere inputs on this release source."
     },
     "tyr_progression": {
       "repository": "heatwaveqc/Tyr-Progression",
@@ -1597,8 +1575,8 @@
   },
   "library_consumer_hold": "Both published v0.1.5-dev Progression and v0.1.2-dev Economy lock the same verified Tyr-Library v0.2.1 source and SHA256 cbb13ba65e39b63d5821aaaed63cb52a7c24986e3103f5c9e8d67893f34554b1. Verify actual native exact dependency and duplicate-free archive in consumer CI; no range weakening.",
   "utilities_pack_configuration": {
-    "source_release": "v0.1.3-dev",
-    "source_commit": "efda2ed9b492c1434be417ecdc958a926c753dae",
+    "source_release": "v0.1.4-dev",
+    "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
     "common": {
       "path": "config/tyr-utilities-compatibility.toml",
       "values": {
@@ -1609,7 +1587,8 @@
         "goetySoulAbsorber": true,
         "storageSafety": true,
         "flaskProtection": true,
-        "qshopRegistryCodec": true
+        "qshopRegistryCodec": true,
+        "inventoryBookFix": true
       }
     },
     "safe_spawn": {
@@ -1913,7 +1892,7 @@
         "tyr_progression:curious_scroll_transmutation_tablet"
       ]
     },
-    "shop_tags": "17/17 copied byte-identical additive tags; final release must reconcile any upstream duplicate contributions; no pricing change or active feature donor merge.",
+    "shop_tags": "17 additive tags were imported unchanged in the initial cutover. #523 revises four pack copies, explicitly replacing food and animal product membership, and adds the pack-owned monster drops tag. See the preserved donor and successor blob evidence.",
     "emc_residual": "#954 retained pack-only donor; reconcile with current exact owner scope",
     "shop_tag_receipts": [
       {
@@ -1933,16 +1912,20 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/food.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/buy/food.json",
-        "blob": "645a58d8ec17571049a6138f6ef489166388d5a4",
-        "hash": "675de5d04db38e87e105bf15bbf46ea06e439c8f821c723bb8a814f7472981de",
-        "entries": 36
+        "blob": "56f6e3426d2ace5f1837725aff95533515f415b9",
+        "hash": "a4ae372db635f60ecbc6bf1a4846032c9e25165d9d2a1b08dee88bab8b438a14",
+        "entries": 132,
+        "donor_blob": "645a58d8ec17571049a6138f6ef489166388d5a4",
+        "replace": true
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/iron_gear.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/buy/iron_gear.json",
-        "blob": "15da1bc393771c70ffe931bb5d9f48ce5b16979b",
-        "hash": "457172906ae1cc66916adf606ebd11a0c94025e206f4f59524f430886056954b",
-        "entries": 7
+        "blob": "50bf1cab9e44f6f5dfe43b3b20b0ed14191fdfd3",
+        "hash": "d60a33ffb4f263f2a1b031f782fdc63ba85892dc9c106204ebfb54f47bd5a07b",
+        "entries": 9,
+        "donor_blob": "15da1bc393771c70ffe931bb5d9f48ce5b16979b",
+        "replace": false
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/ores.json",
@@ -1996,9 +1979,11 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/eligible/overworld.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/eligible/overworld.json",
-        "blob": "81b75d83714f10812b5d423fecba2ade589158a4",
-        "hash": "e3c29eb0446768075f701c4386c5961be47f18858854c95aac33c271fad95127",
-        "entries": 148
+        "blob": "7a5ae99cb0fb44f04b79e4a9fb8bd6122bf924bf",
+        "hash": "170301775b2e4fa044b2cfe5401385dc3f9de8da0808ef3a77f98a1fa7d81048",
+        "entries": 150,
+        "donor_blob": "81b75d83714f10812b5d423fecba2ade589158a4",
+        "replace": false
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/excluded.json",
@@ -2010,9 +1995,11 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/sell/animal_products.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/sell/animal_products.json",
-        "blob": "44ee5a821818693f55c86007624b931576bb1429",
-        "hash": "f70cd4d6efcd62ffa712975e3729ee627bef4a151f0860f00635c3d4cf587367",
-        "entries": 27
+        "blob": "818942496a3be7d16ec0eb0f627883760f0bf650",
+        "hash": "625ef2efd608ae80c06bce64c972eb0cf49905ab57572ad0f4fba6a1dab56139",
+        "entries": 18,
+        "donor_blob": "44ee5a821818693f55c86007624b931576bb1429",
+        "replace": true
       },
       {
         "path": "kubejs/data/tmm/tags/item/shop/sell/gems.json",
@@ -2034,6 +2021,14 @@
         "blob": "f59e17c7a2176c42cb939407758374470a2fa922",
         "hash": "d34083edf46c2b8c7925243ab1214e00e341f8a6269fc52918bc02acbc1754e1",
         "entries": 14
+      },
+      {
+        "path": "kubejs/data/tmm/tags/item/shop/sell/monster_drops.json",
+        "source": "TMM #523",
+        "blob": "68910ed0a47d3a064df641be53d958b06a0a2303",
+        "hash": "60e7357d3cf460619b284c11f529de60d61cc8304a4f7a6a0b3aa3aa154beb04",
+        "entries": 7,
+        "replace": false
       }
     ],
     "curious_layout": {

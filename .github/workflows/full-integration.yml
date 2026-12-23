@@ -162,6 +162,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch --no-tags origin '+refs/heads/*:refs/remotes/origin/*'
       - name: Integration Preflight — frozen source refs, no writes or mod downloads
+        id: preflight
         run: |
           python3 scripts/validate_integration_sources.py
           python3 -m unittest discover -s tests -p 'test_bounded_diagnostics.py'
@@ -171,13 +172,21 @@ jobs:
           python3 scripts/validate.py
           python3 scripts/validate_quests.py
           python3 -m unittest discover -s tests -p test_qa_inventory.py
-          python3 scripts/verify_qa_inventory.py
+          git show HEAD^1:manifest/next-qa-target.json > "$RUNNER_TEMP/previous-target.json"
+          python3 scripts/verify_qa_inventory.py --previous-target "$RUNNER_TEMP/previous-target.json" --readiness-output "$GITHUB_OUTPUT"
           python3 scripts/verify_client_download_links.py
           python3 -m unittest discover -s tests -p test_packwiz_client_install.py
           python3 -m unittest discover -s tests -p test_download_mods.py
           python3 -m unittest discover -s tests -p test_jawr_food_audit.py
           python3 scripts/download_mods.py --check-origins
           python3 -m py_compile scripts/validate_integration_sources.py scripts/assemble_integration.py scripts/activate_tyzs.py scripts/stage_monk_tyz.py scripts/pin_next_test_mods.py scripts/verify_next_test_roster.py scripts/verify_tyz_migration.py scripts/retire_teamlapen.py scripts/verify_retirement.py scripts/build_full_integration_prism.py
+      # A held roster still gets ordinary CI. The #291 bridge requires this
+      # specific step to succeed on the exact push before reserving a nonce.
+      - name: Verify scheduled QA roster
+        if: ${{ github.event_name == 'push' && steps.preflight.outputs.ready == 'true' }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 scripts/verify_qa_inventory.py --strict-target
       - name: Integration Assembly — explicitly authorized, never on automatic push
         if: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') && (inputs.full_smoke == true || inputs.assemble_only == true) }}
         run: |
