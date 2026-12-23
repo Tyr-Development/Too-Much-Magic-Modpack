@@ -299,29 +299,43 @@
     "tyr_library": {
       "issue": 431,
       "owner": "Pack integration",
-      "status": "pending",
-      "reason": "Verify tyr_library 0.3.0 and its consumer dependencies before the next package.",
+      "status": "included",
+      "reason": "Immutable v0.3.0 verified with the coupled #1153 Library and consumer selection.",
       "side": "both",
       "filename": "tyr_library-0.3.0.jar",
-      "supersedes": "tyr_library-0.2.1.jar"
+      "supersedes": "tyr_library-0.2.1.jar",
+      "requires": [],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
+      "hash": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c"
     },
     "tyr_progression": {
       "issue": 431,
       "owner": "Pack integration",
-      "status": "pending",
-      "reason": "Verify tyr_progression 0.1.7-dev and its consumer dependencies before the next package.",
+      "status": "included",
+      "reason": "Immutable v0.1.7-dev verified with the coupled #1153 Library and consumer selection.",
       "side": "both",
       "filename": "tyr_progression-0.1.7-dev.jar",
-      "supersedes": "tyr_progression-0.1.5-dev.jar"
+      "supersedes": "tyr_progression-0.1.5-dev.jar",
+      "requires": [
+        "tyr_library"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
+      "hash": "1c034a3201e10faababaecb76452e95d5a35d5a8d15eb971f2ebc9f77bf23119"
     },
     "tmm_economy": {
       "issue": 431,
       "owner": "Pack integration",
-      "status": "pending",
-      "reason": "Verify tmm_economy 0.1.5-dev and its consumer dependencies before the next package.",
+      "status": "included",
+      "reason": "Immutable v0.1.5-dev verified with the coupled #1153 Library and consumer selection.",
       "side": "both",
       "filename": "tmm_economy-0.1.5-dev.jar",
-      "supersedes": "tmm_economy-0.1.2-dev.jar"
+      "supersedes": "tmm_economy-0.1.2-dev.jar",
+      "requires": [
+        "tyr_library",
+        "projecte"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
+      "hash": "e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4"
     },
     "tyr_prefab": {
       "issue": 431,
@@ -788,7 +802,8 @@
     "2026-12-20 Prism QA includes Progression 0.1.5-dev, Tyr Prefab 0.1.1-dev with native Prefab 1.0.9, and all 25 authored Magic chapters. Keep Library 0.2.1 and Economy 0.1.2-dev. Fresh-world and client checks pending.",
     "2026-12-22 #1121 supersedes the #593 EMI-only trial. Keep EMI and its two add-ons. Include stable NeoForge JEI 19.64.0.455 on both sides for JEMI. After the first run, swap JEI for TMRV Updated 0.9.4 in a separate disposable copy and compare against an EMI-only control.",
     "2026-12-23 #837 / #1134 · Fresh-world trial replaces Tectonic with Lithosphere 1.9 on both sides. Use Utilities 0.1.4-dev and the matching Infinity Cave contract. Retest #507 with inventoryBookFix enabled. Streams and #1086 remain separate.",
-    "December 23 #1154 · Publisher audit 51389130624. Scheduled dispositions supersede older selection notes. No extra free Curios slots or Alshanex dragon pool. Verify inherited API resolution, equipment, progression and terrain in a fresh world."
+    "December 23 #1154 · Publisher audit 51389130624. Scheduled dispositions supersede older selection notes. No extra free Curios slots or Alshanex dragon pool. Verify inherited API resolution, equipment, progression and terrain in a fresh world.",
+    "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate."
   ],
   "safe_spawn_enabled": true
 }
