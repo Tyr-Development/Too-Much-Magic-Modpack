@@ -1,7 +1,6 @@
-# Fresh normal Overworld only; retain reviewed #850/#851 policy.
-# A non-strict fallback is NOT a certified safe spawn.
-# Restored with reviewed Utilities 0.1.3-dev bounded surface search (#1067; Tyr-Utilities #32).
-enabled = true
+# Temporary #1164 hold. Use vanilla initial spawn selection.
+# Retain the #850 search settings for replacement testing.
+enabled = false
 exclusions = ["minecraft:frozen_ocean=1500","minecraft:deep_frozen_ocean=1500"]
 searchRadius = 10000
 candidateStep = 256
