@@ -21,7 +21,7 @@ FATAL = tuple(re.compile(PREFIX + p) for p in (
 READY = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/(?:DedicatedServer|MinecraftServer)\]: Done \([0-9.,]+s\)!")
 STOPPING = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/(?:DedicatedServer|MinecraftServer)\]: Stopping server(?:\s|$)")
 LINE_LIMIT = 8192
-# Only the native summon response advances the item probe. Other events are diagnostic.
+# Native server-thread responses gate the item probe and post-save wait.
 PROGRESS = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/MinecraftServer\]: "
                       rb"(No chunks were marked for force loading|Marked chunk .+ for force loading|"
                       rb"Summoned new Stone|Stopping the server|Stopping server|Saving worlds|"
@@ -34,6 +34,7 @@ class LogScan:
         self.pending = b""
         self.ready = False
         self.stopping = False
+        self.saved = False
         self.fatal = None
         self.last_server_thread = ""
         self.ready_at = None
@@ -54,6 +55,8 @@ class LogScan:
         if self.ready and (match := PROGRESS.match(line)):
             # Collapse varying chunk coordinates to a single bounded event.
             event = match[1].decode("utf-8", errors="replace")
+            if self.stopping and event == "ThreadedAnvilChunkStorage: All dimensions are saved":
+                self.saved = True
             if event.startswith("Marked chunk "):
                 event = "Marked chunk for force loading"
             if event not in self.observed:
@@ -110,8 +113,8 @@ def terminate_group(proc, grace):
 
 
 def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
-              shutdown_timeout=60, fatal_grace=1, kill_grace=2, poll=0.1):
-    if min(startup_timeout, shutdown_timeout, kill_grace, poll) <= 0 or min(tick_seconds, fatal_grace) < 0:
+              shutdown_timeout=60, exit_timeout=300, fatal_grace=1, kill_grace=2, poll=0.1):
+    if min(startup_timeout, shutdown_timeout, exit_timeout, kill_grace, poll) <= 0 or min(tick_seconds, fatal_grace) < 0:
         raise ValueError("invalid smoke timing")
     scan = LogScan()
     with log.open("wb") as writer, log.open("rb") as reader:
@@ -124,6 +127,7 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
         probe_sent = False
         stop_at = None
         shutdown_deadline = None
+        saved_at = None
         try:
             def send(data, label):
                 try:
@@ -155,6 +159,8 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
                     if not exhausted:
                         continue
                     if status == 0 and shutdown_deadline is not None and scan.stopping:
+                        if saved_at is not None:
+                            scan.trace(f"clean exit {now - saved_at:.3f}s after save")
                         return 0
                     print(f"FAIL: launcher exited {status} before verified clean shutdown", flush=True)
                     return status if status > 0 else 1
@@ -195,8 +201,19 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
                         now, shutdown_deadline, first=12, interval=20, phase="shutdown")
                 if shutdown_deadline is not None and now >= shutdown_deadline:
                     scan.trace("deadline expired, last server thread line: " + scan.last_server_thread)
-                    print("FAIL: server shutdown deadline expired", flush=True)
+                    phase = "shutdown" if saved_at is None else "post-save"
+                    print(f"FAIL: server {phase} deadline expired", flush=True)
                     return 124
+                # Non-daemon structure placement workers can outlive the server
+                # thread (#1067). Only a completed save earns one bounded wait.
+                if scan.saved and saved_at is None:
+                    saved_at = now
+                    shutdown_deadline = now + exit_timeout
+                    scan.trace(f"waiting up to {exit_timeout:g}s for JVM exit after save")
+                    diagnostics.close()
+                    diagnostics = StartupDiagnostics(
+                        log.parent / "diagnostics" / "post-save-hang", proc.pid,
+                        now, shutdown_deadline, first=5, interval=45, phase="post-save")
                 diagnostics.tick(now, scan.last_server_thread)
                 time.sleep(poll)
         finally:

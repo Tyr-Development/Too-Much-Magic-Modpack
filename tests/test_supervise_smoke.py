@@ -17,18 +17,19 @@ READY = '[01:50:14] [Server thread/INFO] [minecraft/DedicatedServer]: Done (4.12
 # Exact terminal line from TMM smoke 47731094182, artifact 16022127858.
 FATAL = '[01:50:15] [Server thread/FATAL] [mixin/]: Mixin apply for mod tyr_progression failed tmm_transformations.mixins.json:JawrVampireFoodPenaltyMixin from mod tyr_progression -> dev.sterner.witchery.feature.affliction.vampire.VampireEvents: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException non-static callback method dev/sterner/witchery/feature/affliction/vampire/VampireEvents::tmm$approvedFoodWithoutPenalty targets a static method which is not supported'
 STOPPING = "[01:50:16] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server"
+SAVED = "[01:50:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved"
 SUMMONED = "[01:50:15] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone"
 WARN = '[01:50:14] [main/ERROR] [mixin/]: Optional mixin target not found; InvalidInjectionException'
 
 
 class SmokeSupervisorTest(unittest.TestCase):
-    def run_fake(self, source, *, timeout=3, item_tick=False, shutdown=0.5):
+    def run_fake(self, source, *, timeout=3, item_tick=False, shutdown=0.5, **options):
         with tempfile.TemporaryDirectory() as tmp:
             log = Path(tmp) / "server.log"
             start = time.monotonic()
             status = supervise([sys.executable, "-u", "-c", source], log, timeout,
                                item_tick, tick_seconds=0.1, shutdown_timeout=shutdown,
-                               fatal_grace=0.1, kill_grace=0.2, poll=0.02)
+                               fatal_grace=0.1, kill_grace=0.2, poll=0.02, **options)
             return status, log.read_text(), time.monotonic() - start
 
     def test_actual_fatal_aborts_hung_server_and_preserves_log(self):
@@ -116,18 +117,63 @@ for line in sys.stdin:
         status, _, _ = self.run_fake(f"import time; print({READY!r}); time.sleep(60)", shutdown=0.3)
         self.assertEqual(status, 124)
 
+    def test_worldgen_can_finish_after_save(self):
+        source = f"""import time
+print({READY!r})
+assert input() == 'stop'
+print({STOPPING!r})
+time.sleep(0.15)
+print({SAVED!r})
+time.sleep(0.45)
+"""
+        self.assertEqual(self.run_fake(source, shutdown=0.35)[0], 0)
+
+    def test_stale_or_unrelated_save_cannot_extend_shutdown(self):
+        source = f"""import time
+print({READY!r})
+assert input() == 'stop'
+print({SAVED!r})
+print({STOPPING!r})
+print({SAVED.replace('minecraft/MinecraftServer', 'example/mod')!r})
+print({SAVED!r} + ' (unrelated)')
+time.sleep(0.65)
+"""
+        self.assertEqual(self.run_fake(source, shutdown=0.25)[0], 124)
+
+    def test_save_never_masks_fatal_or_failed_exit(self):
+        for end in (f"print({FATAL!r})", "raise SystemExit(3)"):
+            with self.subTest(end=end):
+                source = f"print({READY!r}); input(); print({STOPPING!r}); print({SAVED!r}); {end}"
+                self.assertNotEqual(self.run_fake(source)[0], 0)
+
+    def test_repeated_save_cannot_renew_exit_deadline(self):
+        source = f"""import time
+print({READY!r})
+assert input() == 'stop'
+print({STOPPING!r})
+for _ in range(16):
+    print({SAVED!r})
+    time.sleep(0.05)
+"""
+        trace = StringIO()
+        with redirect_stdout(trace):
+            status, _, _ = self.run_fake(source, shutdown=0.2, exit_timeout=0.4)
+        self.assertEqual(status, 124)
+        self.assertIn("post-save deadline expired", trace.getvalue())
+
     def test_shutdown_evidence_before_and_after_stop_acknowledgement(self):
-        # Speed up sampling only. The fake server either ignores the command
-        # pipe or acknowledges commands and gets stuck saving the world.
+        # Speed up sampling to exercise each phase in a disposable process.
         def sampler(directory, group, start, deadline, **options):
-            if options.get("phase") in ("command", "shutdown"):
+            if options.get("phase") in ("command", "shutdown", "post-save"):
                 options.update(first=0.15, attach_timeout=0.05)
             return StartupDiagnostics(directory, group, start, deadline, **options)
 
-        for saving in (False, True):
-            with self.subTest(saving=saving), tempfile.TemporaryDirectory() as tmp:
+        for phase, last in (("command", "Done ("), ("shutdown", "Saving worlds"),
+                            ("post-save", "All dimensions are saved")):
+            with self.subTest(phase=phase), tempfile.TemporaryDirectory() as tmp:
                 log = Path(tmp) / "server.log"
                 source = f"import sys,time; print({READY!r})\n"
+                saving = phase != "command"
                 if saving:
                     source += f"""for line in sys.stdin:
     if line.startswith('summon'):
@@ -137,16 +183,18 @@ for line in sys.stdin:
         print('[01:50:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds')
         break
 """
+                if phase == "post-save":
+                    source += f"print({SAVED!r})\n"
                 trace = StringIO()
                 with patch("supervise_smoke.StartupDiagnostics", side_effect=sampler), redirect_stdout(trace):
                     status = supervise([sys.executable, "-u", "-c", source + "time.sleep(60)"],
-                                       log, 0.8, True, tick_seconds=0.05, shutdown_timeout=0.5, poll=0.01)
+                                       log, 0.8, True, tick_seconds=0.05, shutdown_timeout=0.5,
+                                       exit_timeout=0.5, poll=0.01)
                 self.assertEqual(status, 124)
-                phase = "shutdown" if saving else "command"
                 record = json.loads((Path(tmp)/f"diagnostics/{phase}-hang/sample-01.json").read_text())
                 self.assertEqual(record["phase"], phase)
                 self.assertEqual(record["outcome"], "no_unique_java_process")
-                self.assertIn("Saving worlds" if saving else "Done (", record["last_server_thread_log"])
+                self.assertIn(last, record["last_server_thread_log"])
                 output = trace.getvalue()
                 self.assertIn("wrote forceload + summon", output)
                 self.assertEqual("wrote stop" in output, saving)
