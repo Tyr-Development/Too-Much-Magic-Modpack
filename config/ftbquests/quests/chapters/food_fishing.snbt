@@ -301,14 +301,14 @@
 		}
 		{
 			id: "544D503001600000"
-			icon: { id: "cookingforblockheads:oven" }
+			icon: { id: "cookingforblockheads:white_oven" }
 			dependencies: ["544D503001500000"]
 			optional: true
 			rewards: [
 				{ id: "544D603001600001", type: "xp", xp: 35 }
 				{ id: "544D703001600002", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 8 }
 			]
-			tasks: [{ id: "544D803001600000", type: "item", item: { id: "cookingforblockheads:oven", count: 1 } }]
+			tasks: [{ id: "544D803001600000", type: "item", item: { id: "cookingforblockheads:white_oven", count: 1 } }]
 			x: 18.0d
 			y: 4.0d
 		}
