@@ -57,7 +57,9 @@ function sampleEvent() {
 }
 
 // Deterministic registry and item providers for the actual trader factories.
-function FixtureStack(item) {
+function FixtureStack(item, count) {
+  this.count = count
+  this.setMarked = value => { this.marked = value }
   this.isEmpty = () => false
   this.getItem = () => item
 }
@@ -121,6 +123,47 @@ function checkTrader(handler) {
   expect(list.length === 11 && original.every((offer, i) => offer === list[i]), 'rejoin changed stock or missed blacklist')
 }
 
+function checkNetherfish(handler) {
+  expect(handler.target === 'evilcraft:netherfish', 'wrong Netherfish target')
+  let rolls = 0, pos = {}, rng = {}
+  fixtureClasses.GenContext.forPlayerAtPos = (random, player, at) => {
+    expect(random === rng && at === pos, 'wrong death context')
+    return {tier: player.tier}
+  }
+  fixtureClasses.LootRarity.random = context => {
+    rolls++
+    return {getMaterial: () => 'material-' + context.tier}
+  }
+  let player = {isServerPlayer: () => true, isFake: () => false}
+  let run = (killer, client, dead, looting, expected) => {
+    let tags = {}, before = rolls
+    let powder = {id: 'minecraft:gunpowder', count: 1 + looting}, drops = [powder]
+    let event = {
+      level: {isClientSide: () => client}, source: {actual: killer, immediate: {}},
+      entity: {isDeadOrDying: () => dead, blockPosition: () => pos, getRandom: () => rng,
+        getPersistentData: () => ({getBoolean: k => tags[k], putBoolean: (k, v) => { tags[k] = v }})},
+      addDrop: stack => drops.push(stack)
+    }
+    handler.run(event)
+    handler.run(event) // replay the same death
+    expect(drops[0] === powder && powder.count === 1 + looting && !powder.marked, 'native loot changed')
+    expect(drops.length === 1 + expected && rolls === before + expected, 'wrong number of salvage rolls')
+    if (expected) expect(drops[1].getItem() === 'material-' + killer.tier &&
+      drops[1].count === 1 && drops[1].marked, 'wrong tier, count or Festive protection')
+  }
+  for (let tier of ['haven', 'pinnacle']) {
+    player.tier = tier
+    for (let looting of [0, 10]) run(player, false, true, looting, 1)
+  }
+  run(null, false, true, 0, 0)
+  run({isServerPlayer: () => false}, false, true, 0, 0)
+  run({isServerPlayer: () => true, isFake: () => true}, false, true, 0, 0)
+  run(player, true, true, 0, 0)
+  run(player, false, false, 0, 0)
+  delete fixtureClasses.GenContext.forPlayerAtPos
+  delete fixtureClasses.LootRarity.random
+}
+
 function checkIntroClaim(handler) {
   let player = {newbie: true, isAdvancementDone: id => false, tell: msg => messages.push(msg),
     isCreative: () => false, isSpectator: () => false, getInventory: () => ({getFreeSlot: () => 0})}
@@ -158,7 +201,7 @@ function exerciseHandlers() {
       dragon_diets: 'tags', dragon_seasoned_fish: 'recipes', mahou_neo_vitae_circle_bridge: 'onEvent',
       material_processing_cleanup: 'recipes', material_unification: 'tags,recipes',
       parchment_fishing: 'lootTables', silver_equipment_unification: 'recipes',
-      tmm_structure_registry_export: 'basicCommand', tmm_wandering_trader_magic_stock: 'spawned',
+      tmm_netherfish_salvage: 'drops', tmm_structure_registry_export: 'basicCommand', tmm_wandering_trader_magic_stock: 'spawned',
       zz_reactive_loot_books: 'modifiers'
     }
   }
@@ -173,6 +216,7 @@ function exerciseHandlers() {
     messages = []
     try {
       if (file === 'tmm_wandering_trader_magic_stock') checkTrader(h)
+      else if (file === 'tmm_netherfish_salvage') checkNetherfish(h)
       else if (file === 'intro_graduation') checkIntroClaim(h)
       else if (file === 'intro_skip') checkIntroSkip(h)
       else h.run(sampleEvent())

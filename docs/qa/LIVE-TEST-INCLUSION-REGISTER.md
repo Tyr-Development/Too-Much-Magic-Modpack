@@ -14,7 +14,13 @@
 | Tyr-Prefab #45 and #46 | Corrected 0.1.2-dev release published, verified and selected. Check the loaded version before gameplay. | Inspect pane joins, bed colors, clear glass, kit supplies and saved placements. |
 | #1086, #1094, #1145 | Exact archives inspected. Require the pearl suppression switch with Platform and Vanilla Backport. Include Revival and its 40 recipes on both sides. Gleam is required on the client only. | Verify vanilla pearl travel, chunk unloading, FTB tickets, solo recipes and the renderer on supported hardware as applicable. Preserve native Ars visual effects. |
 
-The four #1045 advancement overlays already match integration byte for byte. #1136 lacks the required tier-weighted salvage award. Keep its partial changes together until complete. #1121 is a separate disposable EMI comparison. Historical branch deferrals are documented below. No blanket deferral or build approval.
+The four #1045 advancement overlays already match integration byte for byte. #1121 is a separate disposable EMI comparison. Historical branch deferrals are documented below. No blanket deferral or build approval.
+
+### Netherfish farming and salvage (#1135, #1136)
+
+- **A** · Match the installed Netherfish script, placed feature and Blood Infuser recipe to the index. The pinned Rhino fixtures cover two player tiers, simulated Looting 0 and X drops, repeated delivery, fake players, non-player sources, client events and live entities.
+- **B** · Check server and reload logs for script or registry failures. In a disposable world compare kills by players at different Apotheosis tiers, including a ranged kill with the other player closer. Check the killer’s tier and the native rarity distribution over repeated kills. Compare Looting 0 and X, Scavenger and Festive. Expect one bonus material per kill, with normal gunpowder and its existing modifiers. Check environmental deaths and Spirit Furnace simulations for no bonus.
+- **C** · In new Nether chunks verify infestation still generates. Four placement attempts do not guarantee four blocks. Try infusing one netherrack with 99 mB and then 100 mB blood. Expect only the latter to yield one infested block after 50 unmodified ticks. Place and break it, kill the Netherfish and repeat. Existing chunks need no regeneration.
 
 ## December 22 · Eight hunts and the Otherside (#820, #970, #431, #274)
 
