@@ -1,12 +1,17 @@
 """Offline subprocess fixtures: never start a game or download a mod."""
+from contextlib import redirect_stdout
+from io import StringIO
+import json
 from pathlib import Path
 import sys
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from supervise_smoke import LogScan, supervise
+from smoke_hang_diagnostics import StartupDiagnostics
 
 READY = '[01:50:14] [Server thread/INFO] [minecraft/DedicatedServer]: Done (4.123s)! For help, type "help"'
 # Exact terminal line from TMM smoke 47731094182, artifact 16022127858.
@@ -64,6 +69,43 @@ for line in sys.stdin:
     def test_ready_but_shutdown_hangs(self):
         status, _, _ = self.run_fake(f"import time; print({READY!r}); time.sleep(60)", shutdown=0.3)
         self.assertEqual(status, 124)
+
+    def test_shutdown_evidence_before_and_after_stop_acknowledgement(self):
+        # Speed up sampling only. The fake server either ignores the command
+        # pipe or acknowledges commands and gets stuck saving the world.
+        def sampler(directory, group, start, deadline, **options):
+            if options.get("phase") == "shutdown":
+                options.update(first=0.15, attach_timeout=0.05)
+            return StartupDiagnostics(directory, group, start, deadline, **options)
+
+        for saving in (False, True):
+            with self.subTest(saving=saving), tempfile.TemporaryDirectory() as tmp:
+                log = Path(tmp) / "server.log"
+                source = f"import sys,time; print({READY!r})\n"
+                if saving:
+                    source += f"""for line in sys.stdin:
+    if line.startswith('summon'):
+        print('[01:50:15] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone')
+    if line.strip() == 'stop':
+        print({STOPPING!r})
+        print('[01:50:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds')
+        break
+"""
+                trace = StringIO()
+                with patch("supervise_smoke.StartupDiagnostics", side_effect=sampler), redirect_stdout(trace):
+                    status = supervise([sys.executable, "-u", "-c", source + "time.sleep(60)"],
+                                       log, 3, True, tick_seconds=0.05, shutdown_timeout=0.5, poll=0.01)
+                self.assertEqual(status, 124)
+                record = json.loads((Path(tmp)/"diagnostics/shutdown-hang/sample-01.json").read_text())
+                self.assertEqual(record["phase"], "shutdown")
+                self.assertEqual(record["outcome"], "no_unique_java_process")
+                self.assertIn("Saving worlds" if saving else "Done (", record["last_server_thread_log"])
+                output = trace.getvalue()
+                self.assertIn("wrote forceload + summon", output)
+                self.assertIn("wrote stop", output)
+                self.assertEqual("observed Summoned new Stone" in output, saving)
+                self.assertEqual("observed Stopping server" in output, saving)
+                self.assertEqual("observed Saving worlds" in output, saving)
 
     def test_stubborn_descendant_is_killed(self):
         child = "import os,signal,time; signal.signal(signal.SIGTERM,signal.SIG_IGN); print('child='+str(os.getpid()),flush=True); time.sleep(60)"

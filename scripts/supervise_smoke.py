@@ -21,6 +21,11 @@ FATAL = tuple(re.compile(PREFIX + p) for p in (
 READY = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/(?:DedicatedServer|MinecraftServer)\]: Done \([0-9.,]+s\)!")
 STOPPING = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/(?:DedicatedServer|MinecraftServer)\]: Stopping server(?:\s|$)")
 LINE_LIMIT = 8192
+# Evidence only. Keep the existing clean-stop and item-test gates independent.
+PROGRESS = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/MinecraftServer\]: "
+                      rb"(No chunks were marked for force loading|Marked chunk .+ for force loading|"
+                      rb"Summoned new Stone|Stopping the server|Stopping server|Saving worlds|"
+                      rb"ThreadedAnvilChunkStorage: All dimensions are saved)\s*$")
 
 
 class LogScan:
@@ -31,13 +36,29 @@ class LogScan:
         self.stopping = False
         self.fatal = None
         self.last_server_thread = ""
+        self.ready_at = None
+        self.observed = set()
+
+    def trace(self, event):
+        print(f"Smoke +{time.monotonic() - self.ready_at:.3f}s after Done: {event}", flush=True)
 
     def line(self, line):
         if re.match(PREFIX + rb"\[Server thread/", line):
             self.last_server_thread = line[:500].decode("utf-8", errors="replace")
         if self.fatal is None and any(p.search(line) for p in FATAL):
             self.fatal = line[:500].decode("utf-8", errors="replace")
-        self.ready |= bool(READY.search(line))
+        if not self.ready and READY.search(line):
+            self.ready = True
+            self.ready_at = time.monotonic()
+            self.trace("ready")
+        if self.ready and (match := PROGRESS.match(line)):
+            # Collapse varying chunk coordinates to a single bounded event.
+            event = match[1].decode("utf-8", errors="replace")
+            if event.startswith("Marked chunk "):
+                event = "Marked chunk for force loading"
+            if event not in self.observed:
+                self.observed.add(event)
+                self.trace("observed " + event)
         self.stopping |= bool(STOPPING.search(line))
 
     def feed(self, data, final=False):
@@ -104,12 +125,14 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
         shutdown_deadline = None
         stop_sent = False
         try:
-            def send(data):
+            def send(data, label):
                 try:
                     proc.stdin.write(data)
                     proc.stdin.flush()
+                    scan.trace("wrote " + label)
                     return True
                 except BrokenPipeError:
+                    scan.trace("broken pipe writing " + label)
                     return False
 
             while True:
@@ -141,20 +164,25 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
                         return 124
                     if scan.ready:
                         diagnostics.close()
-                        if item_tick and not send(b'forceload add 0 0\nsummon minecraft:item 0 128 0 {Item:{id:"minecraft:stone",count:1}}\n'):
+                        if item_tick and not send(b'forceload add 0 0\nsummon minecraft:item 0 128 0 {Item:{id:"minecraft:stone",count:1}}\n', "forceload + summon"):
                             return 1
                         stop_at = now + (tick_seconds if item_tick else 0)
                         shutdown_deadline = min(startup_deadline + shutdown_timeout,
                                                 stop_at + shutdown_timeout)
-                    else:
-                        diagnostics.tick(now, scan.last_server_thread)
+                        # Done can precede the first tick and command processing.
+                        # Separate budget and paths, even after a long startup.
+                        diagnostics = StartupDiagnostics(
+                            log.parent / "diagnostics" / "shutdown-hang", proc.pid,
+                            now, shutdown_deadline, first=12, interval=20, phase="shutdown")
                 if stop_at is not None and now >= stop_at and not stop_sent:
-                    if not send(b"stop\n"):
+                    if not send(b"stop\n", "stop"):
                         return 1
                     stop_sent = True
                 if shutdown_deadline is not None and now >= shutdown_deadline:
+                    scan.trace("deadline expired, last server thread line: " + scan.last_server_thread)
                     print("FAIL: server shutdown deadline expired", flush=True)
                     return 124
+                diagnostics.tick(now, scan.last_server_thread)
                 time.sleep(poll)
         finally:
             # Also covers interruption and exceptions; no FIFO or background watcher.
