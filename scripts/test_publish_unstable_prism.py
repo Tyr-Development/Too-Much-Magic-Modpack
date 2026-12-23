@@ -113,6 +113,26 @@ class FrozenRuntimeTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "release pins differ"):
                 pub.validate_runtime(meta, archive, self.snap)
 
+    def test_transferred_pin_requires_exact_module_and_repository(self):
+        files, meta, archive = self.fixture([("tyr_library", "0.3.0", True)])
+        key = "manifest/first-party-runtime.json"
+        manifest = json.loads(files[key])
+        pin = manifest["modules"][0]["release"]
+        pin["repository"] = "Tyr-Development/Tyr-Library"
+        files[key] = json.dumps(manifest)
+        with archive, patch.object(pub, "frozen_text", side_effect=lambda snap, path: files[path]):
+            with self.assertRaisesRegex(RuntimeError, "release pins differ"):
+                pub.validate_runtime(meta, archive, self.snap)
+            meta["first_party_releases"]["tyr_library"] = pin
+            self.assertEqual(pub.validate_runtime(meta, archive, self.snap), meta["custom_jar_sha256"])
+            for bad in ("Tyr-Development/Tyr-Utilities", "Tyr-Development/Other",
+                        "Other/Tyr-Library", "Tyr-Development/Tyr-Library/extra", None):
+                with self.subTest(repository=bad):
+                    pin["repository"] = bad
+                    files[key] = json.dumps(manifest)
+                    with self.assertRaisesRegex(RuntimeError, "Invalid frozen release pin"):
+                        pub.validate_runtime(meta, archive, self.snap)
+
     def test_legacy_local_manifest(self):
         files, meta, archive = self.fixture([("tyr_progression", "0.1.0", False)])
         del meta["first_party_releases"]

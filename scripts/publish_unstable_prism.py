@@ -159,6 +159,18 @@ def frozen_text(snap, path):
     require(payload.get("encoding") == "base64", "Unexpected frozen file encoding")
     return base64.b64decode(payload["content"]).decode("utf-8")
 
+# Trust transferred pins only for the same module/repository pairs as the
+# integration assembler. Never execute code from the frozen snapshot here.
+TYR_RELEASE_REPOS = {
+    "tyr_library": "Tyr-Development/Tyr-Library",
+    "tyr_progression": "Tyr-Development/Tyr-Progression",
+    "tmm_economy": "Tyr-Development/Tyr-Economy",
+    "traders_vengeance": "Tyr-Development/Traders-Vengeance",
+    "tmm_safe_spawn": "Tyr-Development/Tyr-Utilities",
+    "tyr_prefab": "Tyr-Development/Tyr-Prefab",
+}
+
+
 def expected_runtime(snap):
     selection = json.loads(frozen_text(snap, "manifest/first-party-runtime.json"))
     require(selection.get("schema") == 1 and isinstance(selection.get("modules"), list)
@@ -185,7 +197,9 @@ def expected_runtime(snap):
         if pin is not None:
             require(isinstance(pin, dict)
                     and set(pin) == {"repository", "tag", "source_commit", "filename", "sha256", "size"}
-                    and re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", pin["repository"])
+                    and isinstance(pin["repository"], str)
+                    and (pin["repository"] == TYR_RELEASE_REPOS.get(mod)
+                         or re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", pin["repository"]))
                     and pin["tag"] == "v" + version and pin["filename"] == name
                     and re.fullmatch(SHA, pin["source_commit"])
                     and re.fullmatch(r"[0-9a-f]{64}", pin["sha256"])
