@@ -30,7 +30,7 @@ except ModuleNotFoundError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTS = ROOT / "config" / "ftbquests" / "quests"
-EXPECTED = {"Introduction": 4, "Progression": 5, "Magic": 27, "Exploration & Combat": 21, "Endgame": 3}
+EXPECTED = {"Introduction": 4, "Progression": 5, "Magic": 28, "Exploration & Combat": 21, "Endgame": 3}
 ID_RE = re.compile(r"^[0-9A-F]{16}$")
 
 
