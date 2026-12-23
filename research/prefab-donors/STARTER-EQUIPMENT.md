@@ -25,6 +25,7 @@ Full-block vanilla windows use unlit, solid clear Crystalix. Plain windows keep 
 | Summoner’s Lodge | Make a basic Psi CAD at the assembler and convert the dust. Use the Occultism knife and flint and steel for tallow and Spirit Fire. Earn Third Eye. |
 | Sanguine Temple | Use Mahou Tsukai’s hammer and dagger. Neo Vitae begins at the installed Ara Vitae. Mine a Dark Gem and craft EvilCraft’s extractor. Einsargen shares the blood workshop provisionally. |
 | Spirit Shrine | Bring Refined Soulstone to the supplied iron and sticks for Malum’s Crude Scythe. Gaze shares the spirit altar. |
+| [Thaumaturge’s Cloister](design/thaumaturges-cloister-v1/README.md) | Join the two Wood Tables with Scribing Tools. Keep the spare set for notes. Discover crystals, dream and convert the shelf and workbench yourself. |
 | Witch’s Cottage | Collect fumes in fired Enchanted jars. Use the separate HerbalBrews kettle, stove and cauldron for tea and infusion. |
 | Witch’s Manor | Take fired Witchery jars to the iron oven and the bone needle to the taglock route. Forbidden Magic shares this start. Set up the east wing’s Hexerei cauldron with heat below it. |
 | Wizard’s Tower | Cast from the Ars Nouveau Novice Spell Book. The scribe’s table, imbuement chamber and two source jars support the base mod and its add-ons. |

@@ -59,8 +59,7 @@ def audit(row):
             errors=[]
             for host in ("mediafilez.forgecdn.net","edge.forgecdn.net"):
                 try:
-                    out["url"]="https://"+host+path
-                    data=get(out["url"],True)
+                    data=get("https://"+host+path,True)
                     with zipfile.ZipFile(io.BytesIO(data)):
                         pass
                     break
@@ -74,14 +73,6 @@ def audit(row):
             if not meta_path:
                 raise ValueError("Missing mod loader metadata")
             metadata=tomllib.loads(jar.read(meta_path).decode())
-            out["recipe_overrides"] = sorted(p for p in paths if p.startswith("data/psi/recipe/"))
-            if row["id"] == "magical-psi-revival":
-                out["comparison"] = {p: json.loads(jar.read(p)) for p in out["recipe_overrides"] if p.endswith(".json")}
-            out["recipe_advancements"] = sorted(p for p in paths if p.startswith("data/psi/advancement/"))[:40]
-            out["sha256"] = hashlib.sha256(data).hexdigest()
-            out["size"] = len(data)
-            if row["id"]=="gleam":
-                out["hardware_checks"] = sorted(p for p in paths if p.endswith(".class") and any(token in jar.read(p) for token in (b"OpenGL43",b"OpenGL 4.3",b"GL_ARB_compute_shader",b"OpenGL 4.6")))
             out.update(hash_sha1=hashlib.sha1(data).hexdigest(),hash_sha512=hashlib.sha512(data).hexdigest(),
                        jar_metadata=metadata,metadata_path=meta_path,
                        jarjar=json.loads(jar.read("META-INF/jarjar/metadata.json")) if "META-INF/jarjar/metadata.json" in paths else None,
@@ -92,7 +83,7 @@ def audit(row):
     return out
 
 def main():
-    rows=[{"id":"magical-psi-revival","provider":"modrinth","version_id":"HG2KUol9"}]
+    rows=json.loads((ROOT/"manifest/next-qa-target.json").read_text())["candidate_artifacts"]
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results=list(pool.map(audit,rows))
     Path("qa-candidate-artifact-audit.json").write_text(json.dumps(results,indent=2)+"\n")

@@ -1,4 +1,7 @@
 # TMM Economy — first source slice (#322)
+
+> TMM selects the immutable `tmm_economy` JAR from [Tyr-Economy](https://github.com/Tyr-Development/Tyr-Economy) in the [runtime manifest](../../manifest/first-party-runtime.json). Check the [release receipts](../../docs/qa/provider-refresh-20261204.json) and [Library selection](../tyr-library/README.md) before updating the pair. The implementation notes below describe the original pack module.
+
 Owner approval 2026-11-18: leave Impetus on native recipe/durability/repair behavior; blacklist filled Malum Spirit Jars, and implement finite Apotheosis gem EMC by type and purity. Do not change Malum mechanics. This independent module slice is a draft; #320 owns broader rates and exclusions. No active pack pin, index change, full build, assembly, server or client boot.
 
 ## Sources and pricing

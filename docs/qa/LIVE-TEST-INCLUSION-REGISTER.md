@@ -1,5 +1,21 @@
 # Next live-test inclusion register
 
+## December 23 · Prism preflight (#431, #274)
+
+[Exact scheduled selections and evidence](../../manifest/next-qa-target.json) govern the candidate. The December 23 candidate requires OpenGL 4.3 or newer on QA clients. This checkpoint records source review. No installation, server run or client acceptance is implied. Check the latest push for an affirmative scheduled-roster step before requesting a run.
+
+| Source | December 23 review | Remaining check |
+|---|---|---|
+| #1134, #507, #837 | Utilities 0.1.4-dev, inventory book fix, Lithosphere replacing Tectonic. Both native registry profiles passed. | Compare fresh worlds, matched seeds, Safe Spawn, caves, relog and readable inventory tooltips. Streams is selected alongside Lithosphere. Retain the original profiles as separate controls. |
+| #1154, #1084, #1085 | [Publisher and dependency review](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353). Thirteen add-ons and dependencies. Preserve zero free slots and suppress the new Alshanex dragon reward. | Check native mixins, spells, summons, wearables, generic slot bonuses and dragon loot. Revisit alternative acquisition separately. |
+| #1087, #1140, #1142 | Thaumaturge 1.1.1, Additions 1.2.4 and Lazy Cat 1.4.5 with the Cloister and 35 lessons. | Verify the house kit, personal choice and research path below. Check 20 choices, 61 chapters, 1,161 quests, existing worlds and fresh players. |
+| #1129, #1155 | Trader stock script and Trader’s Vengeance 0.1.2-dev selected. [Trader’s Vengeance release proof](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089). Match the actual release pin and installed JAR to the schedule. | Check regular and upgraded stock together, blacklist, combat, holstering and relog. |
+| #1153 | Library 0.3.0 and Progression 0.1.7-dev verified. Economy 0.1.5-dev published and verified. All three selected together. | Match all three receipts and JARs. Check Lone Druid, Monk grants, Curios, shops, Gateway prices and recurring purchases. |
+| Tyr-Prefab #45 and #46 | Corrected 0.1.2-dev release published, verified and selected. Check the loaded version before gameplay. | Inspect pane joins, bed colors, clear glass, kit supplies and saved placements. |
+| #1086, #1094, #1145 | Exact archives inspected. Require the pearl suppression switch with Platform and Vanilla Backport. Include Revival and its 40 recipes on both sides. Gleam is required on the client only. | Verify vanilla pearl travel, chunk unloading, FTB tickets, solo recipes and the renderer on supported hardware as applicable. Preserve native Ars visual effects. |
+
+The four #1045 advancement overlays already match integration byte for byte. #1136 lacks the required tier-weighted salvage award. Keep its partial changes together until complete. #1121 is a separate disposable EMI comparison. Historical branch deferrals are documented below. No blanket deferral or build approval.
+
 ## December 22 · Eight hunts and the Otherside (#820, #970, #431, #274)
 
 Include [the two encounter chapters](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Add to C-QA08 and quests.combat, quests.detection, quests.tooltip, quests.categories, quests.localization and quests.rewards. Keep earlier outcomes separate.
@@ -59,6 +75,13 @@ The [November 14 results](../USER-TEST-LEDGER-2026-11-14.md) remain historical. 
 - **Server** · Inspect startup and reload logs for script, advancement, reward table and FTB errors. On two fresh players confirm the second personal skip or a personal Diamond graduation enables Regular mode and Core once. Check both orders, relog between checks, split the two checks across teammates, and test Claim All. Shared task progress alone must never change anyone’s mode. With a shared check already ticked, claim Confirm for Myself on its page.
 - **Vanilla save** · Look up Iron Ingot in EMI without owning one. Verify R shows Raw Iron smelting and U shows Iron Pickaxe. Try alternative plank and stone materials. Find a diamond without either skip, then use Graduation. Verify one house per player with a full-inventory retry. Check all titles, icons, lines and visible task names.
 - **Skip save** · Without claiming anything else, read each warning and tick both checks. Confirm immediate graduation and no free Vanilla completions or loot. Find a first magic lesson and the Path screen unaided. Claim the Tome and two steaks, one bag color, and a Curio Bag with the 16-coin Bundle budget. Repeat after death, relog and team join. On an upgraded copy check prior log, starter kit, white bag and house receipts for duplicates.
+
+## December 22 · Thaumaturge (#1130, #1087, #431, #274)
+
+Include with the first authorized candidate containing the base provider on both sides. Match the quest source in #1130, chapter, locale and Packwiz hashes to the selected build. The [Atlas](../mod-comprehension/mods/thaumaturge.md) covers 1.1.1 (SHA-1 `4709549ec4f0dc3b185095a8f4f7d30bd8108675`). Recheck changed pins. The 35 lessons require neither Additions nor a starter house. No runtime pass yet.
+
+- **Server and client** · Check the loaded registry, startup and reload logs, all Magic titles, lines, icons and reward stacks. Run the [separate control and survival cases](../mod-comprehension/handoffs/thaumaturge.md#acceptance-on-the-selected-build). Keep the operator control out of the survival save.
+- **Fresh survival** · Compare teammates’ individual crystal pickups, dreams, dust and first scans. Check the research table, Nitor, a jar transfer, the two height discoveries, a cast, altar activation and a floor-to-chest delivery. Verify checkmarks give no research, item tasks leave stacks intact and personal rewards survive Claim All and relog. Check old receipts on an upgraded copy. Record dimension access separately for the elective expedition.
 
 ## December 20 Prism candidate (#431, #274)
 

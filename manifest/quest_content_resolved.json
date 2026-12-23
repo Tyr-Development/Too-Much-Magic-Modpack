@@ -17335,6 +17335,676 @@
       "item_reward_id": "544D8C0A06000011"
     },
     {
+      "chapter": "Thaumaturge",
+      "title": "A Dream You Can Hold",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flint",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544D113003000001",
+      "task_id": "544D113004000001",
+      "xp_reward_id": "544D113005000001",
+      "item_reward_id": "544D113006000001"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Library in One Book",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:thaumonomicon",
+        "count": 1
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:redstone",
+        "count": 2
+      },
+      "depends": "A Dream You Can Hold",
+      "optional": true,
+      "quest_id": "544D113003000002",
+      "task_id": "544D113004000002",
+      "xp_reward_id": "544D113005000002",
+      "item_reward_id": "544D113006000002"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Six Sockets and a Lens",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:thaumometer",
+        "count": 1
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:glass",
+        "count": 3
+      },
+      "depends": "A Library in One Book",
+      "optional": true,
+      "quest_id": "544D113003000003",
+      "task_id": "544D113004000003",
+      "xp_reward_id": "544D113005000003",
+      "item_reward_id": "544D113006000003"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Two Desks, One Experiment",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:paper",
+        "count": 8
+      },
+      "depends": "Six Sockets and a Lens",
+      "optional": true,
+      "quest_id": "544D113003000004",
+      "task_id": "544D113004000004",
+      "xp_reward_id": "544D113005000004",
+      "item_reward_id": "544D113006000004"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "What the Lens Missed",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:ink_sac",
+        "count": 3
+      },
+      "depends": "Two Desks, One Experiment",
+      "optional": true,
+      "quest_id": "544D113003000005",
+      "task_id": "544D113004000005",
+      "xp_reward_id": "544D113005000005",
+      "item_reward_id": "544D113006000005"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Cauldron with Ambition",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:coal",
+        "count": 3
+      },
+      "depends": "What the Lens Missed",
+      "optional": true,
+      "quest_id": "544D113003000006",
+      "task_id": "544D113004000006",
+      "xp_reward_id": "544D113005000006",
+      "item_reward_id": "544D113006000006"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Light That Boils Water",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:nitor_yellow",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:torch",
+        "count": 8
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "quest_id": "544D113003000007",
+      "task_id": "544D113004000007",
+      "xp_reward_id": "544D113005000007",
+      "item_reward_id": "544D113006000007"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Save the Last Drop",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:nugget_quartz",
+        "count": 1
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:quartz",
+        "count": 3
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "quest_id": "544D113003000008",
+      "task_id": "544D113004000008",
+      "xp_reward_id": "544D113005000008",
+      "item_reward_id": "544D113006000008"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Better Kind of Coal",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:alumentum",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:charcoal",
+        "count": 4
+      },
+      "depends": "Save the Last Drop",
+      "optional": true,
+      "quest_id": "544D113003000009",
+      "task_id": "544D113004000009",
+      "xp_reward_id": "544D113005000009",
+      "item_reward_id": "544D113006000009"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Brass Before Thaumium",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:ingot_brass",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:flint",
+        "count": 3
+      },
+      "depends": "Save the Last Drop",
+      "optional": true,
+      "quest_id": "544D11300300000A",
+      "task_id": "544D11300400000A",
+      "xp_reward_id": "544D11300500000A",
+      "item_reward_id": "544D11300600000A"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Metal in the Stone",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:ingot_thaumium",
+        "count": 1
+      },
+      "reward": {
+        "xp": 14,
+        "item": "minecraft:clay_ball",
+        "count": 4
+      },
+      "depends": "Brass Before Thaumium",
+      "optional": true,
+      "quest_id": "544D11300300000B",
+      "task_id": "544D11300400000B",
+      "xp_reward_id": "544D11300500000B",
+      "item_reward_id": "544D11300600000B"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Six Colors, Then Ten",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:smelter_basic",
+        "count": 1
+      },
+      "reward": {
+        "xp": 16,
+        "item": "minecraft:coal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "prerequisites": [
+        "A Better Kind of Coal",
+        "Brass Before Thaumium"
+      ],
+      "quest_id": "544D11300300000C",
+      "task_id": "544D11300400000C",
+      "xp_reward_id": "544D11300500000C",
+      "item_reward_id": "544D11300600000C"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "One Jar per Aspect",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:jar_normal",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:glass_pane",
+        "count": 8
+      },
+      "depends": "Six Colors, Then Ten",
+      "optional": true,
+      "quest_id": "544D11300300000D",
+      "task_id": "544D11300400000D",
+      "xp_reward_id": "544D11300500000D",
+      "item_reward_id": "544D11300600000D"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Which Way Does It Flow?",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:tube",
+        "count": 1
+      },
+      "reward": {
+        "xp": 14,
+        "item": "minecraft:glass",
+        "count": 4
+      },
+      "depends": "One Jar per Aspect",
+      "optional": true,
+      "quest_id": "544D11300300000E",
+      "task_id": "544D11300400000E",
+      "xp_reward_id": "544D11300500000E",
+      "item_reward_id": "544D11300600000E"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Crucible with a Memory",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:redstone",
+        "count": 6
+      },
+      "depends": "Which Way Does It Flow?",
+      "optional": true,
+      "quest_id": "544D11300300000F",
+      "task_id": "544D11300400000F",
+      "xp_reward_id": "544D11300500000F",
+      "item_reward_id": "544D11300600000F"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Chest That Catches",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:hungry_chest",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:hopper",
+        "count": 1
+      },
+      "depends": "Brass Before Thaumium",
+      "optional": true,
+      "quest_id": "544D113003000010",
+      "task_id": "544D113004000010",
+      "xp_reward_id": "544D113005000010",
+      "item_reward_id": "544D113006000010"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Long Way Up",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:iron_nugget",
+        "count": 5
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "quest_id": "544D113003000011",
+      "task_id": "544D113004000011",
+      "xp_reward_id": "544D113005000011",
+      "item_reward_id": "544D113006000011"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Six Little Reservoirs",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:wand",
+        "count": 1
+      },
+      "reward": {
+        "xp": 12,
+        "item": "minecraft:stick",
+        "count": 4
+      },
+      "depends": "A Long Way Up",
+      "optional": true,
+      "quest_id": "544D113003000012",
+      "task_id": "544D113004000012",
+      "xp_reward_id": "544D113005000012",
+      "item_reward_id": "544D113006000012"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Leave a Little Magic",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:glass",
+        "count": 6
+      },
+      "depends": "Six Little Reservoirs",
+      "optional": true,
+      "quest_id": "544D113003000013",
+      "task_id": "544D113004000013",
+      "xp_reward_id": "544D113005000013",
+      "item_reward_id": "544D113006000013"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Crystal with Room to Think",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:focus_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 14,
+        "item": "minecraft:glass",
+        "count": 4
+      },
+      "depends": "Six Little Reservoirs",
+      "optional": true,
+      "quest_id": "544D113003000014",
+      "task_id": "544D113004000014",
+      "xp_reward_id": "544D113005000014",
+      "item_reward_id": "544D113006000014"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "My First Singed Sleeve",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:baked_potato",
+        "count": 4
+      },
+      "depends": "A Crystal with Room to Think",
+      "optional": true,
+      "quest_id": "544D113003000015",
+      "task_id": "544D113004000015",
+      "xp_reward_id": "544D113005000015",
+      "item_reward_id": "544D113006000015"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "An Altar in Balance",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": "One Jar per Aspect",
+      "optional": true,
+      "quest_id": "544D113003000016",
+      "task_id": "544D113004000016",
+      "xp_reward_id": "544D113005000016",
+      "item_reward_id": "544D113006000016"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "One Focus, Four Offerings",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:focus_2",
+        "count": 1
+      },
+      "reward": {
+        "xp": 20,
+        "item": "minecraft:candle",
+        "count": 4
+      },
+      "depends": "An Altar in Balance",
+      "optional": true,
+      "quest_id": "544D113003000017",
+      "task_id": "544D113004000017",
+      "xp_reward_id": "544D113005000017",
+      "item_reward_id": "544D113006000017"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Boots Made for Exploring",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:traveller_boots",
+        "count": 1
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:leather",
+        "count": 4
+      },
+      "depends": "An Altar in Balance",
+      "optional": true,
+      "quest_id": "544D113003000018",
+      "task_id": "544D113004000018",
+      "xp_reward_id": "544D113005000018",
+      "item_reward_id": "544D113006000018"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Mind of Its Own",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 16,
+        "item": "minecraft:redstone",
+        "count": 4
+      },
+      "depends": "Six Colors, Then Ten",
+      "optional": true,
+      "quest_id": "544D113003000019",
+      "task_id": "544D113004000019",
+      "xp_reward_id": "544D113005000019",
+      "item_reward_id": "544D113006000019"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Some Assembly Required",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:golem",
+        "count": 1
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:red_dye",
+        "count": 3
+      },
+      "depends": "A Mind of Its Own",
+      "optional": true,
+      "quest_id": "544D11300300001A",
+      "task_id": "544D11300400001A",
+      "xp_reward_id": "544D11300500001A",
+      "item_reward_id": "544D11300600001A"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "From Floor to Chest",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:barrel",
+        "count": 1
+      },
+      "depends": "Some Assembly Required",
+      "optional": true,
+      "quest_id": "544D11300300001B",
+      "task_id": "544D11300400001B",
+      "xp_reward_id": "544D11300500001B",
+      "item_reward_id": "544D11300600001B"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Let the Workshop Work",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:carrot",
+        "count": 6
+      },
+      "depends": "From Floor to Chest",
+      "optional": true,
+      "quest_id": "544D11300300001C",
+      "task_id": "544D11300400001C",
+      "xp_reward_id": "544D11300500001C",
+      "item_reward_id": "544D11300600001C"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "When the Air Goes Wrong",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:glass_bottle",
+        "count": 3
+      },
+      "depends": "A Cauldron with Ambition",
+      "optional": true,
+      "quest_id": "544D11300300001D",
+      "task_id": "544D11300400001D",
+      "xp_reward_id": "544D11300500001D",
+      "item_reward_id": "544D11300600001D"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "A Price You Keep",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 8,
+        "item": "minecraft:honey_bottle",
+        "count": 2
+      },
+      "depends": "When the Air Goes Wrong",
+      "optional": true,
+      "quest_id": "544D11300300001E",
+      "task_id": "544D11300400001E",
+      "xp_reward_id": "544D11300500001E",
+      "item_reward_id": "544D11300600001E"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Closing a Wound",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:cooked_beef",
+        "count": 4
+      },
+      "depends": "When the Air Goes Wrong",
+      "optional": true,
+      "quest_id": "544D11300300001F",
+      "task_id": "544D11300400001F",
+      "xp_reward_id": "544D11300500001F",
+      "item_reward_id": "544D11300600001F"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Crimson Trail",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:void_seed",
+        "count": 1
+      },
+      "reward": {
+        "xp": 18,
+        "item": "minecraft:gold_nugget",
+        "count": 8
+      },
+      "depends": "A Price You Keep",
+      "optional": true,
+      "quest_id": "544D113003000020",
+      "task_id": "544D113004000020",
+      "xp_reward_id": "544D113005000020",
+      "item_reward_id": "544D113006000020"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Four Eyes on the Door",
+      "criterion": {
+        "type": "item",
+        "id": "thaumaturge:eldritch_eye",
+        "count": 1
+      },
+      "reward": {
+        "xp": 22,
+        "item": "minecraft:golden_carrot",
+        "count": 4
+      },
+      "depends": "The Crimson Trail",
+      "optional": true,
+      "quest_id": "544D113003000021",
+      "task_id": "544D113004000021",
+      "xp_reward_id": "544D113005000021",
+      "item_reward_id": "544D113006000021"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "The Maze Remembers",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 24,
+        "item": "minecraft:torch",
+        "count": 24
+      },
+      "depends": "Four Eyes on the Door",
+      "optional": true,
+      "quest_id": "544D113003000022",
+      "task_id": "544D113004000022",
+      "xp_reward_id": "544D113005000022",
+      "item_reward_id": "544D113006000022"
+    },
+    {
+      "chapter": "Thaumaturge",
+      "title": "Bring the Sky Home",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "minecraft:experience_bottle",
+        "count": 6
+      },
+      "depends": "The Maze Remembers",
+      "optional": true,
+      "quest_id": "544D113003000023",
+      "task_id": "544D113004000023",
+      "xp_reward_id": "544D113005000023",
+      "item_reward_id": "544D113006000023"
+    },
+    {
       "chapter": "But I Want to Be a Horse Girl",
       "title": "Room for Two",
       "criterion": {
