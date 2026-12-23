@@ -1,0 +1,287 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "twilight_forest"
+	group: "544D104000000000"
+	icon: { id: "twilightforest:magic_map" }
+	id: "544D8C1001000000"
+	images: [
+		{
+			id: "544D8C1002000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 4.0d
+			y: 0.0d
+			width: 22.0d
+			height: 22.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 13
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1003000001"
+			icon: { id: "twilightforest:magic_map" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000001", type: "item", item: { id: "minecraft:poppy", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1004000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1003000002"
+			icon: { id: "twilightforest:magic_map_focus" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1004000002", type: "item", item: { id: "twilightforest:magic_map_focus", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1003000003"
+			icon: { id: "twilightforest:naga_scale" }
+			dependencies: ["544D8C1003000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000003", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1004000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1003000004"
+			icon: { id: "twilightforest:twilight_scepter" }
+			dependencies: ["544D8C1003000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000004", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1004000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1003000005"
+			icon: { id: "twilightforest:moonworm_queen" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000005", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1004000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1003000006"
+			icon: { id: "twilightforest:meef_stroganoff" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000006", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1004000006", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1003000007"
+			icon: { id: "twilightforest:fiery_blood" }
+			dependencies: ["544D8C1003000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000007", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1004000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1003000008"
+			icon: { id: "twilightforest:knight_phantom_trophy" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000008", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1004000008", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1003000009"
+			icon: { id: "twilightforest:fiery_tears" }
+			dependencies: ["544D8C1003000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000009", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1004000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C100300000A"
+			icon: { id: "twilightforest:alpha_yeti_fur" }
+			optional: true
+			rewards: [
+				{ id: "544D8C100500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C100600000A", type: "item", item: { id: "minecraft:snowball", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C100400000A", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C100300000B"
+			icon: { id: "twilightforest:snow_queen_trophy" }
+			dependencies: ["544D8C100300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C100500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C100600000B", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C100400000B", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C100300000C"
+			icon: { id: "twilightforest:magic_beans" }
+			optional: true
+			rewards: [
+				{ id: "544D8C100500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C100600000C", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C100400000C", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C100300000D"
+			icon: { id: "twilightforest:giant_pickaxe" }
+			dependencies: ["544D8C100300000C"]
+			optional: true
+			rewards: [
+				{ id: "544D8C100500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C100600000D", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C100400000D", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C100300000E"
+			icon: { id: "twilightforest:cube_talisman" }
+			optional: true
+			rewards: [
+				{ id: "544D8C100500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C100600000E", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C100400000E", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C100300000F"
+			icon: { id: "twilightforest:cube_of_annihilation" }
+			dependencies: ["544D8C100300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C100500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C100600000F", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C100400000F", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1003000010"
+			icon: { id: "twilightforest:charm_of_keeping_1" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000010", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1004000010", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1003000011"
+			icon: { id: "twilightforest:maze_map_focus" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1005000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1006000011", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1004000011", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+}

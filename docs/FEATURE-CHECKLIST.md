@@ -3,7 +3,7 @@
 > Generated from [the machine-readable registry](../manifest/feature-checklist.json) by 
 > `python3 scripts/feature_checklist.py render`. Do not edit this Markdown by hand.
 
-**112 acceptance items** across **9 tracks**. **2** have bounded owner-reported player PASS evidence; **11** have partial player checks; **20** are server-smoked only. This is not a stable release.
+**113 acceptance items** across **9 tracks**. **2** have bounded owner-reported player PASS evidence; **9** have partial player checks; **20** are server-smoked only. This is not a stable release.
 
 ## Reading this checklist
 
@@ -20,11 +20,11 @@
 | State | Items |
 | --- | ---: |
 | Player-tested PASS | 2 |
-| Player test partial | 11 |
+| Player test partial | 9 |
 | Server-booted; mechanics unverified | 20 |
-| Source ready; gameplay unverified | 27 |
-| In progress | 10 |
-| Planned | 41 |
+| Source ready; gameplay unverified | 30 |
+| In progress | 11 |
+| Planned | 40 |
 | Blocked | 1 |
 | Deferred | 0 |
 
@@ -50,14 +50,14 @@
 - [ ] **Akashic Tome, two steaks, sleeping bag choice and Improvable access** (`quests.starter_items`) — *Source ready; gameplay unverified*. Claim supplies and choose a color independently. Preserve old food, Tome and white bag receipts across upgrades, multiplayer, relog and death. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
 - [ ] **Your First Bag and Bundle slot budget** (`quests.pouch`) — *Source ready; gameplay unverified*. One personal Curio Bag and 16 coins in Information. Old log reward receipts prevent a second bag. No repeat on relog or team join. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
 - [ ] **Information, optional Vanilla through Diamond and first magic** (`quests.intro`) — *Source ready; gameplay unverified*. Start magic independently. Either skip order ends Newbie on the second personal check. Diamond allows personal graduation without either skip. No tutorial reward windfall. [source](../docs/qa/LIVE-TEST-INCLUSION-REGISTER.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/820#issuecomment-7959585874)
-- [ ] **Complete original magic-school quest lines** (`quests.magic`) — *Source ready; gameplay unverified*. Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school. [source](../manifest/quest_chapters.json) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1126)
+- [ ] **Complete original magic-school quest lines** (`quests.magic`) — *Source ready; gameplay unverified*. Check every installed school for accurate tasks, links, guide access and meaningful rewards. [source](../manifest/quest_chapters.json) [evidence](../docs/QUEST-WALKTHROUGHS-820.md)
 - [ ] **EvilCraft 9-node pilot and useful Crushed Dark Gem reward** (`quests.evilcraft`) — *Source ready; gameplay unverified*. Confirm registry IDs, quest trigger, reward and dark gem processing on a fresh client. [source](../manifest/integration-sources.json)
 - [ ] **A Sufficiently Advanced Magic — Draconic Evolution and CC: Tweaked** (`quests.tech`) — *Source ready; gameplay unverified*. Teach Draconic energy generation/storage/reactor and late-game CC: Tweaked monitor/control after Eldritch Miner; no Bigger Reactors or AE2. [source](../docs/POWER-TECH-QUEST-GUIDE.md)
-- [ ] **Exploration and Combat boss progression quests** (`quests.combat`) — *Planned*. Meaningful ordered navigation through structures and bosses; no quest grants gated materials on claim. [source](../docs/QUEST-ARCHITECTURE.md)
+- [ ] **Exploration and Combat boss progression quests** (`quests.combat`) — *In progress*. Meaningful ordered navigation through structures and bosses; no quest grants gated materials on claim. [source](../docs/QUEST-ARCHITECTURE.md) [evidence](../docs/QUEST-WALKTHROUGHS-820.md)
 - [ ] **Thematic, useful and occasionally funny rewards** (`quests.rewards`) — *Source ready; gameplay unverified*. Replace trash filler; maintain XP; no reward auto-completes a later quest except approved exception; cooking pot earns a bowl. [source](../docs/QUEST-DESIGN-RULES.md)
 - [ ] **No XP-bottle rewards or banned filler** (`quests.no_xp_bottles`) — *Source ready; gameplay unverified*. Static validator rejects XP bottles; audit paper, compasses, bowls, cookies and every 42 placeholder. [source](../manifest/quest_content.json)
-- [ ] **Task completion/consumption and quest reward delivery** (`quests.detection`) — *Player test partial*. Test every kind of task, multiple claims, xp and item rewards, consumption and team ownership. [source](../docs/USER-TEST-LEDGER-2026-11-14.md)
-- [ ] **Sensible icons/links/client experience for 45 chapters** (`quests.tooltip`) — *Player test partial*. No obscured labels, overlapping lines, broken guides, bogus translations or unreadable reward controls. [source](../docs/QUEST-CLIENT-QA-FIX.md)
+- [ ] **Task completion/consumption and quest reward delivery** (`quests.detection`) — *Source ready; gameplay unverified*. Test every kind of task, multiple claims, xp and item rewards, consumption and team ownership. [source](../docs/USER-TEST-LEDGER-2026-11-14.md) [evidence](../docs/QUEST-WALKTHROUGHS-820.md)
+- [ ] **Sensible icons, links and controls across the questbook** (`quests.tooltip`) — *Source ready; gameplay unverified*. No obscured labels, overlapping lines, broken guides, bogus translations or unreadable reward controls. [source](../docs/QUEST-CLIENT-QA-FIX.md) [evidence](../docs/QUEST-WALKTHROUGHS-820.md)
 
 ### Shop and economy (7)
 
@@ -132,9 +132,10 @@
 - [ ] **Monk Step Assist +0.5 height** (`monk.step`) — *Player test partial*. Moves over allowed half-block heights only; armor and weapons may suppress where designed. [source](../docs/USER-TEST-LEDGER-2026-11-14.md)
 - [ ] **Monk training progression and graphical progress indicator** (`monk.training`) — *Source ready; gameplay unverified*. Actual cultivation earns native points; full UI progress ring replaces temporary actionbar counter. [source](../manifest/integration-sources.json)
 
-### World, combat and endgame (16)
+### World, combat and endgame (17)
 
-- [ ] **Tectonic world generation and exploration density** (`world.tectonic`) — *Server-booted; mechanics unverified*. Fresh terrain, structures, world boundaries and terrain performance inspected in new worlds. [source](../docs/DESIGN.md)
+- [ ] **Historical Tectonic terrain control (December 20)** (`world.tectonic`) — *Server-booted; mechanics unverified*. Fresh terrain, structures, world boundaries and terrain performance inspected in new worlds. [source](../docs/DESIGN.md)
+- [ ] **Lithosphere and Infinity Cave terrain trial (#837)** (`world.lithosphere`) — *Source ready; gameplay unverified*. Compare matched fresh seeds, cave transitions, spawn, structures, reload and chunk generation cost with the Tectonic control. [source](../docs/qa/trials/lithosphere/README.md) [evidence](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/actions/runs/51374954713/job/158729358804)
 - [ ] **Cataclysm, Neo Vitae, Deeper and Darker and chosen structures** (`world.dungeons`) — *Server-booted; mechanics unverified*. Locations generate, enemies spawn correctly, loot balanced, no missing structures or softlocks. [source](../docs/DESIGN.md)
 - [ ] **Apotheosis affix, loot and player power** (`world.apotheosis`) — *Server-booted; mechanics unverified*. Gear drops and enchantment progression sensible; no one-hit exploits or premature boss skips. [source](../docs/DESIGN.md)
 - [ ] **Forbidden items absent everywhere** (`world.loot`) — *Planned*. Ring of Seven Deadly Sins, Re:Avaritia and Extended Crafting unavailable via loot, trade, chest, reward and drops. [source](../docs/PROGRESSION.md)

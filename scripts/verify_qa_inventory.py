@@ -77,11 +77,14 @@ def verify_utilities_defaults(root, modules):
     Ordinary CI reports a held cutover. Strict QA refuses active duplicate
     legacy Economy ownership before authorized assembly.
     """
+    # Repository identity is checked by release_pins. Never skip config checks after a transfer.
     util = next((m for m in modules if m.get("mod_id") == "tmm_safe_spawn"
-                 and m.get("release", {}).get("repository") == "heatwaveqc/Tyr-Utilities"), None)
+                 and m.get("release")), None)
     if not util:
         return []
     expected_flags = ["charmRecipe","charmRepair","evilcraftCapture","reliquaryCapture","goetySoulAbsorber","storageSafety","flaskProtection","qshopRegistryCodec"]
+    if util["release"]["tag"] not in {"v0.1.1-dev", "v0.1.2-dev", "v0.1.3-dev"}:
+        expected_flags.append("inventoryBookFix")
     # The independently approved QA target owns the temporary feature toggle.
     # Absent override retains the normal enabled policy; reject invalid values.
     spawn_enabled = read_json(root / "manifest/next-qa-target.json").get("safe_spawn_enabled", True)
@@ -109,6 +112,8 @@ def verify_utilities_defaults(root, modules):
         if len(rows) != 1 or rows[0].get("metafile") or not path.is_file() or digest(path, "sha256") != rows[0]["hash"]:
             raise ValueError("Missing/stale Utilities pack resource: " + name)
     flags = tomllib.loads((root / common).read_text(encoding="utf-8"))
+    if "vanilla-backport" in read_json(root / "manifest/next-qa-target.json").get("required_mod_ids", []):
+        expected_flags.append("disableBackportPearlTickets")
     if set(flags) != set(expected_flags) or any(flags[k] is not True for k in expected_flags):
         raise ValueError("Utilities compatibility defaults do not preserve approved features")
     spawn = tomllib.loads((root / server).read_text(encoding="utf-8"))
@@ -123,7 +128,65 @@ def verify_utilities_defaults(root, modules):
     return []
 
 
-def target_report(root=ROOT, strict=False):
+def scheduled_report(target, rows, modules, previous=None):
+    """Keep owner selections independent of the currently installable roster."""
+    schedule = target.get("scheduled_mods")
+    if not isinstance(schedule, dict):
+        raise ValueError("Missing scheduled_mods in next QA target")
+    if previous is not None:
+        for mid, old in previous.get("scheduled_mods", {}).items():
+            if mid not in schedule and old["status"] in {"pending", "blocked"}:
+                raise ValueError(f"Unresolved selection removed: {mid}. Record its disposition first.")
+
+    pins = {row["mod_id"]: row for row in rows}
+    for module in modules:
+        if release := module.get("release"):
+            pins[module["mod_id"]] = dict(filename=release["filename"], side="both",
+                                          hash=release["sha256"])
+    required = set(target["required_mod_ids"]) | set(target["required_first_party_mod_ids"])
+    result = {"included": [], "owner-deferred": [], "holds": []}
+    for mid, item in schedule.items():
+        if (not re.fullmatch(r"[a-z0-9][a-z0-9_.-]*", mid) or not isinstance(item, dict)
+                or type(item.get("issue")) is not int or item["issue"] <= 0
+                or any(not isinstance(item.get(k), str) or not item[k].strip()
+                       for k in ("owner", "reason"))
+                or item.get("side") not in {"both", "server", "client"}):
+            raise ValueError(f"Invalid scheduled mod or missing owner, issue, reason or side: {mid}")
+        dependencies = item.get("requires", [])
+        if not isinstance(dependencies, list) or any(
+                not isinstance(dep, str) or not dep or dep == mid for dep in dependencies):
+            raise ValueError(f"Invalid scheduled dependencies: {mid}")
+        state = item.get("status")
+        label = f"{mid} (#{item['issue']}, {item['owner']})"
+        if state in {"pending", "blocked"}:
+            result["holds"].append(f"{label} {state}: {item['reason']}")
+            continue
+        if state not in {"included", "owner-deferred"}:
+            raise ValueError(f"Unknown scheduled disposition: {mid}")
+        # Reviewers verify the decision or technical sign-off at this permalink.
+        if not re.fullmatch(r"https://github\.com/Tyr-Development/Too-Much-Magic-Modpack/"
+                            r"issues/[1-9][0-9]*#issuecomment-[1-9][0-9]*", str(item.get("evidence", ""))):
+            raise ValueError(f"Missing {state} evidence for {mid}")
+        pin = pins.get(mid)
+        if state == "owner-deferred":
+            if pin and pin["filename"] != item.get("supersedes"):
+                raise ValueError(f"Owner-deferred mod is active: {mid}")
+        else:
+            if (mid not in required or not pin or pin["filename"] == item.get("supersedes")
+                    or any(pin[k] != item.get(k) for k in ("filename", "side", "hash"))):
+                raise ValueError(f"Scheduled pin missing or mismatched: {mid}")
+            for dependency in dependencies:
+                if (dependency not in required or dependency not in pins
+                        or pins[dependency]["side"] not in {"both", pin["side"]}):
+                    raise ValueError(f"{mid} requires {dependency}")
+            replaced = item.get("replaces")
+            if replaced in pins or replaced in required:
+                raise ValueError(f"{mid} must replace {replaced}")
+        result[state].append(f"{label} {item['reason']} {item['evidence']}")
+    return result
+
+
+def target_report(root=ROOT, strict=False, previous=None, *, strict_pins=False):
     rows = inventory(root)
     target = read_json(root / "manifest/next-qa-target.json")
     required = target["required_mod_ids"]
@@ -141,12 +204,19 @@ def target_report(root=ROOT, strict=False):
               "unreviewed_additions": sorted(active - set(required)),
               "missing_first_party": sorted(required_modules - actual_modules),
               "unreviewed_first_party": sorted(actual_modules - required_modules)}
+    scheduled = scheduled_report(target, rows, modules, previous)
+    report["scheduled_mods"] = scheduled
     if utilities_holds:
         report["utilities_cutover_holds"] = utilities_holds
+    pins_ready = not (utilities_holds or any(
+        report[k] for k in ("missing", "unreviewed_additions", "missing_first_party", "unreviewed_first_party")))
+    report["ready"] = pins_ready and not scheduled["holds"]
     print(json.dumps(report, indent=2))
-    if strict and utilities_holds:
+    if strict and scheduled["holds"]:
+        raise ValueError("Scheduled mods unresolved: " + " | ".join(scheduled["holds"]))
+    if (strict or strict_pins) and utilities_holds:
         raise ValueError("Utilities cutover blocked: " + "; ".join(utilities_holds))
-    if strict and any(report[k] for k in ("missing", "unreviewed_additions", "missing_first_party", "unreviewed_first_party")):
+    if (strict or strict_pins) and not pins_ready:
         raise ValueError("QA inclusion target incomplete; reconcile pins/dependencies or record explicit owner scope change")
     return report
 
@@ -234,12 +304,21 @@ def verify_directory(directory, rows):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--root", type=Path, default=ROOT)
-    p.add_argument("--strict-target", action="store_true")
+    checks = p.add_mutually_exclusive_group()
+    checks.add_argument("--strict-target", action="store_true", help="Require pins and full build clearance")
+    checks.add_argument("--strict-pins", action="store_true", help="Source CI only. Enforce active pins and report pending intake")
+    p.add_argument("--previous-target", type=Path, help="PR base target for outstanding selection checks")
+    p.add_argument("--readiness-output", type=Path, help="Append a boolean ready step output")
     p.add_argument("--mods-dir", type=Path)
     p.add_argument("--side", choices=("server", "client"), default="server")
     p.add_argument("--extra", type=Path, action="append", default=[])
     args = p.parse_args()
-    target_report(args.root, args.strict_target)
+    report = target_report(args.root, args.strict_target,
+                           read_json(args.previous_target) if args.previous_target else None,
+                           strict_pins=args.strict_pins)
+    if args.readiness_output:
+        with args.readiness_output.open("a", encoding="utf-8") as output:
+            print("ready=" + str(report["ready"]).lower(), file=output)
     if args.mods_dir is not None:
         verify_directory(args.mods_dir, for_side(inventory(args.root), args.side, args.extra))
 

@@ -34,7 +34,8 @@ SPEC = json.loads((ROOT / "manifest/quest_chapters.json").read_text(encoding="ut
 AUTHOR = json.loads((ROOT / "manifest/quest_content.json").read_text(encoding="utf-8"))
 RESOLVED = json.loads((ROOT / "manifest/quest_content_resolved.json").read_text(encoding="utf-8"))
 BY_AUTHOR = {(q["chapter"], q["title"]): q for q in AUTHOR["quests"]}
-MAGIC = json.loads((ROOT / "manifest/magic_walkthroughs.json").read_text(encoding="utf-8"))
+WALKTHROUGHS = json.loads((ROOT / "manifest/magic_walkthroughs.json").read_text(encoding="utf-8"))
+WALKTHROUGHS.update(SPEC["walkthroughs"])
 BY_ID = {q["quest_id"]: q for q in RESOLVED["quests"]}
 BLOCK = re.compile(r'\n\t\t\{\n\t\t\tid: "[0-9A-F]{16}".*?\n\t\t\}', flags=re.S)
 INLINE_TITLE = re.compile(r'\n\t\t\ttitle: "(?:\\.|[^"\\])*"')
@@ -180,55 +181,14 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     for title, x, y in alcohol:
         put("Alcohol is Magic", title, x, y)
 
-    basic = [
-        ("Chapter Overview", 0, 0),
-        ("Choose a Magical Tradition", 3, 0),
-        ("Secure Some Copper", 0, 4),
-        ("Prospect for Gold", 3, 4),
-        ("Learn to Recognize Lapis", 6, 4),
-        ("Collect Amethyst", 9, 4),
-        ("Bring a Water Bucket", 12, 4),
-        ("Defend Yourself", 0, 8),
-        ("Reach the Nether for Ingredients", 6, 8),
-        ("Gather Ender Pearls", 9, 8),
-    ]
-    for title, x, y in basic:
-        put("Basic Progression", title, x, y)
-    suffix = ["I — First Trade", "II — Regular Buyer", "III — Packed Shipment", "IV — Industrial Exchange"]
-    for row, commodity in enumerate(("Copper", "Emeralds", "Diamonds", "Iron")):
-        for col, tier in enumerate(suffix):
-            put("Basic Progression", f"Sell {commodity} {tier}", 3 * col, 14 + row * 4)
-
-    advanced = [
-        "Chapter Overview", "Map Out Your Infrastructure", "Install an Enchanting Table",
-        "Bring an Anvil", "Build a Brewing Stand", "Build a Portal Reserve",
-        "Keep an Ender Chest", "Recover Ancient Debris Products", "Construct a Lodestone",
-        "Prepare a Protected Ritual Chamber",
-    ]
-    adv_coords = [
-        (0, 0), (3, 0), (0, 4), (3, 4), (6, 4), (9, 4),
-        (0, 8), (3, 8), (6, 8), (9, 12),
-    ]
-    for title, xy in zip(advanced, adv_coords, strict=True):
-        put("Advanced Progression", title, *xy)
-
-    road = [
-        "Roadmap: Read Before the Endgame", "Roadmap: The End and Draconic Materials",
-        "Roadmap: Cataclysm Boss Resources", "Roadmap: Occultism's Final Miner",
-        "Roadmap: Chaos Guardian as the Gate", "Roadmap: What Unlocks Afterwards",
-    ]
-    put("Endgame Roadmap", "Chapter Overview", 0, 0)
-    for i, title in enumerate(road):
-        put("Endgame Roadmap", title, (i % 3) * 4, 4 + (i // 3) * 4)
-
     skills = [
         "Read the Two Skill Systems", "Open the Skill Interface", "Understand Attributes",
         "Experiment with Improvable Skills", "Inspect Cooldown and Casting Perks",
-        "Plan for Practical Attribute Caps", "Choose One Specialization",
+        "Plan for Practical Attribute Caps", "Check Path Compatibility",
     ]
-    put("Skills & Factions", "Chapter Overview", 0, 0)
+    put("Skills & Factions", "Where Your Experience Goes", 0, 0)
     for i, title in enumerate(skills):
-        put("Skills & Factions", title, *((6, 12) if title == "Choose One Specialization" else ((i % 3) * 4, 4 + (i // 3) * 4)))
+        put("Skills & Factions", title, *((6, 12) if title == "Check Path Compatibility" else ((i % 3) * 4, 4 + (i // 3) * 4)))
 
     # Ownership and compact positions for the consolidated orientation guides.
     put("Skills & Factions", "The Monk Path", 0, 16)
@@ -241,14 +201,8 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Skills & Factions", "Lichdom: Goety", 12, 20)
     put("Skills & Factions", "The Archlich", 4, 24)
     put("Skills & Factions", "The Dracolich", 8, 24)
-    put("Artifacts", "Relics: Learn Your Relic", 4, 0)
-    put("Artifacts", "Reliquified Artifacts", 8, 0)
-    put("ProjectE", "ProjectE Energy Converters", 4, 0)
-    put("Artifacts", "Chapter Overview", 0, 0)
-    put("ProjectE", "Chapter Overview", 0, 0)
-
     tech = "A Sufficiently Advanced Magic"
-    put(tech, "Chapter Overview", 0, 0)
+    put(tech, "A Little Power First", 0, 0)
     put(tech, "Tech Overview: Energy Without a Tech Pack", 4, 0)
     energy = [
         "Craft a Draconic Generator", "Craft the Draconic Energy Core",
@@ -276,7 +230,7 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     for node in companion["quests"]:
         put(companion["chapter"], node["title"], *node["position"])
     for row in AUTHOR["quests"]:
-        if row["chapter"] in MAGIC or row["chapter"] == "Scriptor Magicae":
+        if row["chapter"] in WALKTHROUGHS or row["chapter"] == "Scriptor Magicae":
             put(row["chapter"], row["title"], *row["position"])
     return result
 
@@ -285,18 +239,13 @@ SUBTITLE = {
     "Scriptor Magicae": "Recover a language, write a spell and put it to work.",
     "Friendship is Magic": "Unicorn Academy - a guide to bonded magic",
     "Theurgy": "Hermetica, alchemical vessels, Niter, Reformation, and mercurial logistics.",
-    **{name: spec["subtitle"] for name, spec in MAGIC.items()},
-    "ProjectE": "EMC, Project Expansion and ProjectE Energy Converters.",
-    "Artifacts": "Artifacts, Relics and Reliquified Artifacts: equipment, abilities and progression.",
+    **{name: spec["subtitle"] for name, spec in WALKTHROUGHS.items()},
     "Information": "Getting Started • Supplies above, first magic below. Two optional checkmarks on the right end Newbie mode.",
     "Vanilla": "Optional survival tutorial • Find one diamond to qualify for Graduation in Information.",
     "Tips & Tricks": "Guides, controls, crafting, survival comfort and useful magical shortcuts.",
     "Food & Fishing": "Farming, fishing, food preparation and modular kitchens.",
     "Alcohol is Magic": "Fermentation, cocktails, tropical bars and beverage effects.",
-    "Basic Progression": "Shared resources and tools, plus separate player commodity-selling contracts.",
-    "Advanced Progression": "Enchanting, brewing, storage, ritual space and exploration supplies.",
-    "Endgame Roadmap": "Read-only late-game map; actual boss objectives live in other chapters.",
-    "Skills & Factions": "Universal Core Magic and Improvable Skills; choose one specialization, with explicit combination exceptions.",
+    "Skills & Factions": "Compare Core, professions, transformations and Improvable Skills.",
     "A Sufficiently Advanced Magic": "Draconic generation, energy storage, FE crystals, reactor safety and future approved technology.",
 }
 
@@ -338,7 +287,7 @@ def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tup
         item = BY_AUTHOR.get((chapter, title))
         if item is None or not isinstance(item.get("description"), str):
             raise ValueError(f"Missing authored quest description: {chapter} / {title}")
-        description = item["description"].split("\n\n") if chapter in MAGIC or chapter in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
+        description = item["description"].split("\n\n") if chapter in WALKTHROUGHS or chapter in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
     else:
         title = "Chapter Overview"
         description = [

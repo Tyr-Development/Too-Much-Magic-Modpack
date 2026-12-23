@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "docs/QUEST-CHAPTER-INVENTORY.md",
-  "status": "scaffold_unverified",
+  "status": "authored_with_remaining_overviews",
   "groups": [
     {
       "name": "Introduction",
@@ -11,17 +11,17 @@
     {
       "name": "Progression",
       "id": "544D102000000000",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Magic",
       "id": "544D103000000000",
-      "count": 25
+      "count": 27
     },
     {
       "name": "Exploration & Combat",
       "id": "544D104000000000",
-      "count": 8
+      "count": 21
     },
     {
       "name": "Endgame",
@@ -143,34 +143,10 @@
     {
       "category": "Progression",
       "group_id": "544D102000000000",
-      "chapter_id": "544D202000100000",
-      "name": "Basic Progression",
-      "filename": "basic_progression.snbt",
-      "order_index": 1,
-      "icon": "minecraft:crafting_table",
-      "mod_ids": [],
-      "overview_quest_id": "544D302000100001",
-      "overview_task_id": "544D402000100001"
-    },
-    {
-      "category": "Progression",
-      "group_id": "544D102000000000",
-      "chapter_id": "544D202000200000",
-      "name": "Advanced Progression",
-      "filename": "advanced_progression.snbt",
-      "order_index": 2,
-      "icon": "minecraft:enchanting_table",
-      "mod_ids": [],
-      "overview_quest_id": "544D302000200001",
-      "overview_task_id": "544D402000200001"
-    },
-    {
-      "category": "Progression",
-      "group_id": "544D102000000000",
       "chapter_id": "544D202000300000",
-      "name": "Endgame Roadmap",
+      "name": "Road to the Endgame",
       "filename": "endgame_roadmap.snbt",
-      "order_index": 3,
+      "order_index": 1,
       "icon": "minecraft:ender_eye",
       "mod_ids": [],
       "overview_quest_id": "544D302000300001",
@@ -182,15 +158,14 @@
       "chapter_id": "544D202000400000",
       "name": "Skills & Factions",
       "filename": "skills_advancement.snbt",
-      "order_index": 4,
+      "order_index": 2,
       "icon": "minecraft:experience_bottle",
       "mod_ids": [
-        "tyzs-skills",
         "improvable-skills",
         "puffish-attributes",
         "dragon-survival",
-        "witchery-remake",
-        "forbidden-magic",
+        "just-another-witchery-remake",
+        "jawr-forbidden-magic",
         "goety"
       ],
       "overview_quest_id": "544D302000400001",
@@ -202,7 +177,7 @@
       "chapter_id": "544D202000500000",
       "name": "A Sufficiently Advanced Magic",
       "filename": "a_sufficiently_advanced_magic.snbt",
-      "order_index": 5,
+      "order_index": 3,
       "icon": "draconicevolution:generator",
       "mod_ids": [
         "draconic-evolution",
@@ -210,6 +185,26 @@
       ],
       "overview_quest_id": "544D302000500001",
       "overview_task_id": "544D402000500001"
+    },
+    {
+      "category": "Progression",
+      "group_id": "544D102000000000",
+      "chapter_id": "544D8C1801000000",
+      "name": "Storage & Logistics",
+      "filename": "storage_and_logistics.snbt",
+      "order_index": 4,
+      "icon": "arcanearchives:tome_arcana",
+      "mod_ids": [
+        "arcane-archives-reborn",
+        "occultism",
+        "aura-cascade-reimagined",
+        "ars-nouveau",
+        "neovitae",
+        "botania-revived",
+        "pastel"
+      ],
+      "overview_quest_id": "544D8C1803000001",
+      "overview_task_id": "544D8C1804000001"
     },
     {
       "category": "Magic",
@@ -574,6 +569,34 @@
       "overview_task_id": "544D403001900001"
     },
     {
+      "category": "Magic",
+      "group_id": "544D103000000000",
+      "chapter_id": "544D8C0901000000",
+      "name": "Aura Cascade",
+      "filename": "aura_cascade.snbt",
+      "order_index": 25,
+      "icon": "aura:encyclopedia_aura",
+      "mod_ids": [
+        "aura-cascade-reimagined"
+      ],
+      "overview_quest_id": "544D8C0903000001",
+      "overview_task_id": "544D8C0904000001"
+    },
+    {
+      "category": "Magic",
+      "group_id": "544D103000000000",
+      "chapter_id": "544D8C0A01000000",
+      "name": "Corail Tombstone",
+      "filename": "corail_tombstone.snbt",
+      "order_index": 26,
+      "icon": "tombstone:grave_dust",
+      "mod_ids": [
+        "corail-tombstone"
+      ],
+      "overview_quest_id": "544D8C0A03000001",
+      "overview_task_id": "544D8C0A04000001"
+    },
+    {
       "category": "Exploration & Combat",
       "group_id": "544D104000000000",
       "chapter_id": "544D204000100000",
@@ -582,7 +605,7 @@
       "order_index": 0,
       "icon": "minecraft:netherite_sword",
       "mod_ids": [
-        "cataclysm"
+        "l_enders-cataclysm"
       ],
       "overview_quest_id": "544D304000100001",
       "overview_task_id": "544D404000100001"
@@ -596,7 +619,7 @@
       "order_index": 1,
       "icon": "minecraft:echo_shard",
       "mod_ids": [
-        "deeper-darker"
+        "deeperdarker"
       ],
       "overview_quest_id": "544D304000200001",
       "overview_task_id": "544D404000200001"
@@ -672,7 +695,7 @@
       "order_index": 6,
       "icon": "minecraft:totem_of_undying",
       "mod_ids": [
-        "enigmatic-legacy-plus"
+        "enigmaticlegacy-plus"
       ],
       "overview_quest_id": "544D304000700001",
       "overview_task_id": "544D404000700001"
@@ -691,6 +714,197 @@
       "overview_quest_id": "544D7A0300000001",
       "overview_task_id": "544D7A0400000001",
       "source_manifest": "manifest/friendship_is_magic_quest_pilot.json"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0B01000000",
+      "name": "But I Want to Be a Horse Girl",
+      "filename": "horse_girl.snbt",
+      "order_index": 8,
+      "icon": "swem:english_saddle_black",
+      "mod_ids": [
+        "swem",
+        "swem-addendum",
+        "scarlet-springs-equestrian-decor-ssed"
+      ],
+      "overview_quest_id": "544D8C0B03000001",
+      "overview_task_id": "544D8C0B04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0C01000000",
+      "name": "Disney Princess",
+      "filename": "disney_princess.snbt",
+      "order_index": 9,
+      "icon": "crittersandcompanions:acorn",
+      "mod_ids": [
+        "critters-and-companions",
+        "ribbits",
+        "ghost"
+      ],
+      "overview_quest_id": "544D8C0C03000001",
+      "overview_task_id": "544D8C0C04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0D01000000",
+      "name": "Friends Like These",
+      "filename": "friends_like_these.snbt",
+      "order_index": 10,
+      "icon": "minecraft:carved_pumpkin",
+      "mod_ids": [
+        "winter-overhaul",
+        "golem-overhaul"
+      ],
+      "overview_quest_id": "544D8C0D03000001",
+      "overview_task_id": "544D8C0D04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0E01000000",
+      "name": "Alex's Caves",
+      "filename": "alexs_caves.snbt",
+      "order_index": 11,
+      "icon": "alexscaves:cave_book",
+      "mod_ids": [
+        "alexs-caves-continued"
+      ],
+      "overview_quest_id": "544D8C0E03000001",
+      "overview_task_id": "544D8C0E04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C0F01000000",
+      "name": "The End",
+      "filename": "the_end.snbt",
+      "order_index": 12,
+      "icon": "minecraft:ender_eye",
+      "mod_ids": [
+        "betterend-new-dawn",
+        "yungs-better-end-island"
+      ],
+      "overview_quest_id": "544D8C0F03000001",
+      "overview_task_id": "544D8C0F04000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1001000000",
+      "name": "The Twilight Forest",
+      "filename": "twilight_forest.snbt",
+      "order_index": 13,
+      "icon": "twilightforest:magic_map",
+      "mod_ids": [
+        "twilight-forest",
+        "twilight-lootr",
+        "twilight-forest-final-boss-remake"
+      ],
+      "overview_quest_id": "544D8C1003000001",
+      "overview_task_id": "544D8C1004000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1101000000",
+      "name": "The Bumblezone",
+      "filename": "bumblezone.snbt",
+      "order_index": 14,
+      "icon": "minecraft:beehive",
+      "mod_ids": [
+        "the-bumblezone"
+      ],
+      "overview_quest_id": "544D8C1103000001",
+      "overview_task_id": "544D8C1104000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1201000000",
+      "name": "The Aether",
+      "filename": "aether.snbt",
+      "order_index": 15,
+      "icon": "minecraft:glowstone",
+      "mod_ids": [
+        "aether"
+      ],
+      "overview_quest_id": "544D8C1203000001",
+      "overview_task_id": "544D8C1204000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1301000000",
+      "name": "Aquamirae",
+      "filename": "aquamirae.snbt",
+      "order_index": 16,
+      "icon": "aquamirae:logbook",
+      "mod_ids": [
+        "aquamirae",
+        "aquamirae-nouveau"
+      ],
+      "overview_quest_id": "544D8C1303000001",
+      "overview_task_id": "544D8C1304000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1401000000",
+      "name": "The Aurorian",
+      "filename": "aurorian.snbt",
+      "order_index": 17,
+      "icon": "theaurorian:aurorian_portal_frame",
+      "mod_ids": [
+        "the-aurorian-unofficial-port"
+      ],
+      "overview_quest_id": "544D8C1403000001",
+      "overview_task_id": "544D8C1404000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1501000000",
+      "name": "Eternal Starlight",
+      "filename": "eternal_starlight.snbt",
+      "order_index": 18,
+      "icon": "eternal_starlight:orb_of_prophecy",
+      "mod_ids": [
+        "eternal-starlight"
+      ],
+      "overview_quest_id": "544D8C1503000001",
+      "overview_task_id": "544D8C1504000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1601000000",
+      "name": "Dive Into the Abyss",
+      "filename": "dive_into_the_abyss.snbt",
+      "order_index": 19,
+      "icon": "minecraft:sculk",
+      "mod_ids": [
+        "dive-into-the-abyss"
+      ],
+      "overview_quest_id": "544D8C1603000001",
+      "overview_task_id": "544D8C1604000001"
+    },
+    {
+      "category": "Exploration & Combat",
+      "group_id": "544D104000000000",
+      "chapter_id": "544D8C1701000000",
+      "name": "Voidscape",
+      "filename": "voidscape.snbt",
+      "order_index": 20,
+      "icon": "minecraft:bedrock",
+      "mod_ids": [
+        "voidscape"
+      ],
+      "overview_quest_id": "544D8C1703000001",
+      "overview_task_id": "544D8C1704000001"
     },
     {
       "category": "Endgame",
@@ -736,5 +950,103 @@
       "overview_quest_id": "544D305000300001",
       "overview_task_id": "544D405000300001"
     }
-  ]
+  ],
+  "walkthroughs": {
+    "Road to the Endgame": {
+      "count": 43,
+      "subtitle": "Follow the central route. Supplies above, optional sales below. Pick the magic that suits you."
+    },
+    "Replication": {
+      "count": 16,
+      "subtitle": "Turn spare materials into a pattern library and print your first order."
+    },
+    "Draconic Evolution": {
+      "count": 22,
+      "subtitle": "Power the injectors, build a loadout and bring something back from Chaos Island."
+    },
+    "ProjectE": {
+      "count": 27,
+      "subtitle": "Gather twelve offerings, make a Stone and learn where your EMC goes."
+    },
+    "Feywild": {
+      "count": 14,
+      "subtitle": "Meet the four courts, give a pixie a job and follow a seasonal story."
+    },
+    "Apotheosis": {
+      "count": 16,
+      "subtitle": "Set your World Tier, turn spare gear into upgrades and tune an enchanting room."
+    },
+    "Artifacts": {
+      "count": 13,
+      "subtitle": "Find a relic, read its constellation and develop the abilities you actually use."
+    },
+    "Enigmatic Legacy+": {
+      "count": 17,
+      "subtitle": "Explore the ordinary relics first. The Seven Curses are entirely optional."
+    },
+    "But I Want to Be a Horse Girl": {
+      "count": 18,
+      "subtitle": "From a first bridle to a horse that can fly."
+    },
+    "Disney Princess": {
+      "count": 16,
+      "subtitle": "Make friends in the woods, the swamp and the dark."
+    },
+    "Friends Like These": {
+      "count": 13,
+      "subtitle": "Give a scarecrow a job and a snowman a wardrobe."
+    },
+    "Alex's Caves": {
+      "count": 16,
+      "subtitle": "One tablet, six possible expeditions."
+    },
+    "The End": {
+      "count": 15,
+      "subtitle": "From the stronghold to a working forge on the outer islands."
+    },
+    "The Twilight Forest": {
+      "count": 17,
+      "subtitle": "Follow the map, then follow the three branches of the forest."
+    },
+    "The Bumblezone": {
+      "count": 16,
+      "subtitle": "Earn the hive’s trust and an audience with its Queen."
+    },
+    "The Aether": {
+      "count": 14,
+      "subtitle": "Land safely, raise a Moa and open the three dungeon treasures."
+    },
+    "Aquamirae": {
+      "count": 14,
+      "subtitle": "Navigate the Ice Maze by ship, Shellback and spell."
+    },
+    "The Aurorian": {
+      "count": 13,
+      "subtitle": "Find the three keys and work metal by moonlight."
+    },
+    "Eternal Starlight": {
+      "count": 17,
+      "subtitle": "Open a diamond of stars, wake the Forge and tend its heat."
+    },
+    "Dive Into the Abyss": {
+      "count": 16,
+      "subtitle": "Listen to the wind and prepare for the choice beyond the Citadel."
+    },
+    "Voidscape": {
+      "count": 15,
+      "subtitle": "Budget your time, secure a portal and take the Null Servant through three upgrades."
+    },
+    "Storage & Logistics": {
+      "count": 19,
+      "subtitle": "Find what you own, put deliveries away and request a stack from across the room."
+    },
+    "L_Ender's Cataclysm": {
+      "count": 38,
+      "subtitle": "Eight hunts, one very expensive anvil"
+    },
+    "Deeper and Darker": {
+      "count": 30,
+      "subtitle": "Through the Ancient City and home again"
+    }
+  }
 }

@@ -1,0 +1,318 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "storage_and_logistics"
+	group: "544D102000000000"
+	icon: { id: "arcanearchives:tome_arcana" }
+	id: "544D8C1801000000"
+	images: [
+		{
+			id: "544D8C1802000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1803000001"
+			icon: { id: "arcanearchives:tome_arcana" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000001", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1804000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1803000002"
+			icon: { id: "arcanearchives:radiant_resonator" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000002", type: "item", item: { id: "minecraft:glass_pane", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000002", type: "item", item: { id: "arcanearchives:radiant_resonator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1803000003"
+			icon: { id: "arcanearchives:radiant_chest" }
+			dependencies: ["544D8C1803000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000003", type: "item", item: { id: "minecraft:oak_slab", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000003", type: "item", item: { id: "arcanearchives:radiant_chest", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1803000004"
+			icon: { id: "arcanearchives:gemcutters_table" }
+			dependencies: ["544D8C1803000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000004", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000004", type: "item", item: { id: "arcanearchives:gemcutters_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1803000005"
+			icon: { id: "arcanearchives:radiant_trove" }
+			dependencies: ["544D8C1803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000005", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000005", type: "item", item: { id: "arcanearchives:radiant_trove", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1803000006"
+			icon: { id: "arcanearchives:radiant_tank" }
+			dependencies: ["544D8C1803000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000006", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000006", type: "item", item: { id: "arcanearchives:radiant_tank", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C1803000007"
+			icon: { id: "arcanearchives:manifest" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000007", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000007", type: "item", item: { id: "arcanearchives:manifest", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1803000008"
+			icon: { id: "arcanearchives:monitoring_crystal" }
+			dependencies: ["544D8C1803000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000008", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000008", type: "item", item: { id: "arcanearchives:monitoring_crystal", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C1803000009"
+			icon: { id: "arcanearchives:brazier_of_hoarding" }
+			dependencies: ["544D8C1803000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000009", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000009", type: "item", item: { id: "arcanearchives:brazier_of_hoarding", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C180300000A"
+			icon: { id: "arcanearchives:scepter_manipulation" }
+			dependencies: ["544D8C1803000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C180500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C180600000A", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C180400000A", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C180300000B"
+			icon: { id: "arcanearchives:devouring_charm" }
+			optional: true
+			rewards: [
+				{ id: "544D8C180500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C180600000B", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C180400000B", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C180300000C"
+			icon: { id: "minecraft:bundle" }
+			optional: true
+			rewards: [
+				{ id: "544D8C180500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C180600000C", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C180400000C", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C180300000D"
+			icon: { id: "minecraft:bookshelf" }
+			optional: true
+			rewards: [
+				{ id: "544D8C180500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C180600000D", type: "item", item: { id: "minecraft:oak_slab", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C180400000D", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C180300000E"
+			icon: { id: "minecraft:ender_chest" }
+			optional: true
+			rewards: [
+				{ id: "544D8C180500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C180600000E", type: "item", item: { id: "minecraft:purple_wool", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C180400000E", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C180300000F"
+			icon: { id: "minecraft:lectern" }
+			optional: true
+			rewards: [
+				{ id: "544D8C180500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C180600000F", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C180400000F", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C1803000010"
+			icon: { id: "minecraft:hopper" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000010", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000010", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1803000011"
+			icon: { id: "minecraft:comparator" }
+			dependencies: ["544D8C1803000010"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000011", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1804000011", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1803000012"
+			icon: { id: "minecraft:ender_eye" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000012", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000012", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1804000012", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C1803000013"
+			icon: { id: "minecraft:redstone_torch" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1805000013", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1806000013", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C1804000013", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+}

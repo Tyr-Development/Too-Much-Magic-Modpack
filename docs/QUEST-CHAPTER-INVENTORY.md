@@ -80,8 +80,8 @@
 
 | Proposed chapter | Primary contents / related mod IDs | Scope and caveats |
 | --- | --- | --- |
-| **L_Ender's Cataclysm** | `cataclysm` | Dungeons, major bosses and unique drops; crosslink locked endgame resource gates. |
-| **Deeper and Darker** | `deeper-darker` | Otherside exploration, challenges, gear and rewards. |
+| **L_Ender's Cataclysm** | `l_enders-cataclysm` | [Eight independent hunts](mod-capabilities/mods/cataclysm.md), repeat costs, fusion, companions and late ritual choices. |
+| **Deeper and Darker** | `deeperdarker` | [Otherside](mod-capabilities/mods/deeper-and-darker.md), return trip, temple, gear, transmitter and Sculk Slayer. |
 | **Gateways to Eternity** | `gateways-to-eternity` | Summoned combat arenas and repeatable encounters; balance mob drop farming. |
 | **Feywild** | `feywild`, `quest-giver` | Feywild structures, encounters, NPCs and related quests; Quest Giver is a framework, not owned by Feywild. |
 | **Apotheosis** | `apotheosis`, `apothic-attributes`, `apothic-enchanting`, `apothic-spawners` | Affixes, enchanting, spawners and improved equipment; group closely coupled Apothic modules. |

@@ -1,0 +1,228 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "aurorian"
+	group: "544D104000000000"
+	icon: { id: "theaurorian:aurorian_portal_frame" }
+	id: "544D8C1401000000"
+	images: [
+		{
+			id: "544D8C1402000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 17
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C1403000001"
+			icon: { id: "theaurorian:aurorian_portal_frame" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000001", type: "item", item: { id: "minecraft:flint_and_steel", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C1404000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1403000002"
+			icon: { id: "theaurorian:mirror_of_guidance" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000002", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000002", type: "item", item: { id: "theaurorian:mirror_of_guidance", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C1403000003"
+			icon: { id: "theaurorian:cerulean_ingot" }
+			dependencies: ["544D8C1403000002"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000003", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000003", type: "item", item: { id: "theaurorian:cerulean_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C1403000004"
+			icon: { id: "theaurorian:silentwood_sickle" }
+			dependencies: ["544D8C1403000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000004", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C1403000005"
+			icon: { id: "theaurorian:dungeon_locator" }
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000005", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000005", type: "item", item: { id: "theaurorian:dungeon_locator", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1403000006"
+			icon: { id: "theaurorian:keepers_amulet" }
+			dependencies: ["544D8C1403000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000006", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000006", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1403000007"
+			icon: { id: "theaurorian:darkstone_key" }
+			dependencies: ["544D8C1403000006"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000007", type: "item", item: { id: "minecraft:shears", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000007", type: "item", item: { id: "theaurorian:darkstone_key", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1403000008"
+			icon: { id: "theaurorian:moon_temple_key" }
+			dependencies: ["544D8C1403000007"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000008", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000008", type: "item", item: { id: "theaurorian:moon_temple_key", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C1403000009"
+			icon: { id: "theaurorian:moon_temple_interior_key" }
+			dependencies: ["544D8C1403000008"]
+			optional: true
+			rewards: [
+				{ id: "544D8C1405000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C1406000009", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C1404000009", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C140300000A"
+			icon: { id: "theaurorian:scrapper" }
+			optional: true
+			rewards: [
+				{ id: "544D8C140500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C140600000A", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C140400000A", type: "item", item: { id: "theaurorian:scrapper", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C140300000B"
+			icon: { id: "theaurorian:moonlight_forge" }
+			dependencies: ["544D8C140300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C140500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C140600000B", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C140400000B", type: "item", item: { id: "theaurorian:moonlight_forge", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C140300000C"
+			icon: { id: "theaurorian:aurorian_steel_ingot" }
+			dependencies: ["544D8C140300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C140500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C140600000C", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C140400000C", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C140300000D"
+			icon: { id: "theaurorian:sapphire_amulet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C140500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C140600000D", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C140400000D", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+	]
+}

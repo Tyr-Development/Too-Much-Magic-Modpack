@@ -5,25 +5,285 @@
 	group: "544D104000000000"
 	icon: { id: "minecraft:totem_of_undying" }
 	id: "544D204000700000"
-	images: [ ]
+	images: [
+		{
+			id: "544D8C0802000000"
+			image: "tmm:textures/questpics/magic/background.png"
+			x: 8.0d
+			y: 0.0d
+			width: 30.0d
+			height: 30.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
 	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			id: "544D304000700001"
-			icon: { id: "minecraft:totem_of_undying" }
+			icon: { id: "enigmaticlegacyplus:the_acknowledgment" }
 			optional: true
 			rewards: [
-				{ id: "544D904000700001", type: "xp", xp: 2 }
-				{ id: "544DA04000700002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D904000700001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA04000700002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D404000700001", type: "checkmark" }
 			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0803000002"
+			icon: { id: "enigmaticlegacyplus:earth_heart" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 10, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0804000002", type: "item", item: { id: "enigmaticlegacyplus:earth_heart", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0803000003"
+			icon: { id: "enigmaticlegacyplus:spellcore" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000003", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0804000003", type: "item", item: { id: "enigmaticlegacyplus:spellcore", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0803000004"
+			icon: { id: "enigmaticlegacyplus:spellstone_table" }
+			dependencies: ["544D8C0803000003"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000004", type: "item", item: { id: "minecraft:glow_ink_sac", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0804000004", type: "item", item: { id: "enigmaticlegacyplus:spellstone_table", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0803000005"
+			icon: { id: "enigmaticlegacyplus:ocean_stone" }
+			dependencies: ["544D8C0803000004"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000005", type: "item", item: { id: "minecraft:kelp", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0804000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0803000006"
+			icon: { id: "enigmaticlegacyplus:spellstone_sword" }
+			dependencies: ["544D8C0803000005"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000006", type: "item", item: { id: "minecraft:target", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0804000006", type: "item", item: { id: "enigmaticlegacyplus:spellstone_sword", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			id: "544D8C0803000007"
+			icon: { id: "enigmaticlegacyplus:iron_ring" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000007", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0804000007", type: "item", item: { id: "enigmaticlegacyplus:iron_ring", count: 1 }, count: 1L, consume_items: false }
+			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544D8C0803000008"
+			icon: { id: "enigmaticlegacyplus:explorer_scroll" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000008", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0804000008", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0803000009"
+			icon: { id: "enigmaticlegacyplus:ichor_droplet" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000009", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0804000009", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C080300000A"
+			icon: { id: "enigmaticlegacyplus:etherium_ingot" }
+			dependencies: ["544D8C0803000009"]
+			optional: true
+			rewards: [
+				{ id: "544D8C080500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C080600000A", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C080400000A", type: "item", item: { id: "enigmaticlegacyplus:etherium_ingot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C080300000B"
+			icon: { id: "enigmaticlegacyplus:cosmic_heart" }
+			dependencies: ["544D8C080300000A"]
+			optional: true
+			rewards: [
+				{ id: "544D8C080500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C080600000B", type: "item", item: { id: "minecraft:white_concrete", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C080400000B", type: "item", item: { id: "enigmaticlegacyplus:cosmic_heart", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C080300000C"
+			icon: { id: "enigmaticlegacyplus:the_cube" }
+			dependencies: ["544D8C080300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C080500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C080600000C", type: "item", item: { id: "minecraft:purple_candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C080400000C", type: "item", item: { id: "enigmaticlegacyplus:the_cube", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C080300000D"
+			icon: { id: "enigmaticlegacyplus:cursed_ring" }
+			optional: true
+			rewards: [
+				{ id: "544D8C080500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C080600000D", type: "item", item: { id: "minecraft:soul_lantern", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C080400000D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C080300000E"
+			icon: { id: "enigmaticlegacyplus:twisted_heart" }
+			dependencies: ["544D8C080300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C080500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C080600000E", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C080400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C080300000F"
+			icon: { id: "enigmaticlegacyplus:abyssal_heart" }
+			dependencies: ["544D8C080300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C080500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C080600000F", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C080400000F", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C0803000010"
+			icon: { id: "enigmaticlegacyplus:redemption_ring" }
+			dependencies: ["544D8C080300000F"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000010", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0804000010", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			id: "544D8C0803000011"
+			icon: { id: "enigmaticlegacyplus:storage_crystal" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0805000011", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0806000011", type: "item", item: { id: "minecraft:soul_lantern", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0804000011", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 4.0d
 		}
 	]
 }

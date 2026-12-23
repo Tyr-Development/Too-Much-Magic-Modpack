@@ -33,7 +33,7 @@ RULES = {
         "release_paths": []
     }
 }
-REPOS = {"tmm_safe_spawn":"heatwaveqc/Tyr-Utilities",
+REPOS = {"tmm_safe_spawn":"Tyr-Development/Tyr-Utilities",
          "tyr_progression":"heatwaveqc/Tyr-Progression",
          "tmm_economy":"heatwaveqc/Tyr-Economy"}
 

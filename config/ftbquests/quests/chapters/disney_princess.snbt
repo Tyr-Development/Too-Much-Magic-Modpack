@@ -1,0 +1,268 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "disney_princess"
+	group: "544D104000000000"
+	icon: { id: "crittersandcompanions:acorn" }
+	id: "544D8C0C01000000"
+	images: [
+		{
+			id: "544D8C0C02000000"
+			image: "tmm:textures/questpics/friendship_is_magic/background.png"
+			x: 6.0d
+			y: 0.0d
+			width: 26.0d
+			height: 26.0d
+			rotation: 0.0d
+			position_locked: true
+		}
+	]
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D8C0C03000001"
+			icon: { id: "crittersandcompanions:acorn" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000001", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D8C0C04000001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544D8C0C03000002"
+			icon: { id: "minecraft:rabbit" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000002", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000002", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C04000002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0C03000003"
+			icon: { id: "minecraft:sweet_berries" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000003", type: "item", item: { id: "minecraft:bamboo", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000003", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0C03000004"
+			icon: { id: "minecraft:red_mushroom" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000004", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000004", type: "item", item: { id: "minecraft:brown_mushroom", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000004", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0C03000005"
+			icon: { id: "crittersandcompanions:acorn_hat" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000005", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000005", type: "item", item: { id: "minecraft:string", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000005", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544D8C0C03000006"
+			icon: { id: "crittersandcompanions:silk_cocoon" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000006", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000006", type: "item", item: { id: "minecraft:shears", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C04000006", type: "item", item: { id: "crittersandcompanions:silk_cocoon", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0C03000007"
+			icon: { id: "crittersandcompanions:dragonfly_wing" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000007", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000007", type: "item", item: { id: "minecraft:string", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000007", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0C03000008"
+			icon: { id: "crittersandcompanions:snail_slime_bottle" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000008", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000008", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000008", type: "item", item: { id: "crittersandcompanions:snail_slime_bottle", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0C03000009"
+			icon: { id: "crittersandcompanions:clam" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000009", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000009", type: "item", item: { id: "minecraft:dried_kelp", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000009", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0C0300000A"
+			icon: { id: "crittersandcompanions:sea_bunny_bucket" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C0500000A", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C0600000A", type: "item", item: { id: "minecraft:sea_pickle", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C0400000A", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			id: "544D8C0C0300000B"
+			icon: { id: "ribbits:swamp_lantern" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C0500000B", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C0600000B", type: "item", item: { id: "minecraft:lily_pad", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C0400000B", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0C0300000C"
+			icon: { id: "ribbits:maraca" }
+			dependencies: ["544D8C0C0300000B"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0C0500000C", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C0600000C", type: "item", item: { id: "minecraft:note_block", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C0400000C", type: "item", item: { id: "ribbits:maraca", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544D8C0C0300000D"
+			icon: { id: "minecraft:glow_berries" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C0500000D", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C0600000D", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C0400000D", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0C0300000E"
+			icon: { id: "minecraft:soul_torch" }
+			dependencies: ["544D8C0C0300000D"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0C0500000E", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C0600000E", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C0400000E", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0C0300000F"
+			icon: { id: "minecraft:enchanted_book" }
+			dependencies: ["544D8C0C0300000E"]
+			optional: true
+			rewards: [
+				{ id: "544D8C0C0500000F", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C0600000F", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544D8C0C0400000F", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544D8C0C03000010"
+			icon: { id: "minecraft:oak_sapling" }
+			optional: true
+			rewards: [
+				{ id: "544D8C0C05000010", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D8C0C06000010", type: "item", item: { id: "minecraft:birch_sapling", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.2d
+			tasks: [
+				{ id: "544D8C0C04000010", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+}

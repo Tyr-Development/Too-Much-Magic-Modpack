@@ -1,5 +1,7 @@
 # Optional in-game QA surveys
 
+For #1121 use the [separate disposable EMI comparison](EMI.md). It runs independently of the command and keybinding surveys below.
+
 Initially prepared 2026-11-18; revised after partial live QA on 2026-11-22. See [actual results and adapter limitations](../../docs/qa/EXPERIMENTAL-2026-11-22-RESULTS/README.md). Nothing in this directory is indexed into the pack. The suite is disabled unless its local configuration explicitly enables it. All eleven server commands require an actual player with permission level 2; console and non-operators cannot run them. No enrollment, graduation, grants, kills, teleports, recipes, trades, key assignments or game rules are changed. Local report files are written on request. Native serialization/getter adapters may initialize internal caches; this is not a claim that every upstream getter is side-effect-free.
 
 ## Install later, before the next test client launch

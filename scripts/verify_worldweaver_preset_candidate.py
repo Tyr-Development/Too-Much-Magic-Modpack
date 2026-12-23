@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Verify issue #304's exact pins and uninstalled config candidate.
+"""Verify issue #304's exact pins and active QA preset.
 
 This is a source-only check. It does not resolve registries, create a world, or
-establish that Tectonic and BetterEnd generate together at runtime.
+establish that Lithosphere and BetterEnd generate together at runtime.
 """
 
 from pathlib import Path
@@ -15,24 +15,24 @@ CANDIDATE = ROOT / "docs" / "qa" / "candidates" / "worldweaver-304"
 
 EXPECTED_PINS = {
     "worldweaver-new-dawn.pw.toml": (
-        "worldweaver-21.0.25.jar",
-        "23926e6f737f9d73797ea7e5dfac2e6611a6cecdb768f236465c05e5750108100b6dbeb911e5f55b987f81a30f786e30a5910904dec6751e5c56bc8bf78eb2a7",
+        "worldweaver-21.0.34.jar",
+        "bf35f02d4fbdc4c0a46b3ac5d8a22aa35863de70b42fe3a763181341e15752293b4e93d220547e7278da02df26ce04eb12bec613823efbcb526680cd81fca74a",
     ),
     "betterend-new-dawn.pw.toml": (
         "BetterEnd-21.0.39.jar",
         "41cbcc3e104269ac9330747018a4e6a130647d4df598d59307f33520764f22146dfafdfcd3971cefb344d610e71f832f345c01370658374a553568af53a32257",
     ),
-    "tectonic.pw.toml": (
-        "tectonic-3.0.28-neoforge-21.1.jar",
-        "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+    "lithosphere.pw.toml": (
+        "lithosphere-1.9.jar",
+        "7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a",
     ),
     "bclib-new-dawn.pw.toml": (
-        "bclib-21.0.26.jar",
-        "0724010228a724c77b021676310e96e6d428a5df1f66890ee11b74ea1c2592bdaf9be250bcdbd0eb8bf4a1d4d0c5bddde06fca5ab5d6d700be19d0c86fe67bf2",
+        "bclib-21.0.31.jar",
+        "591fcb57f5e661a56ca8d73007330a95abe4d977b014d428d35728e890da70c4d8c9b1602094bd450871f2167a5acc3daea8342ea8ac0257030ed731ae1e2ccb",
     ),
     "wunderlib-new-dawn.pw.toml": (
-        "wunderlib-21.0.10.jar",
-        "8785b16968ed82ead0fc3f6f42ca3dd7fa94b94a79eeb97a61e57b258bf8c0e6775002a561cf28a1840216bd06f3b86a31da420d4ccc2d37c14abe22058bdf96",
+        "wunderlib-21.0.11.jar",
+        "05e70d969d52d4c970d2914d767cce30f083cd1a2ce25c38da222435946d43074d2b998b611d6a867c90401c88e6305505c6ffb91543af9015ff35c3d53f76eb",
     ),
 }
 
@@ -69,10 +69,10 @@ with (ROOT / "index.toml").open("rb") as handle:
 indexed = {row["file"] for row in index["files"]}
 assert not any(path.startswith("docs/qa/candidates/worldweaver-304/") for path in indexed)
 assert {"config/wover/client.json", "config/wover/main.json"} <= indexed, "Both active WorldWeaver configurations must be in Packwiz"
-assert not any(ROOT.rglob("worldweaver-21.0.25.jar")), "third-party JAR must not be committed"
+assert not any(ROOT.rglob("worldweaver-*.jar")), "third-party JAR must not be committed"
 
 state = "runtime already selects BetterX" if runtime_selected else "candidate awaits integration"
 print(
-    "PASS: exact WorldWeaver/BetterEnd/Tectonic dependency pins and welcome/preset "
+    "PASS: exact WorldWeaver/BetterEnd/Lithosphere dependency pins and welcome/preset "
     f"candidate; {state}; SOURCE ONLY, no world-generation acceptance"
 )

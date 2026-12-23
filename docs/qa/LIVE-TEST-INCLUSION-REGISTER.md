@@ -1,5 +1,37 @@
 # Next live-test inclusion register
 
+## December 22 · Eight hunts and the Otherside (#820, #970, #431, #274)
+
+Include [the two encounter chapters](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Add to C-QA08 and quests.combat, quests.detection, quests.tooltip, quests.categories, quests.localization and quests.rewards. Keep earlier outcomes separate.
+
+- **A** · Match installed versions and chapter, locale and artwork hashes. Compare 38 and 30 entries, native advancement IDs, personal supplies, optional branches and retained overview receipts. Check the two original overviews on an upgraded save.
+- **B** · On the candidate server confirm both mods, loaded advancement definitions, loot modifiers, valid task and reward stacks, recipe visibility inputs and BetterEnd Citadel biome additions. Inspect logs for missing references and portal or task errors. Confirm claims, Newbie travel rules and transmitter permissions still apply.
+- **C** · Try a solo player, two teammates with different credit and an older save. Read both maps at normal and reduced zoom. Open the book before and after direct kills and previously earned advancements. Check an assist, a traded trophy and a legitimate kill, then relog. Confirm reported credit against native tabs, retain ordinary inventory samples and claim a reward individually. No second payment for earlier claims.
+- **C** · Follow a locator, spend a star, test EMP range, brush a necklace and compare one paid respawn, a repeat altar and the tombstone cooldown. Exercise the eight-kill capstone, fusion consumption, Ministrosity inventory and armor rescue in a disposable save. Check that the questbook grants no ritual components.
+- **C** · Compare both Warden drops. Test a blocked and cleared city frame, heart cost, first crossing, existing portal and return on Newbie and graduated characters. Try a fresh compass after a miss, search a temple, exercise a tagged barrel locally and across dimensions and verify a rejected block. Compare both gear routes, a staff shot, wings, Sculk Affinity and the nine Sculk Slayer targets. Record candidate hash, character state, actual outcomes and logs.
+
+## December 22 · Quest walkthroughs (#820, #1151, #431, #274)
+
+Include the [24 walkthroughs and migration checks](../QUEST-WALKTHROUGHS-820.md) in the next authorized candidate. Recheck C-QA08, quests.detection, quests.tooltip, quests.categories, quests.localization, quests.combat, quests.magic, quests.tech and quests.rewards. Preserve historical results separately.
+
+- **A** · Compare installed chapter, locale, art and Packwiz hashes with the exact candidate. Run the linked checks. Verify both former progression files are absent after updating an older installation.
+- **B** · Review startup and reload logs for unknown items, duplicate IDs, quest, image or translation errors. No special commands or new privileges needed.
+- **C** · Check a fresh solo save, two teammates at different stages and a copy of an older save. Confirm five groups, the combined Road, visible labels, lane spacing, optional branches and readable controls. Verify all previous progress, no second payment for old claims, one ordinary item retained, a deliberate sale consumed once with the correct coin amount, and a personal gift after relog. Retest both tutorial skips. Check companion access while Newbie and confirm native dimension and boss restrictions remain in force.
+- **C** · Follow one storage delivery and full-destination return, a nondefault Stone offering, one fusion and one Replication order. Verify guide access and one branch per new map including the castle encounter, a Queen deed and an established Abyss crossing. Record unavailable entry or incompatible recipes. Never use a void jump as the test.
+
+## EMI recipe bridge · #1121 / C17 · next authorized build
+
+Include `feature/emi-jemi-1121` with EMI 1.1.24, EMIsemble, ExMI overrides and **JEI 19.64.0.455 on both sides** (Modrinth iv3KiVkE). Check installed hashes against the pin and preserve EMI as the single UI. The observer and research guard are opt-in diagnostics. Neither ships in the pack.
+
+**Type C revalidation pending** for `qol.overlays`, C17 and the recipe views in #1120, #1090, #823 and #713. Follow the [comparison guide](../../scripts/qa-surveys/EMI.md). Capture JEMI first, then swap JEI out for TMRV Updated 0.9.4 on a separate disposable copy. Use a third copy without either bridge. Verify locked and unlocked Recipes, Uses, tree, shaped and shapeless transfer, multiplayer isolation, costs, duplicates, reconnect and search. Keep the family matrix and results in #1121.
+
+## KubeJS callback repairs for next authorized QA (#1129, #548, #911)
+
+Attempt both scripts from `qa/431-pinned-rhino-callbacks`. Verify the installed script hashes against the updated index, the pinned KubeJS and Rhino 2101.2.7-build.85, and the actual trader providers. Type A passed with simulated APIs. B/C revalidation is pending.
+
+- **BUG-003 / A13, B07, R10** · Check fresh summoned and natural traders. Expect native offers plus six guaranteed and four distinct rotating offers, usable prices, no Seven Deadly Sins Ring and no duplicates after a reload. Check server logs for provider errors.
+- **BUG-073 / B18** · As an operator in a disposable test world, run `/tmm_structure_registry`. Check the server log for a single sorted, nonempty `TMM_STRUCTURE_REGISTRY_JSON=` result with vanilla and modded IDs and no export error. This command only reads the registry.
+
 ## December 22 · Monk hostile practice (Tyr-Progression #185)
 
 Check the additive Classic tags from `fix/185-monk-hostile-tags`. Compare Corpse Fish with zombie after First Light and check a ranged Bonescaller, Jungle Creeper and Netherfish. Preserve the Mushroom Creeper and Spinefish negatives. Check neutral and summoned controls with two players. The relationship exclusions and unclassified thirds require updated Progression. After three eligible unclassified finishes expect three general and one of each base style, no paired or strict credit and no extra MXP. Test across a relog. No gameplay pass yet.
@@ -35,6 +67,14 @@ Included on the #1126 baseline `45110970d7888e8f77bd5277f8541b5d7caf690c` with t
 - **Magic quests** · #1126, 25 chapters and 475 quests. C-QA08 covers chapter visibility, names, prerequisites and rewards. The November 14 player passes for `quests.categories` and `quests.localization` remain in the [original ledger](../USER-TEST-LEDGER-2026-11-14.md). Revalidate both against the expanded book.
 - **Progression** · `v0.1.5-dev` at `b7d224603e40b4b91f6a1e3c9cfd0d64753156dc`. All nine Path definitions checked against source. Revalidate Classic challenge ranks, Unlimited advancement gates and Flying Kick, then verify Lich healing and Botania mana repair. Progression #178 and #179 postdate this release and cannot be certified here.
 - **Tyr Prefab** · `v0.1.1-dev` at `decedb6876a971f14263f7ae5b9d55c30c510a7e` with Prefab 1.0.9. Revalidate starter-house choice and placement with the #1080 bounds fix. Rotate a house containing beds and stairs through all four facings, check both bed halves and stair directions, then reload. Preserve the 18-house catalog. Server boot, client launch and gameplay are separate results.
+
+## Scheduled mod delivery after the December 20 build (#431)
+
+Use [the scheduled entries in the next QA target](../../manifest/next-qa-target.json) and [the selection audit](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7933962749). Research owners carry each entry through verified pins and pack integration. Keep #1092 deferred.
+
+- **A · QA431-roster** — Run `python3 scripts/verify_qa_inventory.py` for the complete hold list. The strict check must reject every unresolved entry and every mismatched inclusion. Review evidence links against the decisions before dispatch. Record exact integration commit and package in #431, then verify the installed client and server inventories, sides and hashes. Source tests alone cannot certify installation.
+- **B/C · QA431-terrain** — Pending. Use a fresh world for the repaired Lithosphere trial (#837, #1089). Verify Lithosphere present and Tectonic absent, check cave generation and compare with the separate December 20 Tectonic baseline using the same seed. Keep the Streams variable distinct. Record exact settings and observed results before deciding the permanent terrain provider.
+- **B/C · QA431-additions** — Pending. Reconcile #1084–#1087 and #1094 against their issue criteria, including pearl teleportation without persistent chunk loading and cosmetic-only Psi behavior. Use the #507 retest below for the Utilities update. Record blocked or owner-deferred items separately from passes.
 
 ## Inventory tooltip retest for the next Utilities update (#507, BUG-021)
 

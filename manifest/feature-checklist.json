@@ -3,7 +3,7 @@
   "project": "Too Much Magic",
   "minecraft": "1.21.1",
   "loader": "NeoForge",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "policy": {
     "planned": "Approved or proposed goal only; no runtime assertion",
     "in_progress": "Implementation or review actively underway; no runtime assertion",
@@ -156,9 +156,9 @@
       "area": "Introduction and quests",
       "title": "Complete original magic-school quest lines",
       "state": "source_ready",
-      "acceptance": "Replace every 42 chapter scaffold; correct items/tasks/links and meaningful rewards for each installed school",
+      "acceptance": "Check every installed school for accurate tasks, links, guide access and meaningful rewards",
       "source": "manifest/quest_chapters.json",
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/pull/1126"
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "quests.evilcraft",
@@ -182,10 +182,10 @@
       "id": "quests.combat",
       "area": "Introduction and quests",
       "title": "Exploration and Combat boss progression quests",
-      "state": "planned",
+      "state": "in_progress",
       "acceptance": "Meaningful ordered navigation through structures and bosses; no quest grants gated materials on claim",
       "source": "docs/QUEST-ARCHITECTURE.md",
-      "evidence": ""
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "quests.rewards",
@@ -209,19 +209,19 @@
       "id": "quests.detection",
       "area": "Introduction and quests",
       "title": "Task completion/consumption and quest reward delivery",
-      "state": "player_partial",
+      "state": "source_ready",
       "acceptance": "Test every kind of task, multiple claims, xp and item rewards, consumption and team ownership",
       "source": "docs/USER-TEST-LEDGER-2026-11-14.md",
-      "evidence": ""
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "quests.tooltip",
       "area": "Introduction and quests",
-      "title": "Sensible icons/links/client experience for 45 chapters",
-      "state": "player_partial",
+      "title": "Sensible icons, links and controls across the questbook",
+      "state": "source_ready",
       "acceptance": "No obscured labels, overlapping lines, broken guides, bogus translations or unreadable reward controls",
       "source": "docs/QUEST-CLIENT-QA-FIX.md",
-      "evidence": ""
+      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
     },
     {
       "id": "shop.button",
@@ -748,11 +748,20 @@
     {
       "id": "world.tectonic",
       "area": "World, combat and endgame",
-      "title": "Tectonic world generation and exploration density",
+      "title": "Historical Tectonic terrain control (December 20)",
       "state": "server_smoked",
       "acceptance": "Fresh terrain, structures, world boundaries and terrain performance inspected in new worlds",
       "source": "docs/DESIGN.md",
       "evidence": ""
+    },
+    {
+      "id": "world.lithosphere",
+      "area": "World, combat and endgame",
+      "title": "Lithosphere and Infinity Cave terrain trial (#837)",
+      "state": "source_ready",
+      "acceptance": "Compare matched fresh seeds, cave transitions, spawn, structures, reload and chunk generation cost with the Tectonic control",
+      "source": "docs/qa/trials/lithosphere/README.md",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/actions/runs/51374954713/job/158729358804"
     },
     {
       "id": "world.dungeons",
