@@ -21,6 +21,7 @@ ACTIVE = ("queued", "in_progress", "waiting", "pending", "requested")
 SHA = r"[0-9a-f]{40}"
 NONCE = r"[0-9a-f]{32}"
 class Refused(RuntimeError): pass
+class RosterHeld(Refused): pass
 
 @dataclass(frozen=True)
 class Request:
@@ -112,6 +113,8 @@ def verify_quick_ci(api, sha):
             job = next((j for j in jobs if j.get("name") == "integration-preflight-and-test" and j.get("conclusion") == "success"), None)
             if not job: raise Refused("Integration quick job not green")
             steps = {s["name"]:s.get("conclusion") for s in job.get("steps",[])}
+            if steps.get("Verify scheduled QA roster") != "success":
+                raise RosterHeld(f"Scheduled roster not cleared. See integration preflight in run {run['id']} and #431")
             for name in ("Integration Preflight — frozen source refs, no writes or mod downloads",
                          "Compile and unit test all explicitly selected first-party modules",
                          "Offline regression for manifest-driven Prism packaging"):
@@ -178,6 +181,10 @@ def main():
         print("REFUSED:",str(exc),file=sys.stderr)
         try:
             validate_event(event)
+            if isinstance(exc, RosterHeld):
+                report(api,f"QA bridge REFUSED for comment #{comment}. Scheduled roster not cleared. "
+                           f"No request reserved or dispatched. See #431 and the [audit]({link}).")
+                return 1
             report(api,f"QA bridge REFUSED or could not confirm dispatch for comment #{comment}. "
                        "Do not retry automatically; check audit and receipt first. "
                        f"[Audit]({link}).")

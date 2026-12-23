@@ -20,6 +20,18 @@ For the current test build, start with [docs/qa/README.md](https://github.com/he
 The **full smoke authorization rule in [main AGENTS.md](../AGENTS.md) remains in force**. Uploading or following a checklist does not authorize a full server boot, a full-smoke workflow invocation, an automatic push-triggered smoke, or a Prism build. Run quick source/static/unit checks by default; request explicit authorization for any full smoke.
 
 
+## Scheduled mods for the next comprehensive QA build (#431)
+
+When the owner selects a mod or update, the intake researcher records it immediately in `scheduled_mods` in [the integration target](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/manifest/next-qa-target.json). Use the manifest ID, tracking issue number, responsible workstream, intended side and reason. Record dependencies in `requires`, an excluded provider in `replaces` or an old release filename in `supersedes` as applicable. Include known exact filenames and hashes. Keep unverified choices out of the active pins.
+
+The researcher owns technical verification, pin preparation and follow-through until the pack writer confirms integration or the owner explicitly defers the selection. Log handoffs and unresolved decisions in #431. A research note, closed issue or ready PR alone cannot clear the selection.
+
+- `pending` and `blocked` both stop the build. Give the reason and next action. Surface unresolved scope to the owner before requesting a narrower build. Retain each row across PRs.
+- For `included`, reconcile the required roster and Packwiz lock or immutable first-party release. Record the exact filename, side, hash and a repository issue-comment permalink in `evidence` covering the verified pin, dependencies and any special acceptance conditions.
+- For `owner-deferred`, record the specific owner's decision for this build in `evidence` using the same permalink format and explain the omission. Keep the deferred addition out of the active pack. A deferred update can retain its recorded previous release.
+
+The reviewer verifies the linked decision or technical evidence, including any changes to identity, constraints or scope. Offline CI checks link format and roster consistency. Keep dispositions through package reconciliation in #431. Verify installed files and hashes for each side against the frozen target and report any discrepancy before accepting delivery. Preserve separate B/C gameplay evidence and explicit run authorization.
+
 ## "Ready for a live test" = mandatory next-test inclusion attempt (owner clarification, 2026-11-16)
 
 A contributor/chat saying **"ready for a live test"**, **"ready for next test build"**, or equivalent makes that feature **in scope for the next owner-authorized comprehensive unstable live-test build**. This applies to unmerged PRs, separate feature branches, KubeJS/config changes, mod pins, quests, and first-party JARs; it is not limited to changes already copied onto `test/full-integration`. **Another chat's narrower task, an old source-only label, or an entry in `deferred_pending_runtime` is NOT authorization to omit a ready feature.**

@@ -19,6 +19,7 @@ def event(mode="smoke"):
                        "created_at":"2026-11-17T03:59:00Z","updated_at":"2026-11-17T03:59:00Z",
                        "issue_url":f"{identity.api_root(identity.PERSONAL_REPO)}/issues/{b.ISSUE}"}}
 class Fake:
+    roster = "success"
     def __init__(self,ev):
         self.ev=ev;self.writes=[];self.sha=SHA;self.green=True;self.active=False;self.claimed=False;self.edited=False
     def __call__(self,path,method="GET",body=None):
@@ -44,9 +45,24 @@ class Fake:
         if path.startswith("actions/runs/2/jobs"):
             passed=["Integration Preflight — frozen source refs, no writes or mod downloads","Compile and unit test all explicitly selected first-party modules","Offline regression for manifest-driven Prism packaging"]
             skipped=["Integration Assembly — explicitly authorized, never on automatic push","Full dedicated-server smoke with selected first-party runtime modules","Produce commit-locked all-workstreams Prism client ZIP"]
-            return {"jobs":[{"name":"integration-preflight-and-test","conclusion":"success","steps":[{"name":x,"conclusion":"success"} for x in passed]+[{"name":x,"conclusion":"skipped"} for x in skipped]}]}
+            steps = [{"name":x,"conclusion":"success"} for x in passed]+[{"name":x,"conclusion":"skipped"} for x in skipped]
+            if self.roster is not None:
+                steps.append({"name":"Verify scheduled QA roster","conclusion":self.roster})
+            return {"jobs":[{"name":"integration-preflight-and-test","conclusion":"success","steps":steps}]}
         raise AssertionError(path)
 class Tests(unittest.TestCase):
+    def test_unresolved_or_absent_roster_blocks_before_reservation(self):
+        for mode in ("check", "smoke", "prism"):
+            for outcome in (None, "skipped", "failure", "cancelled"):
+                with self.subTest(mode=mode, outcome=outcome):
+                    e = event(mode)
+                    api = Fake(e)
+                    api.roster = outcome
+                    with self.assertRaisesRegex(b.Refused, "Scheduled roster"):
+                        b.execute(api, e, NOW)
+                    self.assertEqual(api.writes, [])
+                    self.assertFalse(api.claimed)
+
     def test_modes(self):
         for mode,package in (("smoke","false"),("prism","true")):
             e=event(mode);api=Fake(e);res=b.execute(api,e,NOW)
