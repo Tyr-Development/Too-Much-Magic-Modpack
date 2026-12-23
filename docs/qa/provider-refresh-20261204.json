@@ -1194,31 +1194,34 @@
   },
   "first_party_release_receipts": {
     "traders_vengeance": {
-      "repository": "heatwaveqc/Traders-Vengeance",
-      "tag": "v0.1.1-dev",
-      "source_commit": "69f2f2465947c48405bc974891d866f3ca46483f",
-      "filename": "traders_vengeance-0.1.1-dev.jar",
-      "sha256": "0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209",
-      "size": 305586,
+      "repository": "Tyr-Development/Traders-Vengeance",
+      "tag": "v0.1.2-dev",
+      "source_commit": "4243dac40a326aa2315ef6c6e049456a83d76d6d",
+      "filename": "traders_vengeance-0.1.2-dev.jar",
+      "sha256": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+      "size": 305921,
       "previous": {
         "repository": "heatwaveqc/Traders-Vengeance",
-        "tag": "v0.1.0-dev",
-        "source_commit": "6c1de8f0e8384c12ea5ec516ec6899415bc5dbb9",
-        "filename": "traders_vengeance-0.1.0-dev.jar",
-        "sha256": "723299805921111aa402765da394275ca52f9ea76a82cece11795e7c4f59418c",
-        "size": 305585
+        "tag": "v0.1.1-dev",
+        "source_commit": "69f2f2465947c48405bc974891d866f3ca46483f",
+        "filename": "traders_vengeance-0.1.1-dev.jar",
+        "sha256": "0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209",
+        "size": 305586
       },
-      "release_id": 469984058,
-      "asset_id": 835066839,
+      "release_id": 493475400,
+      "asset_id": 923730441,
       "immutable": true,
-      "main_ci": 47472769171,
-      "staging_run": 47472960370,
-      "staging_artifact": 15912607361,
-      "staging_archive_sha256": "875fe21f39a8637134d3a3aed8b5bf88b5452469610606be2cb9402c93b6f8f1",
+      "main_ci": 51158612047,
+      "staging_run": 51159433933,
+      "staging_artifact": 17590860440,
+      "staging_archive_sha256": "7a439e09df60733f645c54bddae76763ed0524b9a539b4ed23c619b1b10bef91",
       "native_irons": "[1.21.1-3.16.4]",
       "tests": 17,
       "original_assets_matched": 19,
-      "runtime_acceptance": false
+      "runtime_acceptance": false,
+      "public_verification_run": 51387694138,
+      "canonical_repository": "Tyr-Development/Traders-Vengeance",
+      "public_url": "https://github.com/Tyr-Development/Traders-Vengeance/releases/download/v0.1.2-dev/traders_vengeance-0.1.2-dev.jar"
     },
     "tyr_library": {
       "repository": "Tyr-Development/Tyr-Library",
@@ -1268,7 +1271,7 @@
       "native_minecraft": "[1.21.1]",
       "native_neoforge": "[21.1.265,21.1.266)",
       "tests": 32,
-      "provider_locks_matched": 17,
+      "provider_locks_matched": 18,
       "worldgen_registry_audit": {
         "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
         "run": 51161997040,
@@ -1331,7 +1334,7 @@
       ],
       "goety_capability": true,
       "runtime_acceptance": false,
-      "cutover_hold": "Fresh-world, Safe Spawn and inventory tooltip QA pending. Vanilla Backport is outside this trial.",
+      "cutover_hold": "Seven-provider native registry test 51376409928 passed. Verify fresh chunks, Safe Spawn, inventory tooltips, pearl ticket suppression, FTB Chunks and teleportation in QA.",
       "previous": {
         "repository": "heatwaveqc/Tyr-Utilities",
         "tag": "v0.1.3-dev",
@@ -1552,31 +1555,31 @@
       "public_url": "https://github.com/Tyr-Development/Tyr-Economy/releases/download/v0.1.5-dev/tmm_economy-0.1.5-dev.jar"
     },
     "tyr_prefab": {
-      "repository": "heatwaveqc/Tyr-Prefab",
-      "tag": "v0.1.1-dev",
-      "source_commit": "decedb6876a971f14263f7ae5b9d55c30c510a7e",
-      "filename": "tyr_prefab-0.1.1-dev.jar",
-      "sha256": "fb636cb6edcf08ce19b6ec1e603afcd7dac3a86b45f071b232cce58765ad01e3",
-      "size": 37055,
-      "release_id": 490101291,
-      "asset_id": 911059337,
+      "repository": "Tyr-Development/Tyr-Prefab",
+      "tag": "v0.1.2-dev",
+      "source_commit": "05e32470cfe23a0098966cefb26187ac64e8a677",
+      "filename": "tyr_prefab-0.1.2-dev.jar",
+      "sha256": "fb280f2b88ee2c2eaaaa1f6dc8ac8ccb85f83d2b2b5c904bb9816dc849a2715f",
+      "size": 39564,
+      "release_id": 494952822,
+      "asset_id": 929374301,
       "immutable": true,
-      "main_ci": 50637588175,
-      "staging_run": 50637930680,
-      "staging_artifact": 17371230350,
-      "staging_archive_sha256": "bc23c8bacc0335580cc38eef64b1f25541fb13ddf058afbc57e0f6f58af93117",
-      "public_verification_run": 50653657558,
+      "main_ci": 51390431025,
+      "staging_run": 51392024564,
+      "staging_artifact": 17686933446,
+      "staging_archive_sha256": "5decc93816e60bda8d635806316b50595b6569e12fd983665125852e9876938b",
+      "public_verification_run": 51393236872,
       "canonical_repository": "Tyr-Development/Tyr-Prefab",
-      "public_url": "https://github.com/Tyr-Development/Tyr-Prefab/releases/download/v0.1.1-dev/tyr_prefab-0.1.1-dev.jar",
+      "public_url": "https://github.com/Tyr-Development/Tyr-Prefab/releases/download/v0.1.2-dev/tyr_prefab-0.1.2-dev.jar",
       "tests": 5,
       "runtime_acceptance": false,
       "previous": {
         "repository": "heatwaveqc/Tyr-Prefab",
-        "tag": "v0.1.0-dev",
-        "source_commit": "691767f7a407fd32ca72c986c017e4a5d42d9959",
-        "filename": "tyr_prefab-0.1.0-dev.jar",
-        "sha256": "dca47c3f59cbfbd54d9d5c35b8dd0e7e3a5c25d9c23441bbafe9ff068feaad7e",
-        "size": 35972
+        "tag": "v0.1.1-dev",
+        "source_commit": "decedb6876a971f14263f7ae5b9d55c30c510a7e",
+        "filename": "tyr_prefab-0.1.1-dev.jar",
+        "sha256": "fb636cb6edcf08ce19b6ec1e603afcd7dac3a86b45f071b232cce58765ad01e3",
+        "size": 37055
       }
     }
   },
@@ -1595,7 +1598,8 @@
         "storageSafety": true,
         "flaskProtection": true,
         "qshopRegistryCodec": true,
-        "inventoryBookFix": true
+        "inventoryBookFix": true,
+        "disableBackportPearlTickets": true
       }
     },
     "safe_spawn": {

@@ -81,7 +81,7 @@ def main():
             from first_party_runtime import release_pins, selected
             pins = release_pins(ROOT)
             assert "traders_vengeance" in pins
-            assert pins["traders_vengeance"]["repository"] == "heatwaveqc/Traders-Vengeance"
+            assert pins["traders_vengeance"]["repository"] == "Tyr-Development/Traders-Vengeance"
             assert any(mod == "traders_vengeance" for _, mod, _ in selected(ROOT))
             assert not (ROOT / "compat/traders-vengeance/src").exists()
             assert any("TRADER'S VENGEANCE" in s and "pending" in s

@@ -21,11 +21,15 @@
     "streams-reflowing": {
       "issue": 837,
       "owner": "Worldgen integration",
-      "status": "pending",
-      "reason": "Resolve the separate Streams Reflowing 2.17.4 trial (7KEOHG7c) before freezing this candidate. Keep the baseline separate.",
+      "status": "included",
+      "reason": "Include with Lithosphere. Prior native registry controls did not include Streams. Verify fresh generation and reload.",
       "side": "both",
       "hash": "51c87a6011ee8fae6c29c695a5c11bdd6f160e820b2a1029a8fde242763368b2d2a505177fb4dba8f75293bce136bad9a93652c6861be09d0e3cfcc5cae17521",
-      "filename": "StreamsReflowing-1.21.1-neoforge-2.17.4.jar"
+      "filename": "StreamsReflowing-1.21.1-neoforge-2.17.4.jar",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001840525",
+      "requires": [
+        "lithosphere"
+      ]
     },
     "masterful-botany": {
       "issue": 1084,
@@ -207,23 +211,26 @@
     "vanilla-backport": {
       "issue": 1086,
       "owner": "Vanilla Backport compatibility",
-      "status": "blocked",
-      "reason": "Suppress backported pearl chunk tickets while preserving teleportation.",
+      "status": "included",
+      "reason": "Vanilla Backport 1.2.2 with Utilities pearl ticket suppression. Verify teleport, unloading, login and FTB Chunks.",
       "side": "both",
       "filename": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
       "requires": [
-        "platform"
+        "platform",
+        "tmm_safe_spawn"
       ],
-      "hash": "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089"
+      "hash": "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001818432"
     },
     "platform": {
       "issue": 1086,
       "owner": "Mod intake and pack integration",
-      "status": "pending",
-      "reason": "Verify the Vanilla Backport dependency.",
+      "status": "included",
+      "reason": "Platform 1.4.2 verified with Vanilla Backport.",
       "side": "both",
       "filename": "Platform-neoforge-1.21.1-1.4.2.jar",
-      "hash": "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
+      "hash": "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001818432"
     },
     "thaumaturge": {
       "issue": 1087,
@@ -266,15 +273,16 @@
     "magical-psi-revival": {
       "issue": 1094,
       "owner": "Psi compatibility",
-      "status": "pending",
-      "reason": "Verify cosmetic-only 1.21.1-1.1.0.7 (HG2KUol9) without recipe or progression changes.",
-      "side": "client",
+      "status": "included",
+      "reason": "Approved magical visuals and recipe overrides on both sides. Verify solo and dedicated recipes and CAD models.",
+      "side": "both",
       "requires": [
         "psi",
         "psi-tweaks"
       ],
       "filename": "magipsi-1.21.1-neoforge-1.1.0.7.jar",
-      "hash": "dbe6d00c1d4597fe2bf4ec671395ef83c5626d1e06c35aca2dc8ad11ec065710c2c78bb945bfb31fd2a66efcd14edec8689c2447ab2b9d1414c2ef1f0d7f9495"
+      "hash": "dbe6d00c1d4597fe2bf4ec671395ef83c5626d1e06c35aca2dc8ad11ec065710c2c78bb945bfb31fd2a66efcd14edec8689c2447ab2b9d1414c2ef1f0d7f9495",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001840525"
     },
     "tmm_safe_spawn": {
       "issue": 507,
@@ -290,11 +298,12 @@
     "gleam": {
       "issue": 1145,
       "owner": "Client rendering",
-      "status": "pending",
-      "reason": "Verify Gleam, hardware opt-out and native Ars rendering without forcing a shader pack.",
+      "status": "included",
+      "reason": "Required QA client on OpenGL 4.3 or newer. Verify Sodium and native Ars rendering. No Iris.",
       "side": "client",
       "filename": "Gleam-1.21.1-1.1.0.0-NeoForge.jar",
-      "hash": "c6a37b766024c7daa776e998f48e25d627f3fe97a81a27ee1b3c9b2de5111684ceba09f4446d959431b11f552ba7fcb4041064ca9092b7df0ea3b418ec09af06"
+      "hash": "c6a37b766024c7daa776e998f48e25d627f3fe97a81a27ee1b3c9b2de5111684ceba09f4446d959431b11f552ba7fcb4041064ca9092b7df0ea3b418ec09af06",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001818432"
     },
     "tyr_library": {
       "issue": 431,
@@ -340,20 +349,30 @@
     "tyr_prefab": {
       "issue": 431,
       "owner": "Pack integration",
-      "status": "pending",
-      "reason": "Verify tyr_prefab 0.1.2-dev and its consumer dependencies before the next package.",
+      "status": "included",
+      "reason": "Published 0.1.2-dev validated for the native catalog. Check pane joins and bed colors.",
       "side": "both",
       "filename": "tyr_prefab-0.1.2-dev.jar",
-      "supersedes": "tyr_prefab-0.1.1-dev.jar"
+      "supersedes": "tyr_prefab-0.1.1-dev.jar",
+      "requires": [
+        "prefab"
+      ],
+      "hash": "fb280f2b88ee2c2eaaaa1f6dc8ac8ccb85f83d2b2b5c904bb9816dc849a2715f",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001981515"
     },
     "traders_vengeance": {
       "issue": 431,
       "owner": "Pack integration",
-      "status": "pending",
-      "reason": "Verify traders_vengeance 0.1.2-dev and its consumer dependencies before the next package.",
+      "status": "included",
+      "reason": "Verified v0.1.2-dev and exact native Iron’s Spells lock. Test in conjunction with the #1129 script.",
       "side": "both",
       "filename": "traders_vengeance-0.1.2-dev.jar",
-      "supersedes": "traders_vengeance-0.1.1-dev.jar"
+      "supersedes": "traders_vengeance-0.1.1-dev.jar",
+      "hash": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+      "requires": [
+        "irons-spells"
+      ],
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089"
     }
   },
   "required_mod_ids": [
@@ -474,6 +493,7 @@
     "geckolib",
     "get-it-together-drops",
     "ghost",
+    "gleam",
     "goety",
     "goety-cataclysm",
     "golem-overhaul",
@@ -520,6 +540,7 @@
     "lootjs",
     "lootr",
     "lootr-liaison",
+    "magical-psi-revival",
     "mahou-tsukai",
     "malum",
     "masterful-botany",
@@ -551,6 +572,7 @@
     "patchouli",
     "paucal",
     "placebo",
+    "platform",
     "playeranimator",
     "polymorph",
     "prefab",
@@ -588,6 +610,7 @@
     "sons-of-sins",
     "spark",
     "stateobserver",
+    "streams-reflowing",
     "stronger-mobs-below",
     "supermartijn642-config-lib",
     "supermartijn642-core-lib",
@@ -612,6 +635,7 @@
     "unfocused",
     "unicorn-academy-bonded-magic-unofficial",
     "valhelsia-core",
+    "vanilla-backport",
     "villagerstradingplus",
     "voidscape",
     "winds-spellbooks",
@@ -803,7 +827,8 @@
     "2026-12-22 #1121 supersedes the #593 EMI-only trial. Keep EMI and its two add-ons. Include stable NeoForge JEI 19.64.0.455 on both sides for JEMI. After the first run, swap JEI for TMRV Updated 0.9.4 in a separate disposable copy and compare against an EMI-only control.",
     "2026-12-23 #837 / #1134 · Fresh-world trial replaces Tectonic with Lithosphere 1.9 on both sides. Use Utilities 0.1.4-dev and the matching Infinity Cave contract. Retest #507 with inventoryBookFix enabled. Streams and #1086 remain separate.",
     "December 23 #1154 · Publisher audit 51389130624. Scheduled dispositions supersede older selection notes. No extra free Curios slots or Alshanex dragon pool. Verify inherited API resolution, equipment, progression and terrain in a fresh world.",
-    "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate."
+    "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate.",
+    "December 23 · OpenGL 4.3+ required for QA clients. Include Gleam on the client only. Include Streams with Lithosphere and Magical Psi Revival with its recipes on both sides. Enable Utilities pearl ticket suppression with Vanilla Backport and Platform. Recheck all combined behavior on a fresh world."
   ],
   "safe_spawn_enabled": true
 }
