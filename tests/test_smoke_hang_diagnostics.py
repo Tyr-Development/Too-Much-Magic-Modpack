@@ -78,6 +78,16 @@ class StartupDiagnosticsTest(unittest.TestCase):
             self.assertIn("partial diagnostic", (root/"sample-01.txt").read_text())
             self.assertLess(time.monotonic()-start, 5)
 
+    def test_shutdown_samples_leave_time_for_attach_before_kill(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = StartupDiagnostics(Path(tmp), 100, 300, 365,
+                                   first=12, interval=20, phase="shutdown")
+            with patch("smoke_hang_diagnostics.java_processes", return_value=[]):
+                for now in range(300, 366):
+                    d.tick(now, "Done")
+            records = [json.loads(p.read_text()) for p in sorted(Path(tmp).glob("*.json"))]
+            self.assertEqual([r["shutdown_seconds"] for r in records], [12, 32, 52])
+
     def test_diagnostic_output_is_hard_capped(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'capped.txt'
@@ -127,16 +137,22 @@ class StartupDiagnosticsTest(unittest.TestCase):
                 self.assertEqual(record["java"]["pid"],proc.pid)
                 self.assertTrue(any("Hang.main" in line for line in record["server_thread"]))
                 self.assertIn('"Server thread"',(root/"sample-01.txt").read_text())
-                # Reattach to the same live JVM and prove two comparable samples.
-                d.next_sample = time.monotonic()
-                d.tick(time.monotonic(), 'second observation')
+                # Cross Done without losing the startup dump or changing JVM.
+                d.close()
+                ready = time.monotonic()
+                d = StartupDiagnostics(root/"shutdown-hang", proc.pid, ready, ready+65,
+                                       first=0, interval=20, phase="shutdown")
+                d.tick(ready, 'Done')
                 end = time.monotonic() + 10
                 while d.active is not None and time.monotonic() < end:
                     d.next_sample = end + 100
                     d.tick(time.monotonic(), 'second observation')
                     time.sleep(.05)
-                second = json.loads((root/'sample-02.json').read_text())
+                second = json.loads((root/'shutdown-hang/sample-01.json').read_text())
                 self.assertEqual(second['outcome'], 'captured')
+                self.assertEqual(second['phase'], 'shutdown')
+                self.assertTrue(any("Hang.main" in line for line in second['server_thread']))
+                self.assertEqual(json.loads((root/"sample-01.json").read_text()), record)
                 self.assertEqual(second['java']['start_ticks'], record['java']['start_ticks'])
                 self.assertGreaterEqual(second['java']['cpu_ticks'], record['java']['cpu_ticks'])
             finally:
