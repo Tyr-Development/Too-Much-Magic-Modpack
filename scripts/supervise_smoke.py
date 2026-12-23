@@ -21,7 +21,7 @@ FATAL = tuple(re.compile(PREFIX + p) for p in (
 READY = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/(?:DedicatedServer|MinecraftServer)\]: Done \([0-9.,]+s\)!")
 STOPPING = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/(?:DedicatedServer|MinecraftServer)\]: Stopping server(?:\s|$)")
 LINE_LIMIT = 8192
-# Evidence only. Keep the existing clean-stop and item-test gates independent.
+# Only the native summon response advances the item probe. Other events are diagnostic.
 PROGRESS = re.compile(PREFIX + rb"\[Server thread/INFO\] \[minecraft/MinecraftServer\]: "
                       rb"(No chunks were marked for force loading|Marked chunk .+ for force loading|"
                       rb"Summoned new Stone|Stopping the server|Stopping server|Saving worlds|"
@@ -121,9 +121,9 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
         startup_deadline = startup_start + startup_timeout
         diagnostics = StartupDiagnostics(log.parent / "diagnostics" / "startup-hang", proc.pid,
                                          startup_start, startup_deadline)
+        probe_sent = False
         stop_at = None
         shutdown_deadline = None
-        stop_sent = False
         try:
             def send(data, label):
                 try:
@@ -145,7 +145,7 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
                     if status is None:
                         time.sleep(fatal_grace)
                     return 1
-                if scan.stopping and not stop_sent:
+                if scan.stopping and shutdown_deadline is None:
                     print("FAIL: server stopped before requested shutdown", flush=True)
                     return 1
                 if status is not None:
@@ -154,30 +154,45 @@ def supervise(command, log, startup_timeout, item_tick=False, *, tick_seconds=5,
                         return 1
                     if not exhausted:
                         continue
-                    if status == 0 and stop_sent and scan.stopping:
+                    if status == 0 and shutdown_deadline is not None and scan.stopping:
                         return 0
                     print(f"FAIL: launcher exited {status} before verified clean shutdown", flush=True)
                     return status if status > 0 else 1
                 if stop_at is None:
                     if now >= startup_deadline:
-                        print("FAIL: server startup deadline expired", flush=True)
+                        if probe_sent:
+                            scan.trace("FAIL: server command deadline expired waiting for Stone, last server thread line: "
+                                       + scan.last_server_thread)
+                        else:
+                            print("FAIL: server startup deadline expired", flush=True)
                         return 124
-                    if scan.ready:
+                    # Done precedes server-started callbacks and first-tick functions.
+                    # Command processing still belongs to the original startup budget.
+                    if scan.ready and not item_tick:
+                        stop_at = now
+                    elif probe_sent:
+                        if "Summoned new Stone" in scan.observed:
+                            stop_at = now + tick_seconds
+                    elif scan.ready and exhausted and not scan.pending:
+                        # Arm at a complete log boundary. Discard any earlier summon.
                         diagnostics.close()
-                        if item_tick and not send(b'forceload add 0 0\nsummon minecraft:item 0 128 0 {Item:{id:"minecraft:stone",count:1}}\n', "forceload + summon"):
+                        scan.observed.discard("Summoned new Stone")
+                        if not send(b'forceload add 0 0\nsummon minecraft:item 0 128 0 {Item:{id:"minecraft:stone",count:1}}\n',
+                                    "forceload + summon"):
                             return 1
-                        stop_at = now + (tick_seconds if item_tick else 0)
-                        shutdown_deadline = min(startup_deadline + shutdown_timeout,
-                                                stop_at + shutdown_timeout)
-                        # Done can precede the first tick and command processing.
-                        # Separate budget and paths, even after a long startup.
+                        probe_sent = True
                         diagnostics = StartupDiagnostics(
-                            log.parent / "diagnostics" / "shutdown-hang", proc.pid,
-                            now, shutdown_deadline, first=12, interval=20, phase="shutdown")
-                if stop_at is not None and now >= stop_at and not stop_sent:
+                            log.parent / "diagnostics" / "command-hang", proc.pid,
+                            now, startup_deadline, first=12, interval=20, phase="command")
+                if stop_at is not None and now >= stop_at and shutdown_deadline is None:
+                    diagnostics.close()
                     if not send(b"stop\n", "stop"):
                         return 1
-                    stop_sent = True
+                    now = time.monotonic()
+                    shutdown_deadline = now + shutdown_timeout
+                    diagnostics = StartupDiagnostics(
+                        log.parent / "diagnostics" / "shutdown-hang", proc.pid,
+                        now, shutdown_deadline, first=12, interval=20, phase="shutdown")
                 if shutdown_deadline is not None and now >= shutdown_deadline:
                     scan.trace("deadline expired, last server thread line: " + scan.last_server_thread)
                     print("FAIL: server shutdown deadline expired", flush=True)

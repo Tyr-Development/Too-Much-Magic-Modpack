@@ -166,7 +166,7 @@ class StartupDiagnostics:
             # Periodic samples despite unrelated log spam. Reserve one last
             # sample near the deadline, even if the normal cadence is later.
             final_due = not self.final_taken and now >= self.final_sample and self.deadline - self.start >= 30
-            if final_due or now >= self.next_sample:
+            if final_due or (now >= self.next_sample and self.count < MAX_SAMPLES - 1):
                 if final_due:
                     self.final_taken = True
                 self.next_sample = now + self.interval

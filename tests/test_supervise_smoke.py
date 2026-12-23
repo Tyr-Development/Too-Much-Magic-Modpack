@@ -17,6 +17,7 @@ READY = '[01:50:14] [Server thread/INFO] [minecraft/DedicatedServer]: Done (4.12
 # Exact terminal line from TMM smoke 47731094182, artifact 16022127858.
 FATAL = '[01:50:15] [Server thread/FATAL] [mixin/]: Mixin apply for mod tyr_progression failed tmm_transformations.mixins.json:JawrVampireFoodPenaltyMixin from mod tyr_progression -> dev.sterner.witchery.feature.affliction.vampire.VampireEvents: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException non-static callback method dev/sterner/witchery/feature/affliction/vampire/VampireEvents::tmm$approvedFoodWithoutPenalty targets a static method which is not supported'
 STOPPING = "[01:50:16] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server"
+SUMMONED = "[01:50:15] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone"
 WARN = '[01:50:14] [main/ERROR] [mixin/]: Optional mixin target not found; InvalidInjectionException'
 
 
@@ -37,21 +38,66 @@ class SmokeSupervisorTest(unittest.TestCase):
         self.assertIn(FATAL, log)
         self.assertIn('retained stack trace', log)
 
-    def test_clean_ready_warn_and_item_commands(self):
-        source = f'''import sys
+    def test_slow_first_tick_gets_full_item_interval_and_clean_shutdown(self):
+        # Acknowledgment takes longer than the entire shutdown allowance.
+        source = f'''import sys,time
 print({WARN!r})
 print({READY!r})
 for line in sys.stdin:
     print(line.strip())
+    if line.startswith('summon'):
+        time.sleep(0.6)
+        start = time.monotonic()
+        print({SUMMONED!r})
+    if line.strip() == 'stop':
+        print('interval=', time.monotonic() - start)
+        print({STOPPING!r})
+        break
+'''
+        status, log, _ = self.run_fake(source, item_tick=True, shutdown=0.3)
+        self.assertEqual(status, 0)
+        self.assertGreaterEqual(float(log.split('interval=')[1].splitlines()[0]), 0.095)
+        self.assertEqual(log.count('forceload add 0 0'), 1)
+        self.assertEqual(log.count('summon minecraft:item'), 1)
+        self.assertEqual(log.splitlines().count('stop'), 1)
+
+    def test_stale_or_non_native_confirmation_cannot_release_stop(self):
+        source = f'''import sys
+print({READY!r} + '\\n' + {SUMMONED!r})
+for line in sys.stdin:
+    if line.startswith('summon'):
+        print('summon received')
+        print({SUMMONED.replace("minecraft/MinecraftServer", "example/mod")!r})
+        print({SUMMONED!r} + ' (unrelated)')
     if line.strip() == 'stop':
         print({STOPPING!r})
         break
 '''
-        status, log, _ = self.run_fake(source, item_tick=True)
-        self.assertEqual(status, 0)
-        self.assertIn('forceload add 0 0', log)
-        self.assertIn('summon minecraft:item', log)
-        self.assertIn('stop', log)
+        status, log, _ = self.run_fake(source, item_tick=True, timeout=0.6)
+        self.assertIn('summon received', log)
+        self.assertNotIn(STOPPING, log)
+        self.assertEqual(status, 124)
+
+    def test_loader_only_stops_without_item_probe(self):
+        source = f"import sys; print({READY!r}); assert sys.stdin.readline().strip() == 'stop'; print({STOPPING!r})"
+        self.assertEqual(self.run_fake(source)[0], 0)
+
+    def test_unsolicited_clean_stop_during_item_interval_fails(self):
+        source = f'''import sys
+print({READY!r})
+for line in sys.stdin:
+    if line.startswith('summon'):
+        print({SUMMONED!r})
+        print({STOPPING!r})
+        break
+'''
+        self.assertEqual(self.run_fake(source, item_tick=True)[0], 1)
+
+    def test_fatal_while_awaiting_summon_does_not_wait_for_deadline(self):
+        source = f"import sys,time; print({READY!r}); sys.stdin.readline(); print({FATAL!r}); time.sleep(60)"
+        status, _, elapsed = self.run_fake(source, item_tick=True, timeout=15)
+        self.assertEqual(status, 1)
+        self.assertLess(elapsed, 5)
 
     def test_fatal_after_ready_is_failure_even_if_exit_zero(self):
         source = f"import sys; print({READY!r}); sys.stdin.readline(); print({FATAL!r})"
@@ -74,7 +120,7 @@ for line in sys.stdin:
         # Speed up sampling only. The fake server either ignores the command
         # pipe or acknowledges commands and gets stuck saving the world.
         def sampler(directory, group, start, deadline, **options):
-            if options.get("phase") == "shutdown":
+            if options.get("phase") in ("command", "shutdown"):
                 options.update(first=0.15, attach_timeout=0.05)
             return StartupDiagnostics(directory, group, start, deadline, **options)
 
@@ -85,7 +131,7 @@ for line in sys.stdin:
                 if saving:
                     source += f"""for line in sys.stdin:
     if line.startswith('summon'):
-        print('[01:50:15] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Stone')
+        print({SUMMONED!r})
     if line.strip() == 'stop':
         print({STOPPING!r})
         print('[01:50:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds')
@@ -94,15 +140,17 @@ for line in sys.stdin:
                 trace = StringIO()
                 with patch("supervise_smoke.StartupDiagnostics", side_effect=sampler), redirect_stdout(trace):
                     status = supervise([sys.executable, "-u", "-c", source + "time.sleep(60)"],
-                                       log, 3, True, tick_seconds=0.05, shutdown_timeout=0.5, poll=0.01)
+                                       log, 0.8, True, tick_seconds=0.05, shutdown_timeout=0.5, poll=0.01)
                 self.assertEqual(status, 124)
-                record = json.loads((Path(tmp)/"diagnostics/shutdown-hang/sample-01.json").read_text())
-                self.assertEqual(record["phase"], "shutdown")
+                phase = "shutdown" if saving else "command"
+                record = json.loads((Path(tmp)/f"diagnostics/{phase}-hang/sample-01.json").read_text())
+                self.assertEqual(record["phase"], phase)
                 self.assertEqual(record["outcome"], "no_unique_java_process")
                 self.assertIn("Saving worlds" if saving else "Done (", record["last_server_thread_log"])
                 output = trace.getvalue()
                 self.assertIn("wrote forceload + summon", output)
-                self.assertIn("wrote stop", output)
+                self.assertEqual("wrote stop" in output, saving)
+                self.assertIn(f"{phase} deadline expired", output)
                 self.assertEqual("observed Summoned new Stone" in output, saving)
                 self.assertEqual("observed Stopping server" in output, saving)
                 self.assertEqual("observed Saving worlds" in output, saving)

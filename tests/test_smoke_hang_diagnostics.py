@@ -78,15 +78,26 @@ class StartupDiagnosticsTest(unittest.TestCase):
             self.assertIn("partial diagnostic", (root/"sample-01.txt").read_text())
             self.assertLess(time.monotonic()-start, 5)
 
-    def test_shutdown_samples_leave_time_for_attach_before_kill(self):
+    def test_long_command_wait_reserves_last_sample_within_startup_budget(self):
         with tempfile.TemporaryDirectory() as tmp:
-            d = StartupDiagnostics(Path(tmp), 100, 300, 365,
-                                   first=12, interval=20, phase="shutdown")
+            d = StartupDiagnostics(Path(tmp), 100, 300, 900,
+                                   first=12, interval=20, phase="command")
             with patch("smoke_hang_diagnostics.java_processes", return_value=[]):
-                for now in range(300, 366):
+                for now in range(300, 901):
                     d.tick(now, "Done")
             records = [json.loads(p.read_text()) for p in sorted(Path(tmp).glob("*.json"))]
-            self.assertEqual([r["shutdown_seconds"] for r in records], [12, 32, 52])
+            self.assertEqual([r["command_seconds"] for r in records],
+                             [12, 32, 52, 72, 92, 112, 132, 587])
+
+    def test_shutdown_samples_leave_time_for_attach_before_kill(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            d = StartupDiagnostics(Path(tmp), 100, 300, 360,
+                                   first=12, interval=20, phase="shutdown")
+            with patch("smoke_hang_diagnostics.java_processes", return_value=[]):
+                for now in range(300, 361):
+                    d.tick(now, "Saving worlds")
+            records = [json.loads(p.read_text()) for p in sorted(Path(tmp).glob("*.json"))]
+            self.assertEqual([r["shutdown_seconds"] for r in records], [12, 32, 47])
 
     def test_diagnostic_output_is_hard_capped(self):
         with tempfile.TemporaryDirectory() as tmp:
