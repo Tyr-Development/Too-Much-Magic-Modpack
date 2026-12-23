@@ -55,7 +55,7 @@ class InventoryTest(unittest.TestCase):
                  "kubejs/data/tmm/tags/entity_type/replication_blacklist.json",
                  "kubejs/data/tmm/tags/item/non_nestable_embedded_containers.json",
                  "kubejs/data/tmm/tags/item/reference_backed_storage.json"]
-        if not any(m.get("mod_id") == "tmm_safe_spawn" and m.get("release", {}).get("repository") == "Tyr-Development/Tyr-Utilities" for m in modules):
+        if not any(m.get("mod_id") == "tmm_safe_spawn" and m.get("release") for m in modules):
             self.skipTest("No selected Utilities release")
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

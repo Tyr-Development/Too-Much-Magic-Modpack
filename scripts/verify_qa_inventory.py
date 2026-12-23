@@ -77,8 +77,9 @@ def verify_utilities_defaults(root, modules):
     Ordinary CI reports a held cutover. Strict QA refuses active duplicate
     legacy Economy ownership before authorized assembly.
     """
+    # Repository identity is checked by release_pins. Never skip config checks after a transfer.
     util = next((m for m in modules if m.get("mod_id") == "tmm_safe_spawn"
-                 and m.get("release", {}).get("repository") == "Tyr-Development/Tyr-Utilities"), None)
+                 and m.get("release")), None)
     if not util:
         return []
     expected_flags = ["charmRecipe","charmRepair","evilcraftCapture","reliquaryCapture","goetySoulAbsorber","storageSafety","flaskProtection","qshopRegistryCodec","inventoryBookFix"]

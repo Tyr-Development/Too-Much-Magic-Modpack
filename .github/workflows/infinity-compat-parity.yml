@@ -13,11 +13,6 @@ permissions:
   contents: read
 jobs:
   local-router:
-    strategy:
-      matrix:
-        profile: [terrain, companions]
-    env:
-      TRIAL_PROFILE: ${{ matrix.profile }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -44,7 +39,7 @@ jobs:
               assert len(data)<=250_000_000
               (root/row["filename"]).write_bytes(data)
           PY
-      - name: Verify exact C3 router digest in memory; do not export upstream data
+      - name: Verify selected router digest in memory without exporting upstream data
         run: python3 scripts/generate_infinity_compat.py --mods "$RUNNER_TEMP/infinity-providers"
       - name: Check isolated trial pins and independent Lithosphere router
         run: |
@@ -56,10 +51,7 @@ jobs:
           for jar in (root / "infinity-providers").glob("*.jar"):
               if not jar.name.startswith(("tectonic-", "lithosphere-")):
                   shutil.copyfile(jar, trial/jar.name)
-          companions = os.environ["TRIAL_PROFILE"] == "companions"
           for file in pathlib.Path("docs/qa/trials/lithosphere").glob("*.pw.toml"):
-              if not companions and file.name != "lithosphere.pw.toml":
-                  continue
               pin = tomllib.loads(file.read_text())
               target, source = pin["filename"], pin["download"]
               assert pathlib.Path(target).name == target and target.endswith(".jar") and pin["side"] == "both"
@@ -68,7 +60,7 @@ jobs:
                   data = stream.read(80_000_001)
               assert len(data) <= 80_000_000 and hashlib.new(source["hash-format"],data).hexdigest() == source["hash"]
               (trial/target).write_bytes(data)
-          assert len(list(trial.glob("*.jar"))) == (7 if companions else 5)
+          assert len(list(trial.glob("*.jar"))) == 7
           PY
           python3 scripts/generate_infinity_compat.py --mods "$RUNNER_TEMP/trial-inputs" --contract docs/qa/trials/lithosphere/infinity-compat.json
       - uses: actions/checkout@v4
@@ -85,6 +77,9 @@ jobs:
         with:
           gradle-version: '9.2.1'
           cache-read-only: true
-      - name: Load selected trial providers in an isolated NeoForge unit test (no server)
+      - name: Load the five terrain providers, then the separate companion profile (no server)
         run: |
-          gradle --no-daemon -p trial-utilities -I "$GITHUB_WORKSPACE/tests/fixtures/worldgen/lithosphere/trial.gradle" test --tests '*NativeTrialTest'
+          for profile in terrain companions; do
+            echo "Testing $profile"
+            TRIAL_PROFILE="$profile" gradle --no-daemon -p trial-utilities -I "$GITHUB_WORKSPACE/tests/fixtures/worldgen/lithosphere/trial.gradle" test --tests '*NativeTrialTest'
+          done
