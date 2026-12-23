@@ -11,8 +11,8 @@ import zipfile
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from verify_extracted_products import mode, verify_product_jar, verify_receipts, verify_pack_resource_retention, DONOR_RECEIPT, CORE, NEWBIE, FORMS, ENCHANTING, SCROLL_SLOTS
 from verify_progression_contracts import MONK_RESOURCE, BLOOD, BLOOD_POLICY, BLOOD_PROBE, TRANSFORM, TRANSFORMATION_CLASSES
-from first_party_runtime import git_blob_sha
-from verify_extracted_products import STORAGE_TAGS
+from first_party_runtime import git_blob_sha, release_pins
+from verify_extracted_products import STORAGE_TAGS, verify_library_dependency
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE_REVIEW = json.loads((ROOT / DONOR_RECEIPT).read_text())["resource_review"]["progression"]
@@ -39,6 +39,62 @@ class ExtractedProductsTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Changed or unindexed"):
                 verify_pack_resource_retention(dest)
 
+    def test_runtime_library_floor(self):
+        dep = {"modId": "tyr_library", "versionRange": "[0.2.1,)", "ordering": "AFTER",
+               "side": "BOTH", "type": "required"}
+        for tag in ("v0.2.1", "v0.3.0", "v0.10.0", "v1.0.0"):
+            verify_library_dependency([dep], tag)
+        for tag in ("v0.2.0", "v0.2.1-dev", "v0.3", "vlatest"):
+            with self.subTest(tag=tag), self.assertRaises(ValueError):
+                verify_library_dependency([dep], tag)
+        for deps in ([], [dep, dep], [dict(dep, type="optional")], [dict(dep, side="CLIENT")],
+                     [dict(dep, ordering="NONE")], [dict(dep, versionRange="[0.2.1]")],
+                     [dict(dep, versionRange="[0.2.0,)")], [dict(dep, versionRange="(0.2.1,)")]):
+            with self.subTest(deps=deps), self.assertRaises(ValueError):
+                verify_library_dependency(deps, "v0.3.0")
+
+    def test_transferred_release_owners(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "manifest/first-party-runtime.json"
+            path.parent.mkdir()
+            data = json.loads((ROOT / "manifest/first-party-runtime.json").read_text())
+            pins = {row["mod_id"]: row["release"] for row in data["modules"] if "release" in row}
+            for owner in ("heatwaveqc", "Tyr-Development"):
+                for mod in ("tyr_library", "tyr_progression", "tmm_economy"):
+                    pins[mod]["repository"] = owner + "/" + pins[mod]["repository"].split("/")[1]
+                path.write_text(json.dumps(data))
+                self.assertEqual(mode(root), "release")
+            for repo in ("Tyr-Development/Tyr-Economy", "other/Tyr-Library", "heatwaveqc/unrelated"):
+                pins["tyr_library"]["repository"] = repo
+                path.write_text(json.dumps(data))
+                with self.assertRaises(ValueError):
+                    release_pins(root)
+
+    def test_runtime_receipts_must_match_published_pins(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            manifest = "manifest/first-party-runtime.json"
+            report = "docs/qa/provider-refresh-20261204.json"
+            for path in (manifest, report):
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / path, root / path)
+            for row in json.loads((root / manifest).read_text())["modules"]:
+                path = Path(row["directory"]) / "gradle.properties"
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / path, root / path)
+            with patch("verify_extracted_products.verify_pack_resource_retention"):
+                verify_receipts(root)
+                for mod, key, bad in (("tyr_library", "sha256", "0" * 64),
+                                      ("tyr_library", "immutable", False),
+                                      ("tyr_progression", "public_verification_run", None),
+                                      ("tmm_economy", "library_sha256", "0" * 64)):
+                    data = json.loads((ROOT / report).read_text())
+                    data["first_party_release_receipts"][mod][key] = bad
+                    (root / report).write_text(json.dumps(data))
+                    with self.subTest(mod=mod, key=key), self.assertRaises(ValueError):
+                        verify_receipts(root)
+
     def test_atomic_pair(self):
         with patch("verify_extracted_products.release_pins",return_value={}):
             self.assertEqual(mode(),"legacy")
@@ -58,7 +114,7 @@ class ExtractedProductsTest(unittest.TestCase):
             for case in ("valid","wrong_library","duplicate_recipe","transferred_mixin","bundled_library","duplicate_locale","missing_locale","missing_storage_tag","changed_storage_tag"):
                 with zipfile.ZipFile(jar,"w") as z:
                     version="0.1.0" if case=="wrong_library" else "0.2.0"
-                    z.writestr("META-INF/neoforge.mods.toml",'[[mods]]\nmodId="tmm_economy"\n[[dependencies.tmm_economy]]\nmodId="tyr_library"\ntype="required"\nside="BOTH"\nversionRange="['+version+']"\n[[mixins]]\nconfig="tmm_economy.mixins.json"\n[[mixins]]\nconfig="tmm_economy_curious_layout.mixins.json"\n')
+                    z.writestr("META-INF/neoforge.mods.toml",'[[mods]]\nmodId="tmm_economy"\n[[dependencies.tmm_economy]]\nmodId="tyr_library"\ntype="required"\nside="BOTH"\nordering="AFTER"\nversionRange="['+version+']"\n[[mixins]]\nconfig="tmm_economy.mixins.json"\n[[mixins]]\nconfig="tmm_economy_curious_layout.mixins.json"\n')
                     z.writestr("tyr_progression/curious_scroll_catalogue.json",json.dumps({"schema":1,"coin_emc":16,"entries":[{"slot":slot} for slot in sorted(SCROLL_SLOTS)]}))
                     for slot in SCROLL_SLOTS:
                         z.writestr("assets/tyr_progression/models/item/curious_scroll_"+slot+".json","{}")
@@ -95,7 +151,7 @@ class ExtractedProductsTest(unittest.TestCase):
             path_blobs={"monk.json":git_blob_sha(json.dumps(fixture).encode())}
             for case in ("valid","missing_recipe","missing_mixin_class","missing_monk","wrong_mxp","missing_bio_mutagen","wrong_bio_mutagen","missing_blood","unsafe_blood","missing_transform","active_preview","missing_locale","changed_locale"):
                 with zipfile.ZipFile(jar,"w") as z:
-                    header='[[mods]]\nmodId="tyr_progression"\n[[dependencies.tyr_progression]]\nmodId="tyr_library"\ntype="required"\nside="BOTH"\nversionRange="[0.2.0]"\n'
+                    header='[[mods]]\nmodId="tyr_progression"\n[[dependencies.tyr_progression]]\nmodId="tyr_library"\ntype="required"\nside="BOTH"\nordering="AFTER"\nversionRange="[0.2.0]"\n'
                     for k,(name,mixins,client,plugin) in enumerate((
                         ("tyr_progression_mxp.mixins.json",CORE,set(),None),
                         ("tyr_progression.mixins.json",NEWBIE,set(),None),

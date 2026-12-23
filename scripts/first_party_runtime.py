@@ -17,6 +17,18 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "manifest/first-party-runtime.json"
 
+# Only the reviewed Library and paired consumers move to organization URLs.
+TRANSFERRED = {"tyr_library": "Tyr-Library", "tyr_progression": "Tyr-Progression",
+               "tmm_economy": "Tyr-Economy"}
+
+
+def release_repository(mod, repository):
+    if mod in TRANSFERRED:
+        name = TRANSFERRED[mod]
+        return repository in (f"heatwaveqc/{name}", f"Tyr-Development/{name}")
+    return bool(re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", repository))
+
+
 def release_pins(root=ROOT):
     """Immutable approved upstream release inputs, keyed by native mod ID."""
     rows = json.loads((root / "manifest/first-party-runtime.json").read_text())["modules"]
@@ -29,7 +41,7 @@ def release_pins(root=ROOT):
         if (not isinstance(pin, dict)
                 or set(pin) != {"repository", "tag", "source_commit", "filename", "sha256", "size"}
                 or not all(isinstance(pin[k], str) for k in ("repository", "tag", "source_commit", "filename", "sha256"))
-                or not re.fullmatch(r"heatwaveqc/[A-Za-z0-9][A-Za-z0-9._-]*", pin["repository"])
+                or not release_repository(mod, pin["repository"])
                 or not re.fullmatch(r"v[A-Za-z0-9][A-Za-z0-9._-]*", pin["tag"])
                 or not re.fullmatch(r"[0-9a-f]{40}", pin["source_commit"])
                 or not re.fullmatch(r"[0-9a-f]{64}", pin["sha256"])

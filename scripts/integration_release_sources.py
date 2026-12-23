@@ -5,8 +5,8 @@ selection changes effective selectors; no source deletion or restore here.
 """
 from copy import deepcopy
 from pathlib import Path
-from first_party_runtime import release_pins
-from verify_extracted_products import mode, verify_receipts
+from first_party_runtime import TRANSFERRED, release_pins
+from verify_extracted_products import PRODUCTS, mode, verify_receipts
 from verify_safe_spawn_release import verify_receipt
 
 RULES = {
@@ -34,8 +34,7 @@ RULES = {
     }
 }
 REPOS = {"tmm_safe_spawn":"heatwaveqc/Tyr-Utilities",
-         "tyr_progression":"heatwaveqc/Tyr-Progression",
-         "tmm_economy":"heatwaveqc/Tyr-Economy"}
+         **{mod: "Tyr-Development/" + TRANSFERRED[mod] for mod in PRODUCTS}}
 
 def retired_path(path, retired):
     return any(path == prefix.rstrip("/") or path.startswith(prefix) for prefix in retired)
@@ -48,7 +47,7 @@ def effective_sources(cfg, root):
     runtime = root / "manifest/first-party-runtime.json"
     pins = release_pins(root) if runtime.is_file() else {}
     relevant = set(REPOS) & pins.keys()
-    if relevant & {"tmm_economy","tyr_progression"}:
+    if relevant.intersection(PRODUCTS):
         mode(root)
         verify_receipts(root)
     if "tmm_safe_spawn" in relevant:
@@ -75,8 +74,6 @@ def effective_sources(cfg, root):
             raise ValueError("Missing or duplicate legacy selector: "+name)
         if active:
             pin = pins[rule["mod_id"]]
-            if pin["repository"]!=REPOS[rule["mod_id"]]:
-                raise ValueError("Unexpected extracted product owner: "+name)
             row["paths"] = [p for p in row["paths"] if p!=old] + rule["release_paths"]
             row["mode"] = "pinned-upstream-release-provenance"
             row["effective_release"] = dict(mod_id=rule["mod_id"], **pin)
