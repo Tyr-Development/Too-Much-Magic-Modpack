@@ -6,6 +6,7 @@ on:
       - 'scripts/verify_packwiz_client_install.py'
       - 'tests/test_packwiz_client_install.py'
       - '.github/workflows/qa-client-installer-regression.yml'
+      - 'mods/cataclysm-spellbooks.pw.toml'
       - 'mods/einsargen.pw.toml'
       - 'mods/inkbound.pw.toml'
 permissions:
@@ -15,7 +16,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pin: [einsargen, inkbound]
+        include:
+          - pin: einsargen
+            original: a78d55b1450abb67e9baf8b29afb337915ea42fc
+          - pin: inkbound
+            original: a78d55b1450abb67e9baf8b29afb337915ea42fc
+          - pin: cataclysm-spellbooks
+            original: b9f35c10d7f7322067b9d92c0a87462919fb0cf4
     runs-on: ubuntu-latest
     timeout-minutes: 26
     steps:
@@ -24,8 +31,8 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          ref: a78d55b1450abb67e9baf8b29afb337915ea42fc
-          path: original-attempt-ten
+          ref: ${{ matrix.original }}
+          path: original-pin
           persist-credentials: false
       - uses: actions/setup-java@v4
         with:
@@ -42,10 +49,10 @@ jobs:
           test "$(stat -c %s "$RUNNER_TEMP/packwiz-installer-bootstrap.jar")" -eq 98989
           curl -fL --retry 3 --retry-delay 2 -o "$RUNNER_TEMP/packwiz-installer.jar" "https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar"
           test "$(stat -c %s "$RUNNER_TEMP/packwiz-installer.jar")" -eq 4378828
-      - name: Original attempt-ten negative control
+      - name: Original manual-only negative control
         id: negative
         run: |
-          python3 scripts/verify_packwiz_client_install.py --root original-attempt-ten --bootstrap "$RUNNER_TEMP/packwiz-installer-bootstrap.jar" --installer "$RUNNER_TEMP/packwiz-installer.jar" --only "mods/${{ matrix.pin }}.pw.toml" --expect-manual-failure --receipt "$RUNNER_TEMP/client-receipts/original.json"
+          python3 scripts/verify_packwiz_client_install.py --root original-pin --bootstrap "$RUNNER_TEMP/packwiz-installer-bootstrap.jar" --installer "$RUNNER_TEMP/packwiz-installer.jar" --only "mods/${{ matrix.pin }}.pw.toml" --expect-manual-failure --receipt "$RUNNER_TEMP/client-receipts/original.json"
       - name: Repaired positive control
         if: ${{ always() && !cancelled() }}
         run: |
