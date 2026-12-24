@@ -8,7 +8,7 @@
 	images: [
 		{ image: "minecraft:textures/item/bread.png", x: -16.0d, y: -11.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/book.png", x: -16.0d, y: -2.0d, width: 2.5d, height: 2.5d },
-		{ image: "minecraft:textures/item/amethyst_shard.png", x: -16.0d, y: 7.0d, width: 2.5d, height: 2.5d },
+		{ image: "minecraft:textures/item/amethyst_shard.png", x: -16.0d, y: 8.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/diamond.png", x: 11.0d, y: -7.0d, width: 2.5d, height: 2.5d }
 	]
 	order_index: 0
@@ -66,7 +66,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D820400000002", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000002", type: "checkmark" }
@@ -290,19 +290,19 @@
 			size: 1.6d
 			rewards: [
 				{ id: "544D601000D00001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701000D00002", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000D00002", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000D00000", type: "checkmark" }
 			]
 			x: -12.0d
-			y: 7.0d
+			y: 8.0d
 		}
 		{
 			id: "544D501000E00000"
 			icon: { id: "minecraft:blaze_powder" }
 			optional: true
-			dependencies: ["544D501000D00000"]
+			dependencies: ["544D501000F00000"]
 			rewards: [
 				{ id: "544D601000E00001", type: "xp", xp: 20, team_reward: false }
 				{ id: "544D701000E00002", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 4, team_reward: false }
@@ -310,14 +310,14 @@
 			tasks: [
 				{ id: "544D801000E00000", type: "checkmark" }
 			]
-			x: -8.0d
-			y: 7.0d
+			x: -4.0d
+			y: 6.0d
 		}
 		{
 			id: "544D501000F00000"
 			icon: { id: "minecraft:amethyst_shard" }
 			optional: true
-			dependencies: ["544D501000E00000"]
+			dependencies: ["544D501000D00000"]
 			rewards: [
 				{ id: "544D601000F00001", type: "xp", xp: 30, team_reward: false }
 				{ id: "544D701000F00002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
@@ -325,8 +325,8 @@
 			tasks: [
 				{ id: "544D801000F00000", type: "checkmark" }
 			]
-			x: -4.0d
-			y: 7.0d
+			x: -8.0d
+			y: 8.0d
 		}
 		{
 			id: "544D501001200000"
@@ -342,13 +342,13 @@
 				{ id: "544D801001200000", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 7.0d
+			y: 8.0d
 		}
 		{
 			id: "544D501001100000"
 			icon: { id: "minecraft:spyglass" }
 			optional: true
-			dependencies: ["544D501000D00000"]
+			dependencies: ["544D501000F00000"]
 			rewards: [
 				{ id: "544D601001100001", type: "xp", xp: 25, team_reward: false }
 				{ id: "544D701001100002", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4, team_reward: false }
@@ -356,8 +356,8 @@
 			tasks: [
 				{ id: "544D801001100000", type: "checkmark" }
 			]
-			x: -8.0d
-			y: 11.0d
+			x: -4.0d
+			y: 10.0d
 		}
 	]
 }

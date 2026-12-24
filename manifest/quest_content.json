@@ -15,7 +15,7 @@
     {
       "chapter": "Information",
       "title": "Welcome to Too Much Magic",
-      "description": "I called you here to help me face the Invasion. I should probably have sent a picnic basket with you. Start at Claim Your Starter Supplies for food and your guides.\n\nA checkmark means you confirm the lesson yourself. An item task checks what you have, even if a friend made it. Claim each gift separately. Read the curse warning before equipping the optional ring.\n\nPick Your First Magic is open now. To graduate, find one diamond or use both skip checkmarks on the right. Put me in Coach! and I'm ready to play! are available immediately. The second check ends Newbie mode. You can stay a Newbie while you explore.",
+      "description": "I called you here to help me face the Invasion. I should have sent a picnic basket. Open Claim Your Starter Supplies for supper and a little library.\n\nTick checkmarks yourself. An item task counts what you carry, even a gift. You keep it unless you agree to a sale. Claim each reward separately.\n\nLeave the Ring of the Seven Curses in your pack. Equipping it binds it to you and changes what you lose when you die. Read An Offer You May Refuse in Enigmatic Legacy+ before deciding.\n\nPick Your First Magic is open now. To graduate, find a diamond and visit Graduation, or tick both Put me in Coach! and I'm ready to play! in either order. The second skip ends Newbie protection immediately.",
       "criterion": {
         "type": "checkmark"
       },
@@ -377,7 +377,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Gather Your Guidebooks",
-      "description": "Open Information → Claim Your Starter Supplies. Right-click your filled Akashic Tome to choose a guide. Some books still require a discovery or a crafted item. Check the first quest of the school you want to learn.",
+      "description": "Claim Your Starter Supplies in Information gives you a filled Akashic Tome. Right-click for the Worn Notebook, Dictionary of Spirits or Hermetica. To change guides, close the pages and left-click empty air with the guide in hand. Right-click the Tome again.\n\nLooking for the Chronicle of Shadows? Start at Apotheosis → A Name in Color. You’ll make that one yourself.",
       "criterion": {
         "type": "checkmark"
       },
@@ -412,7 +412,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Claim Your Base",
-      "description": "Use FTB Chunks to claim an area around your base. Chunk loading depends on server settings; protection and backups solve different problems.",
+      "description": "Open the FTB Chunks map from your inventory and choose Claim Chunks. Find your marker on the grid. Left-click the square containing your base, then hover over the colored square and check the owner. Right-click a square you claimed by mistake.\n\nIf you share a base, agree on the team boundary first. A claim protects land. Keeping a chunk running while you’re away is a separate choice.",
       "criterion": {
         "type": "checkmark"
       },
@@ -497,7 +497,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Understand Character Growth",
-      "description": "New players begin in the Newbie baseline Path and graduate personally to Normie through the Introduction quest. Universal MXP and the shared Core progression are not tied to a specialty Path; Newbies do not earn MXP. Specialist Paths, compatible native transformations and their skill trees are coordinated by Tyr Progression. Improvable Skills uses its own progression. See Paths & Transformations for actual initiation and compatibility.",
+      "description": "You’re a Newbie until you graduate. Try spells now. You’ll start earning MXP as a Normie with access to Core. Open Information → Graduation when you’re ready to give up Newbie protections.\n\nFor the difference between ordinary XP and MXP, open Skills & Factions → Read the Two Skill Systems. Inspect a Path’s entry conditions there before you commit.",
       "criterion": {
         "type": "checkmark"
       },
@@ -531,7 +531,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Food & Fishing Index",
-      "description": "Farming, fishing and cooking offer useful alternatives to combat foraging. Explore these branches independently and use JEI for the many additional Pam's HarvestCraft recipes.",
+      "description": "When I asked for champions, I remembered to ask for swords. The cooks arrived anyway. Thank goodness.\n\nPick a field, a fishing spot or a kitchen. You can start with any one. Press U in EMI on the first ingredient you bring home and choose a meal you can make again tomorrow.",
       "criterion": {
         "type": "checkmark"
       },
@@ -738,7 +738,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Aquaculture: Iron Rod",
-      "description": "Craft Aquaculture 2's iron fishing rod. Use JEI for its current exact recipe.",
+      "description": "Search EMI for Aquaculture’s Iron Fishing Rod and press R. Check the mod name before crafting. Cast into open water and reel in when the float dips. Keep the first catch handy for your kitchen.",
       "criterion": {
         "type": "item",
         "id": "aquaculture:iron_fishing_rod",
@@ -852,7 +852,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Find the Seed Market",
-      "description": "Craft Farming for Blockheads' Market for ordinary seed and sapling trades. Magical seed trades must be audited before survival release.",
+      "description": "Craft the Market from Farming for Blockheads using EMI. Place it outside with room for a visitor. Look up a seed you want to grow and read the price before trading.\n\nA market can start a vegetable garden. For the orchard I told you about, look under Pam’s HarvestCraft in this chapter and pack for a walk in the woods.",
       "criterion": {
         "type": "item",
         "id": "farmingforblockheads:market",
@@ -890,7 +890,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Pam's HarvestCraft: Starfruit",
-      "description": "Obtain starfruit from Pam's HarvestCraft 2 Trees, showcasing specialty plants and orchard progression.",
+      "description": "The woman who planted that orchard brought me the first starfruit. I made a wish. She saved the next eight for a sapling.\n\nLook under the leaves in an Overworld forest outside the cold biomes. Find hanging starfruit, let the fruit ripen fully, then harvest one. Leave the tree standing and mark it for the next crop.\n\nSave eight starfruit. In EMI, look up the Starfruit Sapling and surround an accepted sapling with the fruit. Plant it where the crown has room to spread. Keep the first fruit for yourself this time.",
       "criterion": {
         "type": "item",
         "id": "pamhc2trees:starfruititem",
@@ -948,7 +948,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Cooking for Blockheads: Oven",
-      "description": "Build an Oven to expand the modular kitchen. Check recipes and heating behavior in JEI and test compatibility with food ingredients before automating the kitchen.",
+      "description": "Craft the Oven in EMI and add it to your Cooking for Blockheads kitchen. Put in fuel, then try one piece of raw food you can already cook in a furnace. Wait for cooked food in the output before committing the whole catch.",
       "criterion": {
         "type": "item",
         "id": "cookingforblockheads:white_oven",
@@ -1617,7 +1617,7 @@
         "id": "minecraft:ender_pearl",
         "count": 4
       },
-      "description": "Collect four ender pearls. They support teleportation, several magical recipes and preparation for eventual End exploration.",
+      "description": "Keep four Ender Pearls for travel and Eyes of Ender. If you have a fifth and want a fight, try the Slime Gateway. Across the crafting grid, place three redstone dust on top, a red mushroom, the pearl and a brown mushroom in the middle, then three water bottles below.\n\nUse it on open ground well away from home. Beat five timed waves. Kill the little slimes after each split before the timer runs out. A crowded arena can stop a wave from spawning. Collect the drops before you leave. The pearl task is enough to continue.",
       "reward": {
         "xp": 35,
         "item": "minecraft:candle",
@@ -1956,7 +1956,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "For the renewable mining route, see Occultism, A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back both ores and an Eldritch Logic Core. Those are separate draws. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
+      "description": "Follow Occultism → A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back ore and, on a separate draw, an Eldritch Logic Core.\n\nSave the first Core until you decide between the computer project in A Sufficiently Advanced Magic and ProjectE → The Last Three Bowls. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -2091,7 +2091,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open the Improvable Skills guide from your Tome or look up the book in EMI. Choose a perk and compare its cost with your ordinary experience. Leave enough for your next enchantment. Buying a perk here leaves your MXP alone.",
+      "description": "Look for the Book of Skills in EMI and check Controls for Improvable Skills. Open the skills screen and pick a perk you’d use today. How many levels would remain for enchanting if you bought it?\n\nLeave enough for the enchantment. Your MXP belongs to your Path and stays put.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lapis_lazuli",
@@ -2171,7 +2171,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Start small with a fuel generator or feed Botania’s Mana Fluxfield. Test one machine, then use crystals and a storage core as your demand grows. Draconic Evolution teaches fusion and equipment. Come back here for the reactor only when you have a separate supply for containment.",
+      "description": "For power, start with a fuel generator or Botania’s Mana Fluxfield. Run one machine before expanding to crystals and storage. Leave the reactor until you have a separate supply for containment.\n\nFor a first CC: Tweaked computer, see Road to the Endgame → The Long Shift. Check EMI for the Computer recipe with stone, a glass pane and an Eldritch Logic Core. ProjectE can also use that Core.\n\nPlace and open the computer. Type help, then help label. Press Enter after each command. Try label set Mill and then label get. Did it answer Mill? Use label clear to undo it. I once named a mill after its owner. This is much less paperwork.",
       "reward": {
         "xp": 20,
         "item": "minecraft:redstone",
@@ -2367,7 +2367,7 @@
         "id": "draconicevolution:reactor_stabilizer",
         "count": 4
       },
-      "description": "Craft four Reactor Stabilizers and arrange them around the Draconic Reactor Core with unobstructed line of sight at the proper spacing for this version. These maintain the containment field; they are *not* Energy Core Stabilizers.",
+      "description": "Practice far from home in a disposable world. Keep the Reactor Core empty. Craft all four Reactor Stabilizers and hold them together before placing them. Energy Core Stabilizers belong to the power bank.\n\nCount from the core as zero. Go five blocks north, south, east and west at the same height. Put a stabilizer at each point facing the core. That leaves four air blocks on each line. Offsets of four to seven blocks work. Keep all four in one plane.",
       "reward": {
         "xp": 80,
         "item": "minecraft:glass",
@@ -2389,7 +2389,7 @@
         "id": "draconicevolution:reactor_injector",
         "count": 1
       },
-      "description": "Craft the Reactor Energy Injector and ensure it can continuously supply FE to maintain the containment field during operation. Design independent field-power reserves and a safe shutdown path before attempting a start.",
+      "description": "With the stabilizers level around the core, put the Reactor Energy Injector five blocks directly below the core, facing up. Keep the line clear. Open a stabilizer to inspect the reactor. If the structure is invalid, check the faces, distances and empty axes before adding fuel.\n\nRun power from a charged, independent bank to the injector. Keep it supplied even when the reactor produces nothing. A separate stabilizer connection will carry power out.",
       "reward": {
         "xp": 80,
         "item": "minecraft:redstone",
@@ -2409,7 +2409,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "On a disposable world, plan a remote reactor site away from your base and important chunks. Separate high-output extraction from containment-field input, add controlled Flux Gate paths and a sufficient battery buffer. A reactor field collapse or runaway heat can destroy the area; do not treat this as safe baseline generation.",
+      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.",
       "reward": {
         "xp": 80,
         "item": "minecraft:comparator",
@@ -2429,7 +2429,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Only after the structure and sufficient fuel are assembled: monitor temperature, containment field strength, fuel conversion and energy saturation. Start with conservative settings, verify field power is sustained under peak load, and test emergency shutdown in an expendable world. This checkmark is a *manual safety acknowledgment*; it does not certify actual reactor telemetry.",
+      "description": "In the disposable world, leave export closed. Load at least one Awakened Draconium Ingot and select Charge. Keep feeding the injector through Warming Up. Look for temperature of at least 2,000 and both field and saturation at least half full before Activate.\n\nWatch field strength, temperature, fuel conversion and saturation. Try a small controlled export. If the field drops or heat runs away, close export and select Shutdown.\n\nRehearse Shutdown even if all goes well. Leave the injector powered through Stopping and Cooling Down. Wait for Offline before disconnecting anything. Tick only after you’ve seen the whole cycle.",
       "reward": {
         "xp": 100,
         "item": "minecraft:golden_carrot",
@@ -2466,13 +2466,13 @@
     {
       "chapter": "Information",
       "title": "Pick Your First Magic",
-      "description": "Want a spell you can shape yourself? Open Magic → Ars Nouveau → Three Ways to Begin. Prefer a helper? Open Magic → Occultism → What the Grass Conceals and choose the Dictionary of Spirits in your Akashic Tome. Or try Scriptor Magicae → The Words We Lost if you love the idea of speaking a spell aloud.\n\nPick one lesson to try. You can come back and learn the others. For a character Path, start with Choose Your Destiny above.",
+      "description": "What would you like to be able to do first?\n\nLight the doorstep yourself? Choose Ars Nouveau → Three Ways to Begin, then Your First Spellbook. Prefer a helper at the forge? Start at Occultism → What the Grass Conceals and work toward One Ingot in Each Bowl. For a mystery, try Scriptor Magicae → The Words We Lost.\n\nChoose one for now. This leaves every other school open and your Path undecided.\n\nHere’s leather for your first books.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 20,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:leather",
         "count": 2
       },
       "depends": null,
@@ -2484,7 +2484,7 @@
     {
       "chapter": "Information",
       "title": "Find an Everyday Magical Shortcut",
-      "description": "Pick a chore you would gladly hand to a spirit. Look up a Foliot Crusher in Occultism for ore processing or visit Scriptor Magicae for a smelting lectern. Tips & Tricks compares early options. Try one that fits your supplies.",
+      "description": "Which chore did you do twice yesterday? Try doing it once with magic.\n\nWith your Ars book, save Touch followed by Break in a spare slot and use it on stone. Watch your Mana return. With a crusher, smelt the dust from one raw iron and count the ingots. With Scriptor, look up Within Earshot for a lectern that helps you mine.\n\nOne useful trick is enough. Tomorrow there will be another chore. I’m quite certain of it.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2493,7 +2493,7 @@
         "item": "minecraft:glowstone_dust",
         "count": 4
       },
-      "depends": "Pick Your First Magic",
+      "depends": "Try a First Spell or Ritual",
       "optional": true,
       "overview": false,
       "first_log": false,
@@ -2502,7 +2502,7 @@
     {
       "chapter": "Information",
       "title": "Try a First Spell or Ritual",
-      "description": "Follow the first casting or summoning lesson in the school you chose. Test a light spell in a dim room or summon a helper somewhere safe. Watch the result and check what the cast cost before repeating it.",
+      "description": "Let me see what you made. In Ars Nouveau, claim the glyph from Your First Spellbook and leave a light by your door. With Occultism, drop one raw iron for the Foliot Crusher and collect the dust. In Scriptor, follow A Book in an Unknown Hand, then A Desk for Two to read what you found before casting.\n\nAny one result will do, including a spell from another school. Tick when you see it work. I own thousands of books. None of them has yet lit my doorstep by itself.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2511,7 +2511,7 @@
         "item": "minecraft:golden_carrot",
         "count": 2
       },
-      "depends": "Find an Everyday Magical Shortcut",
+      "depends": "Pick Your First Magic",
       "optional": true,
       "overview": false,
       "first_log": false,
@@ -2540,7 +2540,7 @@
     {
       "chapter": "Information",
       "title": "Take Your Magic Into the World",
-      "description": "Mark your base on the map. Pack food, a light source and a way back. Take your new spell or helper into the field and find one use for it outside your workshop.",
+      "description": "Mark home on your map. Pack food, torches and a way back. On a short trip, light the side of each fork that leads home with Touch and Conjure Magelight. Then turn around and follow your lights.\n\nChose the crusher? Leave it safe at home. Bring back ore from the trip and compare its yield with the raw ore you smelt yourself. Any one field test counts.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2549,7 +2549,7 @@
         "item": "minecraft:firework_rocket",
         "count": 4
       },
-      "depends": "Pick Your First Magic",
+      "depends": "Try a First Spell or Ritual",
       "optional": true,
       "overview": false,
       "first_log": false,
@@ -2558,7 +2558,7 @@
     {
       "chapter": "Information",
       "title": "The Rest of the Pack Is Yours",
-      "description": "I once asked a champion to save the world. She planted an orchard. It fed a village through the winter.\n\nChoose your next project. Food & Fishing can get a farm started, Skills & Factions explains Paths, and Magic has more schools whenever you’re curious.",
+      "description": "I once asked a champion to save the world. She planted an orchard. It fed a village through the winter.\n\nIf you fancy following her, open Food & Fishing and look for Starfruit. Or choose a Path in Skills & Factions, or another school in Magic. The two errands beside this one can wait.\n\nLeave the light on. Someone else may be finding their way home tonight.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2593,7 +2593,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Double Raw Ore: Occultism or Mahou?",
-      "description": "Occultism's early Foliot Crusher turns supported raw ores into two dusts after its first spirit ritual; confirm that these dusts smelt in our pack. Mahou Tsukai's Mortar and Pestle presently produces two catalyst powders from ingots/gems, NOT two smeltable ingots from one raw ore. Our planned ore/dust unification is separate unfinished compatibility work. The cursed EvilCraft Vengeance Pickaxe boosts mined drops through Fortune instead of doubling furnace input.",
+      "description": "Drop one raw iron near the spirit from Occultism → One Ingot in Each Bowl. Collect its two dusts. Hover over the dust in your inventory and press U in EMI to find the smelting recipe. Smelt both and count your ingots.\n\nMahou Tsukai’s Mortar and Pestle gives catalyst powder from ingots or gems. Save that powder for spells. The less said about my first batch of ingots, the better.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2627,7 +2627,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Vengeance Pickaxe: Fortune with a Price",
-      "description": "EvilCraft's Vengeance Pickaxe provides unusually high Fortune (often Fortune V) with a dangerous Vengeance curse. Upstream crafting uses diamonds, hardened blood and undead wood. It increases drops from ore mining; it does not automatically smelt ore or mine entire veins. Learn the curse before using it on dangerous expeditions.",
+      "description": "Search EMI for EvilCraft’s Vengeance Pickaxe and read the curse before crafting it. Fortune can increase the drops from a single ore block. If you want to turn those drops into extra ingots, see Double Raw Ore. Take a spare pick until you know what Vengeance costs you.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2644,7 +2644,7 @@
     {
       "chapter": "Information",
       "title": "Claim Your Starter Supplies",
-      "description": "A little late, but here’s that picnic. Tick the box and claim the supplies icon for two steaks and a filled Akashic Tome. Hold the Tome and right-click to choose a guide. Some schools still ask you to earn their books.\n\nRest Easy offers a sleeping bag. Your First Bag has your pouch and slot money. Each is a separate personal choice.",
+      "description": "Here’s that picnic. Tick the box and claim the supplies icon for two steaks and a filled Akashic Tome.\n\nHold it, right-click and choose the Worn Notebook. Close the book. With it still in hand, left-click empty air. Look for the Tome in your hand again. Right-click and choose the Dictionary of Spirits. You can switch back the same way.\n\nRest Easy has a sleeping bag. Your First Bag has a pouch and slot money. Claim each for yourself.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2873,7 +2873,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Read the Brewer's In-Game Reference",
-      "description": "Brewin' and Chewin' has NO physical guidebook. Open Advancements (L by default, or your custom keybinding), find the Brewin' and Chewin' tab marked with a beer icon, and browse its Keg progression. For a Keg item use JEI recipe lookup (R) and usages (U); search 'Keg', 'Fermenting' and 'Keg Pouring'. Cocktails Delight recipes are in JEI, including optional integrations; Beachparty uses JEI's Palm Bar Mixing and Mini Fridge Freezing categories. Task: manual check after you open the references; this does not prove brewing.",
+      "description": "The village has a new roof, half a field of wheat and something to celebrate. Can you manage refreshments?\n\nOpen Advancements (default L) and find the beer icon for Brewin’ and Chewin’. Follow its Keg branch. In EMI, press R on the Keg and U to look for what it makes. Find a drink you’d like to serve. The first Keg recipes are here if the viewer omits the vats.\n\nFor a seaside table without a brewery, start at Find Coconuts and Palm Wood.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2890,7 +2890,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Build a Keg",
-      "description": "The Keg is Brewin' and Chewin's main workstation. In a crafting table put three planks across the bottom, iron ingots at top-left/top-right and center-left/center-right, a plank at top-middle, and a honeycomb at center-middle (recipe pattern i-p-i / i-h-i / p-p-p). Any vanilla plank-tag wood qualifies. Place the Keg in a safe workroom and open its inventory. JEI: brewinandchewin:keg recipe. Task: acquire a Keg; this detects possession, not placement.",
+      "description": "For the Keg, sandwich a plank between two iron ingots in the top row. Do the same with honeycomb in the middle row. Fill the bottom with planks.\n\nSet it near the kitchen and open it. Find the four ingredient slots before you fetch a bucket. I spent a very long afternoon getting honey out of the wrong drawer.",
       "criterion": {
         "type": "item",
         "id": "brewinandchewin:keg",
@@ -2909,7 +2909,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Make Your Serving Tankards",
-      "description": "Craft Tankards from planks and iron nuggets: top row plank/empty/plank, middle iron nugget/empty/iron nugget, bottom three planks; one craft yields four Tankards. Place empties in the Keg's finished-fluid serving slot, or use the correct container directly on the Keg, to take brewed drinks. The output preview tells you which container fits. JEI: brewinandchewin:tankard. Task: acquire a Tankard (the recipe produces four).",
+      "description": "Set a plank in each top corner and an iron nugget at each side of the middle row. Fill the bottom with planks. That makes four Tankards.\n\nPut empties in the serving slot of a finished Keg. Check its output preview if it refuses your cup. You can also use the indicated container on the Keg itself.",
       "criterion": {
         "type": "item",
         "id": "brewinandchewin:tankard",
@@ -2928,7 +2928,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Prime the Keg and Read Its Temperature",
-      "description": "Open the placed Keg. The top four slots hold ingredients; the separate container slot fills the base-fluid tank with water, honey or milk as the JEI Fermenting recipe requires. A Keg stores up to 1000 mB (one bucket). Temperature comes from the environment/nearby blocks and can determine whether the recipe progresses. Match the recipe's full fluid amount, ingredients and temperature; monitor its progress before serving into the indicated container. Task: manually confirm you saw a fermentation progress indicator. Holding a Keg alone does not count.",
+      "description": "Fill the Keg from the separate fluid slot. The tank holds one bucket, or 1,000 mB. Follow First Brew or A Honey Mead Batch for the fluid and ingredients. Put the solids in the four slots at the top.\n\nFind the temperature reading and the progress indicator. If progress stalls, check the fluid level, unused slots and warmth of the surroundings. Change one nearby heat source and watch the reading. Tick when the batch starts moving.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2945,7 +2945,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "First Brew: Beer",
-      "description": "In JEI, select Brewin' and Chewin's Beer Fermenting recipe. One 1000 mB water batch uses wheat dough via the c:foods/dough/wheat tag (NOT just raw wheat), wheat seeds and a brown mushroom; leave the unused fourth ingredient slot empty. Use Farmer's Delight / JEI to craft an accepted dough ingredient. Fill the Keg, adjust temperature if JEI requires it, watch fermentation finish, then fill Tankards. Task: manual check after you actually pour Beer; the quest does not falsely infer brewing from item possession.",
+      "description": "Fill the Keg with 1,000 mB of water. Add wheat dough, wheat seeds and a brown mushroom, leaving one slot empty. Raw wheat won’t do. Press R on Wheat Dough in EMI for a Farmer’s Delight recipe.\n\nWatch the progress bar fill, then put empty Tankards in the serving slot. Tick when you pour your first Beer.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2962,7 +2962,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "A Honey Mead Batch",
-      "description": "For a second recipe route, select Mead in JEI's Fermenting recipes: use 1000 mB honey as the base fluid plus wheat, wheat seeds and sweet berries (the fourth ingredient slot is empty). Honey is a FLUID input rather than a sugar substitute; obtain it from supported containers. Confirm the recipe's temperature and pour into its required serving container. Task: manual completion after preparing and serving Mead. This is an optional fermentation specialization, not a gate for other drinks.",
+      "description": "This time put 1,000 mB of honey in the tank. Add wheat, wheat seeds and sweet berries. Keep the fourth slot empty. This batch wants the grain itself. Save the dough for bread.\n\nWait for fermentation to finish and use the container shown in the output preview. Tick when you serve the Mead.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2979,7 +2979,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "A Keg Makes Food, Too",
-      "description": "A brewery needn't produce only alcohol. The same Keg ferments cheese and fudge. JEI: Fermenting -> Cocoa Fudge uses 250 mB milk, sugar, and two cocoa beans, and requires temperature 2 in the upstream 1.21.1 recipe. Cheeses have their own serving requirements; when the fluid/output indicator requests Honeycomb, use it rather than a Tankard. See JEI's individual recipes and Farmer's Delight Cutting Board usages for slicing prepared cheese. Task: manual check after successfully producing ONE edible fermented food; optional.",
+      "description": "My invitation said refreshments. I was hoping someone would think of fudge.\n\nFor Cocoa Fudge, use 250 mB of milk, sugar and two cocoa beans in the Keg. Aim for temperature 2. Collect the food when the batch finishes.\n\nPrefer cheese? Watch for a honeycomb in the serving preview. Press U on your cheese in EMI to find slices at the Farmer’s Delight Cutting Board. Serve one food to finish.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2996,7 +2996,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Transfer a Full Keg",
-      "description": "A Keg may be carried with liquid still inside, and its capacity is 1000 mB. Use this to move a prepared batch from a brewing shed to a bar. First inspect the stored fluid before breaking or moving it, then place the Keg and confirm its contents remain. Do not assume ingredients or finished servings survive all pickup methods; test safely with an ordinary batch. Task: manual confirmation of successful fluid transport. Optional utility trick.",
+      "description": "Try this with water before risking the village’s entire supply of mead. Fill the tank, leave the other slots empty and note the reading. Pick up the Keg, carry it to your serving table and place it again.\n\nCheck the fluid. If the same amount arrived with you, tick here. Empty the ingredient and serving slots before moving the real batch.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3013,7 +3013,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Cocktails Delight: Learn the Two Workflows",
-      "description": "Cocktails Delight EXTENDS the Keg with new fermented spirits and uses ordinary crafting recipes for many mixed cocktails. In JEI, find the Fermenting and Keg Pouring categories for spirits, then press U on the obtained drink item to see its crafting-table cocktail uses. Many drinks work with vanilla and Farmer's Delight; others are conditional on external crop/item tags. Do not assume every advertised drink exists in this pack. Task: manual check after inspecting at least one fermentation and one mixed-drink recipe; optional branch.",
+      "description": "First find White Rum in EMI. Press R to look for the Keg recipe, or open Ferment White Rum here. Then press U on the filled drink and find a cocktail you can mix at a crafting table.\n\nWhich part takes time and which needs only a grid? Choose a mixed drink whose ingredients you can obtain. A missing fruit recipe needn’t hold up the party.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3030,7 +3030,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Ferment White Rum",
-      "description": "Cocktails Delight's White Rum is brewed in the Brewin' and Chewin' Keg, NOT at Beachparty's Palm Bar. Upstream Fermenting recipe: 1000 mB water, THREE sugar cane and ONE sugar; fermentation time 8400 ticks and required temperature value 4. Check JEI for which conditions achieve that heat in this version. Pour the finished rum using Keg Pouring into the serving item indicated by JEI. Task: acquire cocktailsdelight:rum; an item check does not confirm HOW the drink was brewed. Optional if you prefer the tropical route.",
+      "description": "Fill a Brewin’ and Chewin’ Keg with 1,000 mB of water. Put one sugar cane in each of three slots and sugar in the fourth. Bring the temperature to 4.\n\nAt normal speed allow about seven minutes. If the bar stops, check the temperature again. Serve White Rum in the container shown by the Keg. The Palm Bar can wait.",
       "criterion": {
         "type": "item",
         "id": "cocktailsdelight:rum",
@@ -3049,7 +3049,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Mix a Drink and Check Its Side Effects",
-      "description": "A spirit is usually an INPUT to a cocktail, not the finished mixed drink. Press U on the White Rum or another Cocktails Delight ingredient in JEI and select a recipe available with this pack's crops, bottle count and crafting table. Craft a mixed drink and inspect its tooltip before drinking. Many alcoholic drinks trigger Brewin' and Chewin's Tipsy/Intoxication; some Cocktails Delight recipes grant combat or XP effects. Avoid stacking effects during XP/skill testing until compatibility has been audited. Task: manual completion after mixing one available drink; optional.",
+      "description": "Press U on White Rum or another spirit in EMI. Pick a mixed drink with a crafting recipe and gather the listed ingredients and bottles. Mix one and read its tooltip.\n\nWhat would change if you drank it? Watch for Tipsy or Intoxication alongside any useful effect. You can tick after mixing it and answering that question.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3066,7 +3066,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "The Piña Colada Ingredient Puzzle",
-      "description": "Yes, there IS a Piña Colada item in Cocktails Delight, but its recipe is CONDITIONAL. In JEI search cocktailsdelight:pina_colada. The upstream recipe is shapeless: TWO items under c:foods/pineapple_item, ONE item under c:foods/coconut, ONE White Rum and FOUR glass bottles; it yields four cocktails. It is registered only when BOTH food tags are nonempty. Beachparty coconuts and Pam's crops must actually populate those common tags; do not assume they do. If JEI lacks the recipe, record the missing-tag incompatibility instead of chasing an impossible craft. Task: manual check after verifying the available recipe or identifying the tag gap; optional, NEVER blocks the chapter.",
+      "description": "There are two coconut drinks on my menu and only one of them needs rum. Search EMI for the Cocktails Delight Piña Colada. Open its recipe and check which pineapple and coconut actually fit.\n\nIf it appears, mix two accepted pineapple portions, one coconut, one White Rum and four glass bottles for four servings. If the recipe is missing, take it off the menu and turn to Serve a Coconut Cocktail. Tick when you know which drink you can offer.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3083,7 +3083,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Find Coconuts and Palm Wood",
-      "description": "Beachparty's tropical work starts on a coast with naturally generated palms. Gather Palm Logs and coconuts hanging beneath foliage; turn logs into Palm Planks. Coconuts can be opened for drink ingredients and can help produce palm sprouts on suitable sand. The beach biome and worldgen are a discovery route, not a hard quest lock: bring home saplings if you want a base elsewhere. Use JEI on Palm Planks and Coconut Open. Task: manual check when you have examined a palm and obtained its useful materials.",
+      "description": "Follow a coast until you find palms. Look beneath the leaves for hanging coconuts. Gather some fruit and Palm Logs, then turn a log into Palm Planks.\n\nPress U on a coconut in EMI. Look for the Open Coconut used at the bar and keep another for a palm sprout on sand. Tick when you can bring both wood and fruit home.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3100,7 +3100,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Construct a Palm Bar",
-      "description": "Beachparty's Palm Bar is a separate cocktail mixer; it does NOT ferment your Keg's spirits. Craft it using SEVEN Palm Planks arranged ### / ##(empty) / ##(empty) in a crafting grid; the recipe yields three Palm Bars. Place one in your bungalow, open it, and inspect JEI's Palm Bar Mixing recipes. Task: acquire beachparty:palm_bar, which detects possession rather than an actual successful cocktail.",
+      "description": "Build a Beachparty Palm Bar from seven Palm Planks. Fill the top row. Fill the left and middle columns beneath it. That gives you three bars.\n\nPlace one and open it. Follow Serve a Coconut Cocktail for your first mixture. Put the others end to end if more guests arrive. They always do.",
       "criterion": {
         "type": "item",
         "id": "beachparty:palm_bar",
@@ -3119,7 +3119,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Build a Mini Fridge for Ice",
-      "description": "For Beachparty cocktails, the Mini Fridge makes ice without requiring a frozen biome. Craft a Mini Fridge from FIVE iron ingots and ONE redstone (pattern III / IRI), then put a WATER potion bottle in it: the Mini Fridge Freezing recipe produces Ice after 1200 ticks (about a minute). Verify the JEI Freezing recipe and collect the Ice for Palm Bar Mixing. Task: acquire beachparty:mini_fridge; you must separately test that freezing works.",
+      "description": "Place three iron ingots across the top of a crafting grid. Below them put redstone dust between two more ingots.\n\nGive your Mini Fridge an ordinary water bottle. After about a minute at normal speed, take out the Ice. If nothing starts, check that you supplied a filled bottle and left room for the result.",
       "criterion": {
         "type": "item",
         "id": "beachparty:mini_fridge",
@@ -3138,7 +3138,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Serve a Coconut Cocktail",
-      "description": "At the Palm Bar, mix ONE Open Coconut (beachparty:coconut_open), ONE block of Ice and ONE Honey Bottle. JEI category: Palm Bar Mixing -> Coconut Cocktail. This makes beachparty:coconut_cocktail, a refreshing tropical drink with a temporary Strength effect. It is DISTINCT from Cocktails Delight's conditional Piña Colada, and does NOT need rum or a Keg. Task: acquire the Coconut Cocktail; possession doesn't verify drinking it.",
+      "description": "At the Palm Bar mix one Open Coconut, one block of Ice and one Honey Bottle. Take the Coconut Cocktail. It gives temporary Strength.\n\nNo rum, no pineapple and no wait at the Keg. We may yet open before sunset.",
       "criterion": {
         "type": "item",
         "id": "beachparty:coconut_cocktail",
@@ -3157,7 +3157,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Place, Sip, and Compare Effects",
-      "description": "Beachparty cocktails are placeable drinks. Set a Coconut Cocktail on a table/counter and interact with it to sip servings; the upstream wiki describes three placed servings (30 seconds each), compared with consuming it directly. Other Palm Bar flavors have their own effects: Sweet Berries (Absorption), Cocoa (Regeneration), Pumpkin (Fire Resistance), Honey (Haste), Melon (Luck). Check the effects and durations in this pinned client. Task: manual check after placing a drink and taking a serving. Optional: do not require alcohol consumption to finish the book.",
+      "description": "Read the effect on your Coconut Cocktail, then set it on a table and interact with it for one serving. Check the Strength timer and look back at the table. Is there a serving left for your guest?\n\nIf you have a second cocktail, try using it directly after the first effect wears off. Which way would you serve a crowd? Tick after the first sip at the table.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3174,7 +3174,7 @@
     {
       "chapter": "Alcohol is Magic",
       "title": "Open the Beach Bungalow",
-      "description": "Final open-ended build: set up a Palm Bar, Mini Fridge and a stocked Coconut Cocktail table at a coastal bungalow. Optionally include a Keg, Tankards, cheese and a Cocktails Delight mixing area; provide a lounge chair, fishing spot and a safe storage barrel. Aquaculture 2 supplies fishing, Farmer's Delight and Pam's provide food, and Let's Do Furniture supplies extra décor. You do NOT need to craft all 40+ Cocktails Delight recipes or obtain conditional missing ingredients. Task: manual check after your functioning beach bar is assembled; chapter complete!",
+      "description": "Set out a Palm Bar, a working Mini Fridge and a Coconut Cocktail at the bungalow. Try serving a guest and making the next drink without leaving the room. Tick when you can do both.\n\nThe Keg, fishing spot and cheese board are up to you. I’ll take the chair facing the water. For once, I’d like to see a sail on the horizon and know it’s a friend.",
       "criterion": {
         "type": "checkmark"
       },
@@ -3191,7 +3191,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "Three Ways to Begin",
-      "description": "I summoned you to help hold back the Invasion. Before I ask you to defend my world, I want you to have a corner of it that feels like yours.\n\nPunch a log. Make planks, a table, sticks and a wooden pick. Mine eleven cobblestone for a stone pick and furnace. Smelt three iron for your working pick. Save it.\n\nOpen the Worn Notebook from your Akashic Tome, or combine a book with lapis. Three cane make the paper for a book and a cow supplies leather. Read Getting Started, then check this lesson. Use the recipe and uses keys in your recipe viewer for exact grids. Spells draw Mana. Glyphs take ordinary XP. Machines use Source. Tyr MXP stays separate. Choose a spellbook to cast, a chamber to craft or a jar to store Source. You can pursue all three.\n\nRecipes · Worn Notebook · Notebook · Getting Started",
+      "description": "Before I ask you to defend my world, I want you to have a corner of it that feels like yours.\n\nOpen the Worn Notebook in your Akashic Tome, or craft one with a book and lapis. Read Getting Started. Choose a spellbook for casting, a chamber for crafting or a jar for storing Source. You can try all three.\n\nFor the doorstep light, keep your working pick and follow Your First Spellbook. Need iron? Vanilla → Iron Materials will get you there. Spells draw Mana, glyphs cost ordinary XP and machines use Source. Your Path keeps its own tally of MXP.\n\nRecipes · Worn Notebook · Notebook · Getting Started",
       "criterion": {
         "type": "checkmark"
       },
@@ -3214,7 +3214,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "Your First Spellbook",
-      "description": "Set your working pick aside. Nine more iron and seven sticks make a second pick, axe, shovel and sword. Craft those four tools with a book.\n\nHold the Novice book and open Spell Crafting (normally C). Pick a slot, add Touch followed by Break, name it and save. Use it on stone. Save Projectile followed by Harm in another slot. You know those glyphs already. Open Controls under Ars Nouveau if the keys clash.\n\nOh, your first spellbook! I had a whole blessing prepared. Here, take Magelight. I’d much rather you could see the edge of that ravine. Use the glyph to learn it, then try Self with Conjure Magelight.\n\nNotebook · Getting Started / 1 - Spell Books, 3 - Spellcrafting",
+      "description": "I wanted to leave a light on for you. I seem to have sent it in pieces.\n\nKeep your working pick. Nine iron and seven sticks make a spare pick, axe, shovel and sword. Craft those four tools with a book. Having the Novice spellbook earns this reward. Claim the Magelight glyph and use it to learn it.\n\nHold the book, open Spell Crafting (default C) and pick an empty slot. Choose Touch, then Conjure Magelight. Name it, click Create, close the book and right-click the wall beside your door.\n\nGot Night Vision? Check the first glyph. Self lights the way for you. Touch leaves a light for whoever comes home next. Try Touch then Break on stone, or Projectile then Harm on a hostile mob, in separate slots.\n\nNotebook · Getting Started / 1 - Spell Books, 3 - Spellcrafting",
       "criterion": {
         "type": "advancement",
         "id": "ars_nouveau:novice_spell_book"
@@ -5498,7 +5498,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter.",
+      "description": "Graduate in Information before transforming. Check your current Path and its restrictions in Tyr Progression. As a human, look for an Elder Dragon Bone in dragon or hunter structures. Combine it with an oak plank and use the placed Dragon Altar to open the selector.\n\nChoose supper before you choose a body. Cave dragons favor raw land meat, Forest dragons prefer plants and fungi, and Sea dragons favor seafood and sea plants. Compare a food tooltip from each pantry.\n\nSpecies and appearance are separate choices. Close the screen before confirming if you want time to think. You can tick here and stay human.",
       "reward": {
         "xp": 10,
         "item": "minecraft:golden_carrot",
@@ -5518,7 +5518,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Path after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor.",
+      "description": "Open Just Another Witchery Remake → A Vessel With a Name. Follow the Taglock, cage and binding instructions there. Compare Soulbind with Soul Severance in EMI before choosing. Where will you keep the phylactery, and how would you undo the bond?\n\nTick when you can answer both. You don’t have to try dying. I do wish more of my champions understood that.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -5538,7 +5538,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest.",
+      "description": "In Goety, open Your Soul Has an Address to set up the Arca and check its owner. Read On Lichdom before you trust it with your life. Then follow An Agreement With Death for the moon, soul reserve and ritual.\n\nWhat happens to your soul store if the Arca breaks? Decide where to protect it before you drink anything. Reading this lesson leaves you mortal if that’s how you arrived.",
       "reward": {
         "xp": 10,
         "item": "minecraft:bone",
@@ -5655,7 +5655,7 @@
     {
       "chapter": "Theurgy",
       "title": "Hermetica: Your Alchemical Field Guide",
-      "description": "Craft the Hermetica guide with a Book and two accepted sand-tag items. Open Getting Started and Spagyrics: Theurgy separates heat, Mercury, Salt, Sulfur, and fluid Sal Ammoniac. Identify each before buying machinery. Check this orientation when you have located those pages. This is a manual reading acknowledgement, not a detector for opening the guide. You are free to explore other schools afterward.",
+      "description": "Choose Hermetica in the Akashic Tome from Claim Your Starter Supplies. For a separate copy, craft a book with two suitable sand blocks. Open Getting Started, then Spagyrics. Find Mercury, Salt, Sulfur and the fluid Sal Ammoniac. Which one preserves the memory of an oak? I’ll wager a sapling you can grow a log without a tree.",
       "criterion": {
         "type": "checkmark"
       },
@@ -5679,7 +5679,7 @@
     {
       "chapter": "Theurgy",
       "title": "Light a Pyromantic Brazier",
-      "description": "Craft a Pyromantic Brazier and place it beneath a Theurgy machine with a heat receiver. Supply ordinary furnace fuel. This supplies Theurgy heat, not Forge Energy or Mercury Flux. In Hermetica, use Getting Started and Spagyrics' heat instructions to check spacing and accepted fuels. Task: possess the Brazier; FTB does not verify that a machine has heated up.",
+      "description": "Make a Pyromantic Brazier and set it under a machine with a heat receiver. Follow Heat in Hermetica’s Spagyrics section for spacing. Feed the Brazier ordinary furnace fuel. Check the machine warms up. Keep Mercury Flux for later and leave the power cables in the workshop.",
       "criterion": {
         "type": "item",
         "id": "theurgy:pyromantic_brazier",
@@ -5707,7 +5707,7 @@
     {
       "chapter": "Theurgy",
       "title": "Distill Mercury from Stone",
-      "description": "Craft a Mercury Distiller and place it over a working heat source. In Hermetica or JEI, find Distillation and feed a supported material: the tagged-release default example uses ten stone-tag blocks or fifteen sand-tag items for one Mercury Shard. Collect the output. The quest detects the Distiller item, not successful Mercury production; consult JEI in the installed pack for the effective recipe.",
+      "description": "Set the Mercury Distiller over your working Brazier. Read Distillation in Hermetica. Start with ten stone or fifteen sand. Check the accepted blocks in EMI if the input sits still. Collect a Mercury Shard and keep it for the Incubator.",
       "criterion": {
         "type": "item",
         "id": "theurgy:distiller",
@@ -5735,7 +5735,7 @@
     {
       "chapter": "Theurgy",
       "title": "Calcine the Four Salt Families",
-      "description": "Build and heat a Calcination Oven. Compare stone to Strata Salt, tagged ores/raw materials to Mineral Salt, plants to Plant Salt and eligible creature materials to Creature Salt in JEI/Spagyrics. The tagged source example grants three Mineral Salt for a qualifying ore; this is not a promise of universal ore doubling. Task: acquire the oven. Check a real output in-game yourself.",
+      "description": "Heat the Calcination Oven. In Hermetica → Spagyrics, compare stone for Strata Salt, ore for Mineral Salt, plants for Plant Salt and animal materials for Creature Salt. Which family suits a tree? Try a listed plant and set aside the Plant Salt for our oak.",
       "criterion": {
         "type": "item",
         "id": "theurgy:calcination_oven",
@@ -5763,7 +5763,7 @@
     {
       "chapter": "Theurgy",
       "title": "Collect Sal Ammoniac",
-      "description": "Craft a Sal Ammoniac Accumulator and its Tank, connect the tank as Hermetica shows, and supply water. The tagged-source baseline converts 1000 mB Water to 100 mB Sal Ammoniac without crystal assistance. A crystal-assisted recipe yields more but its exact reuse behavior needs runtime verification. Use the fluid gauges; owning an Accumulator does not establish that fluid was generated.",
+      "description": "Make the Sal Ammoniac Accumulator and Tank. Follow the tank connection in Hermetica, then add one bucket of water. Without a crystal, look for 100 mB of Sal Ammoniac from 1,000 mB of water. If the gauge stays empty, check which side meets the tank before adding another bucket.",
       "criterion": {
         "type": "item",
         "id": "theurgy:sal_ammoniac_accumulator",
@@ -5791,7 +5791,7 @@
     {
       "chapter": "Theurgy",
       "title": "Liquefy a Material into Sulfur",
-      "description": "Make and heat a Liquefaction Cauldron. Supply stored Sal Ammoniac and an eligible source—an Oak Log is a useful beginner example—and retrieve its identity-specific Alchemical Sulfur. Check Liquefaction in JEI and Hermetica for the amount; many ordinary logs use 10 mB in tagged source. This is not generic Sulfur interchangeable between all targets. Quest task checks acquisition of the cauldron, not that liquefaction happened.",
+      "description": "Heat a Liquefaction Cauldron and feed it Sal Ammoniac from the tank. Use an Oak Log and check Liquefaction in Hermetica for the amount. Start with 10 mB. Read the resulting Alchemical Sulfur. It should still tell you it came from oak. That’s the part that remembers.",
       "criterion": {
         "type": "item",
         "id": "theurgy:liquefaction_cauldron",
@@ -5820,7 +5820,7 @@
     {
       "chapter": "Theurgy",
       "title": "Assemble the Three-Vessel Incubator",
-      "description": "Craft the two-block Incubator and its Mercury, Salt and Sulfur vessels. Place the three named vessels adjacent to the Incubator's lower block, with effective heat beneath; use Hermetica's Incubation layout instead of assuming the decorative shape is enough. Fill each vessel with its own material class. The task detects an Incubator item only; placement, correct adjacency and heating must be checked in-world.",
+      "description": "Open Incubation in Hermetica. Give the Incubator room for both blocks and heat it from below. Place the Mercury, Salt and Sulfur vessels beside its lower block. Check each vessel’s name before filling it. If one sits beside the upper half, move it down.",
       "criterion": {
         "type": "item",
         "id": "theurgy:incubator",
@@ -5850,7 +5850,7 @@
     {
       "chapter": "Theurgy",
       "title": "Incubate an Oak Log",
-      "description": "Use the three vessels with a Mercury Shard, Plant Salt and the Alchemical Sulfur made from an Oak Log. Run the heated Incubator and collect the Oak Log from its output. The tagged-release example takes 100 ticks, but your installed JEI/Hermetica is authoritative. This manual checkmark is an honest observation of your first recreation, not proof supplied by FTB. You now know a complete Theurgy production loop.",
+      "description": "Put a Mercury Shard, Plant Salt and the Alchemical Sulfur from your Oak Log into their respective vessels. Give the heated Incubator a few seconds. Check the heat, vessel height and name on the Sulfur if nothing happens. Tick when you take an Oak Log from the output. I owe you a sapling.",
       "criterion": {
         "type": "checkmark"
       },
@@ -5876,7 +5876,7 @@
     {
       "chapter": "Theurgy",
       "title": "Repeat with Another Material",
-      "description": "Choose a second eligible material in JEI. Work backward from its Incubation recipe to the correct Salt class, source-specific Sulfur, Mercury and heat. Build only the missing components and observe the real output. Materials such as logs, ores and animal drops have different valid recipes and costs. Manually check this after completing a second loop; an ordinary inventory possession task cannot prove which workstation produced an item.",
+      "description": "Find another log with an Incubation recipe in EMI or Hermetica. Predict which ingredient has to change. Make the second log’s Sulfur and use the Salt and Mercury shown for it. Tick when you collect the second wood and can tell me which vessel decided the species.",
       "criterion": {
         "type": "checkmark"
       },
@@ -5902,7 +5902,7 @@
     {
       "chapter": "Theurgy",
       "title": "Ferment Your First Niter",
-      "description": "Craft a Fermentation Vat. Use its JEI/Hermetica recipe with an eligible Alchemical Sulfur, organic starter/crop/seed/sugar material and the correct Water amount. The tagged-release recipes vary from 125 to 1000 mB; the output is a material-family Niter, not a free universal substance. The item task checks the Vat, not an actual completed fermentation batch.",
+      "description": "Open Fermentation in Hermetica. Choose a Niter recipe whose Alchemical Sulfur you can already make. Add the listed starter and water to the Fermentation Vat. Water varies from 125 to 1,000 mB. Read the family on the resulting Niter before deciding what to exalt.",
       "criterion": {
         "type": "item",
         "id": "theurgy:fermentation_vat",
@@ -5930,7 +5930,7 @@
     {
       "chapter": "Theurgy",
       "title": "Digest Gold for Reagents",
-      "description": "Craft a Digestion Vat. In JEI, inspect the Purified Gold recipe: tagged-release source uses a Gold Ingot, compatible Alchemical Salt and 1000 mB Water for twenty Purified Gold. Operate the machine and collect output; the item task verifies possession of the vat, not its operation. Pay attention to the Vat's open/closed state when you later automate it.",
+      "description": "Set up the Digestion Vat and find Purified Gold in Hermetica or EMI. Use a Gold Ingot, a compatible Alchemical Salt and 1,000 mB of water. Look for twenty Purified Gold. If a pipe refuses to feed the vat, check whether the vat is open.",
       "criterion": {
         "type": "item",
         "id": "theurgy:digestion_vat",
@@ -5959,7 +5959,7 @@
     {
       "chapter": "Theurgy",
       "title": "Exalt Niter, Not Your Tool Tier",
-      "description": "Use a matching Niter family and Purified Gold to perform one legal Digestion rank upgrade. The common early source ratio is four lower-rank Niter to one higher-rank Niter with Sal Ammoniac; mob families and higher ranks can cost more. Abundant, Common, Rare and Precious are Niter categories, not the Stone/Iron/Diamond/Netherite divination-rod levels. Checkmark is manual: verify the real resulting Niter yourself.",
+      "description": "Choose a Digestion recipe one rank above your Niter. Check the family and the amounts of Purified Gold and Sal Ammoniac. Many early recipes turn four lower Niter into one higher. Tick after the rank changes. Abundant, Common, Rare and Precious describe Niter. Your divination rods have a ladder of their own.",
       "criterion": {
         "type": "checkmark"
       },
@@ -5985,7 +5985,7 @@
     {
       "chapter": "Theurgy",
       "title": "Build a Mercury Flux Supply",
-      "description": "Build the Mercury Catalyst and use a Mercury Shard to fill its independent Mercury Flux store; tagged-release source converts one shard to 800 Mercury Flux. This is not Forge Energy and cannot be assumed compatible with Draconic energy machinery. Study Hermetica's Reformation apparatus and JEI before building the Sulfuric Flux Emitter and its three pedestal roles. The item task proves you acquired the catalyst, not a measured Flux transfer.",
+      "description": "Feed one Mercury Shard to the Mercury Catalyst. Look for 800 Mercury Flux in its store. Keep it separate from your Draconic power bank. Open Reformation in Hermetica and find where the emitter draws Flux and which pedestal keeps your sample.",
       "criterion": {
         "type": "item",
         "id": "theurgy:mercury_catalyst",
@@ -6013,7 +6013,7 @@
     {
       "chapter": "Theurgy",
       "title": "Reform with a Real Target Sample",
-      "description": "Build the Sulfuric Flux Emitter and separate Source, Target and Result Pedestals. Place a real pre-existing target Alchemical Sulfur or Niter in the Target Pedestal, compatible source reagents in Source, and supply sufficient Mercury Flux; collect an eligible result. Tagged source pricing varies by tier (50/100/150/200 Flux). The target sample is retained, but must exist first. This quest only detects possession of the Target Pedestal; it does not certify successful Reformation.",
+      "description": "Build the Sulfuric Flux Emitter with Source, Target and Result Pedestals as shown in Reformation. Pick a listed conversion for which you have both Sulfurs. With the Target empty, look for the missing result. Add the desired Sulfur to Target, compatible reagents to Source and enough Mercury Flux for the recipe. Collect the copy from Result and check that the original is still on Target. If it stalls, check the tier and Flux cost.",
       "criterion": {
         "type": "item",
         "id": "theurgy:reformation_target_pedestal",
@@ -6042,7 +6042,7 @@
     {
       "chapter": "Theurgy",
       "title": "Scan with a Basic Divination Rod",
-      "description": "Craft the Stone-tier Divination Rod and use it on an allowed target. Consult Hermetica's Divination section for target tags and how scan results are shown. The tagged-source baseline describes a 96-block scan range and 40-tick duration; loaded configuration may differ. Possessing the rod is the FTB task; observing an actual scan is separate.",
+      "description": "Follow Divination in Hermetica. Make the Stone Divination Rod, choose a listed target and scan. Give it a couple of seconds. Try beside a known deposit first so you can recognize a hit before you go looking for ore.",
       "criterion": {
         "type": "item",
         "id": "theurgy:divination_rod_t1",
@@ -6070,7 +6070,7 @@
     {
       "chapter": "Theurgy",
       "title": "Upgrade Your Divination",
-      "description": "Upgrade to the Iron-tier Divination Rod and perform a scan against an eligible material. Compare Diamond and Netherite tiers and the specialized sulfur-attuned or Amethyst rods in JEI; those are separate tool categories, not Niter upgrades. The quest requires a Tier 2 rod item; higher and specialized models are optional follow-up exploration. It does not detect a successful scan.",
+      "description": "Upgrade to the Iron Divination Rod. Return to the same deposit. Which targets can you detect now? Check EMI for Diamond and Netherite upgrades. Sulfur-attuned and Amethyst rods do different jobs. Use the target list in Hermetica to choose one.",
       "criterion": {
         "type": "item",
         "id": "theurgy:divination_rod_t2",
@@ -6098,7 +6098,7 @@
     {
       "chapter": "Theurgy",
       "title": "Heat with a Caloric Flux Emitter",
-      "description": "Craft a Caloric Flux Emitter, select a legitimate heat-receiving Theurgy machine, supply its own Mercury Flux and observe heating without an ordinary Brazier fuel stack. The source uses 100 Flux per heating operation; follow Hermetica for target selection and range. The emitter provides Theurgy heat, not a generic FE energy grid. This item task verifies you obtained the emitter, not its action.",
+      "description": "Point a Caloric Flux Emitter at a heat receiver following the range in Hermetica. Give it Mercury Flux and leave the Brazier empty. Watch for heat at the machine and a drop of 100 Flux per heating operation. If your fuel pile is shrinking, you’re still running the Brazier.",
       "criterion": {
         "type": "item",
         "id": "theurgy:caloric_flux_emitter",
@@ -6126,7 +6126,7 @@
     {
       "chapter": "Theurgy",
       "title": "Move Items with Mercurial Wiring",
-      "description": "Craft a Mercurial Wand, Copper Wire, connection node and Item Extractor/Inserter. Use the Wand to set matching frequency, modes and sides, then move an item between machine inventories that actually expose the required capabilities. See Hermetica's Logistics section. The item task recognizes the Extractor only; it does not prove a successful transfer, infinite throughput or chunk loading.",
+      "description": "Open Logistics in Hermetica. Make a Mercurial Wand, Copper Wire, connection node, Item Extractor and Item Inserter. Attach the extractor to a source chest and the inserter to an empty chest. Use the wand to match frequency, modes and sides. Put one apple in the first chest and look for it in the second before connecting a machine.",
       "criterion": {
         "type": "item",
         "id": "theurgy:logistics_item_extractor",
@@ -6154,7 +6154,7 @@
     {
       "chapter": "Theurgy",
       "title": "Route Fluids Without Pretending They Are Items",
-      "description": "Craft Fluid Extractor and Inserter connectors and attach them to suitable Sal Ammoniac or Water tanks. Configure sides, frequency and any supported filters with the Mercurial Wand, then verify that actual fluid—not inventory item stacks—travels. Theurgy's native fluid routing is distinct from its item connectors and does not imply FE support. Quest task detects the Fluid Inserter item; verify transfer independently.",
+      "description": "Try the same experiment with water. Put a Fluid Extractor on a full tank and a Fluid Inserter on an empty one. Match sides and frequency with the Mercurial Wand. Watch one gauge fall as the other rises. If both stay still, check that you picked the fluid connectors. Save your Sal Ammoniac until it works.",
       "criterion": {
         "type": "item",
         "id": "theurgy:logistics_fluid_inserter",
@@ -6203,7 +6203,7 @@
         -5
       ],
       "icon": "minecraft:nether_star",
-      "description": "This optional knowledge milestone explains a real safety boundary, not a required Nether Star or Dragon Egg kill. First acquire the original boss item legitimately. Liquefy it with 100 mB Sal Ammoniac to make its named Sulfur and retain a sample on the Reformation Target Pedestal. Tagged source requires two Precious Mob Niter and 200 Mercury Flux for a new Star Sulfur, or four and 200 for an Egg; then Incubate with Creature Salt and Mercury Shard. The physical sample is mandatory: Theurgy cannot conjure a first boss item without it through this chain. Check after reviewing the applicable JEI recipe and sample-gating rule; no boss item is rewarded."
+      "description": "Would you risk your only Dragon Egg on a lesson? I wouldn’t. Read the recipe first. Liquefaction spends the original and 100 mB of Sal Ammoniac to make its named Sulfur. Preserve that sample on Target. A new Star Sulfur costs two Precious Mob Niter and 200 Flux, an Egg Sulfur four and 200. Incubate the copy with Creature Salt and a Mercury Shard. Tick when you can explain why an empty Target can never make your first egg."
     },
     {
       "chapter": "Friendship is Magic",
@@ -6223,7 +6223,7 @@
       "optional": true,
       "source_key": "UA01",
       "prerequisites": [],
-      "description": "Look for a naturally generated Magical Ferry near Overworld beaches, rivers or oceans. Interact to board beneath open sky; wait for its wings and countdown. Sneak to dismount before departure. If it cannot find a safe dock, it refuses to fly. You do not need a crafted ferry. This is the optional travel lesson; entering the island another legitimate way can also start your adventure.\n\nQuest task: read this travel guide and acknowledge it. This does not verify boarding.",
+      "description": "Look along Overworld beaches, rivers and oceans for a Magical Ferry. Mark the dock and arrange a way back before leaving. A paired return dock matters, particularly while Newbie travel restrictions apply. If you have no way home, leave the crossing for later.\n\nBoard under open sky and watch for wings and a countdown. Sneak to dismount before departure. If the ferry can’t find a safe dock, it stays put. You can finish this lesson at the shore.",
       "layout": [
         0,
         0
@@ -6250,7 +6250,7 @@
       "optional": false,
       "source_key": "UA02",
       "prerequisites": [],
-      "description": "Travel to Unicorn Island using a working native ferry, or another legitimate route. Record where you arrived and keep your return dock accessible. Find Academy Meadows, Skyberry Thickets or Unicorn Wildwood first. The island is intended to be accessible in Newbie, but a working return route must be confirmed before this chapter ships.\n\nQuest task: be present in Unicorn Island. The task does not distinguish travel methods.",
+      "description": "On Unicorn Island, mark your landing and keep the dock clear. Before wandering inland, locate a working ferry for the return journey. See Homeward Bound before bringing an animal to the shore.\n\nLook for Academy Meadows, Skyberry Thickets or Unicorn Wildwood. Arriving on the island earns credit whichever way you traveled.",
       "layout": [
         0,
         2.4
@@ -6281,7 +6281,7 @@
       "prerequisites": [
         "A Whole New Island"
       ],
-      "description": "Explore Academy Meadows, Ember Highlands, Skyberry Thickets, Unicorn Wildwood or Whispering Willows for wild unicorns. Their magic is hidden until your personal bond awakens. Choose a companion you like; you do not need a unicorn of every element. Spawn eggs are not a survival requirement. Unicorns do not breed; return to the wild herds if you want another.\n\nQuest task: look directly at a unicorn so FTB can register an observation.",
+      "description": "Find a wild herd in Academy Meadows, Ember Highlands, Skyberry Thickets, Unicorn Wildwood or Whispering Willows. Look directly at a unicorn long enough to register it.\n\nWhich one would you choose if you couldn’t see its magic? That’s how the first meeting works. Its element stays hidden until your bond awakens. For another companion, return to the herd. Unicorns don’t breed.",
       "layout": [
         0,
         4.8
@@ -6311,7 +6311,7 @@
       "prerequisites": [
         "Meet the Herd"
       ],
-      "description": "Approach a wild adult unicorn with an empty hand and mount it as with a SWEM horse; keep trying after being bucked off until it accepts you. Confirm tame status and ownership rather than assuming one ride is enough. From here, use the same unicorn for your bond milestones. Ordinary SWEM husbandry is covered in But I Want to Be a Horse Girl.\n\nQuest task: the tame-animal advancement for a unicorn; this uses the native SWEM tame trigger, not a manual check.",
+      "description": "Approach a wild adult with an empty hand and mount it. Try again if it bucks you off. Check for taming credit and make sure it accepts you as its owner. Stay with this unicorn for the next few lessons.\n\nBut I Want to Be a Horse Girl covers ordinary SWEM care. The magical bond is something you build together.",
       "layout": [
         0,
         7.2
@@ -6342,7 +6342,7 @@
       "prerequisites": [
         "A Friend of My Own"
       ],
-      "description": "Sneak-interact with your tamed unicorn to open its inherited SWEM inventory. Search SWEM in JEI for bridle, blanket, saddle and girth strap; fit them in that order for safe steering and riding. While riding, open the Unicorn Screen (default B; check Controls > Unicorn Academy). This is your in-game reference: bond, magic energy, hoverable Powers and the Fairy Gemstone slot. Use it throughout the chapter; do not confuse SWEM affinity with magical bond.\n\nQuest task: obtain the purple western saddle shown here (see its JEI recipe). Any compatible tack works for riding; the purple saddle is just the acquisition milestone. The task does not verify equipping.",
+      "description": "Use EMI to make the purple Western Saddle for this task. Other compatible tack works for riding. Sneak and interact with your tamed unicorn to open its inventory. Fit a bridle, blanket, saddle and girth strap in that order.\n\nMount up. Open the Unicorn Screen (default B in Controls → Unicorn Academy). Find your bond, magic energy, Powers and the Fairy Gemstone slot. Hover over a power for its details. SWEM affinity and magical bond grow separately.",
       "layout": [
         -3.5,
         9.7
@@ -6373,7 +6373,7 @@
       "prerequisites": [
         "A Friend of My Own"
       ],
-      "description": "Find the SWEM Brush recipe in JEI. Brush your unicorn while standing beside it; native bond gain is 10 with a 400-tick cooldown. SWEM grooming also has its own affinity limits. Care for your companion between rides; remove its bridle while it is resting so ordinary SWEM feeding is not blocked.\n\nQuest task: obtain a SWEM Brush, not proof of brushing.",
+      "description": "Search EMI for the SWEM Brush. Stand beside your unicorn and use it. Check your bond before and after. Brushing can add 10 bond XP about once every twenty seconds.\n\nGive your friend a rest between rides and remove the bridle before feeding. A brush in your pocket earns credit, but I’ve yet to see one groom a unicorn from there.",
       "layout": [
         -7,
         7.8
@@ -6404,7 +6404,7 @@
       "prerequisites": [
         "A Friend of My Own"
       ],
-      "description": "Find Sky Berry bushes in Academy Meadows, Skyberry Thickets and Unicorn Wildwood. Harvest mature bushes, replant berries and keep a renewable patch. Feed a berry to your unicorn: it heals 2 HP, restores a quarter of maximum magic energy and gives 16 bond XP when the feed cooldown permits. Ordinary feeding earns 8 bond XP per 200 ticks; berry restoration is separate from magical awakening. Keep ordinary SWEM food and water available too.\n\nQuest task: acquire Sky Berries, not proof of feeding.",
+      "description": "Look for Sky Berry bushes in Academy Meadows, Skyberry Thickets and Unicorn Wildwood. Harvest ripe berries and replant a few.\n\nOffer one when your unicorn can eat again. It can heal two health points, restore a quarter of its magic and add 16 bond XP. Keep ordinary food and water at the stable too.",
       "layout": [
         7,
         7.8
@@ -6434,7 +6434,7 @@
       "prerequisites": [
         "Open Your Heart"
       ],
-      "description": "Ride your equipped unicorn across safe terrain and explore new chunks. Native magical bond gains 2 XP per 16 ridden blocks and 5 for a newly ridden chunk. Ride, brush and feed over time; inspect your own bond in the Unicorn Screen. Native training and magical bond are separate systems.\n\nQuest task: mount a unicorn; the native started-riding advancement verifies the vehicle type. It does not measure distance or XP. Follow the riding instructions above to grow your bond.",
+      "description": "Mount your unicorn for credit. Then note your bond in the Unicorn Screen and take a ride on safe ground. Riding sixteen blocks adds two bond XP. Entering a new chunk together adds another five.\n\nRide home the same way. Which direction taught you more? Keep feeding and grooming the same friend between trips.",
       "layout": [
         -3.5,
         12
@@ -6464,7 +6464,7 @@
       "prerequisites": [
         "A Friend of My Own"
       ],
-      "description": "Grow the bond with one unicorn to level 5. Each next level costs 50 times the next level; 750 total XP reaches awakening. The horn and bond markings reveal its element and powers. Energy is normally 100 maximum and regenerates 2 per second after awakening. The displayed unlock levels matter: wild unicorns receive their own random subset of abilities and schedules.\n\nQuest task: interact with a unicorn using a SWEM Brush and with a unicorn using Sky Berries. These two native interaction milestones teach ways to grow bond. They do not certify successful bond XP, the same unicorn, or level 5; check your own bond in the Unicorn Screen before attempting magic.",
+      "description": "Use a SWEM Brush and offer Sky Berries to earn the two care milestones. Keep riding, brushing and feeding the same unicorn. Check your bond in the Unicorn Screen. At level 5, usually 750 total XP, look for the horn and markings to reveal your companion’s element.\n\nIf both milestones have appeared but the markings haven’t, check the level again. Each unicorn has its own powers and unlock levels. Let yours surprise you.",
       "layout": [
         0,
         13.6
@@ -6493,7 +6493,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Mount your awakened unicorn. In Controls > Unicorn Academy, bind Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V); B opens the Unicorn Screen. Cycle to a power listed as unlocked, aim at a suitable safe target, cast and watch the energy and cooldown. A refused cast is not success. Some sustained abilities toggle off with a second cast. Practice the power your unicorn actually knows; no specific element is required.\n\nGuide acknowledgement only; FTB does not verify a successful cast.",
+      "description": "Mount up. Under Controls → Unicorn Academy, find Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V). Open the Unicorn Screen with B and choose an unlocked power.\n\nCycle to it, aim at a safe target and cast. Check the effect, energy and cooldown. Some sustained powers turn off when you cast again. If it refuses, check the unlock level and wait for energy to recover. Tick after one successful cast. Follow whichever element answered.",
       "layout": [
         -3.5,
         16.6
@@ -6522,7 +6522,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Optional light route. Read Powers in the Unicorn Screen for your unicorn's actual unlocks. Use Guiding Light for temporary illumination, Light Flash or Focused Flash for hostile targets, and Rainbow Light Bridge to aim at a destination from above then ride the temporary arc. Light Shield absorbs a finite number of hits; Rainbow Vision reveals nearby treasures and tracks; Rainbow Starfall damages hostiles and gives nearby allies buffs. Try any one unlocked light spell; do not collect all seven. Longer bridges cost more and expire.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional light route. Read Powers in the Unicorn Screen for your unicorn's actual unlocks. Use Guiding Light for temporary illumination, Light Flash or Focused Flash for hostile targets, and Rainbow Light Bridge to aim at a destination from above then ride the temporary arc. Light Shield absorbs a finite number of hits. Rainbow Vision reveals nearby treasures and tracks. Rainbow Starfall damages hostiles and gives nearby allies buffs. Try any one unlocked light spell. Do not collect all seven. Longer bridges cost more and expire.",
       "layout": [
         -8.5,
         15.7
@@ -6551,7 +6551,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Optional plant route. Use Plant Growth on a suitable crop or sapling to accelerate growth; Vine Manipulation can hold an enemy or move an eligible item or small animal. Plant Resizing grows selected plants or removes eligible obstacles, Vine Barrier makes a temporary wall, and All-Seeing Butterfly provides temporary remote scouting. Check Powers for the actual unlock schedule. Use one unlocked plant spell on your own land; temporary constructs are not harvested materials.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional plant route. Use Plant Growth on a suitable crop or sapling to accelerate growth. Vine Manipulation can hold an enemy or move an eligible item or small animal. Plant Resizing grows selected plants or removes eligible obstacles, Vine Barrier makes a temporary wall, and All-Seeing Butterfly provides temporary remote scouting. Check Powers for the actual unlock schedule. Use one unlocked plant spell on your own land. Temporary constructs are not harvested materials.",
       "layout": [
         -8.5,
         18.2
@@ -6580,7 +6580,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Optional ice route. Ground Freeze frosts water and ground, Ice and Snow Blast slows a target, Ice Wall creates temporary protection, and Ice Trail makes a temporary rideable path over gaps and water. Cold, rain and night affect the trail's lifespan. Time Freeze immobilizes eligible creatures, not global time or bosses. Read your Powers and try any one unlocked ice spell; keep clear of other players' structures.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional ice route. Ground Freeze frosts water and ground, Ice and Snow Blast slows a target, Ice Wall creates temporary protection, and Ice Trail makes a temporary rideable path over gaps and water. Cold, rain and night affect the trail's lifespan. Time Freeze immobilizes eligible creatures, not global time or bosses. Read your Powers and try any one unlocked ice spell. Keep clear of other players' structures.",
       "layout": [
         -8.5,
         20.7
@@ -6609,7 +6609,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Optional water route. Water Creation makes temporary terrain water and can fill an empty bucket or glass bottle held in hand; Water Manipulation gathers an orb, then throws it on another cast or attack. Water Shield absorbs limited hits. Air Bubble refills air and grants Water Breathing while active; look up or down to rise or dive. Read the Powers list and practice any one unlocked water spell safely, away from valuable builds.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional water route. Water Creation makes temporary terrain water and can fill an empty bucket or glass bottle held in hand. Water Manipulation gathers an orb, then throws it on another cast or attack. Water Shield absorbs limited hits. Air Bubble refills air and grants Water Breathing while active. Look up or down to rise or dive. Read the Powers list and practice any one unlocked water spell safely, away from valuable builds.",
       "layout": [
         8.5,
         15.7
@@ -6638,7 +6638,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Optional fire route. Fireball burns enemies, Red-Hot Hooves melts and scorches, Wall of Fire repels enemies, Pillar of Fire launches them, and Super Fiery Speed boosts movement while active. Read your unicorn's Powers for actual unlocks. Practice any one unlocked fire spell in a clear safe area; do not use destructive effects near friends or fragile buildings. Toggle sustained magic off when finished.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional fire route. Fireball burns enemies, Red-Hot Hooves melts and scorches, Wall of Fire repels enemies, Pillar of Fire launches them, and Super Fiery Speed boosts movement while active. Read your unicorn's Powers for actual unlocks. Practice any one unlocked fire spell in a clear safe area. Do not use destructive effects near friends or fragile buildings. Toggle sustained magic off when finished.",
       "layout": [
         8.5,
         18.2
@@ -6667,7 +6667,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Optional weather route. Thunder and Lightning strikes a target, Weather Manipulation summons a local cloud, Miniature Tornado moves enemies and items, and Thunder Shockwave stuns nearby hostiles. Flying Lightning gives temporary mounted flight; look up or down to climb or dive and land before the effect ends. This is not permanent weather control. Read Powers and try one unlocked weather spell in a safe space.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional weather route. Thunder and Lightning strikes a target, Weather Manipulation summons a local cloud, Miniature Tornado moves enemies and items, and Thunder Shockwave stuns nearby hostiles. Flying Lightning gives temporary mounted flight. Look up or down to climb or dive and land before the effect ends. This is not permanent weather control. Read Powers and try one unlocked weather spell in a safe space.",
       "layout": [
         8.5,
         20.7
@@ -6696,7 +6696,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Keep riding, grooming and feeding until your own bond with a unicorn reaches level 8, normally 1800 total XP. Additional powers may unlock on the way; their cost falls by 4% per level beyond the assigned unlock up to a 25% discount, and power increases. This is the native Fairy Gemstone equipment threshold. You do not need all six elements.\n\nGuide acknowledgement only: the native gemstone slot enforces bond 8, not this quest.",
+      "description": "At bond 8, usually 1,800 total XP, open the Unicorn Screen. Check the cost of a power you learned earlier. Each level beyond its unlock can save 4% of the cost, up to 25%.\n\nThe Fairy Gemstone slot opens to you now. Your friend can reach maximum bond without ever wearing one.",
       "layout": [
         3.8,
         21.2
@@ -6727,7 +6727,7 @@
       "prerequisites": [
         "A Bond Beyond Words"
       ],
-      "description": "The Fairy Gemstone belongs in the dedicated slot in the Unicorn Screen. It grants wings while equipped; it is recoverable equipment rather than a permanent consumed unlock. The pinned mod has no established survival recipe or loot route, so this optional acquisition quest is held until TMM establishes a legitimate source. Do not use Creative or commands to obtain it for progression.\n\nQuest task: obtain the actual gemstone. The acquisition route remains a tracked pack-design blocker; this branch is optional and does not gate the capstone.",
+      "description": "I know what a Fairy Gemstone does. I still can’t tell you where to find one in survival. Leave the wing lessons for later and go straight to Friends Forever.\n\nIf you already have a stone, carry it for credit. At bond 8, use the dedicated slot in the Unicorn Screen. The wings last while the stone is equipped. You can take it back out.",
       "layout": [
         3.8,
         24
@@ -6757,7 +6757,7 @@
       "prerequisites": [
         "A Spark of Fairy Magic"
       ],
-      "description": "At bond 8 or higher, open the Unicorn Screen and equip the Fairy Gemstone in its own slot. Bind Fairy Wings (default Y) to deploy or retract; bind SWEM Flight (default J) to take off, Space rises and Shift dives. Practice close to the ground, land safely, and keep your gemstone. Retracting wings in flight gives brief Slow Falling, not permanent immunity. Separate inherited SWEM armor-based flight is taught in the horse chapter; it does not prove fairy-wing flight.\n\nQuest task: mount a unicorn with its Fairy Wings deployed; the native player predicate checks the ridden unicorn's saved wings flag. It does not verify sustained flight. Practice taking off and landing using the controls above. Gemstone survival acquisition remains held.",
+      "description": "At bond 8 or higher, equip a Fairy Gemstone in the Unicorn Screen. Check Controls for Fairy Wings (default Y) and SWEM Flight (default J). Mount and deploy the wings. Try taking off close to the ground. Space rises and Shift dives.\n\nLand before retracting the wings. Slow Falling only lasts a little while. Credit checks that you ride with fairy wings deployed. Ordinary flight armor won’t do it.",
       "layout": [
         3.8,
         27
@@ -6786,7 +6786,7 @@
       "prerequisites": [
         "The Magic Awakens"
       ],
-      "description": "Reach the maximum personal bond of 10 with a unicorn: normally 2750 total XP. Continue your care and exploration, use the Unicorn Screen to see every power your friend has unlocked, and enjoy its strongest abilities. Wild unicorns can have different power sets. Fairy wings and element demonstrations are optional branches, not requirements for this capstone. Your native bond grows even when global Newbie MXP stays zero.\n\nGuide acknowledgement only: read your own bond in the Unicorn Screen. FTB does not certify level 10.",
+      "description": "Keep caring for your friend until your own bond reaches 10, usually 2,750 total XP. Open the Unicorn Screen together and look through the powers you unlocked. You can reach this point without wings, even while your Newbie MXP stays at zero.\n\nDo you remember choosing a unicorn before you knew what it could do? I chose a champion that way.",
       "layout": [
         0,
         32.2
@@ -6816,7 +6816,7 @@
       "prerequisites": [
         "A Whole New Island"
       ],
-      "description": "Return to the paired ferry dock you arrived at, board beneath open sky and wait for safe destination preparation. Record the route home. The island-side generation and safe return path require pack verification; do not assume a loose ferry item is obtainable. Before bringing your unicorn across dimensions, check the verified transport route in the next horse chapter. This optional lesson is held until the route works for Newbie players.\n\nQuest task: actually change dimensions from Unicorn Island to the Overworld, using any legal route. This does not verify travel aboard a ferry specifically. A working return route remains a pack QA requirement.",
+      "description": "Mark your unicorn’s resting place on the island. I can’t promise the ferry will take a mount across. Dismount and return to your paired landing. Board the ferry under open sky and wait for its departure countdown.\n\nIf it won’t leave, check overhead clearance and your travel restrictions. Use the return route you arranged before boarding if the paired dock is missing. This lesson checks your own crossing back to the Overworld.",
       "layout": [
         7,
         2.4
@@ -6838,7 +6838,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I know every lullaby my people sang before the Shattering. I opened a book this morning and couldn’t read the word for light. Champion, will you help me get it back?\n\nStart with a log, planks, a crafting table, sticks and a wooden pick. Mine eleven cobblestone for a stone pick and furnace. Smelt three raw iron for an iron pick. You can now mine gold and lapis.\n\nChoose a Scriptionary for instructions, a found tome for a spell, or a binder for your own writing. Check this page when you know where you’ll begin. Your words belong to this world. Copy them from its books.",
+      "description": "I know every lullaby my people sang before the Shattering. I opened a book this morning and couldn’t read the word for light. Champion, will you help me get it back?\n\nKeep an iron pick for gold and lapis. If you need one, see Vanilla → Iron Materials. For a spell you can try today, start with A Book in an Unknown Hand. A Place for Every Word will help you keep track of what you learn.\n\nCopy the words from this world’s books. Pick a first lead and tick here. I’ll keep trying to remember that lullaby.",
       "position": [
         0.0,
         0.0
@@ -7409,7 +7409,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I hung the stars quite high. I’m pleased you brought a ladder. Open the Astral Tome in your Akashic Tome (Information), or look up its replacement in EMI. Find Welcome and Ores. Dig Aquamarine Shale in waterways with a shovel and search deep stone for marble and Rock Crystal Ore with an iron pick. Stand close to catch the crystals.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "I hung the stars quite high. I’m pleased you brought a ladder. Open the Astral Tome in your Akashic Tome (Information), or look up its replacement in EMI. Find Welcome and Ores. Dig Aquamarine Shale in waterways with a shovel and search deep stone for marble and Rock Crystal Ore with an iron pick. Stand close to catch the crystals.",
       "position": [
         0.0,
         0.0
@@ -7777,7 +7777,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "You’ve brought a sapling and a book. I was expecting a sword. I like your plan better. Combine them for the Lexica Botania, or open the starter copy. Find Basics and Mechanics. Gather white, brown, red and light gray Mystical Flowers and separate their petals.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "You’ve brought a sapling and a book. I was expecting a sword. I like your plan better. Combine them for the Lexica Botania, or open the starter copy. Find Basics and Mechanics. Gather white, brown, red and light gray Mystical Flowers and separate their petals.",
       "position": [
         2.2,
         0.0
@@ -7821,7 +7821,7 @@
       },
       "depends": "The White Petals",
       "optional": true,
-      "description": "Refill the basin and follow Endoflame in the Lexica. Finish the petals with a seed. Place the flower near a Mana Spreader and drop a piece of coal where it can eat. A busy flower needs time to finish its meal.",
+      "description": "Refill the Petal Apothecary and follow Endoflame in the Lexica. Finish the petals with a seed and plant your flower. Claim the coal here and keep it in your pocket.\n\nLet’s build somewhere for the Mana to go before we serve supper. Open The First Blue Spark.",
       "position": [
         2.2,
         5.2
@@ -7843,7 +7843,7 @@
       },
       "depends": "Supper for a Flower",
       "optional": true,
-      "description": "Make a Wand of the Forest, Spreader and Pool from the living materials.\n\nUse bind mode to connect flower to spreader and aim it at the pool. Check the burst lands. Toss an iron ingot into the filling pool and fish out Manasteel.",
+      "description": "Use the living materials to make a Wand of the Forest, a Mana Spreader and a Mana Pool. Place the spreader near your Endoflame with a clear line to the pool. In bind mode, sneak-use the wand on the flower, then the spreader. Repeat from spreader to pool.\n\nDrop the coal from Supper for a Flower beside the Endoflame. Watch a blue burst land in the pool. No burst? Check both bindings and clear the path. When enough Mana collects, toss in an iron ingot and retrieve Manasteel.",
       "position": [
         2.2,
         7.8
@@ -7984,12 +7984,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:lime_banner",
+        "count": 1
       },
       "depends": "A Parcel for Alfheim",
       "optional": true,
-      "description": "Use Ritual of Gaia in the Lexica to place four Gaia Pylons around a working beacon with a clear floor.\n\nBring armor, food and Terrasteel. Offer the ingot at the beacon and stay inside through the waves. Check this when the Guardian falls. Save the spirits.",
+      "description": "Use Ritual of Gaia in the Lexica to place four Gaia Pylons around a working beacon with a clear floor.\n\nBring armor, food and Terrasteel. Offer the ingot at the beacon and stay inside through the waves. Check this when the Guardian falls. Save the spirits.\n\nTake this banner for the way back to the beacon. You may want a second invitation.",
       "position": [
         -4.5,
         18.2
@@ -8004,12 +8004,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:item_frame",
+        "count": 1
       },
       "depends": "Four Pillars and You",
       "optional": true,
-      "description": "Craft a Gaia Ingot with your spirits. Offer it in the same arena for the harder fight and inspect the relic reward. I’ll cheer from exactly as far away as the ritual permits.",
+      "description": "Craft a Gaia Ingot with your spirits. Offer it in the same arena for the harder fight and inspect the relic reward. I’ll cheer from exactly as far away as the ritual permits.\n\nA place for your first relic, until you need it again.",
       "position": [
         -4.5,
         20.8
@@ -8044,12 +8044,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:barrel",
+        "count": 1
       },
       "depends": "A Second Invitation",
       "optional": true,
-      "description": "Combine four Life Essence, two Shadowium, two Photonium and a Gaia Ingot for a Challenge Ticket.\n\nOpen a clear arena of radius fifteen and height seven. Use the ticket at the beacon, survive Gaia III and inspect Pandora’s Box for the Hero Medal.",
+      "description": "Combine four Life Essence, two Shadowium, two Photonium and a Gaia Ingot for a Challenge Ticket.\n\nOpen a clear arena of radius fifteen and height seven. Use the ticket at the beacon, survive Gaia III and inspect Pandora’s Box for the Hero Medal.\n\nA box for the spoils of Pandora’s Box. I checked this one myself. It’s empty.",
       "position": [
         -4.5,
         23.4
@@ -8064,12 +8064,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:armor_stand",
+        "count": 2
       },
       "depends": "A Parcel for Alfheim",
       "optional": true,
-      "description": "Make the Nature Orb with four Terrasteel, four Dragonstone and a Mana Pearl. Charge it on its pedestal to 200,000 Nature Aura.\n\nCheck Extra Botany’s equipment restrictions and sneak-use the orb on the prepared beacon. Stay for Ego’s last form. Yes, I like both of you.",
+      "description": "Make the Nature Orb with four Terrasteel, four Dragonstone and a Mana Pearl. Charge it on its pedestal to 200,000 Nature Aura.\n\nCheck Extra Botany’s equipment restrictions and sneak-use the orb on the prepared beacon. Stay for Ego’s last form. Yes, I like both of you.\n\nTwo stands for the hall. You can argue over which one of you gets the better armor.",
       "position": [
         0.0,
         18.2
@@ -8084,12 +8084,12 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:purple_banner",
+        "count": 1
       },
       "depends": "Admission for One",
       "optional": true,
-      "description": "Follow Voidcaller in EMI with the Hero Medal and the light and shadow materials. Leave disallowed equipment outside.\n\nSneak-use a caller at the beacon and defeat the Herrscher through the final rank. A Core of Void is a rare bonus. Your victory counts either way.",
+      "description": "Follow Voidcaller in EMI with the Hero Medal and the light and shadow materials. Leave disallowed equipment outside.\n\nSneak-use a caller at the beacon and defeat the Herrscher through the final rank. A Core of Void is a rare bonus. Your victory counts either way.\n\nHang this beside the green banner if you kept it. I remember when one invitation seemed quite enough.",
       "position": [
         -4.5,
         26.0
@@ -8131,7 +8131,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I left you space for a second opinion. Open Ars Ecclesia in your Akashic Tome (Information) or make the Codex through EMI. Find Nature and Artifice. Take an iron pick for lead and silver. Combine lead and iron into two Pewter Blend and smelt them.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "I left you space for a second opinion. Open Ars Ecclesia in your Akashic Tome (Information) or make the Codex through EMI. Find Nature and Artifice. Take an iron pick for lead and silver. Combine lead and iron into two Pewter Blend and smelt them.",
       "position": [
         3.7,
         0.0
@@ -8423,7 +8423,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I’ve put a bookmark in the garden. Break grass for Belladonna Seeds. Combine one with a book, feather and ink sac for The Art of Witchcraft. Open Getting Started, then plant your remaining seeds. Harvest Mandrake at night or wear earmuffs and be ready to catch the root.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "I’ve put a bookmark in the garden. Break grass for Belladonna Seeds. Combine one with a book, feather and ink sac for The Art of Witchcraft. Open Getting Started, then plant your remaining seeds. Harvest Mandrake at night or wear earmuffs and be ready to catch the root.",
       "position": [
         0.0,
         0.0
@@ -8719,7 +8719,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find Origins of Darkness in your Akashic Tome (Information) or dungeon loot. There’s another way. Mine Dark Ore with iron, craft a Darkened Apple with a Dark Gem, give it to an animal and throw a book through the brief portal when Paling kills it. I do prefer the library. Open First Age.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Find Origins of Darkness in your Akashic Tome (Information) or dungeon loot. There’s another way. Mine Dark Ore with iron, craft a Darkened Apple with a Dark Gem, give it to an animal and throw a book through the brief portal when Paling kills it. I do prefer the library. Open First Age.",
       "position": [
         0.0,
         0.0
@@ -9021,7 +9021,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Take an iron pick below ground for Arcane Crystal Ore, Runic Stone and Darkstone. Pin Mundabitur Dust and Deorum in EMI and work backward through crystal dust. Stand well back from Stella Arcanum when mining it. The explosion is real, champion.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Take an iron pick below ground for Arcane Crystal Ore, Runic Stone and Darkstone. Pin Mundabitur Dust and Deorum in EMI and work backward through crystal dust. Stand well back from Stella Arcanum when mining it. The explosion is real, champion.",
       "position": [
         3.9,
         0.0
@@ -9287,7 +9287,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open the Black Book in your Akashic Tome at First Steps, or use its book and emerald recipe in EMI. Hunt Wraiths or search chests for Ectoplasm. Combine one with two lapis and four sticks. Carry the Totem of Roots in your offhand during a kill. That rising number is somebody’s soul. I thought you should know.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open the Black Book in your Akashic Tome at First Steps, or use its book and emerald recipe in EMI. Hunt Wraiths or search chests for Ectoplasm. Combine one with two lapis and four sticks. Carry the Totem of Roots in your offhand during a kill. That rising number is somebody’s soul. I thought you should know.",
       "position": [
         0.0,
         0.0
@@ -9682,7 +9682,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Listen for amethyst. Leave budding blocks intact and mine mature clusters without Silk Touch. Fortune improves your chance of a Charged Crystal. Combine dust with a book for the Hex Notebook. Open Casting 101. Even I keep notes on this one.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Listen for amethyst. Leave budding blocks intact and mine mature clusters without Silk Touch. Fortune improves your chance of a Charged Crystal. Combine dust with a book for the Hex Notebook. Open Casting 101. Even I keep notes on this one.",
       "position": [
         0.0,
         0.0
@@ -9948,7 +9948,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Break grass without shears for Sage Seeds and plant them on farmland. Open the starter Book of Shadows or make its replacement in EMI. Find the Dowsing Rod entry. I tucked a whole swamp into that index.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Break grass without shears for Sage Seeds and plant them on farmland. Open the starter Book of Shadows or make its replacement in EMI. Find the Dowsing Rod entry. I tucked a whole swamp into that index.",
       "position": [
         -3.7,
         0.0
@@ -10222,7 +10222,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Bring two copper ingots, six paper and a string. A stone pick is enough for copper. Pin Copper Spell Book in EMI or use a book you already found. Equip it in the Spellbook slot. Look up Iron’s spell selection and casting in Controls. The nine schools are open to you. You have five spaces to start.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Bring two copper ingots, six paper and a string. A stone pick is enough for copper. Pin Copper Spell Book in EMI or use a book you already found. Equip it in the Spellbook slot. Look up Iron’s spell selection and casting in Controls. The nine schools are open to you. You have five spaces to start.",
       "position": [
         2.4,
         0.0
@@ -10552,7 +10552,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open the Knowledge Compendium in your Akashic Tome (Information) or craft it with red dye, leather and paper. Find Performing Magic and Catalysts. Make the Dagger with purple dye, iron, gold and a stick. Locate Draw Mahoujin in Controls, usually M.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open the Knowledge Compendium in your Akashic Tome (Information) or craft it with red dye, leather and paper. Find Performing Magic and Catalysts. Make the Dagger with purple dye, iron, gold and a stick. Locate Draw Mahoujin in Controls, usually M.",
       "position": [
         1.6,
         0.0
@@ -10854,7 +10854,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open Encyclopedia Arcana in your Akashic Tome (Information) or an undead drop. You can also smelt Raw Soulstone and combine one Refined Soulstone with a book. Find Scythes, Spirit Altar and Rites. I’m going to ask you to pay attention to what survives a battle.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open Encyclopedia Arcana in your Akashic Tome (Information) or an undead drop. You can also smelt Raw Soulstone and combine one Refined Soulstone with a book. Find Scythes, Spirit Altar and Rites. I’m going to ask you to pay attention to what survives a battle.",
       "position": [
         1.1,
         0.0
@@ -10874,7 +10874,7 @@
       },
       "depends": "A Book That Found You",
       "optional": true,
-      "description": "Make a Crude Scythe with three iron, two sticks and Refined Soulstone. Finish a spirit-bearing creature within ten seconds of exposing it.\n\nAlready wielding Iron’s magic? A killing spell such as Magic Missile can also reap spirits. Gather a spirit by either route. The creature decides its kind.",
+      "description": "Use EMI for a Crude Scythe. Strike a spirit-bearing creature with it and finish the fight within ten seconds of exposing the spirit. Iron’s Magic Missile can also reap spirits with a killing blow.\n\nTry a skeleton and two zombies. Collect the Arcane, Wicked and Earthen Spirits for Hex Ash and Soul Stained Steel. If one kind is missing, check what dropped before you go hunting again.",
       "position": [
         1.1,
         2.7
@@ -11108,7 +11108,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open Scriptura Vitae in your Akashic Tome (Information) or look up its book recipe in EMI. Find Ara Vitae and the tier diagrams. Mine iron and deepslate, save a diamond and bring food. I would like you to finish this lesson with a pulse.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open Scriptura Vitae in your Akashic Tome (Information) or look up its book recipe in EMI. Find Ara Vitae and the tier diagrams. Mine iron and deepslate, save a diamond and bring food. I would like you to finish this lesson with a pulse.",
       "position": [
         0.0,
         0.0
@@ -11566,7 +11566,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Break grass for Demon’s Dream Seeds and plant them. Use a seed in the Dictionary of Spirits recipe or open the starter copy. Find Third Eye and Spirit Fire. Eat Datura to see through disguises. If you’re merely hungry, try again. I’m afraid the visions are less reliable than the hunger.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Break grass for Demon’s Dream Seeds and plant them. Choose the Dictionary of Spirits in your Akashic Tome, or use a seed in its recipe. Open Getting Started → The Third Eye.\n\nEat the harvested Datura. Look for the Third Eye effect before you go hunting for disguised trees. No vision? Try another Datura. I’m afraid the visions are less reliable than the hunger.",
       "position": [
         2.8,
         0.0
@@ -11586,7 +11586,7 @@
       },
       "depends": "What the Grass Conceals",
       "optional": true,
-      "description": "With Third Eye active look for Otherworld trees and Otherstone. Drop Datura on clear ground and ignite it.\n\nUse the Dictionary’s Spirit Fire recipes to make burnt materials and ash. Keep spare Otherworld wood for dust. Seeing hidden ore is only half the job.",
+      "description": "With Third Eye active, find Otherworld trees and Otherstone. Save some wood for dust.\n\nOpen Getting Started → It burns! in the Dictionary. Drop Datura in a clear spot away from your new woodpile and ignite it with flint and steel. Use the Spirit Fire recipes there for burnt materials and ash.",
       "position": [
         2.8,
         2.6
@@ -11628,7 +11628,7 @@
       },
       "depends": "The First Glyph",
       "optional": true,
-      "description": "Prepare a Taboo Book, Purified Ink and Awakened Feather. Use Mysterious Scrap Metal or a cracked Apotheosis gem in the Foliot book recipe, then bind it with the reusable Dictionary.\n\nProject Summon Foliot’s nine by nine preview. Place the golden center, white foundation glyphs and four candles on the two shown levels.",
+      "description": "Open Getting Started → Books of Binding in the Dictionary of Spirits. Prepare a Taboo Book, Purified Ink and an Awakened Feather. For the Foliot book, use Mysterious Scrap Metal from Apotheosis → Take It Apart or a spare unsocketed Cracked gem. Bind the book with your Dictionary. You keep the Dictionary.\n\nRead First Ritual, then Summoning Rituals → Summon Foliot Crusher. Follow the blue link for Aviar’s Circle and project the nine-by-nine preview. Match the golden center, white glyphs and four candles on both levels.",
       "position": [
         2.8,
         7.9
@@ -11648,7 +11648,7 @@
       },
       "depends": "A Name in Blue",
       "optional": true,
-      "description": "Put iron, gold, copper and silver in separate bowls within reach. Activate the golden center with the bound book for Summon Foliot Crusher.\n\nGive it one raw iron. Look for two dust by default. It has a job now. Kindly let it finish before handing it a mountain.",
+      "description": "Set four ordinary Sacrificial Bowls within eight blocks of the Golden Sacrificial Bowl. Put one ingot in each. You need iron, gold, copper and silver. Right-click the golden bowl with your bound Foliot book. Give the ritual about a minute.\n\nDrop one raw iron near the spirit. Sparks and a crushing sound mean it’s working. Look for two dusts. If the ritual never started, check the projected circle, candle heights and the name on the book.\n\nTick when you collect the dust. Kindly let it finish before handing it a mountain.",
       "position": [
         2.8,
         10.5
@@ -11734,7 +11734,7 @@
       },
       "depends": "A Name in Yellow",
       "optional": true,
-      "description": "Practice an Afrit working first. Make a Marid book with Arcane Sands or a normal Apotheosis gem and bind it.\n\nFollow the unbound Marid diagram with conduit, prismarine and Ghast Tear. Perform the required trident action. Defeat it, use its essence with Lapis Dust and Tube Coral and finish in Spirit Fire.",
+      "description": "Make a Marid book with Arcane Sands or a spare normal Apotheosis gem. Bind it with your Dictionary. Bring a trident and prepare for a fight. In the Dictionary, open Summoning Rituals → Marid Essence and copy Tibira’s Attraction.\n\nOffer a conduit, a prismarine crystal, a prismarine shard and a Ghast Tear in separate bowls. Use the bound book on the golden bowl. Grey particles mean it’s waiting. Within 16 blocks, right-click empty air with the trident. You can keep hold of it.\n\nDefeat the hostile Marid. Use its essence with Lapis Dust and Tube Coral, then purify the chalk in Spirit Fire. This task checks for Blue Chalk.",
       "position": [
         -11.2,
         21.0
@@ -11940,7 +11940,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open the Pastel Guidebook from your Akashic Tome or surround a book with four gemstone shards. Search hills for Topaz, deep stone for Amethyst and upper or middle layers for Citrine. Gather all three yourself. New discoveries reveal the hidden pages. I’ve been waiting to show you yellow.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Open the Pastel Guidebook from your Akashic Tome or surround a book with four gemstone shards. Search hills for Topaz, deep stone for Amethyst and upper or middle layers for Citrine. Gather all three yourself. New discoveries reveal the hidden pages. I’ve been waiting to show you yellow.",
       "position": [
         -5.6,
         0.0
@@ -12288,7 +12288,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find a marble Shrine of Earth, Sea, Sky, Sun or Moon. Approach it, then sleep and wake with a Dream Journal. Two things will matter. Analyzing new finds at the Analysis Table earns Observations for early research. Successful Research Table projects build toward Theories for advanced pages. Nine Mystical Relic Fragments also make a Relic worth one whole Theory. Yes, exploration counts as scholarship.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "One Shrine will do. Look for a marble Shrine of Earth, approach it and sleep. Check for a Dream Journal when you wake. A shrine of Sea, Sky, Sun or Moon can begin the dream too.\n\nAt the Analysis Table, new finds give Observations for early research. Research Table projects build toward Theories for later study. Nine Mystical Relic Fragments also make a Relic worth a Theory. Yes, exploration counts as scholarship.",
       "position": [
         -1.7,
         0.0
@@ -12436,7 +12436,7 @@
       },
       "depends": "Weaving the First Thread",
       "optional": true,
-      "description": "Study Introduction to Alchemy after Mana Arrows. When Basic Alchemy allows it, use your wand on a furnace.\n\nConsult the Essence Furnace recipes and collect Earth, Sea, Sky, Sun and Moon dusts. Keep a sample of each and build the Basic Calcinator.",
+      "description": "After Mana Arrows, study Introduction to Alchemy. Once Basic Alchemy permits it, use your wand on a furnace to make an Essence Furnace.\n\nCheck its recipes in EMI. If you have a spare Bottle o’ Enchanting, you can extract one dust of each terrestrial affinity from it. Otherwise start with one terrestrial dust for Wand Charger research. Collect Earth, Sea, Sky, Sun and Moon as you go and build the Basic Calcinator.",
       "position": [
         0.0,
         15.3
@@ -12480,7 +12480,7 @@
       },
       "depends": "What Remains in Ash",
       "optional": true,
-      "description": "Bring a terrestrial Essence Dust from What Remains in Ash and one Observation to Wand Charger research.\n\nBuild it, supply the indicated Source and check the wand’s stored mana. Leave it charging while you study. The next branch needs the discovery, not a full wand.",
+      "description": "Bring one terrestrial Essence Dust and one Observation to Wand Charger research. A single affinity will do. If you saved a sample from What Remains in Ash, use that.\n\nBuild the charger, supply its indicated Source and note the mana in your wand. Leave it charging while you study. Check the reading again before you leave.",
       "position": [
         2.2,
         17.9
@@ -12698,7 +12698,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find Psi’s master key in Controls. Press it without a CAD to open Encyclopaedia Psionica. Start with Basics. Make a CAD Assembler with five iron and a piston and an Iron Assembly with four more iron. Assemble the bare device. Even I start with an empty page.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Find Psi’s master key in Controls. Press it without a CAD to open Encyclopaedia Psionica. Start in Basics.\n\nSearch EMI for CAD Assembler and Iron CAD Assembly. Press R on each before gathering supplies. Look for the Magical Psi Revival grids with three gold ingots, three logs and a piston for the Assembler, and a log alongside the iron for the assembly.\n\nPlace the Assembler. Insert the assembly and take your bare CAD from the output. Even I start with an empty page.",
       "position": [
         -5.9,
         0.0
@@ -12742,7 +12742,7 @@
       },
       "depends": "A Speck of Thought",
       "optional": true,
-      "description": "Combine five iron and Psidust for the Programmer. Install a core and socket in your CAD. Follow the first Basics tutorial on the grid.\n\nConnect a caster selector to the action’s matching input. Read compilation errors from the marked piece outward.",
+      "description": "Use EMI to make a Spell Programmer, a Basic CAD Core and a Basic CAD Socket. In Encyclopaedia Psionica open Basics → 1. Writing A Spell. Open the Programmer and name the spell Debug.\n\nRight-click an empty cell and choose Trick Debug. Right-click its neighbor and choose Selector Caster. Left-click Debug and point its Target arrow at Caster. Look for the compile checkmark. See an X? Hover over it, then check the direction of the arrow. Debug needs to know whom to describe.",
       "position": [
         -5.9,
         5.3
@@ -12764,7 +12764,7 @@
       },
       "depends": "Give It a Verb",
       "optional": true,
-      "description": "Make a bullet from iron and dust. Transfer your compiled spell, put the bullet in the CAD at the Assembler and select it with the master wheel.\n\nCast once. If nothing happens, compare cost and complexity with the assembly and core.",
+      "description": "Make a basic Spell Bullet using EMI. An empty bullet earns credit here. For a working spell, follow Basics → 2. Casting A Spell. Close the Programmer screen and use the bullet on the block. Listen for the chime and look for Debug on the bullet.\n\nPut the CAD on the left in the Assembler. Fit the core and socket and put Debug in a bullet slot below. Take the finished CAD. Hold the master key, hover over Debug and release. Use the CAD.\n\nYour name and coordinates should appear in chat. Silence? Check the bullet’s name and the selected slot. Stow any second CAD. Carrying two jams the cast. I asked it to tell me who you were. It seems to have included your address.",
       "position": [
         -5.9,
         8.0
@@ -12990,7 +12990,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Break tall grass for an Old Root. Combine it with stone and three wheat seeds for the Runic Tablet or open the Akashic Tome copy in your main hand. Find Natural Arts. Harvest mature crops for Verdant Sprigs. I’m glad you waited for them to ripen.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Break tall grass for an Old Root. Combine it with stone and three wheat seeds for the Runic Tablet or open the Akashic Tome copy in your main hand. Find Natural Arts. Harvest mature crops for Verdant Sprigs. I’m glad you waited for them to ripen.",
       "position": [
         0.0,
         0.0
@@ -13266,7 +13266,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Make the Totempedia with six burnable logs and three paper. Open Ceremonies. Combine iron, flint and two sticks for a Whittling Knife. Choose a level clearing. My singing voice is quite respectable, though the villagers have expressed a preference for drums.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Make the Totempedia with six burnable logs and three paper. Open Ceremonies. Combine iron, flint and two sticks for a Whittling Knife. Choose a level clearing. My singing voice is quite respectable, though the villagers have expressed a preference for drums.",
       "position": [
         -2.2,
         0.0
@@ -13516,7 +13516,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look for Witchery on the item tooltip. Enchanted has its own oven and its own circles. Break grass for Belladonna, Mandrake, Snowbell, Wolfsbane and Water Artichoke. Grow Belladonna for the Guidebook recipe or open the Akashic Tome copy at Beginning.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Look for Witchery on the item tooltip. Enchanted has its own oven and its own circles. Break grass for Belladonna, Mandrake, Snowbell, Wolfsbane and Water Artichoke. Grow Belladonna for the Guidebook recipe or open the Akashic Tome copy at Beginning.",
       "position": [
         7.1,
         0.0
@@ -13982,7 +13982,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look for ruins and an Ancient Golem. Keep the Ancient Motive Core and bricks for the Ancient Codex, or open the starter copy at Ancient Golem and Ores. Mine lead, silver, copper and iron. Make Caminite and a Tinker Hammer. Hammer your first iron plate.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Look for ruins and an Ancient Golem. Keep the Ancient Motive Core and bricks for the Ancient Codex, or open the starter copy at Ancient Golem and Ores. Mine lead, silver, copper and iron. Make Caminite and a Tinker Hammer. Hammer your first iron plate.",
       "position": [
         -1.7,
         0.0
@@ -14306,7 +14306,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Keep unusual drops from zombies, spiders, skeletons and slimes. Open their uses and Reliquary’s information pages in EMI. Pin Fertile Essence, the Apothecary Mortar and a charm fragment. Choose which creature to seek by following that ingredient backward. I’ve labeled the drawer. Please close it.\n\nTick action lessons yourself. An item task only checks what you carry. You keep the item.",
+      "description": "Keep unusual drops from zombies, spiders, skeletons and slimes. Open their uses and Reliquary’s information pages in EMI. Pin Fertile Essence, the Apothecary Mortar and a charm fragment. Choose which creature to seek by following that ingredient backward. I’ve labeled the drawer. Please close it.",
       "position": [
         0.0,
         0.0
@@ -14659,12 +14659,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:writable_book",
         "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Open Progression → Skills & Factions and start with Read the Two Skill Systems. Search Controls for Tyr Progression to find your skill screen. Inspect a Path’s entry conditions before committing.\n\nGraduation starts you as a Normie with Core access. You can leave the choice of profession or transformation for later. Learning a spell from a book is a separate matter.",
+      "description": "Open Progression → Skills & Factions and start with Read the Two Skill Systems. Search Controls for Tyr Progression to find your skill screen. Inspect a Path’s entry conditions before committing.\n\nGraduation starts you as a Normie with Core access. You can leave the choice of profession or transformation for later. Learning a spell from a book is a separate matter.\n\nI’ve left you a journal. Write down the conditions of a Path that appeals to you. Leave room to change your mind.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:experience_bottle"
@@ -14902,7 +14902,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Both draw from a pool. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Both draw from a pool. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.",
       "position": [
         -4.0,
         0.0
@@ -15244,7 +15244,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look up Draconium Dust in EMI. At night four Elder Dragon Dust can become one on the Astral altar. Or use a powered Botania Orechid on deepslate or an Ancient Eldritch miner for ore. The normal veins and End comets are disabled. Smelt dust or ore into ingots. Keep EMI’s Fusion Crafting page open while you build.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Look up Draconium Dust in EMI. At night four Elder Dragon Dust can become one on the Astral altar. Or use a powered Botania Orechid on deepslate or an Ancient Eldritch miner for ore. The normal veins and End comets are disabled. Smelt dust or ore into ingots. Keep EMI’s Fusion Crafting page open while you build.",
       "position": [
         -4.0,
         0.0
@@ -15593,12 +15593,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 4
+        "item": "minecraft:firework_rocket",
+        "count": 24
       },
       "depends": "Ten Thousand Blocks Out",
       "optional": true,
-      "description": "Watch the perimeter crystals. Hit them through their unstable windows and bring the network down. Focus on the Guardian’s shield, then its body. Withdraw to recover when needed. Tick this yourself after the encounter succeeds. A shard handed to you cannot answer that question.",
+      "description": "Put a perimeter crystal in the line of the Guardian’s attack, then dodge out of the way. When its attack hits the crystal, watch for firework sparks and listen for the change in sound. Strike the crystal while it’s unstable. If the shield recovers, line up another attack and try again.\n\nOnce the crystals are down, break the Guardian’s shield and attack its body. Withdraw to recharge when needed. Tick after victory. A borrowed shard can’t tell me who won.\n\nI’ve sent extra rockets for the flight out. Claim them before touching the core crystal. If you fly another way, check your charge and your return point now.",
       "position": [
         4.0,
         6.0
@@ -15615,12 +15615,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:yellow_concrete",
-        "count": 16
+        "item": "minecraft:purple_shulker_box",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "The Heart at the podium and the core crystal are different prizes. Only break the protected crystal after victory. Prepare to leave the island immediately. Keep some shards whole for the reactor and Project Expansion flowers. Each split gives nine large fragments, each large nine medium, each medium nine small.",
+      "description": "The Heart at the podium and the core crystal are different prizes. Only break the protected crystal after victory. Prepare to leave the island immediately. Keep some shards whole for the reactor and Project Expansion flowers. Each split gives nine large fragments, each large nine medium, each medium nine small.\n\nOnce clear, pack the pieces in this purple Shulker Box. Leave it at home before the next expedition. I would rather you didn’t carry two islands’ worth of trouble at once.",
       "position": [
         8.0,
         6.0
@@ -15664,7 +15664,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Upgrade a Draconic injector with four large fragments, a Dragon Egg and four diamonds for eight million OP. Check that you can spare the egg. For Chaotic equipment budget 128 million OP each. Both Chaotic Staff recipes need 1.024 billion. Revisit the module grid and rebalance shield recovery against capacity.",
+      "description": "Upgrade a Draconic injector with four large fragments, a Dragon Egg and four diamonds for eight million OP. Check that you can spare the egg. For Chaotic equipment budget 128 million OP each. Both Chaotic Staff recipes need 1.024 billion. Revisit the module grid and rebalance shield recovery against capacity.\n\nNeed another egg? Voidscape → Egg Arithmetic has a repeatable route. Count the crystals before you spend your only egg.",
       "position": [
         16.0,
         6.0
@@ -15704,7 +15704,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read the Marid crafting pentacle in the Dictionary of Spirits, then Crafting Rituals → Ritual of Equivalent Exchange. Follow Occultism through A Name in Green. Make a fresh bound Marid book. Both ordinary Stone recipes are disabled. Set out twelve labeled spaces, one per offering group. Each group needs just one of its alternatives.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Read the Marid crafting pentacle in the Dictionary of Spirits, then Crafting Rituals → Ritual of Equivalent Exchange. Follow Occultism through A Name in Green. Make a fresh bound Marid book. Both ordinary Stone recipes are disabled. Set out twelve labeled spaces, one per offering group. Each group needs just one of its alternatives.",
       "position": [
         -4.0,
         0.0
@@ -15806,7 +15806,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Copy the Marid crafting pentacle from the Dictionary. Put the twelve offerings in separate sacrifice bowls within reach, then use the bound Marid book on the golden bowl. Give it about thirty seconds. If it refuses to start, check chalk, book and each offering group. Take the Stone. Try its portable crafting control and test world transmutation on spare stone outside.",
+      "description": "For the Ritual of Equivalent Exchange, copy Uphyxes Inverted Tower, the Marid crafting pentacle in the Dictionary. Leave the trident at home. Set all twelve offerings in separate bowls within eight blocks of the golden bowl. Use a fresh bound Marid book on the center.\n\nAllow about ten minutes at normal speed with a standard golden bowl. Offerings vanish in stages. A running bowl gives redstone strength 8. If it never starts, check the chalk, book and all twelve groups before moving anything.\n\nCollect the Stone. Check any catch bowl above the center. Try the portable crafting control and transmute one of these spare stones outside.",
       "position": [
         16.0,
         -10.0
@@ -16248,7 +16248,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look in your Tome for the Feywild Lexicon. To replace it, combine a book with Fey Dust. Talk to a Sprite and listen for the court stories. A cookie offered to a wild fey can help you get Dust. You can also mine Fey Gem Ore and smelt a gem. Read Fey Gems before trading your last one.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Look in your Tome for the Feywild Lexicon. To replace it, combine a book with Fey Dust. Talk to a Sprite and listen for the court stories. A cookie offered to a wild fey can help you get Dust. You can also mine Fey Gem Ore and smelt a gem. Read Fey Gems before trading your last one.",
       "position": [
         -4.0,
         0.0
@@ -16534,7 +16534,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Inspect your first affixed find. Look for the Chronicle of Shadows in your Tome or its recipe in EMI. Read World Tiers, then search Controls for World Tier. Start in Haven. Rarity describes the affix budget. The actual lines, slot and sockets decide whether a piece helps you.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Craft a book with a gold ingot for the Chronicle of Shadows. Read World Tiers, then search Controls for World Tier. Start in Haven.\n\nInspect your first affixed find. Compare each bonus, its slot and its sockets with what you wear. Would you trade? Keep a piece you like. Take It Apart has a use for the one you don’t.",
       "position": [
         -4.0,
         0.0
@@ -16616,7 +16616,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read Salvaging in the Chronicle. Drop a spare gem under a falling anvil for dust, keeping yourself well clear. Use EMI for the Salvaging Table. Put one unwanted affixed item in first and inspect the rarity material. Save a sample for Occultism’s book bindings before spending it all.",
+      "description": "Read Salvaging in the Chronicle. Craft a Salvaging Table with EMI. Salvage one unwanted Common affixed item for one to four Mysterious Scrap Metal. Keep some for Occultism → A Name in Blue.\n\nA falling anvil can crush a loose gem for dust. Set aside a Cracked gem first if you plan to bind a Foliot that way. Keep your feet out from under the anvil. I need those.",
       "position": [
         0.0,
         -2.0
@@ -16868,7 +16868,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open treasure chests as you explore different biomes and dimensions. A chest that can hold one kind of relic may never roll another. Look for the item’s inspection hint in your inventory and check Relics in Controls. Open a find before equipping it. I once mistook a very important bottle for rubbish.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Open treasure chests as you explore different biomes and dimensions. A chest that can hold one kind of relic may never roll another. Look for the item’s inspection hint in your inventory and check Relics in Controls. Open a find before equipping it. I once mistook a very important bottle for rubbish.",
       "position": [
         -4.0,
         0.0
@@ -17088,7 +17088,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find The Acknowledgment in your guides or combine a book with a lantern. Check the entries revealed when you find new materials. You can explore spellstones, Etherium and the Cube without wearing the Ring of the Seven Curses. Leave it in storage while you decide. This book never requires you to bind it.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Find The Acknowledgment in your guides or combine a book with a lantern. Check the entries revealed when you find new materials. You can explore spellstones, Etherium and the Cube without wearing the Ring of the Seven Curses. Leave it in storage while you decide. This book never requires you to bind it.",
       "position": [
         -4.0,
         0.0
@@ -17444,7 +17444,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look up Encyclopedia Aura in EMI and open its Aura Basics entry. Surround an amethyst shard with eight gold nuggets for two White crystals. A crystal adds 1,000 Aura to a node. Open the encyclopedia again as you discover things. Its own rewards are separate from mine.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Look up Encyclopedia Aura in EMI and open its Aura Basics entry. Surround an amethyst shard with eight gold nuggets for two White crystals. A crystal adds 1,000 Aura to a node. Open the encyclopedia again as you discover things. Its own rewards are separate from mine.",
       "position": [
         -4.0,
         0.0
@@ -17824,7 +17824,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Seek Grave Dust from undead or treasure. Search EMI for Tombstone’s marble, then choose a decorative grave recipe. Find Knowledge of Death in Controls and open its perk and alignment display. You can learn this entire craft without anyone in your party having to die.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Seek Grave Dust from undead or treasure. Search EMI for Tombstone’s marble, then choose a decorative grave recipe. Find Knowledge of Death in Controls and open its perk and alignment display. You can learn this entire craft without anyone in your party having to die.",
       "position": [
         -4.0,
         0.0
@@ -18893,12 +18893,12 @@
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:experience_bottle",
-        "count": 6
+        "item": "minecraft:glow_item_frame",
+        "count": 1
       },
       "depends": "The Maze Remembers",
       "optional": true,
-      "description": "Stay in the hall and help defeat the guardian. The boss reliquary checks each adventurer’s participation. Have everyone collect their own loot before leaving through the victory rift.\n\nCheck this when you are home with a Primordial Pearl. Look up Primordial Pearls and Greater Foci before you spend it. I remember when you brought me a rock and a dream. Now you can fit a piece of another world in your pocket.",
+      "description": "Stay in the hall and help defeat the guardian. The boss reliquary checks each adventurer’s participation. Have everyone collect their own loot before leaving through the victory rift.\n\nCheck this when you are home with a Primordial Pearl. Look up Primordial Pearls and Greater Foci before you spend it. I remember when you brought me a rock and a dream. Now you can fit a piece of another world in your pocket.\n\nI brought a frame for the Pearl. I’d like to see the sky we brought back, at least once, before you spend it.",
       "position": [
         10,
         16
@@ -18918,7 +18918,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Before you bring home a horse, make a paddock with a wide gate, shelter, grass and a clear path to water. Search @swem in EMI. You can learn to ride here without finishing another chapter. Unicorn care has its own page in Friendship is Magic.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Before you bring home a horse, make a paddock with a wide gate, shelter, grass and a clear path to water. Search @swem in EMI. You can learn to ride here without finishing another chapter. Unicorn care has its own page in Friendship is Magic.",
       "position": [
         -4.0,
         0.0
@@ -19286,7 +19286,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Bring a few of each treat. An animal that follows you for food might need several offers before it trusts you. Once you have a friend, learn what it eats when hurt. With these little creatures the two shopping lists can be quite different.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Bring a few of each treat. An animal that follows you for food might need several offers before it trusts you. Once you have a friend, learn what it eats when hurt. With these little creatures the two shopping lists can be quite different.",
       "position": [
         -4.0,
         0.0
@@ -19306,7 +19306,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Offer rabbit to a ferret. Keep chicken to feed it later. Give your adult ferret room on the ground and have it stand. As its owner, offer rabbit for a dig. Collect what it finds and give it about five minutes before asking again. Your garden survives the search.",
+      "description": "Walk the edges of plains and forests. Look for ferrets in little groups of two or three. Bring rabbit and chicken.\n\nOffer rabbit to tame a ferret. Save the chicken for a later meal. Give your adult ferret room on the ground and have it stand. As its owner, offer rabbit for a dig. Collect what it finds and give it about five minutes before asking again. Your garden survives the search.",
       "position": [
         0.0,
         -6.0
@@ -19612,7 +19612,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Clear a patch of ground and leave air around the shape you are building. The golem diagrams in EMI show arrangements in the world. For the little candle and clay statues, start at the crafting table and bring a lever. You can take any of these friends home on their own.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Clear a patch of ground and leave air around the shape you are building. The golem diagrams in EMI show arrangements in the world. For the little candle and clay statues, start at the crafting table and bring a lever. You can take any of these friends home on their own.",
       "position": [
         -4.0,
         0.0
@@ -19880,7 +19880,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Search underground for a cabin and recover a Cave Tablet. Look up the Cave Book in EMI and read the section for the cave you find. All six are here in the Overworld. A map to one is reason enough to start an expedition.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Search underground for a cabin and recover a Cave Tablet. Look up the Cave Book in EMI and read the section for the cave you find. All six are here in the Overworld. A map to one is reason enough to start an expedition.",
       "position": [
         -4.0,
         0.0
@@ -20197,12 +20197,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:torch",
-        "count": 12
+        "item": "minecraft:glass_bottle",
+        "count": 4
       },
       "depends": null,
       "optional": true,
-      "description": "Carry spare Eyes of Ender, building blocks, water and a ranged weapon. Follow several throws from different positions, search the stronghold and mark the portal room. Fill the empty sockets once you can travel. The exit from the central island may take a dragon fight.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Carry spare Eyes of Ender, building blocks, water and a ranged weapon. Follow several throws from different positions, search the stronghold and mark the portal room. Fill the empty sockets once you can travel. You may have to defeat the dragon to leave the central island.\n\nTake these empty bottles with you. Bring a Bottle will show you what to catch.",
       "position": [
         -4.0,
         0.0
@@ -20217,12 +20217,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "minecraft:spyglass",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Secure a route off the arrival platform. Break the crystals feeding the dragon, watch for breath on the ground and attack when she perches. Use a bottle at the edge of a breath cloud. Mark the exit fountain and a gateway after the fight.",
+      "description": "Secure a route off the arrival platform. Break the crystals feeding the dragon, watch for breath on the ground and attack when she perches. Use a bottle at the edge of a lingering breath cloud. Mark the exit fountain and a gateway after the fight.\n\nTake this spyglass to the outer islands. Look for the silhouette of a ship above an End City.",
       "position": [
         0.0,
         -6.0
@@ -20516,7 +20516,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Make a two by two pool of water in the ground and surround it with plants. Toss in a diamond and stand back. When travel is open to you, step through and mark your way home. Follow the Twilight Forest advancements for protected regions. A check here cannot lift a curse.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Make a two by two pool of water in the ground and surround it with plants. Toss in a diamond and stand back. When travel is open to you, step through and mark your way home. Follow the Twilight Forest advancements for protected regions. A check here cannot lift a curse.",
       "position": [
         -4.0,
         0.0
@@ -20858,7 +20858,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find a hive or nest. When you can travel, throw an Ender Pearl at it or let a piston push you into it. Bring bottles, a bucket and a way to climb. Mark the arrival point. For the trip back, cross above Y 255 or below Y −2. I prefer building up to the ceiling.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Find a hive or nest. When you can travel, throw an Ender Pearl at it or let a piston push you into it. Bring bottles, a bucket and a way to climb. Mark the arrival point. For the trip back, cross above Y 255 or below Y −2. I prefer building up to the ceiling.",
       "position": [
         -4.0,
         0.0
@@ -21184,7 +21184,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Build an upright glowstone frame with a clear opening two blocks wide and three tall. Place a water source inside. Once you can travel, secure the arrival platform, mark the portal and try a return trip. Keep a wide margin between you and the edge.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Build an upright glowstone frame with a clear opening two blocks wide and three tall. Place a water source inside. Once you can travel, secure the arrival platform, mark the portal and try a return trip. Keep a wide margin between you and the edge.",
       "position": [
         -4.0,
         0.0
@@ -21476,7 +21476,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Search the Overworld’s Deep Frozen Ocean and Deep Cold Ocean. Bring extra air, a boat, food and blocks for a dry refuge. Mark a path between shelters before a blizzard hides the shore. Check the pirate structures for a Logbook.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Search the Overworld’s Deep Frozen Ocean and Deep Cold Ocean. Bring extra air, a boat, food and blocks for a dry refuge. Mark a path between shelters before a blizzard hides the shore. Check the pirate structures for a Logbook.",
       "position": [
         -4.0,
         0.0
@@ -21762,7 +21762,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Combine stone and white, blue and black dyes for each frame block. Build a standing rectangle with a two by three opening. Ten frames cover it if you leave the corners out. Use flint and steel on a frame, travel when permitted and mark the return side.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Combine stone and white, blue and black dyes for each frame block. Build a standing rectangle with a two by three opening. Ten frames cover it if you leave the corners out. Use flint and steel on a frame, travel when permitted and mark the return side.",
       "position": [
         -4.0,
         0.0
@@ -22036,7 +22036,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Search the Overworld for portal ruins and speak to the Gatekeeper. Take part in the challenge yourself and stay for your loot. Look for the Orb of Prophecy and the Tablet on your first victory. Keep both safe. Repeat battles have different rewards.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Search the Overworld for portal ruins and speak to the Gatekeeper. Take part in the challenge yourself and stay for your loot. Look for the Orb of Prophecy and the Tablet on your first victory. Keep both safe. Repeat battles have different rewards.",
       "position": [
         -4.0,
         0.0
@@ -22392,7 +22392,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Start in the Deep Dark. Look for Stealth books in Ancient City loot and check boots, leggings or a chest piece at the anvil. The Warden Heart used here is different from the Heart of the Deep used by Deeper and Darker. Standing on bedrock belongs to Voidscape.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Before you pack, read A Vessel for the Journey and A Return Ticket. The first Diver needs materials from the far side. If you’re alone without a proven way back, stay here for now. Don’t jump into the void.\n\nIn the Deep Dark look for Stealth books in Ancient City loot. Try them on boots, leggings or a chest piece at the anvil. Distinguish the Warden Heart here from the Heart of the Deep in Deeper and Darker. Standing on bedrock belongs to Voidscape.",
       "position": [
         -4.0,
         0.0
@@ -22412,7 +22412,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "A Warden may drop a Warden Heart. You can split one into nine Corrupted Essence and combine nine back into a heart. Save some for a Corrupted Vessel. The Pale Shards and Darktree wood for your Diver come from the Abyss. Plan your way out before entering.",
+      "description": "A Warden can drop a Warden Heart. Split one into nine Corrupted Essence or combine nine back into a heart. Reserve one essence, four glass and a crafting table.\n\nThe Diver also takes Pale Shards and Darktree wood from the Abyss. Even the Radiant Staff needs Dark Sticks. If a friend has a working Diver, arrange a loan for the round trip and check its durability. Leave this trip for later if you have no return route.",
       "position": [
         0.0,
         -6.0
@@ -22432,7 +22432,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Use an established crossing if one is available to you. Never count on surviving a fall into the void. Once inside, open the Wind Journal and switch between the whispers and tasks. Explore the Deep Forest, White Forest, Crystal Cave and Waste Land. Mark where you arrived.",
+      "description": "With a working Abyss Diver, dismount and use it on sculk. Every attempt costs durability. Mark your arrival point and locate sculk for the trip home before exploring. Take a short return trip first.\n\nOpen the Wind Journal and switch between whispers and tasks. Seek the Deep Forest, White Forest, Crystal Cave and Waste Land. Bring home Pale Shards and Darktree wood. I’d like the next explorer to have a ticket both ways.",
       "position": [
         4.0,
         -6.0
@@ -22454,7 +22454,7 @@
       },
       "depends": "The First Whisper",
       "optional": true,
-      "description": "Combine four glass, four Pale Shards and a Corrupted Essence for the vessel. Use two Dark Sticks with it for the Diver. Dismount and use the Diver on sculk for the Overworld from here, or the Abyss from outside. It spends durability even on an attempt. Keep Deep Fragments for repairs.",
+      "description": "Use four glass, four Pale Shards and one Corrupted Essence for a Corrupted Vessel. Make Dark Sticks from three Darktree planks. Combine two sticks with the vessel for your Abyss Diver.\n\nDismount, then use it on sculk. From the Abyss you’ll head for the Overworld. Check durability before each trip, even after a failed attempt. Save Deep Fragments for repairs. Carrying the Diver earns credit here.",
       "position": [
         8.0,
         -6.0
@@ -22720,7 +22720,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Bring a netherite pickaxe, food and building blocks. Where travel is permitted, stand on bedrock within the lowest sixteen layers of the world. Transfer advances on random checks, so stay put. Step off if you change your mind. You can keep solid ground under both feet.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Read A Door You Can Count On before you leave. Going in takes patience. Coming back by portal takes local crystals and a Charred Bone from a dangerous hunt. Pack a netherite pickaxe, food and blocks. Make a plan for the trip home.\n\nWhere travel is permitted, stand on bedrock within the world’s lowest sixteen layers. The wait varies. Step off if you change your mind. You can keep solid ground under both feet.",
       "position": [
         -4.0,
         0.0
@@ -22784,7 +22784,7 @@
       },
       "depends": "Where Crystals Grow",
       "optional": true,
-      "description": "Watch for the charged explosion of Void’s Wrath. Hunt for a Charred Bone. Frame a clear two by three opening with Voidic Crystal Blocks or their fragile variant. Use the bone to activate it. Stay in the portal as it charges and check the return route. Death is a poor substitute.",
+      "description": "Hunt Void’s Wrath. Back away when it charges its explosion. A Charred Bone can take several kills. Keep the first one for the door, even if you would rather make a hammer.\n\nFrame a clear two-by-three opening with Voidic Crystal Blocks or their fragile variant. Activate it with the bone. Stay in the portal as it charges and mark both ends after crossing. I’d like your second visit to be entirely voluntary.",
       "position": [
         8.0,
         -6.0
@@ -23014,7 +23014,7 @@
       },
       "depends": "A Working Outpost",
       "optional": true,
-      "description": "Try redstone control on a Coop. For a Hatchery, smith one with an Astral Crystal and a Dragon Head as the template. One egg takes 100,000 mB, or 400 crystals before other uses. Budget another Hatchery for the next egg and compare the cost of one armor upgrade per piece.",
+      "description": "Try redstone control on a Coop. For a Hatchery, smith one with an Astral Crystal and a Dragon Head as the template. One egg takes 100,000 mB, or 400 crystals before other uses. Budget another Hatchery for the next egg and compare the cost of one armor upgrade per piece.\n\nBefore spending the egg on armor, check Draconic Evolution → An Egg and Four Fragments and ProjectE → A Sun for the Workshop. Which project will need your next Hatchery?",
       "position": [
         8.0,
         6.0
@@ -23034,7 +23034,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Sort a mining trip into mixed gear, bulk blocks and items you need within reach. Start with Arcane Archives for a searchable storeroom. Skip to the lower rows for portable storage, remote crafting or sorting by magic. Keep a clear place for deliveries that do not fit.\n\nTick the checkmarks yourself. Item tasks only check your inventory and leave the item with you.",
+      "description": "Sort a mining trip into mixed gear, bulk blocks and items you need within reach. Start with Arcane Archives for a searchable storeroom. Skip to the lower rows for portable storage, remote crafting or sorting by magic. Keep a clear place for deliveries that do not fit.",
       "position": [
         -4.0,
         0.0
@@ -24233,12 +24233,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 6
+        "item": "minecraft:glow_item_frame",
+        "count": 8
       },
       "depends": null,
       "optional": true,
-      "description": "Open the Cataclysm advancements and check the eight kills. Guardian, Monstrosity, Ignis, Harbinger, Leviathan, Ancient Remnant, Maledictus and Scylla all count. The Golem, Revenant and Clawdian have their own entries. A borrowed trophy cannot fill in a missing kill. Revisit the hunt you still need.",
+      "description": "Open the Cataclysm advancements and check the eight kills. Guardian, Monstrosity, Ignis, Harbinger, Leviathan, Ancient Remnant, Maledictus and Scylla all count. The Golem, Revenant and Clawdian have their own entries. A borrowed trophy cannot fill in a missing kill. Revisit the hunt you still need.\n\nEight frames for the hall. Choose one thing that reminds you of each fight, even if it’s the last arrow you didn’t have to shoot.",
       "position": [
         12.0,
         16.0
@@ -24818,12 +24818,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 6
+        "item": "minecraft:soul_lantern",
+        "count": 9
       },
       "depends": null,
       "optional": true,
-      "description": "Check Sculk Slayer in Advancements. Hunt a Phantom and a Warden in the Overworld. Look for Angler Fish in Blooming Caverns water, Sculk Centipedes in the Deeplands, and Sculk Snappers and Shattered in the Echoing Forest. Seek a Sculk Leech and a Shriek Worm at Infested Sculk, then a Stalker among temple vases. Each of the nine needs kill credit. No pot creatures are required.",
+      "description": "Check Sculk Slayer in Advancements. Hunt a Phantom and a Warden in the Overworld. Look for Angler Fish in Blooming Caverns water, Sculk Centipedes in the Deeplands, and Sculk Snappers and Shattered in the Echoing Forest. Seek a Sculk Leech and a Shriek Worm at Infested Sculk, then a Stalker among temple vases. Each of the nine needs kill credit. No pot creatures are required.\n\nNine lights for the path home. Set one down for each name. I’d like the next traveler to know someone came back.",
       "position": [
         8.0,
         10.0
@@ -24871,6 +24871,24 @@
         14.0
       ],
       "icon": "deeperdarker:gleam_gel"
+    },
+    {
+      "chapter": "Gateways to Eternity",
+      "title": "Five Waves of Slime",
+      "description": "Have one Ender Pearl to spare? Follow Road to the Endgame → Gather Ender Pearls for the Slime Gateway recipe. Pack food and clear a wide field first. I’ve seen what happens when a champion tries this in the kitchen. Count five waves and watch the clock. Tick here once you’ve cleared the last little slime.\n\nHere’s dye for your team’s colors. I think you’ve earned the green.",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:lime_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "overview": true,
+      "first_log": false,
+      "icon": "minecraft:slime_ball"
     }
   ]
 }

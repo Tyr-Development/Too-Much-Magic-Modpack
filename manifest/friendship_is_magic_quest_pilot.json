@@ -78,7 +78,7 @@
         "type": "checkmark",
         "label": "Read the ferry travel guide"
       },
-      "description": "Look for a naturally generated Magical Ferry near Overworld beaches, rivers or oceans. Interact to board beneath open sky; wait for its wings and countdown. Sneak to dismount before departure. If it cannot find a safe dock, it refuses to fly. You do not need a crafted ferry. This is the optional travel lesson; entering the island another legitimate way can also start your adventure.\n\nQuest task: read this travel guide and acknowledge it. This does not verify boarding.",
+      "description": "Look along Overworld beaches, rivers and oceans for a Magical Ferry. Mark the dock and arrange a way back before leaving. A paired return dock matters, particularly while Newbie travel restrictions apply. If you have no way home, leave the crossing for later.\n\nBoard under open sky and watch for wings and a countdown. Sneak to dismount before departure. If the ferry can’t find a safe dock, it stays put. You can finish this lesson at the shore.",
       "reward": {
         "xp": 10,
         "item": "minecraft:lead",
@@ -108,7 +108,7 @@
         "type": "dimension",
         "id": "unicornacademy:unicorn_island"
       },
-      "description": "Travel to Unicorn Island using a working native ferry, or another legitimate route. Record where you arrived and keep your return dock accessible. Find Academy Meadows, Skyberry Thickets or Unicorn Wildwood first. The island is intended to be accessible in Newbie, but a working return route must be confirmed before this chapter ships.\n\nQuest task: be present in Unicorn Island. The task does not distinguish travel methods.",
+      "description": "On Unicorn Island, mark your landing and keep the dock clear. Before wandering inland, locate a working ferry for the return journey. See Homeward Bound before bringing an animal to the shore.\n\nLook for Academy Meadows, Skyberry Thickets or Unicorn Wildwood. Arriving on the island earns credit whichever way you traveled.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lantern",
@@ -143,7 +143,7 @@
         "to_observe": "unicornacademy:unicorn",
         "timer": 0
       },
-      "description": "Explore Academy Meadows, Ember Highlands, Skyberry Thickets, Unicorn Wildwood or Whispering Willows for wild unicorns. Their magic is hidden until your personal bond awakens. Choose a companion you like; you do not need a unicorn of every element. Spawn eggs are not a survival requirement. Unicorns do not breed; return to the wild herds if you want another.\n\nQuest task: look directly at a unicorn so FTB can register an observation.",
+      "description": "Find a wild herd in Academy Meadows, Ember Highlands, Skyberry Thickets, Unicorn Wildwood or Whispering Willows. Look directly at a unicorn long enough to register it.\n\nWhich one would you choose if you couldn’t see its magic? That’s how the first meeting works. Its element stays hidden until your bond awakens. For another companion, return to the herd. Unicorns don’t breed.",
       "reward": {
         "xp": 10,
         "item": "minecraft:apple",
@@ -176,7 +176,7 @@
         "id": "tmm:friendship_is_magic/tame_unicorn",
         "source": "Vanilla minecraft:tame_animal filtered to unicornacademy:unicorn; exact SWEM tameWithName trigger confirmed in Atlas; actual unicorn inheritance/credit test pending."
       },
-      "description": "Approach a wild adult unicorn with an empty hand and mount it as with a SWEM horse; keep trying after being bucked off until it accepts you. Confirm tame status and ownership rather than assuming one ride is enough. From here, use the same unicorn for your bond milestones. Ordinary SWEM husbandry is covered in But I Want to Be a Horse Girl.\n\nQuest task: the tame-animal advancement for a unicorn; this uses the native SWEM tame trigger, not a manual check.",
+      "description": "Approach a wild adult with an empty hand and mount it. Try again if it bucks you off. Check for taming credit and make sure it accepts you as its owner. Stay with this unicorn for the next few lessons.\n\nBut I Want to Be a Horse Girl covers ordinary SWEM care. The magical bond is something you build together.",
       "reward": {
         "xp": 20,
         "item": "minecraft:name_tag",
@@ -210,7 +210,7 @@
         "count": 1,
         "consume": false
       },
-      "description": "Sneak-interact with your tamed unicorn to open its inherited SWEM inventory. Search SWEM in JEI for bridle, blanket, saddle and girth strap; fit them in that order for safe steering and riding. While riding, open the Unicorn Screen (default B; check Controls > Unicorn Academy). This is your in-game reference: bond, magic energy, hoverable Powers and the Fairy Gemstone slot. Use it throughout the chapter; do not confuse SWEM affinity with magical bond.\n\nQuest task: obtain the purple western saddle shown here (see its JEI recipe). Any compatible tack works for riding; the purple saddle is just the acquisition milestone. The task does not verify equipping.",
+      "description": "Use EMI to make the purple Western Saddle for this task. Other compatible tack works for riding. Sneak and interact with your tamed unicorn to open its inventory. Fit a bridle, blanket, saddle and girth strap in that order.\n\nMount up. Open the Unicorn Screen (default B in Controls → Unicorn Academy). Find your bond, magic energy, Powers and the Fairy Gemstone slot. Hover over a power for its details. SWEM affinity and magical bond grow separately.",
       "reward": {
         "xp": 15,
         "item": "minecraft:leather",
@@ -244,7 +244,7 @@
         "count": 1,
         "consume": false
       },
-      "description": "Find the SWEM Brush recipe in JEI. Brush your unicorn while standing beside it; native bond gain is 10 with a 400-tick cooldown. SWEM grooming also has its own affinity limits. Care for your companion between rides; remove its bridle while it is resting so ordinary SWEM feeding is not blocked.\n\nQuest task: obtain a SWEM Brush, not proof of brushing.",
+      "description": "Search EMI for the SWEM Brush. Stand beside your unicorn and use it. Check your bond before and after. Brushing can add 10 bond XP about once every twenty seconds.\n\nGive your friend a rest between rides and remove the bridle before feeding. A brush in your pocket earns credit, but I’ve yet to see one groom a unicorn from there.",
       "reward": {
         "xp": 10,
         "item": "minecraft:white_wool",
@@ -278,7 +278,7 @@
         "count": 1,
         "consume": false
       },
-      "description": "Find Sky Berry bushes in Academy Meadows, Skyberry Thickets and Unicorn Wildwood. Harvest mature bushes, replant berries and keep a renewable patch. Feed a berry to your unicorn: it heals 2 HP, restores a quarter of maximum magic energy and gives 16 bond XP when the feed cooldown permits. Ordinary feeding earns 8 bond XP per 200 ticks; berry restoration is separate from magical awakening. Keep ordinary SWEM food and water available too.\n\nQuest task: acquire Sky Berries, not proof of feeding.",
+      "description": "Look for Sky Berry bushes in Academy Meadows, Skyberry Thickets and Unicorn Wildwood. Harvest ripe berries and replant a few.\n\nOffer one when your unicorn can eat again. It can heal two health points, restore a quarter of its magic and add 16 bond XP. Keep ordinary food and water at the stable too.",
       "reward": {
         "xp": 10,
         "item": "minecraft:flower_pot",
@@ -311,7 +311,7 @@
         "id": "tmm:friendship_is_magic/ride_unicorn",
         "source": "Minecraft 1.21.1 native advancement; data-only; loaded registry and credit pending."
       },
-      "description": "Ride your equipped unicorn across safe terrain and explore new chunks. Native magical bond gains 2 XP per 16 ridden blocks and 5 for a newly ridden chunk. Ride, brush and feed over time; inspect your own bond in the Unicorn Screen. Native training and magical bond are separate systems.\n\nQuest task: mount a unicorn; the native started-riding advancement verifies the vehicle type. It does not measure distance or XP. Follow the riding instructions above to grow your bond.",
+      "description": "Mount your unicorn for credit. Then note your bond in the Unicorn Screen and take a ride on safe ground. Riding sixteen blocks adds two bond XP. Entering a new chunk together adds another five.\n\nRide home the same way. Which direction taught you more? Keep feeding and grooming the same friend between trips.",
       "reward": {
         "xp": 15,
         "item": "minecraft:oak_fence",
@@ -344,7 +344,7 @@
         "id": "tmm:friendship_is_magic/care_for_unicorn",
         "source": "Minecraft 1.21.1 native advancement; data-only; loaded registry and credit pending. Care interaction proxy, not bond-level detection."
       },
-      "description": "Grow the bond with one unicorn to level 5. Each next level costs 50 times the next level; 750 total XP reaches awakening. The horn and bond markings reveal its element and powers. Energy is normally 100 maximum and regenerates 2 per second after awakening. The displayed unlock levels matter: wild unicorns receive their own random subset of abilities and schedules.\n\nQuest task: interact with a unicorn using a SWEM Brush and with a unicorn using Sky Berries. These two native interaction milestones teach ways to grow bond. They do not certify successful bond XP, the same unicorn, or level 5; check your own bond in the Unicorn Screen before attempting magic.",
+      "description": "Use a SWEM Brush and offer Sky Berries to earn the two care milestones. Keep riding, brushing and feeding the same unicorn. Check your bond in the Unicorn Screen. At level 5, usually 750 total XP, look for the horn and markings to reveal your companion’s element.\n\nIf both milestones have appeared but the markings haven’t, check the level again. Each unicorn has its own powers and unlock levels. Let yours surprise you.",
       "reward": {
         "xp": 25,
         "item": "minecraft:pink_petals",
@@ -376,7 +376,7 @@
         "type": "checkmark",
         "label": "Read the casting controls and practice guide"
       },
-      "description": "Mount your awakened unicorn. In Controls > Unicorn Academy, bind Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V); B opens the Unicorn Screen. Cycle to a power listed as unlocked, aim at a suitable safe target, cast and watch the energy and cooldown. A refused cast is not success. Some sustained abilities toggle off with a second cast. Practice the power your unicorn actually knows; no specific element is required.\n\nGuide acknowledgement only; FTB does not verify a successful cast.",
+      "description": "Mount up. Under Controls → Unicorn Academy, find Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V). Open the Unicorn Screen with B and choose an unlocked power.\n\nCycle to it, aim at a safe target and cast. Check the effect, energy and cooldown. Some sustained powers turn off when you cast again. If it refuses, check the unlock level and wait for energy to recover. Tick after one successful cast. Follow whichever element answered.",
       "reward": {
         "xp": 20,
         "item": "minecraft:soul_torch",
@@ -408,7 +408,7 @@
         "type": "checkmark",
         "label": "Read the light magic guide"
       },
-      "description": "Optional light route. Read Powers in the Unicorn Screen for your unicorn's actual unlocks. Use Guiding Light for temporary illumination, Light Flash or Focused Flash for hostile targets, and Rainbow Light Bridge to aim at a destination from above then ride the temporary arc. Light Shield absorbs a finite number of hits; Rainbow Vision reveals nearby treasures and tracks; Rainbow Starfall damages hostiles and gives nearby allies buffs. Try any one unlocked light spell; do not collect all seven. Longer bridges cost more and expire.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional light route. Read Powers in the Unicorn Screen for your unicorn's actual unlocks. Use Guiding Light for temporary illumination, Light Flash or Focused Flash for hostile targets, and Rainbow Light Bridge to aim at a destination from above then ride the temporary arc. Light Shield absorbs a finite number of hits. Rainbow Vision reveals nearby treasures and tracks. Rainbow Starfall damages hostiles and gives nearby allies buffs. Try any one unlocked light spell. Do not collect all seven. Longer bridges cost more and expire.",
       "reward": {
         "xp": 15,
         "item": "minecraft:yellow_dye",
@@ -440,7 +440,7 @@
         "type": "checkmark",
         "label": "Read the plant magic guide"
       },
-      "description": "Optional plant route. Use Plant Growth on a suitable crop or sapling to accelerate growth; Vine Manipulation can hold an enemy or move an eligible item or small animal. Plant Resizing grows selected plants or removes eligible obstacles, Vine Barrier makes a temporary wall, and All-Seeing Butterfly provides temporary remote scouting. Check Powers for the actual unlock schedule. Use one unlocked plant spell on your own land; temporary constructs are not harvested materials.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional plant route. Use Plant Growth on a suitable crop or sapling to accelerate growth. Vine Manipulation can hold an enemy or move an eligible item or small animal. Plant Resizing grows selected plants or removes eligible obstacles, Vine Barrier makes a temporary wall, and All-Seeing Butterfly provides temporary remote scouting. Check Powers for the actual unlock schedule. Use one unlocked plant spell on your own land. Temporary constructs are not harvested materials.",
       "reward": {
         "xp": 15,
         "item": "minecraft:moss_block",
@@ -472,7 +472,7 @@
         "type": "checkmark",
         "label": "Read the ice magic guide"
       },
-      "description": "Optional ice route. Ground Freeze frosts water and ground, Ice and Snow Blast slows a target, Ice Wall creates temporary protection, and Ice Trail makes a temporary rideable path over gaps and water. Cold, rain and night affect the trail's lifespan. Time Freeze immobilizes eligible creatures, not global time or bosses. Read your Powers and try any one unlocked ice spell; keep clear of other players' structures.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional ice route. Ground Freeze frosts water and ground, Ice and Snow Blast slows a target, Ice Wall creates temporary protection, and Ice Trail makes a temporary rideable path over gaps and water. Cold, rain and night affect the trail's lifespan. Time Freeze immobilizes eligible creatures, not global time or bosses. Read your Powers and try any one unlocked ice spell. Keep clear of other players' structures.",
       "reward": {
         "xp": 15,
         "item": "minecraft:packed_ice",
@@ -504,7 +504,7 @@
         "type": "checkmark",
         "label": "Read the water magic guide"
       },
-      "description": "Optional water route. Water Creation makes temporary terrain water and can fill an empty bucket or glass bottle held in hand; Water Manipulation gathers an orb, then throws it on another cast or attack. Water Shield absorbs limited hits. Air Bubble refills air and grants Water Breathing while active; look up or down to rise or dive. Read the Powers list and practice any one unlocked water spell safely, away from valuable builds.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional water route. Water Creation makes temporary terrain water and can fill an empty bucket or glass bottle held in hand. Water Manipulation gathers an orb, then throws it on another cast or attack. Water Shield absorbs limited hits. Air Bubble refills air and grants Water Breathing while active. Look up or down to rise or dive. Read the Powers list and practice any one unlocked water spell safely, away from valuable builds.",
       "reward": {
         "xp": 15,
         "item": "minecraft:prismarine_shard",
@@ -536,7 +536,7 @@
         "type": "checkmark",
         "label": "Read the fire magic guide"
       },
-      "description": "Optional fire route. Fireball burns enemies, Red-Hot Hooves melts and scorches, Wall of Fire repels enemies, Pillar of Fire launches them, and Super Fiery Speed boosts movement while active. Read your unicorn's Powers for actual unlocks. Practice any one unlocked fire spell in a clear safe area; do not use destructive effects near friends or fragile buildings. Toggle sustained magic off when finished.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional fire route. Fireball burns enemies, Red-Hot Hooves melts and scorches, Wall of Fire repels enemies, Pillar of Fire launches them, and Super Fiery Speed boosts movement while active. Read your unicorn's Powers for actual unlocks. Practice any one unlocked fire spell in a clear safe area. Do not use destructive effects near friends or fragile buildings. Toggle sustained magic off when finished.",
       "reward": {
         "xp": 15,
         "item": "minecraft:red_dye",
@@ -568,7 +568,7 @@
         "type": "checkmark",
         "label": "Read the weather magic guide"
       },
-      "description": "Optional weather route. Thunder and Lightning strikes a target, Weather Manipulation summons a local cloud, Miniature Tornado moves enemies and items, and Thunder Shockwave stuns nearby hostiles. Flying Lightning gives temporary mounted flight; look up or down to climb or dive and land before the effect ends. This is not permanent weather control. Read Powers and try one unlocked weather spell in a safe space.\n\nOptional guide acknowledgement; no cast or specific unicorn element is verified.",
+      "description": "Optional weather route. Thunder and Lightning strikes a target, Weather Manipulation summons a local cloud, Miniature Tornado moves enemies and items, and Thunder Shockwave stuns nearby hostiles. Flying Lightning gives temporary mounted flight. Look up or down to climb or dive and land before the effect ends. This is not permanent weather control. Read Powers and try one unlocked weather spell in a safe space.",
       "reward": {
         "xp": 15,
         "item": "minecraft:cyan_dye",
@@ -600,7 +600,7 @@
         "type": "checkmark",
         "label": "Read the bond level 8 guide"
       },
-      "description": "Keep riding, grooming and feeding until your own bond with a unicorn reaches level 8, normally 1800 total XP. Additional powers may unlock on the way; their cost falls by 4% per level beyond the assigned unlock up to a 25% discount, and power increases. This is the native Fairy Gemstone equipment threshold. You do not need all six elements.\n\nGuide acknowledgement only: the native gemstone slot enforces bond 8, not this quest.",
+      "description": "At bond 8, usually 1,800 total XP, open the Unicorn Screen. Check the cost of a power you learned earlier. Each level beyond its unlock can save 4% of the cost, up to 25%.\n\nThe Fairy Gemstone slot opens to you now. Your friend can reach maximum bond without ever wearing one.",
       "reward": {
         "xp": 25,
         "item": "minecraft:purple_carpet",
@@ -634,7 +634,7 @@
         "count": 1,
         "consume": false
       },
-      "description": "The Fairy Gemstone belongs in the dedicated slot in the Unicorn Screen. It grants wings while equipped; it is recoverable equipment rather than a permanent consumed unlock. The pinned mod has no established survival recipe or loot route, so this optional acquisition quest is held until TMM establishes a legitimate source. Do not use Creative or commands to obtain it for progression.\n\nQuest task: obtain the actual gemstone. The acquisition route remains a tracked pack-design blocker; this branch is optional and does not gate the capstone.",
+      "description": "I know what a Fairy Gemstone does. I still can’t tell you where to find one in survival. Leave the wing lessons for later and go straight to Friends Forever.\n\nIf you already have a stone, carry it for credit. At bond 8, use the dedicated slot in the Unicorn Screen. The wings last while the stone is equipped. You can take it back out.",
       "reward": {
         "xp": 20,
         "item": "minecraft:magenta_stained_glass",
@@ -668,7 +668,7 @@
         "id": "tmm:friendship_is_magic/ride_with_fairy_wings",
         "source": "Minecraft 1.21.1 native advancement; data-only; loaded registry and credit pending."
       },
-      "description": "At bond 8 or higher, open the Unicorn Screen and equip the Fairy Gemstone in its own slot. Bind Fairy Wings (default Y) to deploy or retract; bind SWEM Flight (default J) to take off, Space rises and Shift dives. Practice close to the ground, land safely, and keep your gemstone. Retracting wings in flight gives brief Slow Falling, not permanent immunity. Separate inherited SWEM armor-based flight is taught in the horse chapter; it does not prove fairy-wing flight.\n\nQuest task: mount a unicorn with its Fairy Wings deployed; the native player predicate checks the ridden unicorn's saved wings flag. It does not verify sustained flight. Practice taking off and landing using the controls above. Gemstone survival acquisition remains held.",
+      "description": "At bond 8 or higher, equip a Fairy Gemstone in the Unicorn Screen. Check Controls for Fairy Wings (default Y) and SWEM Flight (default J). Mount and deploy the wings. Try taking off close to the ground. Space rises and Shift dives.\n\nLand before retracting the wings. Slow Falling only lasts a little while. Credit checks that you ride with fairy wings deployed. Ordinary flight armor won’t do it.",
       "reward": {
         "xp": 30,
         "item": "minecraft:light_blue_wool",
@@ -701,7 +701,7 @@
         "type": "checkmark",
         "label": "Read the maximum bond guide"
       },
-      "description": "Reach the maximum personal bond of 10 with a unicorn: normally 2750 total XP. Continue your care and exploration, use the Unicorn Screen to see every power your friend has unlocked, and enjoy its strongest abilities. Wild unicorns can have different power sets. Fairy wings and element demonstrations are optional branches, not requirements for this capstone. Your native bond grows even when global Newbie MXP stays zero.\n\nGuide acknowledgement only: read your own bond in the Unicorn Screen. FTB does not certify level 10.",
+      "description": "Keep caring for your friend until your own bond reaches 10, usually 2,750 total XP. Open the Unicorn Screen together and look through the powers you unlocked. You can reach this point without wings, even while your Newbie MXP stays at zero.\n\nDo you remember choosing a unicorn before you knew what it could do? I chose a champion that way.",
       "reward": {
         "xp": 35,
         "item": "minecraft:pink_wool",
@@ -734,7 +734,7 @@
         "id": "tmm:friendship_is_magic/return_from_island",
         "source": "Minecraft 1.21.1 native advancement; data-only; loaded registry and credit pending."
       },
-      "description": "Return to the paired ferry dock you arrived at, board beneath open sky and wait for safe destination preparation. Record the route home. The island-side generation and safe return path require pack verification; do not assume a loose ferry item is obtainable. Before bringing your unicorn across dimensions, check the verified transport route in the next horse chapter. This optional lesson is held until the route works for Newbie players.\n\nQuest task: actually change dimensions from Unicorn Island to the Overworld, using any legal route. This does not verify travel aboard a ferry specifically. A working return route remains a pack QA requirement.",
+      "description": "Mark your unicorn’s resting place on the island. I can’t promise the ferry will take a mount across. Dismount and return to your paired landing. Board the ferry under open sky and wait for its departure countdown.\n\nIf it won’t leave, check overhead clearance and your travel restrictions. Use the return route you arranged before boarding if the paired dock is missing. This lesson checks your own crossing back to the Overworld.",
       "reward": {
         "xp": 15,
         "item": "minecraft:light_blue_carpet",

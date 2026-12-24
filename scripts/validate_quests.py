@@ -169,6 +169,7 @@ def main() -> None:
         "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
         "Skills & Factions": 18, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
         "Friendship is Magic": 21, "A Sufficiently Advanced Magic": 14,
+        "Gateways to Eternity": 1,
     }
     ensure(chapter_counts.keys() <= {c["name"] for c in chapters}, "Missing authored chapter")
     quest_count = sum(chapter_counts.get(c["name"], 1) for c in chapters)
@@ -304,7 +305,9 @@ def main() -> None:
             tasks = block[task_start:]
             xp = re.search(r'type: "xp", xp: (\d+)', rewards)
             item_matches = re.findall(r'type: "item", item: \{ id: "([^"]+)", count: 1 \}, count: (\d+)', rewards)
-            itm = re.search(r'type: "item", item: \{ id: "([^"]+)", count: 1 \}, count: (\d+)', rewards)
+            ensure(len(item_matches) == rewards.count('type: "item"'), f"Unrecognized item reward on {qid}")
+            ensure(all(item != "minecraft:experience_bottle" for item, _ in item_matches),
+                   f"Use direct XP instead of Bottle o’ Enchanting on {qid}")
             ensure(xp is not None and int(xp.group(1)) > 0, f"Missing positive XP on {qid}")
             # Q Shop's published 1.21.1 FTB reward still risks the void/boolean ABI mismatch.
             # FTB Quests 2101.1.38 expects boolean; use its native command reward
@@ -339,9 +342,9 @@ def main() -> None:
             info_rewardless = (
                 c["name"] == "Tips & Tricks" and qid.startswith("544D50200")
                 and int(qid[9:11], 16) in range(0x16, 0x23)
-                and 'type: "checkmark"' in tasks and itm is None and coins is None
+                and 'type: "checkmark"' in tasks and not item_matches and coins is None
             )
-            ensure((itm is not None and int(itm.group(2)) > 0) or (coins is not None and int(coins.group(1)) > 0)
+            ensure((item_matches and all(int(count) > 0 for _, count in item_matches)) or (coins is not None and int(coins.group(1)) > 0)
                    or qid in ars_xp_only or newbie_graduation or starter_kit_claim or info_rewardless or sleep or skip,
                    f"Missing fixed item or approved command reward on {qid}")
             # Welcome retains both existing items. The bag includes its Bundle slot budget.
@@ -358,7 +361,7 @@ def main() -> None:
             if qid in starter_rewards:
                 ensure(len(item_matches) == 2 and set(item_matches) == starter_rewards[qid],
                        f"Wrong special starter rewards on {qid}")
-            if itm is not None:
+            if item_matches:
                 reward_items.extend((qid, item_id, int(count)) for item_id, count in item_matches)
             elif coins is not None:
                 coin_quests.add(qid)
@@ -409,7 +412,8 @@ def main() -> None:
             ensure(f'id: "{q[key]}"' in block, f"Lost stable {key} in {q['title']}")
         ensure(f'xp: {q["reward"]["xp"]}' in block, f"Wrong XP in {q['title']}")
         if "item" in q["reward"]:
-            ensure(f'id: "{q["reward"]["item"]}"' in block, f"Wrong item reward in {q['title']}")
+            ensure((qid, q["reward"]["item"], q["reward"]["count"]) in reward_items,
+                   f"Wrong item reward or count in {q['title']}")
         elif "coin" in q["reward"]:
             ensure(qid in coin_quests and f'command: "qshop currency give {{p}} coins {q["reward"]["coin"]}"' in block, f"Wrong coin command reward in {q['title']}")
         elif "command" in q["reward"]:

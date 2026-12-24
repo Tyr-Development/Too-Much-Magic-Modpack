@@ -1,5 +1,16 @@
 # Next live-test inclusion register
 
+## December 24 · Quest revisions (#1190, #820, #410, #1121, #274)
+
+Include in the next authorized candidate. These checks are pending. Log the first question a player cannot answer with quests, EMI and the indicated in-game pages. Record the quest ID, installed version, side and actual result. Retest the failed step after repair.
+
+- **A** · Regenerate twice and compare locale, maps, 61 chapters and both Packwiz locks. Compare IDs, direct XP, tasks, sales and claims to the parent. Keep the existing Gateways overview IDs for the optional Slime lesson. Check item counts, no bottled XP in rewards and no new reward satisfying an objective. Verify the first spell precedes both optional errands and no arrows cross.
+- **B** · Inspect the loaded stacks, tags, advancement triggers and recipes. In solo and dedicated EMI compare Revival Assembler, iron CAD, Programmer and bullet, Slime Gateway, brewing and Theurgy categories, bindings and twelve Stone groups. Save missing categories under #1121. Check Common salvage, Malum spirit yields, Primal single-shrine charger, starfruit growth, market offers and forest/plains ferrets.
+- **C** · Use a fresh solo player without coaching. Claim the picnic, put a light on a doorway, recover the Tome, open the Dictionary and turn a single raw iron into dust. Also test a different first school without Ars. Repeat on a team with separate claims, both skip orders, Diamond alone and an older save. Check zoom, text wraps, existing progress and no duplicate gifts. Test the actual item, advancement, sale and storage objectives against the changed rewards.
+- **C** · Cast Debug with one CAD, contrast a blank bullet, name and clear a computer, power a workshop and incubate a log. Compare a missing Target with a retained sample. Serve a drink. Verify all boss keepsakes, the crystal sparks and restoration, and the emergency exit. Rehearse Charge through Shutdown and Offline only in a disposable reactor world with independent field input.
+- **C** · Test Tibira’s Attraction with and without the nearby trident action, then Uphyxes Inverted Tower with twelve offerings, normal bowl timing and first transmutation. Check ferry return and available unicorn transport separately, with and without Newbie restrictions. Fairy Gemstone survival access remains unresolved. Establish a safe solo first Abyss entry and return with no borrowed materials before recommending it. Never assume a void fall is safe. Recheck Voidscape return separately.
+
+
 ## December 23 · Prism preflight (#431, #274)
 
 [Exact scheduled selections and evidence](../../manifest/next-qa-target.json) govern the candidate. The December 23 candidate requires OpenGL 4.3 or newer on QA clients. This checkpoint records source review. No installation, server run or client acceptance is implied. Check the latest push for an affirmative scheduled-roster step before requesting a run.
