@@ -8,7 +8,7 @@ import re
 import tomllib
 import unittest
 
-from scripts.validate_quests import quest_blocks
+from scripts.validate_quests import is_starter_material, quest_blocks
 
 ROOT = Path(__file__).resolve().parents[1]
 FTB = ROOT / "config/ftbquests/quests"
@@ -31,6 +31,36 @@ class WalkthroughTests(unittest.TestCase):
             path = FTB / "chapters" / cls.chapters[name]["filename"]
             for block in quest_blocks(path.read_text(encoding="utf-8"), path.name):
                 cls.blocks[re.search(r'id: "([A-F0-9]{16})"', block)[1]] = block
+
+    def test_icon_scope_and_starter_filter_rewards(self):
+        from scripts.rebuild_quest_ui import apply_icon
+
+        old = 'icon: { id: "minecraft:paper" }'
+        block = f'\t{old}\n\t\t\t{old}\n\t\t\titem: {{ id: "minecraft:paper" }}'
+        changed = apply_icon(block, "minecraft:apple", "\t\t\t")
+        self.assertEqual(changed, block.replace("\t\t\t" + old, '\t\t\ticon: { id: "minecraft:apple" }'))
+        with self.assertRaises(ValueError):
+            apply_icon(block, "missing_namespace", "\t")
+        with self.assertRaises(ValueError):
+            apply_icon(block, "minecraft:book", "\t\t")
+        for name in ("oak_planks", "cobbled_deepslate", "stripped_birch_log", "bamboo_block",
+                     "blackstone", "warped_stem"):
+            self.assertTrue(is_starter_material("minecraft:" + name), name)
+        for name in ("mossy_cobblestone", "oak_slab", "polished_blackstone", "mushroom_stem"):
+            self.assertFalse(is_starter_material("minecraft:" + name), name)
+
+    def test_distinct_manual_lessons_and_registered_stack_names(self):
+        lessons = manifest("quest_content")["quests"]
+        for chapter in ("Tips & Tricks", "Skills & Factions", "A Sufficiently Advanced Magic",
+                        "Food & Fishing", "Alcohol is Magic", "Replication", "Hex Casting",
+                        "Iron's Spells 'n Spellbooks", "Occultism", "Primal Magick", "Roots Classic",
+                        "Alex's Caves", "The End"):
+            icons = [q["icon"] for q in lessons if q["chapter"] == chapter]
+            self.assertTrue(icons, chapter)
+            self.assertEqual(len(icons), len(set(icons)), chapter)
+        icons = {q["title"]: q["icon"] for q in lessons}
+        self.assertEqual(icons["First Brew: Beer"], "brewinandchewin:beer")
+        self.assertEqual(icons["Keep One Kind"], "reliquary:void_tear")
 
     def test_road_keeps_all_predecessor_quests(self):
         # IDs in the 64f1f2b integration book, including all three orientations.
@@ -79,10 +109,8 @@ class WalkthroughTests(unittest.TestCase):
             self.assertEqual(block.count("team_reward: false"), 2)
             item = row["reward"]["item"]
             self.assertNotIn(item, tasks)
-            # Include vanilla members of the three native starter material filters.
-            self.assertNotRegex(item, r"^minecraft:.*_(planks|log|wood|stem|hyphae)$")
-            self.assertNotIn(item, {"minecraft:cobblestone", "minecraft:cobbled_deepslate",
-                                    "minecraft:blackstone", "minecraft:experience_bottle"})
+            self.assertFalse(is_starter_material(item), item)
+            self.assertNotEqual(item, "minecraft:experience_bottle")
 
     def test_every_link_has_a_start(self):
         rows = {q["quest_id"]: q for q in self.rows if q["chapter"] in self.names}

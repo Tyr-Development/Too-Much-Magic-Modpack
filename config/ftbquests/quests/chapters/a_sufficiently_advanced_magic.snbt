@@ -27,7 +27,7 @@
 		}
 		{
 			id: "544D508000100000"
-			icon: { id: "minecraft:redstone" }
+			icon: { id: "computercraft:computer_normal" }
 			optional: true
 			rewards: [
 				{ id: "544D608000100001", type: "xp", xp: 20 }
@@ -96,12 +96,12 @@
 		}
 		{
 			id: "544D508001900000"
-			icon: { id: "minecraft:redstone" }
+			icon: { id: "draconicevolution:wyvern_capacitor" }
 			dependencies: ["544D508001800000"]
 			optional: true
 			rewards: [
 				{ id: "544D608001900001", type: "xp", xp: 50 }
-				{ id: "544D708001900002", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 3 }
+				{ id: "544D708001900002", type: "item", item: { id: "minecraft:redstone_lamp", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808001900000", type: "checkmark" }
@@ -116,7 +116,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D608001A00001", type: "xp", xp: 40 }
-				{ id: "544D708001A00002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16 }
+				{ id: "544D708001A00002", type: "item", item: { id: "minecraft:glow_item_frame", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808001A00000", type: "item", item: { id: "draconicevolution:basic_io_crystal", count: 1 } }
@@ -182,12 +182,12 @@
 		}
 		{
 			id: "544D508001F00000"
-			icon: { id: "minecraft:redstone" }
+			icon: { id: "minecraft:comparator" }
 			dependencies: ["544D508001E00000"]
 			optional: true
 			rewards: [
 				{ id: "544D608001F00001", type: "xp", xp: 80 }
-				{ id: "544D708001F00002", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 4 }
+				{ id: "544D708001F00002", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808001F00000", type: "checkmark" }
@@ -197,12 +197,12 @@
 		}
 		{
 			id: "544D508002000000"
-			icon: { id: "minecraft:redstone" }
+			icon: { id: "minecraft:redstone_lamp" }
 			dependencies: ["544D508001F00000"]
 			optional: true
 			rewards: [
 				{ id: "544D608002000001", type: "xp", xp: 100 }
-				{ id: "544D708002000002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 4 }
+				{ id: "544D708002000002", type: "item", item: { id: "minecraft:bell", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D808002000000", type: "checkmark" }

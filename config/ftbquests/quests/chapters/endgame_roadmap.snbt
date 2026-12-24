@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "endgame_roadmap"
 	group: "544D102000000000"
-	icon: { id: "minecraft:ender_eye" }
+	icon: { id: "minecraft:compass" }
 	id: "544D202000300000"
 	images: [
 		{
@@ -38,7 +38,7 @@
 		}
 		{
 			id: "544D504000D00000"
-			icon: { id: "minecraft:enchanted_book" }
+			icon: { id: "ars_nouveau:novice_spell_book" }
 			optional: true
 			rewards: [
 				{ id: "544D604000D00001", type: "xp", xp: 15, team_reward: false }
@@ -187,11 +187,11 @@
 		}
 		{
 			id: "544D505000100000"
-			icon: { id: "minecraft:hopper" }
+			icon: { id: "ars_nouveau:dominion_wand" }
 			optional: true
 			rewards: [
 				{ id: "544D605000100001", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D705000100002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D705000100002", type: "item", item: { id: "farmersdelight:white_canvas_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D805000100000", type: "checkmark" }
@@ -306,11 +306,11 @@
 		}
 		{
 			id: "544D505000A00000"
-			icon: { id: "minecraft:golden_apple" }
+			icon: { id: "occultism:golden_sacrificial_bowl" }
 			optional: true
 			rewards: [
 				{ id: "544D605000A00001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D705000A00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D705000A00002", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D805000A00000", type: "checkmark" }
@@ -320,11 +320,11 @@
 		}
 		{
 			id: "544D302000300001"
-			icon: { id: "replication:matter_tank" }
+			icon: { id: "replication:memory_chip" }
 			optional: true
 			rewards: [
 				{ id: "544D902000300001", type: "xp", xp: 2, team_reward: false }
-				{ id: "544DA02000300002", type: "item", item: { id: "minecraft:glass_pane", count: 1 }, count: 6, team_reward: false }
+				{ id: "544DA02000300002", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -339,7 +339,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D606000100001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D706000100002", type: "item", item: { id: "minecraft:map", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D706000100002", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000100000", type: "checkmark" }
@@ -367,7 +367,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D606000300001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D706000300002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D706000300002", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000300000", type: "checkmark" }
@@ -381,7 +381,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D606000400001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D706000400002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D706000400002", type: "item", item: { id: "minecraft:oak_hanging_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000400000", type: "checkmark" }
@@ -409,7 +409,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D606000600001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D706000600002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D706000600002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D806000600000", type: "checkmark" }

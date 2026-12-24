@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "botania_revived"
 	group: "544D103000000000"
-	icon: { id: "minecraft:pink_tulip" }
+	icon: { id: "botania:pure_daisy" }
 	id: "544D203000300000"
 	images: [
 		{
@@ -123,7 +123,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0205000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0206000007", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0206000007", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C020500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C020600000A", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C020600000A", type: "item", item: { id: "minecraft:blue_wool", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [

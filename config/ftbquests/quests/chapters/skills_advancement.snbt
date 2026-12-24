@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "skills_advancement"
 	group: "544D102000000000"
-	icon: { id: "minecraft:experience_bottle" }
+	icon: { id: "minecraft:target" }
 	id: "544D202000400000"
 	images: [ ]
 	order_index: 2
@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "544D302000400001"
-			icon: { id: "minecraft:enchanted_book" }
+			icon: { id: "minecraft:enchanting_table" }
 			optional: true
 			rewards: [
 				{ id: "544D902000400001", type: "xp", xp: 2, team_reward: false }
@@ -41,11 +41,11 @@
 		}
 		{
 			id: "544D507000200000"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:lever" }
 			optional: true
 			rewards: [
 				{ id: "544D607000200001", type: "xp", xp: 10 }
-				{ id: "544D707000200002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2 }
+				{ id: "544D707000200002", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D807000200000", type: "checkmark" }
@@ -55,11 +55,11 @@
 		}
 		{
 			id: "544D507000300000"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:iron_chestplate" }
 			optional: true
 			rewards: [
 				{ id: "544D607000300001", type: "xp", xp: 15 }
-				{ id: "544D707000300002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4 }
+				{ id: "544D707000300002", type: "item", item: { id: "minecraft:armor_stand", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D807000300000", type: "checkmark" }
@@ -69,7 +69,7 @@
 		}
 		{
 			id: "544D507000400000"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "improvableskills:skills_book" }
 			optional: true
 			rewards: [
 				{ id: "544D607000400001", type: "xp", xp: 15 }
@@ -83,11 +83,11 @@
 		}
 		{
 			id: "544D507000500000"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:clock" }
 			optional: true
 			rewards: [
 				{ id: "544D607000500001", type: "xp", xp: 15 }
-				{ id: "544D707000500002", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 4 }
+				{ id: "544D707000500002", type: "item", item: { id: "minecraft:target", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D807000500000", type: "checkmark" }
@@ -97,11 +97,11 @@
 		}
 		{
 			id: "544D507000600000"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:target" }
 			optional: true
 			rewards: [
 				{ id: "544D607000600001", type: "xp", xp: 15 }
-				{ id: "544D707000600002", type: "item", item: { id: "minecraft:target", count: 1 }, count: 2 }
+				{ id: "544D707000600002", type: "item", item: { id: "minecraft:yellow_wool", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D807000600000", type: "checkmark" }
@@ -111,11 +111,11 @@
 		}
 		{
 			id: "544D507000700000"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:compass" }
 			optional: true
 			rewards: [
 				{ id: "544D607000700001", type: "xp", xp: 15 }
-				{ id: "544D707000700002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 1 }
+				{ id: "544D707000700002", type: "item", item: { id: "farmersdelight:white_canvas_sign", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D807000700000", type: "checkmark" }
@@ -125,11 +125,11 @@
 		}
 		{
 			id: "544DB10000000001"
-			icon: { id: "minecraft:golden_carrot" }
+			icon: { id: "minecraft:rabbit_foot" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000001", type: "xp", xp: 10 }
-				{ id: "544DB40000000001", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 1 }
+				{ id: "544DB40000000001", type: "item", item: { id: "minecraft:red_carpet", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544DB20000000001", type: "checkmark" }
@@ -139,7 +139,7 @@
 		}
 		{
 			id: "544DB10000000002"
-			icon: { id: "minecraft:spider_eye" }
+			icon: { id: "minecraft:crossbow" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000002", type: "xp", xp: 10 }
@@ -153,7 +153,7 @@
 		}
 		{
 			id: "544DB10000000003"
-			icon: { id: "minecraft:gold_nugget" }
+			icon: { id: "minecraft:golden_boots" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000003", type: "xp", xp: 10 }
@@ -167,11 +167,11 @@
 		}
 		{
 			id: "544DB10000000004"
-			icon: { id: "minecraft:redstone" }
+			icon: { id: "witchery:bottle_of_blood" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000004", type: "xp", xp: 10 }
-				{ id: "544DB40000000004", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 2 }
+				{ id: "544DB40000000004", type: "item", item: { id: "minecraft:black_wool", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544DB20000000004", type: "checkmark" }
@@ -181,11 +181,11 @@
 		}
 		{
 			id: "544DB10000000005"
-			icon: { id: "minecraft:bone" }
+			icon: { id: "witchery:wolfsbane" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000005", type: "xp", xp: 10 }
-				{ id: "544DB40000000005", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 1 }
+				{ id: "544DB40000000005", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544DB20000000005", type: "checkmark" }
@@ -195,11 +195,11 @@
 		}
 		{
 			id: "544DB10000000006"
-			icon: { id: "minecraft:amethyst_shard" }
+			icon: { id: "dragonsurvival:oak_dragon_altar" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000006", type: "xp", xp: 10 }
-				{ id: "544DB40000000006", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 1 }
+				{ id: "544DB40000000006", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544DB20000000006", type: "checkmark" }
@@ -209,11 +209,11 @@
 		}
 		{
 			id: "544DB10000000007"
-			icon: { id: "minecraft:bone" }
+			icon: { id: "witchery_forbidden_magic:phylactery" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000007", type: "xp", xp: 10 }
-				{ id: "544DB40000000007", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2 }
+				{ id: "544DB40000000007", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544DB20000000007", type: "checkmark" }
@@ -223,11 +223,11 @@
 		}
 		{
 			id: "544DB10000000008"
-			icon: { id: "minecraft:soul_sand" }
+			icon: { id: "goety:arca" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000008", type: "xp", xp: 10 }
-				{ id: "544DB40000000008", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 1 }
+				{ id: "544DB40000000008", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544DB20000000008", type: "checkmark" }
@@ -237,11 +237,11 @@
 		}
 		{
 			id: "544DB10000000009"
-			icon: { id: "minecraft:obsidian" }
+			icon: { id: "minecraft:soul_lantern" }
 			optional: true
 			rewards: [
 				{ id: "544DB30000000009", type: "xp", xp: 10 }
-				{ id: "544DB40000000009", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2 }
+				{ id: "544DB40000000009", type: "item", item: { id: "farmersdelight:purple_canvas_sign", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544DB20000000009", type: "checkmark" }
@@ -251,11 +251,11 @@
 		}
 		{
 			id: "544DB1000000000A"
-			icon: { id: "minecraft:dragon_breath" }
+			icon: { id: "minecraft:dragon_head" }
 			optional: true
 			rewards: [
 				{ id: "544DB3000000000A", type: "xp", xp: 10 }
-				{ id: "544DB4000000000A", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2 }
+				{ id: "544DB4000000000A", type: "item", item: { id: "minecraft:black_banner", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544DB2000000000A", type: "checkmark" }

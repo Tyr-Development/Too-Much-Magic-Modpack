@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "goety"
 	group: "544D103000000000"
-	icon: { id: "minecraft:wither_skeleton_skull" }
+	icon: { id: "goety:dark_wand" }
 	id: "544D203000800000"
 	images: [
 		{
@@ -43,7 +43,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000002", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0706000002", type: "item", item: { id: "minecraft:target", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
