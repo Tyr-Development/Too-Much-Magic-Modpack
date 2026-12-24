@@ -278,6 +278,17 @@ def find_array_end(s: str, start: int) -> int:
     raise ValueError("Unclosed description array")
 
 
+def apply_icon(text: str, stack: str, indent: str) -> str:
+    """Project a simple stack icon without touching task or reward stacks."""
+    if not re.fullmatch(r"[a-z0-9_.-]+:[a-z0-9_./-]+", stack):
+        raise ValueError(f"Invalid quest icon {stack!r}")
+    pattern = rf'(?m)^{indent}icon: \{{ id: "[^"]+" \}}$'
+    result, count = re.subn(pattern, f'{indent}icon: {{ id: "{stack}" }}', text)
+    if count != 1:
+        raise ValueError(f"Expected one simple icon for {stack}, found {count}")
+    return result
+
+
 def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tuple[str, str, tuple[int, int], bool]:
     m = re.search(r'\n\t\t\tid: "([0-9A-F]{16})"', block)
     if m is None:
@@ -290,6 +301,7 @@ def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tup
         item = BY_AUTHOR.get((chapter, title))
         if item is None or not isinstance(item.get("description"), str):
             raise ValueError(f"Missing authored quest description: {chapter} / {title}")
+        block = apply_icon(block, item["icon"], "\t\t\t")
         description = item["description"].split("\n\n") if chapter in WALKTHROUGHS or chapter in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
     else:
         title = "Chapter Overview"
@@ -369,6 +381,7 @@ def main() -> None:
         chapter_path = QUESTDIR / "chapters" / chapter["filename"]
         original = (render_friendship(companion, companion_ids, companion_meta)
                     if chapter["name"] == companion["chapter"] else chapter_path.read_text(encoding="utf-8"))
+        original = apply_icon(original, chapter["icon"], "\t")
         # Positioned images can have IDs too. Only quest blocks have localized lessons.
         matches = list(BLOCK.finditer(original, original.index("\n\tquests: [")))
         if not matches:

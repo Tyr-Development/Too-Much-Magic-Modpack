@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "replication"
 	group: "544D105000000000"
-	icon: { id: "minecraft:diamond_block" }
+	icon: { id: "replication:replicator" }
 	id: "544D205000300000"
 	images: [
 		{
@@ -58,7 +58,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0205000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0206000003", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C0206000003", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 12, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -74,7 +74,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0205000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0206000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D8C0206000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -137,7 +137,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0205000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0206000008", type: "item", item: { id: "minecraft:dirt", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C0206000008", type: "item", item: { id: "minecraft:iron_trapdoor", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -153,7 +153,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0205000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0206000009", type: "item", item: { id: "minecraft:iron_trapdoor", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0206000009", type: "item", item: { id: "minecraft:piston", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -169,7 +169,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C020500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C020600000A", type: "item", item: { id: "minecraft:piston", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C020600000A", type: "item", item: { id: "minecraft:purple_stained_glass_pane", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -180,12 +180,12 @@
 		}
 		{
 			id: "544D8C020300000B"
-			icon: { id: "replication:raw_replica" }
+			icon: { id: "minecraft:dirt" }
 			dependencies: ["544D8C020300000A"]
 			optional: true
 			rewards: [
 				{ id: "544D8C020500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C020600000B", type: "item", item: { id: "minecraft:moss_block", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C020600000B", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -196,7 +196,7 @@
 		}
 		{
 			id: "544D8C020300000C"
-			icon: { id: "replication:matter_network_pipe" }
+			icon: { id: "minecraft:repeater" }
 			optional: true
 			rewards: [
 				{ id: "544D8C020500000C", type: "xp", xp: 5, team_reward: false }
@@ -215,7 +215,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C020500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C020600000D", type: "item", item: { id: "minecraft:purple_stained_glass_pane", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D8C020600000D", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -230,7 +230,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C020500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C020600000E", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C020600000E", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -246,7 +246,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C020500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C020600000F", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C020600000F", type: "item", item: { id: "minecraft:clock", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -257,7 +257,7 @@
 		}
 		{
 			id: "544D8C0203000010"
-			icon: { id: "replication:replica_block" }
+			icon: { id: "minecraft:lever" }
 			optional: true
 			rewards: [
 				{ id: "544D8C0205000010", type: "xp", xp: 5, team_reward: false }

@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "neo_vitae"
 	group: "544D103000000000"
-	icon: { id: "minecraft:redstone" }
+	icon: { id: "neovitae:blood_orb_weak" }
 	id: "544D203000E00000"
 	images: [
 		{
@@ -75,7 +75,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0D05000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0D06000004", type: "item", item: { id: "minecraft:cobbled_deepslate", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0D06000004", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [

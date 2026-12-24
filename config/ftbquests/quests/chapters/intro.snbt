@@ -62,7 +62,7 @@
 		}
 		{
 			id: "544D820100000002"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "minecraft:writable_book" }
 			optional: true
 			rewards: [
 				{ id: "544D820300000002", type: "xp", xp: 5, team_reward: false }
@@ -104,7 +104,7 @@
 		}
 		{
 			id: "544D820100000004"
-			icon: { id: "minecraft:oak_sign" }
+			icon: { id: "bountiful:bountyboard" }
 			optional: true
 			rewards: [
 				{ id: "544D820300000004", type: "xp", xp: 5, team_reward: false }
@@ -189,7 +189,7 @@
 		}
 		{
 			id: "544D820100000009"
-			icon: { id: "minecraft:writable_book" }
+			icon: { id: "minecraft:goat_horn" }
 			optional: true
 			shape: "hexagon"
 			size: 1.6d
@@ -300,7 +300,7 @@
 		}
 		{
 			id: "544D501000E00000"
-			icon: { id: "minecraft:blaze_powder" }
+			icon: { id: "ars_nouveau:glyph_break" }
 			optional: true
 			dependencies: ["544D501000F00000"]
 			rewards: [
@@ -315,12 +315,12 @@
 		}
 		{
 			id: "544D501000F00000"
-			icon: { id: "minecraft:amethyst_shard" }
+			icon: { id: "ars_nouveau:glyph_light" }
 			optional: true
 			dependencies: ["544D501000D00000"]
 			rewards: [
 				{ id: "544D601000F00001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D701000F00002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000F00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000F00000", type: "checkmark" }
@@ -351,7 +351,7 @@
 			dependencies: ["544D501000F00000"]
 			rewards: [
 				{ id: "544D601001100001", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D701001100002", type: "item", item: { id: "minecraft:firework_rocket", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D701001100002", type: "item", item: { id: "minecraft:cooked_salmon", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801001100000", type: "checkmark" }

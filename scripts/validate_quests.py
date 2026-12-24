@@ -108,6 +108,17 @@ def quest_blocks(text: str, filename: str) -> list[str]:
     raise ValueError(f"Unterminated quests array: {filename}")
 
 
+def is_starter_material(item_id: str) -> bool:
+    """Common vanilla members of the three starter tags. Modded tags need loaded checks."""
+    if not item_id.startswith("minecraft:"):
+        return False
+    name = item_id.removeprefix("minecraft:")
+    return (name in {"cobblestone", "cobbled_deepslate", "blackstone", "bamboo_block",
+                     "stripped_bamboo_block", "crimson_stem", "warped_stem",
+                     "stripped_crimson_stem", "stripped_warped_stem"}
+            or name.endswith(("_planks", "_log", "_wood", "_hyphae")))
+
+
 def main() -> None:
     chapters_spec = json.loads((ROOT / "manifest" / "quest_chapters.json").read_text(encoding="utf-8"))
     authored = json.loads((ROOT / "manifest" / "quest_content.json").read_text(encoding="utf-8"))
@@ -250,6 +261,7 @@ def main() -> None:
         ensure(f'id: "{c["chapter_id"]}"' in text, f"Wrong chapter ID on {path.name}")
         ensure(f'filename: "{path.stem}"' in text, f"Wrong filename on {path.name}")
         ensure(f'order_index: {c["order_index"]}' in text, f"Wrong chapter index on {path.name}")
+        ensure(f'\n\ticon: {{ id: "{c["icon"]}" }}\n' in text, f"Chapter icon drift in {path.name}")
         # Chapter title lives in lang/en_us.snbt, not in the chapter data.
         ensure(f'chapter.{c["chapter_id"]}.title: {quote_quest_text(c["name"])}' in chapterloc,
                f"Wrong English chapter name for {path.name}")
@@ -290,6 +302,10 @@ def main() -> None:
             if record is not None:
                 authored_record = authored_by_key.get((c["name"], expected_title))
                 ensure(authored_record is not None, f"Missing canonical source text for {qid}")
+                icon = authored_record["icon"]
+                ensure(f'\n\t\t\ticon: {{ id: "{icon}" }}\n' in block, f"Quest icon drift on {qid}")
+                if record["criterion"]["type"] == "item":
+                    ensure(icon == record["criterion"]["id"], f"Item task icon differs on {qid}")
                 desc = authored_record["description"]
                 ensure(isinstance(desc, str) and bool(desc.strip()), f"Empty authoring description for {qid}")
                 wanted_desc = f'quest.{qid}.quest_desc: [{quote_quest_text(desc)}]'
@@ -479,6 +495,8 @@ def main() -> None:
         if q["criterion"]["type"] == "checkmark":
             ensure('type: "checkmark"' in block, f"Missing manual checkmark {q['title']}")
 
+    starter_gifts = [(qid, item_id) for qid, item_id, _ in reward_items if is_starter_material(item_id)]
+    ensure(not starter_gifts, f"Rewards would satisfy a starter material filter: {starter_gifts}")
     shortcuts = [(qid, item_id, payout_count, task_id, task_count)
                  for qid, item_id, payout_count in reward_items
                  for task_id, task_count in item_tasks.get(item_id, [])

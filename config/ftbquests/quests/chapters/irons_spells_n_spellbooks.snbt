@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "irons_spells_n_spellbooks"
 	group: "544D103000000000"
-	icon: { id: "minecraft:blaze_rod" }
+	icon: { id: "irons_spellbooks:copper_spell_book" }
 	id: "544D203000B00000"
 	images: [
 		{
@@ -70,7 +70,7 @@
 		}
 		{
 			id: "544D7C0A03000004"
-			icon: { id: "irons_spellbooks:common_ink" }
+			icon: { id: "minecraft:fire_charge" }
 			dependencies: ["544D7C0A03000003"]
 			optional: true
 			rewards: [

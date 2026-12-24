@@ -210,7 +210,7 @@
 		}
 		{
 			id: "544D8C180300000D"
-			icon: { id: "minecraft:bookshelf" }
+			icon: { id: "aura:basic_storage_book" }
 			optional: true
 			rewards: [
 				{ id: "544D8C180500000D", type: "xp", xp: 5, team_reward: false }
@@ -225,7 +225,7 @@
 		}
 		{
 			id: "544D8C180300000E"
-			icon: { id: "minecraft:ender_chest" }
+			icon: { id: "occultism:storage_remote" }
 			optional: true
 			rewards: [
 				{ id: "544D8C180500000E", type: "xp", xp: 5, team_reward: false }
@@ -240,7 +240,7 @@
 		}
 		{
 			id: "544D8C180300000F"
-			icon: { id: "minecraft:lectern" }
+			icon: { id: "ars_nouveau:storage_lectern" }
 			optional: true
 			rewards: [
 				{ id: "544D8C180500000F", type: "xp", xp: 5, team_reward: false }
@@ -255,11 +255,11 @@
 		}
 		{
 			id: "544D8C1803000010"
-			icon: { id: "minecraft:hopper" }
+			icon: { id: "ars_nouveau:starbuncle_charm" }
 			optional: true
 			rewards: [
 				{ id: "544D8C1805000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1806000010", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D8C1806000010", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -275,7 +275,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1805000011", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1806000011", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C1806000011", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 15, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -286,11 +286,11 @@
 		}
 		{
 			id: "544D8C1803000012"
-			icon: { id: "minecraft:ender_eye" }
+			icon: { id: "botania:corporea_index" }
 			optional: true
 			rewards: [
 				{ id: "544D8C1805000012", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1806000012", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1806000012", type: "item", item: { id: "minecraft:blue_wool", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -301,11 +301,11 @@
 		}
 		{
 			id: "544D8C1803000013"
-			icon: { id: "minecraft:redstone_torch" }
+			icon: { id: "pastel:black_hole_chest" }
 			optional: true
 			rewards: [
 				{ id: "544D8C1805000013", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1806000013", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C1806000013", type: "item", item: { id: "farmersdelight:wooden_basket", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [

@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "reliquary_reincarnations"
 	group: "544D103000000000"
-	icon: { id: "minecraft:ghast_tear" }
+	icon: { id: "reliquary:harvest_rod" }
 	id: "544D203001900000"
 	images: [
 		{
@@ -86,7 +86,7 @@
 		}
 		{
 			id: "544D7C1803000005"
-			icon: { id: "reliquary:empty_void_tear" }
+			icon: { id: "reliquary:void_tear" }
 			dependencies: ["544D7C1803000004"]
 			optional: true
 			rewards: [
@@ -198,7 +198,7 @@
 		}
 		{
 			id: "544D7C180300000C"
-			icon: { id: "minecraft:experience_bottle" }
+			icon: { id: "reliquary:lantern_of_paranoia" }
 			dependencies: ["544D7C180300000B"]
 			optional: true
 			rewards: [

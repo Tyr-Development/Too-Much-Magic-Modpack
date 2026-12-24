@@ -1,5 +1,14 @@
 # Next live-test inclusion register
 
+## December 24 · Workshop, gifts and icons (#1190, #820, #274)
+
+Include in the next authorized candidate. Record chapter, quest ID, client and server versions, first unanswered question and actual result. These checks are pending.
+
+- **A** · Compare IDs, tasks, dependencies, sales, XP, claim flags and both locks against the parent. Regenerate twice. Check chapter and quest icons against the authored stacks, matching single item targets exactly. Reject gifts matching a task or known vanilla starter materials.
+- **B** · Check every changed stack in the loaded registry, including default components and the three resolved starter tags. Look for missing textures and indistinguishable tabs at normal zoom. Check Beer and Void Tear, Tips, Skills, workshop signs and all three kitchens. Compare Keg, Dominion Wand, calling book modes, matter costs and FE transfer against EMI and the indicated guides.
+- **C** · On a fresh save, claim the six former plank gifts and the former deepslate gift before gathering starter materials. Check for accidental credit. Repeat with a teammate and an upgraded save. Verify individual gifts arrive once, prior claims stay claimed, XP stays direct and both tutorial skips still work. Brew four servings from one batch, make Cocoa Fudge with 500 mB milk and use the new kitchen tools.
+- **C** · On a progressed save, crush and smelt one raw iron, move both ingots, block Works and free one slot for eight sand. Try both the Starbuncle and Foliot. Check comparator feedback, then scan dirt and sand, run out of Earth and recover. Compare one worker with two, track reservations and output, stop the order, make sixteen panes and deliver them. Verify the street can be finished without a reactor.
+
 ## December 24 · Quest revisions (#1190, #820, #410, #1121, #274)
 
 Include in the next authorized candidate. These checks are pending. Log the first question a player cannot answer with quests, EMI and the indicated in-game pages. Record the quest ID, installed version, side and actual result. Retest the failed step after repair.

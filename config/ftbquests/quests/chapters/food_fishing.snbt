@@ -12,11 +12,11 @@
 	quests: [
 		{
 			id: "544D301000300001"
-			icon: { id: "minecraft:fishing_rod" }
+			icon: { id: "farmersdelight:wooden_basket" }
 			optional: true
 			rewards: [
 				{ id: "544D603000100001", type: "xp", xp: 5 }
-				{ id: "544D703000100002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D703000100002", type: "item", item: { id: "farmersdelight:straw", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544D401000300001", type: "checkmark" }
@@ -43,7 +43,7 @@
 			dependencies: ["544D503000200000"]
 			rewards: [
 				{ id: "544D603000300001", type: "xp", xp: 10 }
-				{ id: "544D703000300002", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 2 }
+				{ id: "544D703000300002", type: "item", item: { id: "farmersdelight:tomato_seeds", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D803000300000", type: "item", item: { id: "minecraft:stone_hoe", count: 1 } }
@@ -57,7 +57,7 @@
 			dependencies: ["544D503000300000"]
 			rewards: [
 				{ id: "544D603000400001", type: "xp", xp: 15 }
-				{ id: "544D703000400002", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 2 }
+				{ id: "544D703000400002", type: "item", item: { id: "pamhc2foodcore:grinderitem", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D803000400000", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 4L }
@@ -83,7 +83,7 @@
 			icon: { id: "minecraft:chicken" }
 			rewards: [
 				{ id: "544D603000600001", type: "xp", xp: 15 }
-				{ id: "544D703000600002", type: "item", item: { id: "minecraft:cooked_chicken", count: 1 }, count: 2 }
+				{ id: "544D703000600002", type: "item", item: { id: "pamhc2foodcore:cookingoilitem", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D803000600000", type: "item", item: { id: "minecraft:chicken", count: 1 } }
@@ -96,7 +96,7 @@
 			icon: { id: "minecraft:egg" }
 			rewards: [
 				{ id: "544D603000700001", type: "xp", xp: 15 }
-				{ id: "544D703000700002", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 2 }
+				{ id: "544D703000700002", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D803000700000", type: "item", item: { id: "minecraft:egg", count: 1 }, count: 2L }
@@ -109,7 +109,7 @@
 			icon: { id: "minecraft:milk_bucket" }
 			rewards: [
 				{ id: "544D603000800001", type: "xp", xp: 20 }
-				{ id: "544D703000800002", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 1 }
+				{ id: "544D703000800002", type: "item", item: { id: "pamhc2foodcore:mixingbowlitem", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D803000800000", type: "item", item: { id: "minecraft:milk_bucket", count: 1 } }
@@ -122,7 +122,7 @@
 			icon: { id: "minecraft:fishing_rod" }
 			rewards: [
 				{ id: "544D603000900001", type: "xp", xp: 10 }
-				{ id: "544D703000900002", type: "item", item: { id: "minecraft:string", count: 1 }, count: 2 }
+				{ id: "544D703000900002", type: "item", item: { id: "farmersdelight:rope", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544D803000900000", type: "item", item: { id: "minecraft:fishing_rod", count: 1 } }
@@ -220,7 +220,7 @@
 			dependencies: ["544D503000400000"]
 			rewards: [
 				{ id: "544D603001000001", type: "xp", xp: 20 }
-				{ id: "544D703001000002", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 2 }
+				{ id: "544D703001000002", type: "item", item: { id: "farmersdelight:flint_knife", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D803001000000", type: "item", item: { id: "farmersdelight:cutting_board", count: 1 } }
@@ -234,7 +234,7 @@
 			dependencies: ["544D503001000000"]
 			rewards: [
 				{ id: "544D603001100001", type: "xp", xp: 30 }
-				{ id: "544D703001100002", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 4 }
+				{ id: "544D703001100002", type: "item", item: { id: "farmersdelight:rice", count: 1 }, count: 3 }
 			]
 			tasks: [
 				{ id: "544D803001100000", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 } }
@@ -263,7 +263,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D603001300001", type: "xp", xp: 35 }
-				{ id: "544D703001300002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 1 }
+				{ id: "544D703001300002", type: "item", item: { id: "pamhc2foodcore:skilletitem", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D803001300000", type: "item", item: { id: "pamhc2foodcore:friedchickenitem", count: 1 } }
@@ -278,7 +278,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D603001400001", type: "xp", xp: 35 }
-				{ id: "544D703001400002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 1 }
+				{ id: "544D703001400002", type: "item", item: { id: "pamhc2foodcore:bakewareitem", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D803001400000", type: "item", item: { id: "pamhc2trees:starfruititem", count: 1 } }
@@ -293,7 +293,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D603001500001", type: "xp", xp: 25 }
-				{ id: "544D703001500002", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4 }
+				{ id: "544D703001500002", type: "item", item: { id: "farmersdelight:wooden_basket", count: 1 }, count: 1 }
 			]
 			tasks: [{ id: "544D803001500000", type: "item", item: { id: "cookingforblockheads:cooking_table", count: 1 } }]
 			x: 15.0d
@@ -306,7 +306,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D603001600001", type: "xp", xp: 35 }
-				{ id: "544D703001600002", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 8 }
+				{ id: "544D703001600002", type: "item", item: { id: "farmersdelight:wheat_dough", count: 1 }, count: 4 }
 			]
 			tasks: [{ id: "544D803001600000", type: "item", item: { id: "cookingforblockheads:white_oven", count: 1 } }]
 			x: 18.0d

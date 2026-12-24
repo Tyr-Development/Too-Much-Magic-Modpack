@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "evilcraft"
 	group: "544D103000000000"
-	icon: { id: "minecraft:nether_wart" }
+	icon: { id: "evilcraft:blood_extractor" }
 	id: "544D203000600000"
 	images: [
 		{
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0505000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0506000009", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0506000009", type: "item", item: { id: "minecraft:iron_shovel", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [

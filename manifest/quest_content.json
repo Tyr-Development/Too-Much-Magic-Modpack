@@ -215,7 +215,7 @@
     {
       "chapter": "Vanilla",
       "title": "Find Your First Iron",
-      "description": "Mine iron ore with a stone pickaxe or better. Collect three Raw Iron for this task. Before smelting, see Double Raw Ore in Tips & Tricks for crushing options. You can also just put Raw Iron in a furnace above coal.",
+      "description": "Mine iron ore with a stone pick or better and collect three Raw Iron. Smelt them with the coal here. Iron Materials shows how to make a pick. I’d like you to have one before I send you looking for silver.\n\nLater, with gold, copper, silver and a way to bind a spirit, save another raw iron. Open Road to the Endgame → Map Out Your Infrastructure. We’ll see if we can get two ingots out of it.",
       "criterion": {
         "type": "item",
         "id": "minecraft:raw_iron",
@@ -286,7 +286,8 @@
       "depends": null,
       "optional": true,
       "overview": true,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:bundle"
     },
     {
       "chapter": "Information",
@@ -321,41 +322,44 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:spyglass"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Sort Your Inventory",
-      "description": "Inventory Tweaks ReFoxed supplies inventory sorting and replenishment conveniences; Mouse Tweaks changes item dragging and wheel interactions. Configure their keybindings to avoid overlapping native inventory controls and test sorting in an ordinary chest before using unusual modded storage.",
+      "description": "Put two kinds of supplies in this barrel, leaving gaps and one stack split in half. Try the sort control from Inventory Tweaks ReFoxed. Check where the split stack went.\n\nFor moving a few items, try Mouse Tweaks with the wheel over a stack. If both actions fire at once, check their assignments in Controls.",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:barrel",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:chest"
+    },
+    {
+      "chapter": "Tips & Tricks",
+      "title": "Use Crafting Tweaks",
+      "description": "Try Crafting Tweaks on a normal crafting table with these sticks. Put them in two uneven piles. Balance the grid, rotate it and clear it. Count the sticks back into your pack. All eight? Good. Let’s leave the ritual circles alone.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
         "item": "minecraft:stick",
-        "count": 1
+        "count": 8
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
-    },
-    {
-      "chapter": "Tips & Tricks",
-      "title": "Use Crafting Tweaks",
-      "description": "Crafting Tweaks can rotate, balance or clear a normal crafting grid. Test those controls before assuming they work in a modded ritual interface.",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "reward": {
-        "xp": 5,
-        "item": "minecraft:cookie",
-        "count": 1
-      },
-      "depends": null,
-      "optional": true,
-      "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:crafting_table"
     },
     {
       "chapter": "Tips & Tricks",
@@ -372,24 +376,26 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:lever"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Gather Your Guidebooks",
-      "description": "Claim Your Starter Supplies in Information gives you a filled Akashic Tome. Right-click for the Worn Notebook, Dictionary of Spirits or Hermetica. To change guides, close the pages and left-click empty air with the guide in hand. Right-click the Tome again.\n\nLooking for the Chronicle of Shadows? Start at Apotheosis → A Name in Color. You’ll make that one yourself.",
+      "description": "Claim Your Starter Supplies in Information gives you a filled Akashic Tome. Right-click for the Worn Notebook, Dictionary of Spirits or Hermetica. To change guides, close the pages and left-click empty air with the guide in hand. Right-click the Tome again.\n\nLooking for the Chronicle of Shadows? Start at Apotheosis → A Name in Color. You’ll make that one yourself.\n\nHere’s leather for your first separate guide. Three paper and leather make a book.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:paper",
+        "item": "minecraft:leather",
         "count": 1
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "akashictome:tome"
     },
     {
       "chapter": "Information",
@@ -412,87 +418,92 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Claim Your Base",
-      "description": "Open the FTB Chunks map from your inventory and choose Claim Chunks. Find your marker on the grid. Left-click the square containing your base, then hover over the colored square and check the owner. Right-click a square you claimed by mistake.\n\nIf you share a base, agree on the team boundary first. A claim protects land. Keeping a chunk running while you’re away is a separate choice.",
+      "description": "Open the FTB Chunks map from your inventory and choose Claim Chunks. Find your marker on the grid. Left-click the square containing your base, then hover over the colored square and check the owner. Right-click a square you claimed by mistake.\n\nIf you share a base, agree on the team boundary first. A claim protects land. Keeping a chunk running while you’re away is a separate choice.\n\nMark the four corners of your first claim if you share the site.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:apple",
-        "count": 1
+        "item": "minecraft:oak_sign",
+        "count": 4
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:map"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Understand Lootr Chests",
-      "description": "Lootr supports per-player loot in many generated chests. Exact behavior can depend on the structure and container.",
+      "description": "When you find a Lootr chest, take one item and close it. Have a friend check their own contents before you move on. If you’re alone, compare its appearance with an unopened chest. Leave the chest in place.\n\nTry the canvas in a sign recipe to mark the find for the next traveler.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:feather",
-        "count": 1
+        "item": "farmersdelight:canvas",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "lootr:lootr_chest"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Plan for Death",
-      "description": "Corail Tombstone handles graves and recovery, while Smart Keep Inventory adds conditional retention and magical forms may have special death-resurrection rules. Do not assume all deaths have identical recovery behavior. Store irreplaceable equipment safely and read the relevant native-form chapter before dangerous bosses.",
+      "description": "Keep a recovery kit in this barrel near your respawn. I’d start with food, blocks, light and a spare pick. Open Corail Tombstone → If You Find a Key before your first trip after graduation.\n\nWould your current form leave a grave? Check your Path and death protections before relying on a key. An empty spare barrel is a very sad sight after a long walk.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:bone",
+        "item": "minecraft:barrel",
         "count": 1
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "tombstone:grave_key"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Search Biomes",
-      "description": "Nature's Compass can locate biomes relevant to exploration and magic. It is not a Waystone or teleport system.",
+      "description": "Find Nature’s Compass in EMI. These saplings help with the recipe. Hold the compass, use it and search for a forest. Start the search and compare the distance before and after you walk toward the result.\n\nA forest outside the cold biomes is a good place to try Food & Fishing → Pam’s HarvestCraft: Starfruit. The compass finds the biome. You still get to climb the hill.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:sugar",
-        "count": 1
+        "item": "minecraft:oak_sapling",
+        "count": 4
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "naturescompass:naturescompass"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Resolve Recipe Conflicts",
-      "description": "Polymorph can help when multiple recipes have the same ingredients. Check the intended output before spending scarce materials.",
+      "description": "Try U in EMI on this Flour and find a recipe you want. When two recipes use the same grid, check the result before taking it. If a selection button appears beside the output, cycle through the choices. If there’s only one, try a different accepted ingredient from the recipe view.\n\nPam’s Fried Chicken in Food & Fishing has a use for the flour either way.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:glass_bottle",
-        "count": 1
+        "item": "pamhc2foodcore:flouritem",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:stonecutter"
     },
     {
       "chapter": "Tips & Tricks",
@@ -509,41 +520,44 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:experience_bottle"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Zoom and Overlay Controls",
-      "description": "Just Zoom and More Overlays Updated offer visual aids. Adjust key bindings if they conflict with other mod controls.",
+      "description": "Place a red block on the far side of a field. Search Controls for Just Zoom and More Overlays. Set distinct keys. Zoom in on the marker, release and try the overlay separately. If both respond to one key, search by key and clear the conflict.\n\nUse the second block to mark where you stood.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:cookie",
-        "count": 1
+        "item": "minecraft:red_wool",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:glass_pane"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Food & Fishing Index",
-      "description": "When I asked for champions, I remembered to ask for swords. The cooks arrived anyway. Thank goodness.\n\nPick a field, a fishing spot or a kitchen. You can start with any one. Press U in EMI on the first ingredient you bring home and choose a meal you can make again tomorrow.",
+      "description": "When I asked for champions, I remembered to ask for swords. The cooks arrived anyway. Thank goodness.\n\nPick a field, a fishing spot or a kitchen. You can start with any one. Press U in EMI on the first ingredient you bring home and choose a meal you can make again tomorrow.\n\nFour Straw make Canvas in a square. Stack two vertically for Rope instead. I’d save some rope for a tomato vine.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:paper",
-        "count": 1
+        "item": "farmersdelight:straw",
+        "count": 4
       },
       "depends": null,
       "optional": true,
       "overview": true,
-      "first_log": false
+      "first_log": false,
+      "icon": "farmersdelight:wooden_basket"
     },
     {
       "chapter": "Food & Fishing",
@@ -562,12 +576,13 @@
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:wheat_seeds"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Prepare a Field",
-      "description": "Craft a stone hoe to till farmland. Harvest with Ease can make managing mature crops simpler.",
+      "description": "Craft a stone hoe to till farmland. Harvest with Ease can make managing mature crops simpler.\n\nPut these tomato seeds on your new farmland. Check the uses of Farmer’s Delight Rope for the vines.",
       "criterion": {
         "type": "item",
         "id": "minecraft:stone_hoe",
@@ -575,18 +590,19 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:bone_meal",
+        "item": "farmersdelight:tomato_seeds",
         "count": 2
       },
       "depends": "Start with Seeds",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:stone_hoe"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Bring in the Wheat",
-      "description": "Harvest four wheat. Ordinary grains form a foundation for many more elaborate meals.",
+      "description": "Harvest four wheat. Keep enough seeds to replant. Use Pam’s Grinder with one wheat to make Flour for Fried Chicken. The other three wheat make bread in a row. Save that loaf for Gather Eggs.",
       "criterion": {
         "type": "item",
         "id": "minecraft:wheat",
@@ -594,13 +610,14 @@
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:cookie",
-        "count": 2
+        "item": "pamhc2foodcore:grinderitem",
+        "count": 1
       },
       "depends": "Prepare a Field",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:wheat"
     },
     {
       "chapter": "Food & Fishing",
@@ -619,12 +636,13 @@
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:sugar_cane"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Raise a Chicken Dinner",
-      "description": "Acquire raw chicken. Farmer's Delight and Pam's HarvestCraft offer cooking options beyond simple smelting.",
+      "description": "Keep the raw chicken for Pam’s HarvestCraft: Fried Chicken in this chapter. Save the Cooking Oil here for that recipe. For a second batch, look up Cooking Oil in EMI and use Pam’s Roller with an accepted vegetable.\n\nIf you’ve cooked the chicken already, enjoy dinner. Set the next piece aside before it reaches the furnace.",
       "criterion": {
         "type": "item",
         "id": "minecraft:chicken",
@@ -632,18 +650,19 @@
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:cooked_chicken",
+        "item": "pamhc2foodcore:cookingoilitem",
         "count": 2
       },
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:chicken"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Gather Eggs",
-      "description": "Collect two eggs for cooking recipes.",
+      "description": "Collect two eggs. Smelt them one at a time for Fried Eggs. Combine both with a loaf of bread for an Egg Sandwich from Farmer’s Delight. There’s bread here if you milled your whole harvest.\n\nI’ll wait. I should have told you sooner that saving the world includes breakfast.",
       "criterion": {
         "type": "item",
         "id": "minecraft:egg",
@@ -651,18 +670,19 @@
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:cookie",
-        "count": 2
+        "item": "minecraft:bread",
+        "count": 1
       },
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:egg"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Fresh Milk",
-      "description": "Get a bucket of milk. Many recipes need useful basic farm products as well as exotic ingredients.",
+      "description": "Get a bucket of milk. Many recipes need useful basic farm products as well as exotic ingredients.\n\nUse the Mixing Bowl to make Pam’s Dough with Flour, Salt and water. Set it aside for Starfruit Pie.",
       "criterion": {
         "type": "item",
         "id": "minecraft:milk_bucket",
@@ -670,18 +690,19 @@
       },
       "reward": {
         "xp": 20,
-        "item": "minecraft:honey_bottle",
+        "item": "pamhc2foodcore:mixingbowlitem",
         "count": 1
       },
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:milk_bucket"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Ready Your Fishing Rod",
-      "description": "Craft a fishing rod and start exploring another renewable food route.",
+      "description": "Craft a fishing rod and start exploring another renewable food route.\n\nUse the rope to climb from a steep fishing bank. Mark the way up while it’s light.",
       "criterion": {
         "type": "item",
         "id": "minecraft:fishing_rod",
@@ -689,13 +710,14 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:string",
-        "count": 2
+        "item": "farmersdelight:rope",
+        "count": 4
       },
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:fishing_rod"
     },
     {
       "chapter": "Food & Fishing",
@@ -714,7 +736,8 @@
       "depends": "Ready Your Fishing Rod",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:cod"
     },
     {
       "chapter": "Food & Fishing",
@@ -733,7 +756,8 @@
       "depends": "Ready Your Fishing Rod",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:salmon"
     },
     {
       "chapter": "Food & Fishing",
@@ -752,7 +776,8 @@
       "depends": "Ready Your Fishing Rod",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "aquaculture:iron_fishing_rod"
     },
     {
       "chapter": "Food & Fishing",
@@ -771,7 +796,8 @@
       "depends": "Aquaculture: Iron Rod",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "aquaculture:gold_fishing_rod"
     },
     {
       "chapter": "Food & Fishing",
@@ -790,7 +816,8 @@
       "depends": "Aquaculture: Gold Rod",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "aquaculture:neptunium_fishing_rod"
     },
     {
       "chapter": "Food & Fishing",
@@ -809,12 +836,13 @@
       "depends": null,
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:campfire"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Farmer's Delight: Cutting Board",
-      "description": "Craft Farmer's Delight's cutting board to prepare ingredients outside the normal crafting grid.",
+      "description": "Set down the Cutting Board and put one Cabbage on it. Use the Flint Knife here to cut it into leaves. Pick them up before you start the next batch. Press U on the leaves in EMI and find a recipe you’d like to cook.",
       "criterion": {
         "type": "item",
         "id": "farmersdelight:cutting_board",
@@ -822,18 +850,19 @@
       },
       "reward": {
         "xp": 20,
-        "item": "minecraft:bread",
-        "count": 2
+        "item": "farmersdelight:flint_knife",
+        "count": 1
       },
       "depends": "Bring in the Wheat",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "farmersdelight:cutting_board"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Farmer's Delight: Cooking Pot",
-      "description": "Make a cooking pot and use it with heat and ingredients for more satisfying meals.",
+      "description": "Set the Cooking Pot over a heat source. Try a single Rice first. Watch for Cooked Rice in the meal slot, then supply a bowl to serve it. Keep the remaining rice for another batch.\n\nIf the pot sits cold, check the heat beneath it. If it cooked but nothing came out, check the serving container.",
       "criterion": {
         "type": "item",
         "id": "farmersdelight:cooking_pot",
@@ -841,13 +870,14 @@
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:baked_potato",
-        "count": 4
+        "item": "farmersdelight:rice",
+        "count": 3
       },
       "depends": "Farmer's Delight: Cutting Board",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "farmersdelight:cooking_pot"
     },
     {
       "chapter": "Food & Fishing",
@@ -866,12 +896,13 @@
       "depends": "Bring in the Wheat",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "farmingforblockheads:market"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Pam's HarvestCraft: Fried Chicken",
-      "description": "Craft a finished Fried Chicken from Pam's HarvestCraft 2 Food Core. A useful optional cooking challenge.",
+      "description": "Set out one raw chicken, Flour, Cooking Oil and Pam’s Pot on the crafting grid. Use the Grinder from Bring in the Wheat for flour and the oil from Raise a Chicken Dinner. Search EMI for the copper Pot from Pam’s HarvestCraft 2 Food Core. Leave the Farmer’s Delight Cooking Pot over its fire.\n\nTake the Fried Chicken. I brought you a Skillet for tomorrow. Press U on it and pick something for breakfast.",
       "criterion": {
         "type": "item",
         "id": "pamhc2foodcore:friedchickenitem",
@@ -879,18 +910,19 @@
       },
       "reward": {
         "xp": 35,
-        "item": "minecraft:golden_carrot",
+        "item": "pamhc2foodcore:skilletitem",
         "count": 1
       },
       "depends": "Raise a Chicken Dinner",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "pamhc2foodcore:friedchickenitem"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Pam's HarvestCraft: Starfruit",
-      "description": "The woman who planted that orchard brought me the first starfruit. I made a wish. She saved the next eight for a sapling.\n\nLook under the leaves in an Overworld forest outside the cold biomes. Find hanging starfruit, let the fruit ripen fully, then harvest one. Leave the tree standing and mark it for the next crop.\n\nSave eight starfruit. In EMI, look up the Starfruit Sapling and surround an accepted sapling with the fruit. Plant it where the crown has room to spread. Keep the first fruit for yourself this time.",
+      "description": "The woman who planted that orchard brought me the first starfruit. I made a wish. She saved the next eight for a sapling.\n\nLook under the leaves in an Overworld forest outside the cold biomes. Find hanging starfruit, let the fruit ripen fully, then harvest one. Leave the tree standing and mark it for the next crop.\n\nSave eight starfruit. In EMI, look up the Starfruit Sapling and surround an accepted sapling with the fruit. Plant it where the crown has room to spread. Keep the first fruit for yourself this time.\n\nFor Starfruit Pie, combine one ripe fruit, sugar, Pam’s Dough and the Bakeware here. Fresh Milk has the dough recipe. You can make Salt with Pam’s Pot and water. If you’re still waiting for wheat, use a Juicer with two fruit for a drink.",
       "criterion": {
         "type": "item",
         "id": "pamhc2trees:starfruititem",
@@ -898,13 +930,14 @@
       },
       "reward": {
         "xp": 35,
-        "item": "minecraft:golden_carrot",
+        "item": "pamhc2foodcore:bakewareitem",
         "count": 1
       },
       "depends": "A Patch of Sugar Cane",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "pamhc2trees:starfruititem"
     },
     {
       "chapter": "Information",
@@ -928,7 +961,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Cooking for Blockheads: Cooking Table",
-      "description": "Build the Cooking Table to discover dishes available from nearby kitchen ingredients. Cooking for Blockheads works alongside Farmer's Delight and Pam's HarvestCraft, expanding an organized base kitchen.",
+      "description": "Build the Cooking Table to discover dishes available from nearby kitchen ingredients. Cooking for Blockheads works alongside Farmer's Delight and Pam's HarvestCraft, expanding an organized base kitchen.\n\nUse the Basket to collect the harvest. Take a stack from it to the kitchen and see which dishes appear when you add that ingredient.",
       "criterion": {
         "type": "item",
         "id": "cookingforblockheads:cooking_table",
@@ -936,19 +969,20 @@
       },
       "reward": {
         "xp": 25,
-        "item": "minecraft:cooked_beef",
-        "count": 4
+        "item": "farmersdelight:wooden_basket",
+        "count": 1
       },
       "depends": "Farmer's Delight: Cooking Pot",
       "optional": true,
       "overview": false,
       "first_log": false,
-      "purpose": "cooking-kitchen"
+      "purpose": "cooking-kitchen",
+      "icon": "cookingforblockheads:cooking_table"
     },
     {
       "chapter": "Food & Fishing",
       "title": "Cooking for Blockheads: Oven",
-      "description": "Craft the Oven in EMI and add it to your Cooking for Blockheads kitchen. Put in fuel, then try one piece of raw food you can already cook in a furnace. Wait for cooked food in the output before committing the whole catch.",
+      "description": "Craft the Oven in EMI and add it to your Cooking for Blockheads kitchen. Put in fuel, then try one piece of raw food you can already cook in a furnace. Wait for cooked food in the output before committing the whole catch.\n\nPut a piece of Wheat Dough through your new kitchen. Check the output against the smelting recipe for bread.",
       "criterion": {
         "type": "item",
         "id": "cookingforblockheads:white_oven",
@@ -956,14 +990,15 @@
       },
       "reward": {
         "xp": 35,
-        "item": "minecraft:bread",
-        "count": 8
+        "item": "farmersdelight:wheat_dough",
+        "count": 4
       },
       "depends": "Cooking for Blockheads: Cooking Table",
       "optional": true,
       "overview": false,
       "first_log": false,
-      "purpose": "cooking-kitchen"
+      "purpose": "cooking-kitchen",
+      "icon": "cookingforblockheads:white_oven"
     },
     {
       "chapter": "Road to the Endgame",
@@ -988,7 +1023,8 @@
       "position": [
         -15,
         5
-      ]
+      ],
+      "icon": "minecraft:copper_ingot"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1013,7 +1049,8 @@
       "position": [
         -11,
         5
-      ]
+      ],
+      "icon": "minecraft:copper_ingot"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1038,7 +1075,8 @@
       "position": [
         -7,
         5
-      ]
+      ],
+      "icon": "minecraft:copper_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1065,7 +1103,8 @@
       "position": [
         -3,
         5
-      ]
+      ],
+      "icon": "minecraft:copper_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1090,7 +1129,8 @@
       "position": [
         -15,
         9
-      ]
+      ],
+      "icon": "minecraft:emerald"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1115,7 +1155,8 @@
       "position": [
         -11,
         9
-      ]
+      ],
+      "icon": "minecraft:emerald"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1140,7 +1181,8 @@
       "position": [
         -7,
         9
-      ]
+      ],
+      "icon": "minecraft:emerald_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1167,7 +1209,8 @@
       "position": [
         -3,
         9
-      ]
+      ],
+      "icon": "minecraft:emerald_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1192,7 +1235,8 @@
       "position": [
         3,
         5
-      ]
+      ],
+      "icon": "minecraft:diamond"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1217,7 +1261,8 @@
       "position": [
         7,
         5
-      ]
+      ],
+      "icon": "minecraft:diamond"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1242,7 +1287,8 @@
       "position": [
         11,
         5
-      ]
+      ],
+      "icon": "minecraft:diamond_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1269,7 +1315,8 @@
       "position": [
         15,
         5
-      ]
+      ],
+      "icon": "minecraft:diamond_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1294,7 +1341,8 @@
       "position": [
         3,
         9
-      ]
+      ],
+      "icon": "minecraft:iron_ingot"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1319,7 +1367,8 @@
       "position": [
         7,
         9
-      ]
+      ],
+      "icon": "minecraft:iron_ingot"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1344,7 +1393,8 @@
       "position": [
         11,
         9
-      ]
+      ],
+      "icon": "minecraft:iron_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1371,7 +1421,8 @@
       "position": [
         15,
         9
-      ]
+      ],
+      "icon": "minecraft:iron_block"
     },
     {
       "chapter": "Road to the Endgame",
@@ -1392,7 +1443,7 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:enchanted_book",
+      "icon": "ars_nouveau:novice_spell_book",
       "position": [
         -14,
         0
@@ -1642,11 +1693,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Before building another machine, watch one stack travel. Where does it pile up? See Storage & Logistics for a warehouse, remote access and sorting. For hauling see The Workshop Has Opinions. Try a single transfer into an empty destination before leaving a worker unattended. Keep a manual way to recover the contents.",
+      "description": "Let’s move supplies from the mine to the glassworks. In Occultism, follow What the Grass Conceals through One Ingot in Each Bowl. Crush one raw iron and smelt the two dusts. Keep the ingots for the workshop.\n\nPut two chests a few blocks apart with a clear path. Use these signs to mark Mine and Works. Open Storage & Logistics → One Stack, One Destination. Try the courier there or the Transporter from Occultism → The Workshop Has Opinions.\n\nDeliver both ingots. You can do the same experiment with two ordinary ingots if you skipped the crusher. Leave the delivery route standing for your glassworks.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:compass",
-        "count": 1
+        "item": "farmersdelight:white_canvas_sign",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -1655,7 +1706,7 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:hopper",
+      "icon": "ars_nouveau:dominion_wand",
       "position": [
         -6,
         0
@@ -1856,10 +1907,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Set aside a level floor for the actual pentacle in the Dictionary of Spirits. Keep water, stray items and passing workers outside. Put power storage and fusion on a separate floor. Walk the whole perimeter before you commit a rare offering.",
+      "description": "Open Occultism → A Name in Blue and project Aviar’s Circle from the Dictionary of Spirits. Walk the full nine-by-nine plan. Put water, stray drops and passing workers outside it. Give fusion its own floor.\n\nUse these four candles on the marked spaces. Can you reach the middle without breaking a line of chalk?",
       "reward": {
         "xp": 20,
-        "item": "minecraft:lantern",
+        "item": "minecraft:candle",
         "count": 4
       },
       "depends": null,
@@ -1869,7 +1920,7 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:golden_apple",
+      "icon": "occultism:golden_sacrificial_bowl",
       "position": [
         2,
         0
@@ -1881,11 +1932,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "If your next spell keeps eating the same ingot, automate that ingredient first. Compare a summoned Crusher with a powered Botania Orechid and a Dimensional Mineshaft. Crushing stretches what you find. A flower or a miner can bring you new ore. Check the exact output in EMI before scaling up.",
+      "description": "If your next spell keeps eating the same ingot, automate that ingredient first. Compare a summoned Crusher with a powered Botania Orechid and a Dimensional Mineshaft. Crushing stretches what you find. A flower or a miner can bring you new ore. Check the exact output in EMI before scaling up.\n\nIf you need someone to carry the ore, save these for the woodland search in Ars Nouveau → Hire a Small Orange Courier.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:map",
-        "count": 1
+        "item": "minecraft:gold_nugget",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -1931,11 +1982,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.",
+      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.\n\nLay out one frame for a trophy to keep, one for a ritual offering and one for a spare. Which would you need to win twice?",
       "reward": {
         "xp": 10,
-        "item": "minecraft:golden_carrot",
-        "count": 2
+        "item": "minecraft:item_frame",
+        "count": 3
       },
       "depends": null,
       "optional": true,
@@ -1956,10 +2007,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Follow Occultism → A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back ore and, on a separate draw, an Eldritch Logic Core.\n\nSave the first Core until you decide between the computer project in A Sufficiently Advanced Magic and ProjectE → The Last Three Bowls. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
+      "description": "Follow Occultism → A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back ore and, on a separate draw, an Eldritch Logic Core.\n\nSave the first Core until you decide between the computer project in A Sufficiently Advanced Magic and ProjectE → The Last Three Bowls. For repeatable manufactured parts, follow Replication from the first ingot through a print.\n\nMark a bin for ore and one for parts. A single shared bin can hide a very long wait for that Core.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:paper",
+        "item": "minecraft:oak_hanging_sign",
         "count": 2
       },
       "depends": null,
@@ -2006,10 +2057,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open ProjectE. Prepare one offering from each of twelve groups and a bound Marid book for the Stone. Make the Table, teach it an inexpensive item and spend EMC to get one back. For a different kind of factory, Replication uses scanned patterns, specific kinds of matter and power. Choose what you want to spare yourself from gathering tomorrow.",
+      "description": "If you chose ProjectE, follow The Last Three Bowls and The Marid’s Bargain. Make the Table, teach it an inexpensive item and spend EMC to get one back.\n\nFor the broken windows, start at Replication → A Copy Needs an Original. Power the circuit from A Sufficiently Advanced Magic → Craft a Draconic Generator. Print dirt once. Then follow A Factory With an Off Switch to make sand for the furnace.\n\nUse six glass for sixteen panes. Replace a window and keep these lanterns in the sill. It was the light behind the glass I missed.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:charcoal",
+        "item": "minecraft:lantern",
         "count": 2
       },
       "depends": null,
@@ -2043,7 +2094,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:experience_bottle"
     },
     {
       "chapter": "Skills & Factions",
@@ -2051,11 +2103,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Assign a free key to Tyr Progression. Open Core, pick a node and read its cost, prerequisites and effect. Check the available points before leaving the screen. Try opening the same tree again after your next milestone.",
+      "description": "Assign a free key to Tyr Progression. Open Core, pick one node and read its cost, prerequisites and effect. Could you afford it today? Close the screen without spending anything. Reopen it with the same key.\n\nPut the key and the name of your next goal on a sign by your practice space.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:paper",
-        "count": 2
+        "item": "minecraft:oak_sign",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -2063,7 +2115,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:lever"
     },
     {
       "chapter": "Skills & Factions",
@@ -2071,11 +2124,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Inspect displayed skill effects and relevant attributes. Pufferfish Attributes is a supporting library, not the player skill tree. Damage, resource efficiency and cooldown hooks differ by magic system; do not assume every spell shares the same stats.",
+      "description": "Pick a piece of armor with a visible modifier. Read the attribute on its tooltip. Put it on, check your armor bar in survival, then take it off. Which number changed?\n\nDo the same for one skill that names an attribute. Check that the spell you care about actually uses it before spending more points.\n\nLeave your comparison gear on this stand between tests.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:redstone",
-        "count": 4
+        "item": "minecraft:armor_stand",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -2083,7 +2136,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:iron_chestplate"
     },
     {
       "chapter": "Skills & Factions",
@@ -2103,7 +2157,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "improvableskills:skills_book"
     },
     {
       "chapter": "Skills & Factions",
@@ -2111,50 +2166,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Read a casting upgrade in Core. Use the same spell on the same target before and after your next purchase. Compare the cooldown, resource cost and damage separately. Which one actually changed?",
-      "reward": {
-        "xp": 15,
-        "item": "minecraft:glowstone_dust",
-        "count": 4
-      },
-      "depends": null,
-      "optional": true,
-      "role": "guide",
-      "stage": "",
-      "layout": null,
-      "overview": false,
-      "first_log": false
-    },
-    {
-      "chapter": "Skills & Factions",
-      "title": "Plan for Practical Attribute Caps",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "Read the configured skill ranks and test actual effects. Individual attributes have their own limits, and cross-mod interactions may differ. This is a reference check, not an attribute grant.",
+      "description": "Read a casting upgrade in Core. Use the same spell on the same target before and after your next purchase. Compare the cooldown, resource cost and damage separately. Which one actually changed?\n\nUse this target as an aiming mark and cast from the same spot each time.",
       "reward": {
         "xp": 15,
         "item": "minecraft:target",
-        "count": 2
-      },
-      "depends": null,
-      "optional": true,
-      "role": "guide",
-      "stage": "",
-      "layout": null,
-      "overview": false,
-      "first_log": false
-    },
-    {
-      "chapter": "Skills & Factions",
-      "title": "Check Path Compatibility",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.",
-      "reward": {
-        "xp": 15,
-        "item": "minecraft:golden_carrot",
         "count": 1
       },
       "depends": null,
@@ -2163,7 +2178,50 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:clock"
+    },
+    {
+      "chapter": "Skills & Factions",
+      "title": "Plan for Practical Attribute Caps",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Pick a skill with more than one rank. How high can it go? Compare the next rank’s effect with the cost of a different skill. If the number on your spell stopped improving, try the same cast without other bonuses before you buy a rank.\n\nMark your test distance with these two blocks. I’ve seen excellent archers get better simply by moving the target closer.",
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:yellow_wool",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:target"
+    },
+    {
+      "chapter": "Skills & Factions",
+      "title": "Check Path Compatibility",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.\n\nWrite one requirement on each sign. Which could you still satisfy after taking the other Path?",
+      "reward": {
+        "xp": 15,
+        "item": "farmersdelight:white_canvas_sign",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "minecraft:compass"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2183,7 +2241,8 @@
       "stage": "tech-intro",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "computercraft:computer_normal"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2193,7 +2252,7 @@
         "id": "draconicevolution:generator",
         "count": 1
       },
-      "description": "Open the Draconic Evolution Generator recipe in EMI. Place the generator beside a machine that accepts FE and add fuel. Watch both buffers. If only the generator fills, check the receiving face and the connection.",
+      "description": "Open the Generator recipe in EMI under Draconic Evolution. Need Draconium? Start with The Purple Thread in that chapter. Place the generator against a Replication Disintegrator and add one coal. Check for energy at the machine before feeding it anything.\n\nIf only the generator fills, check the receiving face. Run one dirt through A Spoonful of Earth with a connected tank. A falling power reading and Earth in the tank tell you more than a glowing furnace.",
       "reward": {
         "xp": 30,
         "item": "minecraft:coal",
@@ -2205,7 +2264,8 @@
       "stage": "draconic-energy",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:generator"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2227,7 +2287,8 @@
       "stage": "draconic-energy",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:energy_core"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2249,7 +2310,8 @@
       "stage": "draconic-energy",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:energy_core_stabilizer"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2271,7 +2333,8 @@
       "stage": "draconic-energy",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:energy_pylon"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2279,11 +2342,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Assemble the Energy Core and four stabilizers, consult the core's Build Guide and tier controls, activate the completed structure, and configure one pylon as input and another as output. Connect a source and consumer; verify stored FE increases and decreases. Never dismantle a charged core without first checking loss behavior.",
+      "description": "Open the Energy Core’s Build Guide. Choose the first tier and complete its shell. Place four matching stabilizers around the core in one plane and activate it. On the pylons, check the glass faces and configure one input and one output.\n\nRun the generator into the input with the load disconnected. Check the bank increases. Stop the generator and run the Disintegrator from the output. Does the bank now fall? If the readings never change, check the pylon directions and selected core.\n\nPut one lamp on each control line so you can see which switch you left on.",
       "reward": {
         "xp": 50,
-        "item": "minecraft:redstone_torch",
-        "count": 3
+        "item": "minecraft:redstone_lamp",
+        "count": 2
       },
       "depends": "Build Input and Output Pylons",
       "optional": true,
@@ -2291,7 +2354,8 @@
       "stage": "draconic-energy",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:wyvern_capacitor"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2301,11 +2365,11 @@
         "id": "draconicevolution:basic_io_crystal",
         "count": 1
       },
-      "description": "Craft a Basic Energy I/O Crystal. Draconic Evolution's crystal networking is the pack's intended FE transfer solution, with relay and wireless variants for more complex layouts. Configure input/output direction before connecting machines.",
+      "description": "Put an Energy I/O Crystal on the supply face and one on the receiving machine. Use the Crystal Binder to link them. Set the first to draw from the source and the second to feed the machine. Check the receiving buffer with the machine idle.\n\nNo transfer? Shorten the link, check direction and keep both ends loaded. Add a Relay Crystal if you need a longer run. A Wireless Crystal needs a link to the intended machine face.\n\nDisplay an example of what each line feeds at the control desk.",
       "reward": {
         "xp": 40,
-        "item": "minecraft:redstone",
-        "count": 16
+        "item": "minecraft:glow_item_frame",
+        "count": 2
       },
       "depends": "Activate the Draconic Power Bank",
       "optional": true,
@@ -2313,7 +2377,8 @@
       "stage": "draconic-energy",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:basic_io_crystal"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2335,7 +2400,8 @@
       "stage": "draconic-reactor",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:flux_gate"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2357,7 +2423,8 @@
       "stage": "draconic-reactor",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:reactor_core"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2379,7 +2446,8 @@
       "stage": "draconic-reactor",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:reactor_stabilizer"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2401,7 +2469,8 @@
       "stage": "draconic-reactor",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "draconicevolution:reactor_injector"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2409,11 +2478,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.",
+      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.\n\nLabel the test switches before you use them. One should stop export. Neither should cut the injector feed.",
       "reward": {
         "xp": 80,
-        "item": "minecraft:comparator",
-        "count": 4
+        "item": "minecraft:lever",
+        "count": 2
       },
       "depends": "Build the Reactor Energy Injector",
       "optional": true,
@@ -2421,7 +2490,8 @@
       "stage": "draconic-reactor",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:comparator"
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2429,11 +2499,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "In the disposable world, leave export closed. Load at least one Awakened Draconium Ingot and select Charge. Keep feeding the injector through Warming Up. Look for temperature of at least 2,000 and both field and saturation at least half full before Activate.\n\nWatch field strength, temperature, fuel conversion and saturation. Try a small controlled export. If the field drops or heat runs away, close export and select Shutdown.\n\nRehearse Shutdown even if all goes well. Leave the injector powered through Stopping and Cooling Down. Wait for Offline before disconnecting anything. Tick only after you’ve seen the whole cycle.",
+      "description": "In the disposable world, leave export closed. Load at least one Awakened Draconium Ingot and select Charge. Keep feeding the injector through Warming Up. Look for temperature of at least 2,000 and both field and saturation at least half full before Activate.\n\nWatch field strength, temperature, fuel conversion and saturation. Try a small controlled export. If the field drops or heat runs away, close export and select Shutdown.\n\nRehearse Shutdown even if all goes well. Leave the injector powered through Stopping and Cooling Down. Wait for Offline before disconnecting anything. Tick only after you’ve seen the whole cycle.\n\nHang this outside the control room. Ring it when the machine is cold and everyone can come home.",
       "reward": {
         "xp": 100,
-        "item": "minecraft:golden_carrot",
-        "count": 4
+        "item": "minecraft:bell",
+        "count": 1
       },
       "depends": "Plan Safe Reactor Containment",
       "optional": true,
@@ -2441,7 +2511,8 @@
       "stage": "draconic-reactor",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:redstone_lamp"
     },
     {
       "chapter": "Vanilla",
@@ -2497,25 +2568,25 @@
       "optional": true,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:blaze_powder"
+      "icon": "ars_nouveau:glyph_break"
     },
     {
       "chapter": "Information",
       "title": "Try a First Spell or Ritual",
-      "description": "Let me see what you made. In Ars Nouveau, claim the glyph from Your First Spellbook and leave a light by your door. With Occultism, drop one raw iron for the Foliot Crusher and collect the dust. In Scriptor, follow A Book in an Unknown Hand, then A Desk for Two to read what you found before casting.\n\nAny one result will do, including a spell from another school. Tick when you see it work. I own thousands of books. None of them has yet lit my doorstep by itself.",
+      "description": "Let me see what you made. In Ars Nouveau, claim the glyph from Your First Spellbook and leave a light by your door. With Occultism, drop one raw iron for the Foliot Crusher and collect the dust. In Scriptor, follow A Book in an Unknown Hand, then A Desk for Two to read what you found before casting.\n\nAny one result will do, including a spell from another school. Tick when you see it work. I own thousands of books. None of them has yet lit my doorstep by itself.\n\nTwo lanterns for your doorstep if you chose a school that has yet to teach you light.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:golden_carrot",
+        "item": "minecraft:lantern",
         "count": 2
       },
       "depends": "Pick Your First Magic",
       "optional": true,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:amethyst_shard"
+      "icon": "ars_nouveau:glyph_light"
     },
     {
       "chapter": "Vanilla",
@@ -2540,14 +2611,14 @@
     {
       "chapter": "Information",
       "title": "Take Your Magic Into the World",
-      "description": "Mark home on your map. Pack food, torches and a way back. On a short trip, light the side of each fork that leads home with Touch and Conjure Magelight. Then turn around and follow your lights.\n\nChose the crusher? Leave it safe at home. Bring back ore from the trip and compare its yield with the raw ore you smelt yourself. Any one field test counts.",
+      "description": "Mark home on your map. Pack food, torches and a way back. On a short trip, light the side of each fork that leads home with Touch and Conjure Magelight. Then turn around and follow your lights.\n\nChose the crusher? Leave it safe at home. Bring back ore from the trip and compare its yield with the raw ore you smelt yourself. Any one field test counts.\n\nThree portions for the return journey. Save one for whoever forgot to pack lunch.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 25,
-        "item": "minecraft:firework_rocket",
-        "count": 4
+        "item": "minecraft:cooked_salmon",
+        "count": 3
       },
       "depends": "Try a First Spell or Ritual",
       "optional": true,
@@ -2588,7 +2659,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "scriptor:casting_lectern"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2605,7 +2677,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "occultism:iron_dust"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2622,24 +2695,26 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "hexerei:willow_broom"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Vengeance Pickaxe: Fortune with a Price",
-      "description": "Search EMI for EvilCraft’s Vengeance Pickaxe and read the curse before crafting it. Fortune can increase the drops from a single ore block. If you want to turn those drops into extra ingots, see Double Raw Ore. Take a spare pick until you know what Vengeance costs you.",
+      "description": "Search EMI for EvilCraft’s Vengeance Pickaxe and read the curse before crafting it. Fortune can increase the drops from a single ore block. If you want to turn those drops into extra ingots, see Double Raw Ore. Take a spare pick until you know what Vengeance costs you.\n\nTake the rope down a shaft. Check the way back up before you start mining.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:torch",
+        "item": "farmersdelight:rope",
         "count": 8
       },
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "evilcraft:vengeance_pickaxe"
     },
     {
       "chapter": "Information",
@@ -2671,7 +2746,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "comforts:sleeping_bag_red"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2686,7 +2762,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:apple"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2701,7 +2778,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:emerald_ore"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2716,7 +2794,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:enchanting_table"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2731,7 +2810,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:jukebox"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2746,7 +2826,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:tripwire_hook"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2761,7 +2842,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:lava_bucket"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2776,7 +2858,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:wheat"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2791,7 +2874,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:iron_axe"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2806,7 +2890,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:totem_of_undying"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2821,12 +2906,13 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "prefab:item_house"
     },
     {
       "chapter": "Tips & Tricks",
       "title": "Browse Better Advancements",
-      "description": "Better Advancements improves the vanilla advancement interface and navigation. Advancements record their own progress; they are not the same as FTB Quest claims, Progression Paths or MXP. Use both interfaces as complementary ways to understand what you've discovered.",
+      "description": "Open Advancements and choose the Minecraft tab. Find the path from your iron pick to Diamonds! Which step have you reached? Compare it with Vanilla → Diamond here. Advancement credit and an unclaimed quest gift can coexist.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2836,7 +2922,8 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:golden_helmet"
     },
     {
       "chapter": "Tips & Tricks",
@@ -2851,46 +2938,49 @@
       "depends": null,
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:writable_book"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Welcome to the Magic of Alcohol",
-      "description": "This chapter teaches three DIFFERENT installed drink systems: Brewin' and Chewin' ferments liquids and foods in a Keg; Cocktails Delight adds spirits and mixed drinks, some conditional on other food mods; Beachparty mixes tropical cocktails at a Palm Bar, with a Mini Fridge for ice. Food & Fishing covers farms and meals, while Road to the Endgame covers the vanilla Brewing Stand. No separate brewmaster book is required. Read the branches, then check this orientation quest. Task: manual acknowledgment, not a recipe check.",
+      "description": "Three invitations arrived this morning. A brewer wants a hand with a Keg, a cook has plans for White Rum and someone on the beach wants ice.\n\nStart at Read the Brewer’s In-Game Reference for the Keg or Find Coconuts and Palm Wood for the Palm Bar. Food & Fishing supplies the kitchen. For potions, open Road to the Endgame → Build a Brewing Stand. Choose one invitation and tick here.\n\nPress U on this Canvas in EMI and find a Canvas Sign. Put the first drink on your menu.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "farmersdelight:canvas",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": true,
-      "first_log": false
+      "first_log": false,
+      "icon": "brewinandchewin:coaster"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Read the Brewer's In-Game Reference",
-      "description": "The village has a new roof, half a field of wheat and something to celebrate. Can you manage refreshments?\n\nOpen Advancements (default L) and find the beer icon for Brewin’ and Chewin’. Follow its Keg branch. In EMI, press R on the Keg and U to look for what it makes. Find a drink you’d like to serve. The first Keg recipes are here if the viewer omits the vats.\n\nFor a seaside table without a brewery, start at Find Coconuts and Palm Wood.",
+      "description": "The village has a new roof, half a field of wheat and something to celebrate. Can you manage refreshments?\n\nOpen Advancements (default L) and find the beer icon for Brewin’ and Chewin’. Follow its Keg branch. In EMI, press R on the Keg and U to look for what it makes. Find a drink you’d like to serve. The first Keg recipes are here if the viewer omits the vats.\n\nFor a seaside table without a brewery, start at Find Coconuts and Palm Wood.\n\nSave this for the center of the Keg.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:paper",
-        "count": 2
+        "item": "minecraft:honeycomb",
+        "count": 1
       },
       "depends": "Welcome to the Magic of Alcohol",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:honeycomb"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Build a Keg",
-      "description": "For the Keg, sandwich a plank between two iron ingots in the top row. Do the same with honeycomb in the middle row. Fill the bottom with planks.\n\nSet it near the kitchen and open it. Find the four ingredient slots before you fetch a bucket. I spent a very long afternoon getting honey out of the wrong drawer.",
+      "description": "For the Keg, sandwich a plank between two iron ingots in the top row. Do the same with honeycomb in the middle row. Fill the bottom with planks.\n\nSet it near the kitchen and open it. Find the four ingredient slots before you fetch a bucket. I spent a very long afternoon getting honey out of the wrong drawer.\n\nKeep these two nuggets for the sides of your first set of Tankards.",
       "criterion": {
         "type": "item",
         "id": "brewinandchewin:keg",
@@ -2898,18 +2988,19 @@
       },
       "reward": {
         "xp": 20,
-        "item": "minecraft:honeycomb",
+        "item": "minecraft:iron_nugget",
         "count": 2
       },
       "depends": "Read the Brewer's In-Game Reference",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "brewinandchewin:keg"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Make Your Serving Tankards",
-      "description": "Set a plank in each top corner and an iron nugget at each side of the middle row. Fill the bottom with planks. That makes four Tankards.\n\nPut empties in the serving slot of a finished Keg. Check its output preview if it refuses your cup. You can also use the indicated container on the Keg itself.",
+      "description": "Set a plank in each top corner and an iron nugget at each side of the middle row. Fill the bottom with planks. That makes four Tankards.\n\nPut empties in the serving slot of a finished Keg. Check its output preview if it refuses your cup. You can also use the indicated container on the Keg itself.\n\nOne mushroom per batch of Beer. Put it in an ingredient slot, well away from the serving cups.",
       "criterion": {
         "type": "item",
         "id": "brewinandchewin:tankard",
@@ -2917,13 +3008,14 @@
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "minecraft:brown_mushroom",
+        "count": 2
       },
       "depends": "Build a Keg",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "brewinandchewin:tankard"
     },
     {
       "chapter": "Alcohol is Magic",
@@ -2940,46 +3032,49 @@
       "depends": "Make Your Serving Tankards",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:water_bucket"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "First Brew: Beer",
-      "description": "Fill the Keg with 1,000 mB of water. Add wheat dough, wheat seeds and a brown mushroom, leaving one slot empty. Raw wheat won’t do. Press R on Wheat Dough in EMI for a Farmer’s Delight recipe.\n\nWatch the progress bar fill, then put empty Tankards in the serving slot. Tick when you pour your first Beer.",
+      "description": "Fill the Keg with 1,000 mB of water. Add one wheat, one wheat seed and one brown mushroom, leaving the fourth slot empty. Use the harvested grain directly. Wait for the fermentation bar to fill.\n\nServe into empty Tankards. A full batch holds four 250 mB servings. Tick after you pour the first. I’ve brought four Coasters. Let’s see how many of them actually get used.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:glass_bottle",
+        "item": "brewinandchewin:coaster",
         "count": 4
       },
       "depends": "Prime the Keg and Read Its Temperature",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "brewinandchewin:beer"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "A Honey Mead Batch",
-      "description": "This time put 1,000 mB of honey in the tank. Add wheat, wheat seeds and sweet berries. Keep the fourth slot empty. This batch wants the grain itself. Save the dough for bread.\n\nWait for fermentation to finish and use the container shown in the output preview. Tick when you serve the Mead.",
+      "description": "Put 1,000 mB of honey in the tank. Add wheat, wheat seeds and sweet berries. Keep the fourth slot empty. If the Keg still contains water, empty it first.\n\nWait for fermentation to finish and pour the Mead into Tankards. Here are berries to plant for a second batch.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 25,
-        "item": "minecraft:honey_bottle",
-        "count": 2
+        "item": "minecraft:sweet_berries",
+        "count": 4
       },
       "depends": "Prime the Keg and Read Its Temperature",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "brewinandchewin:mead"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "A Keg Makes Food, Too",
-      "description": "My invitation said refreshments. I was hoping someone would think of fudge.\n\nFor Cocoa Fudge, use 250 mB of milk, sugar and two cocoa beans in the Keg. Aim for temperature 2. Collect the food when the batch finishes.\n\nPrefer cheese? Watch for a honeycomb in the serving preview. Press U on your cheese in EMI to find slices at the Farmer’s Delight Cutting Board. Serve one food to finish.",
+      "description": "My invitation said refreshments. I was hoping someone would think of fudge.\n\nFor Cocoa Fudge, use 500 mB of milk, sugar and two cocoa beans in the Keg. Aim for temperature 2. Collect the food when the batch finishes.\n\nPrefer cheese? Watch for a honeycomb in the serving preview. Press U on your cheese in EMI to find slices at the Farmer’s Delight Cutting Board. Serve one food to finish.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2991,7 +3086,8 @@
       "depends": "Prime the Keg and Read Its Temperature",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "brewinandchewin:cocoa_fudge"
     },
     {
       "chapter": "Alcohol is Magic",
@@ -3008,24 +3104,26 @@
       "depends": "Prime the Keg and Read Its Temperature",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:barrel"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Cocktails Delight: Learn the Two Workflows",
-      "description": "First find White Rum in EMI. Press R to look for the Keg recipe, or open Ferment White Rum here. Then press U on the filled drink and find a cocktail you can mix at a crafting table.\n\nWhich part takes time and which needs only a grid? Choose a mixed drink whose ingredients you can obtain. A missing fruit recipe needn’t hold up the party.",
+      "description": "First find White Rum in EMI. Press R to look for the Keg recipe, or open Ferment White Rum here. Then press U on the filled drink and find a cocktail you can mix at a crafting table.\n\nWhich part takes time and which needs only a grid? Choose a mixed drink whose ingredients you can obtain. A missing fruit recipe needn’t hold up the party.\n\nReserve a spoonful for each batch of White Rum.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "minecraft:sugar",
+        "count": 2
       },
       "depends": "Read the Brewer's In-Game Reference",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:crafting_table"
     },
     {
       "chapter": "Alcohol is Magic",
@@ -3044,7 +3142,8 @@
       "depends": "Cocktails Delight: Learn the Two Workflows",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "cocktailsdelight:rum"
     },
     {
       "chapter": "Alcohol is Magic",
@@ -3061,24 +3160,26 @@
       "depends": "Ferment White Rum",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:potion"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "The Piña Colada Ingredient Puzzle",
-      "description": "There are two coconut drinks on my menu and only one of them needs rum. Search EMI for the Cocktails Delight Piña Colada. Open its recipe and check which pineapple and coconut actually fit.\n\nIf it appears, mix two accepted pineapple portions, one coconut, one White Rum and four glass bottles for four servings. If the recipe is missing, take it off the menu and turn to Serve a Coconut Cocktail. Tick when you know which drink you can offer.",
+      "description": "There are two coconut drinks on my menu and only one of them needs rum. Search EMI for the Cocktails Delight Piña Colada. Open its recipe and check which pineapple and coconut actually fit.\n\nIf it appears, mix two accepted pineapple portions, one coconut, one White Rum and four glass bottles for four servings. If the recipe is missing, take it off the menu and turn to Serve a Coconut Cocktail. Tick when you know which drink you can offer.\n\nTake this Open Coconut to the Palm Bar. Save it for the drink you know you can make.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:flower_pot",
-        "count": 2
+        "item": "beachparty:coconut_open",
+        "count": 1
       },
       "depends": "Mix a Drink and Check Its Side Effects",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "cocktailsdelight:pina_colada"
     },
     {
       "chapter": "Alcohol is Magic",
@@ -3095,12 +3196,13 @@
       "depends": "Read the Brewer's In-Game Reference",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "beachparty:coconut"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Construct a Palm Bar",
-      "description": "Build a Beachparty Palm Bar from seven Palm Planks. Fill the top row. Fill the left and middle columns beneath it. That gives you three bars.\n\nPlace one and open it. Follow Serve a Coconut Cocktail for your first mixture. Put the others end to end if more guests arrive. They always do.",
+      "description": "Build a Beachparty Palm Bar from seven Palm Planks. Fill the top row. Fill the left and middle columns beneath it. That gives you three bars.\n\nPlace one and open it. Follow Serve a Coconut Cocktail for your first mixture. Put the others end to end if more guests arrive. They always do.\n\nTwo stools for your first guests. Set them on the serving side.",
       "criterion": {
         "type": "item",
         "id": "beachparty:palm_bar",
@@ -3108,18 +3210,19 @@
       },
       "reward": {
         "xp": 25,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "beachparty:palm_bar_stool",
+        "count": 2
       },
       "depends": "Find Coconuts and Palm Wood",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "beachparty:palm_bar"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Build a Mini Fridge for Ice",
-      "description": "Place three iron ingots across the top of a crafting grid. Below them put redstone dust between two more ingots.\n\nGive your Mini Fridge an ordinary water bottle. After about a minute at normal speed, take out the Ice. If nothing starts, check that you supplied a filled bottle and left room for the result.",
+      "description": "Place three iron ingots across the top of a crafting grid. Below them put redstone dust between two more ingots.\n\nGive your Mini Fridge an ordinary water bottle. After about a minute at normal speed, take out the Ice. If nothing starts, check that you supplied a filled bottle and left room for the result.\n\nKeep this honey beside the ice for Serve a Coconut Cocktail.",
       "criterion": {
         "type": "item",
         "id": "beachparty:mini_fridge",
@@ -3127,18 +3230,19 @@
       },
       "reward": {
         "xp": 25,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "minecraft:honey_bottle",
+        "count": 1
       },
       "depends": "Construct a Palm Bar",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "beachparty:mini_fridge"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Serve a Coconut Cocktail",
-      "description": "At the Palm Bar mix one Open Coconut, one block of Ice and one Honey Bottle. Take the Coconut Cocktail. It gives temporary Strength.\n\nNo rum, no pineapple and no wait at the Keg. We may yet open before sunset.",
+      "description": "At the Palm Bar mix one Open Coconut, one block of Ice and one Honey Bottle. Take the Coconut Cocktail. It gives temporary Strength.\n\nNo rum, no pineapple and no wait at the Keg. We may yet open before sunset.\n\nSet the cocktail on this Palm Table for the serving test.",
       "criterion": {
         "type": "item",
         "id": "beachparty:coconut_cocktail",
@@ -3146,47 +3250,50 @@
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:honeycomb",
-        "count": 3
+        "item": "beachparty:palm_table",
+        "count": 1
       },
       "depends": "Build a Mini Fridge for Ice",
       "optional": false,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "beachparty:coconut_cocktail"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Place, Sip, and Compare Effects",
-      "description": "Read the effect on your Coconut Cocktail, then set it on a table and interact with it for one serving. Check the Strength timer and look back at the table. Is there a serving left for your guest?\n\nIf you have a second cocktail, try using it directly after the first effect wears off. Which way would you serve a crowd? Tick after the first sip at the table.",
+      "description": "Read the effect on your Coconut Cocktail, then set it on a table and interact with it for one serving. Check the Strength timer and look back at the table. Is there a serving left for your guest?\n\nIf you have a second cocktail, try using it directly after the first effect wears off. Which way would you serve a crowd? Tick after the first sip at the table.\n\nI promised the first two guests a place to sit in the sun.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 15,
-        "item": "minecraft:sea_pickle",
+        "item": "beachparty:beach_towel",
         "count": 2
       },
       "depends": "Serve a Coconut Cocktail",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "beachparty:palm_table"
     },
     {
       "chapter": "Alcohol is Magic",
       "title": "Open the Beach Bungalow",
-      "description": "Set out a Palm Bar, a working Mini Fridge and a Coconut Cocktail at the bungalow. Try serving a guest and making the next drink without leaving the room. Tick when you can do both.\n\nThe Keg, fishing spot and cheese board are up to you. I’ll take the chair facing the water. For once, I’d like to see a sail on the horizon and know it’s a friend.",
+      "description": "Set out a Palm Bar, a working Mini Fridge and a Coconut Cocktail at the bungalow. Try serving a guest and making the next drink without leaving the room. Tick when you can do both.\n\nThe Keg, fishing spot and cheese board are up to you. I’ll take the chair facing the water. For once, I’d like to see a sail on the horizon and know it’s a friend.\n\nOne chair, as promised. If you get there before I do, save me a view.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 45,
-        "item": "minecraft:lantern",
-        "count": 2
+        "item": "beachparty:beach_chair",
+        "count": 1
       },
       "depends": "Serve a Coconut Cocktail",
       "optional": true,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "beachparty:beach_chair"
     },
     {
       "chapter": "Ars Nouveau",
@@ -5398,11 +5505,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open Monk and check its current initiation and equipment rules. Empty your fighting hand and compare an unarmed strike with and without armor. Pick a training objective from the tree and check your progress after practice. Read the restrictions on Unlimited Monk before choosing another Path.",
+      "description": "Open Monk and check its current initiation and equipment rules. Empty your fighting hand and compare an unarmed strike with and without armor. Pick a training objective from the tree and check your progress after practice. Read the restrictions on Unlimited Monk before choosing another Path.\n\nMark a practice square with the red carpet. Empty your hands first. The villagers have asked me to remind you that none of them is a training dummy.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:stick",
-        "count": 1
+        "item": "minecraft:red_carpet",
+        "count": 4
       },
       "depends": null,
       "optional": true,
@@ -5410,7 +5517,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:rabbit_foot"
     },
     {
       "chapter": "Skills & Factions",
@@ -5430,7 +5538,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:crossbow"
     },
     {
       "chapter": "Skills & Factions",
@@ -5450,7 +5559,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:golden_boots"
     },
     {
       "chapter": "Skills & Factions",
@@ -5458,11 +5568,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "JAWR owns vampirism in this pack; the separate Vampirism mod is retired. Consult JAWR's in-game guide for the native transformation and Lilith's blood route; inspect the Vampire skill category after successful transformation. Blood feeding and sunlight are native mechanics. This checkmark does not change your form.",
+      "description": "Before you accept Lilith’s blood, open Just Another Witchery Remake → A Guest Named Elle, then Six Ranks by Night. Find the feeding and daylight rules before choosing a home. Mark a route you could cover without stepping into sunlight.\n\nAfter a transformation, check your Vampire skills in Tyr Progression. This decision is yours. You can finish the reading and keep the sunrise.\n\nFor a covered doorway. Walk the whole route and check for gaps.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:redstone",
-        "count": 2
+        "item": "minecraft:black_wool",
+        "count": 4
       },
       "depends": null,
       "optional": true,
@@ -5470,7 +5580,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "witchery:bottle_of_blood"
     },
     {
       "chapter": "Skills & Factions",
@@ -5478,11 +5589,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "JAWR also owns lycanthropy; the separate Werewolves mod is retired. Consult the JAWR in-game guide and its wolfsbane-related transformation route, then inspect the Werewolf skill category. Follow the current native cure rules before changing forms. This checkmark is not a transformation trigger.",
+      "description": "Follow Just Another Witchery Remake → A Different Moon and The Huntsman’s Shape. Check what the altar asks for and how to seek a cure before changing anything. Where will you spend the first night?\n\nCheck your Werewolf skills after changing form. You can read this now and decide later.\n\nMark the path between the altar and home.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:bone",
-        "count": 1
+        "item": "minecraft:lantern",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -5490,7 +5601,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "witchery:wolfsbane"
     },
     {
       "chapter": "Skills & Factions",
@@ -5498,10 +5610,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Graduate in Information before transforming. Check your current Path and its restrictions in Tyr Progression. As a human, look for an Elder Dragon Bone in dragon or hunter structures. Combine it with an oak plank and use the placed Dragon Altar to open the selector.\n\nChoose supper before you choose a body. Cave dragons favor raw land meat, Forest dragons prefer plants and fungi, and Sea dragons favor seafood and sea plants. Compare a food tooltip from each pantry.\n\nSpecies and appearance are separate choices. Close the screen before confirming if you want time to think. You can tick here and stay human.",
+      "description": "Graduate in Information before transforming. Check your current Path and its restrictions in Tyr Progression. As a human, look for an Elder Dragon Bone in dragon or hunter structures. Combine it with an oak plank and use the placed Dragon Altar to open the selector.\n\nChoose supper before you choose a body. Cave dragons favor raw land meat, Forest dragons prefer plants and fungi, and Sea dragons favor seafood and sea plants. Compare a food tooltip from each pantry.\n\nSpecies and appearance are separate choices. Close the screen before confirming if you want time to think. You can tick here and stay human.\n\nStock a separate pantry for the diet you’re considering.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:golden_carrot",
+        "item": "minecraft:barrel",
         "count": 1
       },
       "depends": null,
@@ -5510,7 +5622,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "dragonsurvival:oak_dragon_altar"
     },
     {
       "chapter": "Skills & Factions",
@@ -5518,30 +5631,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open Just Another Witchery Remake → A Vessel With a Name. Follow the Taglock, cage and binding instructions there. Compare Soulbind with Soul Severance in EMI before choosing. Where will you keep the phylactery, and how would you undo the bond?\n\nTick when you can answer both. You don’t have to try dying. I do wish more of my champions understood that.",
+      "description": "Open Just Another Witchery Remake → A Vessel With a Name. Follow the Taglock, cage and binding instructions there. Compare Soulbind with Soul Severance in EMI before choosing. Where will you keep the phylactery, and how would you undo the bond?\n\nTick when you can answer both. You don’t have to try dying. I do wish more of my champions understood that.\n\nDisplay a reminder of what you bound. Keep the actual phylactery somewhere safer.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:paper",
-        "count": 2
-      },
-      "depends": null,
-      "optional": true,
-      "role": "guide",
-      "stage": "",
-      "layout": null,
-      "overview": false,
-      "first_log": false
-    },
-    {
-      "chapter": "Skills & Factions",
-      "title": "Lichdom: Goety",
-      "criterion": {
-        "type": "checkmark"
-      },
-      "description": "In Goety, open Your Soul Has an Address to set up the Arca and check its owner. Read On Lichdom before you trust it with your life. Then follow An Agreement With Death for the moon, soul reserve and ritual.\n\nWhat happens to your soul store if the Arca breaks? Decide where to protect it before you drink anything. Reading this lesson leaves you mortal if that’s how you arrived.",
-      "reward": {
-        "xp": 10,
-        "item": "minecraft:bone",
+        "item": "minecraft:item_frame",
         "count": 1
       },
       "depends": null,
@@ -5550,7 +5643,29 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "witchery_forbidden_magic:phylactery"
+    },
+    {
+      "chapter": "Skills & Factions",
+      "title": "Lichdom: Goety",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "description": "In Goety, open Your Soul Has an Address to set up the Arca and check its owner. Read On Lichdom before you trust it with your life. Then follow An Agreement With Death for the moon, soul reserve and ritual.\n\nWhat happens to your soul store if the Arca breaks? Decide where to protect it before you drink anything. Reading this lesson leaves you mortal if that’s how you arrived.\n\nMark the last passage to your Arca so you can find it again.",
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:soul_torch",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "role": "guide",
+      "stage": "",
+      "layout": null,
+      "overview": false,
+      "first_log": false,
+      "icon": "goety:arca"
     },
     {
       "chapter": "Skills & Factions",
@@ -5558,10 +5673,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. Archlich combines the two lich routes. Check your eligibility for the second before beginning another ritual. Keep track of where each anchor is and how to supply it.",
+      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. Archlich combines the two lich routes. Check your eligibility for the second before beginning another ritual. Keep track of where each anchor is and how to supply it.\n\nLabel the two supply chests. Which one keeps the Arca fed?",
       "reward": {
         "xp": 10,
-        "item": "minecraft:paper",
+        "item": "farmersdelight:purple_canvas_sign",
         "count": 2
       },
       "depends": null,
@@ -5570,7 +5685,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:soul_lantern"
     },
     {
       "chapter": "Skills & Factions",
@@ -5578,11 +5694,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "A Dracolich combines a dragon form with one source of lichdom. Look at the restrictions on your current form and check the chosen ritual in its own guide. If the combination is unavailable, keep your existing form and anchor intact.",
+      "description": "A Dracolich combines a dragon form with one source of lichdom. Look at the restrictions on your current form and check the chosen ritual in its own guide. If the combination is unavailable, keep your existing form and anchor intact.\n\nA banner for the roost. It looked a little bare after all those bones.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:paper",
-        "count": 2
+        "item": "minecraft:black_banner",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -5590,7 +5706,8 @@
       "stage": "",
       "layout": null,
       "overview": false,
-      "first_log": false
+      "first_log": false,
+      "icon": "minecraft:dragon_head"
     },
     {
       "chapter": "Artifacts",
@@ -7900,12 +8017,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 8
+        "item": "minecraft:item_frame",
+        "count": 2
       },
       "depends": "The Last Stone",
       "optional": true,
-      "description": "Put a Hopperhock beside an empty chest and bind it to a pool. Drop one seed, then test a frame filter. Compare its reach with and without mana.\n\nAn Orechid consumes mana to change nearby stone. It needs both Pride and Greed runes and Pixie Dust from Alfheim. Keep the two experiments apart until you can feed both.",
+      "description": "Put a Hopperhock beside an empty chest and bind it to a pool. Drop one seed, then test a frame filter. Compare its reach with and without mana.\n\nAn Orechid consumes mana to change nearby stone. It needs both Pride and Greed runes and Pixie Dust from Alfheim. Keep the two experiments apart until you can feed both.\n\nUse the spare frames to show which items belong in each chest.",
       "position": [
         -13.5,
         13.0
@@ -7964,12 +8081,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 8
+        "item": "minecraft:blue_wool",
+        "count": 4
       },
       "depends": "A Parcel for Alfheim",
       "optional": true,
-      "description": "Follow Corporea in the Lexica. Convert sparks with the portal materials and End supplies, place them on nearby stores and include one Master Corporea Spark. Connect an Index and request one named item. Watch which chest pays.",
+      "description": "Follow Corporea in the Lexica. Convert sparks with the portal materials and End supplies, place them on nearby stores and include one Master Corporea Spark. Connect an Index and request one named item. Watch which chest pays.\n\nGive the Index a four-block test before you try Storage & Logistics → Ask for Exactly Eight.",
       "position": [
         -9.0,
         18.2
@@ -8890,12 +9007,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 8
+        "item": "minecraft:iron_shovel",
+        "count": 1
       },
       "depends": "The Second Age",
       "optional": true,
-      "description": "Put a worn tool and Blood into a Blood Chest. Watch durability and check for curses before using it again.\n\nFollow the Purifier page for unwanted effects. Infuse a Dead Bush with 800 mB, grow the Undead Tree and use its reinforced planks for the hollow colossal chest.",
+      "description": "Put a worn tool and Blood into a Blood Chest. Watch durability and check for curses before using it again.\n\nFollow the Purifier page for unwanted effects. Infuse a Dead Bush with 800 mB, grow the Undead Tree and use its reinforced planks for the hollow colossal chest.\n\nWear this spare shovel down on dirt for your first repair trial.",
       "position": [
         -2.2,
         13.4
@@ -9304,12 +9421,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 8
+        "item": "minecraft:target",
+        "count": 1
       },
       "depends": "The First Ghost",
       "optional": true,
-      "description": "Use the charged totem in the Empty Focus and Magic Fabric recipes. Check its remaining charge. Make a Dark Wand with lapis and planks.\n\nIn Controls find Open Wand Focus Slot, normally Z. Fit a working focus, cast at a safe target and watch cost and cooldown.",
+      "description": "Use the charged totem in the Empty Focus and Magic Fabric recipes. Check its remaining charge. Make a Dark Wand with lapis and planks.\n\nIn Controls find Open Wand Focus Slot, normally Z. Fit a working focus, cast at a safe target and watch cost and cooldown.\n\nPut this at the far end of an empty practice lane. Keep bystanders out of the way.",
       "position": [
         -8.0,
         3.0
@@ -9873,7 +9990,7 @@
         4.3,
         14.3
       ],
-      "icon": "hexcasting:scroll"
+      "icon": "minecraft:feather"
     },
     {
       "chapter": "Hex Casting",
@@ -10291,7 +10408,7 @@
         -5.6,
         9.9
       ],
-      "icon": "irons_spellbooks:common_ink"
+      "icon": "minecraft:fire_charge"
     },
     {
       "chapter": "Iron's Spells 'n Spellbooks",
@@ -11169,12 +11286,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:cobbled_deepslate",
-        "count": 1
+        "item": "minecraft:item_frame",
+        "count": 2
       },
       "depends": "Three Places for Vitae",
       "optional": true,
-      "description": "Use a blank tablet to build the Tabula Vitae and socket the bound Orb. Check the recipe’s Anima cost and tier before arranging ingredients.\n\nReserve more Tabula Rasa for Blank Runes. The Discipulus Orb comes before the scribe tool.",
+      "description": "Use a blank tablet to build the Tabula Vitae and socket the bound Orb. Check the recipe’s Anima cost and tier before arranging ingredients.\n\nReserve more Tabula Rasa for Blank Runes. The Discipulus Orb comes before the scribe tool.\n\nDisplay a spare example of the rune you’re making beside its ingredients.",
       "position": [
         0.0,
         7.8
@@ -11628,7 +11745,7 @@
       },
       "depends": "The First Glyph",
       "optional": true,
-      "description": "Open Getting Started → Books of Binding in the Dictionary of Spirits. Prepare a Taboo Book, Purified Ink and an Awakened Feather. For the Foliot book, use Mysterious Scrap Metal from Apotheosis → Take It Apart or a spare unsocketed Cracked gem. Bind the book with your Dictionary. You keep the Dictionary.\n\nRead First Ritual, then Summoning Rituals → Summon Foliot Crusher. Follow the blue link for Aviar’s Circle and project the nine-by-nine preview. Match the golden center, white glyphs and four candles on both levels.",
+      "description": "Open Getting Started → Books of Binding in the Dictionary of Spirits. Prepare a Taboo Book, Purified Ink and an Awakened Feather. For the Foliot book, use Mysterious Scrap Metal from Apotheosis → Take It Apart or a spare unsocketed Cracked gem. Bind the book with your Dictionary. You keep the Dictionary.\n\nRead First Ritual, then Summoning Rituals → Summon Foliot Crusher. Follow the blue link for Aviar’s Circle and project the nine-by-nine preview. Match the golden center, white glyphs and four candles on both levels.\n\nKeep these feathers for the next three bindings. Each job needs its own bound book.",
       "position": [
         2.8,
         7.9
@@ -11648,12 +11765,12 @@
       },
       "depends": "A Name in Blue",
       "optional": true,
-      "description": "Set four ordinary Sacrificial Bowls within eight blocks of the Golden Sacrificial Bowl. Put one ingot in each. You need iron, gold, copper and silver. Right-click the golden bowl with your bound Foliot book. Give the ritual about a minute.\n\nDrop one raw iron near the spirit. Sparks and a crushing sound mean it’s working. Look for two dusts. If the ritual never started, check the projected circle, candle heights and the name on the book.\n\nTick when you collect the dust. Kindly let it finish before handing it a mountain.",
+      "description": "Set four ordinary Sacrificial Bowls within eight blocks of the Golden Sacrificial Bowl. Put one ingot in each. You need iron, gold, copper and silver. Right-click the golden bowl with your bound Foliot book. Give the ritual about a minute.\n\nDrop one raw iron near the spirit. Sparks and a crushing sound mean it’s working. Look for two dusts. If the ritual never started, check the projected circle, candle heights and the name on the book.\n\nTick when you collect the dust. Kindly let it finish before handing it a mountain.\n\nSmelt both dusts with the coal here. See Road to the Endgame → Map Out Your Infrastructure for the delivery test.",
       "position": [
         2.8,
         10.5
       ],
-      "icon": "occultism:book_of_binding_foliot"
+      "icon": "occultism:iron_dust"
     },
     {
       "chapter": "Occultism",
@@ -11771,12 +11888,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 8
+        "item": "minecraft:name_tag",
+        "count": 1
       },
       "depends": "A Name in Purple",
       "optional": true,
-      "description": "Foliot-craft the Controller Base with an Otherstone Pedestal, two copper and gold.\n\nDjinni-craft a Dimensional Matrix with three quartz blocks and an ender pearl. Combine vertically. Deposit one named stack and take it back out.",
+      "description": "Foliot-craft the Controller Base with an Otherstone Pedestal, two copper and gold.\n\nDjinni-craft a Dimensional Matrix with three quartz blocks and an ender pearl. Combine vertically. Try a named stack before you move the whole warehouse.\n\nUse an anvil to name this tag and try to find it again among the contents. Give the name to a favorite creature when you’re done.",
       "position": [
         2.2,
         15.7
@@ -11813,17 +11930,17 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:carrot",
-        "count": 4
+        "item": "farmersdelight:canvas",
+        "count": 2
       },
       "depends": "A Name in Purple",
       "optional": true,
-      "description": "Summon a Cleaner and link a destination. Order a Transporter to extract from that inventory and deposit elsewhere.\n\nUse the Machine Manager Book for a processor. Try a Farmer or Lumberjack on a bounded plot. Watch the stock change for a full cycle.",
+      "description": "A crusher can’t take a delivery job. In the Dictionary, find the Foliot Transporter ritual. Copy Aviar’s Circle, put a minecart, chest, dispenser and hopper in separate bowls, then use a bound Foliot book on the golden bowl. Keep the Transporter’s Book of Calling.\n\nUse the linked book to choose Set Extract, then sneak-use it on the sending chest. Choose Set Deposit and sneak-use it on the receiving chest. Aim at the face you want the worker to use. If the book is unbound, sneak-use it on your own spirit once. Repeating that can put the spirit back in the book.\n\nRun the test in Storage & Logistics → One Stack, One Destination. For loose items summon a Cleaner instead, replacing the minecart with a brush. Set Deposit on a chest. A processor needs the Machine Manager’s book. For a Farmer or Lumberjack mark out a small plot first.\n\nKeep the books beside the right chests. Canvas can make signs for the two jobs.",
       "position": [
         6.8,
         15.7
       ],
-      "icon": "occultism:book_of_binding_djinni"
+      "icon": "occultism:book_of_calling_foliot_transport_items"
     },
     {
       "chapter": "Occultism",
@@ -11855,17 +11972,17 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:torch",
-        "count": 8
+        "item": "minecraft:barrel",
+        "count": 2
       },
       "depends": "A Mine Without Stairs",
       "optional": true,
-      "description": "Compare Afrit miners with the Marid Master in EMI. For the Ancient Eldritch miner, copy Contact Eldritch Spirit. Bring the Marid Master, Eternal Stella, Heart of the Deep, Abyssal Egg, Pure Darkness, Godforged Pearl, Cursium Ingot and Soul Crystal.\n\nCheck the human sacrifice before activating with the Mining Dimension Core. This takes thirteen minutes. Its Eldritch Logic Core is a weighted find.",
+      "description": "Compare Afrit miners with the Marid Master in EMI. For the Ancient Eldritch miner, copy Contact Eldritch Spirit. Bring the Marid Master, Eternal Stella, Heart of the Deep, Abyssal Egg, Pure Darkness, Godforged Pearl, Cursium Ingot and Soul Crystal.\n\nCheck the human sacrifice before activating with the Mining Dimension Core. This takes thirteen minutes. Its Eldritch Logic Core is a weighted find.\n\nGive the miner room to unload. I’ve sent one barrel for ores and one for the rarer things you’ll want to keep.",
       "position": [
         -2.2,
         21.0
       ],
-      "icon": "occultism:miner_foliot_unspecialized"
+      "icon": "occultism:miner_ancient_eldritch"
     },
     {
       "chapter": "Occultism",
@@ -11925,7 +12042,7 @@
         2.2,
         21.0
       ],
-      "icon": "occultism:storage_controller"
+      "icon": "occultism:storage_stabilizer_tier3"
     },
     {
       "chapter": "Pastel",
@@ -12683,7 +12800,7 @@
         6.8,
         17.9
       ],
-      "icon": "primalmagick:grimoire"
+      "icon": "primalmagick:theory_notes"
     },
     {
       "chapter": "Psi",
@@ -13211,7 +13328,7 @@
         2.0,
         16.2
       ],
-      "icon": "rootsclassic:crystal_staff"
+      "icon": "rootsclassic:spell_powder"
     },
     {
       "chapter": "Roots Classic",
@@ -13281,12 +13398,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_planks",
-        "count": 8
+        "item": "minecraft:note_block",
+        "count": 1
       },
       "depends": "A Very Small Orchestra",
       "optional": true,
-      "description": "Cycle knife patterns with use or sneak-scroll. Carve a base from a log, then up to five pole sections above.\n\nUse the Totemic Staff on the base for information and attack it with the staff to cancel a ceremony. We’ll use the base for music.",
+      "description": "Cycle knife patterns with use or sneak-scroll. Carve a base from a log, then up to five pole sections above.\n\nUse the Totemic Staff on the base for information and attack it with the staff to cancel a ceremony. We’ll use the base for music.\n\nMark the practice spot with a note block. For a ceremony, use the instruments in the guide.",
       "position": [
         -2.2,
         2.7
@@ -14392,12 +14509,12 @@
       },
       "depends": "Come to Me",
       "optional": true,
-      "description": "Carry more of your chosen block than anything else when selecting a Void Tear’s type. Toggle absorption, then move a sample to a chest.\n\nThe Infernal Tear consumes listed materials for experience. Check its value page before feeding anything precious.",
+      "description": "Combine a Ghast Tear, Nebulous Heart, Slime Pearl and lapis for a Void Tear. Carry more of the block you want to store than any other stack when choosing its type. Try the stone here. Toggle absorption and move a sample to a chest.\n\nAn Infernal Tear consumes materials for experience. Read its values before offering anything you meant to store.",
       "position": [
         -11.0,
         10.0
       ],
-      "icon": "reliquary:empty_void_tear"
+      "icon": "reliquary:void_tear"
     },
     {
       "chapter": "Reliquary Reincarnations",
@@ -14545,7 +14662,7 @@
         -5.0,
         14.0
       ],
-      "icon": "minecraft:experience_bottle"
+      "icon": "reliquary:lantern_of_paranoia"
     },
     {
       "chapter": "Reliquary Reincarnations",
@@ -14667,7 +14784,7 @@
       "description": "Open Progression → Skills & Factions and start with Read the Two Skill Systems. Search Controls for Tyr Progression to find your skill screen. Inspect a Path’s entry conditions before committing.\n\nGraduation starts you as a Normie with Core access. You can leave the choice of profession or transformation for later. Learning a spell from a book is a separate matter.\n\nI’ve left you a journal. Write down the conditions of a Path that appeals to you. Leave room to change your mind.",
       "first_log": false,
       "overview": false,
-      "icon": "minecraft:experience_bottle"
+      "icon": "minecraft:writable_book"
     },
     {
       "chapter": "Information",
@@ -14703,7 +14820,7 @@
       "description": "Look for a Bounty Board in a village. A decree sets the sorts of jobs on offer. Inspect the requested goods or kills, reward and time limit before taking a bounty. Carry the contract as you work, then use the completed bounty on the board to collect.\n\nTaking a hunting job won’t enroll you in the Hunter Path.",
       "first_log": false,
       "overview": false,
-      "icon": "minecraft:oak_sign"
+      "icon": "bountiful:bountyboard"
     },
     {
       "chapter": "Information",
@@ -14793,7 +14910,7 @@
       "description": "Skip the Vanilla tutorial? This and I'm ready to play! are the two confirmations. Check them in either order. The second ends Newbie mode immediately. You lose Newbie inventory, XP and travel protections. Skipped lessons give no free rewards.\n\nIf a teammate already ticked this box, click Confirm for Myself here. Otherwise the checkmark is enough.",
       "first_log": false,
       "overview": false,
-      "icon": "minecraft:writable_book"
+      "icon": "minecraft:goat_horn"
     },
     {
       "chapter": "Information",
@@ -14842,7 +14959,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Welcome, champion. Read the middle row from left to right or jump straight to the problem in front of you. The two rows above are supplies. Below are optional trades that consume what you hand in. The checkmarks are yours to tick. Ordinary item checks only look in your inventory. No chapter here locks a school of magic.",
+      "description": "When a village asks for glass, it usually means one broken window. After the Invasion, it meant a street.\n\nRead the middle row from left to right or start at the problem you have today. The rows above are supplies. The trades below spend what you submit. You can ignore every sale.\n\nFor the window project, open Vanilla → Find Your First Iron, then Map Out Your Infrastructure. Keep a little sand. We’ll need an original before we can make copies.",
       "icon": "minecraft:compass",
       "position": [
         -18,
@@ -14877,13 +14994,13 @@
       },
       "reward": {
         "xp": 2,
-        "item": "minecraft:glass_pane",
-        "count": 6
+        "item": "minecraft:sand",
+        "count": 4
       },
       "depends": null,
       "optional": true,
-      "description": "Look up a product you need in EMI. For ProjectE look for its EMC value and whether it can be learned. For Replication check the Terminal’s MatterOpedia and scan eligibility. A price in one system tells you nothing about the other.",
-      "icon": "replication:matter_tank",
+      "description": "Try sand. Check what ProjectE offers for it, then find it in the Replication Terminal’s MatterOpedia. Which system needs an original pattern, power and the right kind of matter? A price in one tells you nothing about the other.\n\nSave this sand for Replication → The Second Half. Ask the courier from Map Out Your Infrastructure to deliver it to Works. Leave the delivery chest separate from the machine until you know what will consume the sample.",
+      "icon": "replication:memory_chip",
       "position": [
         -2,
         0
@@ -14941,12 +15058,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:redstone",
-        "count": 4
+        "item": "minecraft:glass",
+        "count": 12
       },
       "depends": "Save Every Ingot",
       "optional": true,
-      "description": "Six panes, two ingots and redstone give eight pipes. Lay a short backbone. Branch to a powered Disintegrator, a Matter Tank and the printing machines. Leave space over the Chamber for Chip Storage. Feed FE from a generator and check that machine buffers rise.",
+      "description": "Six panes, two Replica Ingots and redstone make eight Matter Network Pipes. Run a short line with branches for the Disintegrator, Tank, Chamber, Chip Storage, Terminal and Replicator. Leave room over the Chamber for Chip Storage.\n\nThe pipes carry power as well as matter. Start with a generator beside the Disintegrator as in A Sufficiently Advanced Magic → Craft a Draconic Generator. Supply the network and check the Chamber’s energy before scanning.\n\nHere’s the glass for three tanks. Two go into the Disintegrator. Keep the third connected.",
       "position": [
         4.0,
         -4.0
@@ -14964,11 +15081,11 @@
       "reward": {
         "xp": 5,
         "item": "minecraft:glass",
-        "count": 8
+        "count": 2
       },
       "depends": "A Circuit for Matter",
       "optional": true,
-      "description": "Surround the center with four glass and four Replica Ingots as shown in EMI. Attach a tank to the pipes. Each holds 256,000 units of one type. Start with Earth. Add the other seven as you need them. Leave Void Excess off. I cannot put discarded matter back.",
+      "description": "Use four glass and four Replica Ingots per tank in the pattern shown in EMI. You need three tanks to start. Connect one to the pipes and reserve the other two for the Disintegrator. Each tank holds up to 256,000 units of one matter type. Start with Earth. Keep Void Excess off. I cannot put discarded matter back.\n\nThe next two blocks of glass go into the Disintegrator itself.",
       "position": [
         8.0,
         -4.0
@@ -15049,12 +15166,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:dirt",
-        "count": 4
+        "item": "minecraft:iron_trapdoor",
+        "count": 1
       },
       "depends": "The Pattern Desk",
       "optional": true,
-      "description": "Put a chip and one dirt into the Chamber. Supply more than 5,000 FE before each pass. A fresh pattern takes two half scans and 10,000 FE in total. The sample goes away at completion. Look for 100% before moving the chip. Never risk named or enchanted equipment as a test.",
+      "description": "Put a blank chip and one dirt into the Identification Chamber. Supply more than 5,000 FE before each pass. A fresh pattern takes two half scans and 10,000 FE in total. The sample disappears at completion. Look for 100% before moving the chip.\n\nFor a second pattern keep the chip, use an empty entry and repeat with ordinary sand. If progress stalls, check the charge and the output slot. Leave your best equipment out of the test.\n\nKeep this iron trapdoor for Chip Storage. Now we need somewhere to file that pattern.",
       "position": [
         4.0,
         0.0
@@ -15071,12 +15188,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:iron_trapdoor",
+        "item": "minecraft:piston",
         "count": 1
       },
       "depends": "The Second Half",
       "optional": true,
-      "description": "Connect Chip Storage and insert the written chip. Check the Terminal for the pattern. Each chip has sixteen entries and the case takes eight chips. Put the case immediately above the Chamber with spare chips inside to write directly into it.",
+      "description": "Connect Chip Storage and insert the written chip. Check the Terminal for the pattern. Each chip has sixteen entries and the case takes eight chips. Put the case immediately above the Chamber with spare chips inside to write directly into it.\n\nUse this piston in One Worker.",
       "position": [
         8.0,
         0.0
@@ -15093,12 +15210,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:piston",
-        "count": 1
+        "item": "minecraft:purple_stained_glass_pane",
+        "count": 8
       },
       "depends": "A Library on the Pipe",
       "optional": true,
-      "description": "Use a piston, redstone, iron and five Replica Ingots. Put the worker on the same powered network as the Terminal, chip and matter. Make room in its seven output slots. The moving bar alone does not mean you placed an order.",
+      "description": "Use a piston, redstone, iron and five Replica Ingots. Put the worker on the same powered network as the Terminal, chip and matter. Make room in its seven output slots. The moving bar alone does not mean you placed an order.\n\nEight panes for A Purple Jacket. Time a plain order before you fit the enclosure.",
       "position": [
         12.0,
         0.0
@@ -15113,17 +15230,17 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:moss_block",
+        "item": "minecraft:sand",
         "count": 2
       },
       "depends": "One Worker",
       "optional": true,
-      "description": "Request one dirt in the Terminal. Watch Earth move into the reservation, then collect the dirt from the Terminal or the worker. You just turned a room full of machinery into a shovel. I am absurdly proud of you. Tick once the order really arrives.",
+      "description": "Request one dirt in the Terminal. Watch Earth move into the reservation, then collect the dirt from the Terminal or the worker. You just turned a room full of machinery into a shovel. I am absurdly proud of you. Tick once the order really arrives.\n\nScan one sand if you haven’t already. Try the other in the Disintegrator and compare its Earth yield with dirt.",
       "position": [
         16.0,
         0.0
       ],
-      "icon": "replication:raw_replica"
+      "icon": "minecraft:dirt"
     },
     {
       "chapter": "Replication",
@@ -15138,12 +15255,12 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Check pattern completion, each matter type, reservations, power, redstone mode and output room in that order. A missing pattern and an unaffordable one have different solutions. Excluded stonecutting products may refuse scanning or disintegration. Test a plain input before rebuilding the pipes.",
+      "description": "Look in the Terminal first. No sand pattern? Check for a complete scan on a chip inside connected Chip Storage. Pattern visible but too expensive? Compare Earth available with Earth already reserved. One sand normally needs two Earth. Feed the Disintegrator two dirt for a single order.\n\nStill waiting? Check energy, redstone mode and empty output slots on both worker and Terminal. Cancel a spare request before ordering again. Some stonecutting products refuse scanning or disintegration. Try plain dirt to isolate the fault.",
       "position": [
         0.0,
         4.0
       ],
-      "icon": "replication:matter_network_pipe"
+      "icon": "minecraft:repeater"
     },
     {
       "chapter": "Replication",
@@ -15155,12 +15272,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:purple_stained_glass_pane",
-        "count": 8
+        "item": "minecraft:paper",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Frame one Replica Ingot in eight purple stained glass panes. Sneak and use the enclosure on the worker. Run a familiar order again. It takes four fifths of the usual time, drawing 88 FE per working tick instead of 80. This enclosure also fits one of the Stone ritual’s offering groups.",
+      "description": "Frame one Replica Ingot in eight purple stained glass panes. Sneak and use the enclosure on the worker. Run a familiar order again. It takes four fifths of the usual time, drawing 88 FE per working tick instead of 80. This enclosure also fits one of the Stone ritual’s offering groups.\n\nThe blueprint in A Pattern You Cannot Guess starts with this sheet. Save the jacket itself for ProjectE if that’s the offering you chose.",
       "position": [
         4.0,
         4.0
@@ -15177,12 +15294,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:redstone",
-        "count": 6
+        "item": "minecraft:oak_sign",
+        "count": 4
       },
       "depends": null,
       "optional": true,
-      "description": "Look up the Motor blueprint in EMI. Gather six Replica Ingots, blaze powder, paper and a piston. Sneak and use a single blueprint on Chip Storage with room on a chip. Check for a complete Motor pattern in the Terminal. The drawing is spent in teaching it.",
+      "description": "Look up the Motor blueprint in EMI. Gather six Replica Ingots, blaze powder, paper and a piston. Sneak and use a single blueprint on Chip Storage with room on a chip. Check for a complete Motor pattern in the Terminal. The drawing is spent in teaching it.\n\nMark the four tanks you’ll draw from in Print the Upgrade. A label is cheaper than a second blueprint.",
       "position": [
         8.0,
         4.0
@@ -15199,12 +15316,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:redstone",
-        "count": 6
+        "item": "minecraft:clock",
+        "count": 1
       },
       "depends": "A Pattern You Cannot Guess",
       "optional": true,
-      "description": "Stock 162 Metallic, 48 Precious, one Quantum and 22 Nether for the Motor. Use MatterOpedia to choose donors. Print it and fit it to a worker. Start the slider at 100. At 20 a cycle is short but the failure chance reaches half. Time several successful deliveries before choosing.",
+      "description": "Stock 162 Metallic, 48 Precious, one Quantum and 22 Nether for the Motor. Use MatterOpedia to choose donors. Print it and fit it to a worker. Start the slider at 100. At 20 a cycle is short but the failure chance reaches half. Time several successful deliveries before choosing.\n\nTime two identical orders at different settings. Count the retries in the total.",
       "position": [
         12.0,
         4.0
@@ -15224,12 +15341,12 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Add a second powered worker. Compare single and parallel requests, then sneak-click a small unwanted task to cancel it. Try Infinite Mode with a cheap filter, storage room and a tested redstone stop. It keeps ordering one at a time and spends real matter. Stop it before you leave.",
+      "description": "Can we make enough glass for the street? In the Terminal, check the sand pattern and its Earth cost. At two Earth per sand, process twelve dirt. Pause other orders. Try three sand on one worker. Collect them. Connect a second powered worker, request three more in parallel and compare the time. Watch both workers and count the outputs at the Terminal and machines.\n\nSmelt the six sand. Craft two rows of glass into sixteen panes. Send the panes from Mine to Works using Storage & Logistics → One Stack, One Destination. If the count is short, check reserved matter and both outputs before ordering more.\n\nSneak-click an unwanted task to cancel it. Before trying Infinite Mode, set a cheap filter, give it output space and test a redstone stop. It spends real matter. Stop it before leaving.\n\nSixteen panes. A whole street can leave a light on. I think I prefer your shovel this way. Keep these two levers for the stop switches.",
       "position": [
         16.0,
         4.0
       ],
-      "icon": "replication:replica_block"
+      "icon": "minecraft:lever"
     },
     {
       "chapter": "Draconic Evolution",
@@ -20127,7 +20244,7 @@
         12.0,
         2.0
       ],
-      "icon": "alexscaves:cave_book"
+      "icon": "alexscaves:darkened_apple"
     },
     {
       "chapter": "Alex's Caves",
@@ -20461,7 +20578,7 @@
         4.0,
         6.0
       ],
-      "icon": "minecraft:ender_eye"
+      "icon": "minecraft:compass"
     },
     {
       "chapter": "The End",
@@ -23295,7 +23412,7 @@
         4.0,
         2.0
       ],
-      "icon": "minecraft:bookshelf"
+      "icon": "aura:basic_storage_book"
     },
     {
       "chapter": "Storage & Logistics",
@@ -23315,7 +23432,7 @@
         8.0,
         2.0
       ],
-      "icon": "minecraft:ender_chest"
+      "icon": "occultism:storage_remote"
     },
     {
       "chapter": "Storage & Logistics",
@@ -23335,7 +23452,7 @@
         12.0,
         2.0
       ],
-      "icon": "minecraft:lectern"
+      "icon": "ars_nouveau:storage_lectern"
     },
     {
       "chapter": "Storage & Logistics",
@@ -23345,17 +23462,17 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:redstone",
-        "count": 8
+        "item": "minecraft:comparator",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Put a sample stack in one chest and route it to a second. Try an Ars Starbuncle, an Occultism transporter or Neo Vitae Routing Nodes. Make the destination full. Find the remainder, clear a slot and watch delivery resume before trusting the route with valuables.",
+      "description": "Mark one chest Mine and another Works. For Ars Nouveau, open Hire a Small Orange Courier. At the Enchanting Apparatus, use a stick with two Source Gems and a gold ingot on pedestals for a Dominion Wand. Use the wand on Mine, then on the Starbuncle. Next use it on the Starbuncle, then Works. Keep both chests in reach.\n\nPrefer a spirit? See Occultism → The Workshop Has Opinions. Both routes need a place to take from and a place to put things.\n\nSend two ingots first. Take them out of Works. Gather eight sand. Block every slot in Works with something other than sand. Predict where the sand will wait. Put it in Mine. Check both chests and watch the courier before freeing one slot. Count all eight at Works, empty the chest and tick here. If delivery stalls, clear the path and recheck both links.\n\nUse the comparator in Leave Room for the Next Batch to see when your store fills up.",
       "position": [
         0.0,
         6.0
       ],
-      "icon": "minecraft:hopper"
+      "icon": "ars_nouveau:starbuncle_charm"
     },
     {
       "chapter": "Storage & Logistics",
@@ -23365,12 +23482,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:comparator",
-        "count": 1
+        "item": "minecraft:redstone",
+        "count": 15
       },
       "depends": "One Stack, One Destination",
       "optional": true,
-      "description": "Separate input, output and container returns. Use a hopper on a Radiant Chest and read fullness with a comparator. Try a fluid connection at a Tank. For a bound remote inventory look up Neo Vitae’s Sigil of Bound Treasures and keep its destination loaded.",
+      "description": "Point a comparator away from the receiving chest. Start with one redstone dust at its front. Fill the chest, then empty most of it. Does the light fade? If it stays dark, check the comparator’s back touches the chest.\n\nTry a hopper feeding a Radiant Chest next. Separate incoming goods, finished work and returned containers. At a Radiant Tank, test a fluid connection instead. Neo Vitae’s Sigil of Bound Treasures needs its bound inventory loaded.\n\nOnce you see the change, tick here and lay out the fifteen dust in a line from the comparator. How far does the signal reach with a single stack in the chest?",
       "position": [
         4.0,
         6.0
@@ -23385,17 +23502,17 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:oak_sign",
-        "count": 3
+        "item": "minecraft:blue_wool",
+        "count": 8
       },
       "depends": null,
       "optional": true,
-      "description": "Open Ask the Warehouse in Botania Revived. Connect inventories with Corporea Sparks and one Master Spark. Use an Index to request eight blocks by name. Compare requesting a stack with pushing one into the Brazier. Test a missing item and look at the response.",
+      "description": "Open Ask the Warehouse in Botania Revived. Connect inventories with Corporea Sparks and one Master Spark. Use an Index to request eight blocks by name. Compare requesting a stack with pushing one into the Brazier. Test a missing item and look at the response.\n\nFor a second trial, store these eight Blue Wool and ask for all eight. Put them back and try asking for nine. How many can the Index actually deliver?",
       "position": [
         8.0,
         6.0
       ],
-      "icon": "minecraft:ender_eye"
+      "icon": "botania:corporea_index"
     },
     {
       "chapter": "Storage & Logistics",
@@ -23405,17 +23522,17 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:glass",
-        "count": 6
+        "item": "farmersdelight:wooden_basket",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Look up Pastel’s Black Hole Chest and place an ordinary drop within its local collection range. Compare collection with a filtered route to a distant destination. Before expanding, watch one delivery through shutdown and restart. Check the source, the destination and the overflow chest.",
+      "description": "Look up Pastel’s Black Hole Chest and place an ordinary drop within its local collection range. Compare collection with a filtered route to a distant destination. Before expanding, watch one delivery through shutdown and restart. Check the source, the destination and the overflow chest.\n\nSet this Basket under an ordinary drop for a second trial. Keep it clear of the Black Hole Chest while you compare them.",
       "position": [
         12.0,
         6.0
       ],
-      "icon": "minecraft:redstone_torch"
+      "icon": "pastel:black_hole_chest"
     },
     {
       "chapter": "Skills & Factions",
@@ -23431,7 +23548,7 @@
       "depends": null,
       "optional": true,
       "description": "Welcome, champion. Start with Read the Two Skill Systems. The upper rows cover ordinary experience and MXP. Below them are professions and transformations. These checkmarks let you keep notes. Only the actual entry conditions can put you on a Path.",
-      "icon": "minecraft:enchanted_book",
+      "icon": "minecraft:enchanting_table",
       "position": [
         0.0,
         0.0
@@ -23450,7 +23567,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Try one generator and one machine. Follow the middle rows for storage and distribution. The lower rows cover the optional reactor. You can keep using simpler power sources for fusion. See Draconic Evolution for injectors and equipment.",
+      "description": "A street needs windows. The glassworks needs sand. You need a source of power.\n\nTo start, try Craft a Draconic Generator and Replication → A Circuit for Matter. Follow the middle rows here for storage and distribution. See Draconic Evolution for fusion. The reactor below is optional. You can finish the whole glassworks without starting it.",
       "icon": "minecraft:redstone_block",
       "position": [
         0.0,

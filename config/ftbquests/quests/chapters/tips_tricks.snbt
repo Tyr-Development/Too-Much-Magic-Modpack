@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "tips_tricks"
 	group: "544D101000000000"
-	icon: { id: "minecraft:book" }
+	icon: { id: "minecraft:spyglass" }
 	id: "544D201000200000"
 	images: [
 		{ image: "minecraft:textures/item/book.png", x: -22.0d, y: -15.0d, width: 2.0d, height: 2.0d },
@@ -18,7 +18,7 @@
 	quests: [
 		{
 			id: "544D301000200001"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:bundle" }
 			optional: true
 			rewards: [
 				{ id: "544D602000100001", type: "xp", xp: 5 }
@@ -51,7 +51,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602000400001", type: "xp", xp: 5 }
-				{ id: "544D702000400002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 1 }
+				{ id: "544D702000400002", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D802000400000", type: "checkmark" }
@@ -65,7 +65,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602000500001", type: "xp", xp: 5 }
-				{ id: "544D702000500002", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 1 }
+				{ id: "544D702000500002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 8 }
 			]
 			tasks: [
 				{ id: "544D802000500000", type: "checkmark" }
@@ -93,7 +93,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602000700001", type: "xp", xp: 5 }
-				{ id: "544D702000700002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1 }
+				{ id: "544D702000700002", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D802000700000", type: "checkmark" }
@@ -107,7 +107,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602000900001", type: "xp", xp: 5 }
-				{ id: "544D702000900002", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 1 }
+				{ id: "544D702000900002", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544D802000900000", type: "checkmark" }
@@ -117,11 +117,11 @@
 		}
 		{
 			id: "544D502000A00000"
-			icon: { id: "minecraft:chest" }
+			icon: { id: "lootr:lootr_chest" }
 			optional: true
 			rewards: [
 				{ id: "544D602000A00001", type: "xp", xp: 5 }
-				{ id: "544D702000A00002", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 1 }
+				{ id: "544D702000A00002", type: "item", item: { id: "farmersdelight:canvas", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D802000A00000", type: "checkmark" }
@@ -131,11 +131,11 @@
 		}
 		{
 			id: "544D502000B00000"
-			icon: { id: "minecraft:totem_of_undying" }
+			icon: { id: "tombstone:grave_key" }
 			optional: true
 			rewards: [
 				{ id: "544D602000B00001", type: "xp", xp: 5 }
-				{ id: "544D702000B00002", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 1 }
+				{ id: "544D702000B00002", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "544D802000B00000", type: "checkmark" }
@@ -145,11 +145,11 @@
 		}
 		{
 			id: "544D502000C00000"
-			icon: { id: "minecraft:compass" }
+			icon: { id: "naturescompass:naturescompass" }
 			optional: true
 			rewards: [
 				{ id: "544D602000C00001", type: "xp", xp: 5 }
-				{ id: "544D702000C00002", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 1 }
+				{ id: "544D702000C00002", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544D802000C00000", type: "checkmark" }
@@ -159,11 +159,11 @@
 		}
 		{
 			id: "544D502000D00000"
-			icon: { id: "minecraft:cauldron" }
+			icon: { id: "minecraft:stonecutter" }
 			optional: true
 			rewards: [
 				{ id: "544D602000D00001", type: "xp", xp: 5 }
-				{ id: "544D702000D00002", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 1 }
+				{ id: "544D702000D00002", type: "item", item: { id: "pamhc2foodcore:flouritem", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D802000D00000", type: "checkmark" }
@@ -187,11 +187,11 @@
 		}
 		{
 			id: "544D502000F00000"
-			icon: { id: "minecraft:spyglass" }
+			icon: { id: "minecraft:glass_pane" }
 			optional: true
 			rewards: [
 				{ id: "544D602000F00001", type: "xp", xp: 5 }
-				{ id: "544D702000F00002", type: "item", item: { id: "minecraft:cookie", count: 1 }, count: 1 }
+				{ id: "544D702000F00002", type: "item", item: { id: "minecraft:red_wool", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D802000F00000", type: "checkmark" }
@@ -201,7 +201,7 @@
 		}
 		{
 			id: "544D502001100000"
-			icon: { id: "minecraft:furnace" }
+			icon: { id: "scriptor:casting_lectern" }
 			optional: true
 			rewards: [
 				{ id: "544D602001100001", type: "xp", xp: 15 }
@@ -215,7 +215,7 @@
 		}
 		{
 			id: "544D502001200000"
-			icon: { id: "minecraft:raw_iron" }
+			icon: { id: "occultism:iron_dust" }
 			optional: true
 			rewards: [
 				{ id: "544D602001200001", type: "xp", xp: 15 }
@@ -229,7 +229,7 @@
 		}
 		{
 			id: "544D502001300000"
-			icon: { id: "minecraft:feather" }
+			icon: { id: "hexerei:willow_broom" }
 			optional: true
 			rewards: [
 				{ id: "544D602001300001", type: "xp", xp: 10 }
@@ -243,11 +243,11 @@
 		}
 		{
 			id: "544D502001400000"
-			icon: { id: "minecraft:diamond_pickaxe" }
+			icon: { id: "evilcraft:vengeance_pickaxe" }
 			optional: true
 			rewards: [
 				{ id: "544D602001400001", type: "xp", xp: 15 }
-				{ id: "544D702001400002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
+				{ id: "544D702001400002", type: "item", item: { id: "farmersdelight:rope", count: 1 }, count: 8 }
 			]
 			tasks: [
 				{ id: "544D802001400000", type: "checkmark" }
@@ -257,7 +257,7 @@
 		},,
 		{
 			id: "544D502001600000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "comforts:sleeping_bag_red" }
 			optional: true
 			rewards: [
 				{ id: "544D602001600001", type: "xp", xp: 5, team_reward: false }
@@ -270,7 +270,7 @@
 		},
 		{
 			id: "544D502001700000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:apple" }
 			optional: true
 			rewards: [
 				{ id: "544D602001700001", type: "xp", xp: 5, team_reward: false }
@@ -283,7 +283,7 @@
 		},
 		{
 			id: "544D502001800000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:emerald_ore" }
 			optional: true
 			rewards: [
 				{ id: "544D602001800001", type: "xp", xp: 5, team_reward: false }
@@ -296,7 +296,7 @@
 		},
 		{
 			id: "544D502001900000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:enchanting_table" }
 			optional: true
 			rewards: [
 				{ id: "544D602001900001", type: "xp", xp: 5, team_reward: false }
@@ -309,7 +309,7 @@
 		},
 		{
 			id: "544D502001A00000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:jukebox" }
 			optional: true
 			rewards: [
 				{ id: "544D602001A00001", type: "xp", xp: 5, team_reward: false }
@@ -322,7 +322,7 @@
 		},
 		{
 			id: "544D502001B00000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:tripwire_hook" }
 			optional: true
 			rewards: [
 				{ id: "544D602001B00001", type: "xp", xp: 5, team_reward: false }
@@ -335,7 +335,7 @@
 		},
 		{
 			id: "544D502001C00000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:lava_bucket" }
 			optional: true
 			rewards: [
 				{ id: "544D602001C00001", type: "xp", xp: 5, team_reward: false }
@@ -348,7 +348,7 @@
 		},
 		{
 			id: "544D502001D00000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:wheat" }
 			optional: true
 			rewards: [
 				{ id: "544D602001D00001", type: "xp", xp: 5, team_reward: false }
@@ -361,7 +361,7 @@
 		},
 		{
 			id: "544D502001E00000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:iron_axe" }
 			optional: true
 			rewards: [
 				{ id: "544D602001E00001", type: "xp", xp: 5, team_reward: false }
@@ -374,7 +374,7 @@
 		},
 		{
 			id: "544D502001F00000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:totem_of_undying" }
 			optional: true
 			rewards: [
 				{ id: "544D602001F00001", type: "xp", xp: 5, team_reward: false }
@@ -387,7 +387,7 @@
 		},
 		{
 			id: "544D502002000000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "prefab:item_house" }
 			optional: true
 			rewards: [
 				{ id: "544D602002000001", type: "xp", xp: 5, team_reward: false }
@@ -400,7 +400,7 @@
 		},
 		{
 			id: "544D502002100000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:golden_helmet" }
 			optional: true
 			rewards: [
 				{ id: "544D602002100001", type: "xp", xp: 5, team_reward: false }
@@ -413,7 +413,7 @@
 		},
 		{
 			id: "544D502002200000"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:writable_book" }
 			optional: true
 			rewards: [
 				{ id: "544D602002200001", type: "xp", xp: 5, team_reward: false }

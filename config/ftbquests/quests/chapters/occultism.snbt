@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "occultism"
 	group: "544D103000000000"
-	icon: { id: "minecraft:soul_campfire" }
+	icon: { id: "occultism:dictionary_of_spirits" }
 	id: "544D203000F00000"
 	images: [
 		{
@@ -86,7 +86,7 @@
 		}
 		{
 			id: "544D7C0E03000005"
-			icon: { id: "occultism:book_of_binding_foliot" }
+			icon: { id: "occultism:iron_dust" }
 			dependencies: ["544D7C0E03000004"]
 			optional: true
 			rewards: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E0500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E0600000B", type: "item", item: { id: "minecraft:oak_planks", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0E0600000B", type: "item", item: { id: "minecraft:name_tag", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -214,12 +214,12 @@
 		}
 		{
 			id: "544D7C0E0300000D"
-			icon: { id: "occultism:book_of_binding_djinni" }
+			icon: { id: "occultism:book_of_calling_foliot_transport_items" }
 			dependencies: ["544D7C0E03000006"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0E0500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E0600000D", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0E0600000D", type: "item", item: { id: "farmersdelight:canvas", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -246,12 +246,12 @@
 		}
 		{
 			id: "544D7C0E0300000F"
-			icon: { id: "occultism:miner_foliot_unspecialized" }
+			icon: { id: "occultism:miner_ancient_eldritch" }
 			dependencies: ["544D7C0E0300000E"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0E0500000F", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0E0600000F", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0E0600000F", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -294,7 +294,7 @@
 		}
 		{
 			id: "544D7C0E03000012"
-			icon: { id: "occultism:storage_controller" }
+			icon: { id: "occultism:storage_stabilizer_tier3" }
 			dependencies: ["544D7C0E0300000C"]
 			optional: true
 			rewards: [

@@ -12,11 +12,11 @@
 	quests: [
 		{
 			id: "21C1000000000001"
-			icon: { id: "brewinandchewin:keg" }
+			icon: { id: "brewinandchewin:coaster" }
 			optional: true
 			rewards: [
 				{ id: "21C3000000000001", type: "xp", xp: 5 }
-				{ id: "21C4000000000001", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }
+				{ id: "21C4000000000001", type: "item", item: { id: "farmersdelight:canvas", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "21C2000000000001", type: "checkmark" }
@@ -26,11 +26,11 @@
 		}
 		{
 			id: "21C1000000000002"
-			icon: { id: "minecraft:book" }
+			icon: { id: "minecraft:honeycomb" }
 			dependencies: ["21C1000000000001"]
 			rewards: [
 				{ id: "21C3000000000002", type: "xp", xp: 10 }
-				{ id: "21C4000000000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 2 }
+				{ id: "21C4000000000002", type: "item", item: { id: "minecraft:honeycomb", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "21C2000000000002", type: "checkmark" }
@@ -44,7 +44,7 @@
 			dependencies: ["21C1000000000002"]
 			rewards: [
 				{ id: "21C3000000000003", type: "xp", xp: 20 }
-				{ id: "21C4000000000003", type: "item", item: { id: "minecraft:honeycomb", count: 1 }, count: 2 }
+				{ id: "21C4000000000003", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "21C2000000000003", type: "item", item: { id: "brewinandchewin:keg", count: 1 } }
@@ -58,7 +58,7 @@
 			dependencies: ["21C1000000000003"]
 			rewards: [
 				{ id: "21C3000000000004", type: "xp", xp: 15 }
-				{ id: "21C4000000000004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }
+				{ id: "21C4000000000004", type: "item", item: { id: "minecraft:brown_mushroom", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "21C2000000000004", type: "item", item: { id: "brewinandchewin:tankard", count: 1 } }
@@ -82,11 +82,11 @@
 		}
 		{
 			id: "21C1000000000006"
-			icon: { id: "brewinandchewin:beer_tankard" }
+			icon: { id: "brewinandchewin:beer" }
 			dependencies: ["21C1000000000005"]
 			rewards: [
 				{ id: "21C3000000000006", type: "xp", xp: 30 }
-				{ id: "21C4000000000006", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }
+				{ id: "21C4000000000006", type: "item", item: { id: "brewinandchewin:coaster", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "21C2000000000006", type: "checkmark" }
@@ -96,12 +96,12 @@
 		}
 		{
 			id: "21C1000000000007"
-			icon: { id: "minecraft:honey_bottle" }
+			icon: { id: "brewinandchewin:mead" }
 			dependencies: ["21C1000000000005"]
 			optional: true
 			rewards: [
 				{ id: "21C3000000000007", type: "xp", xp: 25 }
-				{ id: "21C4000000000007", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 2 }
+				{ id: "21C4000000000007", type: "item", item: { id: "minecraft:sweet_berries", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "21C2000000000007", type: "checkmark" }
@@ -111,7 +111,7 @@
 		}
 		{
 			id: "21C1000000000008"
-			icon: { id: "minecraft:milk_bucket" }
+			icon: { id: "brewinandchewin:cocoa_fudge" }
 			dependencies: ["21C1000000000005"]
 			optional: true
 			rewards: [
@@ -141,12 +141,12 @@
 		}
 		{
 			id: "21C100000000000A"
-			icon: { id: "minecraft:glass_bottle" }
+			icon: { id: "minecraft:crafting_table" }
 			dependencies: ["21C1000000000002"]
 			optional: true
 			rewards: [
 				{ id: "21C300000000000A", type: "xp", xp: 10 }
-				{ id: "21C400000000000A", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }
+				{ id: "21C400000000000A", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "21C200000000000A", type: "checkmark" }
@@ -186,12 +186,12 @@
 		}
 		{
 			id: "21C100000000000D"
-			icon: { id: "minecraft:glass_bottle" }
+			icon: { id: "cocktailsdelight:pina_colada" }
 			dependencies: ["21C100000000000C"]
 			optional: true
 			rewards: [
 				{ id: "21C300000000000D", type: "xp", xp: 15 }
-				{ id: "21C400000000000D", type: "item", item: { id: "minecraft:flower_pot", count: 1 }, count: 2 }
+				{ id: "21C400000000000D", type: "item", item: { id: "beachparty:coconut_open", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "21C200000000000D", type: "checkmark" }
@@ -201,7 +201,7 @@
 		}
 		{
 			id: "21C100000000000E"
-			icon: { id: "beachparty:coconut_open" }
+			icon: { id: "beachparty:coconut" }
 			dependencies: ["21C1000000000002"]
 			optional: true
 			rewards: [
@@ -220,7 +220,7 @@
 			dependencies: ["21C100000000000E"]
 			rewards: [
 				{ id: "21C300000000000F", type: "xp", xp: 25 }
-				{ id: "21C400000000000F", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }
+				{ id: "21C400000000000F", type: "item", item: { id: "beachparty:palm_bar_stool", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "21C200000000000F", type: "item", item: { id: "beachparty:palm_bar", count: 1 } }
@@ -234,7 +234,7 @@
 			dependencies: ["21C100000000000F"]
 			rewards: [
 				{ id: "21C3000000000010", type: "xp", xp: 25 }
-				{ id: "21C4000000000010", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4 }
+				{ id: "21C4000000000010", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "21C2000000000010", type: "item", item: { id: "beachparty:mini_fridge", count: 1 } }
@@ -248,7 +248,7 @@
 			dependencies: ["21C1000000000010"]
 			rewards: [
 				{ id: "21C3000000000011", type: "xp", xp: 30 }
-				{ id: "21C4000000000011", type: "item", item: { id: "minecraft:honeycomb", count: 1 }, count: 3 }
+				{ id: "21C4000000000011", type: "item", item: { id: "beachparty:palm_table", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "21C2000000000011", type: "item", item: { id: "beachparty:coconut_cocktail", count: 1 } }
@@ -258,12 +258,12 @@
 		}
 		{
 			id: "21C1000000000012"
-			icon: { id: "beachparty:coconut_cocktail" }
+			icon: { id: "beachparty:palm_table" }
 			dependencies: ["21C1000000000011"]
 			optional: true
 			rewards: [
 				{ id: "21C3000000000012", type: "xp", xp: 15 }
-				{ id: "21C4000000000012", type: "item", item: { id: "minecraft:sea_pickle", count: 1 }, count: 2 }
+				{ id: "21C4000000000012", type: "item", item: { id: "beachparty:beach_towel", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "21C2000000000012", type: "checkmark" }
@@ -273,12 +273,12 @@
 		}
 		{
 			id: "21C1000000000013"
-			icon: { id: "beachparty:palm_bar" }
+			icon: { id: "beachparty:beach_chair" }
 			dependencies: ["21C1000000000011"]
 			optional: true
 			rewards: [
 				{ id: "21C3000000000013", type: "xp", xp: 45 }
-				{ id: "21C4000000000013", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2 }
+				{ id: "21C4000000000013", type: "item", item: { id: "beachparty:beach_chair", count: 1 }, count: 1 }
 			]
 			tasks: [
 				{ id: "21C2000000000013", type: "checkmark" }
