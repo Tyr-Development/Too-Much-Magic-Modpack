@@ -321,15 +321,15 @@
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Immutable v0.1.7-dev verified with the coupled #1153 Library and consumer selection.",
+      "reason": "Verified immutable v0.1.8-dev with the #221 tick changes and main-hand updates. Keep Library 0.3.0.",
       "side": "both",
-      "filename": "tyr_progression-0.1.7-dev.jar",
-      "supersedes": "tyr_progression-0.1.5-dev.jar",
+      "filename": "tyr_progression-0.1.8-dev.jar",
+      "supersedes": "tyr_progression-0.1.7-dev.jar",
       "requires": [
         "tyr_library"
       ],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
-      "hash": "1c034a3201e10faababaecb76452e95d5a35d5a8d15eb971f2ebc9f77bf23119"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8016407251",
+      "hash": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc"
     },
     "tmm_economy": {
       "issue": 431,
@@ -827,7 +827,8 @@
     "December 23 #1154 · Publisher audit 51389130624. Scheduled dispositions supersede older selection notes. No extra free Curios slots or Alshanex dragon pool. Verify inherited API resolution, equipment, progression and terrain in a fresh world.",
     "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate.",
     "December 23 · OpenGL 4.3+ required for QA clients. Include Gleam on the client only. Include Streams with Lithosphere and Magical Psi Revival with its recipes on both sides. Enable Utilities pearl ticket suppression with Vanilla Backport and Platform. Recheck all combined behavior on a fresh world.",
-    "December 23 #1164 · Temporarily disable Safe Spawn after repeated search timeouts on Lithosphere. Use vanilla initial spawn selection without frozen-ocean guarantees. Retain Utilities and all other compatibility settings."
+    "December 23 #1164 · Temporarily disable Safe Spawn after repeated search timeouts on Lithosphere. Use vanilla initial spawn selection without frozen-ocean guarantees. Retain Utilities and all other compatibility settings.",
+    "Progression 0.1.8-dev replaces 0.1.7-dev for #431. Check armor and spectator transitions, pets, regeneration, ritual timing, HUD updates and weapon swaps. Keep Safe Spawn disabled per #1164."
   ],
   "safe_spawn_enabled": false
 }
