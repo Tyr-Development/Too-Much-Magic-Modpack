@@ -1348,31 +1348,31 @@
     },
     "tyr_progression": {
       "repository": "Tyr-Development/Tyr-Progression",
-      "tag": "v0.1.7-dev",
-      "source_commit": "dfc8882567e9424ab13c2d91f806ebea4e4c09af",
-      "filename": "tyr_progression-0.1.7-dev.jar",
-      "sha256": "1c034a3201e10faababaecb76452e95d5a35d5a8d15eb971f2ebc9f77bf23119",
-      "size": 5003430,
-      "release_id": 494900596,
-      "asset_id": 929170289,
+      "tag": "v0.1.8-dev",
+      "source_commit": "2a8fab843bb1d989b68303a12bdbf25836a55940",
+      "filename": "tyr_progression-0.1.8-dev.jar",
+      "sha256": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc",
+      "size": 5006818,
+      "release_id": 495483152,
+      "asset_id": 931638889,
       "immutable": true,
-      "main_ci": 51377734920,
-      "staging_run": 51381393685,
-      "staging_artifact": 17683579895,
-      "staging_archive_sha256": "4d2fe6a96f24b4fde538c9ba44d72b2f3b1de3fdf66c3283720c7e44132e57dc",
-      "public_verification_run": 51381393685,
+      "main_ci": 51479952970,
+      "staging_run": 51482515640,
+      "staging_artifact": 17727345381,
+      "staging_archive_sha256": "ceb4459074555f10f32a830a550103d5922cca2974824d9682acce204e5735d5",
+      "public_verification_run": 51482515640,
       "canonical_repository": "Tyr-Development/Tyr-Progression",
-      "public_url": "https://github.com/Tyr-Development/Tyr-Progression/releases/download/v0.1.7-dev/tyr_progression-0.1.7-dev.jar",
-      "tests": 1034,
+      "public_url": "https://github.com/Tyr-Development/Tyr-Progression/releases/download/v0.1.8-dev/tyr_progression-0.1.8-dev.jar",
+      "tests": 1037,
       "runtime_acceptance": false,
       "library_sha256": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c",
       "pack_cutover_review": {
-        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Progression/actions/runs/51377734920",
+        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Progression/actions/runs/51479952970",
         "provider_lock_parity": "https://github.com/heatwaveqc/Tyr-Progression/pull/69",
         "ownership_review": "https://github.com/heatwaveqc/Tyr-Progression/pull/70",
-        "rights_review": "https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8000148221"
+        "rights_review": "https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8016029011"
       },
-      "cutover_status": "Verified immutable assets against the staging archive. Both consumers require Library [0.2.1,) and compile against 0.2.1. Runtime QA with 0.3.0 pending.",
+      "cutover_status": "Verified the immutable 0.1.8-dev release and CI evidence. Library 0.3.0 remains selected. Check equipment transitions, companion bonuses, rituals, HUD order and weapon swaps in the installed pack.",
       "retired_source_checkpoint": "4f4321d8e2df915034935118d7f63e88edc93d06",
       "path_git_blob_sha1": {
         "core.json": "d64b891c3fd14c9f82f6244702f19a745de4d118",
@@ -1426,7 +1426,7 @@
         }
       },
       "specialized_abi_replay": {
-        "source_commit": "dfc8882567e9424ab13c2d91f806ebea4e4c09af",
+        "source_commit": "2a8fab843bb1d989b68303a12bdbf25836a55940",
         "source_blobs": {
           "tools/e4_payment_abi_ci.py": "493abaf895c6bc5950cb8d8cb0b0dc129c90eef9",
           "tools/e5b_lich_abi.py": "cd9c7c3f908b02ec4dd2073b9a23af413d4959f8",
@@ -1443,11 +1443,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/PrimalRitualCatalog.java": "9884f66dfbebc3d0ea515643a9af6c15ea64bd68",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MalumRitualCatalog.java": "571ad4973425f98976d53d876977a1e267ec646b"
         },
-        "upstream_run": 51377734920,
-        "upstream_job": 158739077826,
+        "upstream_run": 51479952970,
+        "upstream_job": 159089816848,
         "upstream_step": "Compile, run module checks, build local JAR",
-        "diagnostic_artifact": 17682434349,
-        "diagnostic_archive_sha256": "337faa98d18cf703acf4c223d84b458fce24860e6f318f8579abbe17f4587578",
+        "diagnostic_artifact": 17726150466,
+        "diagnostic_archive_sha256": "cc7288932a40c6e393e162296483d9de37ffc6a520854a0bc25f54c34a8f8c77",
         "upgrades": {
           "goety": {
             "filename": "goety-3.2.3.jar",
@@ -1503,15 +1503,15 @@
         "note": "All 14 replay source blobs unchanged. Exact CI archive verified. Dragon Survival has 12 checked targets. Botania 3.0.1 adds ManaRepairHandler.onPlayerTick and its single ItemStack.is anchor relative to 2.0.2. Test equipped mana repair in game."
       },
       "previous": {
-        "repository": "heatwaveqc/Tyr-Progression",
-        "tag": "v0.1.5-dev",
-        "source_commit": "b7d224603e40b4b91f6a1e3c9cfd0d64753156dc",
-        "filename": "tyr_progression-0.1.5-dev.jar",
-        "sha256": "6e9bb652411ef45974d1b30bbc64206ab413082138b1a57def9938a3bfeb5867",
-        "size": 4980286,
-        "release_id": 490020344,
-        "asset_id": 910664260,
-        "public_verification_run": 50653563830
+        "repository": "Tyr-Development/Tyr-Progression",
+        "tag": "v0.1.7-dev",
+        "source_commit": "dfc8882567e9424ab13c2d91f806ebea4e4c09af",
+        "filename": "tyr_progression-0.1.7-dev.jar",
+        "sha256": "1c034a3201e10faababaecb76452e95d5a35d5a8d15eb971f2ebc9f77bf23119",
+        "size": 5003430,
+        "release_id": 494900596,
+        "asset_id": 929170289,
+        "public_verification_run": 51381393685
       }
     },
     "tmm_economy": {
@@ -1583,7 +1583,7 @@
       }
     }
   },
-  "library_consumer_hold": "Paired with Progression v0.1.7-dev and Economy v0.1.5-dev. Both retain the 0.2.1 compile lock and require Tyr Library [0.2.1,) AFTER on BOTH sides. Selected runtime is 0.3.0. Keep native dependency closure and duplicate class checks before assembly.",
+  "library_consumer_hold": "Paired with Progression v0.1.8-dev and Economy v0.1.5-dev. Both retain the 0.2.1 compile lock and require Tyr Library [0.2.1,) AFTER on BOTH sides. Selected runtime is 0.3.0. Keep native dependency closure and duplicate class checks before assembly.",
   "utilities_pack_configuration": {
     "source_release": "v0.1.4-dev",
     "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
