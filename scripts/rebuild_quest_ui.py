@@ -75,11 +75,12 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Information", "Claim Your Starter Supplies", -12, -11)
     put("Information", "Rest Easy", -8, -11)
     put("Information", "Choose Your Magic Controls", -4, -11)
-    put("Information", "Pick Your First Magic", -12, 7)
-    put("Information", "Find an Everyday Magical Shortcut", -8, 7)
-    put("Information", "Try a First Spell or Ritual", -4, 7)
-    put("Information", "The Rest of the Pack Is Yours", 0, 7)
-    put("Information", "Take Your Magic Into the World", -8, 11)
+    put("Information", "Pick Your First Magic", -12, 8)
+    put("Information", "Try a First Spell or Ritual", -8, 8)
+    put("Information", "Find an Everyday Magical Shortcut", -4, 6)
+    put("Information", "The Rest of the Pack Is Yours", 0, 8)
+    put("Information", "Take Your Magic Into the World", -4, 10)
+    put("Gateways to Eternity", "Five Waves of Slime", 0, 0)
     put("Vanilla", "Punch a Tree", -12, 0)
     put("Vanilla", "Make a Crafting Table", -8, 0)
     put("Vanilla", "Wooden Materials", -12, -5)
@@ -236,6 +237,8 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
 
 
 SUBTITLE = {
+    "Ars Nouveau": "Light your doorstep, shape a spell and put Source to work.",
+    "Gateways to Eternity": "A spare pearl, a clear field and five timed waves. Find the recipe in Gather Ender Pearls.",
     "Scriptor Magicae": "Recover a language, write a spell and put it to work.",
     "Friendship is Magic": "Unicorn Academy - a guide to bonded magic",
     "Theurgy": "Hermetica, alchemical vessels, Niter, Reformation, and mercurial logistics.",
@@ -246,7 +249,7 @@ SUBTITLE = {
     "Food & Fishing": "Farming, fishing, food preparation and modular kitchens.",
     "Alcohol is Magic": "Fermentation, cocktails, tropical bars and beverage effects.",
     "Skills & Factions": "Compare Core, professions, transformations and Improvable Skills.",
-    "A Sufficiently Advanced Magic": "Draconic generation, energy storage, FE crystals, reactor safety and future approved technology.",
+    "A Sufficiently Advanced Magic": "Name your first computer, store power and rehearse a full reactor shutdown.",
 }
 
 

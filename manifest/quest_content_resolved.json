@@ -2315,7 +2315,7 @@
       },
       "reward": {
         "xp": 20,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:leather",
         "count": 2
       },
       "depends": null,
@@ -2336,7 +2336,7 @@
         "item": "minecraft:glowstone_dust",
         "count": 4
       },
-      "depends": "Pick Your First Magic",
+      "depends": "Try a First Spell or Ritual",
       "optional": true
     },
     {
@@ -2354,7 +2354,7 @@
         "item": "minecraft:golden_carrot",
         "count": 2
       },
-      "depends": "Find an Everyday Magical Shortcut",
+      "depends": "Pick Your First Magic",
       "optional": true
     },
     {
@@ -2392,7 +2392,7 @@
         "item": "minecraft:firework_rocket",
         "count": 4
       },
-      "depends": "Pick Your First Magic",
+      "depends": "Try a First Spell or Ritual",
       "optional": true
     },
     {
@@ -8110,8 +8110,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:lime_banner",
+        "count": 1
       },
       "depends": "A Parcel for Alfheim",
       "optional": true,
@@ -8128,8 +8128,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:item_frame",
+        "count": 1
       },
       "depends": "Four Pillars and You",
       "optional": true,
@@ -8164,8 +8164,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:barrel",
+        "count": 1
       },
       "depends": "A Second Invitation",
       "optional": true,
@@ -8182,8 +8182,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:armor_stand",
+        "count": 2
       },
       "depends": "A Parcel for Alfheim",
       "optional": true,
@@ -8200,8 +8200,8 @@
       },
       "reward": {
         "xp": 10,
-        "item": "minecraft:golden_carrot",
-        "count": 3
+        "item": "minecraft:purple_banner",
+        "count": 1
       },
       "depends": "Admission for One",
       "optional": true,
@@ -14150,7 +14150,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:experience_bottle",
+        "item": "minecraft:writable_book",
         "count": 1
       },
       "depends": null,
@@ -15010,8 +15010,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 4
+        "item": "minecraft:firework_rocket",
+        "count": 24
       },
       "depends": "Ten Thousand Blocks Out",
       "optional": true,
@@ -15030,8 +15030,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:yellow_concrete",
-        "count": 16
+        "item": "minecraft:purple_shulker_box",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -17994,8 +17994,8 @@
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:experience_bottle",
-        "count": 6
+        "item": "minecraft:glow_item_frame",
+        "count": 1
       },
       "depends": "The Maze Remembers",
       "optional": true,
@@ -19170,8 +19170,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:torch",
-        "count": 12
+        "item": "minecraft:glass_bottle",
+        "count": 4
       },
       "depends": null,
       "optional": true,
@@ -19188,8 +19188,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "minecraft:spyglass",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -22816,8 +22816,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 6
+        "item": "minecraft:glow_item_frame",
+        "count": 8
       },
       "depends": null,
       "optional": true,
@@ -23345,8 +23345,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:golden_carrot",
-        "count": 6
+        "item": "minecraft:soul_lantern",
+        "count": 9
       },
       "depends": null,
       "optional": true,
@@ -23392,6 +23392,24 @@
       "task_id": "544D8C1A0400001E",
       "xp_reward_id": "544D8C1A0500001E",
       "item_reward_id": "544D8C1A0600001E"
+    },
+    {
+      "chapter": "Gateways to Eternity",
+      "title": "Five Waves of Slime",
+      "quest_id": "544D304000300001",
+      "task_id": "544D404000300001",
+      "xp_reward_id": "544D904000300001",
+      "item_reward_id": "544DA04000300002",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 2,
+        "item": "minecraft:lime_dye",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true
     }
   ]
 }

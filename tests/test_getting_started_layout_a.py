@@ -99,7 +99,11 @@ class GettingStartedA(unittest.TestCase):
             self.assertIsNone(self.by_title[title]["depends"],title)
         self.assertEqual(self.by_title["Diamond"]["quest_id"],"544D504001400000")
         self.assertTrue(all(q["optional"] for q in self.resolved))
-        self.assertEqual(self.by_title["Take Your Magic Into the World"]["depends"], FIRST_MAGIC)
+        result = "Try a First Spell or Ritual"
+        self.assertEqual(self.by_title[result]["depends"], FIRST_MAGIC)
+        for title in ("Find an Everyday Magical Shortcut", "Take Your Magic Into the World",
+                      "The Rest of the Pack Is Yours"):
+            self.assertEqual(self.by_title[title]["depends"], result, title)
         for title,criterion in [("Wooden Materials","item_tag(minecraft:planks)"),
                                 ("Stone Materials","item_tag(minecraft:stone_tool_materials)"),
                                 ("Iron Materials","minecraft:story/smelt_iron"),

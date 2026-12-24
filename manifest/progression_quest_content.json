@@ -245,7 +245,7 @@
         "id": "minecraft:ender_pearl",
         "count": 4
       },
-      "description": "Collect four ender pearls. They support teleportation, several magical recipes and preparation for eventual End exploration.",
+      "description": "Keep four Ender Pearls for travel and Eyes of Ender. If you have a fifth and want a fight, try the Slime Gateway. Across the crafting grid, place three redstone dust on top, a red mushroom, the pearl and a brown mushroom in the middle, then three water bottles below.\n\nUse it on open ground well away from home. Beat five timed waves. Kill the little slimes after each split before the timer runs out. A crowded arena can stop a wave from spawning. Collect the drops before you leave. The pearl task is enough to continue.",
       "reward": {
         "xp": 35,
         "item": "minecraft:candle",
@@ -584,7 +584,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "For the renewable mining route, see Occultism, A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back both ores and an Eldritch Logic Core. Those are separate draws. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
+      "description": "Follow Occultism → A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back ore and, on a separate draw, an Eldritch Logic Core.\n\nSave the first Core until you decide between the computer project in A Sufficiently Advanced Magic and ProjectE → The Last Three Bowls. For repeatable manufactured parts, follow Replication from the first ingot through a print.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -732,7 +732,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open the Improvable Skills guide from your Tome or look up the book in EMI. Choose a perk and compare its cost with your ordinary experience. Leave enough for your next enchantment. Buying a perk here leaves your MXP alone.",
+      "description": "Look for the Book of Skills in EMI and check Controls for Improvable Skills. Open the skills screen and pick a perk you’d use today. How many levels would remain for enchanting if you bought it?\n\nLeave enough for the enchantment. Your MXP belongs to your Path and stays put.",
       "reward": {
         "xp": 15,
         "item": "minecraft:lapis_lazuli",
@@ -804,7 +804,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Start small with a fuel generator or feed Botania’s Mana Fluxfield. Test one machine, then use crystals and a storage core as your demand grows. Draconic Evolution teaches fusion and equipment. Come back here for the reactor only when you have a separate supply for containment.",
+      "description": "For power, start with a fuel generator or Botania’s Mana Fluxfield. Run one machine before expanding to crystals and storage. Leave the reactor until you have a separate supply for containment.\n\nFor a first CC: Tweaked computer, see Road to the Endgame → The Long Shift. Check EMI for the Computer recipe with stone, a glass pane and an Eldritch Logic Core. ProjectE can also use that Core.\n\nPlace and open the computer. Type help, then help label. Press Enter after each command. Try label set Mill and then label get. Did it answer Mill? Use label clear to undo it. I once named a mill after its owner. This is much less paperwork.",
       "reward": {
         "xp": 20,
         "item": "minecraft:redstone",
@@ -982,7 +982,7 @@
         "id": "draconicevolution:reactor_stabilizer",
         "count": 4
       },
-      "description": "Craft four Reactor Stabilizers and arrange them around the Draconic Reactor Core with unobstructed line of sight at the proper spacing for this version. These maintain the containment field; they are *not* Energy Core Stabilizers.",
+      "description": "Practice far from home in a disposable world. Keep the Reactor Core empty. Craft all four Reactor Stabilizers and hold them together before placing them. Energy Core Stabilizers belong to the power bank.\n\nCount from the core as zero. Go five blocks north, south, east and west at the same height. Put a stabilizer at each point facing the core. That leaves four air blocks on each line. Offsets of four to seven blocks work. Keep all four in one plane.",
       "reward": {
         "xp": 80,
         "item": "minecraft:glass",
@@ -1002,7 +1002,7 @@
         "id": "draconicevolution:reactor_injector",
         "count": 1
       },
-      "description": "Craft the Reactor Energy Injector and ensure it can continuously supply FE to maintain the containment field during operation. Design independent field-power reserves and a safe shutdown path before attempting a start.",
+      "description": "With the stabilizers level around the core, put the Reactor Energy Injector five blocks directly below the core, facing up. Keep the line clear. Open a stabilizer to inspect the reactor. If the structure is invalid, check the faces, distances and empty axes before adding fuel.\n\nRun power from a charged, independent bank to the injector. Keep it supplied even when the reactor produces nothing. A separate stabilizer connection will carry power out.",
       "reward": {
         "xp": 80,
         "item": "minecraft:redstone",
@@ -1020,7 +1020,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "On a disposable world, plan a remote reactor site away from your base and important chunks. Separate high-output extraction from containment-field input, add controlled Flux Gate paths and a sufficient battery buffer. A reactor field collapse or runaway heat can destroy the area; do not treat this as safe baseline generation.",
+      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.",
       "reward": {
         "xp": 80,
         "item": "minecraft:comparator",
@@ -1038,7 +1038,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Only after the structure and sufficient fuel are assembled: monitor temperature, containment field strength, fuel conversion and energy saturation. Start with conservative settings, verify field power is sustained under peak load, and test emergency shutdown in an expendable world. This checkmark is a *manual safety acknowledgment*; it does not certify actual reactor telemetry.",
+      "description": "In the disposable world, leave export closed. Load at least one Awakened Draconium Ingot and select Charge. Keep feeding the injector through Warming Up. Look for temperature of at least 2,000 and both field and saturation at least half full before Activate.\n\nWatch field strength, temperature, fuel conversion and saturation. Try a small controlled export. If the field drops or heat runs away, close export and select Shutdown.\n\nRehearse Shutdown even if all goes well. Leave the injector powered through Stopping and Cooling Down. Wait for Offline before disconnecting anything. Tick only after you’ve seen the whole cycle.",
       "reward": {
         "xp": 100,
         "item": "minecraft:golden_carrot",
@@ -1146,7 +1146,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Dragon Survival provides Cave, Forest and Sea dragon forms with different diets and abilities. Open its native species selection interface when installed and eligible; consult the current controls and diet tooltips before choosing. TMM's diet and form compatibility are subject to live testing. This quest is an informational guide, not a species setter.",
+      "description": "Graduate in Information before transforming. Check your current Path and its restrictions in Tyr Progression. As a human, look for an Elder Dragon Bone in dragon or hunter structures. Combine it with an oak plank and use the placed Dragon Altar to open the selector.\n\nChoose supper before you choose a body. Cave dragons favor raw land meat, Forest dragons prefer plants and fungi, and Sea dragons favor seafood and sea plants. Compare a food tooltip from each pantry.\n\nSpecies and appearance are separate choices. Close the screen before confirming if you want time to think. You can tick here and stay human.",
       "reward": {
         "xp": 10,
         "item": "minecraft:golden_carrot",
@@ -1164,7 +1164,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "JAWR: Forbidden Magic provides its own lich path and phylactery. Use the mod's guide for the native ritual, soul storage, resurrection anchor and cure; check the corresponding Path after transformation where implemented. This guide does not grant lichdom or create a resurrection anchor.",
+      "description": "Open Just Another Witchery Remake → A Vessel With a Name. Follow the Taglock, cage and binding instructions there. Compare Soulbind with Soul Severance in EMI before choosing. Where will you keep the phylactery, and how would you undo the bond?\n\nTick when you can answer both. You don’t have to try dying. I do wish more of my champions understood that.",
       "reward": {
         "xp": 10,
         "item": "minecraft:paper",
@@ -1182,7 +1182,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Goety offers a distinct lich path. Follow the native guide's lich ritual and prepare the Arca for native soul storage and resurrection. The Goety chapter owns its general ritual and summoning progression; character form guidance lives here. No transformation is granted by this quest.",
+      "description": "In Goety, open Your Soul Has an Address to set up the Arca and check its owner. Read On Lichdom before you trust it with your life. Then follow An Agreement With Death for the moon, soul reserve and ritual.\n\nWhat happens to your soul store if the Arca breaks? Decide where to protect it before you drink anything. Reading this lesson leaves you mortal if that’s how you arrived.",
       "reward": {
         "xp": 10,
         "item": "minecraft:bone",
