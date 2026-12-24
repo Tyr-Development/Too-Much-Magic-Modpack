@@ -1,45 +1,40 @@
-# Too Much Magic — Minecraft 1.21.1 NeoForge
+# Too Much Magic
 
-A magic-first Minecraft modpack under active construction.
+**Minecraft Java Edition 1.21.1 · NeoForge · Java 21**
 
-**By heatwaveqc, ChatGPT, and the Too Much Magic contributors.**
+In **Too Much Magic**, even a mining trip can start with a spellbook. Combine *Touch* and *Break* in Ars Nouveau to mine stone. Back home, summon a Foliot Crusher from Occultism to process your ore. Or skip the trip and feed mana to a Botania Orechid to turn stone into ore.
 
-Reuse is welcome under our [licensing and attribution policy](LICENSE.md), subject to individual component and third-party licenses.
+The quest book connects those experiments. Use **EMI** to look up recipes and **Tyr Progression** to explore Paths, from shared Core skills to professions and transformations.
 
-**Status: bootstrap / not yet boot-tested.** This repository starts with an empty packwiz baseline, an approved-mod register, and repeatable validation scripts. A published NeoForge release for a mod is **not** evidence that the assembled pack launches.
+## Play the unstable build
 
-Read [AGENTS.md](AGENTS.md), [the design contract](docs/DESIGN.md), [the compatibility register](docs/COMPATIBILITY.md), and [the smoke-test ledger](docs/TESTING.md) before modifying progression or activating a mod.
+**[Download Too-Much-Magic-Unstable.zip](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/releases/download/unstable/Too-Much-Magic-Unstable.zip)** · [Build details and SHA-256](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/releases/tag/unstable)
 
-Target: Minecraft **1.21.1**, NeoForge **21.1.265** (provisional baseline drawn from ATM10 8.5), Java **21**.
+Use a **new test world**. This rolling build passes a dedicated-server startup check before publication. Client launch, gameplay and balance are still under test. The Windows test instance carries some preferences, including keybindings, between imports.
 
-## Autonomous mod comprehension project
+1. In **Prism Launcher**, choose **Add Instance → Import** and select the downloaded ZIP directly.
+2. Use **Java 21** for the instance. Launch while online so Packwiz can download the pinned mods.
+3. Create a world and open **FTB Quests → Information → Claim Your Starter Supplies**. Claim the reward, then right-click the **Akashic Tome** to choose a guide.
 
-A Work session given **"Work on the mod comprehension project"** should start with the [live mod-comprehension entry point](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/MOD-COMPREHENSION.md), then follow the [Work operating instructions](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/docs/mod-comprehension/WORK-CHAT-INSTRUCTIONS.md) and [coverage index](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/docs/mod-comprehension/INDEX.md). The full research knowledge base is maintained on **`test/full-integration`**; this `main` branch is a lightweight discovery/bootstrap entry point. Research sessions work incrementally, document actual version-scoped mechanics, and open scoped PRs; they do not modify live gameplay without separate authorization.
+Each ZIP points to a fixed snapshot. To try a newer build, download the ZIP again and import it as a separate instance.
 
-## Next full build — planned skill-backend migration (decision 2026-11-14)
+## Your first world
 
-**Pufferfish's Skills (`puffish-skills`) is slated for removal in the next full integrated pack build**, not the currently tested/locked client snapshots. Replace the Pufferfish-based tree/XP/one-time progression wiring with **Tyz's Skills 6.4.2** (new purchasable ranks and Skill Points), preserve **Improvable Skills 3** as its distinct existing general perk engine, and preserve the native **Vampirism faction skill frameworks** (including the Monk faction) for faction-specific unlocks and permissions. This is an approved *build target*, not an assertion that replacement/removal has happened.
+As a **Newbie**, you can learn magic and keep your inventory and XP when you die. Once you’ve found a diamond and feel ready, check the **Graduation** task and choose **Graduate to Normie**.
 
-Before removing Pufferfish from the packwiz index and manifest, audit transitive mod dependencies; determine separately whether **Pufferfish's Attributes (`puffish-attributes`)** is still needed by anything. Migrate or remove Pufferfish category/tree configuration, advancement/quest references and rewards; install and pin Tyz, and carry out clean dedicated-server and client regression testing. Retain immutable known-good B6/B8 snapshots for rollback. Do **not** silently remove the Attributes library just because Pufferfish Skills is leaving. See [Monk catalog migration draft](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/pull/31).
+**Already know vanilla Minecraft?** Check both **Put me in Coach!** and **I'm ready to play!** in Information to skip the tutorial. The second check ends Newbie protections and travel commands **immediately**. You can lose gear on death.
 
-## Living feature-and-test checklist
+Once you graduate, leave an inventory slot free and claim your **Starter House** at Graduation. Right-click the blueprint on clear ground and check the preview before building. You can now earn Path experience (**MXP**). Search Controls for **Tyr Progression** to find the skill screen.
 
-**[Open the full 112-item feature checklist](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/docs/FEATURE-CHECKLIST.md)** — complete goals across the build pipeline, quest content, every magic school, materials/dusts, Tyz skills and MXP, transformations, QoL, bosses, progression and release readiness. Each item has its own ID, a concrete acceptance test, and an evidence-backed state; a green server boot does not count as a gameplay PASS.
+## Report a problem
 
-**[Next full-integrated client playtest: 19-step worksheet](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/docs/NEXT-INTEGRATION-TEST-PASS.md)** — prioritize the current experimental build's concrete checks and record their feature IDs without claiming source-only work is playable.
+[Check existing issues](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues) or [open a report](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/new). Include the run number or frozen snapshot from the build details for your download, what you did, what you expected and what happened. For a crash, attach the relevant log or crash report after removing personal information.
 
-**[ProjectE recipe gate and EMC policy](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/docs/PROJECTE-TIERED-GATING-PROPOSAL.md)** — owner-approved *ingredient*-driven Philosopher's Stone: retain both original recipes but replace the center diamond with one of **Wilden Tribute, Gaia Spirit or Neo Vitae Mine Key**. Red **MK3 Power Flower and every higher direct recipe**, plus the MK3 upgrade, require a **Chaos Shard**. The KubeJS source is registered for experimental full-integration QA, not yet player-accepted. A separate [universal EMC coverage goal](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/issues/47) requires positive EMC for every registered item except reviewed cheap cases such as glass panes.
+## Explore the project
 
-The machine-readable register is [manifest/feature-checklist.json](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/manifest/feature-checklist.json), checked by its [validation workflow](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/actions/workflows/feature-checklist.yml). All changes to statuses require evidence and preserve the known-good build channels.
+- **Pack source** lives on [`test/full-integration`](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/tree/test/full-integration). Its [Packwiz index](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/index.toml) and [first-party modules](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/manifest/first-party-runtime.json) can be ahead of the published ZIP.
+- **Playtesting** starts at the [QA hub](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/docs/qa/README.md). See the [feature checklist](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/docs/FEATURE-CHECKLIST.md) and [build channels](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/docs/BUILD-CHANNELS-AND-TESTING.md) for coverage and release criteria.
+- **Research** starts with the [mod comprehension project](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/MOD-COMPREHENSION.md) and its [coverage index](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/blob/test/full-integration/docs/mod-comprehension/INDEX.md). Earlier design records live in the [archive](docs/archive/README.md).
+- **Contributors** should read [AGENTS.md](AGENTS.md) on `main` and check the [work ledger](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431) before starting a change.
 
-## Test build channels (2026-11-14)
-
-Use the [Continuous Full Integration Launcher](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/actions/workflows/full-integration-launcher.yml) for a **single comprehensive, explicitly UNSTABLE Prism test build** rather than multiple isolated branch ZIPs. It reads the latest registered feature heads from [integration sources](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/manifest/integration-sources.json), verifies and boots the combined pack including first-party modules, and preserves an exact commit-locked build manifest. New unclassified feature branches **block**, rather than vanish from, the test build.
-
-[Build channels and acceptance policy](https://github.com/heatwaveqc/Too-Much-Magic-Modpack/blob/test/full-integration/docs/BUILD-CHANNELS-AND-TESTING.md): `Integration` (changing/unsafe), `Candidate` (frozen/under test), `Stable` (manually approved and immutable). **No survival-balanced Stable release is certified yet.** Existing B6/B8 and specialized test snapshots remain available for rollback; neither test automation nor a server-smoke PASS automatically promotes a release.
-
-The pending Tyz/MXP first-wave must be checked independently from its implemented runtime state. Pufferfish Skills is still scheduled for removal only after successful migration and its dependency audit. Do not assume a design-stage skill file is active in the Prism build.
-
-## Historical design research archive
-
-Historical MXP, Tyz nine-tree, and Monk design specifications from superseded PRs **#27, #48, #71, #83 and #100** are preserved as source-accurate, **non-runtime** records in [`docs/archive/`](docs/archive/README.md). Consult the archive for research and original design decisions; consult `test/full-integration` and `dev/progression` for current implementation and architecture. Nothing archived is implicitly installed or approved for gameplay.
+**By heatwaveqc, ChatGPT, and the Too Much Magic contributors.** See [licensing and attribution](LICENSE.md) for reuse and component-specific terms.
