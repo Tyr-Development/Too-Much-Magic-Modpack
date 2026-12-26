@@ -1,5 +1,14 @@
 # Next live-test inclusion register
 
+## December 25 · Expedition gifts (#1190, #820, #274)
+
+Include with the connected maps. Record quest ID, build, side, team, inventory and any unexpected credit. Live acceptance is pending.
+
+- **A** · Rebuild twice. Compare native tasks, links, prerequisites, positions, sales, XP and claim IDs with the parent. Verify reward stacks against the item registry and task list. Check for distinct gifts and icons within each hunt chapter.
+- **B** · Check the eight surrounds, sign, frame and lantern icons and the loaded reward stacks. Test the landing fire against the regular campfire quest. Watch for indirect credit from tags, advancement rewards or recipes. Check the long index pages, wrapping and zoom.
+- **C** · On a progressed save, complete two hunts out of order, claim the eight blocks per victory and mount a memento in a glow frame. The optional wall should cost no boss parts. Check the eight-kill reward on a save with all eight advancements. Try a previously claimed quest and a separate teammate claim.
+- **C** · Follow the two wool colors through the city. Post the return coordinates, cross back, then test the transmitter with the supplied barrel. Try the armor stand, a practice lane and a lit landing. Verify the nine-lantern capstone separately from the portal and gear routes.
+
 ## December 25 · Connected quest maps (#1190, #820, #274)
 
 Include in the next authorized candidate. Client checks are pending. Record versions, side, chapter, quest ID, zoom, first confusing step and observed result.

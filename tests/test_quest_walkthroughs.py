@@ -175,3 +175,23 @@ class WalkthroughTests(unittest.TestCase):
             self.assertEqual(row["xp_reward_id"], f"544D904000{i}00001")
             self.assertEqual(row["item_reward_id"], f"544DA04000{i}00002")
             self.assertEqual(row["reward"], {"xp": 2, "item": "minecraft:paper", "count": 1})
+
+    def test_expedition_rewards_and_icons(self):
+        authored = manifest("quest_content")["quests"]
+        for chapter in ("L_Ender's Cataclysm", "Deeper and Darker"):
+            rows = [r for r in authored if r["chapter"] == chapter]
+            self.assertEqual(len({r["reward"]["item"] for r in rows}), len(rows), chapter)
+            self.assertEqual(len({r["icon"] for r in rows}), len(rows), chapter)
+        gifts = {r["criterion"]["id"]: (r["reward"]["item"], r["reward"]["count"])
+                 for r in self.rows if r["criterion"]["type"] == "advancement"}
+        windows = {
+            "harbinger": "copper_grate", "monstrosity": "chiseled_polished_blackstone",
+            "ignis": "shroomlight", "ender_guardian": "purpur_pillar",
+            "leviathan": "sea_lantern", "remnant": "chiseled_sandstone",
+            "maledictus": "chiseled_deepslate", "scylla": "waxed_weathered_cut_copper",
+        }
+        for boss, surround in windows.items():
+            self.assertEqual(gifts["cataclysm:kill_" + boss], ("minecraft:" + surround, 8))
+        self.assertEqual(gifts["cataclysm:kill_all_bosses"], ("minecraft:glow_item_frame", len(windows)))
+        self.assertEqual(gifts["deeperdarker:main/obtain_sculk_transmitter"], ("minecraft:barrel", 1))
+        self.assertEqual(gifts["deeperdarker:main/kill_all_sculk_mobs"], ("minecraft:soul_lantern", 9))
