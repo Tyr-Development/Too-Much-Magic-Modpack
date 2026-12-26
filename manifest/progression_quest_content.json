@@ -56,11 +56,11 @@
         "id": "minecraft:raw_copper",
         "count": 8
       },
-      "description": "Bring back eight raw copper. Copper supports the world's ordinary utility blocks as well as several magical crafts. The separate coin-exchange branch consumes processed copper; gathering raw ore here is a distinct objective.",
+      "description": "Bring back eight raw copper. Copper supports the world's ordinary utility blocks as well as several magical crafts. The separate coin-exchange branch consumes processed copper; gathering raw ore here is a distinct objective.\n\nSet the lightning rod away from anything you’re fond of. The first roof I saved was unfortunately the neighbor’s.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:torch",
-        "count": 8
+        "item": "minecraft:lightning_rod",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -86,8 +86,8 @@
       "description": "Find four raw gold. Gold is useful for redstone infrastructure, enchantment-related crafting and many magical ingredients.",
       "reward": {
         "xp": 20,
-        "item": "minecraft:coal",
-        "count": 4
+        "item": "minecraft:golden_boots",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -113,8 +113,8 @@
       "description": "Set aside eight lapis for enchanting. Press U over lapis in EMI to see what else you can make with it.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:candle",
-        "count": 2
+        "item": "minecraft:blue_dye",
+        "count": 3
       },
       "depends": null,
       "optional": true,
@@ -140,8 +140,8 @@
       "description": "Harvest eight shards from fully grown clusters in a geode. Leave budding amethyst in place so new clusters can grow. A shard works with two copper ingots for a spyglass.",
       "reward": {
         "xp": 20,
-        "item": "minecraft:glass",
-        "count": 8
+        "item": "minecraft:amethyst_cluster",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -194,8 +194,8 @@
       "description": "Make a shield. Early defensive options make it easier to travel while discovering spells and supernatural equipment.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:arrow",
-        "count": 16
+        "item": "minecraft:bow",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -245,11 +245,11 @@
         "id": "minecraft:ender_pearl",
         "count": 4
       },
-      "description": "Keep four Ender Pearls for travel and Eyes of Ender. If you have a fifth and want a fight, try the Slime Gateway. Across the crafting grid, place three redstone dust on top, a red mushroom, the pearl and a brown mushroom in the middle, then three water bottles below.\n\nUse it on open ground well away from home. Beat five timed waves. Kill the little slimes after each split before the timer runs out. A crowded arena can stop a wave from spawning. Collect the drops before you leave. The pearl task is enough to continue.",
+      "description": "Keep four Ender Pearls for travel and Eyes of Ender. If you have a fifth and want a fight, try the Slime Gateway. Across the crafting grid, place three redstone dust on top, a red mushroom, the pearl and a brown mushroom in the middle, then three water bottles below.\n\nUse it on open ground well away from home. Beat five timed waves. Kill the little slimes after each split before the timer runs out. A crowded arena can stop a wave from spawning. Collect the drops before you leave. Click the blue line to the right to open Five Waves of Slime. The pearl task is enough to continue.\n\nPlant the green banner far enough back to mark the way out. I don’t like losing champions in tall grass.",
       "reward": {
         "xp": 35,
-        "item": "minecraft:candle",
-        "count": 3
+        "item": "minecraft:green_banner",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -297,10 +297,10 @@
         "id": "minecraft:enchanting_table",
         "count": 1
       },
-      "description": "Craft an enchanting table, add bookshelves when convenient, and compare enchantments to spellcasting upgrades. Apotheosis has deeper enchantment mechanics in its own chapter.",
+      "description": "Craft an enchanting table, add bookshelves when convenient, and compare enchantments to spellcasting upgrades. Apotheosis has deeper enchantment mechanics in its own chapter.\n\nFour rabbit hides make one leather. Have a look in EMI before you start chasing cows.",
       "reward": {
         "xp": 30,
-        "item": "minecraft:leather",
+        "item": "minecraft:rabbit_hide",
         "count": 4
       },
       "depends": null,
@@ -327,8 +327,8 @@
       "description": "Craft an anvil for conventional repairs, naming, and combining compatible enchantments. This supplements magical equipment rather than replacing its unique upgrades.",
       "reward": {
         "xp": 25,
-        "item": "minecraft:candle",
-        "count": 3
+        "item": "minecraft:iron_axe",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -354,8 +354,8 @@
       "description": "Craft a brewing stand and explore potion recipes. Potion and herb-based systems also have specialized paths in Witchcraft, Hexerei and other chapters.",
       "reward": {
         "xp": 30,
-        "item": "minecraft:glass_bottle",
-        "count": 8
+        "item": "minecraft:glistering_melon_slice",
+        "count": 3
       },
       "depends": null,
       "optional": true,
@@ -408,7 +408,7 @@
       "description": "Place an Ender Chest at home and one in the field. Put a tool in one and retrieve it from the other. For a larger warehouse see Storage & Logistics and Occultism.",
       "reward": {
         "xp": 45,
-        "item": "minecraft:purple_candle",
+        "item": "minecraft:magenta_candle",
         "count": 2
       },
       "depends": null,
@@ -537,8 +537,8 @@
       "description": "Combine pearls with blaze powder. Follow the Eyes to a stronghold, fill the empty frames and bring a return plan. For Draconium, feed a Botania Orechid mana beside deepslate or consult the Eldritch miner recipes. Follow Draconic Evolution for fusion and A Sufficiently Advanced Magic for power. Save the Dragon Heart for awakening.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:firework_rocket",
-        "count": 4
+        "item": "bakery:chocolate_gateau_slice",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -559,10 +559,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.\n\nLay out one frame for a trophy to keep, one for a ritual offering and one for a spare. Which would you need to win twice?",
+      "description": "Open the Ritual of Equivalent Exchange in the Dictionary of Spirits and compare the offerings with the Ancient Eldritch miner recipe in EMI. The miner specifically uses an Abyssal Egg and a Cursium Ingot. The Stone lets you choose within each group. Set aside separate offerings before spending a trophy twice.\n\nLabel three chests for trophies, offerings and spares. Which would you need to win twice?",
       "reward": {
         "xp": 10,
-        "item": "minecraft:item_frame",
+        "item": "farmersdelight:light_blue_canvas_sign",
         "count": 3
       },
       "depends": null,
@@ -584,10 +584,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Follow Occultism → A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back ore and, on a separate draw, an Eldritch Logic Core.\n\nSave the first Core until you decide between the computer project in A Sufficiently Advanced Magic and ProjectE → The Last Three Bowls. For repeatable manufactured parts, follow Replication from the first ingot through a print.\n\nMark a bin for ore and one for parts. A single shared bin can hide a very long wait for that Core.",
+      "description": "Follow Occultism → A Very Long Shift. Upgrade the Marid Master with Contact Eldritch Spirit. The Ancient Eldritch miner can bring back ore and, on a separate draw, an Eldritch Logic Core.\n\nSave the first Core until you decide between the computer project in A Sufficiently Advanced Magic and ProjectE → The Last Three Bowls. For repeatable manufactured parts, follow Replication from the first ingot through a print.\n\nMark a bin for ore and one for parts. A single shared bin can hide a very long wait for that Core.\n\nHang a sign over each bin where you can see it above a full row of chests.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:oak_hanging_sign",
+        "item": "minecraft:birch_hanging_sign",
         "count": 2
       },
       "depends": null,
@@ -612,8 +612,8 @@
       "description": "Use the Draconic Evolution chapter to prepare for a Chaos Island. Defeat the Guardian before breaking its protected crystal. Reserve a shard for a Red Power Flower or its Dark upgrade. The direct higher flower recipes need shards too. You can start transmuting without a Guardian kill.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:compass",
-        "count": 1
+        "item": "minecraft:magenta_stained_glass_pane",
+        "count": 8
       },
       "depends": null,
       "optional": true,
@@ -663,8 +663,8 @@
       "description": "Explore deep caves with an iron pickaxe or better. Mine diamond ore or find a loose diamond in loot. Get one diamond into your inventory for the Diamonds! advancement. A diamond pickaxe is optional.\n\nReturn to Information → Graduation whenever you choose. Keeping the diamond is up to you. I won’t take it as tuition.",
       "reward": {
         "xp": 35,
-        "item": "minecraft:golden_carrot",
-        "count": 2
+        "item": "farmersdelight:apple_pie",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -682,8 +682,8 @@
       "description": "Find Tyr Progression in Controls and open its screen. Look at Core, your Path experience (MXP) and the entry requirements for another Path. MXP starts after graduation. Open Improvable Skills separately and compare the ordinary experience cost there.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:item_frame",
-        "count": 2
+        "item": "furniture:birch_desk",
+        "count": 1
       },
       "depends": "Where Your Experience Goes",
       "optional": false,
@@ -701,8 +701,8 @@
       "description": "Assign a free key to Tyr Progression. Open Core, pick one node and read its cost, prerequisites and effect. Could you afford it today? Close the screen without spending anything. Reopen it with the same key.\n\nPut the key and the name of your next goal on a sign by your practice space.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:oak_sign",
-        "count": 1
+        "item": "minecraft:birch_sign",
+        "count": 2
       },
       "depends": "Read the Two Skill Systems",
       "optional": false,
@@ -739,8 +739,8 @@
       "description": "Look for the Book of Skills in EMI and check Controls for Improvable Skills. Open the skills screen and pick a perk you’d use today. How many levels would remain for enchanting if you bought it?\n\nLeave enough for the enchantment. Your MXP belongs to your Path and stays put.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:lapis_lazuli",
-        "count": 3
+        "item": "bakery:apple_cupcake",
+        "count": 1
       },
       "depends": "Read the Two Skill Systems",
       "optional": false,
@@ -755,10 +755,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Read a casting upgrade in Core. Use the same spell on the same target before and after your next purchase. Compare the cooldown, resource cost and damage separately. Which one actually changed?\n\nUse this target as an aiming mark and cast from the same spot each time.",
+      "description": "Read a casting upgrade in Core. Use the same spell on the same target before and after your next purchase. Compare the cooldown, resource cost and damage separately. Which one actually changed?\n\nAim at the center of the red tile and cast from the same spot each time.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:target",
+        "item": "minecraft:red_glazed_terracotta",
         "count": 1
       },
       "depends": "Open the Skill Interface",
@@ -774,10 +774,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Pick a skill with more than one rank. How high can it go? Compare the next rank’s effect with the cost of a different skill. If the number on your spell stopped improving, try the same cast without other bonuses before you buy a rank.\n\nMark your test distance with these two blocks. I’ve seen excellent archers get better simply by moving the target closer.",
+      "description": "Pick a skill with more than one rank. How high can it go? Compare the next rank’s effect with the cost of a different skill. If the number on your spell stopped improving, try the same cast without other bonuses before you buy a rank.\n\nMark your test distance with these two carpets. I’ve seen excellent archers get better simply by moving the target closer.",
       "reward": {
         "xp": 15,
-        "item": "minecraft:yellow_wool",
+        "item": "minecraft:yellow_carpet",
         "count": 2
       },
       "depends": "Understand Attributes",
@@ -796,7 +796,7 @@
       "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.\n\nWrite one requirement on each sign. Which could you still satisfy after taking the other Path?\n\nThe blue lines open the choices separately. Compare each with the life you already have. You can read every page and still keep your current form.",
       "reward": {
         "xp": 15,
-        "item": "farmersdelight:white_canvas_sign",
+        "item": "farmersdelight:blue_canvas_sign",
         "count": 2
       },
       "depends": null,
@@ -812,11 +812,11 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "For power, start with a fuel generator or Botania’s Mana Fluxfield. Run one machine before expanding to crystals and storage. Leave the reactor until you have a separate supply for containment.\n\nFor a first CC: Tweaked computer, see Road to the Endgame → The Long Shift. Check EMI for the Computer recipe with stone, a glass pane and an Eldritch Logic Core. ProjectE can also use that Core.\n\nPlace and open the computer. Type help, then help label. Press Enter after each command. Try label set Mill and then label get. Did it answer Mill? Use label clear to undo it. I once named a mill after its owner. This is much less paperwork.",
+      "description": "For power, start with a fuel generator or Botania’s Mana Fluxfield. Run one machine before expanding to crystals and storage. Leave the reactor until you have a separate supply for containment.\n\nFor a first CC: Tweaked computer, see Road to the Endgame → The Long Shift. Check EMI for the Computer recipe with stone, a glass pane and an Eldritch Logic Core. ProjectE can also use that Core.\n\nPlace and open the computer. Type help, then help label. Press Enter after each command. Try label set Mill and then label get. Did it answer Mill? Use label clear to undo it. I once named a mill after its owner. This is much less paperwork.\n\nTest a redstone pulse with a button. Powering a switch and filling a machine’s energy buffer are two different jobs.",
       "reward": {
         "xp": 20,
-        "item": "minecraft:redstone",
-        "count": 8
+        "item": "minecraft:polished_blackstone_button",
+        "count": 2
       },
       "depends": "A Little Power First",
       "optional": false,
@@ -833,11 +833,11 @@
         "id": "draconicevolution:generator",
         "count": 1
       },
-      "description": "Open the Generator recipe in EMI under Draconic Evolution. Need Draconium? Start with The Purple Thread in that chapter. Place the generator against a Replication Disintegrator and add one coal. Check for energy at the machine before feeding it anything.\n\nIf only the generator fills, check the receiving face. Run one dirt through A Spoonful of Earth with a connected tank. A falling power reading and Earth in the tank tell you more than a glowing furnace.",
+      "description": "Open the Generator recipe in EMI under Draconic Evolution. Need Draconium? Start with The Purple Thread in that chapter. Place the generator against a Replication Disintegrator and add one coal. Check for energy at the machine before feeding it anything.\n\nIf only the generator fills, check the receiving face. Run one dirt through A Spoonful of Earth with a connected tank. A falling power reading and Earth in the tank tell you more than a glowing furnace.\n\nTwo blocks of coal for a trial run. Load one first and watch the fuel gauge with the machine working.",
       "reward": {
         "xp": 30,
-        "item": "minecraft:coal",
-        "count": 12
+        "item": "minecraft:coal_block",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -857,8 +857,8 @@
       "description": "Craft the Energy Core block. It is the center of a multiblock FE storage bank, not the unstable power-producing Draconic Reactor Core. Pick a protected site and keep your generation and storage separate.",
       "reward": {
         "xp": 45,
-        "item": "minecraft:redstone",
-        "count": 16
+        "item": "minecraft:repeater",
+        "count": 2
       },
       "depends": null,
       "optional": false,
@@ -875,11 +875,11 @@
         "id": "draconicevolution:energy_core_stabilizer",
         "count": 4
       },
-      "description": "Craft four Energy Core Stabilizers. Arrange them symmetrically in a single plane outside the desired spherical core shell. Larger storage tiers need additional structural blocks; check the in-game Build Guide for each tier.",
+      "description": "Craft four Energy Core Stabilizers. Arrange them symmetrically in a single plane outside the desired spherical core shell. Larger storage tiers need additional structural blocks; check the in-game Build Guide for each tier.\n\nLay a quartz block under each position and count the distance to the center twice.",
       "reward": {
         "xp": 40,
-        "item": "minecraft:quartz",
-        "count": 8
+        "item": "minecraft:quartz_block",
+        "count": 4
       },
       "depends": "Craft the Draconic Energy Core",
       "optional": false,
@@ -1002,8 +1002,8 @@
       "description": "Practice far from home in a disposable world. Keep the Reactor Core empty. Craft all four Reactor Stabilizers and hold them together before placing them. Energy Core Stabilizers belong to the power bank.\n\nCount from the core as zero. Go five blocks north, south, east and west at the same height. Put a stabilizer at each point facing the core. That leaves four air blocks on each line. Offsets of four to seven blocks work. Keep all four in one plane.",
       "reward": {
         "xp": 80,
-        "item": "minecraft:glass",
-        "count": 32
+        "item": "minecraft:tinted_glass",
+        "count": 8
       },
       "depends": "Acquire the Draconic Reactor Core",
       "optional": false,
@@ -1039,10 +1039,10 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.\n\nLabel the test switches before you use them. One should stop export. Neither should cut the injector feed.",
+      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.\n\nLabel the test switches before you use them. One should stop export. Neither should cut the injector feed.\n\nPut a red sign over each one. I would prefer to read the labels before I have to read the incident report.",
       "reward": {
         "xp": 80,
-        "item": "minecraft:lever",
+        "item": "farmersdelight:red_canvas_sign",
         "count": 2
       },
       "depends": "Build the Reactor Energy Injector",
@@ -1099,8 +1099,8 @@
       "description": "Check Hunter’s initiation in Tyr Progression. Look at the creature families, choose one you actually encounter and note the qualifying kills. After a hunt, compare progress with a different family. Check the Mutagenic Brew recipes in EMI before preparing a batch.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:arrow",
-        "count": 4
+        "item": "farmersdelight:pasta_with_mutton_chop",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -1118,8 +1118,8 @@
       "description": "Look for Gilded in your Path list. If available, check its entry conditions before trying a transformation. Read how it treats gold equipment, food and travel. The intended Piglich order starts with Gilded and adds lichdom afterward. Check eligibility first.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:gold_nugget",
-        "count": 4
+        "item": "minecraft:sunflower",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -1138,7 +1138,7 @@
       "reward": {
         "xp": 10,
         "item": "minecraft:black_wool",
-        "count": 4
+        "count": 8
       },
       "depends": null,
       "optional": true,
@@ -1156,8 +1156,8 @@
       "description": "Follow Just Another Witchery Remake → A Different Moon and The Huntsman’s Shape. Check what the altar asks for and how to seek a cure before changing anything. Where will you spend the first night?\n\nCheck your Werewolf skills after changing form. You can read this now and decide later.\n\nMark the path between the altar and home.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:lantern",
-        "count": 2
+        "item": "furniture:lamp_white",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -1175,7 +1175,7 @@
       "description": "Graduate in Information before transforming. Check your current Path and its restrictions in Tyr Progression. As a human, look for an Elder Dragon Bone in dragon or hunter structures. Combine it with an oak plank and use the placed Dragon Altar to open the selector.\n\nChoose supper before you choose a body. Cave dragons favor raw land meat, Forest dragons prefer plants and fungi, and Sea dragons favor seafood and sea plants. Compare a food tooltip from each pantry.\n\nSpecies and appearance are separate choices. Close the screen before confirming if you want time to think. You can tick here and stay human.\n\nStock a separate pantry for the diet you’re considering.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:barrel",
+        "item": "bakery:breadbox",
         "count": 1
       },
       "depends": null,
@@ -1194,7 +1194,7 @@
       "description": "Open Just Another Witchery Remake → A Vessel With a Name. Follow the Taglock, cage and binding instructions there. Compare Soulbind with Soul Severance in EMI before choosing. Where will you keep the phylactery, and how would you undo the bond?\n\nTick when you can answer both. You don’t have to try dying. I do wish more of my champions understood that.\n\nDisplay a reminder of what you bound. Keep the actual phylactery somewhere safer.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:item_frame",
+        "item": "furniture:dark_oak_cabinet",
         "count": 1
       },
       "depends": null,
@@ -1213,8 +1213,8 @@
       "description": "In Goety, open Your Soul Has an Address to set up the Arca and check its owner. Read On Lichdom before you trust it with your life. Then follow An Agreement With Death for the moon, soul reserve and ritual.\n\nWhat happens to your soul store if the Arca breaks? Decide where to protect it before you drink anything. Reading this lesson leaves you mortal if that’s how you arrived.\n\nMark the last passage to your Arca so you can find it again.",
       "reward": {
         "xp": 10,
-        "item": "minecraft:soul_torch",
-        "count": 4
+        "item": "furniture:lamp_cyan",
+        "count": 1
       },
       "depends": null,
       "optional": true,

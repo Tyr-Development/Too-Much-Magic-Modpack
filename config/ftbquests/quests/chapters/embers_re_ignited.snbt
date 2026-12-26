@@ -27,7 +27,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D903001800001", type: "xp", xp: 2 }
-				{ id: "544DA03001800002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
+				{ id: "544DA03001800002", type: "item", item: { id: "embers:raw_caminite_plate", count: 1 }, count: 4 }
 			]
 			size: 1.5d
 			tasks: [
@@ -43,7 +43,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000002", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1706000002", type: "item", item: { id: "embers:caminite_lever", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -59,7 +59,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000003", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1706000003", type: "item", item: { id: "embers:item_pipe", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -75,7 +75,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000004", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C1706000004", type: "item", item: { id: "embers:ember_shard", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -91,7 +91,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000005", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1706000005", type: "item", item: { id: "embers:ember_dial", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -107,7 +107,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000006", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+				{ id: "544D7C1706000006", type: "item", item: { id: "embers:raw_gear_stamp", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -123,7 +123,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000007", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1706000007", type: "item", item: { id: "embers:dawnstone_plate", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -139,7 +139,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000008", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C1706000008", type: "item", item: { id: "embers:fluid_pipe", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1705000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1706000009", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1706000009", type: "item", item: { id: "embers:ash", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C170500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C170600000A", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C170600000A", type: "item", item: { id: "embers:ember_relay", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C170500000B", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C170600000B", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C170600000B", type: "item", item: { id: "embers:ember_grit", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C170500000C", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C170600000C", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C170600000C", type: "item", item: { id: "embers:raw_ingot_stamp", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -219,7 +219,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C170500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C170600000D", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+				{ id: "544D7C170600000D", type: "item", item: { id: "embers:iron_plate", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -235,7 +235,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C170500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C170600000E", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C170600000E", type: "item", item: { id: "embers:ashen_brick", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -251,7 +251,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C170500000F", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C170600000F", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7C170600000F", type: "item", item: { id: "embers:ember_cartridge", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
