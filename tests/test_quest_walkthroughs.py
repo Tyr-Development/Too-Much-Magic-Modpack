@@ -44,6 +44,8 @@ class WalkthroughTests(unittest.TestCase):
         rewards = {row["title"]: (row["reward"].get("item"), row["reward"].get("count"))
                    for row in self.rows}
         for title, item, count in [
+            ("Take Your Magic Into the World", "farmersdelight:grilled_salmon", 3),
+            ("A Quiet House", "hexerei:dried_sage_bundle", 1),
             ("Ready Your Fishing Rod", "aquaculture:tackle_box", 1),
             ("Aquaculture: Iron Rod", "aquaculture:iron_hook", 1),
             ("Aquaculture: Gold Rod", "aquaculture:gold_hook", 1),

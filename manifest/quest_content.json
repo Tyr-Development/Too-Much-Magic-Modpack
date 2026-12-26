@@ -274,7 +274,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Tips & Tricks Index",
-      "description": "What’s getting in your way? From the bundle, follow the blue lines left for your inventory or right for travel. Above are the books and controls. Below are your home, your skills and four magical shortcuts.\n\nClick a line to open the next tip. Each stands on its own. Still looking for supper? Open Information → Claim Your Starter Supplies.",
+      "description": "What’s getting in your way? From the bundle, follow the blue lines left for your inventory or right for travel. Above are the books and controls. Below are your home, your skills and four magical shortcuts.\n\nClick a line to open the next tip. Each stands on its own. Still looking for supper? Open Information → Claim Your Starter Supplies.\n\nNeed a backpack? Try Storage & Logistics → What Fits in a Pocket? For base defense, start at Claim Your Base.",
       "criterion": {
         "type": "checkmark"
       },
@@ -418,7 +418,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Claim Your Base",
-      "description": "Open the FTB Chunks map from your inventory and choose Claim Chunks. Find your marker on the grid. Left-click the square containing your base, then hover over the colored square and check the owner. Right-click a square you claimed by mistake.\n\nIf you share a base, agree on the team boundary first. A claim protects land. Keeping a chunk running while you’re away is a separate choice.\n\nMark the four corners of your first claim if you share the site.",
+      "description": "Open the FTB Chunks map from your inventory and choose Claim Chunks. Find your marker on the grid. Left-click the square containing your base, then hover over the colored square and check the owner. Right-click a square you claimed by mistake.\n\nIf you share a base, agree on the team boundary first. A claim protects land. Keeping a chunk running while you’re away is a separate choice.\n\nMark the four corners of your first claim if you share the site.\n\nThe signs mark your boundary. Monsters can’t read. To prevent hostile spawns, try Hexerei → A Quiet House or the Sanctuary ritual in Prefab: A Head Start on Housing.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2506,7 +2506,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.\n\nLabel the test switches before you use them. One should stop export. Neither should cut the injector feed.\n\nPut a red sign at each control. Write down which way the energy goes. You’ll want to know at a glance.",
+      "description": "I want you to bring home a drawing of this machine before you bring home the machine.\n\nOn the disposable site, put a Flux Gate on the stabilizer output. Start with export closed. Trace the separate route from your reserve to the injector. Closing export must leave the field supply running.\n\nFind Shutdown before starting. If you can’t sustain the injector through a complete cooldown, leave the core empty. A failed field can take the whole site with it.\n\nLabel the test switches before you use them. One should stop export. Neither should cut the injector feed.\n\nPut a red sign over each one. I would prefer to read the labels before I have to read the incident report.",
       "reward": {
         "xp": 80,
         "item": "farmersdelight:red_canvas_sign",
@@ -2646,7 +2646,7 @@
       "reward": {
         "xp": 25,
         "item": "farmersdelight:grilled_salmon",
-        "count": 1
+        "count": 3
       },
       "depends": "Try a First Spell or Ritual",
       "optional": true,
@@ -2924,7 +2924,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Prefab: A Head Start on Housing",
-      "description": "Graduation in Information grants one free Starter House. Leave a slot open, claim the house and right-click the blueprint at a clear building site. Check the preview, chest and optional mine shaft before confirming placement.",
+      "description": "Graduation in Information grants one free Starter House. Leave a slot open, claim the house and right-click the blueprint at a clear building site. Check the preview, chest and optional mine shaft before confirming placement.\n\nFor base defense, start with Hexerei → A Quiet House. If you already use Ars Nouveau, open Leave Room for Rituals for the brazier. Combine a Blue Archwood Log, Water Essence and a Sea Lantern for a Tablet of Sanctuary.\n\nSet the tablet on the brazier near a stocked Source Jar. Start with a 32-block radius or drop in rotten flesh before activation to extend it. Use an empty hand to start. Budget 500 Source for each minute in which it prevents a spawn. It blocks natural hostile spawns, so clear the rooms first and watch for spawners.",
       "criterion": {
         "type": "checkmark"
       },
@@ -10367,7 +10367,7 @@
       },
       "depends": "A Pantry With Rafters",
       "optional": true,
-      "description": "Dry a Sage Bundle, heat the plate and light the bundle. Check the protected area.\n\nMake Infused Fabric and try two pieces of witch armor, then three for outgoing magic. For the workshop itself, use Wax Blend and a filled Waxing Kit to preserve a finish.",
+      "description": "Put the Dried Sage Bundle I’ve sent on your Sage Burning Plate and light it with flint and steel. Keep a spare on the drying rack. One bundle lasts about an hour while the area stays loaded.\n\nThe default radius is 48 blocks. The smoke prevents natural hostile spawns. It won’t clear a room, stop a spawner or keep a wandering skeleton from walking through an open door. Do shut the door.\n\nMake Infused Fabric and try two pieces of witch armor, then three for outgoing magic. For the workshop itself, use Wax Blend and a filled Waxing Kit to preserve a finish.",
       "position": [
         -1.6,
         9.9
@@ -14904,7 +14904,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Claim your Curio Bag and the 16 coins for a Bundle scroll here. If you need the slot, open Adventurers’ Shop → Curious Scrolls, buy Bundle and right-click the scroll. Equip the bag in that slot. Keep other bags outside it.\n\nYou may save the coins. Neither a purchase nor equipping the bag is required to graduate.",
+      "description": "Claim your Curio Bag, called the Trinkets Pouch, and the 16 coins for a Bundle scroll here. If you need the slot, open Adventurers’ Shop → Curious Scrolls, buy Bundle and right-click the scroll. Equip the bag in that slot. Search Controls for Open trinkets pouch. Try that key with the pouch on your hotbar or equipped. Keep other bags outside it.\n\nYou may save the coins. Neither a purchase nor equipping the bag is required to graduate.\n\nNeed a bigger backpack? Open Storage & Logistics → What Fits in a Pocket? to compare portable storage with sending things home.",
       "first_log": false,
       "overview": false,
       "icon": "ars_elemental:curio_bag"
@@ -23460,7 +23460,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Start with the Curio Bag in Information. Compare a Bundle of loose ingredients with an Occultism Satchel and Ender Satchel. Test one ordinary stack outside any other container. Keep bags separate while you learn what each can hold.",
+      "description": "For a first backpack, open Information → Your First Bag. Try the Trinkets Pouch. Please keep bags out of other bags.\n\nWant 117 slots? Follow Occultism → A Name in Blue for a bound Foliot book. In the Dictionary of Spirits open Crafting Rituals → Surprisingly Substantial Satchel. Project Eziveus’ Spectral Compulsion. Set out a wooden chest, two leather, string and a silver ingot. Activate with that fresh bound book. Pack one of these sandwiches in the Satchel. Eat the other. The Ender Satchel opens Ender Chest storage instead.\n\nMalum → Separate Little Stars teaches the Soulwoven Pouch. Put a sample in the Ravenous upgrade to collect more of that type. For filtered delivery to a loaded chest at home, follow Ars Nouveau → A Bag That Isn’t a Warehouse.",
       "position": [
         0.0,
         2.0

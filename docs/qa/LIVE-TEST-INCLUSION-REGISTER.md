@@ -8,6 +8,7 @@ Include [the book-wide reward revision](quest-gifts-1190.md) with the connected 
 - **B** · Run the matching registry gate. Inspect the 27 Thaumaturge stacks, both sets of witch jars, the three hooks and a Reliquary vial. Check components, maximum stacks, loaded tags, recipes and native advancement credit. Inspect wrapping and the reward panel at two zoom levels.
 - **C** · On a fresh save try ordinary rod → tackle box → iron, gold and double hooks. Compare two crop yields, fire the correct jars, try a Malum infusion, connect a valve and fit a Psi socket. Check for tier skips from reading-only claims. Confirm the Scriptor spare still works and the Market no longer contributes to an emerald sale.
 - **C** · On a migrated save test an old claim and an old unclaimed quest. Repeat with a teammate, little inventory space and both Ars books. Confirm no duplicate claim, missing stack or automatic next task. Review a late expedition keepsake and a Replication input for usefulness at the actual milestone.
+- **C** · Find the Trinkets Pouch key, use the Satchel ritual and test ordinary cargo. Compare a Malum pouch and Haversack. Verify the three grilled salmon. Light the plate with its gift and compare Sanctuary fuel use before and after a denied spawn. Check limits near spawners and existing creatures.
 
 ## December 25 · Expedition gifts (#1190, #820, #274)
 

@@ -14,7 +14,7 @@ Compare with `4e959c2bd82bdfdfa469793702e2255b8cce7d03`. The [resolved ledger](.
 | Largest number of quests giving the same item | 70 | 10 |
 | Gifts matching a direct or alternate item objective, even in part | 4 | 0 |
 
-805 fixed payouts changed in 55 chapters. 789 changed item and 16 changed quantity alone. 147 descriptions changed. `scripts/validate_quests.py` counts owners of each namespaced item in the shipped rewards. It ignores quantity, counts each owner once and divides by **all** quests. Commands, sales, XP and choices earn no variety credit. A four-in-five regression floor implements the owner's request for a large majority. It is a working threshold for this pass.
+805 fixed payouts changed in 55 chapters. 789 changed item and 16 changed quantity alone. 153 descriptions changed. `scripts/validate_quests.py` counts owners of each namespaced item in the shipped rewards. It ignores quantity, counts each owner once and divides by **all** quests. Commands, sales, XP and choices earn no variety credit. A four-in-five regression floor implements the owner's request for a large majority. It is a working threshold for this pass.
 
 Three small lapis gifts and the Market emerald could contribute to later tasks. Even a partial quantity now fails validation. Existing fixed claims, passive and manual criteria, map, XP, personal and team flags, special starter supplies, both skips and all 16 sale contracts retain their IDs and behavior. No new progress gates. Leave existing claims intact.
 
@@ -36,11 +36,16 @@ Checkmarks record a player's acknowledgement. The 487 revised checkmark gifts as
 | Replication original, circuit and tank | `minecraft:glass` ×4, ×12 and ×2 | Deliberate repeats for the next recipes. A no-fuel smelting lesson still has ordinary fuel for the comparison. |
 | Aquamirae mount and cargo | `minecraft:saddle` ×1 and `minecraft:shears` ×1 | Fit a mount or detach empty storage. Check saddle timing and both cargo compartments. The player still tames and equips the creature. |
 
+## December 26 playtest directions
+
+- Use the two sandwiches as cargo and lunch. Find the starter gift under Ars Elemental's displayed name, Trinkets Pouch, and its control under Open trinkets pouch. Occultism's pinned `ritual/craft_satchel` and Dictionary point to Eziveus’ Spectral Compulsion, a bound Foliot book, wooden chest, two leather, string and silver. Check the [Satchel and Ender Satchel](../mod-capabilities/mods/occultism.md) separately from [Malum pouches](../mod-capabilities/mods/malum.md) and filtered Haversack delivery.
+- The plate earns one `hexerei:dried_sage_bundle`. Its tooltip gives the ignition tool. [Hexerei](../mod-capabilities/mods/hexerei.md) and the pinned spawn handler support the natural monster limit. Compare the [Sanctuary consumption record](../mod-capabilities/inventories/ars-nouveau-ritual-charging.md) with the pinned tablet recipe and DenySpawnRitual. No maximum augment radius promised. Written directions leave all task and graph records alone.
+
 ## Remaining review by use
 
 - Information, Vanilla, Tips, Skills and the Road use ordinary supplies to rehearse a control, compare stats, label choices or stock a recovery box. Keep the two sticks on Punch a Tree. Use eight edible slices to test grid balancing. Alcohol, horse care, pets and golems use serving pieces, seed, feed, harness storage and repair materials.
 - Astral, Botania, Eidolon, EvilCraft, Forbidden, Goety, Hex Casting, Hexerei, Iron's, Mahou, Neo Vitae, Pastel, Roots, Totemic and Embers favor a short second batch, fitting, specimen, test tool or building material for the apparatus in the lesson. Check mod names on lookalike ingredients. For Psi, Hex Casting and Iron's an item in inventory proves neither a spell nor a learned technique.
-- Energy, storage, Draconic, ProjectE and Apotheosis use short runs of wiring, controls, labels, staging blocks and unmodified comparison gear. Inspect protected stages separately, especially the Stone ritual, dust tiers, salvage and reactor controls. The simulation is still required for reactor tests.
+- Energy, storage, Draconic, ProjectE and Apotheosis use short runs of wiring, controls, labels, staging blocks and unmodified comparison gear. Inspect protected stages separately, especially the Stone ritual, dust tiers, salvage and reactor controls. Use a disposable world for reactor tests.
 - Artifacts, Enigmatic Legacy+, Corail, Feywild and expedition chapters use travel rations, route marks, garden samples and mementos. These are weaker fits than an operating input. Check whether each can actually be placed, eaten or used at that point. Prioritize the late Abyss and Voidscape decorations and the color variants in the Bumblezone. Replace a cosmetic when a more useful safe consumable is verified.
 - Keep the existing Ars, Theurgy, Friendship, Gateways, Cataclysm and Deeper and Darker contracts. FTB Quests 2101.1.39 `ItemReward.claim` calls `processItems`, which splits at the maximum stack size. Check delivery of both existing unstackable Books and Quills for the Ars Storage Lectern with two free slots.
 
