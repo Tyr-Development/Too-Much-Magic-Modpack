@@ -5,7 +5,19 @@
 	group: "544D102000000000"
 	icon: { id: "minecraft:target" }
 	id: "544D202000400000"
-	images: [ ]
+	images: [
+		{ id: "564D507000700000", image: "#62C4F0", order: 1, x: 4.0000d, y: 2.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D507000700000", hover: ["Open Check Path Compatibility"] },
+		{ id: "564DB10000000001", image: "#62C4F0", order: 1, x: 1.0000d, y: 5.0000d, width: 5.8800d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DB10000000001", hover: ["Open The Monk Path"] },
+		{ id: "564DB10000000002", image: "#62C4F0", order: 1, x: 1.0000d, y: 7.0000d, width: 7.0911d, height: 0.15d, rotation: 146.3099d, position_locked: true, click_action: "open_quest:544DB10000000002", hover: ["Open The Hunter Path"] },
+		{ id: "564DB10000000003", image: "#62C4F0", order: 1, x: 7.0000d, y: 5.0000d, width: 5.8800d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000003", hover: ["Open The Gilded Path"] },
+		{ id: "564DB10000000004", image: "#62C4F0", order: 1, x: 7.0000d, y: 7.0000d, width: 7.0911d, height: 0.15d, rotation: 33.6901d, position_locked: true, click_action: "open_quest:544DB10000000004", hover: ["Open Becoming a Vampire"] },
+		{ id: "564DB10000000005", image: "#62C4F0", order: 1, x: 12.0000d, y: 9.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000005", hover: ["Open Becoming a Werewolf"] },
+		{ id: "564DB10000000006", image: "#62C4F0", order: 1, x: 1.5000d, y: 9.0000d, width: 9.7071d, height: 0.15d, rotation: 122.0054d, position_locked: true, click_action: "open_quest:544DB10000000006", hover: ["Open Becoming a Dragon"] },
+		{ id: "564DB1000000000A", image: "#62C4F0", order: 1, x: -1.0000d, y: 15.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DB1000000000A", hover: ["Open The Dracolich"] },
+		{ id: "564DB10000000007", image: "#62C4F0", order: 1, x: 3.5000d, y: 9.0000d, width: 8.2782d, height: 0.15d, rotation: 97.1250d, position_locked: true, click_action: "open_quest:544DB10000000007", hover: ["Open Lichdom: Forbidden Magic"] },
+		{ id: "564DB10000000009", image: "#62C4F0", order: 1, x: 4.0000d, y: 15.0000d, width: 3.9795d, height: 0.15d, rotation: 63.4349d, position_locked: true, click_action: "open_quest:544DB10000000009", hover: ["Open The Archlich"] },
+		{ id: "564DB10000000008", image: "#62C4F0", order: 1, x: 5.5000d, y: 9.0000d, width: 8.7800d, height: 0.15d, rotation: 69.4440d, position_locked: true, click_action: "open_quest:544DB10000000008", hover: ["Open Lichdom: Goety"] }
+	]
 	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -28,6 +40,7 @@
 		{
 			id: "544D507000100000"
 			icon: { id: "minecraft:experience_bottle" }
+			dependencies: ["544D302000400001"]
 			optional: true
 			rewards: [
 				{ id: "544D607000100001", type: "xp", xp: 10 }
@@ -36,12 +49,13 @@
 			tasks: [
 				{ id: "544D807000100000", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 4.0d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			id: "544D507000200000"
 			icon: { id: "minecraft:lever" }
+			dependencies: ["544D507000100000"]
 			optional: true
 			rewards: [
 				{ id: "544D607000200001", type: "xp", xp: 10 }
@@ -50,12 +64,13 @@
 			tasks: [
 				{ id: "544D807000200000", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			id: "544D507000300000"
 			icon: { id: "minecraft:iron_chestplate" }
+			dependencies: ["544D507000200000"]
 			optional: true
 			rewards: [
 				{ id: "544D607000300001", type: "xp", xp: 15 }
@@ -64,12 +79,13 @@
 			tasks: [
 				{ id: "544D807000300000", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 4.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			id: "544D507000400000"
 			icon: { id: "improvableskills:skills_book" }
+			dependencies: ["544D507000100000"]
 			optional: true
 			rewards: [
 				{ id: "544D607000400001", type: "xp", xp: 15 }
@@ -78,12 +94,13 @@
 			tasks: [
 				{ id: "544D807000400000", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 8.0d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			id: "544D507000500000"
 			icon: { id: "minecraft:clock" }
+			dependencies: ["544D507000200000"]
 			optional: true
 			rewards: [
 				{ id: "544D607000500001", type: "xp", xp: 15 }
@@ -92,12 +109,13 @@
 			tasks: [
 				{ id: "544D807000500000", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 8.0d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			id: "544D507000600000"
 			icon: { id: "minecraft:target" }
+			dependencies: ["544D507000300000"]
 			optional: true
 			rewards: [
 				{ id: "544D607000600001", type: "xp", xp: 15 }
@@ -106,8 +124,8 @@
 			tasks: [
 				{ id: "544D807000600000", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 8.0d
+			x: 12.0d
+			y: -4.0d
 		}
 		{
 			id: "544D507000700000"
@@ -120,8 +138,8 @@
 			tasks: [
 				{ id: "544D807000700000", type: "checkmark" }
 			]
-			x: 6.0d
-			y: 12.0d
+			x: 4.0d
+			y: 5.0d
 		}
 		{
 			id: "544DB10000000001"
@@ -134,8 +152,8 @@
 			tasks: [
 				{ id: "544DB20000000001", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 16.0d
+			x: -2.0d
+			y: 5.0d
 		}
 		{
 			id: "544DB10000000002"
@@ -148,8 +166,8 @@
 			tasks: [
 				{ id: "544DB20000000002", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 16.0d
+			x: -2.0d
+			y: 9.0d
 		}
 		{
 			id: "544DB10000000003"
@@ -162,8 +180,8 @@
 			tasks: [
 				{ id: "544DB20000000003", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 20.0d
+			x: 10.0d
+			y: 5.0d
 		}
 		{
 			id: "544DB10000000004"
@@ -176,8 +194,8 @@
 			tasks: [
 				{ id: "544DB20000000004", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 16.0d
+			x: 10.0d
+			y: 9.0d
 		}
 		{
 			id: "544DB10000000005"
@@ -190,8 +208,8 @@
 			tasks: [
 				{ id: "544DB20000000005", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 20.0d
+			x: 14.0d
+			y: 9.0d
 		}
 		{
 			id: "544DB10000000006"
@@ -204,8 +222,8 @@
 			tasks: [
 				{ id: "544DB20000000006", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 16.0d
+			x: -1.0d
+			y: 13.0d
 		}
 		{
 			id: "544DB10000000007"
@@ -218,8 +236,8 @@
 			tasks: [
 				{ id: "544DB20000000007", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 20.0d
+			x: 3.0d
+			y: 13.0d
 		}
 		{
 			id: "544DB10000000008"
@@ -232,8 +250,8 @@
 			tasks: [
 				{ id: "544DB20000000008", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 20.0d
+			x: 7.0d
+			y: 13.0d
 		}
 		{
 			id: "544DB10000000009"
@@ -246,8 +264,8 @@
 			tasks: [
 				{ id: "544DB20000000009", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 24.0d
+			x: 5.0d
+			y: 17.0d
 		}
 		{
 			id: "544DB1000000000A"
@@ -260,8 +278,8 @@
 			tasks: [
 				{ id: "544DB2000000000A", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 24.0d
+			x: -1.0d
+			y: 17.0d
 		}
 	]
 }

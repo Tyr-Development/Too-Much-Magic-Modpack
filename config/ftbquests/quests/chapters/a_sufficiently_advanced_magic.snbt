@@ -5,10 +5,16 @@
 	group: "544D102000000000"
 	icon: { id: "draconicevolution:generator" }
 	id: "544D202000500000"
-	images: [ ]
+	images: [
+		{ id: "564D508001500000", image: "#62C4F0", order: 1, x: 0.0000d, y: 2.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D508001500000", hover: ["Open Craft a Draconic Generator"] },
+		{ id: "564D508001600000", image: "#62C4F0", order: 1, x: 1.5000d, y: 4.0000d, width: 2.3800d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D508001600000", hover: ["Open Craft the Draconic Energy Core"] },
+		{ id: "584D8C0203000003", image: "#62C4F0", order: 1, x: -2.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C0203000003", hover: ["Open A Circuit for Matter"] }
+	]
 	order_index: 3
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D8C0203000003", linked_quest: "544D8C0203000003", x: -4.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D302000500001"
@@ -28,6 +34,7 @@
 		{
 			id: "544D508000100000"
 			icon: { id: "computercraft:computer_normal" }
+			dependencies: ["544D302000500001"]
 			optional: true
 			rewards: [
 				{ id: "544D608000100001", type: "xp", xp: 20 }

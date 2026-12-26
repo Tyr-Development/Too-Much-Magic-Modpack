@@ -6,6 +6,11 @@
 	icon: { id: "the_bumblezone:honey_bucket" }
 	id: "544D8C1101000000"
 	images: [
+		{ id: "564D8C1103000005", image: "#62C4F0", order: 1, x: 9.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1103000005", hover: ["Open Honey That Hops"] },
+		{ id: "564D8C1103000006", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C1103000006", hover: ["Open A Map Made of Honey"] },
+		{ id: "564D8C110300000E", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C110300000E", hover: ["Open A Flower That Reads"] },
+		{ id: "564D8C110300000F", image: "#62C4F0", order: 1, x: 1.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C110300000F", hover: ["Open An Apiarist’s Armor"] },
+		{ id: "564D8C1103000010", image: "#62C4F0", order: 1, x: 6.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1103000010", hover: ["Open A Strange Kind of Ammunition"] },
 		{
 			id: "544D8C1102000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +44,7 @@
 		{
 			id: "544D8C1103000002"
 			icon: { id: "the_bumblezone:honey_bucket" }
+			dependencies: ["544D8C1103000001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1105000002", type: "xp", xp: 5, team_reward: false }
@@ -180,6 +186,7 @@
 		{
 			id: "544D8C110300000B"
 			icon: { id: "the_bumblezone:essence_raging" }
+			dependencies: ["544D8C110300000A"]
 			optional: true
 			rewards: [
 				{ id: "544D8C110500000B", type: "xp", xp: 5, team_reward: false }
@@ -189,12 +196,13 @@
 			tasks: [
 				{ id: "544D8C110400000B", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 12.0d
+			y: 3.0d
 		}
 		{
 			id: "544D8C110300000C"
 			icon: { id: "the_bumblezone:essence_life" }
+			dependencies: ["544D8C110300000A"]
 			optional: true
 			rewards: [
 				{ id: "544D8C110500000C", type: "xp", xp: 5, team_reward: false }
@@ -204,12 +212,13 @@
 			tasks: [
 				{ id: "544D8C110400000C", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 16.0d
+			y: 3.0d
 		}
 		{
 			id: "544D8C110300000D"
 			icon: { id: "the_bumblezone:essence_continuity" }
+			dependencies: ["544D8C110300000A"]
 			optional: true
 			rewards: [
 				{ id: "544D8C110500000D", type: "xp", xp: 5, team_reward: false }
@@ -219,8 +228,8 @@
 			tasks: [
 				{ id: "544D8C110400000D", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 20.0d
+			y: 3.0d
 		}
 		{
 			id: "544D8C110300000E"

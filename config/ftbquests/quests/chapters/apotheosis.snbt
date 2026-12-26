@@ -6,6 +6,11 @@
 	icon: { id: "apotheosis:godforged_pearl" }
 	id: "544D204000500000"
 	images: [
+		{ id: "564D8C0603000005", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C0603000005", hover: ["Open Take It Apart"] },
+		{ id: "564D8C0603000008", image: "#62C4F0", order: 1, x: 9.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0603000008", hover: ["Open Match Both Halves"] },
+		{ id: "564D8C060300000E", image: "#62C4F0", order: 1, x: 13.9571d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C060300000E", hover: ["Open Keep the Good Pages"] },
+		{ id: "564D8C060300000F", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C060300000F", hover: ["Open One Effect at a Time"] },
+		{ id: "564D8C0603000010", image: "#62C4F0", order: 1, x: 1.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0603000010", hover: ["Open Build the Room First"] },
 		{
 			id: "544D8C0602000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +44,7 @@
 		{
 			id: "544D8C0603000002"
 			icon: { id: "minecraft:iron_helmet" }
+			dependencies: ["544D304000500001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0605000002", type: "xp", xp: 5, team_reward: false }
@@ -164,6 +170,7 @@
 		{
 			id: "544D8C060300000A"
 			icon: { id: "apothic_enchanting:basic_bookshelf" }
+			dependencies: ["544D304000500001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000A", type: "xp", xp: 5, team_reward: false }

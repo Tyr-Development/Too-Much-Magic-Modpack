@@ -6,6 +6,11 @@
 	icon: { id: "aquamirae:logbook" }
 	id: "544D8C1301000000"
 	images: [
+		{ id: "564D8C1303000006", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C1303000006", hover: ["Open A Ship With Opinions"] },
+		{ id: "564D8C1303000008", image: "#62C4F0", order: 1, x: 5.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1303000008", hover: ["Open The Galley"] },
+		{ id: "564D8C1303000009", image: "#62C4F0", order: 1, x: -1.8929d, y: 1.0536d, width: 3.6999d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D8C1303000009", hover: ["Open A Terrible Idea"] },
+		{ id: "564D8C130300000C", image: "#62C4F0", order: 1, x: 9.9571d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C130300000C", hover: ["Open A Spell From the Sea"] },
+		{ id: "564D8C130300000D", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C130300000D", hover: ["Open Something in the Water"] },
 		{
 			id: "544D8C1302000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +44,7 @@
 		{
 			id: "544D8C1303000002"
 			icon: { id: "aquamirae:terrible_fang" }
+			dependencies: ["544D8C1303000001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1305000002", type: "xp", xp: 5, team_reward: false }

@@ -6,6 +6,14 @@
 	icon: { id: "eternal_starlight:orb_of_prophecy" }
 	id: "544D8C1501000000"
 	images: [
+		{ id: "564D8C1503000002", image: "#62C4F0", order: 1, x: -1.9286d, y: -3.1071d, width: 6.7906d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544D8C1503000002", hover: ["Open Five Empty Spaces"] },
+		{ id: "564D8C1503000004", image: "#62C4F0", order: 1, x: 5.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1503000004", hover: ["Open A New Tool Rack"] },
+		{ id: "564D8C1503000008", image: "#62C4F0", order: 1, x: 5.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1503000008", hover: ["Open An Ether Sample"] },
+		{ id: "564D8C1503000009", image: "#62C4F0", order: 1, x: 10.0000d, y: -2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1503000009", hover: ["Open Leave a Few Seeds"] },
+		{ id: "564D8C150300000A", image: "#62C4F0", order: 1, x: -1.8929d, y: 1.0536d, width: 3.6999d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D8C150300000A", hover: ["Open After a Meteor Shower"] },
+		{ id: "564D8C150300000B", image: "#62C4F0", order: 1, x: 1.9571d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C150300000B", hover: ["Open A Cold Trail"] },
+		{ id: "564D8C150300000F", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C150300000F", hover: ["Open The Cursed Garden"] },
+		{ id: "564D8C1503000011", image: "#62C4F0", order: 1, x: 5.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1503000011", hover: ["Open One Last Walk"] },
 		{
 			id: "544D8C1502000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -101,6 +109,7 @@
 		{
 			id: "544D8C1503000006"
 			icon: { id: "eternal_starlight:crinoa_seeds" }
+			dependencies: ["544D8C1503000001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1505000006", type: "xp", xp: 5, team_reward: false }

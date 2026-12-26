@@ -6,13 +6,44 @@
 	icon: { id: "minecraft:netherite_sword" }
 	id: "544D204000100000"
 	images: [
+		{ id: "564D8C1903000002", image: "#62C4F0", order: 1, x: 2.5536d, y: -3.0643d, width: 7.2347d, height: 0.15d, rotation: -50.1944d, position_locked: true, click_action: "open_quest:544D8C1903000002", hover: ["Open A compass made of iron"] },
+		{ id: "564D8C1903000003", image: "#62C4F0", order: 1, x: 7.0429d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000003", hover: ["Open The most expensive on switch"] },
+		{ id: "564D8C1903000004", image: "#62C4F0", order: 1, x: 11.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000004", hover: ["Open Six of your nine ingots"] },
+		{ id: "564D8C1903000005", image: "#62C4F0", order: 1, x: 14.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000005", hover: ["Open Redstone goes in the gun"] },
+		{ id: "564D8C1903000006", image: "#62C4F0", order: 1, x: 2.5643d, y: -1.0257d, width: 4.7087d, height: 0.15d, rotation: -21.8014d, position_locked: true, click_action: "open_quest:544D8C1903000006", hover: ["Open Four buckets of lava"] },
+		{ id: "564D8C1903000007", image: "#62C4F0", order: 1, x: 7.0429d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000007", hover: ["Open Pick a fight with the furnace"] },
+		{ id: "564D8C1903000009", image: "#62C4F0", order: 1, x: 14.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000009", hover: ["Open Fifteen little pockets"] },
+		{ id: "564D8C190300000A", image: "#62C4F0", order: 1, x: 2.5643d, y: 1.0257d, width: 4.7087d, height: 0.15d, rotation: 21.8014d, position_locked: true, click_action: "open_quest:544D8C190300000A", hover: ["Open An entirely different fire"] },
+		{ id: "564D8C190300000B", image: "#62C4F0", order: 1, x: 7.0429d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C190300000B", hover: ["Open Sweep up after the Revenant"] },
+		{ id: "564D8C190300000C", image: "#62C4F0", order: 1, x: 11.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C190300000C", hover: ["Open Return to sender"] },
+		{ id: "564D8C190300000E", image: "#62C4F0", order: 1, x: 2.5536d, y: 3.0643d, width: 7.2347d, height: 0.15d, rotation: 50.1944d, position_locked: true, click_action: "open_quest:544D8C190300000E", hover: ["Open A signal in the outer End"] },
+		{ id: "564D8C190300000F", image: "#62C4F0", order: 1, x: 7.0429d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C190300000F", hover: ["Open The smaller of two problems"] },
+		{ id: "564D8C1903000010", image: "#62C4F0", order: 1, x: 10.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000010", hover: ["Open Six blocks from trouble"] },
+		{ id: "564D8C1903000011", image: "#62C4F0", order: 1, x: 15.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000011", hover: ["Open Put the base on the left"] },
+		{ id: "564D8C1903000012", image: "#62C4F0", order: 1, x: -2.5536d, y: -3.0643d, width: 7.2347d, height: 0.15d, rotation: -129.8056d, position_locked: true, click_action: "open_quest:544D8C1903000012", hover: ["Open Bring air for two dives"] },
+		{ id: "564D8C1903000013", image: "#62C4F0", order: 1, x: -7.0429d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000013", hover: ["Open Dinner before the dive"] },
+		{ id: "564D8C1903000014", image: "#62C4F0", order: 1, x: -10.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000014", hover: ["Open A very expensive dinner"] },
+		{ id: "564D8C1903000015", image: "#62C4F0", order: 1, x: -15.0000d, y: -6.0000d, width: 3.3467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000015", hover: ["Open Leave the water in"] },
+		{ id: "564D8C1903000017", image: "#62C4F0", order: 1, x: -2.5643d, y: -1.0257d, width: 4.7087d, height: 0.15d, rotation: -158.1986d, position_locked: true, click_action: "open_quest:544D8C1903000017", hover: ["Open A brush beats a pickaxe"] },
+		{ id: "564D8C1903000018", image: "#62C4F0", order: 1, x: -7.0429d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000018", hover: ["Open The necklace under the sand"] },
+		{ id: "564D8C1903000019", image: "#62C4F0", order: 1, x: -10.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000019", hover: ["Open Let sleeping fossils lie?"] },
+		{ id: "564D8C190300001B", image: "#62C4F0", order: 1, x: -2.5643d, y: 1.0257d, width: 4.7087d, height: 0.15d, rotation: 158.1986d, position_locked: true, click_action: "open_quest:544D8C190300001B", hover: ["Open Take the cold road"] },
+		{ id: "564D8C190300001C", image: "#62C4F0", order: 1, x: -7.0429d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C190300001C", hover: ["Open Knock once and step back"] },
+		{ id: "564D8C190300001E", image: "#62C4F0", order: 1, x: -14.9571d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C190300001E", hover: ["Open Dress for the walk home"] },
+		{ id: "564D8C190300001F", image: "#62C4F0", order: 1, x: -2.5536d, y: 3.0643d, width: 7.2347d, height: 0.15d, rotation: 129.8056d, position_locked: true, click_action: "open_quest:544D8C190300001F", hover: ["Open Lightning over warm water"] },
+		{ id: "564D8C1903000020", image: "#62C4F0", order: 1, x: -7.0429d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000020", hover: ["Open Clawdian's right hook"] },
+		{ id: "564D8C1903000021", image: "#62C4F0", order: 1, x: -10.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1903000021", hover: ["Open Mind the parry"] },
+		{ id: "564D8C1903000023", image: "#62C4F0", order: 1, x: 0.0000d, y: 5.5643d, width: 11.3633d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C1903000023", hover: ["Open Set one trophy aside"] },
+		{ id: "564D8C1903000024", image: "#62C4F0", order: 1, x: 2.0000d, y: 11.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000024", hover: ["Open The other three fusions"] },
+		{ id: "564D8C1903000025", image: "#62C4F0", order: 1, x: 6.0000d, y: 11.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000025", hover: ["Open One eye for a rematch"] },
+		{ id: "564D8C1903000026", image: "#62C4F0", order: 1, x: 10.0000d, y: 11.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1903000026", hover: ["Open Eight names in the book"] },
 		{
 			id: "544D8C1902000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 6.0d
-			y: 0.0d
-			width: 38.0d
-			height: 38.0d
+			x: -2.0d
+			y: 1.5d
+			width: 48.0d
+			height: 48.0d
 			rotation: 0.0d
 			position_locked: true
 		}
@@ -33,7 +64,7 @@
 			tasks: [
 				{ id: "544D404000100001", type: "checkmark" }
 			]
-			x: -4.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -48,8 +79,8 @@
 			tasks: [
 				{ id: "544D8C1904000002", type: "advancement", advancement: "cataclysm:find_ancient_factory", criterion: "" }
 			]
-			x: 0.0d
-			y: -16.0d
+			x: 5.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000003"
@@ -63,8 +94,8 @@
 			tasks: [
 				{ id: "544D8C1904000003", type: "advancement", advancement: "cataclysm:kill_harbinger", criterion: "" }
 			]
-			x: 4.0d
-			y: -16.0d
+			x: 9.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000004"
@@ -78,8 +109,8 @@
 			tasks: [
 				{ id: "544D8C1904000004", type: "item", item: { id: "cataclysm:mechanical_fusion_anvil", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 8.0d
-			y: -16.0d
+			x: 13.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000005"
@@ -93,8 +124,8 @@
 			tasks: [
 				{ id: "544D8C1904000005", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -16.0d
+			x: 17.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000006"
@@ -108,8 +139,8 @@
 			tasks: [
 				{ id: "544D8C1904000006", type: "advancement", advancement: "cataclysm:find_soul_black_smith", criterion: "" }
 			]
-			x: 0.0d
-			y: -12.0d
+			x: 5.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C1903000007"
@@ -123,8 +154,8 @@
 			tasks: [
 				{ id: "544D8C1904000007", type: "advancement", advancement: "cataclysm:kill_monstrosity", criterion: "" }
 			]
-			x: 4.0d
-			y: -12.0d
+			x: 9.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C1903000008"
@@ -139,8 +170,8 @@
 			tasks: [
 				{ id: "544D8C1904000008", type: "checkmark" }
 			]
-			x: 8.0d
-			y: -12.0d
+			x: 13.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C1903000009"
@@ -154,8 +185,8 @@
 			tasks: [
 				{ id: "544D8C1904000009", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -12.0d
+			x: 17.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C190300000A"
@@ -169,8 +200,8 @@
 			tasks: [
 				{ id: "544D8C190400000A", type: "advancement", advancement: "cataclysm:find_burning_arena", criterion: "" }
 			]
-			x: 0.0d
-			y: -8.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300000B"
@@ -184,8 +215,8 @@
 			tasks: [
 				{ id: "544D8C190400000B", type: "advancement", advancement: "cataclysm:kill_revenant", criterion: "" }
 			]
-			x: 4.0d
-			y: -8.0d
+			x: 9.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300000C"
@@ -199,8 +230,8 @@
 			tasks: [
 				{ id: "544D8C190400000C", type: "advancement", advancement: "cataclysm:kill_ignis", criterion: "" }
 			]
-			x: 8.0d
-			y: -8.0d
+			x: 13.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300000D"
@@ -215,8 +246,8 @@
 			tasks: [
 				{ id: "544D8C190400000D", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -8.0d
+			x: 17.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300000E"
@@ -230,8 +261,8 @@
 			tasks: [
 				{ id: "544D8C190400000E", type: "advancement", advancement: "cataclysm:find_ruined_citadel", criterion: "" }
 			]
-			x: 0.0d
-			y: -4.0d
+			x: 5.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C190300000F"
@@ -245,8 +276,8 @@
 			tasks: [
 				{ id: "544D8C190400000F", type: "advancement", advancement: "cataclysm:kill_ender_golem", criterion: "" }
 			]
-			x: 4.0d
-			y: -4.0d
+			x: 9.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000010"
@@ -260,8 +291,8 @@
 			tasks: [
 				{ id: "544D8C1904000010", type: "advancement", advancement: "cataclysm:kill_ender_guardian", criterion: "" }
 			]
-			x: 8.0d
-			y: -4.0d
+			x: 13.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000011"
@@ -275,8 +306,8 @@
 			tasks: [
 				{ id: "544D8C1904000011", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -4.0d
+			x: 17.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000012"
@@ -290,8 +321,8 @@
 			tasks: [
 				{ id: "544D8C1904000012", type: "advancement", advancement: "cataclysm:find_sunken_city", criterion: "" }
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -5.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000013"
@@ -305,8 +336,8 @@
 			tasks: [
 				{ id: "544D8C1904000013", type: "item", item: { id: "cataclysm:blessed_amethyst_crab_meat", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 4.0d
-			y: 0.0d
+			x: -9.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000014"
@@ -320,8 +351,8 @@
 			tasks: [
 				{ id: "544D8C1904000014", type: "item", item: { id: "cataclysm:abyssal_sacrifice", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 8.0d
-			y: 0.0d
+			x: -13.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000015"
@@ -335,8 +366,8 @@
 			tasks: [
 				{ id: "544D8C1904000015", type: "advancement", advancement: "cataclysm:kill_leviathan", criterion: "" }
 			]
-			x: 12.0d
-			y: 0.0d
+			x: -17.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000016"
@@ -351,8 +382,8 @@
 			tasks: [
 				{ id: "544D8C1904000016", type: "checkmark" }
 			]
-			x: 16.0d
-			y: 0.0d
+			x: -21.0d
+			y: -6.0d
 		}
 		{
 			id: "544D8C1903000017"
@@ -366,8 +397,8 @@
 			tasks: [
 				{ id: "544D8C1904000017", type: "advancement", advancement: "cataclysm:find_cursed_pyramid", criterion: "" }
 			]
-			x: 0.0d
-			y: 4.0d
+			x: -5.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C1903000018"
@@ -381,8 +412,8 @@
 			tasks: [
 				{ id: "544D8C1904000018", type: "item", item: { id: "cataclysm:necklace_of_the_desert", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 4.0d
-			y: 4.0d
+			x: -9.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C1903000019"
@@ -396,8 +427,8 @@
 			tasks: [
 				{ id: "544D8C1904000019", type: "advancement", advancement: "cataclysm:kill_remnant", criterion: "" }
 			]
-			x: 8.0d
-			y: 4.0d
+			x: -13.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C190300001A"
@@ -412,8 +443,8 @@
 			tasks: [
 				{ id: "544D8C190400001A", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 4.0d
+			x: -17.0d
+			y: -2.0d
 		}
 		{
 			id: "544D8C190300001B"
@@ -427,8 +458,8 @@
 			tasks: [
 				{ id: "544D8C190400001B", type: "advancement", advancement: "cataclysm:find_frosted_prison", criterion: "" }
 			]
-			x: 0.0d
-			y: 8.0d
+			x: -5.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300001C"
@@ -442,8 +473,8 @@
 			tasks: [
 				{ id: "544D8C190400001C", type: "advancement", advancement: "cataclysm:kill_maledictus", criterion: "" }
 			]
-			x: 4.0d
-			y: 8.0d
+			x: -9.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300001D"
@@ -458,8 +489,8 @@
 			tasks: [
 				{ id: "544D8C190400001D", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 8.0d
+			x: -13.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300001E"
@@ -473,8 +504,8 @@
 			tasks: [
 				{ id: "544D8C190400001E", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 8.0d
+			x: -17.0d
+			y: 2.0d
 		}
 		{
 			id: "544D8C190300001F"
@@ -488,8 +519,8 @@
 			tasks: [
 				{ id: "544D8C190400001F", type: "advancement", advancement: "cataclysm:find_acropolis", criterion: "" }
 			]
-			x: 0.0d
-			y: 12.0d
+			x: -5.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000020"
@@ -503,8 +534,8 @@
 			tasks: [
 				{ id: "544D8C1904000020", type: "advancement", advancement: "cataclysm:kill_clawdian", criterion: "" }
 			]
-			x: 4.0d
-			y: 12.0d
+			x: -9.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000021"
@@ -518,8 +549,8 @@
 			tasks: [
 				{ id: "544D8C1904000021", type: "advancement", advancement: "cataclysm:kill_scylla", criterion: "" }
 			]
-			x: 8.0d
-			y: 12.0d
+			x: -13.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000022"
@@ -534,8 +565,8 @@
 			tasks: [
 				{ id: "544D8C1904000022", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 12.0d
+			x: -17.0d
+			y: 6.0d
 		}
 		{
 			id: "544D8C1903000023"
@@ -550,7 +581,7 @@
 				{ id: "544D8C1904000023", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 16.0d
+			y: 11.0d
 		}
 		{
 			id: "544D8C1903000024"
@@ -565,7 +596,7 @@
 				{ id: "544D8C1904000024", type: "checkmark" }
 			]
 			x: 4.0d
-			y: 16.0d
+			y: 11.0d
 		}
 		{
 			id: "544D8C1903000025"
@@ -580,7 +611,7 @@
 				{ id: "544D8C1904000025", type: "checkmark" }
 			]
 			x: 8.0d
-			y: 16.0d
+			y: 11.0d
 		}
 		{
 			id: "544D8C1903000026"
@@ -595,7 +626,7 @@
 				{ id: "544D8C1904000026", type: "advancement", advancement: "cataclysm:kill_all_bosses", criterion: "" }
 			]
 			x: 12.0d
-			y: 16.0d
+			y: 11.0d
 		}
 	]
 }

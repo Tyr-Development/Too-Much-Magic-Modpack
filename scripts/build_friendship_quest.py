@@ -5,6 +5,13 @@ import json
 from pathlib import Path
 import re
 
+try:
+    from scripts.quest_routes import project_guides
+except ModuleNotFoundError as exc:
+    if exc.name != "scripts":
+        raise
+    from quest_routes import project_guides
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "manifest/friendship_is_magic_quest_pilot.json"
 
@@ -65,7 +72,8 @@ def render(spec, ids, meta):
                   "\t\t\t]", "\t\t\ttasks: [", "\t\t\t\t" + task, "\t\t\t]",
                   f'\t\t\tx: {num(node["position"][0])}', f'\t\t\ty: {num(node["position"][1])}',
                   "\t\t}" + ("," if i + 1 < len(spec["quests"]) else "")]
-    return "\n".join(lines + ["\t]", "}", ""])
+    titles = {ids["quests"][n["key"]]["quest_id"]: n["title"] for n in spec["quests"]}
+    return project_guides("\n".join(lines + ["\t]", "}", ""]), meta, titles)
 
 def check():
     spec, ids, meta = load()

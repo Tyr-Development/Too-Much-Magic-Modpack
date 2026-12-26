@@ -6,6 +6,12 @@
 	icon: { id: "aether:book_of_lore" }
 	id: "544D8C1201000000"
 	images: [
+		{ id: "564D8C1203000002", image: "#62C4F0", order: 1, x: -1.9286d, y: -3.1071d, width: 6.7906d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544D8C1203000002", hover: ["Open Read the Fine Print"] },
+		{ id: "564D8C1203000005", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C1203000005", hover: ["Open A Different Kind of Enchanting"] },
+		{ id: "564D8C1203000007", image: "#62C4F0", order: 1, x: 5.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1203000007", hover: ["Open Cold Storage"] },
+		{ id: "564D8C120300000B", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C120300000B", hover: ["Open Bronze and Stone"] },
+		{ id: "564D8C120300000C", image: "#62C4F0", order: 1, x: 1.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C120300000C", hover: ["Open Ten Victories"] },
+		{ id: "564D8C120300000D", image: "#62C4F0", order: 1, x: 6.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C120300000D", hover: ["Open Return to Sender"] },
 		{
 			id: "544D8C1202000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -132,6 +138,7 @@
 		{
 			id: "544D8C1203000008"
 			icon: { id: "aether:cold_parachute" }
+			dependencies: ["544D8C1203000001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1205000008", type: "xp", xp: 5, team_reward: false }

@@ -6,6 +6,15 @@
 	icon: { id: "artifacts:cloud_in_a_bottle" }
 	id: "544D204000600000"
 	images: [
+		{ id: "564D8C0703000005", image: "#62C4F0", order: 1, x: 9.9571d, y: -4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0703000005", hover: ["Open Room on Your Belt"] },
+		{ id: "564DB1000000000C", image: "#62C4F0", order: 1, x: -1.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB1000000000C", hover: ["Open Reliquified Artifacts"] },
+		{ id: "564D8C0703000007", image: "#62C4F0", order: 1, x: 1.9571d, y: 0.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0703000007", hover: ["Open A Measured Mile"] },
+		{ id: "564D8C0703000008", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0703000008", hover: ["Open Across the Pond"] },
+		{ id: "564D8C0703000009", image: "#62C4F0", order: 1, x: 10.0000d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0703000009", hover: ["Open Leave a Trail"] },
+		{ id: "564D8C070300000A", image: "#62C4F0", order: 1, x: -1.8929d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D8C070300000A", hover: ["Open Test One Tool at a Time"] },
+		{ id: "564D8C070300000B", image: "#62C4F0", order: 1, x: 1.9571d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C070300000B", hover: ["Open What the Mantle Hides"] },
+		{ id: "564D8C070300000C", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C070300000C", hover: ["Open On Guard"] },
+		{ id: "564D8C070300000D", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C070300000D", hover: ["Open A Kit for the Road"] },
 		{
 			id: "544D8C0702000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +48,7 @@
 		{
 			id: "544DB1000000000B"
 			icon: { id: "relics:springy_boot" }
+			dependencies: ["544D304000600001"]
 			optional: true
 			rewards: [
 				{ id: "544DB3000000000B", type: "xp", xp: 10, team_reward: false }

@@ -6,13 +6,17 @@
 	icon: { id: "twilightforest:magic_map" }
 	id: "544D8C1001000000"
 	images: [
+		{ id: "564D8C1003000002", image: "#62C4F0", order: 1, x: -1.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1003000002", hover: ["Open Here Be Serpents"] },
+		{ id: "564D8C1003000005", image: "#62C4F0", order: 1, x: 4.0000d, y: -1.9571d, width: 3.4467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D8C1003000005", hover: ["Open Leave a Little Light"] },
+		{ id: "564D8C1003000010", image: "#62C4F0", order: 1, x: 0.0000d, y: 1.9571d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C1003000010", hover: ["Open Before the Chest Fades"] },
+		{ id: "564D8C1003000011", image: "#62C4F0", order: 1, x: 2.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1003000011", hover: ["Open Things Fall Apart"] },
 		{
 			id: "544D8C1002000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 4.0d
+			x: 12.0d
 			y: 0.0d
-			width: 22.0d
-			height: 22.0d
+			width: 40.0d
+			height: 40.0d
 			rotation: 0.0d
 			position_locked: true
 		}
@@ -49,7 +53,7 @@
 				{ id: "544D8C1004000002", type: "item", item: { id: "twilightforest:magic_map_focus", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: -6.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C1003000003"
@@ -65,7 +69,7 @@
 				{ id: "544D8C1004000003", type: "checkmark" }
 			]
 			x: 4.0d
-			y: -6.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C1003000004"
@@ -81,7 +85,7 @@
 				{ id: "544D8C1004000004", type: "checkmark" }
 			]
 			x: 8.0d
-			y: -6.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C1003000005"
@@ -95,12 +99,13 @@
 			tasks: [
 				{ id: "544D8C1004000005", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -6.0d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C1003000006"
 			icon: { id: "twilightforest:meef_stroganoff" }
+			dependencies: ["544D8C1003000004"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1005000006", type: "xp", xp: 5, team_reward: false }
@@ -110,8 +115,8 @@
 			tasks: [
 				{ id: "544D8C1004000006", type: "checkmark" }
 			]
-			x: 0.0d
-			y: -2.0d
+			x: 12.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C1003000007"
@@ -126,12 +131,13 @@
 			tasks: [
 				{ id: "544D8C1004000007", type: "checkmark" }
 			]
-			x: 4.0d
-			y: -2.0d
+			x: 16.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C1003000008"
 			icon: { id: "twilightforest:knight_phantom_trophy" }
+			dependencies: ["544D8C1003000004"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1005000008", type: "xp", xp: 5, team_reward: false }
@@ -141,8 +147,8 @@
 			tasks: [
 				{ id: "544D8C1004000008", type: "checkmark" }
 			]
-			x: 8.0d
-			y: -2.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C1003000009"
@@ -157,12 +163,13 @@
 			tasks: [
 				{ id: "544D8C1004000009", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -2.0d
+			x: 16.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C100300000A"
 			icon: { id: "twilightforest:alpha_yeti_fur" }
+			dependencies: ["544D8C1003000004"]
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000A", type: "xp", xp: 5, team_reward: false }
@@ -172,8 +179,8 @@
 			tasks: [
 				{ id: "544D8C100400000A", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C100300000B"
@@ -188,12 +195,13 @@
 			tasks: [
 				{ id: "544D8C100400000B", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 16.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C100300000C"
 			icon: { id: "twilightforest:magic_beans" }
+			dependencies: ["544D8C1003000007", "544D8C1003000009", "544D8C100300000B"]
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000C", type: "xp", xp: 5, team_reward: false }
@@ -203,8 +211,8 @@
 			tasks: [
 				{ id: "544D8C100400000C", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 20.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C100300000D"
@@ -219,12 +227,13 @@
 			tasks: [
 				{ id: "544D8C100400000D", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 2.0d
+			x: 24.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C100300000E"
 			icon: { id: "twilightforest:cube_talisman" }
+			dependencies: ["544D8C100300000D"]
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000E", type: "xp", xp: 5, team_reward: false }
@@ -234,8 +243,8 @@
 			tasks: [
 				{ id: "544D8C100400000E", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C100300000F"
@@ -250,8 +259,8 @@
 			tasks: [
 				{ id: "544D8C100400000F", type: "checkmark" }
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 32.0d
+			y: 0.0d
 		}
 		{
 			id: "544D8C1003000010"
@@ -265,8 +274,8 @@
 			tasks: [
 				{ id: "544D8C1004000010", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C1003000011"
@@ -280,8 +289,8 @@
 			tasks: [
 				{ id: "544D8C1004000011", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 6.0d
+			x: 4.0d
+			y: 4.0d
 		}
 	]
 }

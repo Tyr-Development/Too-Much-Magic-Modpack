@@ -6,11 +6,40 @@
 	icon: { id: "minecraft:spyglass" }
 	id: "544D201000200000"
 	images: [
-		{ image: "minecraft:textures/item/book.png", x: -22.0d, y: -15.0d, width: 2.0d, height: 2.0d },
-		{ image: "minecraft:textures/item/lever.png", x: 10.0d, y: -15.0d, width: 2.0d, height: 2.0d },
-		{ image: "minecraft:textures/item/chest.png", x: -22.0d, y: 2.0d, width: 2.0d, height: 2.0d },
-		{ image: "minecraft:textures/item/compass.png", x: 10.0d, y: 2.0d, width: 2.0d, height: 2.0d },
-		{ image: "minecraft:textures/item/blaze_powder.png", x: -14.0d, y: 15.0d, width: 2.0d, height: 2.0d }
+		{ id: "564D502000700000", image: "#62C4F0", order: 1, x: -2.1071d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D502000700000", hover: ["Open Gather Your Guidebooks"] },
+		{ id: "564D502000300000", image: "#62C4F0", order: 1, x: -6.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502000300000", hover: ["Open Identify Blocks with Jade"] },
+		{ id: "564D502001900000", image: "#62C4F0", order: 1, x: -10.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001900000", hover: ["Open Read Enchantments and Detailed Tooltips"] },
+		{ id: "564D502001800000", image: "#62C4F0", order: 1, x: -14.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001800000", hover: ["Open Where Do Ores and Villager Trades Come From?"] },
+		{ id: "564D502001700000", image: "#62C4F0", order: 1, x: -18.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001700000", hover: ["Open AppleSkin: Know When to Eat"] },
+		{ id: "564D502000600000", image: "#62C4F0", order: 1, x: 2.1071d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D502000600000", hover: ["Open Search the Controls Screen"] },
+		{ id: "564D502001B00000", image: "#62C4F0", order: 1, x: 6.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502001B00000", hover: ["Open Use KeySets and KeyBind Bundles"] },
+		{ id: "564D502002200000", image: "#62C4F0", order: 1, x: 10.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502002200000", hover: ["Open Keep Controls Across Updates"] },
+		{ id: "564D502000F00000", image: "#62C4F0", order: 1, x: 4.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D502000F00000", hover: ["Open Zoom and Overlay Controls"] },
+		{ id: "564D502001A00000", image: "#62C4F0", order: 1, x: 6.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502001A00000", hover: ["Open Quiet the World with Extreme Sound Muffler"] },
+		{ id: "564D502000400000", image: "#62C4F0", order: 1, x: -2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502000400000", hover: ["Open Sort Your Inventory"] },
+		{ id: "564D502000500000", image: "#62C4F0", order: 1, x: -6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502000500000", hover: ["Open Use Crafting Tweaks"] },
+		{ id: "564D502000D00000", image: "#62C4F0", order: 1, x: -10.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502000D00000", hover: ["Open Resolve Recipe Conflicts"] },
+		{ id: "564D502001C00000", image: "#62C4F0", order: 1, x: -14.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001C00000", hover: ["Open TrashSlot: Delete Only What You Mean To"] },
+		{ id: "564D502000900000", image: "#62C4F0", order: 1, x: -2.1071d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D502000900000", hover: ["Open Claim Your Base"] },
+		{ id: "564D502002000000", image: "#62C4F0", order: 1, x: -6.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502002000000", hover: ["Open Prefab: A Head Start on Housing"] },
+		{ id: "564D502001E00000", image: "#62C4F0", order: 1, x: -10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001E00000", hover: ["Open TreeChop and Leaves Be Gone"] },
+		{ id: "564D502001D00000", image: "#62C4F0", order: 1, x: -14.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001D00000", hover: ["Open Harvest with Ease"] },
+		{ id: "564D502000C00000", image: "#62C4F0", order: 1, x: 2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502000C00000", hover: ["Open Search Biomes"] },
+		{ id: "564D502000A00000", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502000A00000", hover: ["Open Understand Lootr Chests"] },
+		{ id: "564D502000B00000", image: "#62C4F0", order: 1, x: 10.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502000B00000", hover: ["Open Plan for Death"] },
+		{ id: "564D502001F00000", image: "#62C4F0", order: 1, x: 14.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502001F00000", hover: ["Open What Does Smart Keep Inventory Protect?"] },
+		{ id: "564D502001600000", image: "#62C4F0", order: 1, x: 12.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D502001600000", hover: ["Open Comforts: Sleep Away from Home"] },
+		{ id: "564D502000E00000", image: "#62C4F0", order: 1, x: 2.1071d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D502000E00000", hover: ["Open Understand Character Growth"] },
+		{ id: "564D502002100000", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502002100000", hover: ["Open Browse Better Advancements"] },
+		{ id: "564D502001100000", image: "#62C4F0", order: 1, x: -4.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D502001100000", hover: ["Open Smelt Without Fuel: Scriptor Lectern"] },
+		{ id: "564D502001200000", image: "#62C4F0", order: 1, x: -6.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001200000", hover: ["Open Double Raw Ore: Occultism or Mahou?"] },
+		{ id: "564D502001300000", image: "#62C4F0", order: 1, x: 4.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D502001300000", hover: ["Open Need Early Flight? Compare Brooms"] },
+		{ id: "564D502001400000", image: "#62C4F0", order: 1, x: 6.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502001400000", hover: ["Open Vengeance Pickaxe: Fortune with a Price"] },
+		{ image: "minecraft:textures/item/book.png", x: -4.0d, y: -9.0d, width: 2.0d, height: 2.0d },
+		{ image: "minecraft:textures/item/lever.png", x: 16.0d, y: -6.0d, width: 2.0d, height: 2.0d },
+		{ image: "minecraft:textures/item/chest.png", x: -20.0d, y: 2.0d, width: 2.0d, height: 2.0d },
+		{ image: "minecraft:textures/item/compass.png", x: 20.0d, y: 2.0d, width: 2.0d, height: 2.0d },
+		{ image: "minecraft:textures/item/blaze_powder.png", x: 0.0d, y: 11.0d, width: 2.0d, height: 2.0d }
 	]
 	order_index: 1
 	progression_mode: "flexible"
@@ -42,8 +71,8 @@
 			tasks: [
 				{ id: "544D802000300000", type: "checkmark" }
 			]
-			x: -16.0d
-			y: -10.0d
+			x: -8.0d
+			y: -4.0d
 		}
 		{
 			id: "544D502000400000"
@@ -56,8 +85,8 @@
 			tasks: [
 				{ id: "544D802000400000", type: "checkmark" }
 			]
-			x: -20.0d
-			y: 6.0d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
 			id: "544D502000500000"
@@ -70,8 +99,8 @@
 			tasks: [
 				{ id: "544D802000500000", type: "checkmark" }
 			]
-			x: -16.0d
-			y: 6.0d
+			x: -8.0d
+			y: 0.0d
 		}
 		{
 			id: "544D502000600000"
@@ -84,8 +113,8 @@
 			tasks: [
 				{ id: "544D802000600000", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -10.0d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			id: "544D502000700000"
@@ -98,8 +127,8 @@
 			tasks: [
 				{ id: "544D802000700000", type: "checkmark" }
 			]
-			x: -12.0d
-			y: -10.0d
+			x: -4.0d
+			y: -4.0d
 		}
 		{
 			id: "544D502000900000"
@@ -112,8 +141,8 @@
 			tasks: [
 				{ id: "544D802000900000", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 6.0d
+			x: -4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D502000A00000"
@@ -126,8 +155,8 @@
 			tasks: [
 				{ id: "544D802000A00000", type: "checkmark" }
 			]
-			x: 16.0d
-			y: 6.0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			id: "544D502000B00000"
@@ -140,8 +169,8 @@
 			tasks: [
 				{ id: "544D802000B00000", type: "checkmark" }
 			]
-			x: 20.0d
-			y: 6.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			id: "544D502000C00000"
@@ -154,8 +183,8 @@
 			tasks: [
 				{ id: "544D802000C00000", type: "checkmark" }
 			]
-			x: 24.0d
-			y: 6.0d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			id: "544D502000D00000"
@@ -169,7 +198,7 @@
 				{ id: "544D802000D00000", type: "checkmark" }
 			]
 			x: -12.0d
-			y: 6.0d
+			y: 0.0d
 		}
 		{
 			id: "544D502000E00000"
@@ -182,8 +211,8 @@
 			tasks: [
 				{ id: "544D802000E00000", type: "checkmark" }
 			]
-			x: -12.0d
-			y: 19.0d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D502000F00000"
@@ -196,8 +225,8 @@
 			tasks: [
 				{ id: "544D802000F00000", type: "checkmark" }
 			]
-			x: 16.0d
-			y: -10.0d
+			x: 4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D502001100000"
@@ -211,7 +240,7 @@
 				{ id: "544D802001100000", type: "checkmark" }
 			]
 			x: -4.0d
-			y: 19.0d
+			y: 8.0d
 		}
 		{
 			id: "544D502001200000"
@@ -224,8 +253,8 @@
 			tasks: [
 				{ id: "544D802001200000", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 19.0d
+			x: -8.0d
+			y: 8.0d
 		}
 		{
 			id: "544D502001300000"
@@ -239,7 +268,7 @@
 				{ id: "544D802001300000", type: "checkmark" }
 			]
 			x: 4.0d
-			y: 19.0d
+			y: 8.0d
 		}
 		{
 			id: "544D502001400000"
@@ -253,7 +282,7 @@
 				{ id: "544D802001400000", type: "checkmark" }
 			]
 			x: 8.0d
-			y: 19.0d
+			y: 8.0d
 		},,
 		{
 			id: "544D502001600000"
@@ -266,7 +295,7 @@
 				{ id: "544D802001600000", type: "checkmark" }
 			]
 			x: 12.0d
-			y: 10.0d
+			y: 4.0d
 		},
 		{
 			id: "544D502001700000"
@@ -279,7 +308,7 @@
 				{ id: "544D802001700000", type: "checkmark" }
 			]
 			x: -20.0d
-			y: -6.0d
+			y: -4.0d
 		},
 		{
 			id: "544D502001800000"
@@ -292,7 +321,7 @@
 				{ id: "544D802001800000", type: "checkmark" }
 			]
 			x: -16.0d
-			y: -6.0d
+			y: -4.0d
 		},
 		{
 			id: "544D502001900000"
@@ -305,7 +334,7 @@
 				{ id: "544D802001900000", type: "checkmark" }
 			]
 			x: -12.0d
-			y: -6.0d
+			y: -4.0d
 		},
 		{
 			id: "544D502001A00000"
@@ -317,8 +346,8 @@
 			tasks: [
 				{ id: "544D802001A00000", type: "checkmark" }
 			]
-			x: 20.0d
-			y: -10.0d
+			x: 8.0d
+			y: -8.0d
 		},
 		{
 			id: "544D502001B00000"
@@ -330,8 +359,8 @@
 			tasks: [
 				{ id: "544D802001B00000", type: "checkmark" }
 			]
-			x: 12.0d
-			y: -6.0d
+			x: 8.0d
+			y: -4.0d
 		},
 		{
 			id: "544D502001C00000"
@@ -344,7 +373,7 @@
 				{ id: "544D802001C00000", type: "checkmark" }
 			]
 			x: -16.0d
-			y: 10.0d
+			y: 0.0d
 		},
 		{
 			id: "544D502001D00000"
@@ -356,8 +385,8 @@
 			tasks: [
 				{ id: "544D802001D00000", type: "checkmark" }
 			]
-			x: 16.0d
-			y: 10.0d
+			x: -16.0d
+			y: 4.0d
 		},
 		{
 			id: "544D502001E00000"
@@ -369,8 +398,8 @@
 			tasks: [
 				{ id: "544D802001E00000", type: "checkmark" }
 			]
-			x: 20.0d
-			y: 10.0d
+			x: -12.0d
+			y: 4.0d
 		},
 		{
 			id: "544D502001F00000"
@@ -382,8 +411,8 @@
 			tasks: [
 				{ id: "544D802001F00000", type: "checkmark" }
 			]
-			x: 24.0d
-			y: 10.0d
+			x: 16.0d
+			y: 0.0d
 		},
 		{
 			id: "544D502002000000"
@@ -395,8 +424,8 @@
 			tasks: [
 				{ id: "544D802002000000", type: "checkmark" }
 			]
-			x: 28.0d
-			y: 10.0d
+			x: -8.0d
+			y: 4.0d
 		},
 		{
 			id: "544D502002100000"
@@ -408,8 +437,8 @@
 			tasks: [
 				{ id: "544D802002100000", type: "checkmark" }
 			]
-			x: -8.0d
-			y: -6.0d
+			x: 8.0d
+			y: 4.0d
 		},
 		{
 			id: "544D502002200000"
@@ -421,8 +450,8 @@
 			tasks: [
 				{ id: "544D802002200000", type: "checkmark" }
 			]
-			x: 16.0d
-			y: -6.0d
+			x: 12.0d
+			y: -4.0d
 		}
 	]
 }
