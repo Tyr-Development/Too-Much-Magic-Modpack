@@ -82,7 +82,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000003", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C1A06000003", type: "item", item: { id: "minecraft:yellow_wool", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -97,7 +97,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000004", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1A06000004", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -138,7 +138,7 @@
 		}
 		{
 			id: "544D8C1A03000007"
-			icon: { id: "minecraft:compass" }
+			icon: { id: "minecraft:oak_sign" }
 			dependencies: ["544D8C1A03000006"]
 			optional: true
 			rewards: [
@@ -158,7 +158,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000008", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C1A06000008", type: "item", item: { id: "minecraft:orange_banner", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -173,7 +173,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000009", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A06000009", type: "item", item: { id: "minecraft:stonecutter", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -188,7 +188,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600000A", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1A0600000A", type: "item", item: { id: "minecraft:spyglass", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -218,7 +218,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500000C", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D8C1A0600000C", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -234,7 +234,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600000D", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A0600000D", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -249,7 +249,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600000E", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A0600000E", type: "item", item: { id: "minecraft:light_blue_candle", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -264,7 +264,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600000F", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C1A0600000F", type: "item", item: { id: "minecraft:lectern", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -280,7 +280,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000010", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A06000010", type: "item", item: { id: "minecraft:white_carpet", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -295,7 +295,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000011", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000011", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C1A06000011", type: "item", item: { id: "minecraft:armor_stand", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -310,7 +310,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000012", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000012", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1A06000012", type: "item", item: { id: "minecraft:brush", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -325,7 +325,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000013", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000013", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A06000013", type: "item", item: { id: "minecraft:green_dye", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -340,7 +340,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000014", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000014", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C1A06000014", type: "item", item: { id: "minecraft:spruce_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -356,7 +356,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000015", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000015", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A06000015", type: "item", item: { id: "minecraft:grindstone", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -371,7 +371,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000016", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000016", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C1A06000016", type: "item", item: { id: "minecraft:target", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -386,7 +386,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000017", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000017", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1A06000017", type: "item", item: { id: "minecraft:purple_stained_glass", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -401,7 +401,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A05000018", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A06000018", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1A06000018", type: "item", item: { id: "minecraft:note_block", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -431,7 +431,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500001A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600001A", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C1A0600001A", type: "item", item: { id: "minecraft:flower_pot", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -446,7 +446,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500001B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600001B", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1A0600001B", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -457,7 +457,7 @@
 		}
 		{
 			id: "544D8C1A0300001C"
-			icon: { id: "deeperdarker:sculk_jaw" }
+			icon: { id: "minecraft:soul_lantern" }
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500001C", type: "xp", xp: 5, team_reward: false }
@@ -491,7 +491,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1A0500001E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1A0600001E", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C1A0600001E", type: "item", item: { id: "minecraft:soul_campfire", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
