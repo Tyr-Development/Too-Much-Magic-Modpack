@@ -41,7 +41,7 @@
 			dependencies: ["544D4D1100000001"]
 			rewards: [
 				{ id: "544D601000300001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D701000300002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000300002", type: "item", item: { id: "minecraft:oak_slab", count: 1 }, count: 6, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000300000", type: "item", item: { id: "minecraft:crafting_table", count: 1 }, count: 1L, consume_items: false }
@@ -55,7 +55,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D601000400001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D701000400002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000400002", type: "item", item: { id: "minecraft:wooden_shovel", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000400000", type: "item", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, count: 1L, consume_items: false }
@@ -99,7 +99,7 @@
 			dependencies: ["544D501000300000"]
 			rewards: [
 				{ id: "544D601000700001", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D701000700002", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D701000700002", type: "item", item: { id: "farmersdelight:green_hanging_canvas_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000700000", type: "item", item: { id: "minecraft:chest", count: 1 }, count: 1L, consume_items: false }
@@ -114,7 +114,7 @@
 			dependencies: ["544D501000500000"]
 			rewards: [
 				{ id: "544D601000800001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701000800002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D701000800002", type: "item", item: { id: "minecraft:dried_kelp_block", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000800000", type: "item", item: { id: "minecraft:furnace", count: 1 }, count: 1L, consume_items: false }
@@ -143,7 +143,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D601000A00001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D701000A00002", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000A00002", type: "item", item: { id: "farmersdelight:stuffed_potato", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000A00000", type: "advancement", advancement: "minecraft:story/smelt_iron" }
@@ -158,7 +158,7 @@
 			dependencies: ["544D501000900000"]
 			rewards: [
 				{ id: "544D601001000001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701001000002", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 16, team_reward: false }
+				{ id: "544D701001000002", type: "item", item: { id: "farmersdelight:cooked_bacon", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801001000000", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 }, count: 1L, consume_items: false }
@@ -173,7 +173,7 @@
 			dependencies: ["544D501000300000"]
 			rewards: [
 				{ id: "544D601000B00001", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D701000B00002", type: "item", item: { id: "minecraft:lapis_lazuli", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000B00002", type: "item", item: { id: "herbalbrews:black_tea", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000B00000", type: "item", item: { id: "minecraft:book", count: 1 }, count: 1L, consume_items: false }
@@ -188,7 +188,7 @@
 			dependencies: ["544D501000B00000"]
 			rewards: [
 				{ id: "544D601000C00001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701000C00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000C00002", type: "item", item: { id: "furniture:lamp_brown", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000C00000", type: "item", item: { id: "minecraft:bookshelf", count: 1 }, count: 1L, consume_items: false }
@@ -204,7 +204,7 @@
 			size: 1.6d
 			rewards: [
 				{ id: "544D604001400001", type: "xp", xp: 35, team_reward: false }
-				{ id: "544D704001400002", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D704001400002", type: "item", item: { id: "farmersdelight:apple_pie", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D804001400000", type: "advancement", advancement: "minecraft:story/mine_diamond" }

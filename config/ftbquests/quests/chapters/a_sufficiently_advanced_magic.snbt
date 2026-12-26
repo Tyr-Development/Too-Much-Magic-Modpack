@@ -22,7 +22,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D902000500001", type: "xp", xp: 2, team_reward: false }
-				{ id: "544DA02000500002", type: "item", item: { id: "minecraft:redstone_torch", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DA02000500002", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -38,7 +38,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D608000100001", type: "xp", xp: 20 }
-				{ id: "544D708000100002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8 }
+				{ id: "544D708000100002", type: "item", item: { id: "minecraft:polished_blackstone_button", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808000100000", type: "checkmark" }
@@ -52,7 +52,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D608001500001", type: "xp", xp: 30 }
-				{ id: "544D708001500002", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 12 }
+				{ id: "544D708001500002", type: "item", item: { id: "minecraft:coal_block", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808001500000", type: "item", item: { id: "draconicevolution:generator", count: 1 } }
@@ -65,7 +65,7 @@
 			icon: { id: "draconicevolution:energy_core" }
 			rewards: [
 				{ id: "544D608001600001", type: "xp", xp: 45 }
-				{ id: "544D708001600002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 16 }
+				{ id: "544D708001600002", type: "item", item: { id: "minecraft:repeater", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808001600000", type: "item", item: { id: "draconicevolution:energy_core", count: 1 } }
@@ -79,7 +79,7 @@
 			dependencies: ["544D508001600000"]
 			rewards: [
 				{ id: "544D608001700001", type: "xp", xp: 40 }
-				{ id: "544D708001700002", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 8 }
+				{ id: "544D708001700002", type: "item", item: { id: "minecraft:quartz_block", count: 1 }, count: 4 }
 			]
 			tasks: [
 				{ id: "544D808001700000", type: "item", item: { id: "draconicevolution:energy_core_stabilizer", count: 1 }, count: 4L }
@@ -165,7 +165,7 @@
 			dependencies: ["544D508001C00000"]
 			rewards: [
 				{ id: "544D608001D00001", type: "xp", xp: 80 }
-				{ id: "544D708001D00002", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 32 }
+				{ id: "544D708001D00002", type: "item", item: { id: "minecraft:tinted_glass", count: 1 }, count: 8 }
 			]
 			tasks: [
 				{ id: "544D808001D00000", type: "item", item: { id: "draconicevolution:reactor_stabilizer", count: 1 }, count: 4L }
@@ -194,7 +194,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D608001F00001", type: "xp", xp: 80 }
-				{ id: "544D708001F00002", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 2 }
+				{ id: "544D708001F00002", type: "item", item: { id: "farmersdelight:red_canvas_sign", count: 1 }, count: 2 }
 			]
 			tasks: [
 				{ id: "544D808001F00000", type: "checkmark" }

@@ -27,7 +27,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D903001200001", type: "xp", xp: 2 }
-				{ id: "544DA03001200002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4 }
+				{ id: "544DA03001200002", type: "item", item: { id: "psi:cad_colorizer_empty", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
@@ -43,7 +43,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1106000002", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -59,7 +59,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000003", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+				{ id: "544D7C1106000003", type: "item", item: { id: "psi:cad_core_basic", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -75,7 +75,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000004", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1106000004", type: "item", item: { id: "psi:spell_bullet_projectile", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -91,7 +91,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000005", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7C1106000005", type: "item", item: { id: "psi:spell_bullet_charge", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -107,7 +107,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000006", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C1106000006", type: "item", item: { id: "psi:cad_socket_large", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -123,7 +123,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000007", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C1106000007", type: "item", item: { id: "psi:cad_colorizer_psi", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -139,7 +139,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000008", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C1106000008", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000009", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C1106000009", type: "item", item: { id: "psi:spell_bullet_circle", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C110500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C110600000A", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C110600000A", type: "item", item: { id: "psi:spell_bullet_mine", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C110500000B", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C110600000B", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C110600000B", type: "item", item: { id: "psi:spell_bullet_loop", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C110500000C", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C110600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C110600000C", type: "item", item: { id: "minecraft:light_gray_concrete", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -219,7 +219,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C110500000D", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C110600000D", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C110600000D", type: "item", item: { id: "psi:cad_colorizer_rainbow", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [

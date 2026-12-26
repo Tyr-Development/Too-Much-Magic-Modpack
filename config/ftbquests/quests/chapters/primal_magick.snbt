@@ -27,7 +27,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D903001100001", type: "xp", xp: 2 }
-				{ id: "544DA03001100002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
+				{ id: "544DA03001100002", type: "item", item: { id: "minecraft:orange_candle", count: 1 }, count: 3 }
 			]
 			size: 1.5d
 			tasks: [
@@ -43,7 +43,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000002", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000002", type: "item", item: { id: "primalmagick:essence_shard_earth", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -59,7 +59,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000003", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000003", type: "item", item: { id: "primalmagick:rock_salt", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -75,7 +75,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000004", type: "item", item: { id: "primalmagick:essence_shard_sea", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -91,7 +91,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000005", type: "item", item: { id: "minecraft:bamboo", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7C1006000005", type: "item", item: { id: "primalmagick:essence_shard_sky", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -107,7 +107,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000006", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000006", type: "item", item: { id: "primalmagick:enchanted_ink", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -123,7 +123,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000007", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7C1006000007", type: "item", item: { id: "primalmagick:essence_dust_earth", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -139,7 +139,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000008", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000008", type: "item", item: { id: "primalmagick:essence_dust_sea", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000009", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000009", type: "item", item: { id: "primalmagick:essence_dust_sky", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C100500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C100600000A", type: "item", item: { id: "minecraft:bamboo", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7C100600000A", type: "item", item: { id: "primalmagick:essence_shard_sun", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C100500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C100600000B", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C100600000B", type: "item", item: { id: "primalmagick:essence_shard_moon", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C100500000C", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C100600000C", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C100600000C", type: "item", item: { id: "primalmagick:essence_crystal_earth", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -219,7 +219,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C100500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C100600000D", type: "item", item: { id: "minecraft:ink_sac", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C100600000D", type: "item", item: { id: "primalmagick:enchanted_ink_and_quill", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -235,7 +235,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C100500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C100600000E", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7C100600000E", type: "item", item: { id: "primalmagick:ritual_candle_white", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -251,7 +251,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C100500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C100600000F", type: "item", item: { id: "minecraft:honey_bottle", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C100600000F", type: "item", item: { id: "primalmagick:salted_baked_potato", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -267,7 +267,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000010", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C1006000010", type: "item", item: { id: "farmersdelight:fruit_salad", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -283,7 +283,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000011", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C1006000011", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1006000011", type: "item", item: { id: "primalmagick:refined_salt", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -299,7 +299,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000012", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000012", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C1006000012", type: "item", item: { id: "primalmagick:salted_cooked_beef", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -315,7 +315,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1005000013", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1006000013", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C1006000013", type: "item", item: { id: "furniture:oak_desk_chair", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [

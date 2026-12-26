@@ -8,7 +8,7 @@ import re
 import tomllib
 import unittest
 
-from scripts.validate_quests import is_starter_material, quest_blocks
+from scripts.validate_quests import exclusive_gift_quests, is_starter_material, quest_blocks
 
 ROOT = Path(__file__).resolve().parents[1]
 FTB = ROOT / "config/ftbquests/quests"
@@ -31,6 +31,30 @@ class WalkthroughTests(unittest.TestCase):
             path = FTB / "chapters" / cls.chapters[name]["filename"]
             for block in quest_blocks(path.read_text(encoding="utf-8"), path.name):
                 cls.blocks[re.search(r'id: "([A-F0-9]{16})"', block)[1]] = block
+
+    def test_exclusive_gifts_use_quest_and_item_identity(self):
+        gifts = [
+            ("a", "minecraft:paper", 1), ("b", "minecraft:paper", 64),
+            ("c", "minecraft:apple", 1), ("c", "minecraft:apple", 2),
+            ("c", "minecraft:bread", 1), ("d", "other:apple", 1),
+        ]
+        self.assertEqual(exclusive_gift_quests(gifts), {"c", "d"})
+
+    def test_operating_supplies(self):
+        rewards = {row["title"]: (row["reward"].get("item"), row["reward"].get("count"))
+                   for row in self.rows}
+        for title, item, count in [
+            ("Ready Your Fishing Rod", "aquaculture:tackle_box", 1),
+            ("Aquaculture: Iron Rod", "aquaculture:iron_hook", 1),
+            ("Aquaculture: Gold Rod", "aquaculture:gold_hook", 1),
+            ("Aquaculture: Neptunium Rod", "aquaculture:double_hook", 1),
+            ("In Your Own Hand", "minecraft:glow_ink_sac", 1),
+            ("The First Glyph", "occultism:sacrificial_bowl", 2),
+            ("Two Things in Common", "reliquary:empty_potion_vial", 3),
+            ("One Jar per Aspect", "thaumaturge:label", 4),
+        ]:
+            with self.subTest(title=title):
+                self.assertEqual(rewards[title], (item, count))
 
     def test_icon_scope_and_starter_filter_rewards(self):
         from scripts.rebuild_quest_ui import apply_icon

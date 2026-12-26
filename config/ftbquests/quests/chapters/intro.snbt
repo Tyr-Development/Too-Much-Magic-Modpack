@@ -64,7 +64,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602000200001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D702000200002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D702000200002", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D802000200000", type: "checkmark" }
@@ -78,7 +78,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000001", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D820400000001", type: "item", item: { id: "bakery:bread_with_jam", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000001", type: "checkmark" }
@@ -106,7 +106,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000003", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D820400000003", type: "item", item: { id: "farmersdelight:potato_crate", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000003", type: "checkmark" }
@@ -120,7 +120,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602001000001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D702001000002", type: "item", item: { id: "minecraft:clock", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D702001000002", type: "item", item: { id: "farmersdelight:yellow_hanging_canvas_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D802001000000", type: "checkmark" }
@@ -134,7 +134,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000004", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D820400000004", type: "item", item: { id: "farmersdelight:mutton_wrap", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000004", type: "checkmark" }
@@ -148,7 +148,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D602000800001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D702000800002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D702000800002", type: "item", item: { id: "furniture:oak_cabinet", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D802000800000", type: "checkmark" }
@@ -177,7 +177,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000006", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D820400000006", type: "item", item: { id: "minecraft:jungle_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000006", type: "checkmark" }
@@ -191,7 +191,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000007", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D820400000007", type: "item", item: { id: "farmersdelight:bacon_and_eggs", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000007", type: "checkmark" }
@@ -205,7 +205,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D820300000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D820400000008", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D820400000008", type: "item", item: { id: "farmersdelight:cabbage_seeds", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D820200000008", type: "checkmark" }
@@ -300,7 +300,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D601000110001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D701000110001", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000110001", type: "item", item: { id: "minecraft:stone_button", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D401000110001", type: "checkmark" }
@@ -331,7 +331,7 @@
 			dependencies: ["544D501000F00000"]
 			rewards: [
 				{ id: "544D601000E00001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701000E00002", type: "item", item: { id: "minecraft:glowstone_dust", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D701000E00002", type: "item", item: { id: "farmersdelight:lime_canvas_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000E00000", type: "checkmark" }
@@ -346,7 +346,7 @@
 			dependencies: ["544D501000D00000"]
 			rewards: [
 				{ id: "544D601000F00001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D701000F00002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D701000F00002", type: "item", item: { id: "furniture:lamp_yellow", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801000F00000", type: "checkmark" }
@@ -361,7 +361,7 @@
 			dependencies: ["544D501000F00000"]
 			rewards: [
 				{ id: "544D601001200001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D701001200002", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D701001200002", type: "item", item: { id: "furniture:explorers_box", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -377,7 +377,7 @@
 			dependencies: ["544D501000F00000"]
 			rewards: [
 				{ id: "544D601001100001", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D701001100002", type: "item", item: { id: "minecraft:cooked_salmon", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D701001100002", type: "item", item: { id: "farmersdelight:grilled_salmon", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D801001100000", type: "checkmark" }

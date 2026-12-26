@@ -27,7 +27,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D903000200001", type: "xp", xp: 2 }
-				{ id: "544DA03000200002", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }
+				{ id: "544DA03000200002", type: "item", item: { id: "furniture:telescope", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
@@ -43,7 +43,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0106000002", type: "item", item: { id: "minecraft:light_blue_dye", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -59,7 +59,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000003", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0106000003", type: "item", item: { id: "astralsorcery:marble_slab", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -75,7 +75,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0106000004", type: "item", item: { id: "astralsorcery:marble_raw", count: 1 }, count: 12, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -91,7 +91,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000005", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0106000005", type: "item", item: { id: "astralsorcery:aquamarine", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -107,7 +107,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000006", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+				{ id: "544D7C0106000006", type: "item", item: { id: "astralsorcery:glass_lens", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -123,7 +123,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000007", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0106000007", type: "item", item: { id: "astralsorcery:marble_pillar", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -139,7 +139,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000008", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0106000008", type: "item", item: { id: "astralsorcery:illumination_powder", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0106000009", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0106000009", type: "item", item: { id: "astralsorcery:marble_chiseled", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C010500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C010600000A", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C010600000A", type: "item", item: { id: "astralsorcery:marble_arch", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C010500000B", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C010600000B", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 9, team_reward: false }
+				{ id: "544D7C010600000B", type: "item", item: { id: "astralsorcery:marble_bricks", count: 1 }, count: 12, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C010500000C", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C010600000C", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C010600000C", type: "item", item: { id: "astralsorcery:marble_engraved", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -219,7 +219,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C010500000D", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C010600000D", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C010600000D", type: "item", item: { id: "astralsorcery:vivid_powder", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -235,7 +235,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C010500000E", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C010600000E", type: "item", item: { id: "minecraft:clock", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C010600000E", type: "item", item: { id: "furniture:oak_grandfather_clock", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -251,7 +251,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C010500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C010600000F", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C010600000F", type: "item", item: { id: "astralsorcery:sooty_marble_pillar", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -267,7 +267,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000010", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0106000010", type: "item", item: { id: "minecraft:gold_ingot", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0106000010", type: "item", item: { id: "minecraft:prismarine_bricks", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -283,7 +283,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0105000011", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0106000011", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0106000011", type: "item", item: { id: "astralsorcery:sooty_marble_slab", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [

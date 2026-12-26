@@ -1,5 +1,14 @@
 # Next live-test inclusion register
 
+## December 26 · Useful and distinct gifts (#1190, #820, #274)
+
+Include [the book-wide reward revision](quest-gifts-1190.md) with the connected maps. Record build, side, chapter, quest ID, prior claim state, observed item/count, first useful action and any unintended credit. Client and server acceptance pending.
+
+- **A** · Rebuild twice. Count all native fixed item IDs by quest, including secondary stacks. Ignore stack sizes and include all quests in the denominator. Confirm four in five or better. Reject even partial matches to an item or choice objective. Compare tasks, links, personal and team flags, sales, direct XP and claim IDs against the parent.
+- **B** · Run the matching registry gate. Inspect the 27 Thaumaturge stacks, both sets of witch jars, the three hooks and a Reliquary vial. Check components, maximum stacks, loaded tags, recipes and native advancement credit. Inspect wrapping and the reward panel at two zoom levels.
+- **C** · On a fresh save try ordinary rod → tackle box → iron, gold and double hooks. Compare two crop yields, fire the correct jars, try a Malum infusion, connect a valve and fit a Psi socket. Check for tier skips from reading-only claims. Confirm the Scriptor spare still works and the Market no longer contributes to an emerald sale.
+- **C** · On a migrated save test an old claim and an old unclaimed quest. Repeat with a teammate, little inventory space and both Ars books. Confirm no duplicate claim, missing stack or automatic next task. Review a late expedition keepsake and a Replication input for usefulness at the actual milestone.
+
 ## December 25 · Expedition gifts (#1190, #820, #274)
 
 Include with the connected maps. Record quest ID, build, side, team, inventory and any unexpected credit. Live acceptance is pending.

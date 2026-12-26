@@ -110,6 +110,14 @@ def quest_blocks(text: str, filename: str) -> list[str]:
     raise ValueError(f"Unterminated quests array: {filename}")
 
 
+def exclusive_gift_quests(reward_items: list[tuple[str, str, int]]) -> set[str]:
+    """Count a quest once if any of its fixed items belongs to it alone."""
+    owners: dict[str, set[str]] = {}
+    for qid, item_id, _ in reward_items:
+        owners.setdefault(item_id, set()).add(qid)
+    return {qid for quests in owners.values() if len(quests) == 1 for qid in quests}
+
+
 def is_starter_material(item_id: str) -> bool:
     """Common vanilla members of the three starter tags. Modded tags need loaded checks."""
     if not item_id.startswith("minecraft:"):
@@ -501,11 +509,13 @@ def main() -> None:
 
     starter_gifts = [(qid, item_id) for qid, item_id, _ in reward_items if is_starter_material(item_id)]
     ensure(not starter_gifts, f"Rewards would satisfy a starter material filter: {starter_gifts}")
-    shortcuts = [(qid, item_id, payout_count, task_id, task_count)
-                 for qid, item_id, payout_count in reward_items
-                 for task_id, task_count in item_tasks.get(item_id, [])
-                 if qid != task_id and payout_count >= task_count]
-    ensure(not shortcuts, f"Quest item rewards alone could complete another item task: {shortcuts}")
+    # Rule 2 applies even to a single ingredient toward a larger sale or an OR task.
+    shortcuts = [(qid, item_id) for qid, item_id, _ in reward_items if item_id in item_tasks]
+    ensure(not shortcuts, f"Fixed gifts overlap item objectives: {shortcuts}")
+    exclusive = len(exclusive_gift_quests(reward_items))
+    ensure(5 * exclusive >= 4 * len(all_blocks),
+           f"Fewer than 80% of quests have a book-exclusive gift: {exclusive}/{len(all_blocks)}")
+    print(f"PASS: {exclusive}/{len(all_blocks)} quests offer an item unique to that quest")
     expected_advancement_tasks = {q["criterion"]["id"]: q["quest_id"] for q in resolved["quests"] if q["criterion"]["type"] == "advancement"}
     ensure(advancement_tasks == expected_advancement_tasks, "Unexpected advancement objective overlap")
     if ars_v5:
