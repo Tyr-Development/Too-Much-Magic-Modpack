@@ -5,10 +5,14 @@
 	group: "544D104000000000"
 	icon: { id: "minecraft:slime_ball" }
 	id: "544D204000300000"
-	images: [ ]
+	images: [
+		{ id: "584D504001600000", image: "#62C4F0", order: 1, x: -2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D504001600000", hover: ["Open Gather Ender Pearls"] }
+	]
 	order_index: 2
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D504001600000", linked_quest: "544D504001600000", x: -4.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D304000300001"

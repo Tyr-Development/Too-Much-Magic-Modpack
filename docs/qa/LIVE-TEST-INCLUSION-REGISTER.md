@@ -1,5 +1,14 @@
 # Next live-test inclusion register
 
+## December 25 · Connected quest maps (#1190, #820, #274)
+
+Include in the next authorized candidate. Client checks are pending. Record versions, side, chapter, quest ID, zoom, first confusing step and observed result.
+
+- **A** · Regenerate twice and run the route tests. Count one connected map per chapter including optional blue lines and native links. Check that only optional checkmark lessons gained prerequisites and that tasks, IDs, reward stacks, XP, sales and claims match the parent.
+- **B** · With FTB Quests 2101.1.39 and Library 2101.1.40, check horizontal, vertical and diagonal lines at three zoom levels on Information, Tips, Friendship and both hunt maps. Hover and click the middle and ends. Check the suggested title, destination, nearby icon clicks, original art, color contrast and the standard prerequisite arrows. Repeat after relog on a dedicated server.
+- **C** · Try each first school independently. Start a hunt out of order and collect its normal credit. Follow the pearl recipe to Five Waves of Slime and back. Check that both appearances of each quest share progress and a single claim. Test both tutorial skips in each order and Diamond alone. Compare a team and an older save.
+- **C** · After Six Shields, try the three Twilight branches in different orders. Three Roads Meet should open for completion only after all three. After An Empty Hand, pick any Sanctum pair without doing the others. Verify player progress and in-world unlocks separately.
+
 ## December 24 · Workshop, gifts and icons (#1190, #820, #274)
 
 Include in the next authorized candidate. Record chapter, quest ID, client and server versions, first unanswered question and actual result. These checks are pending.

@@ -8,10 +8,12 @@ from pathlib import Path
 
 # Direct CLI and importlib-based test loading both use the same serializer.
 try:
+    from scripts.quest_routes import project_guides, without_guides
     from scripts.quest_text import quote_quest_text, validate_quest_locale, self_test as check_quest_text_escaping
 except ModuleNotFoundError as exc:
     if exc.name != "scripts":
         raise
+    from quest_routes import project_guides, without_guides
     from quest_text import quote_quest_text, validate_quest_locale, self_test as check_quest_text_escaping
 
 try:
@@ -125,6 +127,7 @@ def main() -> None:
     resolved = json.loads((ROOT / "manifest" / "quest_content_resolved.json").read_text(encoding="utf-8"))
     authored_by_key = {(q["chapter"], q["title"]): q for q in authored["quests"]}
     resolved_by_id = {q["quest_id"]: q for q in resolved["quests"]}
+    route_titles = {qid: row["title"] for qid, row in resolved_by_id.items()}
     ars_rows = [q for q in resolved["quests"] if q["chapter"] == "Ars Nouveau"]
     ensure(len(ars_rows) in (49, 82), "Unexpected Ars chapter size")
     ars_v5 = len(ars_rows) == 82
@@ -271,13 +274,14 @@ def main() -> None:
         for ident in re.findall(r'\bid: "([0-9A-F]{16})"', text):
             ensure(ident not in global_ids, f"Duplicate global chapter/quest/task/reward ID: {ident} in {path.name}")
             global_ids.add(ident)
+        ensure(project_guides(text, c, route_titles) == text, f"Guide routes differ on {path.name}")
         blocks = quest_blocks(text, path.name)
         ensure(blocks, f"Empty quest chapter: {path.name}")
         if c["name"] in walkthroughs:
             art = ("textures/questpics/friendship_is_magic/background.png"
                    if c["name"] in {"But I Want to Be a Horse Girl", "Disney Princess", "Friends Like These"}
                    else image)
-            ensure(text.count("image: ") == 1 and f'image: "tmm:{art}"' in text,
+            ensure(without_guides(text).count("image: ") == 1 and f'image: "tmm:{art}"' in text,
                    f"Expected one walkthrough map in {path.name}")
             subtitle = quote_quest_text(walkthroughs[c["name"]]["subtitle"])
             ensure(f'chapter.{c["chapter_id"]}.chapter_subtitle: [{subtitle}]' in lang_text,

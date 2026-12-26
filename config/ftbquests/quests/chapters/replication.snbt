@@ -6,6 +6,12 @@
 	icon: { id: "replication:replicator" }
 	id: "544D205000300000"
 	images: [
+		{ id: "564D8C0203000002", image: "#62C4F0", order: 1, x: -1.8929d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D8C0203000002", hover: ["Open Save Every Ingot"] },
+		{ id: "564D8C0203000007", image: "#62C4F0", order: 1, x: -1.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0203000007", hover: ["Open The Pattern Desk"] },
+		{ id: "564D8C020300000C", image: "#62C4F0", order: 1, x: -1.8929d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D8C020300000C", hover: ["Open Why Is It Waiting?"] },
+		{ id: "564D8C020300000D", image: "#62C4F0", order: 1, x: 1.9571d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C020300000D", hover: ["Open A Purple Jacket"] },
+		{ id: "564D8C020300000E", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C020300000E", hover: ["Open A Pattern You Cannot Guess"] },
+		{ id: "584D302000500001", image: "#62C4F0", order: 1, x: -6.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D302000500001", hover: ["Open A Little Power First"] },
 		{
 			id: "544D8C0202000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -19,7 +25,9 @@
 	]
 	order_index: 2
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D302000500001", linked_quest: "544D302000500001", x: -8.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D305000300001"
@@ -258,6 +266,7 @@
 		{
 			id: "544D8C0203000010"
 			icon: { id: "minecraft:lever" }
+			dependencies: ["544D8C020300000B"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0205000010", type: "xp", xp: 5, team_reward: false }

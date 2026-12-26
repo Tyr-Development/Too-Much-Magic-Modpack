@@ -6,6 +6,12 @@
 	icon: { id: "wardentools:abyss_diver" }
 	id: "544D8C1601000000"
 	images: [
+		{ id: "564D8C1603000003", image: "#62C4F0", order: 1, x: 1.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1603000003", hover: ["Open The First Whisper"] },
+		{ id: "564D8C1603000006", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C1603000006", hover: ["Open Two Kinds of Light"] },
+		{ id: "564D8C1603000009", image: "#62C4F0", order: 1, x: -1.8929d, y: 1.0536d, width: 3.6999d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D8C1603000009", hover: ["Open Fill It All the Way"] },
+		{ id: "564D8C160300000C", image: "#62C4F0", order: 1, x: 9.9571d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C160300000C", hover: ["Open A Friend Above the Trees"] },
+		{ id: "564D8C160300000D", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C160300000D", hover: ["Open A Door in the Deep"] },
+		{ id: "564D8C160300000E", image: "#62C4F0", order: 1, x: 1.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C160300000E", hover: ["Open The Six Sockets"] },
 		{
 			id: "544D8C1602000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +45,7 @@
 		{
 			id: "544D8C1603000002"
 			icon: { id: "wardentools:warden_heart" }
+			dependencies: ["544D8C1603000001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1605000002", type: "xp", xp: 5, team_reward: false }

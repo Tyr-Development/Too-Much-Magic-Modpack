@@ -15,10 +15,12 @@ from pathlib import Path
 
 # Direct CLI and importlib-based test loading both use the same serializer.
 try:
+    from scripts.quest_routes import project_guides
     from scripts.quest_text import dump_quest_text_list, quote_quest_text, validate_quest_locale
 except ModuleNotFoundError as exc:
     if exc.name != "scripts":
         raise
+    from quest_routes import project_guides
     from quest_text import dump_quest_text_list, quote_quest_text, validate_quest_locale
 
 try:
@@ -95,65 +97,65 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Vanilla", "Build a Bookshelf", -4, 9)
     put("Vanilla", "Diamond", 5, -5)
 
-    # The remaining tips are independent references.
+    # The central index links independent reference branches.
     tips = [
         ("Tips & Tricks Index", 0, 0),
-        ("Identify Blocks with Jade", -16, -10),
-        ("Sort Your Inventory", -20, 6),
-        ("Use Crafting Tweaks", -16, 6),
-        ("Search the Controls Screen", 12, -10),
-        ("Gather Your Guidebooks", -12, -10),
-        ("Claim Your Base", 12, 6),
-        ("Understand Lootr Chests", 16, 6),
-        ("Plan for Death", 20, 6),
-        ("Search Biomes", 24, 6),
-        ("Resolve Recipe Conflicts", -12, 6),
-        ("Understand Character Growth", -12, 19),
-        ("Zoom and Overlay Controls", 16, -10),
-        ("Smelt Without Fuel: Scriptor Lectern", -4, 19),
-        ("Double Raw Ore: Occultism or Mahou?", 0, 19),
-        ("Need Early Flight? Compare Brooms", 4, 19),
-        ("Vengeance Pickaxe: Fortune with a Price", 8, 19),
-        ("Comforts: Sleep Away from Home", 12, 10),
-        ("AppleSkin: Know When to Eat", -20, -6),
-        ("Where Do Ores and Villager Trades Come From?", -16, -6),
-        ("Read Enchantments and Detailed Tooltips", -12, -6),
-        ("Quiet the World with Extreme Sound Muffler", 20, -10),
-        ("Use KeySets and KeyBind Bundles", 12, -6),
-        ("TrashSlot: Delete Only What You Mean To", -16, 10),
-        ("Harvest with Ease", 16, 10),
-        ("TreeChop and Leaves Be Gone", 20, 10),
-        ("What Does Smart Keep Inventory Protect?", 24, 10),
-        ("Prefab: A Head Start on Housing", 28, 10),
-        ("Browse Better Advancements", -8, -6),
-        ("Keep Controls Across Updates", 16, -6),
+        ("Identify Blocks with Jade", -8, -4),
+        ("Sort Your Inventory", -4, 0),
+        ("Use Crafting Tweaks", -8, 0),
+        ("Search the Controls Screen", 4, -4),
+        ("Gather Your Guidebooks", -4, -4),
+        ("Claim Your Base", -4, 4),
+        ("Understand Lootr Chests", 8, 0),
+        ("Plan for Death", 12, 0),
+        ("Search Biomes", 4, 0),
+        ("Resolve Recipe Conflicts", -12, 0),
+        ("Understand Character Growth", 4, 4),
+        ("Zoom and Overlay Controls", 4, -8),
+        ("Smelt Without Fuel: Scriptor Lectern", -4, 8),
+        ("Double Raw Ore: Occultism or Mahou?", -8, 8),
+        ("Need Early Flight? Compare Brooms", 4, 8),
+        ("Vengeance Pickaxe: Fortune with a Price", 8, 8),
+        ("Comforts: Sleep Away from Home", 12, 4),
+        ("AppleSkin: Know When to Eat", -20, -4),
+        ("Where Do Ores and Villager Trades Come From?", -16, -4),
+        ("Read Enchantments and Detailed Tooltips", -12, -4),
+        ("Quiet the World with Extreme Sound Muffler", 8, -8),
+        ("Use KeySets and KeyBind Bundles", 8, -4),
+        ("TrashSlot: Delete Only What You Mean To", -16, 0),
+        ("Harvest with Ease", -16, 4),
+        ("TreeChop and Leaves Be Gone", -12, 4),
+        ("What Does Smart Keep Inventory Protect?", 16, 0),
+        ("Prefab: A Head Start on Housing", -8, 4),
+        ("Browse Better Advancements", 8, 4),
+        ("Keep Controls Across Updates", 12, -4),
     ]
     for title, x, y in tips:
         put("Tips & Tricks", title, x, y)
 
     food = [
-        ("Food & Fishing Index", 0, 0),
-        ("Start with Seeds", 0, 4),
-        ("Prepare a Field", 3, 4),
-        ("Bring in the Wheat", 6, 4),
-        ("A Patch of Sugar Cane", 0, 8),
-        ("Pam's HarvestCraft: Starfruit", 3, 8),
-        ("Find the Seed Market", 6, 8),
-        ("Raise a Chicken Dinner", 0, 12),
-        ("Gather Eggs", 3, 12),
-        ("Fresh Milk", 6, 12),
-        ("Light a Campfire", 9, 12),
-        ("Pam's HarvestCraft: Fried Chicken", 12, 12),
-        ("Farmer's Delight: Cutting Board", 9, 4),
-        ("Farmer's Delight: Cooking Pot", 12, 4),
-        ("Cooking for Blockheads: Cooking Table", 15, 4),
-        ("Cooking for Blockheads: Oven", 18, 4),
-        ("Ready Your Fishing Rod", 0, 17),
-        ("Catch a Cod", 3, 17),
-        ("Catch a Salmon", 3, 21),
-        ("Aquaculture: Iron Rod", 6, 17),
-        ("Aquaculture: Gold Rod", 9, 17),
-        ("Aquaculture: Neptunium Rod", 12, 17),
+        ("Food & Fishing Index", -4, 1),
+        ("Start with Seeds", 0, -7),
+        ("Prepare a Field", 3, -7),
+        ("Bring in the Wheat", 6, -7),
+        ("A Patch of Sugar Cane", 0, -3),
+        ("Pam's HarvestCraft: Starfruit", 3, -3),
+        ("Find the Seed Market", 6, -3),
+        ("Raise a Chicken Dinner", 0, 1),
+        ("Gather Eggs", 0, 5),
+        ("Fresh Milk", 3, 5),
+        ("Light a Campfire", 6, 1),
+        ("Pam's HarvestCraft: Fried Chicken", 3, 1),
+        ("Farmer's Delight: Cutting Board", 9, -7),
+        ("Farmer's Delight: Cooking Pot", 12, -7),
+        ("Cooking for Blockheads: Cooking Table", 15, -7),
+        ("Cooking for Blockheads: Oven", 18, -7),
+        ("Ready Your Fishing Rod", 0, 11),
+        ("Catch a Cod", 3, 8),
+        ("Catch a Salmon", 3, 14),
+        ("Aquaculture: Iron Rod", 3, 11),
+        ("Aquaculture: Gold Rod", 6, 11),
+        ("Aquaculture: Neptunium Rod", 9, 11),
     ]
     for title, x, y in food:
         put("Food & Fishing", title, x, y)
@@ -182,26 +184,10 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     for title, x, y in alcohol:
         put("Alcohol is Magic", title, x, y)
 
-    skills = [
-        "Read the Two Skill Systems", "Open the Skill Interface", "Understand Attributes",
-        "Experiment with Improvable Skills", "Inspect Cooldown and Casting Perks",
-        "Plan for Practical Attribute Caps", "Check Path Compatibility",
-    ]
-    put("Skills & Factions", "Where Your Experience Goes", 0, 0)
-    for i, title in enumerate(skills):
-        put("Skills & Factions", title, *((6, 12) if title == "Check Path Compatibility" else ((i % 3) * 4, 4 + (i // 3) * 4)))
-
-    # Ownership and compact positions for the consolidated orientation guides.
-    put("Skills & Factions", "The Monk Path", 0, 16)
-    put("Skills & Factions", "The Hunter Path", 8, 16)
-    put("Skills & Factions", "The Gilded Path", 8, 20)
-    put("Skills & Factions", "Becoming a Vampire", 4, 16)
-    put("Skills & Factions", "Becoming a Werewolf", 0, 20)
-    put("Skills & Factions", "Becoming a Dragon", 12, 16)
-    put("Skills & Factions", "Lichdom: Forbidden Magic", 4, 20)
-    put("Skills & Factions", "Lichdom: Goety", 12, 20)
-    put("Skills & Factions", "The Archlich", 4, 24)
-    put("Skills & Factions", "The Dracolich", 8, 24)
+    # The compatibility hub shows alternatives, never an order of transformation.
+    for row in AUTHOR["quests"]:
+        if row["chapter"] == "Skills & Factions":
+            put(row["chapter"], row["title"], *row["position"])
     tech = "A Sufficiently Advanced Magic"
     put(tech, "A Little Power First", 0, 0)
     put(tech, "Tech Overview: Energy Without a Tech Pack", 4, 0)
@@ -371,6 +357,7 @@ def update_packwiz(changed: dict[Path, str]) -> None:
 def main() -> None:
     companion, companion_ids, companion_meta = load_friendship()
     positions = layout()
+    titles = {qid: row["title"] for qid, row in BY_ID.items()}
     changes: dict[Path, str] = {}
     all_quest_translations: list[str] = []
     contents = []
@@ -417,7 +404,7 @@ def main() -> None:
             raise ValueError(f"Old ignored title field left in {chapter_path.name}")
         if "undefined" in original:
             raise ValueError(f"Invalid undefined value left in {chapter_path.name}")
-        changes[chapter_path] = original
+        changes[chapter_path] = project_guides(original, chapter, titles)
         all_quest_translations.extend(translations)
 
     ars_count = sum(q["chapter"] == "Ars Nouveau" for q in RESOLVED["quests"])

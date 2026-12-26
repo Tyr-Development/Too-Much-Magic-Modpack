@@ -6,6 +6,22 @@
 	icon: { id: "projecte:philosophers_stone" }
 	id: "544D205000200000"
 	images: [
+		{ id: "564D8C0403000006", image: "#62C4F0", order: 1, x: 13.9571d, y: -10.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000006", hover: ["Open The Marid’s Bargain"] },
+		{ id: "564D8C0403000007", image: "#62C4F0", order: 1, x: -1.9286d, y: -3.1071d, width: 6.7906d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544D8C0403000007", hover: ["Open Teach the Table"] },
+		{ id: "564D8C0403000009", image: "#62C4F0", order: 1, x: 5.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000009", hover: ["Open A Chest and a Color"] },
+		{ id: "564D8C040300000B", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C040300000B", hover: ["Open Sunlight in a Box"] },
+		{ id: "564D8C040300000C", image: "#62C4F0", order: 1, x: 1.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300000C", hover: ["Open Follow the Charge"] },
+		{ id: "564D8C040300000D", image: "#62C4F0", order: 1, x: 6.0000d, y: -2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300000D", hover: ["Open Fuel Becomes Matter"] },
+		{ id: "564D8C040300000F", image: "#62C4F0", order: 1, x: 13.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300000F", hover: ["Open A Pocket of EMC"] },
+		{ id: "564D8C0403000010", image: "#62C4F0", order: 1, x: -1.9357d, y: 1.0321d, width: 3.5881d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D8C0403000010", hover: ["Open A Little Prospecting"] },
+		{ id: "564D8C0403000011", image: "#62C4F0", order: 1, x: 2.0000d, y: 2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000011", hover: ["Open A Stitch in Time"] },
+		{ id: "564D8C0403000012", image: "#62C4F0", order: 1, x: 6.0000d, y: 2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000012", hover: ["Open The Garden Tends Itself"] },
+		{ id: "564D8C0403000013", image: "#62C4F0", order: 1, x: 10.0000d, y: 2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000013", hover: ["Open Dress for the Job"] },
+		{ id: "564D8C0403000014", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C0403000014", hover: ["Open A Link to Your Account"] },
+		{ id: "564D8C0403000016", image: "#62C4F0", order: 1, x: 5.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000016", hover: ["Open A Magical Refill"] },
+		{ id: "564D8C0403000017", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000017", hover: ["Open The First Flower"] },
+		{ id: "564D8C040300001A", image: "#62C4F0", order: 1, x: -1.9571d, y: 5.1071d, width: 11.0991d, height: 0.15d, rotation: 68.1986d, position_locked: true, click_action: "open_quest:544D8C040300001A", hover: ["Open A Wider Desk"] },
+		{ id: "564D8C040300001B", image: "#62C4F0", order: 1, x: 1.9571d, y: 10.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300001B", hover: ["Open Teach Another Champion"] },
 		{
 			id: "544D8C0402000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +55,7 @@
 		{
 			id: "544D8C0403000002"
 			icon: { id: "minecraft:nether_star" }
+			dependencies: ["544D305000200001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000002", type: "xp", xp: 5, team_reward: false }

@@ -1,0 +1,131 @@
+"""Check both kinds of navigation on the maps the player receives."""
+import json
+import math
+import re
+import unittest
+from graphlib import TopologicalSorter
+from itertools import combinations, pairwise
+from pathlib import Path
+
+from scripts.quest_routes import LINK, project_guides, segment
+from scripts.validate_quests import quest_blocks
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def manifest(name):
+    return json.loads((ROOT / "manifest" / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def side(a, b, c):
+    return (b[0] - a[0]) * (c[1] - a[1]) - (c[0] - a[0]) * (b[1] - a[1])
+
+
+def distance_to_line(point, start, end):
+    x, y = start
+    dx, dy = end[0] - x, end[1] - y
+    t = ((point[0] - x) * dx + (point[1] - y) * dy) / (dx * dx + dy * dy)
+    t = min(1, max(0, t))
+    return math.dist(point, (x + t * dx, y + t * dy))
+
+
+class QuestRoutes(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.titles = {r["quest_id"]: r["title"] for r in manifest("quest_content_resolved")["quests"]}
+        cls.maps = {}
+        cls.parents = {}
+        cls.blocks = {}
+        for chapter in manifest("quest_chapters")["chapters"]:
+            name = chapter["name"]
+            file = ROOT / "config/ftbquests/quests/chapters" / chapter["filename"]
+            text = file.read_text(encoding="utf-8")
+            points = {}
+            for block in quest_blocks(text, file.name):
+                qid = re.search(r'id: "([0-9A-F]{16})"', block)[1]
+                cls.blocks[qid] = block
+                deps = re.search(r'dependencies: (\[.*?\])', block)
+                cls.parents[qid] = json.loads(deps[1]) if deps else []
+                points[qid] = tuple(float(re.search(rf'\n\t\t\t{k}: ([-.\d]+)d', block)[1]) for k in "xy")
+            native = [(p, q) for q in points for p in cls.parents[q] if p in points]
+            for dest, x, y in LINK.findall(text):
+                if dest in points:
+                    raise ValueError(f"Duplicate link on {name}")
+                points[dest] = (float(x), float(y))
+            ids = {cls.titles[q]: q for q in points}
+            guides = [(ids[a], ids[b]) for path in chapter.get("guide_paths", []) for a, b in pairwise(path)]
+            cls.maps[name] = (chapter, text, points, native, guides)
+
+    def test_one_map_per_chapter_including_links(self):
+        self.assertEqual(self.parents.keys(), self.titles.keys())
+        self.assertEqual(set(TopologicalSorter(self.parents).static_order()), set(self.titles))
+        for name, (chapter, text, points, native, guides) in self.maps.items():
+            with self.subTest(chapter=name):
+                self.assertGreater(len(points), 1)
+                self.assertEqual(project_guides(text, chapter, self.titles), text)
+                targets = re.findall(r'click_action: "open_quest:([0-9A-F]{16})"', text)
+                self.assertEqual(targets, [b for a, b in guides])
+                graph = {q: set() for q in points}
+                for a, b in native + guides:
+                    self.assertNotEqual(a, b)
+                    self.assertNotIn(b, graph[a])
+                    graph[a].add(b)
+                    graph[b].add(a)
+                todo = [next(iter(graph))]
+                seen = set()
+                while todo:
+                    node = todo.pop()
+                    seen.add(node)
+                    todo.extend(graph[node] - seen)
+                self.assertEqual(seen, set(points))
+
+    def test_guided_maps_have_clear_lines(self):
+        for name, (_, _, points, native, guides) in self.maps.items():
+            if not guides:
+                continue
+            with self.subTest(chapter=name):
+                paths = native + guides
+                for a, b in paths:
+                    for q in points.keys() - {a, b}:
+                        self.assertGreaterEqual(distance_to_line(points[q], points[a], points[b]),
+                                                1.25, self.titles[q])
+                for (i, j), (k, m) in combinations(paths, 2):
+                    a, b, c, d = (points[q] for q in (i, j, k, m))
+                    self.assertFalse(side(a, b, c) * side(a, b, d) < 0 and
+                                     side(c, d, a) * side(c, d, b) < 0, (i, j, k, m))
+
+    def test_branches_and_alternatives(self):
+        ids = {title: qid for qid, title in self.titles.items()}
+        joint = ids["Three Roads Meet"]
+        self.assertEqual({self.titles[p] for p in self.parents[joint]},
+                         {"Count the Heads", "A Trap in the Tower", "Above the Glacier"})
+        self.assertNotIn("one_completed", self.blocks[joint])
+        for trial in ("Red or Blue", "Green or Purple", "Yellow or White"):
+            self.assertEqual(self.parents[ids[trial]], [ids["An Empty Hand"]])
+        for q in ("544D820100000009", "544D82010000000A", "544D504001400000", ids["Pick Your First Magic"]):
+            self.assertFalse(self.parents[q])
+
+    def test_links_use_real_quests(self):
+        intro = self.maps["Information"][4]
+        schools = [self.titles[end] for start, end in intro if self.titles[start] == "Pick Your First Magic"]
+        for title in ("Three Ways to Begin", "What the Grass Conceals", "The Words We Lost"):
+            self.assertIn(title, schools)
+        for a, b in (("Five Waves of Slime", "Gather Ender Pearls"), ("Gather Ender Pearls", "Five Waves of Slime")):
+            self.assertTrue(any(self.titles[start] == a and self.titles[end] == b
+                                for *_, guides in self.maps.values() for start, end in guides))
+
+    def test_invalid_guide_rejected(self):
+        chapter, text, *_ = self.maps["Information"]
+        with self.assertRaises(ValueError):
+            project_guides(text, dict(chapter, guide_paths=[["Missing"]]), self.titles)
+        duplicate = chapter["guide_paths"][:1] * 2
+        with self.assertRaises(ValueError):
+            project_guides(text, dict(chapter, guide_paths=duplicate), self.titles)
+
+    def test_line_stops_before_each_icon(self):
+        x, y, width, angle = segment((0, 0, 2), (3, 0, 1))
+        self.assertEqual((y, angle), (0, 0))
+        self.assertAlmostEqual(x * 7 / 6 - width / 2, 1.06)
+        self.assertAlmostEqual((3 - x) * 7 / 6 - width / 2, 0.56)
+        with self.assertRaises(ValueError):
+            segment((0, 0, 1), (0, 0, 1))

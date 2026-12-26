@@ -6,6 +6,7 @@
 	icon: { id: "unicornacademy:fairy_gemstone" }
 	id: "544D7A0100000000"
 	images: [
+		{ id: "564D7A0300000002", image: "#62C4F0", order: 1, x: 0.0000d, y: 1.2000d, width: 1.6800d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7A0300000002", hover: ["Open A Whole New Island"] },
 		{
 			id: "544D7A0200000000"
 			image: "tmm:textures/questpics/friendship_is_magic/background.png"
@@ -169,8 +170,8 @@
 			tasks: [
 				{ id: "544D7A040000000A", type: "checkmark" }
 			]
-			x: -3.5d
-			y: 16.6d
+			x: -3.8d
+			y: 21.2d
 		},
 		{
 			id: "544D7A030000000B"

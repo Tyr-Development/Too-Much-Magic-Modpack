@@ -15,7 +15,7 @@
     {
       "chapter": "Information",
       "title": "Welcome to Too Much Magic",
-      "description": "I called you here to help me face the Invasion. I should have sent a picnic basket. Open Claim Your Starter Supplies for supper and a little library.\n\nTick checkmarks yourself. An item task counts what you carry, even a gift. You keep it unless you agree to a sale. Claim each reward separately.\n\nLeave the Ring of the Seven Curses in your pack. Equipping it binds it to you and changes what you lose when you die. Read An Offer You May Refuse in Enigmatic Legacy+ before deciding.\n\nPick Your First Magic is open now. To graduate, find a diamond and visit Graduation, or tick both Put me in Coach! and I'm ready to play! in either order. The second skip ends Newbie protection immediately.",
+      "description": "I called you here to help me face the Invasion. I should have sent a picnic basket. Open Claim Your Starter Supplies for supper and a little library.\n\nClick a blue line to open a suggested stop. You can take another path. Quest arrows show prerequisites. Tick checkmarks yourself. An item task counts what you carry, even a gift. You keep it unless you agree to a sale. Claim each reward separately.\n\nLeave the Ring of the Seven Curses in your pack. Equipping it binds it to you and changes what you lose when you die. Read An Offer You May Refuse in Enigmatic Legacy+ before deciding.\n\nPick Your First Magic is open now. To graduate, find a diamond and visit Graduation, or tick both Put me in Coach! and I'm ready to play! in either order. The second skip ends Newbie protection immediately.",
       "criterion": {
         "type": "checkmark"
       },
@@ -274,7 +274,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Tips & Tricks Index",
-      "description": "Open Introduction → Information for starter supplies, the EMI exercise and graduation. Here you can jump straight to a useful trick. Try the ore comparison before smelting your first raw iron.",
+      "description": "What’s getting in your way? From the bundle, follow the blue lines left for your inventory or right for travel. Above are the books and controls. Below are your home, your skills and four magical shortcuts.\n\nClick a line to open the next tip. Each stands on its own. Still looking for supper? Open Information → Claim Your Starter Supplies.",
       "criterion": {
         "type": "checkmark"
       },
@@ -310,7 +310,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Identify Blocks with Jade",
-      "description": "Jade identifies blocks and creatures under your crosshair and can display useful supported-mod information.",
+      "description": "Point at a block in your house. Read its name and the mod beneath it. Now point at a creature. What changed? If nothing appears, search Controls for Jade and check its overlay key.\n\nWhen two blocks have the same name, that little second line can save you a long afternoon in EMI.",
       "criterion": {
         "type": "checkmark"
       },
@@ -364,7 +364,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Search the Controls Screen",
-      "description": "Open Options > Controls to search and resolve conflicting keys with Controlling. KeyBind Bundles and KeySets are available for deliberate grouping or switching where configured; the pack should not require all dozens of mod shortcuts to be assigned. Set spellcasting, skills, inventory and zoom keys you actually use.",
+      "description": "Open Options → Controls → Key Binds. Search for an action you want on a key, like opening your quest book. With Controlling, switch to searching by key and look up the key you’d like to use. Who’s there already?\n\nIf both actions could fire together, give one an unused key. Close the menu and try it. I once put two spells on the same key. The second one was a surprise to both of us.",
       "criterion": {
         "type": "checkmark"
       },
@@ -544,7 +544,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Food & Fishing Index",
-      "description": "When I asked for champions, I remembered to ask for swords. The cooks arrived anyway. Thank goodness.\n\nPick a field, a fishing spot or a kitchen. You can start with any one. Press U in EMI on the first ingredient you bring home and choose a meal you can make again tomorrow.\n\nFour Straw make Canvas in a square. Stack two vertically for Rope instead. I’d save some rope for a tomato vine.",
+      "description": "When I asked for champions, I remembered to ask for swords. The cooks arrived anyway. Thank goodness.\n\nFollow a blue line from the basket. The field and orchard are above, the kitchen is straight ahead and the fishing bank is below. You can start with any one. Press U in EMI on the first ingredient you bring home and choose a meal you can make again tomorrow.\n\nFour Straw make Canvas in a square. Stack two vertically for Rope instead. I’d save some rope for a tomato vine.",
       "criterion": {
         "type": "checkmark"
       },
@@ -742,7 +742,7 @@
     {
       "chapter": "Food & Fishing",
       "title": "Catch a Salmon",
-      "description": "Catch salmon in suitable water. Aquaculture expands this side of the game.",
+      "description": "Finish Ready Your Fishing Rod first. Look for red-backed fish in a river. Cast from the bank or hunt one in the shallows. Pick up the raw salmon before you cook it.\n\nHere are two I cooked earlier. Save yours until you’ve checked its uses in EMI.",
       "criterion": {
         "type": "item",
         "id": "minecraft:salmon",
@@ -1668,7 +1668,7 @@
         "id": "minecraft:ender_pearl",
         "count": 4
       },
-      "description": "Keep four Ender Pearls for travel and Eyes of Ender. If you have a fifth and want a fight, try the Slime Gateway. Across the crafting grid, place three redstone dust on top, a red mushroom, the pearl and a brown mushroom in the middle, then three water bottles below.\n\nUse it on open ground well away from home. Beat five timed waves. Kill the little slimes after each split before the timer runs out. A crowded arena can stop a wave from spawning. Collect the drops before you leave. The pearl task is enough to continue.",
+      "description": "Keep four Ender Pearls for travel and Eyes of Ender. If you have a fifth and want a fight, try the Slime Gateway. Across the crafting grid, place three redstone dust on top, a red mushroom, the pearl and a brown mushroom in the middle, then three water bottles below.\n\nUse it on open ground well away from home. Beat five timed waves. Kill the little slimes after each split before the timer runs out. A crowded arena can stop a wave from spawning. Collect the drops before you leave. Click the blue line to the right to open Five Waves of Slime. The pearl task is enough to continue.",
       "reward": {
         "xp": 35,
         "item": "minecraft:candle",
@@ -2088,14 +2088,18 @@
         "item": "minecraft:item_frame",
         "count": 2
       },
-      "depends": null,
+      "depends": "Where Your Experience Goes",
       "optional": true,
       "role": "guide",
       "stage": "",
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:experience_bottle"
+      "icon": "minecraft:experience_bottle",
+      "position": [
+        4,
+        0
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -2109,14 +2113,18 @@
         "item": "minecraft:oak_sign",
         "count": 1
       },
-      "depends": null,
+      "depends": "Read the Two Skill Systems",
       "optional": true,
       "role": "guide",
       "stage": "",
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:lever"
+      "icon": "minecraft:lever",
+      "position": [
+        8,
+        0
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -2130,14 +2138,18 @@
         "item": "minecraft:armor_stand",
         "count": 1
       },
-      "depends": null,
+      "depends": "Open the Skill Interface",
       "optional": true,
       "role": "guide",
       "stage": "",
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:iron_chestplate"
+      "icon": "minecraft:iron_chestplate",
+      "position": [
+        12,
+        0
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -2151,14 +2163,18 @@
         "item": "minecraft:lapis_lazuli",
         "count": 3
       },
-      "depends": null,
+      "depends": "Read the Two Skill Systems",
       "optional": true,
       "role": "guide",
       "stage": "",
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "improvableskills:skills_book"
+      "icon": "improvableskills:skills_book",
+      "position": [
+        4,
+        -4
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -2172,14 +2188,18 @@
         "item": "minecraft:target",
         "count": 1
       },
-      "depends": null,
+      "depends": "Open the Skill Interface",
       "optional": true,
       "role": "guide",
       "stage": "",
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:clock"
+      "icon": "minecraft:clock",
+      "position": [
+        8,
+        -4
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -2193,14 +2213,18 @@
         "item": "minecraft:yellow_wool",
         "count": 2
       },
-      "depends": null,
+      "depends": "Understand Attributes",
       "optional": true,
       "role": "guide",
       "stage": "",
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:target"
+      "icon": "minecraft:target",
+      "position": [
+        12,
+        -4
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -2208,7 +2232,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.\n\nWrite one requirement on each sign. Which could you still satisfy after taking the other Path?",
+      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.\n\nWrite one requirement on each sign. Which could you still satisfy after taking the other Path?\n\nThe blue lines open the choices separately. Compare each with the life you already have. You can read every page and still keep your current form.",
       "reward": {
         "xp": 15,
         "item": "farmersdelight:white_canvas_sign",
@@ -2221,7 +2245,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:compass"
+      "icon": "minecraft:compass",
+      "position": [
+        4,
+        5
+      ]
     },
     {
       "chapter": "A Sufficiently Advanced Magic",
@@ -2235,7 +2263,7 @@
         "item": "minecraft:redstone",
         "count": 8
       },
-      "depends": null,
+      "depends": "A Little Power First",
       "optional": true,
       "role": "guide",
       "stage": "tech-intro",
@@ -2537,7 +2565,7 @@
     {
       "chapter": "Information",
       "title": "Pick Your First Magic",
-      "description": "What would you like to be able to do first?\n\nLight the doorstep yourself? Choose Ars Nouveau → Three Ways to Begin, then Your First Spellbook. Prefer a helper at the forge? Start at Occultism → What the Grass Conceals and work toward One Ingot in Each Bowl. For a mystery, try Scriptor Magicae → The Words We Lost.\n\nChoose one for now. This leaves every other school open and your Path undecided.\n\nHere’s leather for your first books.",
+      "description": "What would you like to be able to do first?\n\nLight the doorstep yourself? Choose Ars Nouveau → Three Ways to Begin, then Your First Spellbook. Prefer a helper at the forge? Start at Occultism → What the Grass Conceals and work toward One Ingot in Each Bowl. For a mystery, try Scriptor Magicae → The Words We Lost.\n\nOpen one of the three school links below me. Pick a lesson to try. This leaves every other school open and your Path undecided.\n\nHere’s leather for your first books.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2784,7 +2812,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Read Enchantments and Detailed Tooltips",
-      "description": "Enchantment Descriptions and Better Advanced Tooltips help explain unusual enchantments and components before you spend rare materials. Advanced information appears through the applicable tooltip controls, including Minecraft's advanced tooltips where enabled. Apotheosis and other mods may add their own meanings; consult the relevant mod's chapter for the mechanics.",
+      "description": "Hover over a tool in your inventory. Press F3 + H together, then hover again. Look for its item ID and, on a worn tool, the durability left. The same keys hide those details again.\n\nNow find an enchanted book in EMI. Read the enchantment’s description before you spend levels. Which of your tools would you put it on?",
       "criterion": {
         "type": "checkmark"
       },
@@ -2800,7 +2828,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Quiet the World with Extreme Sound Muffler",
-      "description": "Extreme Sound Muffler can suppress selected sound events without making every source silent. Open its installed controls or settings and mute the repetitive effect that bothers you; this changes your listening experience, not mob AI, sound propagation or danger detection.",
+      "description": "Stand by a noisy machine. Search Controls for Extreme Sound Muffler and open its sound list. Mute one repeating sound, listen, then turn it back on. Did you pick the right one?\n\nLeave the hiss alone. A quiet creeper is still a creeper.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2816,7 +2844,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Use KeySets and KeyBind Bundles",
-      "description": "TMM includes Controlling, KeyBind Bundles and KeySets to make dozens of mod shortcuts manageable. Open the Controls screen, identify duplicate assignments and choose deliberate bindings for spellcasting, inventory, zoom and quest/navigation controls. Profile or bundle actions are not assumed to have a default key on every machine.",
+      "description": "Found a clash? If you often need both actions in the same fight, give them separate keys. If you only use one at the workbench, look up KeySets and KeyBind Bundles under Controls before giving up a comfortable key.\n\nTry a harmless pair first. Switch back and check that you can still open your inventory and this book. Save the fireballs for later.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2832,7 +2860,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "TrashSlot: Delete Only What You Mean To",
-      "description": "TrashSlot provides a convenient place to dispose of unwanted items. Keep rare magical reagents and items with components out of the trash until you've checked EMI; trashing an item is not the same as exchanging it for EMC, coins or mana. Verify the exact open/close and delete controls in-game.",
+      "description": "Split one piece of dirt off a stack. Find TrashSlot beside your inventory. If it’s hidden, look up TrashSlot in Controls. Put just that one piece in the slot. Now take it back out before putting anything else in.\n\nThat was your rehearsal. Check unfamiliar items with U in EMI before throwing one away. The trash pays no coins, mana or EMC.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2864,7 +2892,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "TreeChop and Leaves Be Gone",
-      "description": "HT's TreeChop changes how you fell trees, while Leaves Be Gone speeds leaf decay. Try the tree-cutting action on an ordinary trunk before relying on it for a rare enchanted tree; verify whether its harvesting counts as separate blocks for tool wear or progression skills. Leaf cleanup is automatic and needs no special quest task.",
+      "description": "Find a small oak with space around its crown. Check your axe’s durability, then chop the bottom log with TreeChop. Keep chopping until the tree falls. How much wear did that cost you?\n\nWatch Leaves Be Gone clear the canopy. Collect a sapling and plant the next oak before you leave. I’m fond of this one.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2928,7 +2956,7 @@
     {
       "chapter": "Tips & Tricks",
       "title": "Keep Controls Across Updates",
-      "description": "Default Options can supply a pack-wide baseline while your personal keybind changes remain your choice. After a mod update, search for newly added or conflicting actions with Controlling and review KeySets/KeyBind Bundles rather than assuming a missing shortcut is a broken mod. The pack's initial keybind defaults may be intentionally unassigned.",
+      "description": "Write down the keys for your quest book and your favorite spell. After an update, try the book first. If another window opens, search Controls by key to see what moved in.\n\nCheck which KeySet you’re using before changing the binding. Fix just the clash and try again. Reset All is a very large hammer for a very small nail.",
       "criterion": {
         "type": "checkmark"
       },
@@ -5518,7 +5546,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:rabbit_foot"
+      "icon": "minecraft:rabbit_foot",
+      "position": [
+        -2,
+        5
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5539,7 +5571,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:crossbow"
+      "icon": "minecraft:crossbow",
+      "position": [
+        -2,
+        9
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5560,7 +5596,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:golden_boots"
+      "icon": "minecraft:golden_boots",
+      "position": [
+        10,
+        5
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5581,7 +5621,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "witchery:bottle_of_blood"
+      "icon": "witchery:bottle_of_blood",
+      "position": [
+        10,
+        9
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5602,7 +5646,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "witchery:wolfsbane"
+      "icon": "witchery:wolfsbane",
+      "position": [
+        14,
+        9
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5623,7 +5671,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "dragonsurvival:oak_dragon_altar"
+      "icon": "dragonsurvival:oak_dragon_altar",
+      "position": [
+        -1,
+        13
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5644,7 +5696,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "witchery_forbidden_magic:phylactery"
+      "icon": "witchery_forbidden_magic:phylactery",
+      "position": [
+        3,
+        13
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5665,7 +5721,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "goety:arca"
+      "icon": "goety:arca",
+      "position": [
+        7,
+        13
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5686,7 +5746,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:soul_lantern"
+      "icon": "minecraft:soul_lantern",
+      "position": [
+        5,
+        17
+      ]
     },
     {
       "chapter": "Skills & Factions",
@@ -5707,7 +5771,11 @@
       "layout": null,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:dragon_head"
+      "icon": "minecraft:dragon_head",
+      "position": [
+        -1,
+        17
+      ]
     },
     {
       "chapter": "Artifacts",
@@ -5720,7 +5788,7 @@
         "item": "minecraft:spyglass",
         "count": 1
       },
-      "depends": null,
+      "depends": "Something in the Dust",
       "optional": true,
       "description": "Inspect one ability’s unlock conditions and experience source. Open its research constellation and connect stars to satisfy the required number of lines at each symbol. Then perform the named activity with the item in the correct slot. Check its experience bar before and after. A level on the item earns points for that item.",
       "position": [
@@ -6612,8 +6680,8 @@
       ],
       "description": "Mount up. Under Controls → Unicorn Academy, find Cycle Unicorn Magic (default R) and Use Unicorn Magic (default V). Open the Unicorn Screen with B and choose an unlocked power.\n\nCycle to it, aim at a safe target and cast. Check the effect, energy and cooldown. Some sustained powers turn off when you cast again. If it refuses, check the unlock level and wait for energy to recover. Tick after one successful cast. Follow whichever element answered.",
       "layout": [
-        -3.5,
-        16.6
+        -3.8,
+        21.2
       ],
       "icon": "minecraft:glowstone",
       "overview": false,
@@ -14959,7 +15027,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "When a village asks for glass, it usually means one broken window. After the Invasion, it meant a street.\n\nRead the middle row from left to right or start at the problem you have today. The rows above are supplies. The trades below spend what you submit. You can ignore every sale.\n\nFor the window project, open Vanilla → Find Your First Iron, then Map Out Your Infrastructure. Keep a little sand. We’ll need an original before we can make copies.",
+      "description": "When a village asks for glass, it usually means one broken window. After the Invasion, it meant a street.\n\nThe middle row runs left to right. Click a blue line to visit a stop or start at the problem you have today. The rows above are supplies. The trades below spend what you submit. You can ignore every sale.\n\nFor the window project, open Vanilla → Find Your First Iron, then Map Out Your Infrastructure. Open the linked courier lesson below the workshop. Keep a little sand. We’ll need an original before we can make copies.",
       "icon": "minecraft:compass",
       "position": [
         -18,
@@ -15019,7 +15087,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Both draw from a pool. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.",
+      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Both draw from a pool. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.\n\nTop row for matter, middle for patterns. If you have power and a chip but no delivery, open Why Is It Waiting? below. The last lever is where you’ll get my windows back.",
       "position": [
         -4.0,
         0.0
@@ -15339,7 +15407,7 @@
         "item": "minecraft:lever",
         "count": 2
       },
-      "depends": null,
+      "depends": "A Very Expensive Clod",
       "optional": true,
       "description": "Can we make enough glass for the street? In the Terminal, check the sand pattern and its Earth cost. At two Earth per sand, process twelve dirt. Pause other orders. Try three sand on one worker. Collect them. Connect a second powered worker, request three more in parallel and compare the time. Watch both workers and count the outputs at the Terminal and machines.\n\nSmelt the six sand. Craft two rows of glass into sixteen panes. Send the panes from Mine to Works using Storage & Logistics → One Stack, One Destination. If the count is short, check reserved matter and both outputs before ordering more.\n\nSneak-click an unwanted task to cancel it. Before trying Infinite Mode, set a cheap filter, give it output space and test a redstone stop. It spends real matter. Stop it before leaving.\n\nSixteen panes. A whole street can leave a light on. I think I prefer your shovel this way. Keep these two levers for the stop switches.",
       "position": [
@@ -15361,7 +15429,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look up Draconium Dust in EMI. At night four Elder Dragon Dust can become one on the Astral altar. Or use a powered Botania Orechid on deepslate or an Ancient Eldritch miner for ore. The normal veins and End comets are disabled. Smelt dust or ore into ingots. Keep EMI’s Fusion Crafting page open while you build.",
+      "description": "Look up Draconium Dust in EMI. At night four Elder Dragon Dust can become one on the Astral altar. Or use a powered Botania Orechid on deepslate or an Ancient Eldritch miner for ore. The normal veins and End comets are disabled. Smelt dust or ore into ingots. Keep EMI’s Fusion Crafting page open while you build.\n\nRead across the top for fusion. The lower routes cover equipment, workshop tools and the Chaos Guardian. If you came here for a chest, please don’t feel obliged to go dragon hunting.",
       "position": [
         -4.0,
         0.0
@@ -15821,7 +15889,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read the Marid crafting pentacle in the Dictionary of Spirits, then Crafting Rituals → Ritual of Equivalent Exchange. Follow Occultism through A Name in Green. Make a fresh bound Marid book. Both ordinary Stone recipes are disabled. Set out twelve labeled spaces, one per offering group. Each group needs just one of its alternatives.",
+      "description": "Read the Marid crafting pentacle in the Dictionary of Spirits, then Crafting Rituals → Ritual of Equivalent Exchange. Follow Occultism through A Name in Green. Make a fresh bound Marid book. Both ordinary Stone recipes are disabled. Set out twelve labeled spaces, one per offering group. Each group needs just one of its alternatives.\n\nFollow the top row for the Stone. Below it are the Table and storage, power and fuel, tools, then the links and flowers. You can visit a lower row to check a price before you commit.",
       "position": [
         -4.0,
         0.0
@@ -15839,7 +15907,7 @@
         "item": "minecraft:oak_sign",
         "count": 3
       },
-      "depends": null,
+      "depends": "A Price in Twelve Parts",
       "optional": true,
       "description": "Start with Primordial Powers, Masters of Magic and Ancient Horrors. One possible set is a Nether Star, Wilden Tribute and Pure Darkness. You could substitute a Dragon Heart for the star or a Gaia Spirit for the tribute. Compare the cycling slots in the ritual. Three items from one group still leave two bowls empty.",
       "position": [
@@ -16669,7 +16737,7 @@
         "item": "minecraft:torch",
         "count": 12
       },
-      "depends": null,
+      "depends": "A Name in Color",
       "optional": true,
       "description": "Graduate from Newbie and equip common or better affixed head, chest, legs, feet and a qualifying held item. Inspect the five checks in Frontier, then select the tier in the World Tier menu. Monk mastery has a separate route through the equipment checks. It does not satisfy graduation or boss kills.",
       "position": [
@@ -16837,7 +16905,7 @@
         "item": "minecraft:candle",
         "count": 4
       },
-      "depends": null,
+      "depends": "A Name in Color",
       "optional": true,
       "description": "Open the Chronicle’s Enchanting section. Build fifteen ordinary shelves with a clear gap around your table. Read Eterna, Quanta and Arcana in that order. They govern level, variation and rarity. Candles help Arcana, skulls add Quanta. World Tiers cap Eterna at 30, 45, 60, 75 and 100 in order.",
       "position": [
@@ -17643,7 +17711,7 @@
         "item": "minecraft:blue_dye",
         "count": 4
       },
-      "depends": null,
+      "depends": "A Pulse You Can See",
       "optional": true,
       "description": "Read Aura Colors. Try blue lift in rain and dry weather, then green by day and night. Yellow climbs quickly but decays. Violet can multiply or disappear at the extremes. Keep a White loop for comparison. Black will not power a fall. Orange travels horizontally. Check Red’s special lift rules before experimenting.",
       "position": [
@@ -19095,7 +19163,7 @@
         "item": "minecraft:hay_block",
         "count": 2
       },
-      "depends": null,
+      "depends": "Take the Reins",
       "optional": true,
       "description": "Find the SWEM gait controls in Options. Ride a short loop at a walk, increase one gait at a time and watch stamina. Drop back to a walk before it empties. Lay out a low jump and a wide landing lane. Clear the bar cleanly before raising it.",
       "position": [
@@ -20337,7 +20405,7 @@
         "item": "minecraft:spyglass",
         "count": 1
       },
-      "depends": null,
+      "depends": "The Last Few Eyes",
       "optional": true,
       "description": "Secure a route off the arrival platform. Break the crystals feeding the dragon, watch for breath on the ground and attack when she perches. Use a bottle at the edge of a lingering breath cloud. Mark the exit fountain and a gateway after the fight.\n\nTake this spyglass to the outer islands. Look for the silhouette of a ship above an End City.",
       "position": [
@@ -20633,10 +20701,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Make a two by two pool of water in the ground and surround it with plants. Toss in a diamond and stand back. When travel is open to you, step through and mark your way home. Follow the Twilight Forest advancements for protected regions. A check here cannot lift a curse.",
+      "description": "Make a two by two pool of water in the ground and surround it with plants. Toss in a diamond and stand back. When travel is open to you, step through and mark your way home. Follow the Twilight Forest advancements for protected regions. A check here cannot lift a curse.\n\nAfter Six Shields, the path forks into swamp, dark forest and snow. Visit them in any order. Three Roads Meet is where you’ll need all three. If a region still turns you back, check its advancement before you make the trip again.",
       "position": [
-        -4.0,
-        0.0
+        -4,
+        0
       ],
       "icon": "twilightforest:magic_map"
     },
@@ -20657,8 +20725,8 @@
       "optional": true,
       "description": "Combine a Raven Feather, Torchberries and Glowstone Dust. Surround the focus with paper and use your Magic Map. Mark the hedge mazes, hollow hills and the Naga Courtyard. Try a small hill before taking on a tower.",
       "position": [
-        0.0,
-        -6.0
+        0,
+        0
       ],
       "icon": "twilightforest:magic_map_focus"
     },
@@ -20677,8 +20745,8 @@
       "optional": true,
       "description": "Draw out the Naga’s charge. Block it and press the attack while she is stunned. Keep the scales for armor and save a boss trophy for the Dark Forest. Check your own Naga advancement before approaching the Lich Tower.",
       "position": [
-        4.0,
-        -6.0
+        4,
+        0
       ],
       "icon": "twilightforest:naga_scale"
     },
@@ -20697,8 +20765,8 @@
       "optional": true,
       "description": "Send the Lich’s bolts back at the shielded caster. Break all six shields, deal with the summons and close in for the last phase. Claim a scepter and check your Lich advancement. The swamp, forest and snow routes are now independent. Each party member should check their own progress.",
       "position": [
-        8.0,
-        -6.0
+        8,
+        0
       ],
       "icon": "twilightforest:twilight_scepter"
     },
@@ -20717,8 +20785,8 @@
       "optional": true,
       "description": "Look for a Moonworm Queen in hill loot and recharge her with Torchberries. Try lighting a wall across a gap. In a Quest Grove, feed the ram one wool of each of the sixteen colors. Try its Crumble Horn on a spare wall away from home.",
       "position": [
-        12.0,
-        -6.0
+        4,
+        -4
       ],
       "icon": "twilightforest:moonworm_queen"
     },
@@ -20733,12 +20801,12 @@
         "item": "minecraft:bowl",
         "count": 4
       },
-      "depends": null,
+      "depends": "Six Shields",
       "optional": true,
       "description": "Find a Labyrinth in the swamp after the Lich. Use a Maze Map Focus to map the passages. Track down the Minoshroom and eat the Meef Stroganoff. Carrying the bowl still leaves you vulnerable to the Fire Swamp.",
       "position": [
-        0.0,
-        -2.0
+        12,
+        -4
       ],
       "icon": "twilightforest:meef_stroganoff"
     },
@@ -20757,8 +20825,8 @@
       "optional": true,
       "description": "Attack the Hydra’s open mouths and keep moving between volleys. Collect Fiery Blood and check the Hydra advancement. Try a fiery pick on an ore you can afford to smelt. Save your Silk Touch pick for blocks you want intact.",
       "position": [
-        4.0,
-        -2.0
+        16,
+        -4
       ],
       "icon": "twilightforest:fiery_blood"
     },
@@ -20773,12 +20841,12 @@
         "item": "minecraft:torch",
         "count": 12
       },
-      "depends": null,
+      "depends": "Six Shields",
       "optional": true,
       "description": "Take a boss trophy to the pedestal at the Knight Stronghold. Place it after the Lich and enter the tomb. Defeat the whole Knight Phantom squad. Check the chest for Knightmetal gear and your advancements for access to the Dark Tower.",
       "position": [
-        8.0,
-        -2.0
+        12,
+        0
       ],
       "icon": "twilightforest:knight_phantom_trophy"
     },
@@ -20797,8 +20865,8 @@
       "optional": true,
       "description": "Follow the keys and tower devices up to the Ur-Ghast. Let three Carminite Ghastlings die near a trap to charge it. Trigger it with redstone to pull the boss down. Take shelter during a tantrum, recharge and repeat. Look for Fiery Tears.",
       "position": [
-        12.0,
-        -2.0
+        16,
+        0
       ],
       "icon": "twilightforest:fiery_tears"
     },
@@ -20813,12 +20881,12 @@
         "item": "minecraft:snowball",
         "count": 8
       },
-      "depends": null,
+      "depends": "Six Shields",
       "optional": true,
       "description": "After the Lich, find the Yeti Cave. Save your arrows while the Alpha Yeti shrugs off projectiles. Dodge the rampage and close in when he tires. Take the fur and confirm access to the glacier.",
       "position": [
-        0.0,
-        2.0
+        12,
+        4
       ],
       "icon": "twilightforest:alpha_yeti_fur"
     },
@@ -20837,8 +20905,8 @@
       "optional": true,
       "description": "Climb the Aurora Palace to the Snow Queen. Clear the summons, step aside when she drops and make the most of her beam phase. Check for a bow and trophy. A Glass Sword from the palace is a spectacularly short-lived souvenir.",
       "position": [
-        4.0,
-        2.0
+        16,
+        4
       ],
       "icon": "twilightforest:snow_queen_trophy"
     },
@@ -20857,10 +20925,15 @@
       "optional": true,
       "description": "Check Hydra, Knight Phantoms and Ur-Ghast, then Alpha Yeti and Snow Queen in your advancements. The Highlands need all three routes. Search the Troll Caves for Magic Beans. Plant them on Uberous Soil under the clouds and climb.",
       "position": [
-        8.0,
-        2.0
+        20,
+        0
       ],
-      "icon": "twilightforest:magic_beans"
+      "icon": "twilightforest:magic_beans",
+      "prerequisites": [
+        "Count the Heads",
+        "A Trap in the Tower",
+        "Above the Glacier"
+      ]
     },
     {
       "chapter": "The Twilight Forest",
@@ -20877,8 +20950,8 @@
       "optional": true,
       "description": "Defeat a giant and bring the Giant Pickaxe down to the giant obsidian vault in the caves. Retrieve the Lamp of Cinders. Try it on thorns to open a path to the Final Plateau. Take the lamp along to the castle.",
       "position": [
-        12.0,
-        2.0
+        24,
+        0
       ],
       "icon": "twilightforest:giant_pickaxe"
     },
@@ -20893,12 +20966,12 @@
         "item": "minecraft:golden_apple",
         "count": 1
       },
-      "depends": null,
+      "depends": "Back Underground",
       "optional": true,
       "description": "Climb to the top of the Final Castle. There really is someone up here. Clear the Keeper’s living summons before attacking him yourself. Swap arrows for direct blows in the later phases. After the fight give the chest about ten seconds to appear.",
       "position": [
-        0.0,
-        6.0
+        28,
+        0
       ],
       "icon": "twilightforest:cube_talisman"
     },
@@ -20917,8 +20990,8 @@
       "optional": true,
       "description": "Check the Cube of Annihilation recipe using the Cube Talisman, Block and Chain and Lamp of Cinders. Choose a clear test site. Check the space behind your target before using the cube. It would be a shame to lose the castle on your way out.",
       "position": [
-        4.0,
-        6.0
+        32,
+        0
       ],
       "icon": "twilightforest:cube_of_annihilation"
     },
@@ -20937,8 +21010,8 @@
       "optional": true,
       "description": "At each boss, have everyone who took part open their own eligible loot promptly. A personal chest can disappear in three minutes. Compare the tiers of Keeping and Life charms before your next trip. There is no need to die for this lesson.",
       "position": [
-        8.0,
-        6.0
+        0,
+        4
       ],
       "icon": "twilightforest:charm_of_keeping_1"
     },
@@ -20957,8 +21030,8 @@
       "optional": true,
       "description": "If you have a spare Maze Map Focus, look up the Uncrafting Table. Compare the cost of repairing and recrafting a simple tool in its preview. Try the local leather treatment and drying recipes for wearable gear, then inspect a modifier before fitting it.",
       "position": [
-        12.0,
-        6.0
+        4,
+        4
       ],
       "icon": "twilightforest:maze_map_focus"
     },
@@ -20993,7 +21066,7 @@
         "item": "minecraft:glass_bottle",
         "count": 6
       },
-      "depends": null,
+      "depends": "Mind Your Head",
       "optional": true,
       "description": "Combine a bucket with a honey block or four honey bottles. Feed the bees and brood until you have Protection of the Hive. Check the effect before harvesting. Raiding brood or taking honey without protection can bring the whole hive down on you.",
       "position": [
@@ -21159,7 +21232,7 @@
       },
       "depends": "Sixteen Deeds",
       "optional": true,
-      "description": "Once all sixteen deeds register, return to the Queen with an empty main hand. Claim and consume the Essence of the Bees. This attunes you to the hive. Find a colored Sanctum with a structure compass when you are ready to try its event.",
+      "description": "Once all sixteen deeds register, return to the Queen with an empty main hand. Claim and consume the Essence of the Bees. This attunes you to the hive. Find a colored Sanctum with a structure compass when you are ready to try its event.\n\nThe three branches below are pairs of colors. Choose the trial you want. You needn’t clear the other colors first.",
       "position": [
         16.0,
         -2.0
@@ -21177,12 +21250,12 @@
         "item": "minecraft:cooked_beef",
         "count": 6
       },
-      "depends": null,
+      "depends": "An Empty Hand",
       "optional": true,
       "description": "With attunement, choose a Sanctum. Red tests you against a hundred enemies. Blue calls for fifty aquatic foes, so bring breathing gear. Equip the essence you earn in your offhand and read its charge before the next fight. The colors can be attempted independently.",
       "position": [
-        0.0,
-        2.0
+        12,
+        3
       ],
       "icon": "the_bumblezone:essence_raging"
     },
@@ -21197,12 +21270,12 @@
         "item": "minecraft:bone_meal",
         "count": 8
       },
-      "depends": null,
+      "depends": "An Empty Hand",
       "optional": true,
       "description": "In Green, learn to return a Rootmin’s pellet and defeat the encounter. Try the Life essence near crops. In Purple, watch the floor and keep out of the spikes until time runs out. Try the Knowing essence to find what is around you.",
       "position": [
-        4.0,
-        2.0
+        16,
+        3
       ],
       "icon": "the_bumblezone:essence_life"
     },
@@ -21217,12 +21290,12 @@
         "item": "minecraft:glowstone_dust",
         "count": 6
       },
-      "depends": null,
+      "depends": "An Empty Hand",
       "optional": true,
       "description": "Fly through a hundred rings in Yellow and try the Radiance essence in sunlight. In White, fight all six Cosmic Crystals. Inspect the Continuity essence in your offhand. Leave it charged for a real emergency.",
       "position": [
-        8.0,
-        2.0
+        20,
+        3
       ],
       "icon": "the_bumblezone:essence_continuity"
     },
@@ -21449,7 +21522,7 @@
         "item": "minecraft:white_wool",
         "count": 4
       },
-      "depends": null,
+      "depends": "A Window in the Clouds",
       "optional": true,
       "description": "Make a parachute and practice a short descent above a wide island. Compare a Blue Aercloud bounce, an Aerbunny and a Golden Feather when you find them. Try a Phyg or Flying Cow before risking a long crossing.",
       "position": [
@@ -21611,7 +21684,7 @@
         "item": "minecraft:torch",
         "count": 12
       },
-      "depends": null,
+      "depends": "The Ice Maze",
       "optional": true,
       "description": "Search pirate shelters, ships, outposts and wrecks. Open a Pirate Pouch and compare its contents with the next one. Look for fins, fangs, bones and Esca. Watch below the ice for Anglerfish. Keep a clear way back to air.",
       "position": [
@@ -22257,7 +22330,7 @@
         "item": "minecraft:bone_meal",
         "count": 6
       },
-      "depends": null,
+      "depends": "A Challenge at the Ruins",
       "optional": true,
       "description": "Plant Crinoa and look for Thirst Walkers. Try blocking an attack for a Tooth of Hunger. Trace the Dagger of Hunger and watch the food bar when wielding a pair. Tame a Crystallized Moth with meat and try Cactus Gel for Shivering Gel.",
       "position": [
@@ -22527,7 +22600,7 @@
         "item": "minecraft:glass",
         "count": 6
       },
-      "depends": null,
+      "depends": "Two Different Hearts",
       "optional": true,
       "description": "A Warden can drop a Warden Heart. Split one into nine Corrupted Essence or combine nine back into a heart. Reserve one essence, four glass and a crafting table.\n\nThe Diver also takes Pale Shards and Darktree wood from the Abyss. Even the Radiant Staff needs Dark Sticks. If a friend has a working Diver, arrange a loan for the round trip and check its durability. Leave this trip for later if you have no return route.",
       "position": [
@@ -22855,7 +22928,7 @@
         "item": "minecraft:golden_carrot",
         "count": 4
       },
-      "depends": null,
+      "depends": "The Floor of the World",
       "optional": true,
       "description": "Watch both meters. Infusion raises voidic damage and resistance at the cost of maximum health. Paranoia brings its own visitor. Outside, paranoia clears and infusion ebbs. Missing health still needs healing. Keep the first trip short and work on your exit first.",
       "position": [
@@ -23547,11 +23620,11 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Welcome, champion. Start with Read the Two Skill Systems. The upper rows cover ordinary experience and MXP. Below them are professions and transformations. These checkmarks let you keep notes. Only the actual entry conditions can put you on a Path.",
+      "description": "An enchanting table, a skill book and a Path all ask for experience. Which two could spend the same levels?\n\nStart at Read the Two Skill Systems. The upper branches let you compare costs. The lower hub is Check Path Compatibility. Open any Path that catches your eye. Reading about a transformation won’t give you fangs. I asked.",
       "icon": "minecraft:enchanting_table",
       "position": [
-        0.0,
-        0.0
+        0,
+        0
       ]
     },
     {
@@ -23567,7 +23640,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "A street needs windows. The glassworks needs sand. You need a source of power.\n\nTo start, try Craft a Draconic Generator and Replication → A Circuit for Matter. Follow the middle rows here for storage and distribution. See Draconic Evolution for fusion. The reactor below is optional. You can finish the whole glassworks without starting it.",
+      "description": "A street needs windows. The glassworks needs sand. You need a source of power.\n\nTo start, try Craft a Draconic Generator and Replication → A Circuit for Matter. Follow the middle rows here for storage and distribution. See Draconic Evolution for fusion. The reactor below is optional. You can finish the whole glassworks without starting it.\n\nThe linked pipe beside the generator takes you to the first circuit. Try that before building a bank.",
       "icon": "minecraft:redstone_block",
       "position": [
         0.0,
@@ -23587,10 +23660,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Pick one of the eight hunts below. Search for its Eye in EMI, open the recipe and build it around an Eye of Ender. Use it outdoors in the right dimension, follow its flight and try again after three seconds. You keep the locator. Mark the site before you go inside. For ProjectE, save a trophy before trying a fusion. See Set one trophy aside below.\n\nFight within reach. These bosses limit incoming damage over short intervals and distant hits can fade to nothing. If the health bar stops moving, close the gap or wait out a guard or transformation. You can start any hunt without finishing another.\n\nOpen Advancements to check your progress. Tick the practical lessons yourself. Inventory checks leave the item with you.",
+      "description": "Pick a blue line from the center and follow it out. Factory, forge, arena and citadel are on the right. Sunken city, pyramid, prison and acropolis are on the left. The bottom row is for trophies and rematches. Search for its Eye in EMI, open the recipe and build it around an Eye of Ender. Use it outdoors in the right dimension, follow its flight and try again after three seconds. You keep the locator. Mark the site before you go inside. For ProjectE, save a trophy before trying a fusion. See Set one trophy aside below.\n\nFight within reach. These bosses limit incoming damage over short intervals and distant hits can fade to nothing. If the health bar stops moving, close the gap or wait out a guard or transformation. You can start any hunt without finishing another.\n\nAlready found a lair? Start in its row. I won’t make you go back outside and pretend to discover it again.",
       "position": [
-        -4.0,
-        0.0
+        0,
+        0
       ],
       "icon": "minecraft:ender_eye"
     },
@@ -23610,8 +23683,8 @@
       "optional": true,
       "description": "Put an Eye of Ender between four iron ingots with redstone blocks in the corners. Follow the Eye of Mech in the Overworld, then dig a staircase to the underground Ancient Factory. Bring a Nether Star. Leave it in your pocket until you know where the EMP is.",
       "position": [
-        0.0,
-        -16.0
+        5,
+        -6
       ],
       "icon": "cataclysm:mech_eye"
     },
@@ -23631,8 +23704,8 @@
       "optional": true,
       "description": "Find an EMP block and arrange a redstone signal. Use one Nether Star on the dormant Harbinger to wake it. Bring it within five blocks of the EMP, back out of the blast and power the block. Aim for a stun between death lasers. When the boss powers up at half health, switch away from arrows and finish the fight.",
       "position": [
-        4.0,
-        -16.0
+        9,
+        -6
       ],
       "icon": "cataclysm:witherite_block"
     },
@@ -23653,8 +23726,8 @@
       "optional": true,
       "description": "If you plan to offer the whole block to ProjectE, keep it intact. Otherwise break the Witherite Block down in a crafting grid. Lay three Witherite Ingots across the top and three across the bottom. Put an anvil between two redstone blocks in the middle. Place the Mechanical Fusion Anvil somewhere safe. The last three ingots can fund a weapon.",
       "position": [
-        8.0,
-        -16.0
+        13,
+        -6
       ],
       "icon": "cataclysm:mechanical_fusion_anvil"
     },
@@ -23673,8 +23746,8 @@
       "optional": true,
       "description": "Look up the Laser Gatling, Meat Shredder and Wither Assault Shoulder Weapon in EMI. Each costs two Witherite Ingots. Build and test one. For the Gatling, hold use to fire and keep redstone dust in your inventory for reloads. Give the beam room beyond your target.",
       "position": [
-        12.0,
-        -16.0
+        17,
+        -6
       ],
       "icon": "cataclysm:laser_gatling"
     },
@@ -23694,8 +23767,8 @@
       "optional": true,
       "description": "Take the Eye of Monstrous to the Nether. Make it with four lava buckets, two netherite scraps, two blackstone and an Eye of Ender. Search the Nether Wastes, either Nether forest or a Soul Sand Valley for the Soul Blacksmith. Bring fire resistance and find a way back up before going down.",
       "position": [
-        0.0,
-        -12.0
+        5,
+        -2
       ],
       "icon": "cataclysm:monstrous_eye"
     },
@@ -23715,8 +23788,8 @@
       "optional": true,
       "description": "Hit the dormant Netherite Monstrosity to start. Aim for the head when it lowers, move off the landing spot and keep it away from fresh lava when you can. Kill it, then collect the Infernal Forge, horn and Lava Power Cells. Save the forge until you have compared both fusions.",
       "position": [
-        4.0,
-        -12.0
+        9,
+        -2
       ],
       "icon": "cataclysm:infernal_forge"
     },
@@ -23735,8 +23808,8 @@
       "optional": true,
       "description": "For a single armor upgrade, use a Netherite Upgrade template, netherite helmet and Monstrous Horn at a smithing table. Try the helm or inspect its tooltip and save your template for a different armor project. Mark your choice here.",
       "position": [
-        8.0,
-        -12.0
+        13,
+        -2
       ],
       "icon": "cataclysm:monstrous_helm"
     },
@@ -23755,8 +23828,8 @@
       "optional": true,
       "description": "Craft a Netherite Effigy with a Totem of Undying, netherite ingot, gold, nether bricks and a redstone block. Use the effigy and feed the Ministrosity a Lava Power Cell. As its owner, use an empty hand while standing to open three rows of five. Stow a coal, take it back and sneak when feeding coal to a hurt pet.",
       "position": [
-        12.0,
-        -12.0
+        17,
+        -2
       ],
       "icon": "cataclysm:netherite_effigy"
     },
@@ -23776,8 +23849,8 @@
       "optional": true,
       "description": "For the Burning Arena in the Nether Wastes, make the Eye of Flame with blaze powder, netherite scrap, soul sand and an Eye of Ender. Walk the edge of the arena before approaching the center. Keep your supplies away from the altar.",
       "position": [
-        0.0,
-        -8.0
+        5,
+        2
       ],
       "icon": "cataclysm:flame_eye"
     },
@@ -23797,8 +23870,8 @@
       "optional": true,
       "description": "Circle the Ignited Revenant and strike between attacks. Kill it and pick up its Burning Ashes. One portion buys one attempt at summoning Ignis. Find the Altar of Fire and make sure everyone is ready before inserting anything.",
       "position": [
-        4.0,
-        -8.0
+        9,
+        2
       ],
       "icon": "cataclysm:burning_ashes"
     },
@@ -23818,8 +23891,8 @@
       "optional": true,
       "description": "Insert Burning Ashes into the empty Altar of Fire, then move away. Let Ignis finish a counter stance before committing to a swing. Bat the abyss fireballs back to damage the shield. Dodge through the phase changes and finish the fight when the guard opens. Collect the Ignitium.",
       "position": [
-        8.0,
-        -8.0
+        13,
+        2
       ],
       "icon": "cataclysm:ignitium_ingot"
     },
@@ -23838,8 +23911,8 @@
       "optional": true,
       "description": "Ignis normally drops three ingots. A whole suit needs four. Copy a Netherite Upgrade before converting one with four nether brick blocks and four blaze powder. Smith the Ignitium Upgrade, a netherite armor piece and one ingot. Try one piece or spend two ingots on the Incinerator or Bulwark of the Flame instead.",
       "position": [
-        12.0,
-        -8.0
+        17,
+        2
       ],
       "icon": "cataclysm:ignitium_chestplate"
     },
@@ -23859,8 +23932,8 @@
       "optional": true,
       "description": "Bring purpur blocks and pillars, two shulker shells, end stone bricks and an Eye of Ender together for the Eye of Void. Follow it through the outer End to a Ruined Citadel. Try the Highlands, Midlands or BetterEnd terrain such as Amber Land. Build a safe bridge before following it over a gap.",
       "position": [
-        0.0,
-        -4.0
+        5,
+        6
       ],
       "icon": "cataclysm:void_eye"
     },
@@ -23880,8 +23953,8 @@
       "optional": true,
       "description": "Find and kill an Ender Golem in the Citadel. Take the Void Core. EMI shows two uses at the fusion anvil worth comparing, a Void Forge and a Void Assault Shoulder Weapon. The core is yours to keep until you choose. The Guardian has its own trigger.",
       "position": [
-        4.0,
-        -4.0
+        9,
+        6
       ],
       "icon": "cataclysm:void_core"
     },
@@ -23901,8 +23974,8 @@
       "optional": true,
       "description": "Get within six blocks of the Altar of Void on a combat difficulty to call the Ender Guardian. It takes no offering. The helmet stops direct arrows until about half health. Step clear of the floor smash and resume attacking after the protected animation. Claim the Gauntlet of Guard and try its pull away from friends.",
       "position": [
-        8.0,
-        -4.0
+        13,
+        6
       ],
       "icon": "cataclysm:gauntlet_of_guard"
     },
@@ -23921,8 +23994,8 @@
       "optional": true,
       "description": "At the Mechanical Fusion Anvil, put the base in the first input and the addition in the second. Preview one combination before collecting a result. Infernal Forge plus Void Core gives Void Forge. Swap the core for Astrape to see Brontes instead. Collecting the output spends the parts. Keep your base if neither suits you.",
       "position": [
-        12.0,
-        -4.0
+        17,
+        6
       ],
       "icon": "cataclysm:void_forge"
     },
@@ -23942,8 +24015,8 @@
       "optional": true,
       "description": "Surround an Eye of Ender with four obsidian and four crying obsidian. Follow the Eye of Abyss over deep ocean. Pack breathing and light, mark a surface exit and enter the Sunken City. Locate both the Altar of Amethyst and the Altar of Abyss before offering anything.",
       "position": [
-        0.0,
-        0.0
+        -5,
+        -6
       ],
       "icon": "cataclysm:abyss_eye"
     },
@@ -23964,8 +24037,8 @@
       "optional": true,
       "description": "Look for an Amethyst Nest in Lush Caves. Bring Amethyst Crab Meat back to the city's Altar of Amethyst. Insert the meat, wait about six seconds and collect the blessed food. Eat it when hungry just before the hunt for about 90 seconds of relief from Darkness, Abyssal Burn and Abyssal Fear.",
       "position": [
-        4.0,
-        0.0
+        -9,
+        -6
       ],
       "icon": "cataclysm:blessed_amethyst_crab_meat"
     },
@@ -23986,8 +24059,8 @@
       "optional": true,
       "description": "Collect an Athame from a Deepling Priest or Warlock and a nautilus shell from a Deepling. Add a Coral Chunk or craft Crystallized Coral from four Coral Golem fragments. Combine these with a Heart of the Sea and a block each of iron, gold, diamond, emerald and amethyst. Hold the offering until the arena is clear.",
       "position": [
-        8.0,
-        0.0
+        -13,
+        -6
       ],
       "icon": "cataclysm:abyssal_sacrifice"
     },
@@ -24007,8 +24080,8 @@
       "optional": true,
       "description": "Insert an Abyssal Sacrifice into the Altar of Abyss in the Sunken City. Move clear and fight the Leviathan underwater. Draining the arena can make it immune. Dodge the rush, watch for a stun and wait out the phase change. Kill it, then try the Tidal Claws as a grappling hook over open water.",
       "position": [
-        12.0,
-        0.0
+        -17,
+        -6
       ],
       "icon": "cataclysm:tidal_claws"
     },
@@ -24027,8 +24100,8 @@
       "optional": true,
       "description": "Occultism's Ancient Eldritch Miner ritual consumes one Abyssal Egg. Reserve it or hatch a spare beside a pool. A placed egg cracks in stages. Feed the baby tropical fish. Taming can start on fish eleven. Bring 31 to cover a streak of bad luck. Store a ritual egg or care for a hatchling. See Small for a Leviathan in Goety for the adult rite.",
       "position": [
-        16.0,
-        0.0
+        -21,
+        -6
       ],
       "icon": "cataclysm:abyssal_egg"
     },
@@ -24048,8 +24121,8 @@
       "optional": true,
       "description": "Use EMI to build the Eye of Desert around an Eye of Ender. Pack a brush before following it to a desert Cursed Pyramid. Look closely at the sand as you climb and descend. Breaking suspicious sand destroys the find, and digging out its support can cost you the same prize.",
       "position": [
-        0.0,
-        4.0
+        -5,
+        -2
       ],
       "icon": "cataclysm:desert_eye"
     },
@@ -24070,8 +24143,8 @@
       "optional": true,
       "description": "Hold the brush on suspicious sand until its contents emerge. Some of the pyramid's sand hides the Necklace of the Desert. Pick it up and let the inventory check register before giving it to the sleeper. Clear a path to dodge a charge first.",
       "position": [
-        4.0,
-        4.0
+        -9,
+        -2
       ],
       "icon": "cataclysm:necklace_of_the_desert"
     },
@@ -24091,8 +24164,8 @@
       "optional": true,
       "description": "Use the Necklace of the Desert on the sleeping Ancient Remnant. It takes the necklace. Wait until it wakes, sidestep the charges and move out between stomps. Kill it and take the bottle. At the fusion anvil a Gauntlet of Guard takes it for Maelstrom, while a Cursed Bow takes it for Wrath of the Desert. You only get to spend it once.",
       "position": [
-        8.0,
-        4.0
+        -13,
+        -2
       ],
       "icon": "cataclysm:sandstorm_in_a_bottle"
     },
@@ -24111,8 +24184,8 @@
       "optional": true,
       "description": "Set aside a Sniffer Egg first. Use the Remnant Skull on open ground to call a Modern Remnant, then feed it the egg. Check that the new pet responds to you before bringing it outside. For the metal branch, unpack the boss's Ancient Metal Block and look up the Ancient Spear in EMI.",
       "position": [
-        12.0,
-        4.0
+        -17,
+        -2
       ],
       "icon": "cataclysm:remnant_skull"
     },
@@ -24132,8 +24205,8 @@
       "optional": true,
       "description": "For the Eye of Curse, put gold in the corners, phantom membranes to either side of the eye, bone above and rotten flesh below. Search snowy plains for the Frosted Prison. Watch for Draugr and keep Black Steel for the Cursium Upgrade. Look for a tombstone with room above it.",
       "position": [
-        0.0,
-        8.0
+        -5,
+        2
       ],
       "icon": "cataclysm:cursed_eye"
     },
@@ -24153,8 +24226,8 @@
       "optional": true,
       "description": "Use the ready Cursed Tombstone with an empty hand, then clear the space above it and step away. Avoid the grabs and phantom attacks. Wait out protected transitions and kill Maledictus. The tombstone can return at its home. Give it about a minute of loaded time on default settings before trying again.",
       "position": [
-        4.0,
-        8.0
+        -9,
+        2
       ],
       "icon": "cataclysm:cursed_tombstone"
     },
@@ -24173,8 +24246,8 @@
       "optional": true,
       "description": "Save a Cursium Ingot if you plan to make the Ancient Eldritch Miner. Convert a spare Netherite Upgrade with six gold and two Black Steel Ingots. Smith that template, a netherite chestplate and one Cursium Ingot, or compare the Soul Render before spending.\n\nThe chestplate can catch a fatal hit at five health. Use the few seconds of Ghost Form to get out. Ghost Sickness normally lasts six minutes and blocks another rescue. Never count on it against damage that bypasses invulnerability.",
       "position": [
-        8.0,
-        8.0
+        -13,
+        2
       ],
       "icon": "cataclysm:cursium_chestplate"
     },
@@ -24193,8 +24266,8 @@
       "optional": true,
       "description": "Search abandoned structures on snowy plains for treasure. If you find Sturdy Boots, look for a matching feet slot in Curios and test them on shallow powdered snow. Compare the hand slots for Blazing Grips and Chitin Claw. Equip one accessory that fits your available slots and check its tooltip.",
       "position": [
-        12.0,
-        8.0
+        -17,
+        2
       ],
       "icon": "cataclysm:sturdy_boots"
     },
@@ -24214,8 +24287,8 @@
       "optional": true,
       "description": "Search EMI for Eye of Storm. Bring prismarine shards and crystals, diamonds, a lightning rod, a water bucket and an Eye of Ender. Use the result over warm ocean and land at the Acropolis. Scout a route out of the waves before waking anything.",
       "position": [
-        0.0,
-        12.0
+        -5,
+        6
       ],
       "icon": "cataclysm:storm_eye"
     },
@@ -24235,8 +24308,8 @@
       "optional": true,
       "description": "Hunt Clawdian in the Acropolis. Leave space to step sideways between attacks. Kill it, then check the drops for Chitin Claw and Lacrima. Keep the Lacrima for storm weapons. You can approach Scylla independently.",
       "position": [
-        4.0,
-        12.0
+        -9,
+        6
       ],
       "icon": "cataclysm:chitin_claw"
     },
@@ -24256,8 +24329,8 @@
       "optional": true,
       "description": "Interact with dormant Scylla at the Acropolis to start the fight. No offering is needed. Stop swinging into a raised guard, circle her and attack when she commits. Move clear of the anchor, lightning and waves. Finish the fight and collect Essence of the Storm.",
       "position": [
-        8.0,
-        12.0
+        -13,
+        6
       ],
       "icon": "cataclysm:essence_of_the_storm"
     },
@@ -24276,8 +24349,8 @@
       "optional": true,
       "description": "Combine three Lacrima and two Essence of the Storm. Check the pattern in EMI for Astrape or Ceraunus before crafting. Charge and release the spear or try the anchor with a clear stretch ahead. The Mechanical Fusion Anvil can also take an Infernal Forge and Astrape to make Brontes.",
       "position": [
-        12.0,
-        12.0
+        -17,
+        6
       ],
       "icon": "cataclysm:astrape"
     },
@@ -24296,8 +24369,8 @@
       "optional": true,
       "description": "Open On Other Shores in ProjectE. Its Titans of Destruction offering accepts an Infernal Forge, Gauntlet of Guard, Witherite Block or Ignitium Ingot. For Fallen Sovereigns, a Cursium Ingot or Essence of the Storm also works. Reserve one choice for each group you still need, or mark this after choosing to spend your trophies elsewhere.",
       "position": [
-        0.0,
-        16.0
+        0,
+        11
       ],
       "icon": "cataclysm:cursium_ingot"
     },
@@ -24316,8 +24389,8 @@
       "optional": true,
       "description": "Now compare the remaining anvil recipes. An Ignitium Chestplate takes Elytra for flight. The Annihilator takes an Ignitium Ingot for the Immolator. The Gauntlet of Guard takes a Bulwark of the Flame for the Gauntlet of Bulwark. Look at one result in EMI and trace both parts back to their hunts before you spend them.",
       "position": [
-        4.0,
-        16.0
+        4,
+        11
       ],
       "icon": "cataclysm:ignitium_elytra_chestplate"
     },
@@ -24336,8 +24409,8 @@
       "optional": true,
       "description": "Return to the boss's home. If a respawner appeared for the Guardian, Monstrosity, Harbinger, Remnant or Scylla, use the matching locator on it. Match Void, Monstrous, Mech, Desert or Storm in that order. This spends the eye. Stay within nine blocks on a combat difficulty.\n\nFor Ignis or the Leviathan, supply fresh ashes or a fresh sacrifice at the surviving altar. Maledictus uses the returning tombstone. Check this after planning or making one rematch.",
       "position": [
-        8.0,
-        16.0
+        8,
+        11
       ],
       "icon": "cataclysm:altar_of_fire"
     },
@@ -24357,8 +24430,8 @@
       "optional": true,
       "description": "Open the Cataclysm advancements and check the eight kills. Guardian, Monstrosity, Ignis, Harbinger, Leviathan, Ancient Remnant, Maledictus and Scylla all count. The Golem, Revenant and Clawdian have their own entries. A borrowed trophy cannot fill in a missing kill. Revisit the hunt you still need.\n\nEight frames for the hall. Choose one thing that reminds you of each fight, even if it’s the last arrow you didn’t have to shoot.",
       "position": [
-        12.0,
-        16.0
+        12,
+        11
       ],
       "icon": "minecraft:dragon_head"
     },
@@ -24375,10 +24448,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Your first destination is an Ancient City in the Overworld. Bring wool, a hoe, food, light and a way to mark a route home. Keep a compass handy. If you only want the gear, read the two smithing routes before you spend anything.\n\nThe Heart of the Deep opens the way to the Otherside. The similarly named Warden Heart belongs to Dive Into the Abyss. Check the mod name in EMI when sorting your loot.\n\nOpen Advancements to check your progress. Tick the practical lessons yourself. Inventory checks leave the item with you.",
+      "description": "Your first destination is an Ancient City in the Overworld. Bring wool, a hoe, food, light and a way to mark a route home. Keep a compass handy. If you only want the gear, read the two smithing routes before you spend anything.\n\nThe Heart of the Deep opens the way to the Otherside. The similarly named Warden Heart belongs to Dive Into the Abyss. Check the mod name in EMI when sorting your loot.\n\nFollow the upper right path to the city and the one below it for the crossing. The lower right takes you to the temple and smithing. Look left for creatures, gear and supplies. Finding a temple early still counts.",
       "position": [
-        -4.0,
-        0.0
+        0,
+        0
       ],
       "icon": "minecraft:echo_shard"
     },
@@ -24398,8 +24471,8 @@
       "optional": true,
       "description": "Descend under mountain country and watch for patches of sculk. Enter the Deep Dark. Sneak before crossing it. Wool makes a quiet path and a wool barrier between a noisy job and a sensor can intercept the vibration. Leave yourself a quiet exit as well.",
       "position": [
-        0.0,
-        -14.0
+        5,
+        -6
       ],
       "icon": "minecraft:sculk_sensor"
     },
@@ -24419,8 +24492,8 @@
       "optional": true,
       "description": "Look for the long ruined halls of an Ancient City. Mark the great frame of reinforced deepslate at its center. Take care around shriekers while you search the chests for Echo Shards, Warden Carapaces and upgrade templates. Treasure varies. Leave the frame intact.",
       "position": [
-        4.0,
-        -14.0
+        9,
+        -6
       ],
       "icon": "minecraft:reinforced_deepslate"
     },
@@ -24440,8 +24513,8 @@
       "optional": true,
       "description": "A city visit can be quiet. This branch needs a Warden kill. Come back equipped, move away from anyone still looting and let naturally generated shriekers build warnings. Once a Warden surfaces, its sonic attack can reach through cover. Fight with room to move. Leave if you lose your way in the dark.",
       "position": [
-        8.0,
-        -14.0
+        13,
+        -6
       ],
       "icon": "minecraft:sculk_shrieker"
     },
@@ -24462,8 +24535,8 @@
       "optional": true,
       "description": "Pick up the Warden's Heart of the Deep and any carapaces. Put the heart aside for a portal if you still need one. The Sonorous Staff takes another heart. Occultism's Ancient Eldritch Miner takes one more, along with a Soul Crystal. A friend with an open portal can save you the first expense. A Very Long Shift in Occultism lists the rest of the miner ritual.",
       "position": [
-        12.0,
-        -14.0
+        17,
+        -6
       ],
       "icon": "deeperdarker:heart_of_the_deep"
     },
@@ -24483,8 +24556,8 @@
       "optional": true,
       "description": "Clear the entire opening inside the Ancient City's reinforced deepslate frame. Leave air all the way across. Use a Heart of the Deep on an inward-facing side so the space you target lies inside the frame. Lighting it spends the heart in survival. Step through to the Otherside when your character can travel.",
       "position": [
-        0.0,
-        -10.0
+        5,
+        -2
       ],
       "icon": "deeperdarker:echo_log"
     },
@@ -24503,8 +24576,8 @@
       "optional": true,
       "description": "Turn around before you go anywhere. Write down the arrival coordinates and dimension, light the landing and put a sign beside the portal. Step back through, note where you emerge and cross again. Tick this once you can get home without a rescue command.",
       "position": [
-        4.0,
-        -10.0
+        9,
+        -2
       ],
       "icon": "minecraft:compass"
     },
@@ -24524,8 +24597,8 @@
       "optional": true,
       "description": "Visit the Deeplands, Echoing Forest, Blooming Caverns and Overcast Columns. Check the biome name as you go. Mark the route back at each turn. Gather Echo Logs in the forest and look in the Blooming Caverns for Sludges and water life. The temple search belongs in the Deeplands.",
       "position": [
-        8.0,
-        -10.0
+        13,
+        -2
       ],
       "icon": "deeperdarker:sculk_stone"
     },
@@ -24544,8 +24617,8 @@
       "optional": true,
       "description": "Turn an Echo Log into planks. Lay five in a U to make an Echo Boat. Take it out on a stretch of water or use the wood to mark your route. Try Sculk Stone and Gloomslate in a stonecutter for a more permanent landing.",
       "position": [
-        12.0,
-        -10.0
+        17,
+        -2
       ],
       "icon": "deeperdarker:echo_boat"
     },
@@ -24566,8 +24639,8 @@
       "optional": true,
       "description": "Place a Warden Carapace on each side of a compass, leaving the corners empty. Wardens supply carapaces and Ancient City chests can supplement them. Four spent here could also reinforce an Echo Shard. Carry the Ancient Compass into the Otherside so it can look for a temple there.",
       "position": [
-        0.0,
-        -6.0
+        5,
+        2
       ],
       "icon": "deeperdarker:ancient_compass"
     },
@@ -24587,8 +24660,8 @@
       "optional": true,
       "description": "Follow the Ancient Compass to an Ancient Temple in the Deeplands. The compass saves its first search, even a miss. If it finds nothing, travel farther and bring a fresh compass into your inventory there. Mark your entrance. Search high for supplies, look by the fountain for soul materials and descend carefully for hidden rooms. If you enter with Bad Omen it can turn into Sculk Omen and change the odds of trouble from a vase.",
       "position": [
-        4.0,
-        -6.0
+        9,
+        2
       ],
       "icon": "deeperdarker:ancient_vase"
     },
@@ -24608,8 +24681,8 @@
       "optional": true,
       "description": "Search the basement aisles for a concealed side room. Watch for cracks in the masonry and listen for sensors beyond the wall. Check secret chests for a Sculk Transmitter. Another temple may be necessary. Pick up the plain transmitter before dyeing it so the native advancement sees it.",
       "position": [
-        8.0,
-        -6.0
+        13,
+        2
       ],
       "icon": "deeperdarker:sculk_transmitter"
     },
@@ -24628,8 +24701,8 @@
       "optional": true,
       "description": "Put one named, expendable item in a barrel. Use the unlinked transmitter on the barrel. Walk away and use it again while standing to open the remote inventory. Retrieve the item and check the barrel. Sneak-use on another compatible block to change the link or in the air to clear it.\n\nTry the same test across dimensions. An ordinary chest is a good second target. A modded container needs compatible tags and a working menu. Test yours before depending on it.",
       "position": [
-        12.0,
-        -6.0
+        17,
+        2
       ],
       "icon": "minecraft:barrel"
     },
@@ -24649,8 +24722,8 @@
       "optional": true,
       "description": "Keep an Echo Shard from an Ancient City. Hunt Phantoms in the Overworld for four membranes. In a crafting grid put the shard in the center, membranes in the corners and Warden Carapaces in the remaining four slots. Each piece of Warden gear takes a fresh Reinforced Echo Shard.",
       "position": [
-        0.0,
-        -2.0
+        5,
+        6
       ],
       "icon": "deeperdarker:reinforced_echo_shard"
     },
@@ -24669,8 +24742,8 @@
       "optional": true,
       "description": "Look for a Warden Upgrade in Ancient City chests or a temple's secret room. Copy it before smithing. Set the template above a block of sculk in the center of a crafting grid and fill the other seven spaces with diamonds. The recipe returns two. Keep one as your master copy.",
       "position": [
-        4.0,
-        -2.0
+        9,
+        6
       ],
       "icon": "deeperdarker:warden_upgrade_smithing_template"
     },
@@ -24689,8 +24762,8 @@
       "optional": true,
       "description": "At a smithing table combine a Warden Upgrade, a netherite helmet and a Reinforced Echo Shard. Wear the result and watch for Blindness and Darkness clearing. The same route takes netherite tools and weapons if you prefer. Warden Boots dampen footsteps, landings, swimming and splashes. Keep using wool when you open a chest. Check this after using your first upgrade.",
       "position": [
-        8.0,
-        -2.0
+        13,
+        6
       ],
       "icon": "deeperdarker:warden_helmet"
     },
@@ -24710,8 +24783,8 @@
       "optional": true,
       "description": "Bring together the Warden helmet, chestplate, leggings and boots. The advancement checks all four at once. From scratch, budget four templates, four netherite armor pieces, four Echo Shards, sixteen membranes and sixteen carapaces. A tool or a spare helmet will not fill another slot.",
       "position": [
-        12.0,
-        -2.0
+        17,
+        6
       ],
       "icon": "deeperdarker:warden_chestplate"
     },
@@ -24732,8 +24805,8 @@
       "optional": true,
       "description": "Hunt Sludges in the Blooming Caverns and gather Resonarium. This branch starts from diamond gear and has its own template. If you have just a few pieces, save one Resonarium for copying the template before you press any plates.",
       "position": [
-        0.0,
-        2.0
+        -5,
+        -6
       ],
       "icon": "deeperdarker:resonarium"
     },
@@ -24754,8 +24827,8 @@
       "optional": true,
       "description": "Combine four Resonarium with four scutes in a crafting grid. Armadillo and turtle scutes both qualify. Brush an armadillo or collect a scute when a baby turtle grows up. One plate upgrades one piece of diamond equipment.",
       "position": [
-        4.0,
-        2.0
+        -9,
+        -6
       ],
       "icon": "deeperdarker:resonarium_plate"
     },
@@ -24774,8 +24847,8 @@
       "optional": true,
       "description": "Search Ancient City chests, stronghold corridors or common Trial Chamber rewards for the Resonarium Upgrade. The temple apex is another chance. Put one Resonarium in the center, the template above and seven diamonds around them to copy it. Leave one copy at home.",
       "position": [
-        8.0,
-        2.0
+        -13,
+        -6
       ],
       "icon": "deeperdarker:resonarium_upgrade_smithing_template"
     },
@@ -24794,8 +24867,8 @@
       "optional": true,
       "description": "Smith a Resonarium Upgrade, diamond equipment and a Resonarium Plate. Try a spare piece before committing your best armor. Resonarium armor avoids ordinary combat wear but excludes Mending and the four ordinary Protection variants. Compare the result against your Warden option and choose what you want to wear.",
       "position": [
-        12.0,
-        2.0
+        -17,
+        -6
       ],
       "icon": "deeperdarker:resonarium_chestplate"
     },
@@ -24816,8 +24889,8 @@
       "optional": true,
       "description": "Hunt Shattered in the Echoing Forest or Deeplands and pick up Sculk Bones. Temple apex and basement loot can help. Keep two bones for a staff or four for wings. Snappers and Leeches can supply Soul Dust for the wings.",
       "position": [
-        0.0,
-        6.0
+        -5,
+        -2
       ],
       "icon": "deeperdarker:sculk_bone"
     },
@@ -24838,8 +24911,8 @@
       "optional": true,
       "description": "Search temple fountain loot for Soul Crystals. A Stalker can also drop one. Approach Ancient Vases one at a time with a clear retreat. Breaking a dangerous vase can release a Stalker or Leeches. Keep a crystal for the Ancient Eldritch Miner if that ritual is on your list.",
       "position": [
-        4.0,
-        6.0
+        -9,
+        -2
       ],
       "icon": "deeperdarker:soul_crystal"
     },
@@ -24859,8 +24932,8 @@
       "optional": true,
       "description": "Craft the Sonorous Staff from a spare Heart of the Deep, two Soul Crystals and two Sculk Bones using the EMI pattern. Hold use, aim down an open lane and release. Watch the knockback and pause between blasts. Volume increases damage and Reverberation extends reach.",
       "position": [
-        8.0,
-        6.0
+        -13,
+        -2
       ],
       "icon": "deeperdarker:sonorous_staff"
     },
@@ -24881,8 +24954,8 @@
       "optional": true,
       "description": "Set Elytra between two Soul Dust in the middle row. Put a Soul Crystal above and four Sculk Bones in the corners. Equip your Soul Elytra. Find Boost Soul Elytra in Controls, start gliding over open terrain and press the key. Check the cooldown and save a rocket for the return.",
       "position": [
-        12.0,
-        6.0
+        -17,
+        -2
       ],
       "icon": "deeperdarker:soul_elytra"
     },
@@ -24901,8 +24974,8 @@
       "optional": true,
       "description": "Look for fossilized Crystallized Amber. Break it without Silk Touch and be ready for a Leech instead of treasure. Save Gloomsherds from your finds. Try four sherds in a crafting grid, one above, below and to either side of the empty center, to make a Gloomslate Pot.",
       "position": [
-        0.0,
-        10.0
+        -5,
+        2
       ],
       "icon": "deeperdarker:crystallized_amber"
     },
@@ -24921,8 +24994,8 @@
       "optional": true,
       "description": "Prepare a lit retreat before testing Infested Sculk. Stepping on a patch can spring a Shriek Worm and turn the block into ordinary sculk. Breaking a different patch without Silk Touch can release a Sculk Leech. Try one encounter at a time. Sculk Smite helps against sculk enemies. Catalysis can spread sculk where you make kills.",
       "position": [
-        4.0,
-        10.0
+        -9,
+        2
       ],
       "icon": "deeperdarker:infested_sculk"
     },
@@ -24942,8 +25015,8 @@
       "optional": true,
       "description": "Check Sculk Slayer in Advancements. Hunt a Phantom and a Warden in the Overworld. Look for Angler Fish in Blooming Caverns water, Sculk Centipedes in the Deeplands, and Sculk Snappers and Shattered in the Echoing Forest. Seek a Sculk Leech and a Shriek Worm at Infested Sculk, then a Stalker among temple vases. Each of the nine needs kill credit. No pot creatures are required.\n\nNine lights for the path home. Set one down for each name. I’d like the next traveler to know someone came back.",
       "position": [
-        8.0,
-        10.0
+        -13,
+        2
       ],
       "icon": "deeperdarker:sculk_jaw"
     },
@@ -24962,8 +25035,8 @@
       "optional": true,
       "description": "At a brewing stand, add Soul Dust to a Potion of Invisibility to brew Sculk Affinity. A Soul Crystal in an Awkward Potion also works. Redstone extends the effect. Compare a short walk past an isolated sensor before and after drinking. Vibration suppression still leaves you visible to enemies.",
       "position": [
-        0.0,
-        14.0
+        -5,
+        6
       ],
       "icon": "minecraft:potion"
     },
@@ -24984,15 +25057,15 @@
       "optional": true,
       "description": "Find Porous Sculk Gleam and wait for it to fill with gel. Use shears on the full block to collect Gleam Gel. Brew some into an Awkward Potion for Glowing. For an easy meal on the way home, cook an Angler Fish over a campfire.",
       "position": [
-        4.0,
-        14.0
+        -9,
+        6
       ],
       "icon": "deeperdarker:gleam_gel"
     },
     {
       "chapter": "Gateways to Eternity",
       "title": "Five Waves of Slime",
-      "description": "Have one Ender Pearl to spare? Follow Road to the Endgame → Gather Ender Pearls for the Slime Gateway recipe. Pack food and clear a wide field first. I’ve seen what happens when a champion tries this in the kitchen. Count five waves and watch the clock. Tick here once you’ve cleared the last little slime.\n\nHere’s dye for your team’s colors. I think you’ve earned the green.",
+      "description": "Have one Ender Pearl to spare? Click the blue line to open Gather Ender Pearls in Road to the Endgame. The recipe is there. The line beside the pearl in that chapter brings you back here. Pack food and clear a wide field first. I’ve seen what happens when a champion tries this in the kitchen. Count five waves and watch the clock. Tick here once you’ve cleared the last little slime.\n\nHere’s dye for your team’s colors. I think you’ve earned the green.",
       "criterion": {
         "type": "checkmark"
       },

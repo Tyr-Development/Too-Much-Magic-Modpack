@@ -1880,7 +1880,7 @@
         "item": "minecraft:item_frame",
         "count": 2
       },
-      "depends": null,
+      "depends": "Where Your Experience Goes",
       "optional": true,
       "role": "guide",
       "stage": ""
@@ -1900,7 +1900,7 @@
         "item": "minecraft:oak_sign",
         "count": 1
       },
-      "depends": null,
+      "depends": "Read the Two Skill Systems",
       "optional": true,
       "role": "guide",
       "stage": ""
@@ -1920,7 +1920,7 @@
         "item": "minecraft:armor_stand",
         "count": 1
       },
-      "depends": null,
+      "depends": "Open the Skill Interface",
       "optional": true,
       "role": "guide",
       "stage": ""
@@ -1940,7 +1940,7 @@
         "item": "minecraft:lapis_lazuli",
         "count": 3
       },
-      "depends": null,
+      "depends": "Read the Two Skill Systems",
       "optional": true,
       "role": "guide",
       "stage": ""
@@ -1960,7 +1960,7 @@
         "item": "minecraft:target",
         "count": 1
       },
-      "depends": null,
+      "depends": "Open the Skill Interface",
       "optional": true,
       "role": "guide",
       "stage": ""
@@ -1980,7 +1980,7 @@
         "item": "minecraft:yellow_wool",
         "count": 2
       },
-      "depends": null,
+      "depends": "Understand Attributes",
       "optional": true,
       "role": "guide",
       "stage": ""
@@ -2020,7 +2020,7 @@
         "item": "minecraft:redstone",
         "count": 8
       },
-      "depends": null,
+      "depends": "A Little Power First",
       "optional": true,
       "role": "guide",
       "stage": "tech-intro"
@@ -6007,7 +6007,7 @@
         "item": "minecraft:spyglass",
         "count": 1
       },
-      "depends": null,
+      "depends": "Something in the Dust",
       "optional": true,
       "quest_id": "544DB1000000000B",
       "task_id": "544DB2000000000B",
@@ -14675,7 +14675,7 @@
         "item": "minecraft:lever",
         "count": 2
       },
-      "depends": null,
+      "depends": "A Very Expensive Clod",
       "optional": true,
       "quest_id": "544D8C0203000010",
       "task_id": "544D8C0204000010",
@@ -15127,7 +15127,7 @@
         "item": "minecraft:oak_sign",
         "count": 3
       },
-      "depends": null,
+      "depends": "A Price in Twelve Parts",
       "optional": true,
       "quest_id": "544D8C0403000002",
       "task_id": "544D8C0404000002",
@@ -15877,7 +15877,7 @@
         "item": "minecraft:torch",
         "count": 12
       },
-      "depends": null,
+      "depends": "A Name in Color",
       "optional": true,
       "quest_id": "544D8C0603000002",
       "task_id": "544D8C0604000002",
@@ -16029,7 +16029,7 @@
         "item": "minecraft:candle",
         "count": 4
       },
-      "depends": null,
+      "depends": "A Name in Color",
       "optional": true,
       "quest_id": "544D8C060300000A",
       "task_id": "544D8C060400000A",
@@ -16757,7 +16757,7 @@
         "item": "minecraft:blue_dye",
         "count": 4
       },
-      "depends": null,
+      "depends": "A Pulse You Can See",
       "optional": true,
       "quest_id": "544D8C0903000005",
       "task_id": "544D8C0904000005",
@@ -18071,7 +18071,7 @@
         "item": "minecraft:hay_block",
         "count": 2
       },
-      "depends": null,
+      "depends": "Take the Reins",
       "optional": true,
       "quest_id": "544D8C0B03000004",
       "task_id": "544D8C0B04000004",
@@ -19191,7 +19191,7 @@
         "item": "minecraft:spyglass",
         "count": 1
       },
-      "depends": null,
+      "depends": "The Last Few Eyes",
       "optional": true,
       "quest_id": "544D8C0F03000002",
       "task_id": "544D8C0F04000002",
@@ -19549,7 +19549,7 @@
         "item": "minecraft:bowl",
         "count": 4
       },
-      "depends": null,
+      "depends": "Six Shields",
       "optional": true,
       "quest_id": "544D8C1003000006",
       "task_id": "544D8C1004000006",
@@ -19585,7 +19585,7 @@
         "item": "minecraft:torch",
         "count": 12
       },
-      "depends": null,
+      "depends": "Six Shields",
       "optional": true,
       "quest_id": "544D8C1003000008",
       "task_id": "544D8C1004000008",
@@ -19621,7 +19621,7 @@
         "item": "minecraft:snowball",
         "count": 8
       },
-      "depends": null,
+      "depends": "Six Shields",
       "optional": true,
       "quest_id": "544D8C100300000A",
       "task_id": "544D8C100400000A",
@@ -19662,7 +19662,12 @@
       "quest_id": "544D8C100300000C",
       "task_id": "544D8C100400000C",
       "xp_reward_id": "544D8C100500000C",
-      "item_reward_id": "544D8C100600000C"
+      "item_reward_id": "544D8C100600000C",
+      "prerequisites": [
+        "Count the Heads",
+        "A Trap in the Tower",
+        "Above the Glacier"
+      ]
     },
     {
       "chapter": "The Twilight Forest",
@@ -19693,7 +19698,7 @@
         "item": "minecraft:golden_apple",
         "count": 1
       },
-      "depends": null,
+      "depends": "Back Underground",
       "optional": true,
       "quest_id": "544D8C100300000E",
       "task_id": "544D8C100400000E",
@@ -19783,7 +19788,7 @@
         "item": "minecraft:glass_bottle",
         "count": 6
       },
-      "depends": null,
+      "depends": "Mind Your Head",
       "optional": true,
       "quest_id": "544D8C1103000002",
       "task_id": "544D8C1104000002",
@@ -19949,7 +19954,7 @@
         "item": "minecraft:cooked_beef",
         "count": 6
       },
-      "depends": null,
+      "depends": "An Empty Hand",
       "optional": true,
       "quest_id": "544D8C110300000B",
       "task_id": "544D8C110400000B",
@@ -19967,7 +19972,7 @@
         "item": "minecraft:bone_meal",
         "count": 8
       },
-      "depends": null,
+      "depends": "An Empty Hand",
       "optional": true,
       "quest_id": "544D8C110300000C",
       "task_id": "544D8C110400000C",
@@ -19985,7 +19990,7 @@
         "item": "minecraft:glowstone_dust",
         "count": 6
       },
-      "depends": null,
+      "depends": "An Empty Hand",
       "optional": true,
       "quest_id": "544D8C110300000D",
       "task_id": "544D8C110400000D",
@@ -20195,7 +20200,7 @@
         "item": "minecraft:white_wool",
         "count": 4
       },
-      "depends": null,
+      "depends": "A Window in the Clouds",
       "optional": true,
       "quest_id": "544D8C1203000008",
       "task_id": "544D8C1204000008",
@@ -20341,7 +20346,7 @@
         "item": "minecraft:torch",
         "count": 12
       },
-      "depends": null,
+      "depends": "The Ice Maze",
       "optional": true,
       "quest_id": "544D8C1303000002",
       "task_id": "544D8C1304000002",
@@ -20925,7 +20930,7 @@
         "item": "minecraft:bone_meal",
         "count": 6
       },
-      "depends": null,
+      "depends": "A Challenge at the Ruins",
       "optional": true,
       "quest_id": "544D8C1503000006",
       "task_id": "544D8C1504000006",
@@ -21169,7 +21174,7 @@
         "item": "minecraft:glass",
         "count": 6
       },
-      "depends": null,
+      "depends": "Two Different Hearts",
       "optional": true,
       "quest_id": "544D8C1603000002",
       "task_id": "544D8C1604000002",
@@ -21465,7 +21470,7 @@
         "item": "minecraft:golden_carrot",
         "count": 4
       },
-      "depends": null,
+      "depends": "The Floor of the World",
       "optional": true,
       "quest_id": "544D8C1703000002",
       "task_id": "544D8C1704000002",

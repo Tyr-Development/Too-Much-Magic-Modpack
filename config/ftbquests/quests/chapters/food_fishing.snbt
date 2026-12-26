@@ -5,7 +5,15 @@
 	group: "544D101000000000"
 	icon: { id: "minecraft:fishing_rod" }
 	id: "544D201000300000"
-	images: [ ]
+	images: [
+		{ id: "564D503000200000", image: "#62C4F0", order: 1, x: -2.0000d, y: -3.0000d, width: 9.1969d, height: 0.15d, rotation: -63.4349d, position_locked: true, click_action: "open_quest:544D503000200000", hover: ["Open Start with Seeds"] },
+		{ id: "564D503000500000", image: "#62C4F0", order: 1, x: -2.0000d, y: -1.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D503000500000", hover: ["Open A Patch of Sugar Cane"] },
+		{ id: "564D503000600000", image: "#62C4F0", order: 1, x: -2.0000d, y: 1.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000600000", hover: ["Open Raise a Chicken Dinner"] },
+		{ id: "564D503000F00000", image: "#62C4F0", order: 1, x: 4.5000d, y: 1.0000d, width: 2.3800d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000F00000", hover: ["Open Light a Campfire"] },
+		{ id: "564D503000700000", image: "#62C4F0", order: 1, x: -2.0000d, y: 3.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D503000700000", hover: ["Open Gather Eggs"] },
+		{ id: "564D503000800000", image: "#62C4F0", order: 1, x: 1.5000d, y: 5.0000d, width: 2.3800d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000800000", hover: ["Open Fresh Milk"] },
+		{ id: "564D503000900000", image: "#62C4F0", order: 1, x: -2.0000d, y: 6.0000d, width: 11.3684d, height: 0.15d, rotation: 68.1986d, position_locked: true, click_action: "open_quest:544D503000900000", hover: ["Open Ready Your Fishing Rod"] }
+	]
 	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -21,8 +29,8 @@
 			tasks: [
 				{ id: "544D401000300001", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -4.0d
+			y: 1.0d
 		}
 		{
 			id: "544D503000200000"
@@ -35,7 +43,7 @@
 				{ id: "544D803000200000", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 } }
 			]
 			x: 0.0d
-			y: 4.0d
+			y: -7.0d
 		}
 		{
 			id: "544D503000300000"
@@ -49,7 +57,7 @@
 				{ id: "544D803000300000", type: "item", item: { id: "minecraft:stone_hoe", count: 1 } }
 			]
 			x: 3.0d
-			y: 4.0d
+			y: -7.0d
 		}
 		{
 			id: "544D503000400000"
@@ -63,7 +71,7 @@
 				{ id: "544D803000400000", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 4L }
 			]
 			x: 6.0d
-			y: 4.0d
+			y: -7.0d
 		}
 		{
 			id: "544D503000500000"
@@ -76,7 +84,7 @@
 				{ id: "544D803000500000", type: "item", item: { id: "minecraft:sugar_cane", count: 1 }, count: 3L }
 			]
 			x: 0.0d
-			y: 8.0d
+			y: -3.0d
 		}
 		{
 			id: "544D503000600000"
@@ -89,7 +97,7 @@
 				{ id: "544D803000600000", type: "item", item: { id: "minecraft:chicken", count: 1 } }
 			]
 			x: 0.0d
-			y: 12.0d
+			y: 1.0d
 		}
 		{
 			id: "544D503000700000"
@@ -101,8 +109,8 @@
 			tasks: [
 				{ id: "544D803000700000", type: "item", item: { id: "minecraft:egg", count: 1 }, count: 2L }
 			]
-			x: 3.0d
-			y: 12.0d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			id: "544D503000800000"
@@ -114,8 +122,8 @@
 			tasks: [
 				{ id: "544D803000800000", type: "item", item: { id: "minecraft:milk_bucket", count: 1 } }
 			]
-			x: 6.0d
-			y: 12.0d
+			x: 3.0d
+			y: 5.0d
 		}
 		{
 			id: "544D503000900000"
@@ -128,7 +136,7 @@
 				{ id: "544D803000900000", type: "item", item: { id: "minecraft:fishing_rod", count: 1 } }
 			]
 			x: 0.0d
-			y: 17.0d
+			y: 11.0d
 		}
 		{
 			id: "544D503000A00000"
@@ -142,7 +150,7 @@
 				{ id: "544D803000A00000", type: "item", item: { id: "minecraft:cod", count: 1 } }
 			]
 			x: 3.0d
-			y: 17.0d
+			y: 8.0d
 		}
 		{
 			id: "544D503000B00000"
@@ -156,7 +164,7 @@
 				{ id: "544D803000B00000", type: "item", item: { id: "minecraft:salmon", count: 1 } }
 			]
 			x: 3.0d
-			y: 21.0d
+			y: 14.0d
 		}
 		{
 			id: "544D503000C00000"
@@ -169,8 +177,8 @@
 			tasks: [
 				{ id: "544D803000C00000", type: "item", item: { id: "aquaculture:iron_fishing_rod", count: 1 } }
 			]
-			x: 6.0d
-			y: 17.0d
+			x: 3.0d
+			y: 11.0d
 		}
 		{
 			id: "544D503000D00000"
@@ -183,8 +191,8 @@
 			tasks: [
 				{ id: "544D803000D00000", type: "item", item: { id: "aquaculture:gold_fishing_rod", count: 1 } }
 			]
-			x: 9.0d
-			y: 17.0d
+			x: 6.0d
+			y: 11.0d
 		}
 		{
 			id: "544D503000E00000"
@@ -198,8 +206,8 @@
 			tasks: [
 				{ id: "544D803000E00000", type: "item", item: { id: "aquaculture:neptunium_fishing_rod", count: 1 } }
 			]
-			x: 12.0d
-			y: 17.0d
+			x: 9.0d
+			y: 11.0d
 		}
 		{
 			id: "544D503000F00000"
@@ -211,8 +219,8 @@
 			tasks: [
 				{ id: "544D803000F00000", type: "item", item: { id: "minecraft:campfire", count: 1 } }
 			]
-			x: 9.0d
-			y: 12.0d
+			x: 6.0d
+			y: 1.0d
 		}
 		{
 			id: "544D503001000000"
@@ -226,7 +234,7 @@
 				{ id: "544D803001000000", type: "item", item: { id: "farmersdelight:cutting_board", count: 1 } }
 			]
 			x: 9.0d
-			y: 4.0d
+			y: -7.0d
 		}
 		{
 			id: "544D503001100000"
@@ -240,7 +248,7 @@
 				{ id: "544D803001100000", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 } }
 			]
 			x: 12.0d
-			y: 4.0d
+			y: -7.0d
 		}
 		{
 			id: "544D503001200000"
@@ -254,7 +262,7 @@
 				{ id: "544D803001200000", type: "item", item: { id: "farmingforblockheads:market", count: 1 } }
 			]
 			x: 6.0d
-			y: 8.0d
+			y: -3.0d
 		}
 		{
 			id: "544D503001300000"
@@ -268,8 +276,8 @@
 			tasks: [
 				{ id: "544D803001300000", type: "item", item: { id: "pamhc2foodcore:friedchickenitem", count: 1 } }
 			]
-			x: 12.0d
-			y: 12.0d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			id: "544D503001400000"
@@ -284,7 +292,7 @@
 				{ id: "544D803001400000", type: "item", item: { id: "pamhc2trees:starfruititem", count: 1 } }
 			]
 			x: 3.0d
-			y: 8.0d
+			y: -3.0d
 		}
 		{
 			id: "544D503001500000"
@@ -297,7 +305,7 @@
 			]
 			tasks: [{ id: "544D803001500000", type: "item", item: { id: "cookingforblockheads:cooking_table", count: 1 } }]
 			x: 15.0d
-			y: 4.0d
+			y: -7.0d
 		}
 		{
 			id: "544D503001600000"
@@ -310,7 +318,7 @@
 			]
 			tasks: [{ id: "544D803001600000", type: "item", item: { id: "cookingforblockheads:white_oven", count: 1 } }]
 			x: 18.0d
-			y: 4.0d
+			y: -7.0d
 		}
 	]
 }

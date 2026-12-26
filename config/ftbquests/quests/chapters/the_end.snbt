@@ -6,6 +6,12 @@
 	icon: { id: "minecraft:ender_eye" }
 	id: "544D8C0F01000000"
 	images: [
+		{ id: "564D8C0F03000004", image: "#62C4F0", order: 1, x: 5.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0F03000004", hover: ["Open A Home Under Strange Stars"] },
+		{ id: "564D8C0F03000005", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C0F03000005", hover: ["Open Two Ways to Keep an Ore"] },
+		{ id: "564D8C0F03000009", image: "#62C4F0", order: 1, x: -1.8929d, y: 1.0536d, width: 3.6999d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D8C0F03000009", hover: ["Open A Flower Under Water"] },
+		{ id: "564D8C0F0300000C", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C0F0300000C", hover: ["Open The Other Way Home"] },
+		{ id: "564D8C0F0300000E", image: "#62C4F0", order: 1, x: 5.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0F0300000E", hover: ["Open A Small Silk Farm"] },
+		{ id: "564D8C0F0300000F", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0F0300000F", hover: ["Open Wings for the Outer Islands"] },
 		{
 			id: "544D8C0F02000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -39,6 +45,7 @@
 		{
 			id: "544D8C0F03000002"
 			icon: { id: "minecraft:dragon_breath" }
+			dependencies: ["544D8C0F03000001"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0F05000002", type: "xp", xp: 5, team_reward: false }

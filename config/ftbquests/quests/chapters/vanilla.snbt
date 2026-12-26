@@ -6,6 +6,10 @@
 	icon: { id: "minecraft:diamond" }
 	id: "544D820000000001"
 	images: [
+		{ id: "564D501000400000", image: "#62C4F0", order: 1, x: -12.0000d, y: -2.6286d, width: 4.4133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D501000400000", hover: ["Open Wooden Materials"] },
+		{ id: "564D501000600000", image: "#62C4F0", order: 1, x: -10.0000d, y: -5.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D501000600000", hover: ["Open Stone Materials"] },
+		{ id: "564D501000A00000", image: "#62C4F0", order: 1, x: 0.0000d, y: -2.5000d, width: 4.7133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D501000A00000", hover: ["Open Iron Materials"] },
+		{ id: "564D504001400000", image: "#62C4F0", order: 1, x: 2.3714d, y: -5.0000d, width: 4.4133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D504001400000", hover: ["Open Diamond"] },
 		{ image: "minecraft:textures/item/iron_pickaxe.png", x: -4.0d, y: -9.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/book.png", x: -8.0d, y: 9.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/coal.png", x: 5.0d, y: 5.0d, width: 2.5d, height: 2.5d }
