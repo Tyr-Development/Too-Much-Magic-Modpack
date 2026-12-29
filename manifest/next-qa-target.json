@@ -2,6 +2,31 @@
   "schema": 1,
   "scope": "2026-11-22 owner-approved recovery intake — source pins, NOT full-build authorization",
   "scheduled_mods": {
+    "samurai-dynasty": {
+      "issue": 1221,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Owner selected for next comprehensive QA; verify exact official 1.21.1 NeoForge 0.1.10 CF file 10170995, native dependency ranges (including potential OTTYG/TerraBlender), terrain compatibility and digest before activating.",
+      "side": "both",
+      "requires": [
+        "azurelib",
+        "curios-api"
+      ],
+      "filename": "samurai_dynasty-0.1.10-1.21.1.jar"
+    },
+    "wizard-samurai": {
+      "issue": 1221,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Owner selected for next comprehensive QA; verify official 1.21.1 NeoForge 1.5.4.11 CF file 9354215, dependency ranges with current Iron's and Samurai Dynasty, and digest before activating.",
+      "side": "both",
+      "requires": [
+        "samurai-dynasty",
+        "azurelib",
+        "irons-spells"
+      ],
+      "filename": "wizard_samurai-1.5.4.11.jar"
+    },
     "lithosphere": {
       "issue": 837,
       "owner": "Worldgen integration",
