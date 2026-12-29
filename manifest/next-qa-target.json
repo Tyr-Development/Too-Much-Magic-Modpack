@@ -2,6 +2,17 @@
   "schema": 1,
   "scope": "2026-11-22 owner-approved recovery intake — source pins, NOT full-build authorization",
   "scheduled_mods": {
+    "wither-skeleton-tweaks": {
+      "issue": 1220,
+      "owner": "Mod intake and pack integration",
+      "status": "pending",
+      "reason": "Owner selected for next comprehensive QA; verify exact 1.21.1 NeoForge 10.1.1 CF file 6751432 / Modrinth pUJycDBS, native loader/Placebo ranges and digest. Nether-only conversion, bows and skull fragments; preserve ordinary Overworld skeleton loot.",
+      "side": "both",
+      "requires": [
+        "placebo"
+      ],
+      "filename": "WitherSkeletonTweaks-1.21.1-10.1.1.jar"
+    },
     "samurai-dynasty": {
       "issue": 1221,
       "owner": "Mod intake and pack integration",
