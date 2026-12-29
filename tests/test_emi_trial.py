@@ -123,7 +123,7 @@ class Trial(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             return trial.compare([self.root])
 
-    def test_paired_evidence(self):
+    def complete_evidence(self):
         self.index("stock", 1, False)
         self.assertEqual(self.compare(), 2)
         for profile in ("jemi", "tmrv"):
@@ -132,8 +132,23 @@ class Trial(unittest.TestCase):
             self.record(profile, 3, result={k: "cannot fill" for k in trial.EXAMPLES}, empty=True)
             for i, key in enumerate(trial.EXAMPLES):
                 self.record(profile, i + 4, initial={key: "can fill"}, matches=[key], wandUnchanged=True)
+
+    def test_paired_evidence(self):
+        self.complete_evidence()
         self.assertEqual(self.compare(), 0)
         self.record("tmrv", 7, initial={}, matches=[], wandUnchanged=False)
+        self.assertEqual(self.compare(), 1)
+
+    def test_category_coverage_across_research_states(self):
+        self.complete_evidence()
+        self.record("stock", 2, categories={"control": 1, "extra": 2}, problems=[], checks={})
+        self.assertEqual(self.compare(), 1)
+        for profile in ("jemi", "tmrv"):
+            self.record(profile, 6, categories={"control": 1, "extra": 1}, problems=[], checks={})
+        self.assertEqual(self.compare(), 0)
+        (self.root / "stock-2.json").rename(self.root / "stock-0.json")
+        self.assertEqual(self.compare(), 0)
+        self.record("tmrv", 6, categories={"control": 0, "extra": 1}, problems=[], checks={})
         self.assertEqual(self.compare(), 1)
 
     def test_different_build_or_client_error(self):

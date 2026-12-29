@@ -154,14 +154,20 @@ def compare(paths):
     indexes = {p: [s for s in reports if s.get("categories")] for p, reports in runs.items()}
     if not all(indexes.values()):
         raise ValueError("Missing index capture")
-    stock = indexes["stock"][0]["categories"]
+
+    def coverage(snapshots):
+        populated = [{k for k, count in s["categories"].items() if count} for s in snapshots]
+        return set.intersection(*populated), set.union(*populated)
+
+    stock_always, stock_ever = coverage(indexes["stock"])
     failed, partial = False, not {"jemi", "tmrv"} <= runs.keys()
     for profile, reports in runs.items():
-        findings, gaps = set(), []
+        always, ever = coverage(indexes[profile])
+        lost = (stock_always - always) | (stock_ever - ever)
+        findings = {"Lost " + k for k in lost}
+        gaps = []
         for s in indexes[profile]:
             findings.update(s["problems"])
-            findings.update("Lost " + k for k, count in stock.items()
-                            if count and not s["categories"].get(k))
         for id_ in EXAMPLES:
             transitions = {}
             for s in sorted(indexes[profile], key=lambda x: x["sample"]):
