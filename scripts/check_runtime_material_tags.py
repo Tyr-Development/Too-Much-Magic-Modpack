@@ -53,6 +53,12 @@ for tag, items in {
     missing = items - tags.get(tag, set())
     assert not missing, f"Tag {tag} missing {sorted(missing)}"
 
+for gem in ("emerald", "diamond"):
+    dusts = tags.get(f"c:dusts/{gem}", set())
+    assert f"neovitae:{gem}_dust" in dusts and f"mahoutsukai:powdered_{gem}" not in dusts, (
+        f"Check gem reconstitution and Mahou separation: {gem} = {dusts}"
+    )
+
 cfg = json.loads((root / "config/almostunified/unification/materials.json").read_text())
 assert {"c:gems/emerald", "c:gems/quartz",
         "c:storage_blocks/emerald", "c:storage_blocks/quartz"} <= set(cfg["ignored_tags"])

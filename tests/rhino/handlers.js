@@ -100,6 +100,110 @@ var Java = {cast: (type, fn) => fn, loadClass: name => {
   return value
 }}
 
+function checkMahouRecipes(handler) {
+  let tags = [], products = {}, removed = [], consumers = []
+  handler.run({
+    add: (tag, id) => tags.push(tag + '=' + id),
+    custom: recipe => ({id: id => {
+      expect(!products[id], 'duplicate material recipe ' + id)
+      products[id] = recipe
+    }}),
+    remove: filter => removed.push(filter.id),
+    replaceInput: (filter, from, to) => {
+      expect(from === 'mahoutsukai:powdered_gold' && to === '#tmm:mahou_gold_catalysts', 'gold ingredients')
+      consumers.push(filter.id)
+    }
+  })
+  if (handler.type === 'tags') {
+    expect(tags.sort().join() === ['c:dusts/iron=mahoutsukai:powdered_iron',
+      'c:dusts/gold=mahoutsukai:powdered_gold', 'c:dusts/quartz=mahoutsukai:powdered_quartz',
+      'tmm:mahou_gold_catalysts=mahoutsukai:powdered_gold', 'tmm:mahou_gold_catalysts=neovitae:gold_dust'
+    ].sort().join(), 'legacy dust tags or gem separation')
+    return
+  }
+  expect(consumers.sort().join() === 'mahoutsukai:mahoujin_projector,mahoutsukai:mystic_code', 'wrong gold consumers')
+  let expected = [], replaced = []
+  for (let material of ['copper', 'lead', 'silver', 'iron', 'gold', 'quartz']) {
+    for (let count of [1, 2]) {
+      let added = ['copper', 'lead', 'silver'].includes(material)
+      let id = (added ? 'tmm:mahou/' : 'mahoutsukai:powdered_') + material + (count === 1 ? '' : '_2')
+      expected.push(id)
+      if (!added) replaced.push(id)
+      let recipe = products[id]
+      let source = material !== 'quartz' ? {tag: 'c:raw_materials/' + material} :
+        (count === 2 ? {tag: 'c:ores/quartz'} : {item: 'minecraft:quartz'})
+      let tool = count === 1 ? 'mahoutsukai:hammer' : 'mahoutsukai:mortar_and_pestle'
+      expect(recipe.type === 'minecraft:crafting_shapeless' &&
+        JSON.stringify(recipe.ingredients) === JSON.stringify([source, {item: tool}]), 'input ' + id)
+      expect(recipe.result.id === 'neovitae:' + material + '_dust' && recipe.result.count === count, 'output ' + id)
+    }
+  }
+  expect(Object.keys(products).sort().join() === expected.sort().join(), 'unexpected gem recipe')
+  expect(removed.sort().join() === replaced.concat(['occultism:crushing/gold_dust_from_ingot',
+    'occultism:crushing/iron_dust_from_ingot']).sort().join(), 'removed unrelated recipe')
+}
+
+function checkMahouCircle(handler) {
+  let originalItem = Item
+  try {
+    for (let material of ['iron', 'gold', 'quartz', 'diamond', 'emerald', 'lead']) {
+      for (let accepted of [true, false]) {
+        let event = sampleEvent(), count = 4, calls = 0, cancelled = false
+        let dust = {isEmpty: () => false, getItem: () => 'neovitae:' + material + '_dust',
+          shrink: n => { count -= n }}
+        let hand = dust
+        event.getItemStack = () => dust
+        event.getPlayer = () => ({getItemInHand: () => hand, setItemInHand: (h, item) => { hand = item },
+          isCreative: () => false})
+        Item = {of: (id, n) => ({id: id, isEmpty: () => accepted})}
+        event.getLevel().getBlockState = () => ({getBlock: () => 'mahoutsukai:mahoujin',
+          useItemOn: item => {
+            expect(hand === item && item.id === 'mahoutsukai:powdered_' + material, 'wrong powder')
+            calls++
+            return {consumesAction: () => true}
+          }})
+        event.cancelWithResult = result => { cancelled = true }
+        handler.run(event)
+        let shared = ['iron', 'gold', 'quartz'].includes(material)
+        expect(hand === dust && calls === (shared ? 1 : 0) && cancelled === shared, 'wrong circle routing')
+        expect(count === (shared && accepted ? 3 : 4), 'dust conservation')
+      }
+    }
+  } finally { Item = originalItem }
+}
+
+function checkExtraBotany(handler) {
+  let hooks = {}
+  handler.run({getLootTable: id => ({onDrop: fn => { hooks[id] = fn }})})
+  let ids = ['abandoned_mineshaft', 'desert_pyramid', 'jungle_temple', 'simple_dungeon',
+    'spawn_bonus_chest', 'stronghold_corridor', 'village_blacksmith'].map(s => 'extrabotany:inject/' + s)
+  expect(Object.keys(hooks).sort().join() === ids.sort().join(), 'wrong Extra Botany tables')
+  let roll = (id, data, counts) => {
+    let index = 0
+    let stacks = counts.map(n => ({getCount: () => n, setCount: count => { n = count }}))
+    hooks[id]({getData: () => data}, {iterator: () => ({
+      hasNext: () => index < stacks.length, next: () => stacks[index++],
+      remove: () => stacks.splice(--index, 1)
+    })})
+    return stacks.map(s => s.getCount()).join()
+  }
+  for (let id of ids) {
+    let first = {}, second = {}
+    expect(roll(id, first, []) === '', 'empty draw')
+    expect(roll(id, first, [1]) === '1', 'ordinary Luck')
+    expect(roll(id, second, [5]) === '3', 'independent generation and large stack')
+    expect(roll(id, first, [1, 2, 1]) === '1,1', 'cap shared across draws and stacks')
+    expect(roll(id, second, [1]) === '', 'second chest overflow')
+  }
+  for (let luck of [0, 37, 128]) {
+    let chest = {}, total = 0
+    for (let i = 0; i < 1 + Math.floor(luck * 0.9); i++) {
+      total += Number(roll(ids[3], chest, [1]))
+    }
+    expect(total === (luck ? 3 : 1), 'Extra Botany count at Luck ' + luck)
+  }
+}
+
 function checkTrader(handler) {
   expect(handler.target === 'minecraft:wandering_trader', 'wrong entity')
   let nativeOffer = {getResult: () => new FixtureStack('native')}
@@ -200,7 +304,7 @@ function exerciseHandlers() {
       intro_skip: 'completed,completed', ban_seven_sins_ring: 'tags', bootstrap: 'tags', caerbannog_boss: 'drops,beforeHurt,afterHurt',
       dragon_diets: 'tags', dragon_seasoned_fish: 'recipes', mahou_neo_vitae_circle_bridge: 'onEvent',
       material_processing_cleanup: 'recipes', material_unification: 'tags,recipes',
-      parchment_fishing: 'lootTables', silver_equipment_unification: 'recipes',
+      extra_botany_chest_limit: 'lootTables', parchment_fishing: 'lootTables', silver_equipment_unification: 'recipes',
       tmm_netherfish_salvage: 'drops', tmm_structure_registry_export: 'basicCommand', tmm_wandering_trader_magic_stock: 'spawned',
       zz_reactive_loot_books: 'modifiers'
     }
@@ -216,6 +320,9 @@ function exerciseHandlers() {
     messages = []
     try {
       if (file === 'tmm_wandering_trader_magic_stock') checkTrader(h)
+      else if (file === 'material_unification') checkMahouRecipes(h)
+      else if (file === 'mahou_neo_vitae_circle_bridge') checkMahouCircle(h)
+      else if (file === 'extra_botany_chest_limit') checkExtraBotany(h)
       else if (file === 'tmm_netherfish_salvage') checkNetherfish(h)
       else if (file === 'intro_graduation') checkIntroClaim(h)
       else if (file === 'intro_skip') checkIntroSkip(h)

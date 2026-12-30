@@ -1,5 +1,16 @@
 # Next live-test inclusion register
 
+## December 30 · Mahou tools and catalysts (#1218, #57, #274)
+
+- **A · materials.mahou** — The material and blank-circle scripts on Mahou 1.36.31 / Neo Vitae 1.1.55 preserve native gemstone tools and shared gold consumers. Run `verify_materials.py` and the pinned Rhino callbacks. Check final exported recipes and live tags after the next authorized boot.
+- **C · materials.mahou** — Check 1× hammer / 2× mortar and tool return for raw iron, gold, copper, lead and silver. Expect Neo Vitae dust. Try an ingot as a negative control. Quartz requires ore for 2×. Diamond and emerald gems must yield native Mahou powders that cannot smelt back to gems. Verify EMC, EMI, Mystic Code and projector with both gold inputs, plus old-save powders and spell circles.
+- **C · materials.mahou.native** — Recheck Fae feeding and paid, partial and unpaid Catalyst Exchange with matched Progression changes. Confirm seven native draws, exact conservation, no loss on refusal and no gemstone alias. The pack recipes alone cannot change the compiled provider predicates.
+
+## December 30 · Extra Botany chest drops (#1100, #274)
+
+- **A · LOOT-1100** — `kubejs/server_scripts/extra_botany_chest_limit.js` targets only the seven nested Extra Botany Revived 1.0.4 injection tables. LootJS 3.7.0 carries a count in each loot context across repeated draws. Run the pinned Rhino callbacks with empty draws, partial stacks, independent generations and simulated Luck 0, 37 and 128.
+- **C · LOOT-1100** — Awaiting a matched build. Compare new simple-dungeon chests (including Cataclysm Ruined Citadel) at ordinary and 37+ Luck. Count Flame, Star, Pixie and Spirit Fragment together, at most three injected units per chest generation. Verify vanilla loot and other providers still roll, two Lootr players get independent results, and unrelated end-city chests and crafting remain unchanged.
+
 ## December 26 · Useful and distinct gifts (#1190, #820, #274)
 
 Include [the book-wide reward revision](quest-gifts-1190.md) with the connected maps. Record build, side, chapter, quest ID, prior claim state, observed item/count, first useful action and any unintended credit. Client and server acceptance pending.

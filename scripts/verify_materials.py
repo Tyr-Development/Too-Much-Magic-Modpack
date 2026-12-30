@@ -73,7 +73,7 @@ for name in ("iron", "gold", "copper", "diamond", "emerald", "quartz",
     assert overrides[f"c:dusts/{name}"] == "neovitae", name
 assert "mahoutsukai:powdered_(iron|gold|diamond|emerald|quartz)" in ignored
 material_script = (root / "kubejs/server_scripts/material_unification.js").read_text()
-for token in ("mahoutsukai:powdered_", "#c:raw_materials/"):
+for token in ("mahoutsukai:powdered_", "c:raw_materials/"):
     assert token in material_script
 for recipe_id in ("tmm:iron_dust_smelting", "tmm:iron_dust_blasting",
                   "tmm:gold_dust_smelting", "tmm:gold_dust_blasting"):
@@ -84,7 +84,9 @@ assert "neovitae:materials/smelting_lead_dust" not in processing, (
     "Retain tag-wide Neo Vitae lead dust smelting coverage"
 )
 bridge = (root / "kubejs/server_scripts/mahou_neo_vitae_circle_bridge.js").read_text()
-for name in ("iron", "gold", "diamond", "emerald", "quartz"):
+for gem in ("diamond", "emerald"):
+    assert f"neovitae:{gem}_dust" not in bridge
+for name in ("iron", "gold", "quartz"):
     assert f"'neovitae:{name}_dust': 'mahoutsukai:powdered_{name}'" in bridge
 for required in ("UseItemOnBlockEvent", "mahoutsukai:mahoujin",
                  "originalHeld.shrink(1)", "player.setItemInHand(hand, originalHeld)",
