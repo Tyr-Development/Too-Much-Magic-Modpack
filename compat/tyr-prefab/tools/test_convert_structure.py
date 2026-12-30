@@ -108,7 +108,7 @@ class StarterKitTests(unittest.TestCase):
                     self.assertEqual(tag["color"], color)
                     self.assertEqual(set(tag), {"id", "color", "x", "y", "z"})
 
-    def test_equipment_is_the_only_change_to_frozen_houses(self):
+    def test_frozen_houses_after_removing_equipment_windows_and_entrances(self):
         """Undo only the declared additions and recover the original BUG-059 digests."""
         import json
         import sys
@@ -165,7 +165,7 @@ class StarterKitTests(unittest.TestCase):
                     else:
                         tile["entityNBTData"] = data.snbt(compact=True)
                 original = frozen["tmm:" + name]
-                self.assertEqual(preserved_content_digest(asset, original.get("original_windows")),
+                self.assertEqual(preserved_content_digest(asset, original.get("original_windows"), name),
                                  original["preserved_content_sha256"])
 
     def test_missing_or_occupied_container_rejected(self):

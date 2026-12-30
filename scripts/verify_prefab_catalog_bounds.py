@@ -10,12 +10,14 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'compat/tyr-prefab/tools'))
 from native_geometry import validate_construction_bounds
+from entrances import fit_entrances
 
 
-def preserved_content_digest(asset, original_windows=()):
+def preserved_content_digest(asset, original_windows=(), house_id=None):
     # Undo only the approved palette substitutions in original block order.
     # Existing lit Crystalix (Summoner's Lodge) has its own authored properties.
     value=copy.deepcopy(asset)
+    fit_entrances(value, house_id, undo=True)
     if original_windows:
         names = (name for name, count in original_windows for _ in range(count))
         colored = [{"name": "transparent", "value": "false"}]
@@ -64,7 +66,8 @@ def verify(root=ROOT):
             raise ValueError('Catalog asset digest differs: '+row['id'])
         asset=json.loads(gzip.decompress(raw))
         frozen=baseline['houses'][row['id']]
-        if preserved_content_digest(asset, frozen.get("original_windows"))!=frozen.get('equipped_content_sha256', frozen['preserved_content_sha256']):
+        digest = preserved_content_digest(asset, frozen.get("original_windows"), row["id"].removeprefix("tmm:"))
+        if digest != frozen.get('equipped_content_sha256', frozen['preserved_content_sha256']):
             raise ValueError('BUG-059 authored content changed: '+row['id'])
         metadata={key:value for key,value in row.items() if key!='sha256'}
         if metadata!=frozen['metadata']:
