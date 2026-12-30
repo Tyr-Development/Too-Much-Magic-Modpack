@@ -1,0 +1,8 @@
+_version = 6
+
+[client.advanced.graphics.quality]
+lodChunkRenderDistanceRadius = 128
+
+# Build LODs from explored terrain without scheduling distant world generation.
+[common.worldGenerator]
+generatorPlan = "DISABLED"
