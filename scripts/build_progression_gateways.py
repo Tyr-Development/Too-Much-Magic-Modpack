@@ -18,6 +18,50 @@ MANIFEST = ROOT / "manifest/gateway_required_mobs.json"
 ID = re.compile(r"^[a-z0-9_.-]+:[a-z0-9_./-]+$")
 
 
+CASTER_LOOT = "kubejs/data/tmm/loot_table/gateways"
+CASTER_REWARD = "reward.tmm.caster_supplies"
+
+
+def scroll_pool(rolls, school=None):
+    # Let Iron's populate real scroll components and enforce its loot exclusions.
+    spell = {"function": "irons_spellbooks:randomize_spell",
+             "quality": {"min": 0.0, "max": 1.0}}
+    if school:
+        spell["spell_filter"] = {"school": "irons_spellbooks:" + school}
+    return {"rolls": rolls, "entries": [{"type": "minecraft:item",
+            "name": "irons_spellbooks:scroll", "functions": [spell]}]}
+
+
+def completion_loot():
+    ink = {"rolls": {"type": "minecraft:uniform", "min": 16, "max": 24},
+           "entries": [{"type": "minecraft:item", "weight": weight,
+                        "name": "irons_spellbooks:" + tier + "_ink"}
+                       for tier, weight in (("common", 55), ("uncommon", 28),
+                                            ("rare", 12), ("epic", 4), ("legendary", 1))]}
+    runes = {"rolls": 3, "entries": [{"type": "minecraft:item",
+                                      "name": "irons_spellbooks:blank_rune"}]}
+    return {"type": "minecraft:chest", "pools": [ink, runes, scroll_pool(1)]}
+
+
+def caster_encounter(gate, school, files):
+    for level, wave in enumerate(gate["waves"][1:], 1):
+        wave["max_wave_time"] += 800 * level
+        wave["modifiers"] = [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health",
+             "operation": "add_multiplied_total", "value": 0.5 * level},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:resistance",
+             "amplifier": level - 1, "visible": True}}]
+    # Keep the shared supplies and themed scrolls in one completion reward.
+    name = "mob_caster_" + school
+    pools = [{"rolls": 1, "entries": [{"type": "minecraft:loot_table",
+                                      "value": "tmm:gateways/mob_caster_supplies"}]},
+             scroll_pool(2, None if school == "any" else school)]
+    files[f"{CASTER_LOOT}/{name}.json"] = json.dumps(
+        {"type": "minecraft:chest", "pools": pools}, indent=2) + "\n"
+    gate["rewards"].append({"type": "gateways:loot_table",
+                            "loot_table": "tmm:gateways/" + name, "desc": CASTER_REWARD})
+
+
 def render(manifest: dict) -> dict[str, str]:
     assert manifest["gateway_mod"] == "GatewaysToEternity-1.21.1-5.1.0"
     targets = manifest["targets"]
@@ -66,6 +110,9 @@ def render(manifest: dict) -> dict[str, str]:
                 for i, count in enumerate(n)],
             "rewards": rewards,
             "failures": []}
+        if "scroll_school" in t:
+            assert t["family"] == "irons" and not friendly
+            caster_encounter(definition, t["scroll_school"], files)
         recipe = {
             "type": "gateways:gate_recipe", "group": "tmm_progression_mobs",
             "pattern": [" C ", "SMS", " E "],
@@ -79,6 +126,8 @@ def render(manifest: dict) -> dict[str, str]:
         files[f"kubejs/data/tmm/gateways/{rid}.json"] = json.dumps(definition, indent=2) + "\n"
         files[f"kubejs/data/tmm/recipe/gateways/{rid}.json"] = json.dumps(recipe, indent=2) + "\n"
         lang[gateway.replace(":", ".")] = t["display_name"] + " Encounter"
+    files[f"{CASTER_LOOT}/mob_caster_supplies.json"] = json.dumps(completion_loot(), indent=2) + "\n"
+    lang[CASTER_REWARD] = "16–24 inks, 3 blank runestones and 3 spell scrolls"
     files["kubejs/assets/tmm/lang/en_us.json"] = json.dumps(lang, indent=2) + "\n"
     return files
 
@@ -89,7 +138,7 @@ def main():
     args = ap.parse_args()
     expected = render(json.loads(MANIFEST.read_text(encoding="utf-8")))
     existing = [p.relative_to(ROOT).as_posix() for prefix in (
-        "kubejs/data/tmm/gateways", "kubejs/data/tmm/recipe/gateways")
+        "kubejs/data/tmm/gateways", "kubejs/data/tmm/recipe/gateways", CASTER_LOOT)
         for p in (ROOT / prefix).glob("mob_*.json")]
     if args.write:
         for old in existing:
@@ -104,7 +153,7 @@ def main():
                 conflicts = {k for k, v in incoming.items() if k in current and current[k] != v}
                 assert not conflicts, "Conflicting shared locale keys: " + ", ".join(sorted(conflicts))
                 current.update(incoming)
-                content = json.dumps(current, indent=2, sort_keys=True) + "\n"
+                content = json.dumps(current, indent=2, ensure_ascii=False) + "\n"
             p.write_text(content, encoding="utf-8")
         print(f"WROTE {len(expected)} files; shared locale keys merged; run packwiz refresh and runtime QA")
     else:
