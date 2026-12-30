@@ -267,7 +267,8 @@ def generate(facts, values, policy, template, gem_variants=()):
             elif ns in blocked_namespaces:
                 reason = "component_review"
             elif direction == "SELL" and (is_raw_metal(item, tags, policy)
-                    or "c:ores" in tags or "c:foods/cooked_meat" in tags
+                    or item in policy["ore_family_overrides"] or "c:ores" in tags
+                    or any(t.startswith("c:ores/") for t in tags) or "c:foods/cooked_meat" in tags
                     or "c:foods/cooked_fish" in tags or path.startswith("cooked_")):
                 reason = "excluded"
             elif direction == "BUY" and item in ("forbidden_arcanus:stella_arcanum",
@@ -300,7 +301,8 @@ def generate(facts, values, policy, template, gem_variants=()):
             if reason is None:
                 unit = values.get(item, 0)
                 direct = policy["direct_ores"].get(record.get("ore_family"))
-                if direct and (not unit or 2 * unit != 3 * direct["base_yield_twice"] * values.get(direct["drop"], 0)):
+                if direct and (not unit or 2 * unit != direct["multiplier"] * direct["base_yield_twice"]
+                               * values.get(direct["drop"], 0)):
                     reason = "ore_appraisal_mismatch"
                     result = None
                 elif direction == "BUY" and item == "minecraft:arrow":
