@@ -413,6 +413,7 @@ class ProvisionalShopTest(unittest.TestCase):
                               if e["item"]["item"] == item], wanted)
 
     def test_protected_plants_stay_off_market_and_shop(self):
+        from preview_market_quotes import EXCLUDED
         # #1093 protects native first acquisition, including non-seed IDs.
         protected = {
             "pastel:glistering_melon_seeds", "pastel:doombloom_seed",
@@ -431,6 +432,7 @@ class ProvisionalShopTest(unittest.TestCase):
                 market.add(offer["result"]["item"])
         self.assertIn("farm_and_charm:barley_seeds", market)
         self.assertIn("herbalbrews:tea_blossom", market)
+        self.assertEqual(EXCLUDED, protected)
         self.assertFalse((stock | market) & protected)
 
     def test_ore_lots_and_refined_settlement(self):

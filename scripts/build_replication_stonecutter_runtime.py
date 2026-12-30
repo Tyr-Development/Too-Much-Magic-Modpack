@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import gzip
 import hashlib
 import json
 import math
@@ -16,8 +15,10 @@ from zipfile import ZipFile
 
 if __package__:
     from . import build_replication_stonecutter_catalog as catalog
+    from .registry_observations import read_json
 else:
     import build_replication_stonecutter_catalog as catalog
+    from registry_observations import read_json
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "kubejs/data"
@@ -31,24 +32,6 @@ EARTH = [{"type": "replication:earth", "amount": 2.0}]
 CANONICAL = "tmm:replication/stonecutter_outputs"
 NATIVE_TAGS = catalog.TAG_NAMES
 ITEM_ID = re.compile(r"^[a-z0-9_.-]+:[a-z0-9_./-]+$")
-
-
-def unique_fields(pairs):
-    result = {}
-    for key, value in pairs:
-        if key in result:
-            raise ValueError(f"Duplicate JSON field {key}")
-        result[key] = value
-    return result
-
-
-def read_json(path):
-    opener = gzip.open if path.suffix == ".gz" else open
-    with opener(path, "rt", encoding="utf-8") as handle:
-        result = json.load(handle, object_pairs_hook=unique_fields)
-    if not isinstance(result, dict):
-        raise ValueError(f"Expected an object in {path.name}")
-    return result
 
 
 def valid_id(value):
