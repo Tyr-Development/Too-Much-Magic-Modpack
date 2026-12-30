@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const code = fs.readFileSync(path.join(__dirname, '../scripts/qa-surveys/server_scripts/tmm_registry_capture.js'), 'utf8');
 
-function harness(count=300, enabled=true) {
+function harness(count=300, enabled=true, recipes=[]) {
   let ticks, command, permission=true, gets=0, now=1000;
   const files=new Map(), messages=[];
   const list = array => ({forEach:fn=>array.forEach(fn),iterator:()=>{
@@ -25,12 +25,13 @@ function harness(count=300, enabled=true) {
     getEquipmentSlot:()=>{throw Error('Use stack extension');},getMaterial:()=>{throw Error('Not armor');}};
   const registry={entrySet:()=>list(Array.from({length:count},(_,i)=>entry('test:gold_tool_'+i,value))),
     wrapAsHolder:()=>({tags:()=>list([{location:()=> 'minecraft:enchantable/durability'}])})};
-  const R={REGISTRY:{entrySet:()=>list([entry('minecraft:item',registry)])}};
+  const R={RECIPE_TYPE:{getKey:x=>x},ITEM:{getKey:x=>x},REGISTRY:{entrySet:()=>list([entry('minecraft:item',registry)])}};
   const server={registryAccess:()=>({registries:()=>list([])}),
-    reloadableRegistries:()=>({getKeys:()=>list([])}),getRecipeManager:()=>({getRecipes:()=>list([])})};
+    reloadableRegistries:()=>({getKeys:()=>list([])}),getRecipeManager:()=>({getRecipes:()=>list(recipes)})};
   const source={getServer:()=>server,hasPermission:()=>permission,
     sendSuccess:text=>{assert.notEqual(typeof text,'function');messages.push(text);},sendFailure:text=>messages.push(text)};
   const types={
+    'com.buuz135.replication.recipe.MatterValueRecipe':{CODEC:{codec:()=>codec}},
     'net.minecraft.commands.Commands':{literal:()=>({requires(fn){this.gate=fn;return this;},executes(fn){this.fn=fn;return this;}})},
     'net.minecraft.core.registries.BuiltInRegistries':R,
     'net.minecraft.resources.RegistryOps':{create:()=>({})},'com.mojang.serialization.JsonOps':{INSTANCE:{}},
@@ -89,4 +90,24 @@ test('opt-in and permission gates stop work and retain completed partial rows',(
 test('cooperative time budget yields before the row limit',()=>{
   const h=harness(5000);h.start();h.clockStep(1);h.tick();
   assert.ok(h.gets()>0);assert.ok(h.gets()<64);
+});
+
+test('only Replication matter rows encode the dedicated payload, including empty results',()=>{
+  const recipe=(type,item,count,payload)=>({
+    id:()=>type+'/test',
+    value:()=>({getType:()=>type,json:payload,
+      'getResultItem(net.minecraft.core.HolderLookup$Provider)':()=>({getItem:()=>item,getCount:()=>count})})
+  });
+  const anchor={input:{tag:'c:stones'},matter:[{type:'replication:earth',amount:2}]};
+  const h=harness(1,true,[
+    recipe('replication:matter_value','minecraft:air',0,anchor),
+    recipe('minecraft:stonecutting','minecraft:stone_stairs',1,{})
+  ]);
+  h.start();h.tick();
+  const [,a,s]=h.files.get('kubejs/export/tmm-registry-captures/1000/0.json');
+  assert.deepEqual(a.value.result_summary.value,{id:'minecraft:air',count:0});
+  assert.deepEqual(JSON.parse(a.value.matter_payload.raw_json),anchor);
+  assert.equal(s.value.matter_payload,undefined);
+  assert.equal(s.value.result_summary.value.id,'minecraft:stone_stairs');
+  assert.equal(s.value.native_value.status,'unknown');
 });

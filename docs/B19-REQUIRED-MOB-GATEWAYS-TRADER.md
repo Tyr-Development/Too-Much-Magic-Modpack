@@ -1,5 +1,8 @@
 # B19 — Renewable progression-mob Gateways and wandering trader policy
 
+See the [current 19-encounter reward audit](qa/GATEWAY-REWARDS-1219.md) for the #1231 caster pilot, #318 parchment, rabbit exceptions and Looting comparisons. The original staging notes below predate these changes.
+
+
 **Status:** 17 source-backed Gateways JSONs + 17 native Gateways crafting recipes + en_us Gate Pearl names staged in an independent PR against test/full-integration. Gateways 1.21.1-5.1.0, Minecraft 1.21.1 NeoForge. **Static source work only; no in-game boot, entity registry, crafting, loot or wave test.**
 
 ## Scope
