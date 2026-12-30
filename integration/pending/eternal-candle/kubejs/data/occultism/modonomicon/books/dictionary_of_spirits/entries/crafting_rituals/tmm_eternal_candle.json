@@ -1,0 +1,52 @@
+{
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "category": "crafting_rituals",
+  "condition": {
+    "type": "modonomicon:entry_read",
+    "entry_id": "pentacles/craft_foliot"
+  },
+  "description": "book.tmm.eternal_candle.description",
+  "hide_while_locked": false,
+  "icon": {
+    "item": "hexerei:candle"
+  },
+  "name": "book.tmm.eternal_candle.name",
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "hexerei:candle"
+      },
+      "text": "book.tmm.eternal_candle.spotlight",
+      "title": ""
+    },
+    {
+      "type": "occultism:ritual_recipe",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "recipe_id_1": "tmm:ritual/eternal_candle",
+      "text": "book.tmm.eternal_candle.recipe",
+      "title1": "",
+      "title2": ""
+    }
+  ],
+  "parents": [
+    {
+      "draw_arrow": true,
+      "entry": "crafting_rituals/overview",
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "show_when_any_parent_unlocked": false,
+  "sort_number": 50,
+  "x": -12,
+  "y": 4
+}
