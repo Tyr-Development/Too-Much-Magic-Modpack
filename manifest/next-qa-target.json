@@ -309,27 +309,27 @@
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Immutable v0.3.0 verified with the coupled #1153 Library and consumer selection.",
+      "reason": "Verified 0.4.0 supplies shared damage attribution on both sides and satisfies Economy’s existing minimum.",
       "side": "both",
-      "filename": "tyr_library-0.3.0.jar",
-      "supersedes": "tyr_library-0.2.1.jar",
+      "filename": "tyr_library-0.4.0.jar",
+      "supersedes": "tyr_library-0.3.0.jar",
       "requires": [],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
-      "hash": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8234792291",
+      "hash": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54"
     },
     "tyr_progression": {
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Verified immutable v0.1.8-dev with the #221 tick changes and main-hand updates. Keep Library 0.3.0.",
+      "reason": "Verified 0.1.11-dev uses Library 0.4.0 for damage attribution. Match builds for Hunter, challenge HUD and path updates.",
       "side": "both",
-      "filename": "tyr_progression-0.1.8-dev.jar",
-      "supersedes": "tyr_progression-0.1.7-dev.jar",
+      "filename": "tyr_progression-0.1.11-dev.jar",
+      "supersedes": "tyr_progression-0.1.8-dev.jar",
       "requires": [
         "tyr_library"
       ],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8016407251",
-      "hash": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8234792291",
+      "hash": "a7ee8556eb5840b7a59ebfac6d7f26346afbf7eeef0bc69b590fbe2c2df298da"
     },
     "tmm_economy": {
       "issue": 431,
@@ -364,15 +364,16 @@
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Verified v0.1.2-dev and exact native Iron’s Spells lock. Test in conjunction with the #1129 script.",
+      "reason": "Verified 0.1.3-dev uses shared attribution with Progression. Keep the exact native Iron’s Spells lock and #1129 stock script.",
       "side": "both",
-      "filename": "traders_vengeance-0.1.2-dev.jar",
-      "supersedes": "traders_vengeance-0.1.1-dev.jar",
-      "hash": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+      "filename": "traders_vengeance-0.1.3-dev.jar",
+      "supersedes": "traders_vengeance-0.1.2-dev.jar",
+      "hash": "9c8d3115fe085d05b1d40487c23c4e671929b6bca580a0b6d2fbc59021139044",
       "requires": [
-        "irons-spells"
+        "irons-spells",
+        "tyr_library"
       ],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8234792291"
     }
   },
   "required_mod_ids": [
@@ -828,7 +829,8 @@
     "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate.",
     "December 23 · OpenGL 4.3+ required for QA clients. Include Gleam on the client only. Include Streams with Lithosphere and Magical Psi Revival with its recipes on both sides. Enable Utilities pearl ticket suppression with Vanilla Backport and Platform. Recheck all combined behavior on a fresh world.",
     "December 23 #1164 · Temporarily disable Safe Spawn after repeated search timeouts on Lithosphere. Use vanilla initial spawn selection without frozen-ocean guarantees. Retain Utilities and all other compatibility settings.",
-    "Progression 0.1.8-dev replaces 0.1.7-dev for #431. Check armor and spectator transitions, pets, regeneration, ritual timing, HUD updates and weapon swaps. Keep Safe Spawn disabled per #1164."
+    "Progression 0.1.8-dev replaces 0.1.7-dev for #431. Check armor and spectator transitions, pets, regeneration, ritual timing, HUD updates and weapon swaps. Keep Safe Spawn disabled per #1164.",
+    "2026-12-30 #431 · Select Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev with Library 0.4.0 on both sides. Keep Economy at 0.1.5-dev. Leave Safe Spawn disabled per #1164. Check direct and attributed damage, Hunter brewing and HUD refresh in game."
   ],
   "safe_spawn_enabled": false
 }
