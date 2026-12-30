@@ -8,14 +8,13 @@ import argparse
 import base64
 import binascii
 import re
-import hashlib
 import json
 from fractions import Fraction
 from pathlib import Path
 from uuid import UUID, uuid5
 
 from audit_emc_coverage import items, emc_values
-from audit_emc_snapshot import validate
+from audit_emc_snapshot import validate, shop_payload
 from emc_quote_units import runtime_currency_policy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -375,27 +374,10 @@ def generate(facts, values, policy, template, gem_variants=()):
 
 
 def load_snapshot(path, expected_sha):
-    report = validate(path, expected_sha)
-    fact_file = path / "shop-items.json"
-    raw = fact_file.read_bytes()
+    report = validate(path, expected_sha, include_food=False)
     meta = json.loads((path / "metadata.json").read_text())
-    if hashlib.sha256(raw).hexdigest() != meta.get("shop_items_sha256"):
-        raise ValueError("Shop facts missing or digest mismatch; recapture augmented #47 export")
-    payload = json.loads(raw)
-    if (payload.get("schema_version") != 2
-        or payload.get("source_sha_label") != report["source_sha_label"]
-        or payload.get("projecte_map_generation") != report["projecte_map_generation"]):
-        raise ValueError("Shop facts are not from this EMC snapshot")
+    payload = shop_payload(path, meta, report, items(path / "items.json"))
     facts = payload["items"]
-    if set(facts) != items(path / "items.json"):
-        raise ValueError("Shop fact registry differs from EMC snapshot")
-    for key, row in facts.items():
-        if (type(row.get("max_stack")) is not int or row["max_stack"] < 1
-            or type(row.get("food")) is not bool or type(row.get("spawn_egg")) is not bool
-            or type(row.get("block_item")) is not bool or type(row.get("relic_template")) is not bool
-            or not isinstance(row.get("tags"), list)
-            or any(not isinstance(t, str) or ":" not in t for t in row["tags"])):
-            raise ValueError("Invalid shop facts: " + key)
     variants = validate_gem_variants(payload.get("gem_variants"), payload.get("gem_provider"))
     if variants and "apotheosis:gem" not in facts:
         raise ValueError("Gem variants absent from same registry snapshot")

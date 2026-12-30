@@ -11,7 +11,6 @@ If JSON keys use NSS 'item|minecraft:stick', normalize that prefix.
 from __future__ import annotations
 
 import argparse
-import collections
 import json
 from pathlib import Path
 
@@ -80,9 +79,23 @@ def policy_exclusions(policy: dict) -> set[str]:
     return set(tiny) | protected
 
 
-def analyze(registry: set[str], emc: dict[str, int], exclusions: set[str], protected: set[str]) -> dict:
+def analyze(registry: set[str], emc: dict[str, int], exclusions: set[str], protected: set[str],
+            policy: dict | None = None) -> dict:
     if not protected <= exclusions:
         raise ValueError("Non-transmutable items must be explicit coverage exceptions")
+    if any(type(value) is not int or value < 0 for value in emc.values()):
+        raise ValueError("EMC must be a non-negative integer")
+    zero = sorted(item for item in registry if emc.get(item) == 0)
+    absent = sorted(registry - emc.keys())
+    categories = {item: key for key, ids in (policy or {}).items() if key.endswith("_exceptions")
+                  for item in ids if item in exclusions}
+    flags = []
+    for state, ids in (("mapped_zero", zero), ("unmapped", absent)):
+        for item in ids:
+            reason = ("non_transmutable" if item in protected else
+                      "approved_tiny" if item in exclusions else "unresolved")
+            flags.append({"id": item, "namespace": item.split(":")[0], "state": state,
+                          "reason": reason, "policy_key": categories.get(item)})
     priced_protected = sorted(id for id in registry & protected if emc.get(id, 0) > 0)
     pending = sorted(id for id in registry - exclusions if emc.get(id, 0) == 0)
     tiny = sorted(registry & exclusions)
@@ -104,6 +117,9 @@ def analyze(registry: set[str], emc: dict[str, int], exclusions: set[str], prote
         "goal": "100 percent positive EMC for each actual registered item except explicit cheap exceptions",
         "registry_items": len(registry), "approved_exceptions_in_registry": len(tiny),
         "applicable_items": valid, "positive_items": valid - len(pending),
+        "mapped_zero_ids": zero, "mapped_zero_count": len(zero),
+        "unmapped_ids": absent, "unmapped_count": len(absent),
+        "review_flags": flags, "policy_source": "manifest/emc-coverage-policy.json",
         "missing_count": len(pending),
         "complete": len(pending) == 0 and not priced_protected,
         "positive_non_transmutable_exception_ids": priced_protected,
@@ -124,13 +140,13 @@ def main() -> int:
     if policy.get("schema_version") != 1 or "explicitly_tiny_exceptions" not in policy:
         raise ValueError("Unknown EMC coverage policy")
     exceptions=policy_exclusions(policy)
-    report=analyze(items(a.items),emc_values(a.emc),exceptions,non_transmutable_exclusions(policy))
+    report=analyze(items(a.items),emc_values(a.emc),exceptions,non_transmutable_exclusions(policy),policy)
     if a.output:
         a.output.parent.mkdir(parents=True,exist_ok=True)
         a.output.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({key:report[key] for key in (
       "registry_items","approved_exceptions_in_registry","applicable_items",
-      "positive_items","missing_count","complete"
+      "positive_items","mapped_zero_count","unmapped_count","missing_count","complete"
     )},indent=2))
     if report["missing_count"]:
         print("FIRST MISSING:",", ".join(report["missing_ids"][:30]))
