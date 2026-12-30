@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "corail_tombstone"
-	group: "544D103000000000"
+	group: "544D105000000000"
 	icon: { id: "tombstone:grave_dust" }
 	id: "544D8C0A01000000"
 	images: [
@@ -29,7 +29,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 26
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -54,7 +54,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A05000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A06000002", type: "item", item: { id: "minecraft:oxeye_daisy", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C0A06000002", type: "item", item: { id: "tombstone:dark_marble", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -70,7 +70,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A05000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A06000003", type: "item", item: { id: "minecraft:gray_candle", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C0A06000003", type: "item", item: { id: "tombstone:grave_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -100,7 +100,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A05000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A06000005", type: "item", item: { id: "furniture:spruce_clock", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0A06000005", type: "item", item: { id: "tombstone:white_marble", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -116,7 +116,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A05000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A06000006", type: "item", item: { id: "minecraft:gray_dye", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C0A06000006", type: "item", item: { id: "tombstone:grave_plate", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -192,7 +192,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A0500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A0600000B", type: "item", item: { id: "minecraft:gray_wool", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C0A0600000B", type: "item", item: { id: "tombstone:blue_marble", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -222,7 +222,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A0500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A0600000D", type: "item", item: { id: "minecraft:bone_block", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C0A0600000D", type: "item", item: { id: "tombstone:green_marble", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -237,7 +237,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A0500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A0600000E", type: "item", item: { id: "minecraft:rotten_flesh", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C0A0600000E", type: "item", item: { id: "tombstone:dark_marble", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -253,7 +253,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A0500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A0600000F", type: "item", item: { id: "minecraft:pink_tulip", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C0A0600000F", type: "item", item: { id: "tombstone:grave_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -268,7 +268,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A05000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A06000010", type: "item", item: { id: "minecraft:purple_dye", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C0A06000010", type: "item", item: { id: "tombstone:white_marble", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -283,7 +283,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0A05000011", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0A06000011", type: "item", item: { id: "minecraft:pink_banner", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0A06000011", type: "item", item: { id: "tombstone:grave_plate", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [

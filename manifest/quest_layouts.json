@@ -3,8 +3,8 @@
   "source": "scripts/rebuild_quest_ui.py",
   "source_of_titles": "manifest/quest_content.json and manifest/quest_content_resolved.json",
   "notes": "Stable signed IDs and authored quest positions. Client rendering pending.",
-  "quest_count": 1161,
-  "chapters": 61,
+  "quest_count": 1356,
+  "chapters": 75,
   "positions": [
     {
       "quest_id": "544D301000100001",
@@ -16,11 +16,101 @@
       "authored": true
     },
     {
+      "quest_id": "544D301000110001",
+      "chapter": "Information",
+      "position": [
+        -4,
+        -11
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D309000100001",
+      "chapter": "Information",
+      "position": [
+        11,
+        -2
+      ],
+      "authored": true
+    },
+    {
       "quest_id": "544D502000200000",
       "chapter": "Information",
       "position": [
         -8,
         -6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D502000800000",
+      "chapter": "Information",
+      "position": [
+        0,
+        -2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D502001000000",
+      "chapter": "Information",
+      "position": [
+        -8,
+        -2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000D00000",
+      "chapter": "Information",
+      "position": [
+        -12,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000E00000",
+      "chapter": "Information",
+      "position": [
+        -4,
+        6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501000F00000",
+      "chapter": "Information",
+      "position": [
+        -8,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501001100000",
+      "chapter": "Information",
+      "position": [
+        -4,
+        10
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501001200000",
+      "chapter": "Information",
+      "position": [
+        0,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D502001500000",
+      "chapter": "Information",
+      "position": [
+        -12,
+        -11
       ],
       "authored": true
     },
@@ -52,28 +142,10 @@
       "authored": true
     },
     {
-      "quest_id": "544D502001000000",
-      "chapter": "Information",
-      "position": [
-        -8,
-        -2
-      ],
-      "authored": true
-    },
-    {
       "quest_id": "544D820100000004",
       "chapter": "Information",
       "position": [
         -4,
-        -2
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D502000800000",
-      "chapter": "Information",
-      "position": [
-        0,
         -2
       ],
       "authored": true
@@ -133,24 +205,6 @@
       "authored": true
     },
     {
-      "quest_id": "544D309000100001",
-      "chapter": "Information",
-      "position": [
-        11,
-        -2
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D502001500000",
-      "chapter": "Information",
-      "position": [
-        -12,
-        -11
-      ],
-      "authored": true
-    },
-    {
       "quest_id": "544D82010000000B",
       "chapter": "Information",
       "position": [
@@ -160,56 +214,11 @@
       "authored": true
     },
     {
-      "quest_id": "544D301000110001",
+      "quest_id": "544DE00700040001",
       "chapter": "Information",
       "position": [
-        -4,
-        -11
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000D00000",
-      "chapter": "Information",
-      "position": [
-        -12,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000E00000",
-      "chapter": "Information",
-      "position": [
-        -4,
+        4,
         6
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000F00000",
-      "chapter": "Information",
-      "position": [
-        -8,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501001200000",
-      "chapter": "Information",
-      "position": [
-        0,
-        8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501001100000",
-      "chapter": "Information",
-      "position": [
-        -4,
-        10
       ],
       "authored": true
     },
@@ -484,200 +493,335 @@
       "authored": true
     },
     {
-      "quest_id": "544D301000300001",
-      "chapter": "Food & Fishing",
+      "quest_id": "544DE00400020001",
+      "chapter": "Tips & Tricks",
       "position": [
-        -4,
-        1
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000200000",
-      "chapter": "Food & Fishing",
-      "position": [
-        0,
-        -7
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000300000",
-      "chapter": "Food & Fishing",
-      "position": [
-        3,
-        -7
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000400000",
-      "chapter": "Food & Fishing",
-      "position": [
-        6,
-        -7
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000500000",
-      "chapter": "Food & Fishing",
-      "position": [
-        0,
-        -3
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000600000",
-      "chapter": "Food & Fishing",
-      "position": [
-        0,
-        1
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000700000",
-      "chapter": "Food & Fishing",
-      "position": [
-        0,
-        5
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000800000",
-      "chapter": "Food & Fishing",
-      "position": [
-        3,
-        5
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000900000",
-      "chapter": "Food & Fishing",
-      "position": [
-        0,
-        11
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D503000A00000",
-      "chapter": "Food & Fishing",
-      "position": [
-        3,
+        -12,
         8
       ],
       "authored": true
     },
     {
-      "quest_id": "544D503000B00000",
-      "chapter": "Food & Fishing",
+      "quest_id": "544DE00400030001",
+      "chapter": "Tips & Tricks",
       "position": [
-        3,
-        14
+        -8,
+        12
       ],
       "authored": true
     },
     {
-      "quest_id": "544D503000C00000",
-      "chapter": "Food & Fishing",
+      "quest_id": "544DE00700010001",
+      "chapter": "Tips & Tricks",
       "position": [
-        3,
-        11
+        -12,
+        -8
       ],
       "authored": true
     },
     {
-      "quest_id": "544D503000D00000",
-      "chapter": "Food & Fishing",
+      "quest_id": "544DE00700020001",
+      "chapter": "Tips & Tricks",
       "position": [
-        6,
-        11
+        -16,
+        -8
       ],
       "authored": true
     },
     {
-      "quest_id": "544D503000E00000",
-      "chapter": "Food & Fishing",
+      "quest_id": "544DE00700030001",
+      "chapter": "Tips & Tricks",
       "position": [
-        9,
-        11
+        12,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D301000300001",
+      "chapter": "Food & Cooking",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000200000",
+      "chapter": "Food & Cooking",
+      "position": [
+        4,
+        -14.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000300000",
+      "chapter": "Food & Cooking",
+      "position": [
+        8,
+        -14.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000400000",
+      "chapter": "Food & Cooking",
+      "position": [
+        12,
+        -14.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000500000",
+      "chapter": "Food & Cooking",
+      "position": [
+        4,
+        -5.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000600000",
+      "chapter": "Food & Cooking",
+      "position": [
+        4,
+        4.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000700000",
+      "chapter": "Food & Cooking",
+      "position": [
+        4,
+        14.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000800000",
+      "chapter": "Food & Cooking",
+      "position": [
+        8,
+        14.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503000F00000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        6,
-        1
+        12,
+        4.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001000000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        9,
-        -7
+        16,
+        -19.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001100000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        12,
-        -7
+        20,
+        -23.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001200000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        6,
-        -3
+        16,
+        -9.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001300000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        3,
-        1
+        8,
+        4.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001400000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        3,
-        -3
+        8,
+        -5.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001500000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        15,
-        -7
+        24,
+        -25.5
       ],
       "authored": true
     },
     {
       "quest_id": "544D503001600000",
-      "chapter": "Food & Fishing",
+      "chapter": "Food & Cooking",
       "position": [
-        18,
-        -7
+        28,
+        -25.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500100001",
+      "chapter": "Food & Cooking",
+      "position": [
+        24,
+        -21.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500110001",
+      "chapter": "Food & Cooking",
+      "position": [
+        32,
+        -25.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500120001",
+      "chapter": "Food & Cooking",
+      "position": [
+        20,
+        -15.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500130001",
+      "chapter": "Food & Cooking",
+      "position": [
+        24,
+        -15.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500140001",
+      "chapter": "Food & Cooking",
+      "position": [
+        28,
+        -15.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500150001",
+      "chapter": "Food & Cooking",
+      "position": [
+        32,
+        -17.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500160001",
+      "chapter": "Food & Cooking",
+      "position": [
+        36,
+        -17.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500170001",
+      "chapter": "Food & Cooking",
+      "position": [
+        32,
+        -13.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500180001",
+      "chapter": "Food & Cooking",
+      "position": [
+        40,
+        -17.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500190001",
+      "chapter": "Food & Cooking",
+      "position": [
+        44,
+        -17.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005001A0001",
+      "chapter": "Food & Cooking",
+      "position": [
+        48,
+        -17.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005001B0001",
+      "chapter": "Food & Cooking",
+      "position": [
+        16,
+        4.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005001C0001",
+      "chapter": "Food & Cooking",
+      "position": [
+        20,
+        -1.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005001D0001",
+      "chapter": "Food & Cooking",
+      "position": [
+        20,
+        2.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005001E0001",
+      "chapter": "Food & Cooking",
+      "position": [
+        20,
+        6.5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005001F0001",
+      "chapter": "Food & Cooking",
+      "position": [
+        20,
+        10.5
       ],
       "authored": true
     },
@@ -686,7 +830,7 @@
       "chapter": "Alcohol is Magic",
       "position": [
         0,
-        0
+        0.0
       ],
       "authored": true
     },
@@ -694,8 +838,8 @@
       "quest_id": "21C1000000000002",
       "chapter": "Alcohol is Magic",
       "position": [
-        3,
-        0
+        4,
+        -12.0
       ],
       "authored": true
     },
@@ -703,8 +847,8 @@
       "quest_id": "21C1000000000003",
       "chapter": "Alcohol is Magic",
       "position": [
-        6,
-        0
+        8,
+        -20.0
       ],
       "authored": true
     },
@@ -712,8 +856,8 @@
       "quest_id": "21C1000000000004",
       "chapter": "Alcohol is Magic",
       "position": [
-        9,
-        0
+        12,
+        -20.0
       ],
       "authored": true
     },
@@ -721,8 +865,8 @@
       "quest_id": "21C1000000000005",
       "chapter": "Alcohol is Magic",
       "position": [
-        12,
-        0
+        16,
+        -20.0
       ],
       "authored": true
     },
@@ -730,8 +874,8 @@
       "quest_id": "21C1000000000006",
       "chapter": "Alcohol is Magic",
       "position": [
-        15,
-        0
+        20,
+        -26.0
       ],
       "authored": true
     },
@@ -739,8 +883,8 @@
       "quest_id": "21C1000000000007",
       "chapter": "Alcohol is Magic",
       "position": [
-        15,
-        4
+        20,
+        -22.0
       ],
       "authored": true
     },
@@ -748,8 +892,8 @@
       "quest_id": "21C1000000000008",
       "chapter": "Alcohol is Magic",
       "position": [
-        15,
-        8
+        20,
+        -18.0
       ],
       "authored": true
     },
@@ -757,8 +901,8 @@
       "quest_id": "21C1000000000009",
       "chapter": "Alcohol is Magic",
       "position": [
-        18,
-        4
+        20,
+        -14.0
       ],
       "authored": true
     },
@@ -766,8 +910,8 @@
       "quest_id": "21C100000000000A",
       "chapter": "Alcohol is Magic",
       "position": [
-        3,
-        6
+        8,
+        -10.0
       ],
       "authored": true
     },
@@ -775,8 +919,8 @@
       "quest_id": "21C100000000000B",
       "chapter": "Alcohol is Magic",
       "position": [
-        6,
-        6
+        12,
+        -10.0
       ],
       "authored": true
     },
@@ -784,8 +928,8 @@
       "quest_id": "21C100000000000C",
       "chapter": "Alcohol is Magic",
       "position": [
-        9,
-        6
+        16,
+        -10.0
       ],
       "authored": true
     },
@@ -793,8 +937,8 @@
       "quest_id": "21C100000000000D",
       "chapter": "Alcohol is Magic",
       "position": [
-        12,
-        6
+        20,
+        -10.0
       ],
       "authored": true
     },
@@ -802,8 +946,8 @@
       "quest_id": "21C100000000000E",
       "chapter": "Alcohol is Magic",
       "position": [
-        3,
-        12
+        8,
+        -4.0
       ],
       "authored": true
     },
@@ -811,8 +955,8 @@
       "quest_id": "21C100000000000F",
       "chapter": "Alcohol is Magic",
       "position": [
-        6,
-        12
+        12,
+        -4.0
       ],
       "authored": true
     },
@@ -820,8 +964,8 @@
       "quest_id": "21C1000000000010",
       "chapter": "Alcohol is Magic",
       "position": [
-        9,
-        12
+        16,
+        -4.0
       ],
       "authored": true
     },
@@ -829,8 +973,8 @@
       "quest_id": "21C1000000000011",
       "chapter": "Alcohol is Magic",
       "position": [
-        12,
-        12
+        20,
+        -4.0
       ],
       "authored": true
     },
@@ -838,8 +982,8 @@
       "quest_id": "21C1000000000012",
       "chapter": "Alcohol is Magic",
       "position": [
-        15,
-        12
+        24,
+        -6.0
       ],
       "authored": true
     },
@@ -847,8 +991,107 @@
       "quest_id": "21C1000000000013",
       "chapter": "Alcohol is Magic",
       "position": [
-        18,
-        12
+        24,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500200001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        4,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500210001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        8,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500220001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        12,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500230001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        16,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500240001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        16,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500250001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        20,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500260001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        4,
+        12.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500270001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        8,
+        12.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500280001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        12,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500290001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        12,
+        14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005002A0001",
+      "chapter": "Alcohol is Magic",
+      "position": [
+        16,
+        10.0
       ],
       "authored": true
     },
@@ -934,29 +1177,11 @@
       "authored": true
     },
     {
-      "quest_id": "544D501001000000",
-      "chapter": "Vanilla",
-      "position": [
-        4,
-        0
-      ],
-      "authored": true
-    },
-    {
       "quest_id": "544D501000B00000",
       "chapter": "Vanilla",
       "position": [
         -4,
         5
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D501000C00000",
-      "chapter": "Vanilla",
-      "position": [
-        -4,
-        9
       ],
       "authored": true
     },
@@ -970,251 +1195,197 @@
       "authored": true
     },
     {
-      "quest_id": "544D302000100001",
-      "chapter": "Road to the Endgame",
+      "quest_id": "544D501000C00000",
+      "chapter": "Vanilla",
       "position": [
-        -18,
+        -4,
+        9
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D501001000000",
+      "chapter": "Vanilla",
+      "position": [
+        4,
         0
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000D00000",
-      "chapter": "Road to the Endgame",
+      "quest_id": "544DE00100010001",
+      "chapter": "Vanilla",
       "position": [
-        -14,
+        9,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100020001",
+      "chapter": "Vanilla",
+      "position": [
+        13,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100030001",
+      "chapter": "Vanilla",
+      "position": [
+        17,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100040001",
+      "chapter": "Vanilla",
+      "position": [
+        21,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100050001",
+      "chapter": "Vanilla",
+      "position": [
+        25,
+        -10
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100060001",
+      "chapter": "Vanilla",
+      "position": [
+        29,
+        -10
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100070001",
+      "chapter": "Vanilla",
+      "position": [
+        33,
+        -10
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100080001",
+      "chapter": "Vanilla",
+      "position": [
+        37,
+        -10
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100090001",
+      "chapter": "Vanilla",
+      "position": [
+        41,
+        -10
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE001000A0001",
+      "chapter": "Vanilla",
+      "position": [
+        25,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE001000B0001",
+      "chapter": "Vanilla",
+      "position": [
+        29,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE001000C0001",
+      "chapter": "Vanilla",
+      "position": [
+        33,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE001000D0001",
+      "chapter": "Vanilla",
+      "position": [
+        37,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE001000E0001",
+      "chapter": "Vanilla",
+      "position": [
+        41,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE001000F0001",
+      "chapter": "Vanilla",
+      "position": [
+        45,
+        -5
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00100100001",
+      "chapter": "Vanilla",
+      "position": [
+        25,
         0
       ],
       "authored": true
     },
     {
-      "quest_id": "544D504000E00000",
-      "chapter": "Road to the Endgame",
+      "quest_id": "544DE00100110001",
+      "chapter": "Vanilla",
       "position": [
-        -14,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504000F00000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -10,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001000000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -6,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001100000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -2,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001200000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        2,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001300000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        6,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001500000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        10,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D504001600000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        14,
-        -8
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D302000200001",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -10,
+        29,
         0
       ],
       "authored": true
     },
     {
-      "quest_id": "544D505000100000",
-      "chapter": "Road to the Endgame",
+      "quest_id": "544DE00100120001",
+      "chapter": "Vanilla",
       "position": [
-        -6,
-        0
+        -4,
+        13
       ],
       "authored": true
     },
     {
-      "quest_id": "544D505000200000",
-      "chapter": "Road to the Endgame",
+      "quest_id": "544DE00100130001",
+      "chapter": "Vanilla",
       "position": [
-        -14,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000300000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -10,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000400000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -6,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000500000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -2,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000600000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        2,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000700000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        6,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000800000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        10,
-        -4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D505000A00000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        2,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D302000300001",
-      "chapter": "Road to the Endgame",
-      "position": [
-        -2,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D506000100000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        6,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D506000200000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        10,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D506000300000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        14,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D506000400000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        18,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D506000500000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        22,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D506000600000",
-      "chapter": "Road to the Endgame",
-      "position": [
-        26,
-        0
+        0,
+        13
       ],
       "authored": true
     },
     {
       "quest_id": "544D504000100000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -15,
         5
@@ -1223,7 +1394,7 @@
     },
     {
       "quest_id": "544D504000200000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -11,
         5
@@ -1232,7 +1403,7 @@
     },
     {
       "quest_id": "544D504000300000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -7,
         5
@@ -1241,7 +1412,7 @@
     },
     {
       "quest_id": "544D504000400000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -3,
         5
@@ -1250,7 +1421,7 @@
     },
     {
       "quest_id": "544D504000500000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -15,
         9
@@ -1259,7 +1430,7 @@
     },
     {
       "quest_id": "544D504000600000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -11,
         9
@@ -1268,7 +1439,7 @@
     },
     {
       "quest_id": "544D504000700000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -7,
         9
@@ -1277,7 +1448,7 @@
     },
     {
       "quest_id": "544D504000800000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         -3,
         9
@@ -1286,7 +1457,7 @@
     },
     {
       "quest_id": "544D504000900000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         3,
         5
@@ -1295,7 +1466,7 @@
     },
     {
       "quest_id": "544D504000A00000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         7,
         5
@@ -1304,7 +1475,7 @@
     },
     {
       "quest_id": "544D504000B00000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         11,
         5
@@ -1313,7 +1484,7 @@
     },
     {
       "quest_id": "544D504000C00000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         15,
         5
@@ -1322,7 +1493,7 @@
     },
     {
       "quest_id": "544D504001700000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         3,
         9
@@ -1331,7 +1502,7 @@
     },
     {
       "quest_id": "544D504001800000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         7,
         9
@@ -1340,7 +1511,7 @@
     },
     {
       "quest_id": "544D504001900000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         11,
         9
@@ -1349,7 +1520,7 @@
     },
     {
       "quest_id": "544D504001A00000",
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "position": [
         15,
         9
@@ -1357,164 +1528,605 @@
       "authored": true
     },
     {
-      "quest_id": "544D302000400001",
-      "chapter": "Skills & Factions",
+      "quest_id": "544D504000D00000",
+      "chapter": "Basic",
       "position": [
-        0,
+        -14,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000E00000",
+      "chapter": "Basic",
+      "position": [
+        -14,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504000F00000",
+      "chapter": "Basic",
+      "position": [
+        -10,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001000000",
+      "chapter": "Basic",
+      "position": [
+        -6,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001100000",
+      "chapter": "Basic",
+      "position": [
+        -2,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001200000",
+      "chapter": "Basic",
+      "position": [
+        2,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001300000",
+      "chapter": "Basic",
+      "position": [
+        6,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001500000",
+      "chapter": "Basic",
+      "position": [
+        10,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D504001600000",
+      "chapter": "Basic",
+      "position": [
+        14,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000200000",
+      "chapter": "Basic",
+      "position": [
+        -14,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000300000",
+      "chapter": "Basic",
+      "position": [
+        -10,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000400000",
+      "chapter": "Basic",
+      "position": [
+        -6,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000500000",
+      "chapter": "Basic",
+      "position": [
+        -2,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000600000",
+      "chapter": "Basic",
+      "position": [
+        2,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000700000",
+      "chapter": "Basic",
+      "position": [
+        6,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000800000",
+      "chapter": "Basic",
+      "position": [
+        10,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D302000100001",
+      "chapter": "Basic",
+      "position": [
+        -18,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D302000200001",
+      "chapter": "Basic",
+      "position": [
+        -10,
         0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000100000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        4,
-        0
+        13,
+        0.0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000200000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        8,
-        0
+        21,
+        -38.0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000300000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        12,
-        0
+        29,
+        -42.0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000400000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        4,
-        -4
+        21,
+        -30.0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000500000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        8,
-        -4
+        29,
+        -38.0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000600000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        12,
-        -4
+        37,
+        -42.0
       ],
       "authored": true
     },
     {
       "quest_id": "544D507000700000",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        4,
-        5
+        21,
+        4.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000001",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        -2,
-        5
+        29,
+        -24.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000002",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        -2,
-        9
+        29,
+        -16.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000003",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        10,
-        5
+        29,
+        -8.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000004",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        10,
-        9
+        29,
+        -2.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000005",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        14,
-        9
+        37,
+        -2.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000006",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        -1,
-        13
+        29,
+        8.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000007",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        3,
-        13
+        29,
+        18.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000008",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        7,
-        13
+        29,
+        22.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB10000000009",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        5,
-        17
+        37,
+        18.0
       ],
       "authored": true
     },
     {
       "quest_id": "544DB1000000000A",
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "position": [
-        -1,
-        17
+        37,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D302000400001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006000A0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        21,
+        38.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006000B0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        29,
+        38.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006000C0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        38.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006000D0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        29,
+        26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006000E0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006000F0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -26.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600100001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -18.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600110001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600120001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        45,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600130001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        29,
+        32.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600140001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        32.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600150001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        29,
+        -34.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600160001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -34.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600170001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600180001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        45,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600190001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        53,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006001A0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        61,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006001B0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        45,
+        32.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006001C0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        53,
+        30.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006001D0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        53,
+        34.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006001E0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE006001F0001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        45,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600200001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        61,
+        34.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600210001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600220001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600230001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600240001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        45,
+        18.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600250001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        53,
+        18.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600260001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        45,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00600270001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        53,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00700060001",
+      "chapter": "Paths and Transformations",
+      "position": [
+        37,
+        -22.0
       ],
       "authored": true
     },
@@ -7337,7 +7949,88 @@
       "chapter": "Gateways to Eternity",
       "position": [
         0,
-        0
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004000F0001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400100001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        8,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400110001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        12,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400120001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        8,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400130001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        12,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400140001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        12,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400150001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        8,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400160001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        12,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400170001",
+      "chapter": "Gateways to Eternity",
+      "position": [
+        16,
+        6.0
       ],
       "authored": true
     },
@@ -10452,6 +11145,1068 @@
       "position": [
         16.0,
         4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000100000",
+      "chapter": "Advanced",
+      "position": [
+        -6,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D505000A00000",
+      "chapter": "Advanced",
+      "position": [
+        2,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D506000100000",
+      "chapter": "Advanced",
+      "position": [
+        6,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D506000200000",
+      "chapter": "Advanced",
+      "position": [
+        10,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D506000300000",
+      "chapter": "Advanced",
+      "position": [
+        14,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D506000400000",
+      "chapter": "Advanced",
+      "position": [
+        18,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D506000500000",
+      "chapter": "Advanced",
+      "position": [
+        22,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D506000600000",
+      "chapter": "Advanced",
+      "position": [
+        26,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D302000300001",
+      "chapter": "Advanced",
+      "position": [
+        -2,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500010001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500020001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        4,
+        -7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500030001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        8,
+        -7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500040001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        4,
+        -3.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500050001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        8,
+        -3.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500060001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        12,
+        -3.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500070001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        16,
+        -3.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500080001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        4,
+        1.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500090001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        8,
+        1.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005000A0001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        12,
+        1.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005000B0001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        4,
+        7.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005000C0001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        8,
+        5.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005000D0001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        12,
+        5.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00700050001",
+      "chapter": "Farming & Gardening",
+      "position": [
+        8,
+        9.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000900000",
+      "chapter": "Gone Fishing",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000A00000",
+      "chapter": "Gone Fishing",
+      "position": [
+        4,
+        -8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000B00000",
+      "chapter": "Gone Fishing",
+      "position": [
+        4,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000C00000",
+      "chapter": "Gone Fishing",
+      "position": [
+        4,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000D00000",
+      "chapter": "Gone Fishing",
+      "position": [
+        8,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D503000E00000",
+      "chapter": "Gone Fishing",
+      "position": [
+        12,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005002D0001",
+      "chapter": "Gone Fishing",
+      "position": [
+        8,
+        8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005002E0001",
+      "chapter": "Gone Fishing",
+      "position": [
+        8,
+        -8.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005002F0001",
+      "chapter": "Gone Fishing",
+      "position": [
+        12,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500300001",
+      "chapter": "Gone Fishing",
+      "position": [
+        8,
+        14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500310001",
+      "chapter": "Gone Fishing",
+      "position": [
+        12,
+        12.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500320001",
+      "chapter": "Gone Fishing",
+      "position": [
+        12,
+        16.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500330001",
+      "chapter": "Comfy Living",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500340001",
+      "chapter": "Comfy Living",
+      "position": [
+        4,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500350001",
+      "chapter": "Comfy Living",
+      "position": [
+        8,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500360001",
+      "chapter": "Comfy Living",
+      "position": [
+        4,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500370001",
+      "chapter": "Comfy Living",
+      "position": [
+        8,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500380001",
+      "chapter": "Comfy Living",
+      "position": [
+        4,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00500390001",
+      "chapter": "Comfy Living",
+      "position": [
+        8,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE005003A0001",
+      "chapter": "Comfy Living",
+      "position": [
+        4,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200010001",
+      "chapter": "Monster Hunting",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300010001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300020001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300030001",
+      "chapter": "Monster Hunting",
+      "position": [
+        29,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300040001",
+      "chapter": "Monster Hunting",
+      "position": [
+        37,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300050001",
+      "chapter": "Monster Hunting",
+      "position": [
+        45,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300060001",
+      "chapter": "Monster Hunting",
+      "position": [
+        53,
+        -14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300070001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300080001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300090001",
+      "chapter": "Monster Hunting",
+      "position": [
+        29,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE003000A0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        37,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE003000B0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        45,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE003000C0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        53,
+        -10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE003000D0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE003000E0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE003000F0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        29,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300100001",
+      "chapter": "Monster Hunting",
+      "position": [
+        37,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300110001",
+      "chapter": "Monster Hunting",
+      "position": [
+        45,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300120001",
+      "chapter": "Monster Hunting",
+      "position": [
+        53,
+        -6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300130001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300140001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300150001",
+      "chapter": "Monster Hunting",
+      "position": [
+        29,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300160001",
+      "chapter": "Monster Hunting",
+      "position": [
+        37,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300170001",
+      "chapter": "Monster Hunting",
+      "position": [
+        45,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00300180001",
+      "chapter": "Monster Hunting",
+      "position": [
+        53,
+        -2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004002A0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004002B0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        2.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004002C0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004002D0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        6.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004002E0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004002F0001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        10.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400300001",
+      "chapter": "Monster Hunting",
+      "position": [
+        13,
+        14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400310001",
+      "chapter": "Monster Hunting",
+      "position": [
+        21,
+        14.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400040001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400050001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        4,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400060001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        8,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400070001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        12,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400080001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        16,
+        -4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400090001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004000A0001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        8,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004000B0001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        4,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004000C0001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        8,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004000D0001",
+      "chapter": "Dungeons & Ruins",
+      "position": [
+        12,
+        4.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400180001",
+      "chapter": "Inkbound",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400190001",
+      "chapter": "Inkbound",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004001A0001",
+      "chapter": "Inkbound",
+      "position": [
+        8,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004001B0001",
+      "chapter": "Inkbound",
+      "position": [
+        12,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004001C0001",
+      "chapter": "Inkbound",
+      "position": [
+        16,
+        -3.7
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004001D0001",
+      "chapter": "Inkbound",
+      "position": [
+        20,
+        -7.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004001E0001",
+      "chapter": "Inkbound",
+      "position": [
+        24,
+        -10.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE004001F0001",
+      "chapter": "Inkbound",
+      "position": [
+        28,
+        -10.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400200001",
+      "chapter": "Inkbound",
+      "position": [
+        32,
+        -12.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400210001",
+      "chapter": "Inkbound",
+      "position": [
+        32,
+        -8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400220001",
+      "chapter": "Inkbound",
+      "position": [
+        36,
+        -8.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400230001",
+      "chapter": "Inkbound",
+      "position": [
+        20,
+        -0.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400240001",
+      "chapter": "Inkbound",
+      "position": [
+        24,
+        -4.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400250001",
+      "chapter": "Inkbound",
+      "position": [
+        28,
+        -4.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400260001",
+      "chapter": "Inkbound",
+      "position": [
+        32,
+        -4.2
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400270001",
+      "chapter": "Inkbound",
+      "position": [
+        16,
+        3.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400280001",
+      "chapter": "Inkbound",
+      "position": [
+        20,
+        3.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00400290001",
+      "chapter": "Inkbound",
+      "position": [
+        24,
+        3.8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200020001",
+      "chapter": "Master Angler",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200030001",
+      "chapter": "Master Angler",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200040001",
+      "chapter": "The Grand Feast",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200050001",
+      "chapter": "The Grand Feast",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200060001",
+      "chapter": "The Menagerie",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200070001",
+      "chapter": "The Menagerie",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200080001",
+      "chapter": "Boss Hunter",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE00200090001",
+      "chapter": "Boss Hunter",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE002000A0001",
+      "chapter": "World Traveller",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE002000B0001",
+      "chapter": "World Traveller",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE002000C0001",
+      "chapter": "Treasure Hunter",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE002000D0001",
+      "chapter": "Treasure Hunter",
+      "position": [
+        4,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE002000E0001",
+      "chapter": "Too Much Magic",
+      "position": [
+        0,
+        0.0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE002000F0001",
+      "chapter": "Too Much Magic",
+      "position": [
+        4,
+        0.0
       ],
       "authored": true
     }

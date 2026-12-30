@@ -2,29 +2,31 @@
   "schema_version": 1,
   "source": "verified 1.21.1 item IDs and upstream guide descriptions",
   "chapters": [
+    "Basic",
+    "Advanced",
     "Vanilla",
-    "Road to the Endgame",
-    "Skills & Factions",
+    "Paths and Transformations",
     "A Sufficiently Advanced Magic"
   ],
   "quest_count": 55,
   "counts": {
-    "Road to the Endgame": 24,
+    "Basic": 16,
+    "Advanced": 8,
     "Vanilla": 1,
-    "Skills & Factions": 17,
+    "Paths and Transformations": 17,
     "A Sufficiently Advanced Magic": 13
   },
   "notes": [
-    "Road to the Endgame combines the 24 former lessons. The three orientation pages and 16 sale contracts live in quest_content.json.",
+    "Basic and Advanced preserve the 24 former lessons. The three orientation pages and 16 sale contracts live in quest_content.json.",
     "Route advice is manual. No boss credit, new prerequisite or change to sales.",
     "Manual operating/safety checkmarks acknowledge player action but cannot verify a machine's actual state.",
     "Bigger Reactors has been removed; FE power is supplied by Draconic and magical generators. In-pack rates remain unverified.",
-    "Skills & Factions combines character paths and native transformations; new checkmarks are orientation only and do not grant enrollment or form changes.",
+    "Paths and Transformations combines character paths and native transformations; new checkmarks are orientation only and do not grant enrollment or form changes.",
     "Use the live Tyr Progression screen for Path availability, compatibility and enrollment order. Improvable Skills spends ordinary experience."
   ],
   "quests": [
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Choose a Magical Tradition",
       "criterion": {
         "type": "checkmark"
@@ -49,7 +51,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Secure Some Copper",
       "criterion": {
         "type": "item",
@@ -76,7 +78,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Prospect for Gold",
       "criterion": {
         "type": "item",
@@ -103,7 +105,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Learn to Recognize Lapis",
       "criterion": {
         "type": "item",
@@ -130,7 +132,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Collect Amethyst",
       "criterion": {
         "type": "item",
@@ -157,14 +159,14 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Bring a Water Bucket",
       "criterion": {
         "type": "item",
         "id": "minecraft:water_bucket",
         "count": 1
       },
-      "description": "Keep water accessible for building, agriculture, and many magical structures. This milestone is separate from Food & Fishing's milk-bucket quest.",
+      "description": "Keep water accessible for building, agriculture, and many magical structures. This milestone is separate from Food & Cooking's milk-bucket quest.",
       "reward": {
         "xp": 10,
         "item": "minecraft:glass_bottle",
@@ -184,7 +186,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Defend Yourself",
       "criterion": {
         "type": "item",
@@ -211,7 +213,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Reach the Nether for Ingredients",
       "criterion": {
         "type": "item",
@@ -238,7 +240,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Gather Ender Pearls",
       "criterion": {
         "type": "item",
@@ -265,7 +267,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "Map Out Your Infrastructure",
       "criterion": {
         "type": "checkmark"
@@ -290,7 +292,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Install an Enchanting Table",
       "criterion": {
         "type": "item",
@@ -317,7 +319,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Bring an Anvil",
       "criterion": {
         "type": "item",
@@ -344,7 +346,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Build a Brewing Stand",
       "criterion": {
         "type": "item",
@@ -371,7 +373,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Build a Portal Reserve",
       "criterion": {
         "type": "item",
@@ -398,7 +400,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Keep an Ender Chest",
       "criterion": {
         "type": "item",
@@ -425,7 +427,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Recover Ancient Debris Products",
       "criterion": {
         "type": "item",
@@ -452,7 +454,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Basic",
       "title": "Construct a Lodestone",
       "criterion": {
         "type": "item",
@@ -479,7 +481,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "Leave Room for the Circle",
       "criterion": {
         "type": "checkmark"
@@ -504,7 +506,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "What to Make Renewable",
       "criterion": {
         "type": "checkmark"
@@ -529,7 +531,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "Beyond the Dragon",
       "criterion": {
         "type": "checkmark"
@@ -554,7 +556,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "Which Trophy Goes Where?",
       "criterion": {
         "type": "checkmark"
@@ -579,7 +581,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "The Long Shift",
       "criterion": {
         "type": "checkmark"
@@ -604,7 +606,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "What Chaos Actually Buys",
       "criterion": {
         "type": "checkmark"
@@ -629,7 +631,7 @@
       ]
     },
     {
-      "chapter": "Road to the Endgame",
+      "chapter": "Advanced",
       "title": "A World You Can Rebuild",
       "criterion": {
         "type": "checkmark"
@@ -674,12 +676,12 @@
       "icon": "minecraft:diamond"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Read the Two Skill Systems",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Find Tyr Progression in Controls and open its screen. Look at Core, your Path experience (MXP) and the entry requirements for another Path. MXP starts after graduation. Open Improvable Skills separately and compare the ordinary experience cost there.",
+      "description": "Open Tyr Progression and find Core. Path experience, or MXP, starts after graduation. Open Improvable Skills separately. Check what buying a perk there would cost in ordinary levels. Could you still afford your next enchantment?\n\nYou can study every branch here and keep your current body. Tick a lesson when you understand your options. The rites themselves belong out in the world.",
       "reward": {
         "xp": 10,
         "item": "furniture:birch_desk",
@@ -693,12 +695,12 @@
       "icon": "minecraft:experience_bottle"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Open the Skill Interface",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Assign a free key to Tyr Progression. Open Core, pick one node and read its cost, prerequisites and effect. Could you afford it today? Close the screen without spending anything. Reopen it with the same key.\n\nPut the key and the name of your next goal on a sign by your practice space.",
+      "description": "Find Open Discipline Skills in Controls. Assign a key if it has none. Try K if you kept the default. A Newbie can see “No active Paths.” A new graduate may see only Core. Read the rite here before looking for its tree. In Core, select a node and read its price and requirements. The arrows take you through Paths you’ve joined.\n\nAfter graduation, try Core → Path Rites. Scroll through the available previews and check Smith’s missing work. Only some rites appear here. Opening a preview is safe.\n\nPut your key and next goal on a sign by your practice space.",
       "reward": {
         "xp": 10,
         "item": "minecraft:birch_sign",
@@ -712,7 +714,7 @@
       "icon": "minecraft:lever"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Understand Attributes",
       "criterion": {
         "type": "checkmark"
@@ -731,7 +733,7 @@
       "icon": "minecraft:iron_chestplate"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Experiment with Improvable Skills",
       "criterion": {
         "type": "checkmark"
@@ -750,7 +752,7 @@
       "icon": "improvableskills:skills_book"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Inspect Cooldown and Casting Perks",
       "criterion": {
         "type": "checkmark"
@@ -769,7 +771,7 @@
       "icon": "minecraft:clock"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Plan for Practical Attribute Caps",
       "criterion": {
         "type": "checkmark"
@@ -788,12 +790,12 @@
       "icon": "minecraft:target"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Check Path Compatibility",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Start with a profession or transformation you like. Inspect its entry conditions, incompatibilities and the consequences of leaving before committing. Order can matter. Check what your character can take next in Tyr Progression. You can also keep Core and leave the choice open.\n\nWrite one requirement on each sign. Which could you still satisfy after taking the other Path?\n\nThe blue lines open the choices separately. Compare each with the life you already have. You can read every page and still keep your current form.",
+      "description": "Graduate in Information before trying a rite. Pick a profession you’d like to practise and a body you’d like to live in. Some combinations need a particular order. A Hunter can take up lichdom, but a lich can’t start Hunter. Read Multiclassing before adding a third choice.\n\nWrite the order on the blue signs. Would you still be able to eat your favorite meal? Read both branches before doing anything you might have to cure.",
       "reward": {
         "xp": 15,
         "item": "farmersdelight:blue_canvas_sign",
@@ -812,7 +814,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "For power, start with a fuel generator or Botania’s Mana Fluxfield. Run one machine before expanding to crystals and storage. Leave the reactor until you have a separate supply for containment.\n\nFor a first CC: Tweaked computer, see Road to the Endgame → The Long Shift. Check EMI for the Computer recipe with stone, a glass pane and an Eldritch Logic Core. ProjectE can also use that Core.\n\nPlace and open the computer. Type help, then help label. Press Enter after each command. Try label set Mill and then label get. Did it answer Mill? Use label clear to undo it. I once named a mill after its owner. This is much less paperwork.\n\nTest a redstone pulse with a button. Powering a switch and filling a machine’s energy buffer are two different jobs.",
+      "description": "For power, start with a fuel generator or Botania’s Mana Fluxfield. Run one machine before expanding to crystals and storage. Leave the reactor until you have a separate supply for containment.\n\nFor a first CC: Tweaked computer, see Advanced → The Long Shift. Check EMI for the Computer recipe with stone, a glass pane and an Eldritch Logic Core. ProjectE can also use that Core.\n\nPlace and open the computer. Type help, then help label. Press Enter after each command. Try label set Mill and then label get. Did it answer Mill? Use label clear to undo it. I once named a mill after its owner. This is much less paperwork.\n\nTest a redstone pulse with a button. Powering a switch and filling a machine’s energy buffer are two different jobs.",
       "reward": {
         "xp": 20,
         "item": "minecraft:polished_blackstone_button",
@@ -1072,12 +1074,12 @@
       "icon": "minecraft:redstone_lamp"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "The Monk Path",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open Monk and check its current initiation and equipment rules. Empty your fighting hand and compare an unarmed strike with and without armor. Pick a training objective from the tree and check your progress after practice. Read the restrictions on Unlimited Monk before choosing another Path.\n\nMark a practice square with the red carpet. Empty your hands first. The villagers have asked me to remind you that none of them is a training dummy.",
+      "description": "Find dry ground under the open Overworld sky. Remove your armor and empty your main hand. Look level at the western horizon at sunset or east at sunrise. Hold that gaze for ten seconds of clear weather. If First Light slips away, try the next dawn.\n\nLeave the first hotbar slot free for your fists. For Flurry of Blows, defeat six hostiles with your fists alone. Choose foes still at full health when you start. Mark a practice square with the carpet. The villagers have asked me to remind you that none of them is a training dummy.",
       "reward": {
         "xp": 10,
         "item": "minecraft:red_carpet",
@@ -1091,12 +1093,12 @@
       "icon": "minecraft:rabbit_foot"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "The Hunter Path",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Check Hunter’s initiation in Tyr Progression. Look at the creature families, choose one you actually encounter and note the qualifying kills. After a hunt, compare progress with a different family. Check the Mutagenic Brew recipes in EMI before preparing a batch.",
+      "description": "Earn Monster Hunter by killing a hostile mob yourself. Look up Regeneration and Poison in EMI. To attempt the Trial of Venom, drink an ordinary Potion of Poison while Regeneration is active. Choose a safe room and recover before you hunt. I’ve packed supper.\n\nUndead Studies asks for twenty qualifying kills of your own. Read /tyrprogress specialty list. Choose once with /tyrprogress specialty followed by a family name. Your teammates can help with Monster Hunting contracts while you work on your own trials.",
       "reward": {
         "xp": 10,
         "item": "farmersdelight:pasta_with_mutton_chop",
@@ -1110,12 +1112,12 @@
       "icon": "minecraft:crossbow"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "The Gilded Path",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Look for Gilded in your Path list. If available, check its entry conditions before trying a transformation. Read how it treats gold equipment, food and travel. The intended Piglich order starts with Gilded and adds lichdom afterward. Check eligibility first.",
+      "description": "Look up golden armor and a golden carrot in EMI. In the Nether, wear all four pieces of gold armor and eat a golden carrot or golden apple to take the Gilded Path. Check that your current diet lets you eat it first.\n\nTry the ore trial with a pick that can harvest gold and has no Silk Touch. Look for progress toward 32 gold ores. A Gilded lich is called a Piglich. Read both lich lessons before choosing an anchor.\n\nA little gold for the garden, too.",
       "reward": {
         "xp": 10,
         "item": "minecraft:sunflower",
@@ -1129,7 +1131,7 @@
       "icon": "minecraft:golden_boots"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Becoming a Vampire",
       "criterion": {
         "type": "checkmark"
@@ -1148,7 +1150,7 @@
       "icon": "witchery:bottle_of_blood"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Becoming a Werewolf",
       "criterion": {
         "type": "checkmark"
@@ -1167,12 +1169,12 @@
       "icon": "witchery:wolfsbane"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Becoming a Dragon",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Graduate in Information before transforming. Check your current Path and its restrictions in Tyr Progression. As a human, look for an Elder Dragon Bone in dragon or hunter structures. Combine it with an oak plank and use the placed Dragon Altar to open the selector.\n\nChoose supper before you choose a body. Cave dragons favor raw land meat, Forest dragons prefer plants and fungi, and Sea dragons favor seafood and sea plants. Compare a food tooltip from each pantry.\n\nSpecies and appearance are separate choices. Close the screen before confirming if you want time to think. You can tick here and stay human.\n\nStock a separate pantry for the diet you’re considering.",
+      "description": "Graduate in Information and check your Paths first. Aspiring Monks, start Monk before changing. If you want several dragon lineages, master Classic Monk first.\n\nAs a human, look for an Elder Dragon Bone in dragon or hunter structures. Check the Oak Dragon Altar recipe in EMI. Use the placed altar to open the selector. Species and appearance are separate choices. Close the screen before confirming if you need time.\n\nRead the three pantry lessons and stock this breadbox for the body you want. A loaf can be a very disappointing first meal.",
       "reward": {
         "xp": 10,
         "item": "bakery:breadbox",
@@ -1186,7 +1188,7 @@
       "icon": "dragonsurvival:oak_dragon_altar"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Lichdom: Forbidden Magic",
       "criterion": {
         "type": "checkmark"
@@ -1205,7 +1207,7 @@
       "icon": "witchery_forbidden_magic:phylactery"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "Lichdom: Goety",
       "criterion": {
         "type": "checkmark"
@@ -1224,12 +1226,12 @@
       "icon": "goety:arca"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "The Archlich",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. Archlich combines the two lich routes. Check your eligibility for the second before beginning another ritual. Keep track of where each anchor is and how to supply it.\n\nLabel the two supply chests. Which one keeps the Arca fed?",
+      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. An Archlich keeps both lichdoms active in a body without dragon ancestry. The first opens one Lich tree with 100 paid ranks. Keeping both opens another 100 ranks in that same tree.\n\nLabel the supply chests. Which one keeps the Arca fed? Decide how you would restore each bond before attempting a second ritual.",
       "reward": {
         "xp": 10,
         "item": "farmersdelight:purple_canvas_sign",
@@ -1243,12 +1245,12 @@
       "icon": "minecraft:soul_lantern"
     },
     {
-      "chapter": "Skills & Factions",
+      "chapter": "Paths and Transformations",
       "title": "The Dracolich",
       "criterion": {
         "type": "checkmark"
       },
-      "description": "A Dracolich combines a dragon form with one source of lichdom. Look at the restrictions on your current form and check the chosen ritual in its own guide. If the combination is unavailable, keep your existing form and anchor intact.\n\nA banner for the roost. It looked a little bare after all those bones.",
+      "description": "Choose one dragon lineage and one source of lichdom. A Cave Dragon, for instance, can bind a phylactery through Forbidden Magic or follow Goety’s Arca ritual. Keep a single anchor. The second half of the Lich tree belongs to Archliches. If you add Sapient Slime, match magma with Cave, green with Forest or blood with Sea.\n\nLook up the binding rite in its own chapter and plan how to reach the anchor from your roost. Mark the way with this banner.",
       "reward": {
         "xp": 10,
         "item": "minecraft:black_banner",

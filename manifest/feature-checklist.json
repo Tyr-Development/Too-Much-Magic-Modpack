@@ -3,7 +3,7 @@
   "project": "Too Much Magic",
   "minecraft": "1.21.1",
   "loader": "NeoForge",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "policy": {
     "planned": "Approved or proposed goal only; no runtime assertion",
     "in_progress": "Implementation or review actively underway; no runtime assertion",
@@ -100,11 +100,11 @@
     {
       "id": "quests.categories",
       "area": "Introduction and quests",
-      "title": "Five coherent categories and chapter navigation",
+      "title": "Seven quest groups and chapter navigation",
       "state": "source_ready",
-      "acceptance": "Introduction, Progression, Magic, Exploration & Combat, Endgame render and navigate properly; verify every chapter",
-      "source": "docs/USER-TEST-LEDGER-2026-11-14.md",
-      "evidence": "docs/USER-TEST-LEDGER-2026-11-14.md"
+      "acceptance": "Open all 75 maps, follow blue links and check the seven Challenges guides without requiring rare feats.",
+      "source": "manifest/quest_chapters.json",
+      "evidence": "docs/QUEST-RECOVERY-820.md"
     },
     {
       "id": "quests.localization",
@@ -145,7 +145,7 @@
     {
       "id": "quests.intro",
       "area": "Introduction and quests",
-      "title": "Information, optional Vanilla through Diamond and first magic",
+      "title": "Information, first magic and optional Vanilla through the dragon and Netherite",
       "state": "source_ready",
       "acceptance": "Start magic independently. Either skip order ends Newbie on the second personal check. Diamond allows personal graduation without either skip. No tutorial reward windfall.",
       "source": "docs/qa/LIVE-TEST-INCLUSION-REGISTER.md",
@@ -190,20 +190,20 @@
     {
       "id": "quests.combat",
       "area": "Introduction and quests",
-      "title": "Exploration and Combat boss progression quests",
+      "title": "Monster Hunting, structures and encounters",
       "state": "in_progress",
-      "acceptance": "Meaningful ordered navigation through structures and bosses; no quest grants gated materials on claim",
+      "acceptance": "Alternate team kills, check cumulative totals and individual purses, test every family card, compare Gateway and boss credit.",
       "source": "docs/QUEST-ARCHITECTURE.md",
-      "evidence": "docs/QUEST-WALKTHROUGHS-820.md"
+      "evidence": "docs/QUEST-RECOVERY-820.md"
     },
     {
       "id": "quests.rewards",
       "area": "Introduction and quests",
       "title": "Thematic, useful and occasionally funny rewards",
       "state": "source_ready",
-      "acceptance": "Replace trash filler; maintain XP; no reward auto-completes a later quest except approved exception; cooking pot earns a bowl",
+      "acceptance": "Check provider, current or immediate successor recipe, or the reviewed multi-mod lesson for each grant and choice. No shortcuts, duplicate claims or missed XP.",
       "source": "docs/QUEST-DESIGN-RULES.md",
-      "evidence": ""
+      "evidence": "docs/qa/quest-gifts-1190.md"
     },
     {
       "id": "quests.no_xp_bottles",

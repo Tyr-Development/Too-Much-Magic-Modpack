@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "hex_casting"
-	group: "544D103000000000"
+	group: "544D105000000000"
 	icon: { id: "hexcasting:staff/oak" }
 	id: "544D203000900000"
 	images: [
@@ -17,7 +17,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 8
+	order_index: 10
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -91,7 +91,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0805000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0806000005", type: "item", item: { id: "minecraft:orange_wool", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0806000005", type: "item", item: { id: "hexcasting:amethyst_dust", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C080500000A", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C080600000A", type: "item", item: { id: "minecraft:slime_block", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C080600000A", type: "item", item: { id: "hexcasting:amethyst_sconce", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C080500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C080600000B", type: "item", item: { id: "minecraft:oak_button", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C080600000B", type: "item", item: { id: "hexcasting:amethyst_bricks_small", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C080500000C", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C080600000C", type: "item", item: { id: "minecraft:heavy_weighted_pressure_plate", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C080600000C", type: "item", item: { id: "hexcasting:amethyst_dust", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [

@@ -1,0 +1,604 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "monster_hunting"
+	group: "544D106000000000"
+	icon: { id: "minecraft:iron_sword" }
+	id: "544DC00100050000"
+	images: [
+		{ id: "564DE00300010001", image: "#62C4F0", order: 1, x: 6.5796d, y: -7.0857d, width: 20.5316d, height: 0.15d, rotation: -47.1211d, position_locked: true, click_action: "open_quest:544DE00300010001", hover: ["Open Zombies · 5"] },
+		{ id: "564DE00300020001", image: "#62C4F0", order: 1, x: 17.0000d, y: -14.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300020001", hover: ["Open Zombies · 10"] },
+		{ id: "564DE00300030001", image: "#62C4F0", order: 1, x: 25.0000d, y: -14.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300030001", hover: ["Open Zombies · 20"] },
+		{ id: "564DE00300040001", image: "#62C4F0", order: 1, x: 33.0000d, y: -14.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300040001", hover: ["Open Zombies · 50"] },
+		{ id: "564DE00300050001", image: "#62C4F0", order: 1, x: 41.0000d, y: -14.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300050001", hover: ["Open Zombies · 100"] },
+		{ id: "564DE00300060001", image: "#62C4F0", order: 1, x: 48.8929d, y: -14.0000d, width: 7.9633d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300060001", hover: ["Open Zombies · Every Kind"] },
+		{ id: "564DE00300070001", image: "#62C4F0", order: 1, x: 6.5857d, y: -5.0659d, width: 17.5008d, height: 0.15d, rotation: -37.5686d, position_locked: true, click_action: "open_quest:544DE00300070001", hover: ["Open Skeletons · 5"] },
+		{ id: "564DE00300080001", image: "#62C4F0", order: 1, x: 17.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300080001", hover: ["Open Skeletons · 10"] },
+		{ id: "564DE00300090001", image: "#62C4F0", order: 1, x: 25.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300090001", hover: ["Open Skeletons · 20"] },
+		{ id: "564DE003000A0001", image: "#62C4F0", order: 1, x: 33.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE003000A0001", hover: ["Open Skeletons · 50"] },
+		{ id: "564DE003000B0001", image: "#62C4F0", order: 1, x: 41.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE003000B0001", hover: ["Open Skeletons · 100"] },
+		{ id: "564DE003000C0001", image: "#62C4F0", order: 1, x: 48.8929d, y: -10.0000d, width: 7.9633d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE003000C0001", hover: ["Open Skeletons · Every Kind"] },
+		{ id: "564DE003000D0001", image: "#62C4F0", order: 1, x: 6.5857d, y: -3.0396d, width: 15.2625d, height: 0.15d, rotation: -24.7751d, position_locked: true, click_action: "open_quest:544DE003000D0001", hover: ["Open Spiders · 5"] },
+		{ id: "564DE003000E0001", image: "#62C4F0", order: 1, x: 17.0000d, y: -6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE003000E0001", hover: ["Open Spiders · 10"] },
+		{ id: "564DE003000F0001", image: "#62C4F0", order: 1, x: 25.0000d, y: -6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE003000F0001", hover: ["Open Spiders · 20"] },
+		{ id: "564DE00300100001", image: "#62C4F0", order: 1, x: 33.0000d, y: -6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300100001", hover: ["Open Spiders · 50"] },
+		{ id: "564DE00300110001", image: "#62C4F0", order: 1, x: 41.0000d, y: -6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300110001", hover: ["Open Spiders · 100"] },
+		{ id: "564DE00300120001", image: "#62C4F0", order: 1, x: 48.8929d, y: -6.0000d, width: 7.9633d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300120001", hover: ["Open Spiders · Every Kind"] },
+		{ id: "564DE00300130001", image: "#62C4F0", order: 1, x: 6.5857d, y: -1.0132d, width: 14.0110d, height: 0.15d, rotation: -8.7462d, position_locked: true, click_action: "open_quest:544DE00300130001", hover: ["Open Creepers · 5"] },
+		{ id: "564DE00300140001", image: "#62C4F0", order: 1, x: 17.0000d, y: -2.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300140001", hover: ["Open Creepers · 10"] },
+		{ id: "564DE00300150001", image: "#62C4F0", order: 1, x: 25.0000d, y: -2.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300150001", hover: ["Open Creepers · 20"] },
+		{ id: "564DE00300160001", image: "#62C4F0", order: 1, x: 33.0000d, y: -2.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300160001", hover: ["Open Creepers · 50"] },
+		{ id: "564DE00300170001", image: "#62C4F0", order: 1, x: 41.0000d, y: -2.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300170001", hover: ["Open Creepers · 100"] },
+		{ id: "564DE00300180001", image: "#62C4F0", order: 1, x: 48.8929d, y: -2.0000d, width: 7.9633d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00300180001", hover: ["Open Creepers · Every Kind"] },
+		{ id: "564DE004002A0001", image: "#62C4F0", order: 1, x: 6.5857d, y: 1.0132d, width: 14.0110d, height: 0.15d, rotation: 8.7462d, position_locked: true, click_action: "open_quest:544DE004002A0001", hover: ["Open Face the Other Way"] },
+		{ id: "564DE004002B0001", image: "#62C4F0", order: 1, x: 17.0000d, y: 2.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004002B0001", hover: ["Open A Canary’s Warning"] },
+		{ id: "564DE004002C0001", image: "#62C4F0", order: 1, x: 6.5857d, y: 3.0396d, width: 15.2625d, height: 0.15d, rotation: 24.7751d, position_locked: true, click_action: "open_quest:544DE004002C0001", hover: ["Open The Axe Comes Down"] },
+		{ id: "564DE004002D0001", image: "#62C4F0", order: 1, x: 17.0000d, y: 6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004002D0001", hover: ["Open A Pick for a Chase"] },
+		{ id: "564DE004002E0001", image: "#62C4F0", order: 1, x: 6.5857d, y: 5.0659d, width: 17.5008d, height: 0.15d, rotation: 37.5686d, position_locked: true, click_action: "open_quest:544DE004002E0001", hover: ["Open Below the Headstones"] },
+		{ id: "564DE004002F0001", image: "#62C4F0", order: 1, x: 17.0000d, y: 10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004002F0001", hover: ["Open A Prison, Still Occupied"] },
+		{ id: "564DE00400300001", image: "#62C4F0", order: 1, x: 6.5796d, y: 7.0857d, width: 20.5316d, height: 0.15d, rotation: 47.1211d, position_locked: true, click_action: "open_quest:544DE00400300001", hover: ["Open A Sound in the Dark"] },
+		{ id: "564DE00400310001", image: "#62C4F0", order: 1, x: 17.0000d, y: 14.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400310001", hover: ["Open Something for the Smell"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 26.5d, y: 0.0d, width: 67.8d, height: 67.8d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/iron_sword.png", x: 0.0d, y: -17.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE00200010001"
+			icon: { id: "minecraft:iron_sword" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE00200010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00200010004", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00200010002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00300010001"
+			icon: { id: "minecraft:rotten_flesh" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300010004", type: "command", command: "qshop currency give {p} coins 10", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300010002", type: "kill", entity: "minecraft:zombie", entityTypeTag: "tmm:hunts/zombies", value: 5L }
+			]
+			x: 13.0d
+			y: -14.0d
+		}
+		{
+			id: "544DE00300020001"
+			icon: { id: "minecraft:zombie_head" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300020004", type: "command", command: "qshop currency give {p} coins 20", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300020002", type: "kill", entity: "minecraft:zombie", entityTypeTag: "tmm:hunts/zombies", value: 10L }
+			]
+			x: 21.0d
+			y: -14.0d
+		}
+		{
+			id: "544DE00300030001"
+			icon: { id: "minecraft:trident" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300030004", type: "command", command: "qshop currency give {p} coins 40", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300030002", type: "kill", entity: "minecraft:zombie", entityTypeTag: "tmm:hunts/zombies", value: 20L }
+			]
+			x: 29.0d
+			y: -14.0d
+		}
+		{
+			id: "544DE00300040001"
+			icon: { id: "minecraft:golden_helmet" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300040003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300040004", type: "command", command: "qshop currency give {p} coins 100", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300040002", type: "kill", entity: "minecraft:zombie", entityTypeTag: "tmm:hunts/zombies", value: 50L }
+			]
+			x: 37.0d
+			y: -14.0d
+		}
+		{
+			id: "544DE00300050001"
+			icon: { id: "minecraft:iron_door" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300050003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300050004", type: "command", command: "qshop currency give {p} coins 200", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300050002", type: "kill", entity: "minecraft:zombie", entityTypeTag: "tmm:hunts/zombies", value: 100L }
+			]
+			x: 45.0d
+			y: -14.0d
+		}
+		{
+			id: "544DE00300060001"
+			icon: { id: "minecraft:zombie_spawn_egg" }
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{ id: "544DE00300060003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300060004", type: "command", command: "qshop currency give {p} coins 250", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300060002", type: "kill", entity: "minecraft:zombie", value: 1L }
+				{ id: "544DE00300060005", type: "kill", entity: "minecraft:husk", value: 1L }
+				{ id: "544DE00300060006", type: "kill", entity: "minecraft:drowned", value: 1L }
+				{ id: "544DE00300060007", type: "kill", entity: "minecraft:zombie_villager", value: 1L }
+				{ id: "544DE00300060008", type: "kill", entity: "minecraft:zombified_piglin", value: 1L }
+				{ id: "544DE00300060009", type: "kill", entity: "minecraft:zoglin", value: 1L }
+				{ id: "544DE0030006000A", type: "kill", entity: "born_in_chaos_v1:barrel_zombie", value: 1L }
+				{ id: "544DE0030006000B", type: "kill", entity: "born_in_chaos_v1:decaying_zombie", entityTypeTag: "tmm:hunts/decaying_zombie", value: 1L }
+				{ id: "544DE0030006000C", type: "kill", entity: "born_in_chaos_v1:zombie_bruiser", value: 1L }
+				{ id: "544DE0030006000D", type: "kill", entity: "born_in_chaos_v1:zombie_clown", entityTypeTag: "tmm:hunts/zombie_clown", value: 1L }
+				{ id: "544DE0030006000E", type: "kill", entity: "born_in_chaos_v1:zombie_fisherman", value: 1L }
+				{ id: "544DE0030006000F", type: "kill", entity: "born_in_chaos_v1:zombie_lumberjack", value: 1L }
+				{ id: "544DE00300060010", type: "kill", entity: "creaturefeature:blossom", value: 1L }
+				{ id: "544DE00300060011", type: "kill", entity: "creaturefeature:detritus", value: 1L }
+				{ id: "544DE00300060012", type: "kill", entity: "creaturefeature:minds", value: 1L }
+				{ id: "544DE00300060013", type: "kill", entity: "dungeonsdelight:zombified_dryad", value: 1L }
+				{ id: "544DE00300060014", type: "kill", entity: "eidolon_repraised:zombie_brute", value: 1L }
+				{ id: "544DE00300060015", type: "kill", entity: "cataclysm:drowned_host", value: 1L }
+				{ id: "544DE00300060016", type: "kill", entity: "irons_spellbooks:catacombs_zombie", value: 1L }
+				{ id: "544DE00300060017", type: "kill", entity: "twilightforest:rising_zombie", value: 1L }
+				{ id: "544DE00300060018", type: "kill", entity: "twilightforest:lich_minion", value: 1L }
+				{ id: "544DE00300060019", type: "kill", entity: "occultism:wild_zombie", value: 1L }
+				{ id: "544DE0030006001A", type: "kill", entity: "occultism:wild_husk", value: 1L }
+				{ id: "544DE0030006001B", type: "kill", entity: "occultism:wild_horde_drowned", value: 1L }
+				{ id: "544DE0030006001C", type: "kill", entity: "occultism:wild_horde_husk", value: 1L }
+				{ id: "544DE0030006001D", type: "kill", entity: "occultism:possessed_zombie_piglin", value: 1L }
+			]
+			x: 53.0d
+			y: -14.0d
+		}
+		{
+			id: "544DE00300070001"
+			icon: { id: "minecraft:bone" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300070003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300070004", type: "command", command: "qshop currency give {p} coins 10", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300070002", type: "kill", entity: "minecraft:skeleton", entityTypeTag: "tmm:hunts/skeletons", value: 5L }
+			]
+			x: 13.0d
+			y: -10.0d
+		}
+		{
+			id: "544DE00300080001"
+			icon: { id: "minecraft:bow" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300080003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300080004", type: "command", command: "qshop currency give {p} coins 20", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300080002", type: "kill", entity: "minecraft:skeleton", entityTypeTag: "tmm:hunts/skeletons", value: 10L }
+			]
+			x: 21.0d
+			y: -10.0d
+		}
+		{
+			id: "544DE00300090001"
+			icon: { id: "minecraft:tipped_arrow" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300090003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300090004", type: "command", command: "qshop currency give {p} coins 40", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300090002", type: "kill", entity: "minecraft:skeleton", entityTypeTag: "tmm:hunts/skeletons", value: 20L }
+			]
+			x: 29.0d
+			y: -10.0d
+		}
+		{
+			id: "544DE003000A0001"
+			icon: { id: "minecraft:wither_skeleton_skull" }
+			optional: true
+			rewards: [
+				{ id: "544DE003000A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE003000A0004", type: "command", command: "qshop currency give {p} coins 100", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE003000A0002", type: "kill", entity: "minecraft:skeleton", entityTypeTag: "tmm:hunts/skeletons", value: 50L }
+			]
+			x: 37.0d
+			y: -10.0d
+		}
+		{
+			id: "544DE003000B0001"
+			icon: { id: "minecraft:skeleton_skull" }
+			optional: true
+			rewards: [
+				{ id: "544DE003000B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE003000B0004", type: "command", command: "qshop currency give {p} coins 200", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE003000B0002", type: "kill", entity: "minecraft:skeleton", entityTypeTag: "tmm:hunts/skeletons", value: 100L }
+			]
+			x: 45.0d
+			y: -10.0d
+		}
+		{
+			id: "544DE003000C0001"
+			icon: { id: "minecraft:skeleton_spawn_egg" }
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{ id: "544DE003000C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE003000C0004", type: "command", command: "qshop currency give {p} coins 250", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE003000C0002", type: "kill", entity: "minecraft:skeleton", value: 1L }
+				{ id: "544DE003000C0005", type: "kill", entity: "minecraft:stray", value: 1L }
+				{ id: "544DE003000C0006", type: "kill", entity: "minecraft:bogged", value: 1L }
+				{ id: "544DE003000C0007", type: "kill", entity: "minecraft:wither_skeleton", value: 1L }
+				{ id: "544DE003000C0008", type: "kill", entity: "born_in_chaos_v1:baby_skeleton", value: 1L }
+				{ id: "544DE003000C0009", type: "kill", entity: "born_in_chaos_v1:decrepit_skeleton", value: 1L }
+				{ id: "544DE003000C000A", type: "kill", entity: "born_in_chaos_v1:siamese_skeletons", value: 1L }
+				{ id: "544DE003000C000B", type: "kill", entity: "born_in_chaos_v1:skeleton_demoman", value: 1L }
+				{ id: "544DE003000C000C", type: "kill", entity: "born_in_chaos_v1:skeleton_thrasher", entityTypeTag: "tmm:hunts/skeleton_thrasher", value: 1L }
+				{ id: "544DE003000C000D", type: "kill", entity: "eidolon_repraised:giant_skeleton", value: 1L }
+				{ id: "544DE003000C000E", type: "kill", entity: "twilightforest:skeleton_druid", value: 1L }
+				{ id: "544DE003000C000F", type: "kill", entity: "eternal_starlight:lonestar_skeleton", value: 1L }
+				{ id: "544DE003000C0010", type: "kill", entity: "eternal_starlight:tangled", value: 1L }
+				{ id: "544DE003000C0011", type: "kill", entity: "occultism:possessed_skeleton", value: 1L }
+				{ id: "544DE003000C0012", type: "kill", entity: "occultism:wild_bogged", value: 1L }
+				{ id: "544DE003000C0013", type: "kill", entity: "occultism:wild_hunt_skeleton", value: 1L }
+				{ id: "544DE003000C0014", type: "kill", entity: "occultism:wild_hunt_wither_skeleton", value: 1L }
+				{ id: "544DE003000C0015", type: "kill", entity: "occultism:wild_skeleton", value: 1L }
+				{ id: "544DE003000C0016", type: "kill", entity: "occultism:wild_stray", value: 1L }
+			]
+			x: 53.0d
+			y: -10.0d
+		}
+		{
+			id: "544DE003000D0001"
+			icon: { id: "minecraft:spider_eye" }
+			optional: true
+			rewards: [
+				{ id: "544DE003000D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE003000D0004", type: "command", command: "qshop currency give {p} coins 10", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE003000D0002", type: "kill", entity: "minecraft:spider", entityTypeTag: "tmm:hunts/spiders", value: 5L }
+			]
+			x: 13.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE003000E0001"
+			icon: { id: "minecraft:cobweb" }
+			optional: true
+			rewards: [
+				{ id: "544DE003000E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE003000E0004", type: "command", command: "qshop currency give {p} coins 20", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE003000E0002", type: "kill", entity: "minecraft:spider", entityTypeTag: "tmm:hunts/spiders", value: 10L }
+			]
+			x: 21.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE003000F0001"
+			icon: { id: "minecraft:fermented_spider_eye" }
+			optional: true
+			rewards: [
+				{ id: "544DE003000F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE003000F0004", type: "command", command: "qshop currency give {p} coins 40", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE003000F0002", type: "kill", entity: "minecraft:spider", entityTypeTag: "tmm:hunts/spiders", value: 20L }
+			]
+			x: 29.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00300100001"
+			icon: { id: "minecraft:string" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300100003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300100004", type: "command", command: "qshop currency give {p} coins 100", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300100002", type: "kill", entity: "minecraft:spider", entityTypeTag: "tmm:hunts/spiders", value: 50L }
+			]
+			x: 37.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00300110001"
+			icon: { id: "minecraft:spider_spawn_egg" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300110003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300110004", type: "command", command: "qshop currency give {p} coins 200", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300110002", type: "kill", entity: "minecraft:spider", entityTypeTag: "tmm:hunts/spiders", value: 100L }
+			]
+			x: 45.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00300120001"
+			icon: { id: "minecraft:cave_spider_spawn_egg" }
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{ id: "544DE00300120003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300120004", type: "command", command: "qshop currency give {p} coins 250", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300120002", type: "kill", entity: "minecraft:spider", value: 1L }
+				{ id: "544DE00300120005", type: "kill", entity: "minecraft:cave_spider", value: 1L }
+				{ id: "544DE00300120006", type: "kill", entity: "born_in_chaos_v1:baby_spider", value: 1L }
+				{ id: "544DE00300120007", type: "kill", entity: "born_in_chaos_v1:mother_spider", value: 1L }
+				{ id: "544DE00300120008", type: "kill", entity: "eternal_starlight:nightfall_spider", value: 1L }
+				{ id: "544DE00300120009", type: "kill", entity: "irons_spellbooks:ice_spider", value: 1L }
+				{ id: "544DE0030012000A", type: "kill", entity: "occultism:wild_spider", value: 1L }
+				{ id: "544DE0030012000B", type: "kill", entity: "occultism:wild_cave_spider", value: 1L }
+				{ id: "544DE0030012000C", type: "kill", entity: "theaurorian:dungeon_spider", value: 1L }
+				{ id: "544DE0030012000D", type: "kill", entity: "theaurorian:spiderling", value: 1L }
+				{ id: "544DE0030012000E", type: "kill", entity: "twilightforest:hedge_spider", value: 1L }
+				{ id: "544DE0030012000F", type: "kill", entity: "twilightforest:king_spider", value: 1L }
+				{ id: "544DE00300120010", type: "kill", entity: "twilightforest:swarm_spider", value: 1L }
+				{ id: "544DE00300120011", type: "kill", entity: "goety:icy_spider", value: 1L }
+				{ id: "544DE00300120012", type: "kill", entity: "goety:bone_spider", value: 1L }
+				{ id: "544DE00300120013", type: "kill", entity: "goety:web_spider", value: 1L }
+			]
+			x: 53.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00300130001"
+			icon: { id: "minecraft:gunpowder" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300130003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300130004", type: "command", command: "qshop currency give {p} coins 10", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300130002", type: "kill", entity: "minecraft:creeper", entityTypeTag: "tmm:hunts/creepers", value: 5L }
+			]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00300140001"
+			icon: { id: "minecraft:flint" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300140003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300140004", type: "command", command: "qshop currency give {p} coins 20", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300140002", type: "kill", entity: "minecraft:creeper", entityTypeTag: "tmm:hunts/creepers", value: 10L }
+			]
+			x: 21.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00300150001"
+			icon: { id: "minecraft:fire_charge" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300150003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300150004", type: "command", command: "qshop currency give {p} coins 40", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300150002", type: "kill", entity: "minecraft:creeper", entityTypeTag: "tmm:hunts/creepers", value: 20L }
+			]
+			x: 29.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00300160001"
+			icon: { id: "minecraft:tnt" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300160003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300160004", type: "command", command: "qshop currency give {p} coins 100", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300160002", type: "kill", entity: "minecraft:creeper", entityTypeTag: "tmm:hunts/creepers", value: 50L }
+			]
+			x: 37.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00300170001"
+			icon: { id: "minecraft:creeper_head" }
+			optional: true
+			rewards: [
+				{ id: "544DE00300170003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300170004", type: "command", command: "qshop currency give {p} coins 200", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300170002", type: "kill", entity: "minecraft:creeper", entityTypeTag: "tmm:hunts/creepers", value: 100L }
+			]
+			x: 45.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00300180001"
+			icon: { id: "minecraft:creeper_spawn_egg" }
+			optional: true
+			shape: "octagon"
+			size: 1.5d
+			rewards: [
+				{ id: "544DE00300180003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00300180004", type: "command", command: "qshop currency give {p} coins 250", permission_level: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00300180002", type: "kill", entity: "minecraft:creeper", value: 1L }
+				{ id: "544DE00300180005", type: "kill", entity: "born_in_chaos_v1:phantom_creeper", value: 1L }
+				{ id: "544DE00300180006", type: "kill", entity: "graveyard:skeleton_creeper", value: 1L }
+				{ id: "544DE00300180007", type: "kill", entity: "eternal_starlight:solar_creeper", value: 1L }
+				{ id: "544DE00300180008", type: "kill", entity: "occultism:wild_horde_creeper", value: 1L }
+				{ id: "544DE00300180009", type: "kill", entity: "creeperoverhaul:badlands_creeper", value: 1L }
+				{ id: "544DE0030018000A", type: "kill", entity: "creeperoverhaul:bamboo_creeper", value: 1L }
+				{ id: "544DE0030018000B", type: "kill", entity: "creeperoverhaul:beach_creeper", value: 1L }
+				{ id: "544DE0030018000C", type: "kill", entity: "creeperoverhaul:birch_creeper", value: 1L }
+				{ id: "544DE0030018000D", type: "kill", entity: "creeperoverhaul:cave_creeper", value: 1L }
+				{ id: "544DE0030018000E", type: "kill", entity: "creeperoverhaul:dark_oak_creeper", value: 1L }
+				{ id: "544DE0030018000F", type: "kill", entity: "creeperoverhaul:desert_creeper", value: 1L }
+				{ id: "544DE00300180010", type: "kill", entity: "creeperoverhaul:dripstone_creeper", value: 1L }
+				{ id: "544DE00300180011", type: "kill", entity: "creeperoverhaul:hills_creeper", value: 1L }
+				{ id: "544DE00300180012", type: "kill", entity: "creeperoverhaul:jungle_creeper", value: 1L }
+				{ id: "544DE00300180013", type: "kill", entity: "creeperoverhaul:mushroom_creeper", value: 1L }
+				{ id: "544DE00300180014", type: "kill", entity: "creeperoverhaul:ocean_creeper", value: 1L }
+				{ id: "544DE00300180015", type: "kill", entity: "creeperoverhaul:savannah_creeper", value: 1L }
+				{ id: "544DE00300180016", type: "kill", entity: "creeperoverhaul:snowy_creeper", value: 1L }
+				{ id: "544DE00300180017", type: "kill", entity: "creeperoverhaul:spruce_creeper", value: 1L }
+				{ id: "544DE00300180018", type: "kill", entity: "creeperoverhaul:swamp_creeper", value: 1L }
+			]
+			x: 53.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE004002A0001"
+			icon: { id: "minecraft:deepslate" }
+			optional: true
+			shape: "diamond"
+			rewards: [
+				{ id: "544DE004002A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004002A0004", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004002A0002", type: "advancement", advancement: "creaturefeature:sinister" }
+			]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			id: "544DE004002B0001"
+			icon: { id: "creaturefeature:down_feathers" }
+			optional: true
+			rewards: [
+				{ id: "544DE004002B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004002B0004", type: "item", item: { id: "minecraft:ladder", count: 1 }, count: 6, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004002B0002", type: "checkmark" }
+			]
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			id: "544DE004002C0001"
+			icon: { id: "mowziesmobs:wrought_helmet" }
+			optional: true
+			shape: "diamond"
+			rewards: [
+				{ id: "544DE004002C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004002C0004", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004002C0002", type: "advancement", advancement: "mowziesmobs:kill_ferrous_wroughtnaut" }
+			]
+			x: 13.0d
+			y: 6.0d
+		}
+		{
+			id: "544DE004002D0001"
+			icon: { id: "minecraft:diamond_pickaxe" }
+			optional: true
+			shape: "diamond"
+			rewards: [
+				{ id: "544DE004002D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004002D0004", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004002D0002", type: "advancement", advancement: "mowziesmobs:kill_grottol_fortune" }
+			]
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			id: "544DE004002E0001"
+			icon: { id: "minecraft:soul_lantern" }
+			optional: true
+			shape: "diamond"
+			rewards: [
+				{ id: "544DE004002E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004002E0004", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004002E0002", type: "advancement", advancement: "graveyard:graveyard/crypt" }
+			]
+			x: 13.0d
+			y: 10.0d
+		}
+		{
+			id: "544DE004002F0001"
+			icon: { id: "graveyard:altar" }
+			optional: true
+			shape: "diamond"
+			rewards: [
+				{ id: "544DE004002F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004002F0004", type: "item", item: { id: "minecraft:red_banner", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004002F0002", type: "advancement", advancement: "graveyard:graveyard/lich_prison" }
+			]
+			x: 21.0d
+			y: 10.0d
+		}
+		{
+			id: "544DE00400300001"
+			icon: { id: "born_in_chaos_v1:nightmare_stalker_skull" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400300003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400300004", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 10, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400300002", type: "checkmark" }
+			]
+			x: 13.0d
+			y: 14.0d
+		}
+		{
+			id: "544DE00400310001"
+			icon: { id: "born_in_chaos_v1:mint_candy" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400310003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400310004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400310002", type: "item", item: { id: "born_in_chaos_v1:mint_candy", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 21.0d
+			y: 14.0d
+		}
+	]
+}

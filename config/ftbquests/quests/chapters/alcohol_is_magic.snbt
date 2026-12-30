@@ -2,11 +2,25 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "alcohol_is_magic"
-	group: "544D101000000000"
+	group: "544D106000000000"
 	icon: { id: "brewinandchewin:keg" }
 	id: "21C0000000000000"
-	images: [ ]
-	order_index: 3
+	images: [
+		{ id: "564DE00500200001", image: "#62C4F0", order: 1, x: 2.0000d, y: 2.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE00500200001", hover: ["Open A Field for the Kettle"] },
+		{ id: "564DE00500210001", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500210001", hover: ["Open Leave Room for Steam"] },
+		{ id: "564DE00500220001", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500220001", hover: ["Open Mind the Whistle"] },
+		{ id: "564DE00500230001", image: "#62C4F0", order: 1, x: 14.0000d, y: 3.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500230001", hover: ["Open A Quiet Week"] },
+		{ id: "564DE00500240001", image: "#62C4F0", order: 1, x: 14.0000d, y: 5.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500240001", hover: ["Open A Copper Still"] },
+		{ id: "564DE00500250001", image: "#62C4F0", order: 1, x: 18.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500250001", hover: ["Open The Last Shift"] },
+		{ id: "564DE00500260001", image: "#62C4F0", order: 1, x: 2.0000d, y: 6.0000d, width: 13.5832d, height: 0.15d, rotation: 71.5651d, position_locked: true, click_action: "open_quest:544DE00500260001", hover: ["Open Nine Leaves to Dry"] },
+		{ id: "564DE00500270001", image: "#62C4F0", order: 1, x: 6.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500270001", hover: ["Open A Proper Cup"] },
+		{ id: "564DE00500280001", image: "#62C4F0", order: 1, x: 10.0000d, y: 11.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500280001", hover: ["Open Another Shade of Tea"] },
+		{ id: "564DE00500290001", image: "#62C4F0", order: 1, x: 10.0000d, y: 13.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500290001", hover: ["Open A Second Pour"] },
+		{ id: "564DE005002A0001", image: "#62C4F0", order: 1, x: 14.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005002A0001", hover: ["Open Something for the Flask"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 12.0d, y: -6.0d, width: 52.7d, height: 52.7d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/glass_bottle.png", x: 0.0d, y: -29.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -35,8 +49,8 @@
 			tasks: [
 				{ id: "21C2000000000002", type: "checkmark" }
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 4.0d
+			y: -12.0d
 		}
 		{
 			id: "21C1000000000003"
@@ -49,8 +63,8 @@
 			tasks: [
 				{ id: "21C2000000000003", type: "item", item: { id: "brewinandchewin:keg", count: 1 } }
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 8.0d
+			y: -20.0d
 		}
 		{
 			id: "21C1000000000004"
@@ -63,8 +77,8 @@
 			tasks: [
 				{ id: "21C2000000000004", type: "item", item: { id: "brewinandchewin:tankard", count: 1 } }
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 12.0d
+			y: -20.0d
 		}
 		{
 			id: "21C1000000000005"
@@ -77,8 +91,8 @@
 			tasks: [
 				{ id: "21C2000000000005", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 16.0d
+			y: -20.0d
 		}
 		{
 			id: "21C1000000000006"
@@ -91,8 +105,8 @@
 			tasks: [
 				{ id: "21C2000000000006", type: "checkmark" }
 			]
-			x: 15.0d
-			y: 0.0d
+			x: 20.0d
+			y: -26.0d
 		}
 		{
 			id: "21C1000000000007"
@@ -106,8 +120,8 @@
 			tasks: [
 				{ id: "21C2000000000007", type: "checkmark" }
 			]
-			x: 15.0d
-			y: 4.0d
+			x: 20.0d
+			y: -22.0d
 		}
 		{
 			id: "21C1000000000008"
@@ -121,8 +135,8 @@
 			tasks: [
 				{ id: "21C2000000000008", type: "checkmark" }
 			]
-			x: 15.0d
-			y: 8.0d
+			x: 20.0d
+			y: -18.0d
 		}
 		{
 			id: "21C1000000000009"
@@ -136,8 +150,8 @@
 			tasks: [
 				{ id: "21C2000000000009", type: "checkmark" }
 			]
-			x: 18.0d
-			y: 4.0d
+			x: 20.0d
+			y: -14.0d
 		}
 		{
 			id: "21C100000000000A"
@@ -151,8 +165,8 @@
 			tasks: [
 				{ id: "21C200000000000A", type: "checkmark" }
 			]
-			x: 3.0d
-			y: 6.0d
+			x: 8.0d
+			y: -10.0d
 		}
 		{
 			id: "21C100000000000B"
@@ -166,8 +180,8 @@
 			tasks: [
 				{ id: "21C200000000000B", type: "item", item: { id: "cocktailsdelight:rum", count: 1 } }
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 12.0d
+			y: -10.0d
 		}
 		{
 			id: "21C100000000000C"
@@ -181,8 +195,8 @@
 			tasks: [
 				{ id: "21C200000000000C", type: "checkmark" }
 			]
-			x: 9.0d
-			y: 6.0d
+			x: 16.0d
+			y: -10.0d
 		}
 		{
 			id: "21C100000000000D"
@@ -196,8 +210,8 @@
 			tasks: [
 				{ id: "21C200000000000D", type: "checkmark" }
 			]
-			x: 12.0d
-			y: 6.0d
+			x: 20.0d
+			y: -10.0d
 		}
 		{
 			id: "21C100000000000E"
@@ -211,8 +225,8 @@
 			tasks: [
 				{ id: "21C200000000000E", type: "checkmark" }
 			]
-			x: 3.0d
-			y: 12.0d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			id: "21C100000000000F"
@@ -225,8 +239,8 @@
 			tasks: [
 				{ id: "21C200000000000F", type: "item", item: { id: "beachparty:palm_bar", count: 1 } }
 			]
-			x: 6.0d
-			y: 12.0d
+			x: 12.0d
+			y: -4.0d
 		}
 		{
 			id: "21C1000000000010"
@@ -239,8 +253,8 @@
 			tasks: [
 				{ id: "21C2000000000010", type: "item", item: { id: "beachparty:mini_fridge", count: 1 } }
 			]
-			x: 9.0d
-			y: 12.0d
+			x: 16.0d
+			y: -4.0d
 		}
 		{
 			id: "21C1000000000011"
@@ -253,8 +267,8 @@
 			tasks: [
 				{ id: "21C2000000000011", type: "item", item: { id: "beachparty:coconut_cocktail", count: 1 } }
 			]
-			x: 12.0d
-			y: 12.0d
+			x: 20.0d
+			y: -4.0d
 		}
 		{
 			id: "21C1000000000012"
@@ -268,8 +282,8 @@
 			tasks: [
 				{ id: "21C2000000000012", type: "checkmark" }
 			]
-			x: 15.0d
-			y: 12.0d
+			x: 24.0d
+			y: -6.0d
 		}
 		{
 			id: "21C1000000000013"
@@ -283,8 +297,162 @@
 			tasks: [
 				{ id: "21C2000000000013", type: "checkmark" }
 			]
-			x: 18.0d
+			x: 24.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00500200001"
+			icon: { id: "brewery:hops" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500200003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500200004", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500200002", type: "item", item: { id: "brewery:hops", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE00500210001"
+			icon: { id: "brewery:wooden_brewingstation" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500210003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500210004", type: "item", item: { id: "brewery:beer_mug", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500210002", type: "item", item: { id: "brewery:wooden_brewingstation", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE00500220001"
+			icon: { id: "brewery:beer_wheat" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500220003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500220004", type: "item", item: { id: "brewery:pretzel", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500220002", type: "item", item: { id: "brewery:beer_wheat", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE00500230001"
+			icon: { id: "brewery:barrel_main" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500230003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500230004", type: "item", item: { id: "brewery:bench", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500230002", type: "item", item: { id: "brewery:barrel_main", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			id: "544DE00500240001"
+			icon: { id: "brewery:copper_brewingstation" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500240003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500240004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500240002", type: "item", item: { id: "brewery:copper_brewingstation", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			id: "544DE00500250001"
+			icon: { id: "brewery:netherite_brewingstation" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500250003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500250004", type: "item", item: { id: "brewery:bar_counter", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500250002", type: "checkmark" }
+			]
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			id: "544DE00500260001"
+			icon: { id: "herbalbrews:dried_green_tea" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500260003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500260004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500260002", type: "item", item: { id: "herbalbrews:dried_green_tea", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
 			y: 12.0d
+		}
+		{
+			id: "544DE00500270001"
+			icon: { id: "herbalbrews:tea_kettle" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500270003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500270004", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500270002", type: "item", item: { id: "herbalbrews:tea_kettle", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE00500280001"
+			icon: { id: "herbalbrews:oolong_tea" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500280003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500280004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500280002", type: "item", item: { id: "herbalbrews:oolong_tea", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			id: "544DE00500290001"
+			icon: { id: "herbalbrews:milk_coffee" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500290003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500290004", type: "item", item: { id: "herbalbrews:lavender_blossom", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500290002", type: "item", item: { id: "herbalbrews:milk_coffee", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			id: "544DE005002A0001"
+			icon: { id: "herbalbrews:herbal_infusion" }
+			optional: true
+			rewards: [
+				{ id: "544DE005002A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005002A0004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005002A0002", type: "item", item: { id: "herbalbrews:herbal_infusion", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 10.0d
 		}
 	]
 }

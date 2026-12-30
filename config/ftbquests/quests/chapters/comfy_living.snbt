@@ -1,0 +1,138 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "comfy_living"
+	group: "544D106000000000"
+	icon: { id: "furniture:oak_shutter" }
+	id: "544DC00100040000"
+	images: [
+		{ id: "564DE00500340001", image: "#62C4F0", order: 1, x: 2.0571d, y: -3.0857d, width: 6.8507d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544DE00500340001", hover: ["Open A Sample Wall"] },
+		{ id: "564DE00500350001", image: "#62C4F0", order: 1, x: 6.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500350001", hover: ["Open Light through Crystalix"] },
+		{ id: "564DE00500360001", image: "#62C4F0", order: 1, x: 2.0857d, y: -1.0429d, width: 3.7559d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500360001", hover: ["Open A Change of Clothes"] },
+		{ id: "564DE00500370001", image: "#62C4F0", order: 1, x: 6.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500370001", hover: ["Open A Yard for Practice"] },
+		{ id: "564DE00500380001", image: "#62C4F0", order: 1, x: 2.0857d, y: 1.0429d, width: 3.7559d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500380001", hover: ["Open An Indoor Pond"] },
+		{ id: "564DE00500390001", image: "#62C4F0", order: 1, x: 6.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500390001", hover: ["Open A Warm Bath"] },
+		{ id: "564DE005003A0001", image: "#62C4F0", order: 1, x: 2.0571d, y: 3.0857d, width: 6.8507d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544DE005003A0001", hover: ["Open The Afternoon Shift"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 4.0d, y: 0.0d, width: 20.0d, height: 20.0d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/flower_pot.png", x: 0.0d, y: -9.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE00500330001"
+			icon: { id: "furniture:oak_shutter" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE00500330003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500330004", type: "item", item: { id: "furniture:curtain_cyan", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500330002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00500340001"
+			icon: { id: "rechiseled:chisel" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500340003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500340004", type: "item", item: { id: "minecraft:stone_bricks", count: 1 }, count: 16, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500340002", type: "item", item: { id: "rechiseled:chisel", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00500350001"
+			icon: { id: "crystalix:crystalix_wand" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500350003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500350004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500350002", type: "item", item: { id: "crystalix:crystalix_wand", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00500360001"
+			icon: { id: "furniture:oak_wardrobe" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500360003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500360004", type: "item", item: { id: "furniture:oak_mirror", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500360002", type: "item", item: { id: "furniture:oak_wardrobe", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00500370001"
+			icon: { id: "furniture:pells" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500370003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500370004", type: "item", item: { id: "furniture:wooden_planter", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500370002", type: "item", item: { id: "furniture:pells", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00500380001"
+			icon: { id: "furniture:iron_fish_tank" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500380003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500380004", type: "item", item: { id: "minecraft:seagrass", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500380002", type: "item", item: { id: "furniture:iron_fish_tank", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "544DE00500390001"
+			icon: { id: "furniture:steam_vent" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500390003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500390004", type: "item", item: { id: "furniture:steam_pipe", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500390002", type: "item", item: { id: "furniture:steam_vent", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544DE005003A0001"
+			icon: { id: "comforts:hammock_white" }
+			optional: true
+			rewards: [
+				{ id: "544DE005003A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005003A0004", type: "item", item: { id: "beachparty:beach_towel", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005003A0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+	]
+}

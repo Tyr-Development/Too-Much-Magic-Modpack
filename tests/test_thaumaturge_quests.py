@@ -14,7 +14,7 @@ CHAPTER = ROOT / "config/ftbquests/quests/chapters/thaumaturge.snbt"
 class ThaumaturgeQuests(unittest.TestCase):
     def test_base_route_and_alternatives(self):
         text = CHAPTER.read_text(encoding="utf-8")
-        self.assertEqual(set(re.findall(r'id: "([a-z_]+):', text)), {"minecraft", "thaumaturge"})
+        self.assertEqual(set(re.findall(r'id: "([a-z0-9_.-]+):', text)), {"thaumaturge"})
         blocks = {re.search(r'id: "([0-9A-F]{16})"', b)[1]: b
                   for b in quest_blocks(text, CHAPTER.name)}
         rows = json.loads((ROOT / "manifest/quest_content_resolved.json").read_text())["quests"]

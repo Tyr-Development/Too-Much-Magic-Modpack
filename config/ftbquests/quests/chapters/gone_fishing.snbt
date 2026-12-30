@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gone_fishing"
+	group: "544D106000000000"
+	icon: { id: "minecraft:fishing_rod" }
+	id: "544DC00100030000"
+	images: [
+		{ id: "564DE005002D0001", image: "#62C4F0", order: 1, x: 6.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005002D0001", hover: ["Open A Little Bell"] },
+		{ id: "564DE005002E0001", image: "#62C4F0", order: 1, x: 6.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005002E0001", hover: ["Open Inland Waters"] },
+		{ id: "564DE005002F0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 3.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE005002F0001", hover: ["Open What Neptune Left"] },
+		{ id: "564DE00500300001", image: "#62C4F0", order: 1, x: 6.0000d, y: 11.0000d, width: 7.0911d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544DE00500300001", hover: ["Open The Hot Seat"] },
+		{ id: "564DE00500310001", image: "#62C4F0", order: 1, x: 10.0000d, y: 13.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500310001", hover: ["Open A Diamond Detour"] },
+		{ id: "564DE00500320001", image: "#62C4F0", order: 1, x: 10.0000d, y: 15.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500320001", hover: ["Open Into the Depths"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 6.0d, y: 4.0d, width: 34.0d, height: 34.0d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/fishing_rod.png", x: 0.0d, y: -11.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544D503000900000"
+			icon: { id: "minecraft:fishing_rod" }
+			rewards: [
+				{ id: "544D603000900001", type: "xp", xp: 10 }
+				{ id: "544D703000900002", type: "item", item: { id: "aquaculture:tackle_box", count: 1 }, count: 1 }
+			]
+			tasks: [
+				{ id: "544D803000900000", type: "item", item: { id: "minecraft:fishing_rod", count: 1 } }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544D503000A00000"
+			icon: { id: "minecraft:cod" }
+			dependencies: ["544D503000900000"]
+			rewards: [
+				{ id: "544D603000A00001", type: "xp", xp: 15 }
+				{ id: "544D703000A00002", type: "item", item: { id: "farmersdelight:baked_cod_stew", count: 1 }, count: 1 }
+			]
+			tasks: [
+				{ id: "544D803000A00000", type: "item", item: { id: "minecraft:cod", count: 1 } }
+			]
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			id: "544D503000B00000"
+			icon: { id: "minecraft:salmon" }
+			dependencies: ["544D503000900000"]
+			rewards: [
+				{ id: "544D603000B00001", type: "xp", xp: 15 }
+				{ id: "544D703000B00002", type: "item", item: { id: "minecraft:cooked_salmon", count: 1 }, count: 2 }
+			]
+			tasks: [
+				{ id: "544D803000B00000", type: "item", item: { id: "minecraft:salmon", count: 1 } }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544D503000C00000"
+			icon: { id: "aquaculture:iron_fishing_rod" }
+			dependencies: ["544D503000900000"]
+			rewards: [
+				{ id: "544D603000C00001", type: "xp", xp: 30 }
+				{ id: "544D703000C00002", type: "item", item: { id: "aquaculture:iron_hook", count: 1 }, count: 1 }
+			]
+			tasks: [
+				{ id: "544D803000C00000", type: "item", item: { id: "aquaculture:iron_fishing_rod", count: 1 } }
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "544D503000D00000"
+			icon: { id: "aquaculture:gold_fishing_rod" }
+			dependencies: ["544D503000C00000"]
+			rewards: [
+				{ id: "544D603000D00001", type: "xp", xp: 40 }
+				{ id: "544D703000D00002", type: "item", item: { id: "aquaculture:gold_hook", count: 1 }, count: 1 }
+			]
+			tasks: [
+				{ id: "544D803000D00000", type: "item", item: { id: "aquaculture:gold_fishing_rod", count: 1 } }
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "544D503000E00000"
+			icon: { id: "aquaculture:neptunium_fishing_rod" }
+			dependencies: ["544D503000D00000"]
+			optional: true
+			rewards: [
+				{ id: "544D603000E00001", type: "xp", xp: 100 }
+				{ id: "544D703000E00002", type: "item", item: { id: "aquaculture:double_hook", count: 1 }, count: 1 }
+			]
+			tasks: [
+				{ id: "544D803000E00000", type: "item", item: { id: "aquaculture:neptunium_fishing_rod", count: 1 } }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE005002D0001"
+			icon: { id: "aquaculture:tackle_box" }
+			optional: true
+			rewards: [
+				{ id: "544DE005002D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005002D0004", type: "item", item: { id: "aquaculture:note_hook", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005002D0002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE005002E0001"
+			icon: { id: "aquaculture:smallmouth_bass" }
+			optional: true
+			rewards: [
+				{ id: "544DE005002E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005002E0004", type: "item", item: { id: "minecraft:brown_mushroom", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005002E0002", type: "item", item: { id: "aquaculture:smallmouth_bass", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE005002F0001"
+			icon: { id: "aquaculture:neptunes_bounty" }
+			optional: true
+			rewards: [
+				{ id: "544DE005002F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005002F0004", type: "item", item: { id: "aquaculture:fishing_line", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005002F0002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE00500300001"
+			icon: { id: "lavafishing:obsidian_fishing_rod" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500300003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500300004", type: "item", item: { id: "aquaculture:obsidian_hook", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500300002", type: "item", item: { id: "lavafishing:obsidian_fishing_rod", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			id: "544DE00500310001"
+			icon: { id: "aquaculture:diamond_fishing_rod" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500310003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500310004", type: "item", item: { id: "aquaculture:bobber", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500310002", type: "item", item: { id: "aquaculture:diamond_fishing_rod", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE00500320001"
+			icon: { id: "netherdepthsupgrade:lava_fishing_rod" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500320003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500320004", type: "item", item: { id: "minecraft:chain", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500320002", type: "item", item: { id: "netherdepthsupgrade:lava_fishing_rod", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 16.0d
+		}
+	]
+}

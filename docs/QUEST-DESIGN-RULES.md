@@ -1,5 +1,7 @@
 # Too Much Magic — quest design contract
 
+**December 30 owner update · [#1190 and #820](QUEST-RECOVERY-820.md).** For every stack and authored item choice, use the chapter's registered provider family, an ingredient in the current objective recipe or an ingredient in a direct successor's recipe. Prove tags against actual inputs. Review each mixed chapter grant against the specific lesson. Keep all shortcut and claim protections. The old uniqueness ratio is informational. The hunting board has explicitly approved one-time personal purses on cumulative team tallies and separate species cards. Its parallel kill tasks intentionally count together.
+
 > **Current ProjectE recipe policy:** The Philosopher's Stone must consume *one of several magical boss-associated drops* (Wilden Tribute, Gaia Spirit, Mine Key) in its center; all original other ingredients remain. Red MK3+ Power Flowers need Chaos Shard via direct recipes and MK3 upgrade. This is a recipe requirement, **not a player-kill quest lock**. Previous all-post-Chaos text below is historical. Until in-game enforcement and quest revisions are completed, all older quest text must be treated as stale design guidance. See [ProjectE plan](PROJECTE-TIERED-GATING-PROPOSAL.md).
 
 Approved 2026-11-14. Inspired by ATM10's navigational and branching approach. Quest text, reward choices, IDs and layouts are original; no copied ATM10 quests, images, loot tables or proprietary assets.
