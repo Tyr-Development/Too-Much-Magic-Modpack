@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Populate a REVIEW-ONLY offer list from the real archived Thanksgiving EMC census.
 
-Use historical stack evidence and the reviewed direct-ore mappings only.
+Use historical stack evidence and the reviewed metal and direct-ore projections only.
 The review artifact now includes an owner-approved provisional stock proposal;
 unverified nested members stay out, historical assumptions labeled, no live config write.
 """
@@ -77,8 +77,36 @@ def provisional_candidate(facts, values, policy, template):
     roots = ROOT / "kubejs/data/projecte/pe_custom_conversions/defaults.json"
     for value in json.loads(roots.read_text())["values"]["before"]:
         item = value.get("id", "")
-        if item.endswith("_ore") and item in facts:
+        if verified and item.endswith("_ore") and item in facts:
             mapped[item] = value["emc_value"]
+    if verified:
+        # Only for this provisional replay. Production quotes always use the
+        # matching post-map export (including actual resolved recipes and tags).
+        metals = json.loads(roots.with_name("metals.json").read_text())
+        anchors = {v["tag"]: v["emc_value"] for v in metals["values"]["before"]}
+        for item, family in policy["ore_family_overrides"].items():
+            tag = "c:ores/" + family
+            if item in facts and item in mapped and tag in anchors:
+                mapped[item] = anchors[tag]
+        for metal in ("iron", "copper", "gold"):
+            item = "minecraft:" + metal + "_ingot"
+            if item in mapped:
+                mapped[item] = anchors["c:ingots/" + metal]
+        # Historical gear agrees exactly with the vanilla ingredient totals.
+        # Hold a divergent or incomplete recipe instead of retaining a stale quote.
+        for part, (ingots, sticks) in {
+            "axe": (3, 2), "pickaxe": (3, 2), "sword": (2, 1), "boots": (4, 0),
+            "helmet": (5, 0), "leggings": (7, 0), "chestplate": (8, 0),
+        }.items():
+            item = "minecraft:iron_" + part
+            if item not in mapped:
+                continue
+            iron = values.get("minecraft:iron_ingot", 0)
+            stick = values.get("minecraft:stick", 0)
+            if iron and (not sticks or stick) and mapped[item] == ingots * iron + sticks * stick:
+                mapped[item] = ingots * anchors["c:ingots/iron"] + sticks * stick
+            else:
+                del mapped[item]
     generated, audit = generate(facts, mapped, policy, template)
     # Scrolls were added after the historical EMC export.
     # Keep the approved exceptions separate from that export's commodity evidence.

@@ -125,7 +125,7 @@ class ShopTest(unittest.TestCase):
             "minecraft:diamond": row("sell/gems"),
         }
         values = {key: 6400 for key in facts if key != "minecraft:diamond"}
-        values["minecraft:nether_quartz_ore"] = 3 * values["minecraft:quartz"]
+        values["minecraft:nether_quartz_ore"] = 14 * values["minecraft:quartz"]
         shop, audit = generate(facts, values, P, T)
         self.assertEqual((shop,audit), generate(dict(reversed(list(facts.items()))), values, P,T))
         by = {r["item"]: r for r in audit}
@@ -290,16 +290,16 @@ class ProvisionalShopTest(unittest.TestCase):
         offers = {(e["type"], e["item"]["item"]): e for t in current["tabs"] for e in t["entries"]}
         self.assertEqual(len(offers), RECEIPT["offer_count"])
         self.assertEqual(len({t["uuid"] for t in current["tabs"]}), 12)
-        for name, target in (("diamond", 1920), ("emerald", 3840)):
+        for name, target in (("diamond", 8960), ("emerald", 17920)):
             ore = offers["BUY", "minecraft:deepslate_" + name + "_ore"]
             gem = offers["SELL", "minecraft:" + name]
             cost = Fraction(ore["price"], ore["item"]["count"])
             payout = Fraction(gem["price"], gem["item"]["count"])
             self.assertEqual(cost, target)
             # Average of native ore_drops, including the extra one-drop outcome.
-            for fortune in range(10):
+            for fortune in range(44):
                 expected = Fraction(fortune + 1, 2) + Fraction(1, fortune + 2)
-                self.assertEqual(expected * payout > cost, fortune == 9)
+                self.assertEqual(expected * payout > cost, fortune == 43)
         lapis = offers["BUY", "minecraft:deepslate_lapis_ore"]
         self.assertGreater(Fraction(lapis["price"], lapis["item"]["count"]),
                            9 * Fraction(offers["SELL", "minecraft:lapis_lazuli"]["price"], 64))
@@ -354,6 +354,166 @@ class ProvisionalShopTest(unittest.TestCase):
         self.assertNotIn(("SELL","minecraft:iron_ingot"),offers)
         self.assertNotIn(("BUY","relics:chorus_staff"),offers)
         self.assertIn(("BUY","tyr_progression:curious_scroll_bundle"),offers)
+
+    def test_direct_ore_policy_at_each_denomination(self):
+        for family, drop_emc, appraisal in (("diamond", 8192, 114688), ("emerald", 16384, 229376),
+                                            ("quartz", 256, 3584), ("coal", 128, 384),
+                                            ("lapis", 864, 16848), ("redstone", 64, 864)):
+            ore = "minecraft:" + ("nether_" if family == "quartz" else "deepslate_") + family + "_ore"
+            facts = {ore: row("buy/ores", "eligible/overworld")}
+            for scale in (1, 100):
+                policy = dict(P, coin_emc=16 * scale, penny_emc=scale)
+                current = P["direct_ores"][family]
+                def appraisal_row(amount):
+                    _, audit = generate(facts, {ore: amount * scale, current["drop"]: drop_emc * scale}, policy, T)
+                    return next(r for r in audit if r["item"] == ore)
+                self.assertEqual(appraisal_row(appraisal)["status"], "quoted", family)
+                self.assertEqual(appraisal_row(appraisal - 1)["status"], "ore_appraisal_mismatch")
+                if family == "diamond":
+                    self.assertEqual(appraisal_row(24576)["status"], "ore_appraisal_mismatch")
+                    policy["direct_ores"] = dict(P["direct_ores"], diamond=dict(current, multiplier=3))
+                    self.assertEqual(appraisal_row(24576)["price"], 1920)
+                    self.assertEqual(appraisal_row(114688)["status"], "ore_appraisal_mismatch")
+
+    def test_sell_excludes_ore_ids_and_leaf_tags(self):
+        facts = {"minecraft:diamond_ore": row("sell/gems"),
+                 "example:rock": row("sell/ingots", extra=("c:ores/iron",)),
+                 "example:lump": row("sell/ingots", extra=("c:raw_materials/silver",))}
+        _, audit = generate(facts, dict.fromkeys(facts, 8192), P, T)
+        self.assertEqual({r["item"] for r in audit if r["status"] == "excluded"}, set(facts))
+
+    def test_provisional_gear_requires_a_matching_recipe(self):
+        from preview_historical_adventurer_shop import provisional_candidate
+        item = "minecraft:iron_axe"
+        facts = {item: row("buy/iron_gear", "eligible/overworld", stack=1)}
+        for old, wanted in ((62, [60]), (60, [])):
+            shop, _ = provisional_candidate(facts, {"tmm:coin": 64, "minecraft:iron_ingot": 18,
+                                                    "minecraft:stick": 4, item: old}, P, T)
+            self.assertEqual([e["price"] for t in shop["tabs"] for e in t["entries"]
+                              if e["item"]["item"] == item], wanted)
+
+    def test_ore_lots_and_refined_settlement(self):
+        shop = json.loads((ROOT / "config/qshop/shops/tmm.json").read_text())
+        quotes = {(e["type"], e["item"]["item"]): (e["item"]["count"], e["price"])
+                  for t in shop["tabs"] for e in t["entries"]}
+        self.assertEqual(quotes["BUY", "primalmagick:quartz_ore"], (1, 280))
+        for metal, lot, buy, sell in (("iron", 2, 709, 806), ("copper", 4, 709, 403),
+                                      ("gold", 2, 5670, 6450)):
+            self.assertEqual(quotes["BUY", "minecraft:deepslate_" + metal + "_ore"], (lot, buy))
+            self.assertEqual(quotes["SELL", "minecraft:" + metal + "_ingot"], (64, sell))
+            self.assertGreater(Fraction(buy, lot), 18 * Fraction(sell, 64))
+        for item in set(P["ore_family_overrides"]) | set(P["raw_metal_ids"]):
+            self.assertNotIn(("SELL", item), quotes)
+        for cat in CATALOG["categories"] + CATALOG["sale_categories"]:
+            entries = next(t["entries"] for t in shop["tabs"] if t["uuid"] == "tmm-" + cat["id"])
+            self.assertEqual(cat["entries"], [[e["item"]["item"], e["item"]["count"], e["price"]]
+                                               for e in entries])
+
+
+class ResourceEconomyTest(unittest.TestCase):
+    @staticmethod
+    def roots(name, namespace="tmm"):
+        path = ROOT / "kubejs/data" / namespace / "pe_custom_conversions" / (name + ".json")
+        return {v.get("tag", v.get("id")): v["emc_value"]
+                for v in json.loads(path.read_text())["values"]["before"]}
+
+    def test_ordinary_roots_and_conversions(self):
+        metals = self.roots("metals", "projecte")
+        drops = self.roots("defaults", "projecte")
+        for name, unit in (("copper", 126), ("iron", 252), ("tin", 252), ("silver", 504),
+                           ("lead", 504), ("nickel", 1008), ("gold", 2016), ("uranium", 4032)):
+            for form, expected in (("ingots/", unit), ("dusts/", unit), ("nuggets/", unit // 9),
+                                   ("raw_materials/", 6 * unit), ("ores/", 18 * unit),
+                                   ("storage_blocks/", 9 * unit), ("storage_blocks/raw_", 54 * unit)):
+                self.assertEqual(metals["c:" + form + name], expected)
+            self.assertEqual(unit % 9, 0)
+        for gem, emc in (("diamond", 114688), ("emerald", 229376), ("coal", 384),
+                         ("lapis", 16848), ("redstone", 864)):
+            for prefix in ("minecraft:", "minecraft:deepslate_"):
+                self.assertEqual(drops[prefix + gem + "_ore"], emc)
+        for quartz in ("minecraft:nether_quartz_ore", "primalmagick:quartz_ore"):
+            self.assertEqual(drops[quartz], 3584)
+        self.assertLess(metals["c:ores/gold"], drops["minecraft:diamond_ore"])
+        self.assertEqual(8 * metals["c:ingots/iron"], metals["c:ingots/gold"])
+        self.assertEqual(8192 - 4 * metals["c:ingots/gold"], 128)
+        for recipe in ("gold_ingot_to_diamond", "iron_ingot_to_ender_pearl"):
+            path = ROOT / "kubejs/data/projecte/recipe/conversions" / (recipe + ".json")
+            self.assertIn({"type": "neoforge:false"}, json.loads(path.read_text())["neoforge:conditions"])
+
+    def test_relative_parity_and_long_arithmetic(self):
+        netherite = 4 * (self.roots("defaults", "projecte")["minecraft:netherite_scrap"]
+                         + self.roots("metals", "projecte")["c:ingots/gold"])
+        self.assertEqual(netherite, 4202368)
+        draconium = 9 * netherite
+        forms = self.roots("draconium")
+        for key, expected in (("ingots", draconium), ("nuggets", netherite), ("dusts", draconium),
+                              ("storage_blocks", 9 * draconium), ("ores", 3 * draconium)):
+            self.assertEqual(forms["c:" + key + "/draconium"], expected)
+        chaos = self.roots("chaos_shards")
+        for i, form in enumerate(("small_chaos_frag", "medium_chaos_frag", "large_chaos_frag", "chaos_shard")):
+            unit = chaos["draconicevolution:" + form]
+            self.assertEqual(unit, netherite * 9 ** i)
+            self.assertLess(unit * 100 * 64, 2**63)
+        exotic = self.roots("exotic_metals")
+        scrap = draconium // 4
+        for name, unit in (("mithril_ingot", draconium), ("mithril_scrap", scrap), ("raw_mithril", 6 * scrap),
+                           ("mithril_ore", 18 * scrap), ("deepslate_mithril_ore", 18 * scrap)):
+            self.assertEqual(exotic["irons_spellbooks:" + name], unit)
+        self.assertEqual(self.roots("apotheosis_materials")["apotheosis:godforged_pearl"], draconium)
+        self.assertEqual(exotic["c:ingots/iesnium"], 576)
+        self.assertEqual(exotic["c:ingots/replica"], 8190)
+        self.assertEqual(exotic["enigmaticlegacyplus:etherium_ingot"], 4194882)
+
+    def test_seed_charge_preserves_net_productivity(self):
+        metals = self.roots("metals", "projecte")
+        sulfur = self.roots("sulfur")["c:dusts/sulfur"]
+        self.assertEqual(sulfur, metals["c:ingots/copper"])
+        seeds = {"neovitae:sulfur": sulfur, "minecraft:gold_nugget": metals["c:nuggets/gold"]}
+        for ns, metal in (("minecraft", "copper"), ("minecraft", "iron"), ("minecraft", "gold"),
+                          ("occultism", "silver"), ("embers", "lead")):
+            seeds[ns + ":raw_" + metal] = metals["c:raw_materials/" + metal]
+        for item, unit in seeds.items():
+            path = ROOT / "kubejs/data/tmm/recipe/alkahestry" / (item.replace(":", "__") + ".json")
+            recipe = json.loads(path.read_text())
+            self.assertEqual(recipe["ingredient"]["items"], [item])
+            self.assertTrue(recipe["ingredient"]["strict"])
+            self.assertEqual(recipe["result_count"], 11 if item == "neovitae:sulfur" else 6)
+            self.assertEqual((recipe["result_count"] - 1) * unit, 10 * recipe["charge"])
+            self.assertLessEqual(recipe["charge"], 9999)
+
+    def test_exchange_contracts(self):
+        def manifest(name):
+            return json.loads((ROOT / "manifest" / (name + ".json")).read_text())
+        authored, resolved = [{q["title"]: q for q in manifest(name)["quests"]}
+                              for name in ("quest_content", "quest_content_resolved")]
+        chapter = (ROOT / "config/ftbquests/quests/chapters/endgame_roadmap.snbt").read_text()
+        lang = (ROOT / "config/ftbquests/quests/lang/en_us.snbt").read_text()
+        policy = manifest("resource-sale-pricing")
+        self.assertEqual(policy["coin_emc"], P["coin_emc"])
+        self.assertEqual(policy["target_multipliers"], [10, 7.5, 5, 1.25])
+        for metal, unit in (("copper", 126), ("iron", 252)):
+            rows = [s for s in policy["sales"] if s["item"].startswith("minecraft:" + metal + "_")]
+            self.assertEqual(len(rows), 4)
+            for i, sale in enumerate(rows):
+                title, coins = sale["title"], sale["coins"]
+                amount = unit * (1 if i < 2 else 9)
+                self.assertEqual((sale["unit_emc"], sale["count"]), (amount, (8, 32, 16, 256)[i]))
+                self.assertEqual(sale["input_emc"], amount * sale["count"])
+                self.assertEqual(sale["ratio"], policy["target_multipliers"][i])
+                self.assertEqual(sale["payout_emc"], sale["input_emc"] * Fraction(sale["ratio"]))
+                self.assertEqual(sale["payout_emc"], coins * P["coin_emc"])
+                self.assertEqual(sale["repeatable"], i == 3)
+                for row_data in (authored[title], resolved[title]):
+                    self.assertTrue(row_data["consume_items"])
+                    self.assertEqual(row_data["reward"]["coin"], coins)
+                    self.assertEqual(row_data["criterion"]["id"], sale["item"])
+                    self.assertEqual(row_data["criterion"]["count"], sale["count"])
+                description = authored[title]["description"]
+                self.assertIn(f"for {coins:,} coins", description)
+                self.assertIn('quest.' + resolved[title]["quest_id"] + '.quest_desc: ["' + description + '"]', lang)
+                command = 'id: "' + resolved[title]["item_reward_id"] + '", type: "command", command: "'
+                self.assertIn(command + 'qshop currency give {p} coins ' + str(coins) + '"', chapter)
+
 
 if __name__ == "__main__":
     unittest.main()
