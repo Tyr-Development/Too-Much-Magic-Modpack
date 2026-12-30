@@ -24,6 +24,25 @@ var TMMRegistryCapture = (function () {
       return {status:'observed',value:JSON.parse(raw),raw_json:raw};
     } catch(e) { return {status:'unknown',reason:String(e)}; }
   }
+  function mapGeneration() {
+    return probe(() => cls('moze_intel.projecte.emc.EMCMappingHandler').getLoadIndex());
+  }
+  function market(job,recipe,out) {
+    let presets=cls('net.blay09.mods.farmingforblockheads.registry.MarketPresetRegistry');
+    let payment=recipe.getPaymentOrDefault(), cost=null;
+    if (payment!=null) {
+      let ingredient=payment.ingredient(), items=[], stacks=ingredient.getItems();
+      for (let i=0;i<stacks.length;i++) items.push(String(job.R.ITEM.getKey(stacks[i].getItem())));
+      cost={items:items.sort(),count:payment.count(),
+        special:!ingredient.isSimple() || payment.tooltip().isPresent()};
+    }
+    let preset=recipe.getPreset(), category=recipe.getCategory();
+    return {enabled:presets.isRecipeEnabled(recipe),
+      preset:preset==null?null:String(preset),category:category==null?null:String(category),
+      output:{id:String(job.R.ITEM.getKey(out.getItem())),count:out.getCount(),
+        default_stack:out.getComponentsPatch().isEmpty() && cls('net.minecraft.world.item.ItemStack').isSameItemSameComponents(out,out.getItem().getDefaultInstance())},
+      payment:cost};
+  }
   function flush(job) {
     if (!job.pending.length) return;
     let file=job.directory+String(job.result.shards.length)+'.json';
@@ -46,6 +65,7 @@ var TMMRegistryCapture = (function () {
       shards:job.result.shards.length,running:job.result.running,errors:job.result.errors});
   }
   function finish(job,complete,reason) {
+    job.result.projecte_end=mapGeneration();
     active=null;job.result.running=false;job.result.command_completed=complete;
     if (reason) job.result.errors.push(reason);
     checkpoint(job,complete?'capture_complete_with_declared_limits':'capture_stopped_partial');
@@ -116,7 +136,7 @@ var TMMRegistryCapture = (function () {
         directory:'tmm-registry-captures/'+String(started)+'/',tasks:[],task:0,ticks:0,
         ops:cls('net.minecraft.resources.RegistryOps').create(cls('com.mojang.serialization.JsonOps').INSTANCE,server.registryAccess()),
         result:{schema:'tmm-registry-capture/2',collector:'tick-stream-v1',build_sha:String(build.integration_commit),
-          captured_utc:String(cls('java.time.Instant').now()),shards:[],total_entries:0,errors:[],coverage:{},
+          captured_utc:String(cls('java.time.Instant').now()),projecte_start:mapGeneration(),shards:[],total_entries:0,errors:[],coverage:{},
           oversized_records:[],running:true,command_completed:false,
           performance:{rows_per_tick_limit:ROWS_PER_TICK,tick_budget_ms:TICK_BUDGET_MS,shard_rows:SHARD_ROWS,
             shard_character_target:SHARD_CHARACTERS,caveat:'A single native getter/codec or disk write can exceed the cooperative budget.'},
@@ -185,6 +205,9 @@ var TMMRegistryCapture = (function () {
             v.result_summary=result.status==='observed' ? probe(() => ({
               id:String(job.R.ITEM.getKey(result.value.getItem())),count:result.value.getCount()
             })) : result;
+            if (type.value==='farmingforblockheads:market') {
+              v.market=probe(() => market(job,recipe,result.value));
+            }
             if (type.value==='replication:matter_value') {
               v.matter_payload=encoded(job,() => [
                 cls('com.buuz135.replication.recipe.MatterValueRecipe').CODEC.codec(),recipe
