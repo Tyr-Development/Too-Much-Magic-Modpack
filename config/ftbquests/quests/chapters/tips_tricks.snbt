@@ -22,7 +22,7 @@
 		{ id: "564D502001C00000", image: "#62C4F0", order: 1, x: -14.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001C00000", hover: ["Open TrashSlot: Delete Only What You Mean To"] },
 		{ id: "564D502000900000", image: "#62C4F0", order: 1, x: -2.1071d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D502000900000", hover: ["Open Claim Your Base"] },
 		{ id: "564D502002000000", image: "#62C4F0", order: 1, x: -6.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502002000000", hover: ["Open Prefab: A Head Start on Housing"] },
-		{ id: "564D502001E00000", image: "#62C4F0", order: 1, x: -10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001E00000", hover: ["Open TreeChop and Leaves Be Gone"] },
+		{ id: "564D502001E00000", image: "#62C4F0", order: 1, x: -10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001E00000", hover: ["Open TreeChop: Mind the Roof"] },
 		{ id: "564D502001D00000", image: "#62C4F0", order: 1, x: -14.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001D00000", hover: ["Open Harvest with Ease"] },
 		{ id: "564D502000C00000", image: "#62C4F0", order: 1, x: 2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502000C00000", hover: ["Open Search Biomes"] },
 		{ id: "564D502000A00000", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502000A00000", hover: ["Open Understand Lootr Chests"] },
@@ -35,6 +35,11 @@
 		{ id: "564D502001200000", image: "#62C4F0", order: 1, x: -6.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001200000", hover: ["Open Double Raw Ore: Occultism or Mahou?"] },
 		{ id: "564D502001300000", image: "#62C4F0", order: 1, x: 4.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D502001300000", hover: ["Open Need Early Flight? Compare Brooms"] },
 		{ id: "564D502001400000", image: "#62C4F0", order: 1, x: 6.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D502001400000", hover: ["Open Vengeance Pickaxe: Fortune with a Price"] },
+		{ id: "564DE00400020001", image: "#62C4F0", order: 1, x: -12.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00400020001", hover: ["Open Leaves Be Gone"] },
+		{ id: "564DE00400030001", image: "#62C4F0", order: 1, x: -8.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00400030001", hover: ["Open CobbleGen Galore"] },
+		{ id: "564DE00700010001", image: "#62C4F0", order: 1, x: -12.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00700010001", hover: ["Open Fifteen Shelves and a Candle"] },
+		{ id: "564DE00700020001", image: "#62C4F0", order: 1, x: -14.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE00700020001", hover: ["Open Three Bottles at a Time"] },
+		{ id: "564DE00700030001", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE00700030001", hover: ["Open A Sword Beside the Spellbook"] },
 		{ image: "minecraft:textures/item/book.png", x: -4.0d, y: -9.0d, width: 2.0d, height: 2.0d },
 		{ image: "minecraft:textures/item/lever.png", x: 16.0d, y: -6.0d, width: 2.0d, height: 2.0d },
 		{ image: "minecraft:textures/item/chest.png", x: -20.0d, y: 2.0d, width: 2.0d, height: 2.0d },
@@ -283,7 +288,7 @@
 			]
 			x: 8.0d
 			y: 8.0d
-		},,
+		}
 		{
 			id: "544D502001600000"
 			icon: { id: "comforts:sleeping_bag_red" }
@@ -296,7 +301,7 @@
 			]
 			x: 12.0d
 			y: 4.0d
-		},
+		}
 		{
 			id: "544D502001700000"
 			icon: { id: "minecraft:apple" }
@@ -309,7 +314,7 @@
 			]
 			x: -20.0d
 			y: -4.0d
-		},
+		}
 		{
 			id: "544D502001800000"
 			icon: { id: "minecraft:emerald_ore" }
@@ -322,7 +327,7 @@
 			]
 			x: -16.0d
 			y: -4.0d
-		},
+		}
 		{
 			id: "544D502001900000"
 			icon: { id: "minecraft:enchanting_table" }
@@ -335,7 +340,7 @@
 			]
 			x: -12.0d
 			y: -4.0d
-		},
+		}
 		{
 			id: "544D502001A00000"
 			icon: { id: "minecraft:jukebox" }
@@ -348,7 +353,7 @@
 			]
 			x: 8.0d
 			y: -8.0d
-		},
+		}
 		{
 			id: "544D502001B00000"
 			icon: { id: "minecraft:tripwire_hook" }
@@ -361,7 +366,7 @@
 			]
 			x: 8.0d
 			y: -4.0d
-		},
+		}
 		{
 			id: "544D502001C00000"
 			icon: { id: "minecraft:lava_bucket" }
@@ -374,7 +379,7 @@
 			]
 			x: -16.0d
 			y: 0.0d
-		},
+		}
 		{
 			id: "544D502001D00000"
 			icon: { id: "minecraft:wheat" }
@@ -387,7 +392,7 @@
 			]
 			x: -16.0d
 			y: 4.0d
-		},
+		}
 		{
 			id: "544D502001E00000"
 			icon: { id: "minecraft:iron_axe" }
@@ -400,7 +405,7 @@
 			]
 			x: -12.0d
 			y: 4.0d
-		},
+		}
 		{
 			id: "544D502001F00000"
 			icon: { id: "minecraft:totem_of_undying" }
@@ -413,7 +418,7 @@
 			]
 			x: 16.0d
 			y: 0.0d
-		},
+		}
 		{
 			id: "544D502002000000"
 			icon: { id: "prefab:item_house" }
@@ -426,7 +431,7 @@
 			]
 			x: -8.0d
 			y: 4.0d
-		},
+		}
 		{
 			id: "544D502002100000"
 			icon: { id: "minecraft:golden_helmet" }
@@ -439,7 +444,7 @@
 			]
 			x: 8.0d
 			y: 4.0d
-		},
+		}
 		{
 			id: "544D502002200000"
 			icon: { id: "minecraft:writable_book" }
@@ -452,6 +457,76 @@
 			]
 			x: 12.0d
 			y: -4.0d
+		}
+		{
+			id: "544DE00400020001"
+			icon: { id: "minecraft:oak_leaves" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400020004", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400020002", type: "checkmark" }
+			]
+			x: -12.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE00400030001"
+			icon: { id: "cobblegengalore:block_gen_stone" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400030004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400030002", type: "item", item: { id: "cobblegengalore:block_gen_stone", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: -8.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE00700010001"
+			icon: { id: "minecraft:bookshelf" }
+			optional: true
+			rewards: [
+				{ id: "544DE00700010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00700010004", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 9, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00700010002", type: "checkmark" }
+			]
+			x: -12.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE00700020001"
+			icon: { id: "minecraft:brewing_stand" }
+			optional: true
+			rewards: [
+				{ id: "544DE00700020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00700020004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00700020002", type: "checkmark" }
+			]
+			x: -16.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE00700030001"
+			icon: { id: "minecraft:armor_stand" }
+			optional: true
+			rewards: [
+				{ id: "544DE00700030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00700030004", type: "item", item: { id: "minecraft:armor_stand", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00700030002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 8.0d
 		}
 	]
 }

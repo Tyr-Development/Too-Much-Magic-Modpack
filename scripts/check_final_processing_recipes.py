@@ -35,24 +35,30 @@ def check_result(id,item):
     r=output(id)
     assert r.get("id",r.get("item"))==item,f"Incorrect output for {id}: {r}"
 
-# Confirm MAHOU IS NOT an ingot->2 dust->2 ingot closed loop.
-# The final KubeJS recipe is the only authoritative proof of replaceInput.
-for metal in ("iron","gold"):
-    for suffix,count in (("",1),("_2",2)):
-        id="mahoutsukai:powdered_"+metal+suffix
-        r=req(id)
-        inputs=r.get("ingredients",[])
-        assert {"tag":"c:raw_materials/"+metal} in inputs, f"{id}: no RAW input {inputs}"
-        assert not any(x.get("tag")=="c:ingots/"+metal for x in inputs if isinstance(x,dict)), (
-            f"{id} could turn ingot back into multiplied dust"
-        )
-        assert output(id).get("id")=="mahoutsukai:powdered_"+metal,id
-        assert int(output(id).get("count",1))==count,id
-for gem in ("diamond","emerald","quartz"):
-    id="mahoutsukai:powdered_"+gem+"_2"
-    assert {"tag":"c:ores/"+gem} in req(id).get("ingredients",[]), (
-        f"{id} must require ore for double-powder yield"
-    )
+# Check the loaded recipes, including untouched native gemstone routes.
+mahou_ids = []
+for name in ("iron", "gold", "copper", "lead", "silver", "diamond", "emerald", "quartz"):
+    prefix = "tmm:mahou/" if name in ("copper", "silver", "lead") else "mahoutsukai:powdered_"
+    gem = name in ("diamond", "emerald")
+    for suffix, count, tool in (("", 1, "hammer"), ("_2", 2, "mortar_and_pestle")):
+        id = prefix + name + suffix
+        mahou_ids.append(id)
+        r = req(id)
+        source = {"tag": "c:raw_materials/" + name}
+        if gem or name == "quartz":
+            source = {"item": "minecraft:" + name}
+        if name == "quartz" and count == 2:
+            source = {"tag": "c:ores/quartz"}
+        inputs = r.get("ingredients", [])
+        assert len(inputs) == 2 and source in inputs and {"item": "mahoutsukai:" + tool} in inputs, (id, inputs)
+        check_result(id, "mahoutsukai:powdered_" + name if gem else "neovitae:" + name + "_dust")
+        assert int(output(id).get("count", 1)) == count, id
+
+for recipe_id, slots in (("mahoujin_projector", "F"), ("mystic_code", "ABC")):
+    id = "mahoutsukai:" + recipe_id
+    mahou_ids.append(id)
+    for slot in slots:
+        assert req(id)["key"][slot] == {"tag": "tmm:mahou_gold_catalysts"}, (id, slot)
 
 dust_sources={
  "iron":("primalmagick:iron_ingot_from_grit_smelting","primalmagick:iron_ingot_from_grit_blasting","minecraft:iron_ingot"),
@@ -147,14 +153,7 @@ for id in (
 ):
     req(id)
 
-watched=[
- "mahoutsukai:powdered_iron",
- "mahoutsukai:powdered_iron_2",
- "mahoutsukai:powdered_gold",
- "mahoutsukai:powdered_gold_2",
- "mahoutsukai:powdered_diamond_2",
- "mahoutsukai:powdered_emerald_2",
- "mahoutsukai:powdered_quartz_2",
+watched=mahou_ids + [
  "tmm:netherite_scrap_dust_smelting",
  "tmm:netherite_scrap_dust_blasting",
  "minecraft:quartz",
@@ -175,7 +174,7 @@ a.json_out.write_text(json.dumps(out,indent=2)+"\n")
 md=["# Effective post-KubeJS material processing audit","",
     "Validated **"+str(out["total_exported_json_files"])+"** exported recipe JSON files.",
     "All expected retained recipes checked; **"+str(len(removed))+"** redundant or unsafe recipe IDs absent.",
-    "Mahou iron and gold both require RAW iron/gold for hammer 1x and mortar 2x; gem mortar doubling requires Silk Touch ore.",
+    "Mahou hammer 1x / mortar 2x use raw metals, distinct native diamond and emerald powders from gems, and quartz ore for doubled quartz.",
     "Iron/gold/silver/lead dust smelting+blasting each use a single shared material tag and canonical ingot output.",
     "Quartz ore remains distinct from Malum natural quartz ore; Pastel blackslag copper retains its raw-copper furnace output.",
     "Netherite scrap from dust yields 1 scrap at 2 XP per dust, both furnace and blast-furnace.","",

@@ -28,6 +28,17 @@ def main():
     index = read("index.toml")
     pack = tomllib.loads(read("pack.toml"))
     assert hashlib.sha256(index.encode("utf-8")).hexdigest() == pack["index"]["hash"]
+    schools = dict(cryomancer="ice", pyromancer="fire", archevoker="evocation",
+                   apothecarist="nature", cultist="blood", necromancer="any")
+    casters = {"irons_spellbooks:" + key: school for key, school in schools.items()}
+    assert {t["entity"]: t["scroll_school"] for t in source["targets"] if "scroll_school" in t} == casters
+    loot = "kubejs/data/tmm/loot_table/gateways/mob_caster_"
+    ink, runes, wildcard = json.loads(read(loot + "supplies.json"))["pools"]
+    assert ink["rolls"] == {"type": "minecraft:uniform", "min": 16, "max": 24}
+    assert sum(entry["weight"] for entry in ink["entries"]) == 100
+    assert any(e["name"] == "irons_spellbooks:legendary_ink" and e["weight"] == 1 for e in ink["entries"])
+    assert runes == {"rolls": 3, "entries": [{"type": "minecraft:item", "name": "irons_spellbooks:blank_rune"}]}
+    assert wildcard["rolls"] == 1
     for t in source["targets"]:
         rid = f"mob_{t['family']}_{t['entity'].split(':', 1)[1]}"
         gp = f"kubejs/data/tmm/gateways/{rid}.json"
@@ -53,7 +64,32 @@ def main():
         assert parchment == ([{"type": "gateways:stack", "stack": {"id": "improvableskills:parchment_fragment", "count": expected}}] if expected else [])
         assert not gate["failures"] and gate["rules"]["remove_mobs_on_failure"]
         assert all(not w.get("rewards") for w in gate["waves"]), "No bonus mob loot from waves"
-        for path in (gp, rp):
+        tables = [r for r in gate["rewards"] if r["type"] == "gateways:loot_table"]
+        paths = [gp, rp]
+        if t["entity"] in casters:
+            school = casters[t["entity"]]
+            assert len(tables) == 1 and tables[0].get("rolls", 1) == 1
+            assert tables[0]["loot_table"] == "tmm:gateways/mob_caster_" + school
+            paths.extend([loot + school + ".json", loot + "supplies.json"])
+            shared, themed = json.loads(read(paths[2]))["pools"]
+            assert shared == {"rolls": 1, "entries": [{"type": "minecraft:loot_table", "value": "tmm:gateways/mob_caster_supplies"}]}
+            assert themed["rolls"] == 2
+            for pool in [themed, wildcard]:
+                entry, = pool["entries"]
+                assert entry["name"] == "irons_spellbooks:scroll"
+                func, = entry["functions"]
+                assert func["function"] == "irons_spellbooks:randomize_spell"
+                wanted = {"school": "irons_spellbooks:" + school} if pool is themed and school != "any" else {}
+                assert func.get("spell_filter", {}) == wanted
+            assert not gate["waves"][0].get("modifiers")
+            for i, wave in enumerate(gate["waves"][1:], 1):
+                health, resist = wave["modifiers"]
+                assert health["attribute"] == "minecraft:generic.max_health" and health["value"] == i / 2
+                assert resist["effect"]["effect"] == "minecraft:resistance" and resist["effect"]["amplifier"] == i - 1
+                assert wave["max_wave_time"] > gate["waves"][i-1]["max_wave_time"]
+        else:
+            assert not tables
+        for path in paths:
             digest = hashlib.sha256(read(path).encode("utf-8")).hexdigest()
             assert f'file = "{path}"\nhash = "{digest}"' in index, path
     langpath = "kubejs/assets/tmm/lang/en_us.json"

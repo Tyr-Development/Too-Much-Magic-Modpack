@@ -1,0 +1,97 @@
+"""Migration receipts and the #820 team tally / personal claim contract."""
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import re
+import tomllib
+import unittest
+
+from scripts.quest_survey import hunt_review
+from scripts.validate_quests import check_kill, quest_blocks
+
+ROOT = Path(__file__).resolve().parents[1]
+FTB = ROOT / "config/ftbquests/quests"
+TAGS = ROOT / "kubejs/data/tmm/tags/entity_type/hunts"
+
+
+class Recovery(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.chapters = json.loads((ROOT / "manifest/quest_chapters.json").read_text())["chapters"]
+        cls.rows = json.loads((ROOT / "manifest/quest_content_resolved.json").read_text())["quests"]
+        cls.blocks = {}
+        for path in (FTB / "chapters").glob("*.snbt"):
+            for block in quest_blocks(path.read_text(), path.name):
+                cls.blocks[re.search(r'id: "([A-F0-9]{16})"', block)[1]] = block
+
+    def test_legacy_tasks_links_and_receipts(self):
+        # Compare with the original 5fc73bc8 native book. Ignore chapter moves,
+        # layouts, descriptions and gift contents. Include every secondary ID.
+        legacy = {}
+        for key, block in self.blocks.items():
+            if key.startswith("544DE"):
+                continue
+            legacy[key] = (re.findall(r'\bid: "([0-9A-F]{16})"', block)[1:],
+                           re.findall(r'dependencies: (.*)', block),
+                           block.split("tasks: [", 1)[1].rsplit("]", 1)[0])
+        self.assertEqual(len(legacy), 1161)
+        digest = hashlib.sha256(json.dumps(legacy, sort_keys=True).encode()).hexdigest()
+        self.assertEqual(digest, "27744fae30c3e3d76056b0d51e26027a2f657f57f97fc8f38e6487ee92ff1ecf")
+
+    def test_hunts(self):
+        quests = [r for r in self.rows if r["chapter"] == "Monster Hunting" and "coin" in r["reward"]]
+        payouts = {r["quest_id"] for r in quests}
+        self.assertEqual(len(payouts), 24)
+        board = hunt_review(TAGS, {})
+        seen = set()
+        self.assertEqual(sum(r["reward"]["coin"] for r in quests), 2480)
+        for family in ("zombies", "skeletons", "spiders", "creepers"):
+            members = set(board["tmm:hunts/" + family]["authored"])
+            self.assertFalse(members & seen)
+            seen.update(members)
+            goals = [r for r in quests if family in (r["criterion"].get("family"), r["criterion"].get("id"))]
+            self.assertCountEqual([(r["criterion"].get("count"), r["reward"]["coin"]) for r in goals],
+                                  [(5, 10), (10, 20), (20, 40), (50, 100), (100, 200), (None, 250)])
+            for r in goals:
+                key = r["quest_id"]
+                block = self.blocks[key]
+                self.assertNotIn("dependencies:", block)
+                self.assertNotIn("can_repeat:", block)
+                self.assertIn('permission_level: 2, team_reward: false', block)
+                check_kill(r, block, payouts)
+                with self.assertRaises(ValueError):
+                    check_kill(r, block.replace('type: "kill"', 'type: "checkmark"', 1), payouts)
+                if r["criterion"]["type"] == "coverage":
+                    targets = r["criterion"]["entities"]
+                    self.assertEqual(len(targets), len(set(targets)))
+                    aliases = {m for m in members if m.endswith("_not_despawn")}
+                    conversions = {"goety:hostile_zombie_vindicator", "goety:hostile_skeleton_pillager"}
+                    self.assertEqual(set(targets), members - aliases - conversions)
+                    self.assertEqual(len(targets), len(r["task_ids"]))
+                    with self.assertRaises(ValueError):
+                        check_kill(r, block + "min_required_tasks: 1", payouts)
+        self.assertTrue({"minecraft:zombie", "minecraft:husk", "minecraft:drowned",
+                         "creaturefeature:minds", "born_in_chaos_v1:zombie_clown_not_despawn"}
+                        <= set(board["tmm:hunts/zombies"]["authored"]))
+        self.assertIn("eternal_starlight:zombified_ratlin", board["tmm:hunts/zombies"]["authored"])
+        self.assertTrue({"alexscaves:gumbeeper", "alexscaves:nucleeper", "botania:manaseal_creeper"}
+                        <= set(board["tmm:hunts/creepers"]["authored"]))
+        self.assertFalse({"goety_cataclysm:zombie_amethyst_crab", "rootsclassic:phantom_skeleton",
+                          "minecraft:zombie_horse", "twilightforest:loyal_zombie", "goety:zombie_vindicator"} & seen)
+        index = tomllib.loads((ROOT / "index.toml").read_text())
+        hashes = {entry["file"]: entry["hash"] for entry in index["files"]}
+        for tag in TAGS.glob("*.json"):
+            self.assertEqual(hashes[tag.relative_to(ROOT).as_posix()], hashlib.sha256(tag.read_bytes()).hexdigest())
+
+    def test_collections_are_scoped_and_optional(self):
+        chapters = {c["name"] for c in self.chapters if c["category"] == "Challenges"}
+        self.assertEqual(chapters, {"Master Angler", "The Grand Feast", "The Menagerie", "Boss Hunter",
+                                    "World Traveller", "Treasure Hunter", "Too Much Magic"})
+        starters = [q for q in self.rows if q["chapter"] in chapters]
+        self.assertTrue(all(q["optional"] and not q["depends"] for q in starters))
+        self.assertEqual(Counter(q["criterion"]["type"] for q in starters),
+                         {"advancement": 6, "checkmark": 7, "kill": 1})
+        self.assertNotRegex(json.dumps(starters), "cursed_ring|seven_curses|draconium")
+        self.assertEqual({q["chapter"] for q in starters if q["criterion"]["type"] != "checkmark"},
+                         chapters - {"Too Much Magic"})

@@ -1,0 +1,48 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "treasure_hunter"
+	group: "544D107000000000"
+	icon: { id: "minecraft:brush" }
+	id: "544DC001000D0000"
+	images: [
+		{ id: "564DE002000D0001", image: "#62C4F0", order: 1, x: 2.0857d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE002000D0001", hover: ["Open Keep the Label"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 2.0d, y: 0.0d, width: 10.7d, height: 10.7d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/name_tag.png", x: 0.0d, y: -3.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE002000C0001"
+			icon: { id: "minecraft:brush" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE002000C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE002000C0004", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE002000C0002", type: "advancement", advancement: "artifacts:amateur_archaeologist" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE002000D0001"
+			icon: { id: "minecraft:item_frame" }
+			optional: true
+			rewards: [
+				{ id: "544DE002000D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE002000D0004", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE002000D0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

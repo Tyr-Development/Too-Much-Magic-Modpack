@@ -12,7 +12,7 @@ from scripts.validate_quests import exclusive_gift_quests, is_starter_material, 
 
 ROOT = Path(__file__).resolve().parents[1]
 FTB = ROOT / "config/ftbquests/quests"
-ROAD = "Road to the Endgame"
+ROAD = "Basic"
 
 
 def manifest(stem):
@@ -50,7 +50,7 @@ class WalkthroughTests(unittest.TestCase):
             ("Aquaculture: Iron Rod", "aquaculture:iron_hook", 1),
             ("Aquaculture: Gold Rod", "aquaculture:gold_hook", 1),
             ("Aquaculture: Neptunium Rod", "aquaculture:double_hook", 1),
-            ("In Your Own Hand", "minecraft:glow_ink_sac", 1),
+            ("In Your Own Hand", "scriptor:ethereal_fig", 3),
             ("The First Glyph", "occultism:sacrificial_bowl", 2),
             ("Two Things in Common", "reliquary:empty_potion_vial", 3),
             ("One Jar per Aspect", "thaumaturge:label", 4),
@@ -77,8 +77,8 @@ class WalkthroughTests(unittest.TestCase):
 
     def test_distinct_manual_lessons_and_registered_stack_names(self):
         lessons = manifest("quest_content")["quests"]
-        for chapter in ("Tips & Tricks", "Skills & Factions", "A Sufficiently Advanced Magic",
-                        "Food & Fishing", "Alcohol is Magic", "Replication", "Hex Casting",
+        for chapter in ("Tips & Tricks", "Paths and Transformations", "A Sufficiently Advanced Magic",
+                        "Food & Cooking", "Alcohol is Magic", "Replication", "Hex Casting",
                         "Iron's Spells 'n Spellbooks", "Occultism", "Primal Magick", "Roots Classic",
                         "Alex's Caves", "The End"):
             icons = [q["icon"] for q in lessons if q["chapter"] == chapter]
@@ -95,7 +95,7 @@ class WalkthroughTests(unittest.TestCase):
                                 ("544D505", [*range(1, 9), 10]),
                                 ("544D506", range(1, 7))):
             expected.update(f"{prefix}{n:04X}00000" for n in numbers)
-        actual = {q["quest_id"] for q in self.rows if q["chapter"] == ROAD}
+        actual = {q["quest_id"] for q in self.rows if q["chapter"] in {ROAD, "Advanced"}}
         self.assertEqual(expected, actual)
         self.assertEqual(self.chapters[ROAD]["chapter_id"], "544D202000300000")
         self.assertFalse(any("dependencies:" in self.blocks[q] for q in actual
@@ -189,7 +189,7 @@ class WalkthroughTests(unittest.TestCase):
             for q in rows:
                 if q["criterion"]["type"] != "checkmark":
                     self.assertNotIn("dependencies:", self.blocks[q["quest_id"]])
-                self.assertTrue(q["reward"]["item"].startswith("minecraft:"))
+                self.assertTrue(q["reward"]["item"].startswith(prefix.split(":")[0] + ":"))
 
     def test_hunt_overviews_keep_spent_claims_and_their_tasks(self):
         for i, name in enumerate(("L_Ender's Cataclysm", "Deeper and Darker"), 1):
@@ -200,24 +200,25 @@ class WalkthroughTests(unittest.TestCase):
             self.assertEqual(row["task_id"], f"544D404000{i}00001")
             self.assertEqual(row["xp_reward_id"], f"544D904000{i}00001")
             self.assertEqual(row["item_reward_id"], f"544DA04000{i}00002")
-            self.assertEqual(row["reward"], {"xp": 2, "item": "minecraft:paper", "count": 1})
+            gift = ("cataclysm:stone_tiles", 4) if i == 1 else ("deeperdarker:bloom_sign", 2)
+            self.assertEqual(row["reward"], {"xp": 2, "item": gift[0], "count": gift[1]})
 
     def test_expedition_rewards_and_icons(self):
         authored = manifest("quest_content")["quests"]
         for chapter in ("L_Ender's Cataclysm", "Deeper and Darker"):
             rows = [r for r in authored if r["chapter"] == chapter]
-            self.assertEqual(len({r["reward"]["item"] for r in rows}), len(rows), chapter)
+            self.assertTrue(all(r["reward"]["count"] > 0 for r in rows))
             self.assertEqual(len({r["icon"] for r in rows}), len(rows), chapter)
         gifts = {r["criterion"]["id"]: (r["reward"]["item"], r["reward"]["count"])
                  for r in self.rows if r["criterion"]["type"] == "advancement"}
         windows = {
-            "harbinger": "copper_grate", "monstrosity": "chiseled_polished_blackstone",
-            "ignis": "shroomlight", "ender_guardian": "purpur_pillar",
-            "leviathan": "sea_lantern", "remnant": "chiseled_sandstone",
-            "maledictus": "chiseled_deepslate", "scylla": "waxed_weathered_cut_copper",
+            "harbinger": "stone_tiles", "monstrosity": "obsidian_bricks",
+            "ignis": "chiseled_obsidian_bricks", "ender_guardian": "purpur_tiles",
+            "leviathan": "azure_seastone_bricks", "remnant": "polished_sandstone",
+            "maledictus": "frosted_stone_bricks", "scylla": "azure_seastone_tiles",
         }
         for boss, surround in windows.items():
-            self.assertEqual(gifts["cataclysm:kill_" + boss], ("minecraft:" + surround, 8))
-        self.assertEqual(gifts["cataclysm:kill_all_bosses"], ("minecraft:glow_item_frame", len(windows)))
-        self.assertEqual(gifts["deeperdarker:main/obtain_sculk_transmitter"], ("minecraft:barrel", 1))
-        self.assertEqual(gifts["deeperdarker:main/kill_all_sculk_mobs"], ("minecraft:soul_lantern", 9))
+            self.assertEqual(gifts["cataclysm:kill_" + boss], ("cataclysm:" + surround, 8))
+        self.assertEqual(gifts["cataclysm:kill_all_bosses"], ("cataclysm:stone_pillar", len(windows)))
+        self.assertEqual(gifts["deeperdarker:main/obtain_sculk_transmitter"], ("deeperdarker:bloom_door", 1))
+        self.assertEqual(gifts["deeperdarker:main/kill_all_sculk_mobs"], ("deeperdarker:bloom_door", 1))

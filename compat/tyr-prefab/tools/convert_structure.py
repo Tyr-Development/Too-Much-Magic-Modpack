@@ -71,7 +71,7 @@ def geometry(size, grade, face):
            "startingPosition":offset(corner,anchor)}
     return anchor,clear
 
-def convert(path, name, grade, face, *, kits=(), crystalix_windows=False):
+def convert(path, name, grade, face, *, kits=(), crystalix_windows=False, house_id=None):
     if path.stat().st_size > 8*1024*1024:
         raise ValueError("Compressed NBT exceeds 8 MiB")
     with gzip.open(path,"rb") as stream:
@@ -145,6 +145,9 @@ def convert(path, name, grade, face, *, kits=(), crystalix_windows=False):
         for key in ("x","y","z"): a.pop(key,None); b.pop(key,None)
         if a!=b: raise ValueError("Payload mismatch")
     if original_tiles: raise ValueError("Lost block entities")
+    if house_id is not None:
+        from entrances import fit_entrances
+        nonair += fit_entrances(native, house_id)
     serialized=json.dumps(native,ensure_ascii=False,separators=(",",":")).encode()
     if len(serialized)>32*1024*1024: raise ValueError("Native JSON too large")
     data=gzip.compress(serialized,compresslevel=9,mtime=0)

@@ -1,0 +1,168 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "dungeons_ruins"
+	group: "544D104000000000"
+	icon: { id: "minecraft:map" }
+	id: "544DC00100060000"
+	images: [
+		{ id: "564DE00400050001", image: "#62C4F0", order: 1, x: 2.0857d, y: -2.0857d, width: 4.7826d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544DE00400050001", hover: ["Open The Stair in the House"] },
+		{ id: "564DE00400060001", image: "#62C4F0", order: 1, x: 6.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400060001", hover: ["Open The Room Behind the Room"] },
+		{ id: "564DE00400070001", image: "#62C4F0", order: 1, x: 10.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400070001", hover: ["Open Take One Landing"] },
+		{ id: "564DE00400080001", image: "#62C4F0", order: 1, x: 14.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400080001", hover: ["Open Somebody Else’s Treasure"] },
+		{ id: "564DE00400090001", image: "#62C4F0", order: 1, x: 2.0857d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400090001", hover: ["Open Follow the Rails"] },
+		{ id: "564DE004000A0001", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004000A0001", hover: ["Open Look Under Your Feet"] },
+		{ id: "564DE004000B0001", image: "#62C4F0", order: 1, x: 2.0857d, y: 2.0857d, width: 4.7826d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE004000B0001", hover: ["Open Across the Marsh"] },
+		{ id: "564DE004000C0001", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004000C0001", hover: ["Open A Door Underwater"] },
+		{ id: "564DE004000D0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004000D0001", hover: ["Open Three Roads Beyond"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 8.0d, y: 0.0d, width: 24.7d, height: 24.7d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/map.png", x: 0.0d, y: -7.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE00400040001"
+			icon: { id: "minecraft:map" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE00400040003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400040004", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400040002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00400050001"
+			icon: { id: "minecraft:stone_brick_stairs" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400050003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400050004", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 12, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400050002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE00400060001"
+			icon: { id: "minecraft:chiseled_bookshelf" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400060003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400060004", type: "item", item: { id: "minecraft:ladder", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400060002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE00400070001"
+			icon: { id: "minecraft:spawner" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400070003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400070004", type: "item", item: { id: "minecraft:stone_bricks", count: 1 }, count: 12, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400070002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE00400080001"
+			icon: { id: "lootr:lootr_chest" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400080003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400080004", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400080002", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE00400090001"
+			icon: { id: "minecraft:rail" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400090003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400090004", type: "item", item: { id: "minecraft:shears", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400090002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE004000A0001"
+			icon: { id: "minecraft:tripwire_hook" }
+			optional: true
+			rewards: [
+				{ id: "544DE004000A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004000A0004", type: "item", item: { id: "minecraft:sandstone", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004000A0002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE004000B0001"
+			icon: { id: "minecraft:lily_pad" }
+			optional: true
+			rewards: [
+				{ id: "544DE004000B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004000B0004", type: "item", item: { id: "minecraft:oak_boat", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004000B0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE004000C0001"
+			icon: { id: "minecraft:prismarine_bricks" }
+			optional: true
+			rewards: [
+				{ id: "544DE004000C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004000C0004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004000C0002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE004000D0001"
+			icon: { id: "minecraft:ender_eye" }
+			optional: true
+			rewards: [
+				{ id: "544DE004000D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004000D0004", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004000D0002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+	]
+}

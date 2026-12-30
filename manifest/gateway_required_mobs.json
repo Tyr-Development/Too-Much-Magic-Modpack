@@ -37,7 +37,7 @@
     ],
     "future_audit": "Check pinned JAR entity registries, required mob-only drops, mob spawning route and recipe usage across every magic mod; expand catalog only after validation.",
     "friendly_mob_policy": "For rare naturally spawning utility creatures, award the living creature upon completion of combat waves; never require killing a friendly creature.",
-    "completion_reward_exceptions": "Five Iron's encounters award parchment fragments only on successful completion in addition to vanilla XP. Existing friendly-mob summon rewards unchanged."
+    "completion_reward_exceptions": "Five Iron's encounters award parchment fragments only on successful completion in addition to vanilla XP. Six casters add a completion table with ink, runestones and spell scrolls. Existing friendly-mob summon rewards unchanged."
   },
   "targets": [
     {
@@ -72,6 +72,7 @@
     },
     {
       "entity": "irons_spellbooks:necromancer",
+      "scroll_school": "any",
       "display_name": "Necromancer",
       "family": "irons",
       "catalyst": "minecraft:soul_sand",
@@ -83,6 +84,7 @@
     },
     {
       "entity": "irons_spellbooks:pyromancer",
+      "scroll_school": "fire",
       "display_name": "Pyromancer",
       "family": "irons",
       "catalyst": "minecraft:blaze_powder",
@@ -94,6 +96,7 @@
     },
     {
       "entity": "irons_spellbooks:cryomancer",
+      "scroll_school": "ice",
       "display_name": "Cryomancer",
       "family": "irons",
       "catalyst": "minecraft:packed_ice",
@@ -105,6 +108,7 @@
     },
     {
       "entity": "irons_spellbooks:archevoker",
+      "scroll_school": "evocation",
       "display_name": "Archevoker",
       "family": "irons",
       "catalyst": "minecraft:emerald",
@@ -136,6 +140,7 @@
     },
     {
       "entity": "irons_spellbooks:apothecarist",
+      "scroll_school": "nature",
       "display_name": "Apothecarist",
       "family": "irons",
       "catalyst": "minecraft:brewing_stand",
@@ -146,6 +151,7 @@
     },
     {
       "entity": "irons_spellbooks:cultist",
+      "scroll_school": "blood",
       "display_name": "Cultist",
       "family": "irons",
       "catalyst": "minecraft:redstone_block",

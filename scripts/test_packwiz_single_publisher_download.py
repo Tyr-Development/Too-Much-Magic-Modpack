@@ -21,6 +21,7 @@ from verify_packwiz_client_install import BOOTSTRAP_SHA256, INSTALLER_SHA256, IN
 
 ROOT=Path(__file__).resolve().parents[1]
 CASES={
+    "faithful-64x": ("resourcepacks/faithful-64x.pw.toml","resourcepacks"),
     "aquamirae-nouveau": ("mods/aquamirae-nouveau.pw.toml","mods"),
 }
 BOOTSTRAP="https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"

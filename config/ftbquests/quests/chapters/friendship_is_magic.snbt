@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "friendship_is_magic"
-	group: "544D104000000000"
+	group: "544D103000000000"
 	icon: { id: "unicornacademy:fairy_gemstone" }
 	id: "544D7A0100000000"
 	images: [
@@ -18,7 +18,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 7
+	order_index: 17
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -29,7 +29,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7A0600000001", type: "item", item: { id: "minecraft:lead", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7A0600000001", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000001", type: "checkmark" }
@@ -43,7 +43,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000002", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A0600000002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7A0600000002", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000002", type: "dimension", dimension: "unicornacademy:unicorn_island" }
@@ -58,7 +58,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000003", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7A0600000003", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7A0600000003", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000003", type: "observation", observation_type: "entity_type", to_observe: "unicornacademy:unicorn", timer: 0L }
@@ -73,7 +73,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000004", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7A0600000004", type: "item", item: { id: "minecraft:name_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7A0600000004", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000004", type: "advancement", advancement: "tmm:friendship_is_magic/tame_unicorn" }
@@ -88,7 +88,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000005", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A0600000005", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A0600000005", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000005", type: "item", item: { id: "swem:western_saddle_purple", count: 1 }, count: 1L, consume_items: false }
@@ -104,7 +104,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000006", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7A0600000006", type: "item", item: { id: "minecraft:white_wool", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A0600000006", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000006", type: "item", item: { id: "swem:brush", count: 1 }, count: 1L, consume_items: false }
@@ -120,7 +120,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000007", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7A0600000007", type: "item", item: { id: "minecraft:flower_pot", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7A0600000007", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000007", type: "item", item: { id: "unicornacademy:sky_berries", count: 1 }, count: 1L, consume_items: false }
@@ -135,7 +135,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000008", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A0600000008", type: "item", item: { id: "minecraft:oak_fence", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A0600000008", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 8, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000008", type: "advancement", advancement: "tmm:friendship_is_magic/ride_unicorn" }
@@ -150,7 +150,7 @@
 			size: 1.5d
 			rewards: [
 				{ id: "544D7A0500000009", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7A0600000009", type: "item", item: { id: "minecraft:pink_petals", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A0600000009", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000009", type: "advancement", advancement: "tmm:friendship_is_magic/care_for_unicorn" }
@@ -165,7 +165,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A050000000A", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7A060000000A", type: "item", item: { id: "minecraft:soul_torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A060000000A", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A040000000A", type: "checkmark" }
@@ -181,7 +181,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A050000000B", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A060000000B", type: "item", item: { id: "minecraft:yellow_dye", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A060000000B", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A040000000B", type: "checkmark" }
@@ -197,7 +197,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A050000000C", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A060000000C", type: "item", item: { id: "minecraft:moss_block", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A060000000C", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A040000000C", type: "checkmark" }
@@ -213,7 +213,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A050000000D", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A060000000D", type: "item", item: { id: "minecraft:packed_ice", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A060000000D", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A040000000D", type: "checkmark" }
@@ -229,7 +229,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A050000000E", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A060000000E", type: "item", item: { id: "minecraft:prismarine_shard", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A060000000E", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 6, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A040000000E", type: "checkmark" }
@@ -245,7 +245,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A050000000F", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A060000000F", type: "item", item: { id: "minecraft:red_dye", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A060000000F", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A040000000F", type: "checkmark" }
@@ -261,7 +261,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000010", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A0600000010", type: "item", item: { id: "minecraft:cyan_dye", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A0600000010", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 5, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000010", type: "checkmark" }
@@ -277,7 +277,7 @@
 			size: 1.5d
 			rewards: [
 				{ id: "544D7A0500000011", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7A0600000011", type: "item", item: { id: "minecraft:purple_carpet", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7A0600000011", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000011", type: "checkmark" }
@@ -293,7 +293,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000012", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7A0600000012", type: "item", item: { id: "minecraft:magenta_stained_glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A0600000012", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000012", type: "item", item: { id: "unicornacademy:fairy_gemstone", count: 1 }, count: 1L, consume_items: false }
@@ -309,7 +309,7 @@
 			size: 1.5d
 			rewards: [
 				{ id: "544D7A0500000013", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D7A0600000013", type: "item", item: { id: "minecraft:light_blue_wool", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A0600000013", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 9, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000013", type: "advancement", advancement: "tmm:friendship_is_magic/ride_with_fairy_wings" }
@@ -324,7 +324,7 @@
 			size: 1.8d
 			rewards: [
 				{ id: "544D7A0500000014", type: "xp", xp: 35, team_reward: false }
-				{ id: "544D7A0600000014", type: "item", item: { id: "minecraft:pink_wool", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A0600000014", type: "item", item: { id: "unicornacademy:starburst_flower", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000014", type: "checkmark" }
@@ -340,7 +340,7 @@
 			size: 1.0d
 			rewards: [
 				{ id: "544D7A0500000015", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7A0600000015", type: "item", item: { id: "minecraft:light_blue_carpet", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7A0600000015", type: "item", item: { id: "unicornacademy:prism_sand", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D7A0400000015", type: "advancement", advancement: "tmm:friendship_is_magic/return_from_island" }

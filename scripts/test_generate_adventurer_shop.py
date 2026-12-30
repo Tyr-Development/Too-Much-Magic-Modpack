@@ -57,7 +57,7 @@ class ShopTest(unittest.TestCase):
                          if e["id"] in prices and e["emc"] == 0})
         for tag in ("cant_be_scanned", "cant_be_disintegrated", "skip_calculation"):
             path = ROOT / "kubejs/data/replication/tags/item" / (tag + ".json")
-            self.assertEqual(json.loads(path.read_text()), {"replace": False, "values": list(prices)})
+            self.assertEqual(json.loads(path.read_text()), {"replace": False, "values": [*prices, "traders_vengeance:pardon_scroll"]})
         facts = {item: row("sell/gems", "buy/raw_materials", "eligible/overworld") for item in prices}
         shop, audit = generate(facts, {}, P, T)
         fixed = [t for t in shop["tabs"] if t["uuid"] == "tmm-curious-scrolls"]
@@ -75,6 +75,26 @@ class ShopTest(unittest.TestCase):
         next(t for t in invalid["tabs"] if t["uuid"] == "tmm-curious-scrolls")["entries"][0]["price"] += 1
         with self.assertRaises(ValueError):
             generate(facts, {}, P, invalid)
+
+    def test_pardon_has_one_fixed_physical_offer_and_positive_emc(self):
+        item = "traders_vengeance:pardon_scroll"
+        anchor = json.loads((ROOT / "config/ProjectE/custom_emc.json").read_text())
+        base = 1_000_000 * P["coin_emc"] * P["target_efficiency_pct"] // 100
+        self.assertEqual([e["emc"] for e in anchor["entries"] if e["id"] == item], [base])
+        facts = {item: row("buy/iron_gear", "sell/gems", "eligible/overworld")}
+        def offers(shop):
+            return [e for t in shop["tabs"] for e in t["entries"] if e["item"]["item"] == item]
+        installed = offers(json.loads((ROOT / "config/qshop/shops/tmm.json").read_text()))
+        self.assertEqual([(e["type"], e["item"]["count"], e["currency"], e["price"]) for e in installed],
+                         [("BUY", 1, "coins", 1_000_000)])
+        for scale in (1, 100):
+            runtime = runtime_currency_policy(P, {"tmm:coin": 16*scale, "tmm:penny": scale}, scale)
+            stock, _ = generate(facts, {item: base*scale}, runtime, T)
+            self.assertEqual(offers(stock), installed)
+        for bad in (0, base // 2):
+            held, audit = generate(facts, {item: bad}, P, T)
+            self.assertFalse(offers(held))
+            self.assertIn("pardon_appraisal_mismatch", {a["status"] for a in audit})
 
     def test_exact_bounds(self):
         for value in (1, 2, 9, 18, 64, 144, 8192, 16384, 1000000000000):
@@ -392,11 +412,40 @@ class ProvisionalShopTest(unittest.TestCase):
             self.assertEqual([e["price"] for t in shop["tabs"] for e in t["entries"]
                               if e["item"]["item"] == item], wanted)
 
+    def test_protected_plants_stay_off_market_and_shop(self):
+        from preview_market_quotes import EXCLUDED
+        # #1093 protects native first acquisition, including non-seed IDs.
+        protected = {
+            "pastel:glistering_melon_seeds", "pastel:doombloom_seed",
+            "primalmagick:hydromelon_seeds", "witchery:wormwood_seeds",
+            "witchery_forbidden_magic:lifeblood", "totemic:cedar_sapling",
+            "pastel:nightdew_sprout", "pastel:weeping_gala_sprig",
+            "pastel:germinated_jade_vine_bulb", "pastel:nephrite_blossom_bulb",
+            "pastel:jadeite_lotus_bulb", "pastel:sawblade_holly_berry",
+            "primalmagick:treefolk_seed",
+        }
+        stock = {item for cat in CATALOG["categories"] for item, _, _ in cat["entries"]}
+        market = set()
+        for path in (ROOT / "kubejs/data").glob("*/recipe/**/*.json"):
+            offer = json.loads(path.read_text())
+            if offer.get("type") == "farmingforblockheads:market":
+                market.add(offer["result"]["item"])
+        self.assertIn("farm_and_charm:barley_seeds", market)
+        self.assertIn("herbalbrews:tea_blossom", market)
+        self.assertEqual(EXCLUDED, protected)
+        self.assertFalse((stock | market) & protected)
+
     def test_ore_lots_and_refined_settlement(self):
         shop = json.loads((ROOT / "config/qshop/shops/tmm.json").read_text())
         quotes = {(e["type"], e["item"]["item"]): (e["item"]["count"], e["price"])
                   for t in shop["tabs"] for e in t["entries"]}
         self.assertEqual(quotes["BUY", "primalmagick:quartz_ore"], (1, 280))
+        self.assertNotIn(("BUY", "minecraft:nether_quartz_ore"), quotes)
+        nether = next(e for tab in shop["tabs"] for e in tab["entries"]
+                      if e["item"]["item"] == "minecraft:nether_gold_ore")
+        self.assertEqual(nether["requiredStages"], ["tmm_shop_nether"])
+        self.assertEqual(nether["requiredStageDescriptions"], ["Visit the Nether"])
+        self.assertEqual(quotes["BUY", "minecraft:nether_gold_ore"], (2, 5670))
         for metal, lot, buy, sell in (("iron", 2, 709, 806), ("copper", 4, 709, 403),
                                       ("gold", 2, 5670, 6450)):
             self.assertEqual(quotes["BUY", "minecraft:deepslate_" + metal + "_ore"], (lot, buy))

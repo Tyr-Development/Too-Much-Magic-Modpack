@@ -1,0 +1,2320 @@
+{
+  "providers": {
+    "Ars Nouveau": [
+      "ars_nouveau",
+      "ars_elemental",
+      "ars_n_spells",
+      "ars_additions",
+      "ars_controle",
+      "ars_elemancy"
+    ],
+    "Artifacts": [
+      "artifacts",
+      "relics"
+    ],
+    "ProjectE": [
+      "projecte",
+      "projectexpansion",
+      "projecte_energy"
+    ],
+    "Theurgy": [
+      "theurgy"
+    ],
+    "Friendship is Magic": [
+      "unicornacademy"
+    ],
+    "Scriptor Magicae": [
+      "scriptor"
+    ],
+    "Astral Sorcery": [
+      "astralsorcery"
+    ],
+    "Botania Revived": [
+      "botania",
+      "extrabotany"
+    ],
+    "Eidolon: Repraised": [
+      "eidolon_repraised"
+    ],
+    "Enchanted: Witchcraft": [
+      "enchanted"
+    ],
+    "EvilCraft": [
+      "evilcraft"
+    ],
+    "Forbidden & Arcanus": [
+      "forbidden_arcanus"
+    ],
+    "Goety": [
+      "goety"
+    ],
+    "Hex Casting": [
+      "hexcasting"
+    ],
+    "Hexerei": [
+      "hexerei"
+    ],
+    "Iron's Spells 'n Spellbooks": [
+      "irons_spellbooks"
+    ],
+    "Mahou Tsukai": [
+      "mahoutsukai"
+    ],
+    "Malum": [
+      "malum"
+    ],
+    "Neo Vitae": [
+      "neovitae"
+    ],
+    "Occultism": [
+      "occultism"
+    ],
+    "Pastel": [
+      "pastel"
+    ],
+    "Primal Magick": [
+      "primalmagick"
+    ],
+    "Psi": [
+      "psi"
+    ],
+    "Roots Classic": [
+      "rootsclassic"
+    ],
+    "Totemic": [
+      "totemic"
+    ],
+    "Just Another Witchery Remake": [
+      "witchery"
+    ],
+    "Embers Re-Ignited": [
+      "embers"
+    ],
+    "Reliquary Reincarnations": [
+      "reliquary"
+    ],
+    "Replication": [
+      "replication"
+    ],
+    "Draconic Evolution": [
+      "draconicevolution"
+    ],
+    "Feywild": [
+      "feywild"
+    ],
+    "Apotheosis": [
+      "apotheosis",
+      "apothic_enchanting",
+      "apothic_spawners"
+    ],
+    "Enigmatic Legacy+": [
+      "enigmaticlegacyplus"
+    ],
+    "Aura Cascade": [
+      "aura"
+    ],
+    "Corail Tombstone": [
+      "tombstone"
+    ],
+    "Thaumaturge": [
+      "thaumaturge",
+      "thaumaturgeadditions"
+    ],
+    "But I Want to Be a Horse Girl": [
+      "swem",
+      "ssedeco"
+    ],
+    "Alex's Caves": [
+      "alexscaves"
+    ],
+    "The End": [
+      "betterend"
+    ],
+    "The Twilight Forest": [
+      "twilightforest"
+    ],
+    "The Bumblezone": [
+      "the_bumblezone"
+    ],
+    "The Aether": [
+      "aether"
+    ],
+    "Aquamirae": [
+      "aquamirae"
+    ],
+    "The Aurorian": [
+      "theaurorian"
+    ],
+    "Eternal Starlight": [
+      "eternal_starlight"
+    ],
+    "Dive Into the Abyss": [
+      "wardentools"
+    ],
+    "Voidscape": [
+      "voidscape"
+    ],
+    "L_Ender's Cataclysm": [
+      "cataclysm"
+    ],
+    "Deeper and Darker": [
+      "deeperdarker"
+    ],
+    "Inkbound": [
+      "inkbound"
+    ]
+  },
+  "bridges": {
+    "Replication": [
+      "tmm:replica_nugget"
+    ]
+  },
+  "mixed": {
+    "Information": "Welcome gifts, personal kit and bedding, navigation and supplies for a first spell.",
+    "Vanilla": "Food, light, tools, combat and travel supplies for the survival route.",
+    "Tips & Tricks": "Practical samples and consumables for controls, crafting, home and travel lessons.",
+    "Paths and Transformations": "Rite supplies, equipment and practice materials for the profession or form on the page.",
+    "Basic": "Starter workshops and provisions for the route. Sale contracts pay coins separately.",
+    "Advanced": "Workshop parts, transport and expedition materials for later routes.",
+    "A Sufficiently Advanced Magic": "Computer and power workshop parts, field markers and test supplies.",
+    "Storage & Logistics": "Sample containers and transfer, filtering, labelling and retrieval supplies.",
+    "Disney Princess": "Feed, habitat materials and equipment for animals on the page.",
+    "Friends Like These": "Gifts and supplies for finding, housing and working with companions.",
+    "Alcohol is Magic": "Brewing inputs, cups, serving supplies and ingredients for the next round.",
+    "Food & Cooking": "Pantry staples, ingredients, servings and kitchen equipment.",
+    "Farming & Gardening": "Seeds and tools for planting, animal care and garden upkeep.",
+    "Gone Fishing": "Tackle, bait, catches and provisions for fishing trips.",
+    "Comfy Living": "Materials and furnishings to decorate and use a home.",
+    "Monster Hunting": "Combat provisions and field notes. Family purses use separate personal commands.",
+    "Gateways to Eternity": "Arena materials, wave supplies and handling captured creatures.",
+    "Dungeons & Ruins": "Travel, rescue and cache supplies for ruins.",
+    "Master Angler": "Fishing supplies and catch records.",
+    "The Grand Feast": "Ingredients and food records.",
+    "The Menagerie": "Hunting supplies and field notes.",
+    "Boss Hunter": "Boss encounter supplies and trophies.",
+    "World Traveller": "Expedition rations and trail markers.",
+    "Treasure Hunter": "Display cases and labels.",
+    "Too Much Magic": "Journal and homecoming lights."
+  },
+  "recipes": {
+    "theurgy:distiller": [
+      {
+        "pin": "mods/theurgy.pw.toml",
+        "digest": "2e92aa0a3462d400feed398d4a675f9492dab3613ad698f24fcbcce34b565a079a7362fb637c4e268dbb71be5d11fc6630758f149ecccc8d6603f2e9d96f0569",
+        "path": "data/theurgy/recipe/crafting/shaped/distiller.json",
+        "inputs": [
+          "#c:ingots/iron",
+          "#c:stones",
+          "#c:storage_blocks/copper"
+        ]
+      }
+    ],
+    "theurgy:incubator": [
+      {
+        "pin": "mods/theurgy.pw.toml",
+        "digest": "2e92aa0a3462d400feed398d4a675f9492dab3613ad698f24fcbcce34b565a079a7362fb637c4e268dbb71be5d11fc6630758f149ecccc8d6603f2e9d96f0569",
+        "path": "data/theurgy/recipe/crafting/shaped/incubator.json",
+        "inputs": [
+          "#c:ingots/copper",
+          "#c:ingots/gold",
+          "#c:stones",
+          "#minecraft:planks"
+        ]
+      }
+    ],
+    "evilcraft:promise_tier_1": [
+      {
+        "pin": "mods/evilcraft.pw.toml",
+        "digest": "10d3b323b695bcce153ef4dacad7c78c7589b03ddb5ef38c17463ec086b6066c033a84f243ecd4064dcc64ef8a8f9511d33a37b32050cc32dbd553353e032049",
+        "path": "data/evilcraft/recipe/crafting/promise_tier_1.json",
+        "inputs": [
+          "evilcraft:bowl_of_promises_tier0",
+          "evilcraft:bowl_of_promises_tier1",
+          "evilcraft:bowl_of_promises_tier2",
+          "evilcraft:bowl_of_promises_tier3",
+          "evilcraft:promise_acceptor_iron",
+          "minecraft:spider_eye"
+        ]
+      }
+    ],
+    "goety:cursed_infuser": [
+      {
+        "pin": "mods/goety.pw.toml",
+        "digest": "372e59756123de38cc30a521f776f885a52f5317bbde1b95452a6be9dcc6efca8c9d717e4f534b19e21ffbc18d6d071775f3e30929de0b6f6f5e9cb6b520ae74",
+        "path": "data/goety/recipe/cursed_infuser.json",
+        "inputs": [
+          "#c:gems/lapis",
+          "#minecraft:stone_bricks",
+          "minecraft:cauldron",
+          "minecraft:coal_block"
+        ]
+      }
+    ],
+    "neovitae:arcane_scribe_tool": [
+      {
+        "pin": "mods/neovitae.pw.toml",
+        "digest": "6384cacfcc0d4a57eefe3e02972dc5642ff7a3ad6ad43554fa0407e573c5ee87d49da2207bdedc02424eba15d058fca4cb22e6f68c7d4ae4be08faafb3097d88",
+        "path": "data/neovitae/recipe/alchemytable/arcane_scribe_tool.json",
+        "inputs": [
+          "#c:dusts/redstone",
+          "#c:dyes/white",
+          "#c:gunpowders",
+          "#minecraft:coals"
+        ]
+      }
+    ],
+    "psi:psidust": [
+      {
+        "pin": "mods/psi.pw.toml",
+        "digest": "2bbe6b40f230cd495a5342db61fb5a6c2a4d03fda0ee5fe0a21d8b7ccc8494d1d3e7fa5f54236d5f90cbe78a8bb75c27e3bb9cd9b85e4b6eed67aa976ffe857a",
+        "path": "data/psi/recipe/psidust.json",
+        "inputs": [
+          "#c:dusts/redstone"
+        ]
+      }
+    ],
+    "reliquary:mob_charm_fragment": [
+      {
+        "pin": "mods/reliquary-reincarnations.pw.toml",
+        "digest": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba",
+        "path": "data/reliquary/recipe/mob_charm_fragments/cave_spider.json",
+        "inputs": [
+          "#c:strings",
+          "reliquary:chelicerae"
+        ]
+      }
+    ],
+    "replication:matter_network_pipe": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/matter_network_pipe.json",
+        "inputs": [
+          "#c:glass_panes",
+          "minecraft:redstone",
+          "replication:replica_ingot"
+        ]
+      }
+    ],
+    "replication:matter_tank": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/matter_tank.json",
+        "inputs": [
+          "#c:glass_blocks",
+          "replication:replica_ingot"
+        ]
+      }
+    ],
+    "replication:memory_chip": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/memory_chip.json",
+        "inputs": [
+          "minecraft:gold_ingot",
+          "minecraft:redstone",
+          "replication:replica_ingot"
+        ]
+      }
+    ],
+    "replication:chip_storage": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/chip_storage.json",
+        "inputs": [
+          "#c:chests/wooden",
+          "#c:ingots/iron",
+          "minecraft:iron_trapdoor",
+          "replication:replica_ingot"
+        ]
+      }
+    ],
+    "replication:replicator": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/replicator.json",
+        "inputs": [
+          "#c:ingots/iron",
+          "minecraft:piston",
+          "minecraft:redstone",
+          "replication:replica_ingot"
+        ]
+      }
+    ],
+    "replication:disintegrator": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/disintegrator.json",
+        "inputs": [
+          "#c:glass_blocks",
+          "replication:matter_tank",
+          "replication:replica_ingot"
+        ]
+      }
+    ],
+    "reliquary:fertile_lily_pad": [
+      {
+        "pin": "mods/reliquary-reincarnations.pw.toml",
+        "digest": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba",
+        "path": "data/reliquary/recipe/fertile_lily_pad.json",
+        "inputs": [
+          "minecraft:lily_pad",
+          "reliquary:fertile_essence"
+        ]
+      }
+    ],
+    "reliquary:harvest_rod": [
+      {
+        "pin": "mods/reliquary-reincarnations.pw.toml",
+        "digest": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba",
+        "path": "data/reliquary/recipe/harvest_rod.json",
+        "inputs": [
+          "minecraft:rose_bush",
+          "minecraft:stick",
+          "minecraft:vine",
+          "reliquary:fertile_essence"
+        ]
+      }
+    ],
+    "reliquary:fortune_coin": [
+      {
+        "pin": "mods/reliquary-reincarnations.pw.toml",
+        "digest": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba",
+        "path": "data/reliquary/recipe/fortune_coin.json",
+        "inputs": [
+          "#c:nuggets/gold",
+          "reliquary:bat_wing",
+          "reliquary:nebulous_heart",
+          "reliquary:slime_pearl"
+        ]
+      }
+    ],
+    "reliquary:magicbane": [
+      {
+        "pin": "mods/reliquary-reincarnations.pw.toml",
+        "digest": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba",
+        "path": "data/reliquary/recipe/magicbane.json",
+        "inputs": [
+          "#c:ingots/gold",
+          "#c:ingots/iron",
+          "reliquary:nebulous_heart"
+        ]
+      }
+    ],
+    "reliquary:alkahestry_altar": [
+      {
+        "pin": "mods/reliquary-reincarnations.pw.toml",
+        "digest": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba",
+        "path": "data/reliquary/recipe/alkahestry_altar.json",
+        "inputs": [
+          "#c:obsidians",
+          "minecraft:redstone_lamp",
+          "reliquary:catalyzing_gland",
+          "reliquary:nebulous_heart"
+        ]
+      }
+    ]
+  },
+  "tags": {
+    "#c:stones": [
+      "minecraft:granite",
+      "minecraft:stone"
+    ],
+    "#minecraft:stone_bricks": [
+      "minecraft:mossy_stone_bricks"
+    ],
+    "#c:dyes/white": [
+      "minecraft:white_dye"
+    ],
+    "#c:dusts/redstone": [
+      "minecraft:redstone"
+    ],
+    "#c:strings": [
+      "minecraft:string"
+    ],
+    "#c:glass_panes": [
+      "minecraft:glass_pane"
+    ],
+    "#c:glass_blocks": [
+      "minecraft:glass"
+    ],
+    "#c:nuggets/gold": [
+      "minecraft:gold_nugget"
+    ],
+    "#c:ingots/gold": [
+      "minecraft:gold_ingot"
+    ]
+  },
+  "forbidden": [
+    "scriptor:scrap",
+    "minecraft:experience_bottle",
+    "draconicevolution:reactor_core",
+    "replication:creative_matter_tank",
+    "replication:creative_memory_chip",
+    "minecraft:dragon_egg",
+    "minecraft:nether_star",
+    "minecraft:elytra",
+    "minecraft:command_block"
+  ],
+  "lessons": {
+    "544D301000100001": [
+      "enigmaticlegacyplus:unwitnessed_amulet",
+      "enigmaticlegacyplus:cursed_ring"
+    ],
+    "544D301000110001": [
+      "minecraft:stone_button"
+    ],
+    "544D4D1100000001": [
+      "minecraft:stick"
+    ],
+    "544D501000300000": [
+      "minecraft:oak_slab"
+    ],
+    "544D501000400000": [
+      "minecraft:wooden_shovel"
+    ],
+    "544D501000500000": [
+      "minecraft:torch"
+    ],
+    "544D501000600000": [
+      "minecraft:cooked_porkchop"
+    ],
+    "544D501000700000": [
+      "farmersdelight:green_hanging_canvas_sign"
+    ],
+    "544D501000800000": [
+      "minecraft:dried_kelp_block"
+    ],
+    "544D501000900000": [
+      "minecraft:coal"
+    ],
+    "544D501000A00000": [
+      "farmersdelight:stuffed_potato"
+    ],
+    "544D501000B00000": [
+      "herbalbrews:black_tea"
+    ],
+    "544D301000200001": [
+      "furniture:birch_bench"
+    ],
+    "544D502000200000": [
+      "minecraft:clay_ball"
+    ],
+    "544D502000300000": [
+      "minecraft:light_gray_stained_glass_pane"
+    ],
+    "544D502000400000": [
+      "minecraft:barrel"
+    ],
+    "544D502000500000": [
+      "minecraft:melon_slice"
+    ],
+    "544D502000600000": [
+      "minecraft:oak_pressure_plate"
+    ],
+    "544D502000700000": [
+      "minecraft:leather"
+    ],
+    "544D502000800000": [
+      "furniture:oak_cabinet"
+    ],
+    "544D502000900000": [
+      "minecraft:mangrove_sign"
+    ],
+    "544D502000A00000": [
+      "farmersdelight:canvas_sign"
+    ],
+    "544D502000B00000": [
+      "farmersdelight:chicken_sandwich"
+    ],
+    "544D502000C00000": [
+      "minecraft:acacia_sapling"
+    ],
+    "544D502000D00000": [
+      "pamhc2foodcore:flouritem"
+    ],
+    "544D502000E00000": [
+      "furniture:birch_clock"
+    ],
+    "544D502000F00000": [
+      "minecraft:red_wool"
+    ],
+    "544D301000300001": [
+      "farmersdelight:straw"
+    ],
+    "544D503000200000": [
+      "farm_and_charm:fertilizer"
+    ],
+    "544D503000300000": [
+      "farmersdelight:tomato_seeds"
+    ],
+    "544D503000400000": [
+      "pamhc2foodcore:grinderitem"
+    ],
+    "544D503000500000": [
+      "pamhc2foodcore:saltitem"
+    ],
+    "544D503000600000": [
+      "pamhc2foodcore:cookingoilitem"
+    ],
+    "544D503000700000": [
+      "minecraft:bread"
+    ],
+    "544D503000800000": [
+      "pamhc2foodcore:mixingbowlitem"
+    ],
+    "544D503000900000": [
+      "aquaculture:tackle_box"
+    ],
+    "544D503000A00000": [
+      "farmersdelight:baked_cod_stew"
+    ],
+    "544D503000B00000": [
+      "minecraft:cooked_salmon"
+    ],
+    "544D503000C00000": [
+      "aquaculture:iron_hook"
+    ],
+    "544D503000D00000": [
+      "aquaculture:gold_hook"
+    ],
+    "544D503000E00000": [
+      "aquaculture:double_hook"
+    ],
+    "544D503000F00000": [
+      "minecraft:beef"
+    ],
+    "544D503001000000": [
+      "farmersdelight:flint_knife"
+    ],
+    "544D503001100000": [
+      "farmersdelight:rice"
+    ],
+    "544D503001200000": [
+      "farmingforblockheads:green_fertilizer"
+    ],
+    "544D503001300000": [
+      "pamhc2foodcore:skilletitem"
+    ],
+    "544D503001400000": [
+      "pamhc2foodcore:bakewareitem"
+    ],
+    "544D502001000000": [
+      "farmersdelight:yellow_hanging_canvas_sign"
+    ],
+    "544D503001500000": [
+      "farmersdelight:bamboo_basket"
+    ],
+    "544D503001600000": [
+      "farmersdelight:wheat_dough"
+    ],
+    "544D504000D00000": [
+      "minecraft:blue_candle"
+    ],
+    "544D504000E00000": [
+      "minecraft:lightning_rod"
+    ],
+    "544D504000F00000": [
+      "minecraft:golden_boots"
+    ],
+    "544D504001000000": [
+      "minecraft:blue_dye"
+    ],
+    "544D504001100000": [
+      "minecraft:amethyst_cluster"
+    ],
+    "544D504001200000": [
+      "minecraft:glass_bottle"
+    ],
+    "544D504001300000": [
+      "minecraft:bow"
+    ],
+    "544D504001400000": [
+      "farmersdelight:apple_pie"
+    ],
+    "544D504001500000": [
+      "minecraft:nether_wart"
+    ],
+    "544D504001600000": [
+      "minecraft:green_banner"
+    ],
+    "544D505000100000": [
+      "farmersdelight:white_canvas_sign"
+    ],
+    "544D505000200000": [
+      "minecraft:rabbit_hide"
+    ],
+    "544D505000300000": [
+      "minecraft:iron_axe"
+    ],
+    "544D505000400000": [
+      "minecraft:glistering_melon_slice"
+    ],
+    "544D505000500000": [
+      "minecraft:flint_and_steel"
+    ],
+    "544D505000600000": [
+      "minecraft:magenta_candle"
+    ],
+    "544D505000700000": [
+      "minecraft:magma_cream"
+    ],
+    "544D505000800000": [
+      "minecraft:compass"
+    ],
+    "544D505000A00000": [
+      "minecraft:candle"
+    ],
+    "544D506000100000": [
+      "minecraft:gold_nugget"
+    ],
+    "544D506000200000": [
+      "bakery:chocolate_gateau_slice"
+    ],
+    "544D506000300000": [
+      "farmersdelight:light_blue_canvas_sign"
+    ],
+    "544D506000400000": [
+      "minecraft:birch_hanging_sign"
+    ],
+    "544D506000500000": [
+      "minecraft:magenta_stained_glass_pane"
+    ],
+    "544D506000600000": [
+      "minecraft:lantern"
+    ],
+    "544D507000100000": [
+      "furniture:birch_desk"
+    ],
+    "544D507000200000": [
+      "minecraft:birch_sign"
+    ],
+    "544D507000300000": [
+      "minecraft:armor_stand"
+    ],
+    "544D507000400000": [
+      "bakery:apple_cupcake"
+    ],
+    "544D507000500000": [
+      "minecraft:red_glazed_terracotta"
+    ],
+    "544D507000600000": [
+      "minecraft:yellow_carpet"
+    ],
+    "544D507000700000": [
+      "farmersdelight:blue_canvas_sign"
+    ],
+    "544D508000100000": [
+      "minecraft:polished_blackstone_button"
+    ],
+    "544D508001500000": [
+      "minecraft:coal_block"
+    ],
+    "544D508001600000": [
+      "minecraft:repeater"
+    ],
+    "544D508001700000": [
+      "minecraft:quartz_block"
+    ],
+    "544D508001800000": [
+      "minecraft:glass"
+    ],
+    "544D508001900000": [
+      "minecraft:redstone_lamp"
+    ],
+    "544D508001A00000": [
+      "minecraft:glow_item_frame"
+    ],
+    "544D508001B00000": [
+      "minecraft:comparator"
+    ],
+    "544D508001C00000": [
+      "minecraft:crying_obsidian"
+    ],
+    "544D508001D00000": [
+      "minecraft:tinted_glass"
+    ],
+    "544D508001E00000": [
+      "minecraft:redstone"
+    ],
+    "544D508001F00000": [
+      "farmersdelight:red_canvas_sign"
+    ],
+    "544D508002000000": [
+      "minecraft:bell"
+    ],
+    "544D501000C00000": [
+      "furniture:lamp_brown"
+    ],
+    "544D501000D00000": [
+      "minecraft:leather"
+    ],
+    "544D501000E00000": [
+      "farmersdelight:lime_canvas_sign"
+    ],
+    "544D501000F00000": [
+      "furniture:lamp_yellow"
+    ],
+    "544D501001000000": [
+      "farmersdelight:cooked_bacon"
+    ],
+    "544D501001100000": [
+      "farmersdelight:grilled_salmon"
+    ],
+    "544D501001200000": [
+      "furniture:explorers_box"
+    ],
+    "544D502001100000": [
+      "minecraft:charcoal"
+    ],
+    "544D502001200000": [
+      "minecraft:bricks"
+    ],
+    "544D502001300000": [
+      "hexerei:willow_broom_stand"
+    ],
+    "544D502001400000": [
+      "farmersdelight:rope"
+    ],
+    "21C1000000000001": [
+      "farmersdelight:canvas"
+    ],
+    "21C1000000000002": [
+      "minecraft:honeycomb"
+    ],
+    "21C1000000000003": [
+      "minecraft:iron_nugget"
+    ],
+    "21C1000000000004": [
+      "minecraft:brown_mushroom"
+    ],
+    "21C1000000000005": [
+      "minecraft:bucket"
+    ],
+    "21C1000000000006": [
+      "brewinandchewin:coaster"
+    ],
+    "21C1000000000007": [
+      "minecraft:sweet_berries"
+    ],
+    "21C1000000000008": [
+      "minecraft:cocoa_beans"
+    ],
+    "21C1000000000009": [
+      "beachparty:palm_cabinet"
+    ],
+    "21C100000000000A": [
+      "minecraft:sugar"
+    ],
+    "21C100000000000B": [
+      "beachparty:palm_sign"
+    ],
+    "21C100000000000C": [
+      "minecraft:cookie"
+    ],
+    "21C100000000000D": [
+      "beachparty:coconut_open"
+    ],
+    "21C100000000000E": [
+      "beachparty:palm_fence"
+    ],
+    "21C100000000000F": [
+      "beachparty:palm_bar_stool"
+    ],
+    "21C1000000000010": [
+      "minecraft:honey_bottle"
+    ],
+    "21C1000000000011": [
+      "beachparty:palm_table"
+    ],
+    "21C1000000000012": [
+      "beachparty:beach_towel"
+    ],
+    "21C1000000000013": [
+      "beachparty:beach_chair"
+    ],
+    "544DB10000000001": [
+      "minecraft:red_carpet"
+    ],
+    "544DB10000000002": [
+      "farmersdelight:pasta_with_mutton_chop"
+    ],
+    "544DB10000000003": [
+      "minecraft:sunflower"
+    ],
+    "544DB10000000004": [
+      "minecraft:black_wool"
+    ],
+    "544DB10000000005": [
+      "furniture:lamp_white"
+    ],
+    "544DB10000000006": [
+      "bakery:breadbox"
+    ],
+    "544DB10000000007": [
+      "furniture:dark_oak_cabinet"
+    ],
+    "544DB10000000008": [
+      "furniture:lamp_cyan"
+    ],
+    "544DB10000000009": [
+      "farmersdelight:purple_canvas_sign"
+    ],
+    "544DB1000000000A": [
+      "minecraft:black_banner"
+    ],
+    "544D820100000001": [
+      "bakery:bread_with_jam"
+    ],
+    "544D820100000002": [
+      "minecraft:writable_book"
+    ],
+    "544D820100000003": [
+      "farmersdelight:potato_crate"
+    ],
+    "544D820100000004": [
+      "farmersdelight:mutton_wrap"
+    ],
+    "544D820100000005": [
+      "ars_elemental:curio_bag"
+    ],
+    "544D820100000006": [
+      "minecraft:jungle_sign"
+    ],
+    "544D820100000007": [
+      "farmersdelight:bacon_and_eggs"
+    ],
+    "544D820100000008": [
+      "farmersdelight:cabbage_seeds"
+    ],
+    "544D82010000000B": [
+      "comforts:sleeping_bag_white",
+      "comforts:sleeping_bag_orange",
+      "comforts:sleeping_bag_magenta",
+      "comforts:sleeping_bag_light_blue",
+      "comforts:sleeping_bag_yellow",
+      "comforts:sleeping_bag_lime",
+      "comforts:sleeping_bag_pink",
+      "comforts:sleeping_bag_gray",
+      "comforts:sleeping_bag_light_gray",
+      "comforts:sleeping_bag_cyan",
+      "comforts:sleeping_bag_purple",
+      "comforts:sleeping_bag_blue",
+      "comforts:sleeping_bag_brown",
+      "comforts:sleeping_bag_green",
+      "comforts:sleeping_bag_red",
+      "comforts:sleeping_bag_black"
+    ],
+    "544D302000100001": [
+      "minecraft:coarse_dirt"
+    ],
+    "544D302000200001": [
+      "farmersdelight:black_canvas_sign"
+    ],
+    "544D302000300001": [
+      "minecraft:sand"
+    ],
+    "544D8C0C03000001": [
+      "farm_and_charm:oat_seeds"
+    ],
+    "544D8C0C03000002": [
+      "minecraft:rabbit"
+    ],
+    "544D8C0C03000003": [
+      "minecraft:bamboo"
+    ],
+    "544D8C0C03000004": [
+      "minecraft:red_mushroom"
+    ],
+    "544D8C0C03000005": [
+      "minecraft:oak_leaves"
+    ],
+    "544D8C0C03000006": [
+      "minecraft:white_tulip"
+    ],
+    "544D8C0C03000007": [
+      "minecraft:big_dripleaf"
+    ],
+    "544D8C0C03000008": [
+      "minecraft:moss_carpet"
+    ],
+    "544D8C0C03000009": [
+      "minecraft:prismarine_slab"
+    ],
+    "544D8C0C0300000A": [
+      "minecraft:seagrass"
+    ],
+    "544D8C0C0300000B": [
+      "minecraft:green_carpet"
+    ],
+    "544D8C0C0300000C": [
+      "minecraft:green_concrete"
+    ],
+    "544D8C0C0300000D": [
+      "minecraft:glow_berries"
+    ],
+    "544D8C0C0300000E": [
+      "minecraft:glow_lichen"
+    ],
+    "544D8C0C0300000F": [
+      "furniture:birch_wardrobe"
+    ],
+    "544D8C0C03000010": [
+      "minecraft:birch_sapling"
+    ],
+    "544D8C0D03000001": [
+      "minecraft:pumpkin"
+    ],
+    "544D8C0D03000002": [
+      "minecraft:snow"
+    ],
+    "544D8C0D03000003": [
+      "minecraft:lime_wool"
+    ],
+    "544D8C0D03000004": [
+      "minecraft:ice"
+    ],
+    "544D8C0D03000005": [
+      "minecraft:yellow_candle"
+    ],
+    "544D8C0D03000006": [
+      "minecraft:terracotta"
+    ],
+    "544D8C0D03000007": [
+      "minecraft:coal"
+    ],
+    "544D8C0D03000008": [
+      "farm_and_charm:feeding_trough"
+    ],
+    "544D8C0D03000009": [
+      "minecraft:prismarine_brick_slab"
+    ],
+    "544D8C0D0300000A": [
+      "minecraft:nether_bricks"
+    ],
+    "544D8C0D0300000B": [
+      "bakery:bread_crate"
+    ],
+    "544D8C0D0300000C": [
+      "minecraft:honey_block"
+    ],
+    "544D8C0D0300000D": [
+      "minecraft:slime_ball"
+    ],
+    "544D8C1803000001": [
+      "furniture:mangrove_cabinet"
+    ],
+    "544D8C1803000002": [
+      "minecraft:yellow_stained_glass_pane"
+    ],
+    "544D8C1803000003": [
+      "farmersdelight:yellow_canvas_sign"
+    ],
+    "544D8C1803000004": [
+      "minecraft:polished_diorite_slab"
+    ],
+    "544D8C1803000005": [
+      "minecraft:brick_wall"
+    ],
+    "544D8C1803000006": [
+      "minecraft:blue_stained_glass_pane"
+    ],
+    "544D8C1803000007": [
+      "furniture:mangrove_desk"
+    ],
+    "544D8C1803000008": [
+      "furniture:lamp_lime"
+    ],
+    "544D8C1803000009": [
+      "farmersdelight:orange_canvas_sign"
+    ],
+    "544D8C180300000A": [
+      "minecraft:bamboo_sign"
+    ],
+    "544D8C180300000B": [
+      "minecraft:tuff"
+    ],
+    "544D8C180300000C": [
+      "bakery:vegetable_sandwich"
+    ],
+    "544D8C180300000D": [
+      "farmersdelight:green_canvas_sign"
+    ],
+    "544D8C180300000E": [
+      "minecraft:purple_wool"
+    ],
+    "544D8C180300000F": [
+      "ars_nouveau:archwood_chest"
+    ],
+    "544D8C1803000010": [
+      "minecraft:comparator"
+    ],
+    "544D8C1803000011": [
+      "minecraft:redstone"
+    ],
+    "544D8C1803000012": [
+      "minecraft:blue_wool"
+    ],
+    "544D8C1803000013": [
+      "farmersdelight:wooden_basket"
+    ],
+    "544D302000400001": [
+      "herbalbrews:coffee"
+    ],
+    "544D302000500001": [
+      "minecraft:lever"
+    ],
+    "544D304000300001": [
+      "minecraft:lime_dye"
+    ],
+    "544DE00100010001": [
+      "minecraft:bread"
+    ],
+    "544DE00100020001": [
+      "minecraft:stone_bricks"
+    ],
+    "544DE00100030001": [
+      "minecraft:mossy_stone_bricks"
+    ],
+    "544DE00100040001": [
+      "minecraft:arrow"
+    ],
+    "544DE00100050001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00100060001": [
+      "minecraft:golden_carrot"
+    ],
+    "544DE00100070001": [
+      "minecraft:netherrack"
+    ],
+    "544DE00100080001": [
+      "minecraft:baked_potato"
+    ],
+    "544DE00100090001": [
+      "minecraft:grindstone"
+    ],
+    "544DE001000A0001": [
+      "minecraft:compass"
+    ],
+    "544DE001000B0001": [
+      "minecraft:lantern"
+    ],
+    "544DE001000C0001": [
+      "minecraft:baked_potato"
+    ],
+    "544DE001000D0001": [
+      "minecraft:end_stone_bricks"
+    ],
+    "544DE001000E0001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE001000F0001": [
+      "minecraft:firework_rocket"
+    ],
+    "544DE00100100001": [
+      "minecraft:golden_apple"
+    ],
+    "544DE00100110001": [
+      "minecraft:tinted_glass"
+    ],
+    "544DE00100120001": [
+      "minecraft:blue_candle"
+    ],
+    "544DE00100130001": [
+      "minecraft:name_tag"
+    ],
+    "544DE00200010001": [
+      "minecraft:cooked_beef"
+    ],
+    "544DE00200020001": [
+      "minecraft:string"
+    ],
+    "544DE00200030001": [
+      "minecraft:oak_sign"
+    ],
+    "544DE00200040001": [
+      "minecraft:bowl"
+    ],
+    "544DE00200050001": [
+      "minecraft:flower_pot"
+    ],
+    "544DE00200060001": [
+      "minecraft:arrow"
+    ],
+    "544DE00200070001": [
+      "minecraft:spectral_arrow"
+    ],
+    "544DE00200080001": [
+      "minecraft:golden_apple"
+    ],
+    "544DE00200090001": [
+      "minecraft:item_frame"
+    ],
+    "544DE002000A0001": [
+      "minecraft:bread"
+    ],
+    "544DE002000B0001": [
+      "minecraft:yellow_banner"
+    ],
+    "544DE002000C0001": [
+      "minecraft:barrel"
+    ],
+    "544DE002000D0001": [
+      "minecraft:oak_sign"
+    ],
+    "544DE002000E0001": [
+      "minecraft:writable_book"
+    ],
+    "544DE002000F0001": [
+      "minecraft:lantern"
+    ],
+    "544DE00400020001": [
+      "minecraft:oak_sapling"
+    ],
+    "544DE00400030001": [
+      "minecraft:glass"
+    ],
+    "544DE00400040001": [
+      "minecraft:oak_sign"
+    ],
+    "544DE00400050001": [
+      "minecraft:torch"
+    ],
+    "544DE00400060001": [
+      "minecraft:ladder"
+    ],
+    "544DE00400070001": [
+      "minecraft:stone_bricks"
+    ],
+    "544DE00400080001": [
+      "minecraft:barrel"
+    ],
+    "544DE00400090001": [
+      "minecraft:shears"
+    ],
+    "544DE004000A0001": [
+      "minecraft:sandstone"
+    ],
+    "544DE004000B0001": [
+      "minecraft:oak_boat"
+    ],
+    "544DE004000C0001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE004000D0001": [
+      "minecraft:compass"
+    ],
+    "544DE004000F0001": [
+      "minecraft:yellow_banner"
+    ],
+    "544DE00400100001": [
+      "minecraft:oak_fence"
+    ],
+    "544DE00400110001": [
+      "minecraft:cooked_beef"
+    ],
+    "544DE00400120001": [
+      "minecraft:arrow"
+    ],
+    "544DE00400130001": [
+      "minecraft:nether_brick_slab"
+    ],
+    "544DE00400140001": [
+      "minecraft:golden_carrot"
+    ],
+    "544DE00400150001": [
+      "minecraft:baked_potato"
+    ],
+    "544DE00400160001": [
+      "minecraft:oak_fence_gate"
+    ],
+    "544DE00400170001": [
+      "minecraft:spruce_trapdoor"
+    ],
+    "544DE004002A0001": [
+      "minecraft:arrow"
+    ],
+    "544DE004002B0001": [
+      "minecraft:ladder"
+    ],
+    "544DE004002C0001": [
+      "minecraft:golden_carrot"
+    ],
+    "544DE004002D0001": [
+      "minecraft:torch"
+    ],
+    "544DE004002E0001": [
+      "minecraft:lantern"
+    ],
+    "544DE004002F0001": [
+      "minecraft:red_banner"
+    ],
+    "544DE00400300001": [
+      "minecraft:torch"
+    ],
+    "544DE00400310001": [
+      "minecraft:sugar"
+    ],
+    "544DE00500010001": [
+      "farm_and_charm:oat_seeds"
+    ],
+    "544DE00500020001": [
+      "farm_and_charm:lettuce_seeds"
+    ],
+    "544DE00500030001": [
+      "minecraft:bone_meal"
+    ],
+    "544DE00500040001": [
+      "farm_and_charm:fertilizer"
+    ],
+    "544DE00500050001": [
+      "minecraft:bucket"
+    ],
+    "544DE00500060001": [
+      "farm_and_charm:tomato_seeds"
+    ],
+    "544DE00500070001": [
+      "farm_and_charm:barley_seeds"
+    ],
+    "544DE00500080001": [
+      "farm_and_charm:chicken_feed"
+    ],
+    "544DE00500090001": [
+      "minecraft:lead"
+    ],
+    "544DE005000A0001": [
+      "minecraft:name_tag"
+    ],
+    "544DE005000B0001": [
+      "minecraft:bone_meal"
+    ],
+    "544DE005000C0001": [
+      "minecraft:flower_pot"
+    ],
+    "544DE005000D0001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00500100001": [
+      "minecraft:bowl"
+    ],
+    "544DE00500110001": [
+      "minecraft:carrot"
+    ],
+    "544DE00500120001": [
+      "farm_and_charm:rope"
+    ],
+    "544DE00500130001": [
+      "minecraft:sugar"
+    ],
+    "544DE00500140001": [
+      "minecraft:bowl"
+    ],
+    "544DE00500150001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00500160001": [
+      "minecraft:coal"
+    ],
+    "544DE00500170001": [
+      "minecraft:rotten_flesh"
+    ],
+    "544DE00500180001": [
+      "bakery:jar"
+    ],
+    "544DE00500190001": [
+      "minecraft:apple"
+    ],
+    "544DE005001A0001": [
+      "bakery:tray"
+    ],
+    "544DE005001B0001": [
+      "minecraft:cocoa_beans"
+    ],
+    "544DE005001C0001": [
+      "minecraft:cocoa_beans"
+    ],
+    "544DE005001D0001": [
+      "minecraft:paper"
+    ],
+    "544DE005001E0001": [
+      "minecraft:sugar"
+    ],
+    "544DE005001F0001": [
+      "minecraft:sweet_berries"
+    ],
+    "544DE00500200001": [
+      "minecraft:coal"
+    ],
+    "544DE00500210001": [
+      "brewery:beer_mug"
+    ],
+    "544DE00500220001": [
+      "brewery:pretzel"
+    ],
+    "544DE00500230001": [
+      "brewery:bench"
+    ],
+    "544DE00500240001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00500250001": [
+      "brewery:bar_counter"
+    ],
+    "544DE00500260001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00500270001": [
+      "minecraft:blaze_powder"
+    ],
+    "544DE00500280001": [
+      "minecraft:sugar"
+    ],
+    "544DE00500290001": [
+      "herbalbrews:lavender_blossom"
+    ],
+    "544DE005002A0001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE005002D0001": [
+      "aquaculture:note_hook"
+    ],
+    "544DE005002E0001": [
+      "minecraft:brown_mushroom"
+    ],
+    "544DE005002F0001": [
+      "aquaculture:fishing_line"
+    ],
+    "544DE00500300001": [
+      "aquaculture:obsidian_hook"
+    ],
+    "544DE00500310001": [
+      "aquaculture:bobber"
+    ],
+    "544DE00500320001": [
+      "minecraft:chain"
+    ],
+    "544DE00500330001": [
+      "furniture:curtain_cyan"
+    ],
+    "544DE00500340001": [
+      "minecraft:stone_bricks"
+    ],
+    "544DE00500350001": [
+      "minecraft:glass"
+    ],
+    "544DE00500360001": [
+      "furniture:oak_mirror"
+    ],
+    "544DE00500370001": [
+      "furniture:wooden_planter"
+    ],
+    "544DE00500380001": [
+      "minecraft:seagrass"
+    ],
+    "544DE00500390001": [
+      "furniture:steam_pipe"
+    ],
+    "544DE005003A0001": [
+      "beachparty:beach_towel"
+    ],
+    "544DE006000A0001": [
+      "minecraft:torch"
+    ],
+    "544DE006000B0001": [
+      "minecraft:paper"
+    ],
+    "544DE006000C0001": [
+      "minecraft:oak_sign"
+    ],
+    "544DE006000D0001": [
+      "minecraft:yellow_dye"
+    ],
+    "544DE006000E0001": [
+      "minecraft:light_blue_carpet"
+    ],
+    "544DE006000F0001": [
+      "minecraft:white_carpet"
+    ],
+    "544DE00600100001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00600110001": [
+      "minecraft:blue_carpet"
+    ],
+    "544DE00600120001": [
+      "minecraft:cooked_beef"
+    ],
+    "544DE00600130001": [
+      "minecraft:red_wool"
+    ],
+    "544DE00600140001": [
+      "minecraft:bowl"
+    ],
+    "544DE00600150001": [
+      "minecraft:ink_sac"
+    ],
+    "544DE00600160001": [
+      "minecraft:feather"
+    ],
+    "544DE00600170001": [
+      "minecraft:ladder"
+    ],
+    "544DE00600180001": [
+      "minecraft:stone_bricks"
+    ],
+    "544DE00600190001": [
+      "minecraft:barrel"
+    ],
+    "544DE006001A0001": [
+      "minecraft:armor_stand"
+    ],
+    "544DE006001B0001": [
+      "minecraft:orange_tulip"
+    ],
+    "544DE006001C0001": [
+      "minecraft:dandelion"
+    ],
+    "544DE006001D0001": [
+      "minecraft:bone_meal"
+    ],
+    "544DE006001E0001": [
+      "minecraft:nether_bricks"
+    ],
+    "544DE006001F0001": [
+      "minecraft:gray_wool"
+    ],
+    "544DE00600200001": [
+      "minecraft:lime_carpet"
+    ],
+    "544DE00600210001": [
+      "minecraft:smoker"
+    ],
+    "544DE00600220001": [
+      "minecraft:kelp"
+    ],
+    "544DE00600230001": [
+      "minecraft:carrot"
+    ],
+    "544DE00600240001": [
+      "minecraft:yellow_wool"
+    ],
+    "544DE00600250001": [
+      "minecraft:purple_wool"
+    ],
+    "544DE00600260001": [
+      "minecraft:red_banner"
+    ],
+    "544DE00600270001": [
+      "minecraft:cyan_banner"
+    ],
+    "544DE00700010001": [
+      "minecraft:paper"
+    ],
+    "544DE00700020001": [
+      "minecraft:glass_bottle"
+    ],
+    "544DE00700030001": [
+      "minecraft:armor_stand"
+    ],
+    "544DE00700040001": [
+      "minecraft:torch"
+    ],
+    "544DE00700050001": [
+      "minecraft:oak_sign"
+    ],
+    "544DE00700060001": [
+      "minecraft:scaffolding"
+    ]
+  },
+  "registered": [
+    "aether:ambrosium_torch",
+    "aether:blue_berry",
+    "aether:blue_gummy_swet",
+    "aether:enchanted_berry",
+    "aether:gingerbread_man",
+    "aether:golden_gummy_swet",
+    "aether:holystone_brick_slab",
+    "aether:holystone_brick_stairs",
+    "aether:holystone_brick_wall",
+    "aether:holystone_bricks",
+    "aether:purple_flower",
+    "aether:white_apple",
+    "aether:white_flower",
+    "alexscaves:bioluminescent_torch",
+    "alexscaves:candy_cane",
+    "alexscaves:caramel_apple",
+    "alexscaves:cave_painting_dino_nuggets",
+    "alexscaves:cave_painting_footprint",
+    "alexscaves:gingerbread_crumbs",
+    "alexscaves:purple_soda_bottle",
+    "apotheosis:gem_case",
+    "apotheosis:gem_dust",
+    "apotheosis:mysterious_scrap_metal",
+    "apotheosis:sigil_of_unnaming",
+    "apotheosis:timeworn_fabric",
+    "aquaculture:bobber",
+    "aquaculture:double_hook",
+    "aquaculture:fishing_line",
+    "aquaculture:gold_hook",
+    "aquaculture:iron_hook",
+    "aquaculture:note_hook",
+    "aquaculture:obsidian_hook",
+    "aquaculture:tackle_box",
+    "aquamirae:luminescent_lamp",
+    "aquamirae:painting_anglerfish",
+    "aquamirae:painting_tortured_soul",
+    "aquamirae:sea_stew",
+    "ars_additions:glyph_mark",
+    "ars_controle:scroll_holder",
+    "ars_elemancy:elemancer_essence",
+    "ars_elemental:base_bangle",
+    "ars_elemental:chaining_prism_lens",
+    "ars_elemental:curio_bag",
+    "ars_elemental:flashpine_pod",
+    "ars_elemental:ritual_pollination",
+    "ars_elemental:ritual_repulsion",
+    "ars_elemental:thread_shock",
+    "ars_elemental:thread_spore",
+    "ars_n_spells:blank_scroll",
+    "ars_n_spells:mana_well",
+    "ars_n_spells:spell_uninscription",
+    "ars_nouveau:allow_scroll",
+    "ars_nouveau:amplify_arrow",
+    "ars_nouveau:arcane_pedestal",
+    "ars_nouveau:archwood_button",
+    "ars_nouveau:archwood_chest",
+    "ars_nouveau:archwood_fence",
+    "ars_nouveau:archwood_pressure_plate",
+    "ars_nouveau:archwood_slab",
+    "ars_nouveau:blank_glyph",
+    "ars_nouveau:blank_parchment",
+    "ars_nouveau:blank_thread",
+    "ars_nouveau:bookwyrm_charm",
+    "ars_nouveau:brazier_relay",
+    "ars_nouveau:dowsing_rod",
+    "ars_nouveau:glyph_amplify",
+    "ars_nouveau:glyph_aoe",
+    "ars_nouveau:glyph_blink",
+    "ars_nouveau:glyph_crush",
+    "ars_nouveau:glyph_interact",
+    "ars_nouveau:glyph_leap",
+    "ars_nouveau:glyph_light",
+    "ars_nouveau:glyph_name",
+    "ars_nouveau:glyph_sensitive",
+    "ars_nouveau:magebloom",
+    "ars_nouveau:manipulation_essence",
+    "ars_nouveau:music_disc_firel_the_wild_hunt",
+    "ars_nouveau:potion_jar",
+    "ars_nouveau:redstone_relay",
+    "ars_nouveau:relay_collector",
+    "ars_nouveau:relay_splitter",
+    "ars_nouveau:ritual_awakening",
+    "ars_nouveau:ritual_containment",
+    "ars_nouveau:ritual_flowering",
+    "ars_nouveau:ritual_restoration",
+    "ars_nouveau:source_berry_pie",
+    "ars_nouveau:source_berry_roll",
+    "ars_nouveau:sourceberry_bush",
+    "ars_nouveau:sourcestone",
+    "ars_nouveau:spell_prism",
+    "ars_nouveau:starbuncle_shades",
+    "ars_nouveau:thread_magic_capacity",
+    "ars_nouveau:thread_spellpower",
+    "ars_nouveau:volcanic_sourcelink",
+    "ars_nouveau:wilden_wing",
+    "astralsorcery:aquamarine",
+    "astralsorcery:glass_lens",
+    "astralsorcery:illumination_powder",
+    "astralsorcery:marble_arch",
+    "astralsorcery:marble_bricks",
+    "astralsorcery:marble_chiseled",
+    "astralsorcery:marble_engraved",
+    "astralsorcery:marble_pillar",
+    "astralsorcery:marble_raw",
+    "astralsorcery:marble_slab",
+    "astralsorcery:sooty_marble_pillar",
+    "astralsorcery:sooty_marble_slab",
+    "astralsorcery:vivid_powder",
+    "aura:aura_crystal_blue",
+    "aura:aura_crystal_orange",
+    "aura:aura_crystal_red",
+    "aura:aura_crystal_white",
+    "bakery:apple_cupcake",
+    "bakery:bread_crate",
+    "bakery:bread_with_jam",
+    "bakery:breadbox",
+    "bakery:chocolate_gateau_slice",
+    "bakery:jar",
+    "bakery:tray",
+    "bakery:vegetable_sandwich",
+    "beachparty:beach_chair",
+    "beachparty:beach_towel",
+    "beachparty:coconut_open",
+    "beachparty:palm_bar_stool",
+    "beachparty:palm_cabinet",
+    "beachparty:palm_fence",
+    "beachparty:palm_sign",
+    "beachparty:palm_table",
+    "betterend:amaranita_lantern",
+    "betterend:azure_jadestone_lantern",
+    "betterend:blossom_berry",
+    "betterend:blossom_berry_jelly",
+    "betterend:bolux_mushroom_cooked",
+    "betterend:enchanted_petal",
+    "betterend:end_stone_lantern",
+    "betterend:flavolite_bricks",
+    "betterend:glowing_bulb",
+    "botania:dreamwood_twig",
+    "botania:lens_normal",
+    "botania:lens_speed",
+    "botania:light_blue_shiny_flower",
+    "botania:livingrock",
+    "botania:livingwood_slab",
+    "botania:livingwood_twig",
+    "botania:mana_glass",
+    "botania:pink_mushroom",
+    "botania:white_petal",
+    "brewery:bar_counter",
+    "brewery:beer_mug",
+    "brewery:bench",
+    "brewery:pretzel",
+    "brewinandchewin:coaster",
+    "cataclysm:azure_seastone_bricks",
+    "cataclysm:azure_seastone_tiles",
+    "cataclysm:chiseled_obsidian_bricks",
+    "cataclysm:chiseled_stone_brick_pillar",
+    "cataclysm:frosted_stone_bricks",
+    "cataclysm:obsidian_bricks",
+    "cataclysm:polished_sandstone",
+    "cataclysm:purpur_tiles",
+    "cataclysm:stone_pillar",
+    "cataclysm:stone_tile_slab",
+    "cataclysm:stone_tile_stairs",
+    "cataclysm:stone_tiles",
+    "comforts:sleeping_bag_black",
+    "comforts:sleeping_bag_blue",
+    "comforts:sleeping_bag_brown",
+    "comforts:sleeping_bag_cyan",
+    "comforts:sleeping_bag_gray",
+    "comforts:sleeping_bag_green",
+    "comforts:sleeping_bag_light_blue",
+    "comforts:sleeping_bag_light_gray",
+    "comforts:sleeping_bag_lime",
+    "comforts:sleeping_bag_magenta",
+    "comforts:sleeping_bag_orange",
+    "comforts:sleeping_bag_pink",
+    "comforts:sleeping_bag_purple",
+    "comforts:sleeping_bag_red",
+    "comforts:sleeping_bag_white",
+    "comforts:sleeping_bag_yellow",
+    "deeperdarker:bloom_berries",
+    "deeperdarker:bloom_door",
+    "deeperdarker:bloom_fence",
+    "deeperdarker:bloom_fence_gate",
+    "deeperdarker:bloom_hanging_sign",
+    "deeperdarker:bloom_sign",
+    "deeperdarker:bloom_slab",
+    "deeperdarker:bloom_trapdoor",
+    "draconicevolution:crystal_binder",
+    "draconicevolution:dislocator_pedestal",
+    "draconicevolution:draconium_dust",
+    "draconicevolution:draconium_nugget",
+    "draconicevolution:infused_obsidian",
+    "draconicevolution:module_core",
+    "draconicevolution:particle_generator",
+    "draconicevolution:potentiometer",
+    "draconicevolution:rain_sensor",
+    "eidolon_repraised:candle",
+    "eidolon_repraised:candlestick",
+    "eidolon_repraised:elder_bricks",
+    "eidolon_repraised:elder_bricks_slab",
+    "eidolon_repraised:enchanted_ash",
+    "eidolon_repraised:fungus_sprouts",
+    "eidolon_repraised:pewter_ingot",
+    "eidolon_repraised:pewter_inlay",
+    "eidolon_repraised:raw_lead",
+    "eidolon_repraised:restoration_incense",
+    "eidolon_repraised:smooth_stone_arch",
+    "eidolon_repraised:stone_hand",
+    "eidolon_repraised:tallow",
+    "eidolon_repraised:warding_incense",
+    "embers:ash",
+    "embers:ashen_brick",
+    "embers:caminite_lever",
+    "embers:dawnstone_plate",
+    "embers:ember_cartridge",
+    "embers:ember_dial",
+    "embers:ember_grit",
+    "embers:ember_relay",
+    "embers:ember_shard",
+    "embers:fluid_pipe",
+    "embers:iron_plate",
+    "embers:item_pipe",
+    "embers:raw_caminite_plate",
+    "embers:raw_gear_stamp",
+    "embers:raw_ingot_stamp",
+    "enchanted:belladonna_seeds",
+    "enchanted:clay_jar",
+    "enchanted:garlic",
+    "enchanted:mandrake_seeds",
+    "enchanted:snowbell_seeds",
+    "enchanted:soft_clay_jar",
+    "enchanted:water_artichoke_seeds",
+    "enchanted:wolfsbane_seeds",
+    "enigmaticlegacyplus:astral_glass_pane",
+    "enigmaticlegacyplus:blank_scroll",
+    "enigmaticlegacyplus:cursed_ring",
+    "enigmaticlegacyplus:unwitnessed_amulet",
+    "eternal_starlight:aureate_flower",
+    "eternal_starlight:bouldershroom_block",
+    "eternal_starlight:bouldershroom_stew",
+    "eternal_starlight:carved_lunaris_cactus_fruit",
+    "eternal_starlight:cooked_luminofish",
+    "eternal_starlight:cooked_rookfish",
+    "eternal_starlight:doomed_redstone_torch",
+    "eternal_starlight:doomed_torch",
+    "eternal_starlight:glowing_mushroom",
+    "eternal_starlight:glowing_mushroom_stem",
+    "eternal_starlight:lunar_berries",
+    "eternal_starlight:lunaris_cactus_fruit_lantern",
+    "eternal_starlight:pungency_stew",
+    "eternal_starlight:red_velvetumoss_flower",
+    "evilcraft:blood_waxed_coal",
+    "evilcraft:dark_gem",
+    "evilcraft:dark_gem_crushed",
+    "evilcraft:dark_spike",
+    "extrabotany:mana_drink",
+    "farm_and_charm:barley_seeds",
+    "farm_and_charm:chicken_feed",
+    "farm_and_charm:feeding_trough",
+    "farm_and_charm:fertilizer",
+    "farm_and_charm:lettuce_seeds",
+    "farm_and_charm:oat_seeds",
+    "farm_and_charm:rope",
+    "farm_and_charm:tomato_seeds",
+    "farmersdelight:apple_pie",
+    "farmersdelight:bacon_and_eggs",
+    "farmersdelight:baked_cod_stew",
+    "farmersdelight:bamboo_basket",
+    "farmersdelight:black_canvas_sign",
+    "farmersdelight:blue_canvas_sign",
+    "farmersdelight:cabbage_seeds",
+    "farmersdelight:canvas",
+    "farmersdelight:canvas_sign",
+    "farmersdelight:chicken_sandwich",
+    "farmersdelight:cooked_bacon",
+    "farmersdelight:flint_knife",
+    "farmersdelight:green_canvas_sign",
+    "farmersdelight:green_hanging_canvas_sign",
+    "farmersdelight:grilled_salmon",
+    "farmersdelight:light_blue_canvas_sign",
+    "farmersdelight:lime_canvas_sign",
+    "farmersdelight:mutton_wrap",
+    "farmersdelight:orange_canvas_sign",
+    "farmersdelight:pasta_with_mutton_chop",
+    "farmersdelight:potato_crate",
+    "farmersdelight:purple_canvas_sign",
+    "farmersdelight:red_canvas_sign",
+    "farmersdelight:rice",
+    "farmersdelight:rope",
+    "farmersdelight:straw",
+    "farmersdelight:stuffed_potato",
+    "farmersdelight:tomato_seeds",
+    "farmersdelight:wheat_dough",
+    "farmersdelight:white_canvas_sign",
+    "farmersdelight:wooden_basket",
+    "farmersdelight:yellow_canvas_sign",
+    "farmersdelight:yellow_hanging_canvas_sign",
+    "farmingforblockheads:green_fertilizer",
+    "feywild:blue_mushroom",
+    "feywild:fey_dust",
+    "feywild:giant_crocus_flower_seed",
+    "feywild:green_mushroom",
+    "feywild:light_blue_mushroom",
+    "feywild:pink_mushroom",
+    "feywild:yellow_mushroom",
+    "forbidden_arcanus:chiseled_polished_darkstone",
+    "forbidden_arcanus:darkstone_slab",
+    "forbidden_arcanus:polished_darkstone",
+    "forbidden_arcanus:polished_darkstone_brick_wall",
+    "forbidden_arcanus:polished_darkstone_bricks",
+    "forbidden_arcanus:polished_darkstone_wall",
+    "furniture:birch_bench",
+    "furniture:birch_clock",
+    "furniture:birch_desk",
+    "furniture:birch_wardrobe",
+    "furniture:curtain_cyan",
+    "furniture:dark_oak_cabinet",
+    "furniture:explorers_box",
+    "furniture:lamp_brown",
+    "furniture:lamp_cyan",
+    "furniture:lamp_lime",
+    "furniture:lamp_white",
+    "furniture:lamp_yellow",
+    "furniture:mangrove_cabinet",
+    "furniture:mangrove_desk",
+    "furniture:oak_cabinet",
+    "furniture:oak_mirror",
+    "furniture:steam_pipe",
+    "furniture:wooden_planter",
+    "goety:crypt_bricks",
+    "goety:crypt_bricks_slab",
+    "goety:crypt_bricks_stairs",
+    "goety:crypt_bricks_wall",
+    "goety:crypt_stone",
+    "goety:crypt_tiles",
+    "goety:dark_fabric",
+    "herbalbrews:black_tea",
+    "herbalbrews:coffee",
+    "herbalbrews:lavender_blossom",
+    "hexcasting:abacus",
+    "hexcasting:amethyst_bricks",
+    "hexcasting:amethyst_bricks_small",
+    "hexcasting:amethyst_dust",
+    "hexcasting:amethyst_pillar",
+    "hexcasting:amethyst_sconce",
+    "hexcasting:amethyst_tiles",
+    "hexcasting:dye_colorizer_cyan",
+    "hexcasting:dye_colorizer_lime",
+    "hexerei:broom_brush",
+    "hexerei:dried_mugwort_flowers",
+    "hexerei:dried_sage_bundle",
+    "hexerei:flowering_lily_pad",
+    "hexerei:herb_drying_rack",
+    "hexerei:herb_jar",
+    "hexerei:mahogany_broom_stand",
+    "hexerei:mandrake_root",
+    "hexerei:sage_seed",
+    "hexerei:seed_mixture",
+    "hexerei:small_satchel",
+    "hexerei:wax_blend",
+    "hexerei:willow_broom_stand",
+    "inkbound:archive_bricks",
+    "inkbound:archive_shelf",
+    "inkbound:ink_bottle",
+    "irons_spellbooks:arcane_rune",
+    "irons_spellbooks:blank_rune",
+    "irons_spellbooks:evocation_rune",
+    "irons_spellbooks:magic_cloth",
+    "irons_spellbooks:oakskin_elixir",
+    "irons_spellbooks:uncommon_ink",
+    "mahoutsukai:powdered_gold",
+    "mahoutsukai:powdered_iron",
+    "mahoutsukai:powdered_quartz",
+    "malum:aqueous_spirit",
+    "malum:chiseled_twisted_rock",
+    "malum:cut_tainted_rock",
+    "malum:earthen_spirit",
+    "malum:ether_torch",
+    "malum:hex_ash",
+    "malum:infernal_spirit",
+    "malum:iridescent_ether_torch",
+    "malum:ornate_soulwood_item_pedestal",
+    "malum:polished_tainted_rock",
+    "malum:runewood_item_pedestal",
+    "malum:runewood_sapling",
+    "minecraft:acacia_sapling",
+    "minecraft:amethyst_cluster",
+    "minecraft:apple",
+    "minecraft:armor_stand",
+    "minecraft:arrow",
+    "minecraft:baked_potato",
+    "minecraft:bamboo",
+    "minecraft:bamboo_sign",
+    "minecraft:barrel",
+    "minecraft:beef",
+    "minecraft:bell",
+    "minecraft:big_dripleaf",
+    "minecraft:birch_hanging_sign",
+    "minecraft:birch_sapling",
+    "minecraft:birch_sign",
+    "minecraft:black_banner",
+    "minecraft:black_wool",
+    "minecraft:blaze_powder",
+    "minecraft:blue_candle",
+    "minecraft:blue_carpet",
+    "minecraft:blue_dye",
+    "minecraft:blue_stained_glass_pane",
+    "minecraft:blue_wool",
+    "minecraft:bone_meal",
+    "minecraft:bow",
+    "minecraft:bowl",
+    "minecraft:bread",
+    "minecraft:brick_wall",
+    "minecraft:bricks",
+    "minecraft:brown_mushroom",
+    "minecraft:bucket",
+    "minecraft:candle",
+    "minecraft:carrot",
+    "minecraft:chain",
+    "minecraft:charcoal",
+    "minecraft:clay_ball",
+    "minecraft:coal",
+    "minecraft:coal_block",
+    "minecraft:coarse_dirt",
+    "minecraft:cocoa_beans",
+    "minecraft:comparator",
+    "minecraft:compass",
+    "minecraft:cooked_beef",
+    "minecraft:cooked_porkchop",
+    "minecraft:cooked_salmon",
+    "minecraft:cookie",
+    "minecraft:crying_obsidian",
+    "minecraft:cyan_banner",
+    "minecraft:dandelion",
+    "minecraft:dried_kelp_block",
+    "minecraft:end_stone_bricks",
+    "minecraft:feather",
+    "minecraft:firework_rocket",
+    "minecraft:flint_and_steel",
+    "minecraft:flower_pot",
+    "minecraft:glass",
+    "minecraft:glass_bottle",
+    "minecraft:glass_pane",
+    "minecraft:glistering_melon_slice",
+    "minecraft:glow_berries",
+    "minecraft:glow_item_frame",
+    "minecraft:glow_lichen",
+    "minecraft:gold_ingot",
+    "minecraft:gold_nugget",
+    "minecraft:golden_apple",
+    "minecraft:golden_boots",
+    "minecraft:golden_carrot",
+    "minecraft:granite",
+    "minecraft:gray_wool",
+    "minecraft:green_banner",
+    "minecraft:green_carpet",
+    "minecraft:green_concrete",
+    "minecraft:grindstone",
+    "minecraft:honey_block",
+    "minecraft:honey_bottle",
+    "minecraft:honeycomb",
+    "minecraft:ice",
+    "minecraft:ink_sac",
+    "minecraft:iron_axe",
+    "minecraft:iron_nugget",
+    "minecraft:iron_trapdoor",
+    "minecraft:item_frame",
+    "minecraft:jungle_sign",
+    "minecraft:kelp",
+    "minecraft:ladder",
+    "minecraft:lantern",
+    "minecraft:lead",
+    "minecraft:leather",
+    "minecraft:lever",
+    "minecraft:light_blue_carpet",
+    "minecraft:light_gray_stained_glass_pane",
+    "minecraft:lightning_rod",
+    "minecraft:lily_pad",
+    "minecraft:lime_carpet",
+    "minecraft:lime_dye",
+    "minecraft:lime_wool",
+    "minecraft:magenta_candle",
+    "minecraft:magenta_stained_glass_pane",
+    "minecraft:magma_cream",
+    "minecraft:mangrove_sign",
+    "minecraft:melon_slice",
+    "minecraft:moss_carpet",
+    "minecraft:mossy_stone_bricks",
+    "minecraft:name_tag",
+    "minecraft:nether_brick_slab",
+    "minecraft:nether_bricks",
+    "minecraft:nether_wart",
+    "minecraft:netherrack",
+    "minecraft:oak_boat",
+    "minecraft:oak_fence",
+    "minecraft:oak_fence_gate",
+    "minecraft:oak_leaves",
+    "minecraft:oak_pressure_plate",
+    "minecraft:oak_sapling",
+    "minecraft:oak_sign",
+    "minecraft:oak_slab",
+    "minecraft:orange_tulip",
+    "minecraft:paper",
+    "minecraft:piston",
+    "minecraft:polished_blackstone_button",
+    "minecraft:polished_diorite_slab",
+    "minecraft:prismarine_brick_slab",
+    "minecraft:prismarine_slab",
+    "minecraft:pumpkin",
+    "minecraft:purple_wool",
+    "minecraft:quartz_block",
+    "minecraft:rabbit",
+    "minecraft:rabbit_hide",
+    "minecraft:red_banner",
+    "minecraft:red_carpet",
+    "minecraft:red_glazed_terracotta",
+    "minecraft:red_mushroom",
+    "minecraft:red_wool",
+    "minecraft:redstone",
+    "minecraft:redstone_lamp",
+    "minecraft:repeater",
+    "minecraft:rose_bush",
+    "minecraft:rotten_flesh",
+    "minecraft:sand",
+    "minecraft:sandstone",
+    "minecraft:scaffolding",
+    "minecraft:seagrass",
+    "minecraft:shears",
+    "minecraft:slime_ball",
+    "minecraft:smoker",
+    "minecraft:snow",
+    "minecraft:spectral_arrow",
+    "minecraft:spider_eye",
+    "minecraft:spruce_trapdoor",
+    "minecraft:stick",
+    "minecraft:stone",
+    "minecraft:stone_bricks",
+    "minecraft:stone_button",
+    "minecraft:string",
+    "minecraft:sugar",
+    "minecraft:sunflower",
+    "minecraft:sweet_berries",
+    "minecraft:terracotta",
+    "minecraft:tinted_glass",
+    "minecraft:torch",
+    "minecraft:tuff",
+    "minecraft:white_carpet",
+    "minecraft:white_dye",
+    "minecraft:white_tulip",
+    "minecraft:wooden_shovel",
+    "minecraft:writable_book",
+    "minecraft:yellow_banner",
+    "minecraft:yellow_candle",
+    "minecraft:yellow_carpet",
+    "minecraft:yellow_dye",
+    "minecraft:yellow_stained_glass_pane",
+    "minecraft:yellow_wool",
+    "neovitae:coal_dust",
+    "neovitae:copper_dust",
+    "neovitae:dungeon_tile",
+    "neovitae:dungeon_tile_slab",
+    "neovitae:iron_dust",
+    "neovitae:mundane_lengthening_catalyst",
+    "neovitae:mundane_power_catalyst",
+    "neovitae:obsidian_tile_path",
+    "neovitae:quartz_dust",
+    "neovitae:tau_oil",
+    "occultism:chiseled_otherstone_bricks",
+    "occultism:copper_sacrificial_bowl",
+    "occultism:datura_seeds",
+    "occultism:large_candle_purple",
+    "occultism:otherstone",
+    "occultism:otherstone_bricks",
+    "occultism:otherstone_bricks_stairs",
+    "occultism:otherstone_frame",
+    "occultism:otherstone_pedestal",
+    "occultism:polished_otherstone",
+    "occultism:sacrificial_bowl",
+    "occultism:silver_sacrificial_bowl",
+    "occultism:spirit_torch",
+    "pamhc2foodcore:bakewareitem",
+    "pamhc2foodcore:cookingoilitem",
+    "pamhc2foodcore:flouritem",
+    "pamhc2foodcore:grinderitem",
+    "pamhc2foodcore:mixingbowlitem",
+    "pamhc2foodcore:saltitem",
+    "pamhc2foodcore:skilletitem",
+    "pastel:amethyst_glass_pane",
+    "pastel:amethyst_powder",
+    "pastel:black_pigment",
+    "pastel:blue_pigment",
+    "pastel:cyan_pigment",
+    "pastel:green_pigment",
+    "pastel:magenta_pigment",
+    "pastel:mermaids_jam",
+    "pastel:orange_pigment",
+    "pastel:peach_jam",
+    "pastel:purple_pigment",
+    "pastel:topaz_powder",
+    "pastel:white_pigment",
+    "pastel:yellow_lamp",
+    "pastel:yellow_pigment",
+    "primalmagick:enchanted_ink",
+    "primalmagick:enchanted_ink_and_quill",
+    "primalmagick:essence_crystal_earth",
+    "primalmagick:essence_dust_earth",
+    "primalmagick:essence_dust_sea",
+    "primalmagick:essence_dust_sky",
+    "primalmagick:essence_shard_earth",
+    "primalmagick:essence_shard_moon",
+    "primalmagick:essence_shard_sea",
+    "primalmagick:essence_shard_sky",
+    "primalmagick:essence_shard_sun",
+    "primalmagick:refined_salt",
+    "primalmagick:ritual_candle_white",
+    "primalmagick:rock_salt",
+    "primalmagick:salted_baked_potato",
+    "primalmagick:salted_cooked_beef",
+    "projecte:aeternalis_fuel",
+    "projecte:alchemical_coal",
+    "projecte:high_covalence_dust",
+    "projecte:iron_band",
+    "projecte:low_covalence_dust",
+    "projecte:medium_covalence_dust",
+    "projecte:mobius_fuel",
+    "psi:cad_colorizer_empty",
+    "psi:cad_colorizer_psi",
+    "psi:cad_colorizer_rainbow",
+    "psi:cad_core_basic",
+    "psi:cad_socket_large",
+    "psi:spell_bullet_charge",
+    "psi:spell_bullet_circle",
+    "psi:spell_bullet_loop",
+    "psi:spell_bullet_mine",
+    "psi:spell_bullet_projectile",
+    "relics:cooked_meatball",
+    "relics:raw_meatball",
+    "reliquary:empty_potion_vial",
+    "reliquary:glowing_bread",
+    "rootsclassic:birch_bark",
+    "rootsclassic:blackcurrant",
+    "rootsclassic:fruit_salad",
+    "rootsclassic:growth_powder",
+    "rootsclassic:healing_poultice",
+    "rootsclassic:nightshade",
+    "rootsclassic:oak_bark",
+    "rootsclassic:old_root",
+    "rootsclassic:pestle",
+    "rootsclassic:redcurrant",
+    "rootsclassic:rooty_stew",
+    "rootsclassic:runic_focus",
+    "scriptor:animal_tag",
+    "scriptor:coordinate_tag",
+    "scriptor:ethereal_fig",
+    "scriptor:mob_tag",
+    "scriptor:player_tag",
+    "ssedeco:bridle_hook",
+    "ssedeco:feed_bag_brown",
+    "swem:alfalfa_bale_slab",
+    "swem:alfalfa_bushel",
+    "swem:alfalfa_seeds",
+    "swem:bin_grain_oak",
+    "swem:dark_shavings",
+    "swem:grain_feeder_black",
+    "swem:halter_black",
+    "swem:leather_treated",
+    "swem:ribbon_three_blue",
+    "swem:ribbon_two_purple",
+    "swem:sugar_cube",
+    "swem:toy_jolly_apple_snack",
+    "swem:toy_lick_salt",
+    "swem:toy_string_treats",
+    "thaumaturge:amber_brick",
+    "thaumaturge:banner_light_blue",
+    "thaumaturge:banner_purple",
+    "thaumaturge:banner_red",
+    "thaumaturge:candle_holder_brass",
+    "thaumaturge:candle_holder_thaumium",
+    "thaumaturge:candle_white",
+    "thaumaturge:candle_yellow",
+    "thaumaturge:fabric",
+    "thaumaturge:filter",
+    "thaumaturge:jar_brace",
+    "thaumaturge:label",
+    "thaumaturge:nugget_brass",
+    "thaumaturge:nugget_thaumium",
+    "thaumaturge:seal_blank",
+    "thaumaturge:seal_fill",
+    "thaumaturge:seal_stock",
+    "thaumaturge:slab_arcane_brick",
+    "thaumaturge:slab_arcane_stone",
+    "thaumaturge:slab_greatwood",
+    "thaumaturge:stone_ancient_rock",
+    "thaumaturge:stone_arcane",
+    "thaumaturge:stone_arcane_brick",
+    "thaumaturge:stone_arcane_pillar",
+    "thaumaturge:tube_valve",
+    "thaumaturge:wall_arcane_brick",
+    "thaumaturge:wall_arcane_stone",
+    "the_bumblezone:banner_pattern_honeycombs",
+    "the_bumblezone:bee_bread",
+    "the_bumblezone:bee_soup",
+    "the_bumblezone:bee_stinger",
+    "the_bumblezone:carvable_wax",
+    "the_bumblezone:carvable_wax_chains",
+    "the_bumblezone:carvable_wax_flower",
+    "the_bumblezone:carvable_wax_grate",
+    "the_bumblezone:honey_crystal_shards",
+    "the_bumblezone:luminescent_wax_channel_green",
+    "the_bumblezone:luminescent_wax_channel_red",
+    "the_bumblezone:luminescent_wax_channel_yellow",
+    "the_bumblezone:pile_of_pollen",
+    "the_bumblezone:sugar_water_bottle",
+    "theaurorian:aurorian_stone_brick",
+    "theaurorian:darkstone_lamp",
+    "theaurorian:lavender_bread",
+    "theaurorian:lavender_tea",
+    "theaurorian:moon_temple_bricks",
+    "theaurorian:moon_temple_lamp",
+    "theaurorian:plant_fiber",
+    "theaurorian:runestone_lamp",
+    "theaurorian:silentwood_torch",
+    "theaurorian:silkberry",
+    "theaurorian:silkberry_jam",
+    "theaurorian:silkberry_jam_sandwich",
+    "theurgy:alchemical_salt_creature",
+    "theurgy:alchemical_salt_mineral",
+    "theurgy:alchemical_salt_plant",
+    "theurgy:alchemical_salt_strata",
+    "theurgy:copper_wire",
+    "theurgy:sal_ammoniac_crystal",
+    "tmm:replica_nugget",
+    "tombstone:blue_marble",
+    "tombstone:carmin_marble",
+    "tombstone:dark_marble",
+    "tombstone:decorative_grave_simple",
+    "tombstone:grave_dust",
+    "tombstone:grave_plate",
+    "tombstone:green_marble",
+    "tombstone:white_marble",
+    "totemic:cedar_door",
+    "totemic:cedar_fence",
+    "totemic:cedar_fence_gate",
+    "totemic:cedar_leaves",
+    "totemic:cedar_slab",
+    "totemic:cooked_buffalo_meat",
+    "totemic:eagle_feather",
+    "totemic:totem_torch",
+    "twilightforest:berry_medley",
+    "twilightforest:blackberry",
+    "twilightforest:blueberry",
+    "twilightforest:brittle_potion_flask",
+    "twilightforest:cicada",
+    "twilightforest:cicada_jar",
+    "twilightforest:cooked_meef",
+    "twilightforest:cooked_venison",
+    "twilightforest:duskberry",
+    "twilightforest:firefly",
+    "twilightforest:firefly_jar",
+    "twilightforest:giant_leaves",
+    "twilightforest:maloberry",
+    "twilightforest:venison_jerky",
+    "unicornacademy:prism_sand",
+    "unicornacademy:starburst_flower",
+    "voidscape:antirock",
+    "voidscape:charred_brick",
+    "wardentools:abyssalite_bricks_slab",
+    "wardentools:abyssalite_bricks_wall",
+    "wardentools:black_lantern",
+    "wardentools:blue_glow_berries",
+    "wardentools:cracked_abyssalite_bricks",
+    "witchery:belladonna_flower",
+    "witchery:clay_effigy",
+    "witchery:clay_jar",
+    "witchery:garlic",
+    "witchery:jar",
+    "witchery:mandrake_seeds",
+    "witchery:ritual_chalk",
+    "witchery:snowbell_seeds",
+    "witchery:water_artichoke_seeds",
+    "witchery:wine_glass",
+    "witchery:wolfsbane_seeds"
+  ]
+}

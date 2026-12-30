@@ -53,6 +53,11 @@
           "minecraft:iron_sword",
           1,
           40
+        ],
+        [
+          "traders_vengeance:pardon_scroll",
+          1,
+          1000000
         ]
       ]
     },
@@ -110,6 +115,11 @@
           "minecraft:deepslate_redstone_ore",
           4,
           270
+        ],
+        [
+          "minecraft:nether_gold_ore",
+          2,
+          5670
         ],
         [
           "occultism:silver_ore_deepslate",
@@ -1326,9 +1336,9 @@
     "legacy_template": "docs/qa/donor-reconciliation-20261204/adventurer-shop-73-offer-template.json",
     "historical_coin_emc": 64,
     "base_coin_emc": 16,
-    "shop_sha256": "3d4755cacd6f6cfa59263484bafaab82a00f19139b7cab21d59fb23808fa1f39",
-    "offer_count": 274,
-    "pricing": "scripts/preview_historical_adventurer_shop.py with the archived Thanksgiving map, November 30 registry stack evidence and reviewed ore, metal and vanilla gear projections. No inherited commodity prices.",
+    "shop_sha256": "eb23afb458cdea29444206675fd2edb1fd1adab6972556c7223d8ec4d66072d9",
+    "offer_count": 276,
+    "pricing": "scripts/preview_historical_adventurer_shop.py with the archived Thanksgiving map, November 30 registry stack evidence and reviewed ore, metal and vanilla gear projections. The Pardon Scroll uses its own current fixed ProjectE anchor. No inherited commodity prices.",
     "runtime_accepted": false
   }
 }

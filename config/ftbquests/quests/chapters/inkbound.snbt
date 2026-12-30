@@ -1,0 +1,288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "inkbound"
+	group: "544D103000000000"
+	icon: { id: "inkbound:field_guide" }
+	id: "544DC00100070000"
+	images: [
+		{ id: "564DE00400190001", image: "#62C4F0", order: 1, x: 2.0857d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400190001", hover: ["Open Never Run Out of Ink"] },
+		{ id: "564DE004001A0001", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004001A0001", hover: ["Open Write the Way Home"] },
+		{ id: "564DE004001B0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004001B0001", hover: ["Open A Bookmark at Home"] },
+		{ id: "564DE004001C0001", image: "#62C4F0", order: 1, x: 14.0000d, y: -1.8500d, width: 4.8748d, height: 0.15d, rotation: -42.7688d, position_locked: true, click_action: "open_quest:544DE004001C0001", hover: ["Open Five Pages of Summer"] },
+		{ id: "564DE004001D0001", image: "#62C4F0", order: 1, x: 18.0000d, y: -5.4500d, width: 4.7522d, height: 0.15d, rotation: -41.1859d, position_locked: true, click_action: "open_quest:544DE004001D0001", hover: ["Open The Sentence on the Desk"] },
+		{ id: "564DE004001E0001", image: "#62C4F0", order: 1, x: 22.0000d, y: -8.7000d, width: 4.4633d, height: 0.15d, rotation: -36.8699d, position_locked: true, click_action: "open_quest:544DE004001E0001", hover: ["Open Bind Your First Age"] },
+		{ id: "564DE004001F0001", image: "#62C4F0", order: 1, x: 26.0000d, y: -10.2000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004001F0001", hover: ["Open The First Round Trip"] },
+		{ id: "564DE00400200001", image: "#62C4F0", order: 1, x: 30.0000d, y: -11.2000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00400200001", hover: ["Open If You Lose the Book"] },
+		{ id: "564DE00400210001", image: "#62C4F0", order: 1, x: 30.0000d, y: -9.2000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00400210001", hover: ["Open A Library in Ruins"] },
+		{ id: "564DE00400220001", image: "#62C4F0", order: 1, x: 34.0000d, y: -8.2000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400220001", hover: ["Open The Archivist Next Door"] },
+		{ id: "564DE00400230001", image: "#62C4F0", order: 1, x: 18.0000d, y: -1.9500d, width: 4.7522d, height: 0.15d, rotation: 41.1859d, position_locked: true, click_action: "open_quest:544DE00400230001", hover: ["Open Keep the Original"] },
+		{ id: "564DE00400240001", image: "#62C4F0", order: 1, x: 22.0000d, y: -5.7000d, width: 4.4633d, height: 0.15d, rotation: 36.8699d, position_locked: true, click_action: "open_quest:544DE00400240001", hover: ["Open What the Margin Costs"] },
+		{ id: "564DE00400250001", image: "#62C4F0", order: 1, x: 26.0000d, y: -4.2000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400250001", hover: ["Open A Sky of Your Own"] },
+		{ id: "564DE00400260001", image: "#62C4F0", order: 1, x: 30.0000d, y: -4.2000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400260001", hover: ["Open Borrow a Landscape"] },
+		{ id: "564DE00400270001", image: "#62C4F0", order: 1, x: 14.0000d, y: 1.9000d, width: 4.9375d, height: 0.15d, rotation: 43.5312d, position_locked: true, click_action: "open_quest:544DE00400270001", hover: ["Open A Book That Follows"] },
+		{ id: "564DE00400280001", image: "#62C4F0", order: 1, x: 18.0000d, y: 3.8000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400280001", hover: ["Open A Door for Two"] },
+		{ id: "564DE00400290001", image: "#62C4F0", order: 1, x: 22.0000d, y: 3.8000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400290001", hover: ["Open The Atlas Stays Here"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 18.0d, y: -4.2d, width: 48.0d, height: 48.0d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/feather.png", x: 0.0d, y: -15.2d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 22
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE00400180001"
+			icon: { id: "inkbound:field_guide" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE00400180003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400180004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400180002", type: "item", item: { id: "inkbound:field_guide", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00400190001"
+			icon: { id: "inkbound:surveyors_quill" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400190003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400190004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400190002", type: "item", item: { id: "inkbound:surveyors_quill", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE004001A0001"
+			icon: { id: "inkbound:ink_mixer" }
+			optional: true
+			rewards: [
+				{ id: "544DE004001A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004001A0004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004001A0002", type: "item", item: { id: "inkbound:ink_mixer", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE004001B0001"
+			icon: { id: "inkbound:linking_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE004001B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004001B0004", type: "item", item: { id: "inkbound:archive_bricks", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004001B0002", type: "item", item: { id: "inkbound:linking_book", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE004001C0001"
+			icon: { id: "inkbound:page_meadow" }
+			optional: true
+			rewards: [
+				{ id: "544DE004001C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004001C0004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004001C0002", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -3.7d
+		}
+		{
+			id: "544DE004001D0001"
+			icon: { id: "inkbound:writing_desk" }
+			optional: true
+			rewards: [
+				{ id: "544DE004001D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004001D0004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004001D0002", type: "item", item: { id: "inkbound:writing_desk", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -7.2d
+		}
+		{
+			id: "544DE004001E0001"
+			icon: { id: "inkbound:book_binder" }
+			optional: true
+			rewards: [
+				{ id: "544DE004001E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004001E0004", type: "item", item: { id: "inkbound:archive_shelf", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004001E0002", type: "item", item: { id: "inkbound:book_binder", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 24.0d
+			y: -10.2d
+		}
+		{
+			id: "544DE004001F0001"
+			icon: { id: "inkbound:descriptive_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE004001F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004001F0004", type: "item", item: { id: "inkbound:archive_bricks", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004001F0002", type: "checkmark" }
+			]
+			x: 28.0d
+			y: -10.2d
+		}
+		{
+			id: "544DE00400200001"
+			icon: { id: "inkbound:homeward_seal" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400200003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400200004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400200002", type: "checkmark" }
+			]
+			x: 32.0d
+			y: -12.2d
+		}
+		{
+			id: "544DE00400210001"
+			icon: { id: "inkbound:sealed_folio" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400210003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400210004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400210002", type: "checkmark" }
+			]
+			x: 32.0d
+			y: -8.2d
+		}
+		{
+			id: "544DE00400220001"
+			icon: { id: "inkbound:lexicon_folio" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400220003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400220004", type: "item", item: { id: "inkbound:archive_shelf", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400220002", type: "checkmark" }
+			]
+			x: 36.0d
+			y: -8.2d
+		}
+		{
+			id: "544DE00400230001"
+			icon: { id: "inkbound:symbol_notebook" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400230003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400230004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400230002", type: "item", item: { id: "inkbound:symbol_notebook", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -0.2d
+		}
+		{
+			id: "544DE00400240001"
+			icon: { id: "inkbound:binding_resin" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400240003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400240004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400240002", type: "item", item: { id: "inkbound:binding_resin", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 24.0d
+			y: -4.2d
+		}
+		{
+			id: "544DE00400250001"
+			icon: { id: "inkbound:page_sky_tint" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400250003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400250004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400250002", type: "checkmark" }
+			]
+			x: 28.0d
+			y: -4.2d
+		}
+		{
+			id: "544DE00400260001"
+			icon: { id: "inkbound:surveyed_biome" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400260003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400260004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400260002", type: "checkmark" }
+			]
+			x: 32.0d
+			y: -4.2d
+		}
+		{
+			id: "544DE00400270001"
+			icon: { id: "inkbound:linking_panel" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400270003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400270004", type: "item", item: { id: "inkbound:ink_bottle", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400270002", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 3.8d
+		}
+		{
+			id: "544DE00400280001"
+			icon: { id: "inkbound:threshold_anchor" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400280003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400280004", type: "item", item: { id: "inkbound:archive_bricks", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400280002", type: "item", item: { id: "inkbound:threshold_anchor", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: 3.8d
+		}
+		{
+			id: "544DE00400290001"
+			icon: { id: "inkbound:archive_shelf" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400290003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400290004", type: "item", item: { id: "inkbound:archive_bricks", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400290002", type: "checkmark" }
+			]
+			x: 24.0d
+			y: 3.8d
+		}
+	]
+}

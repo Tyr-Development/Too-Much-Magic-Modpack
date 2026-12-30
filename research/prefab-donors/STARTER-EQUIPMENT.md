@@ -46,3 +46,45 @@ python3 scripts/validate.py
 The tests read shipped SNBT, check container positions, slots and adjacent standing space, then strip only the specified additions in memory. All prior content must match the original BUG-059 digests. Each new digest also freezes the equipped version. Check generated versus shipped JSON after decompression because gzip headers can vary by platform.
 
 C04 needs a fresh disposable build. Place each custom design in four directions. Test enabled Generic variants, optional bed and chest settings, the Foundry shaft, full inventory, obstructed retry, a paid blueprint and two teammates claiming independently. Reopen storage after relog and try each first action. Check inventory advancement credit separately from craft or placement credit. Check entrance lighting without disrupting the Citadel farm. These remain manual gameplay checks.
+
+## C04 exterior access · #1137 and #804
+
+The [native conversion](../../compat/tyr-prefab/tools/entrances.py) fills 29 exterior openings in ten designs. The Clibano annex, Sanctum, Observatory, Elven Garden, Temple quarters and Shrine use wooden doors with plank frames. The broader Citadel, Foundry, Academy, Temple and Shrine arches use fence gates. Witch’s Manor uses gates over its cellar stairs, where a door lacks full support. At Spirit Shrine the garden reaches the stairs from the side, so both landings need closures. Leave the open ritual plots, decks and gardens usable.
+
+The [catalog tests](../../tests/test_prefab_catalog_bounds.py) check matching halves across all designs, examine approaches from both sides of each added opening and search for walking-plane exits with the entrances closed in each rotation. The geometry guard strips only the declared states and checks the prior equipped digests. The [conversion report](../../docs/qa/TYR-PREFAB-804-conversion-report.json) covers all 19 native designs. Decoded inventories contain 34 stocked barrels or chests across those designs. Preserve the school supplies and the disabled custom chest controls per [Tyr Prefab #41](https://github.com/Tyr-Development/Tyr-Prefab/issues/41). The pack already pins v0.1.2-dev with the pane and bed color fixes.
+
+### Placement repro for the Christmas report
+
+“Wizard’s School” does not identify a unique catalog entry. Record the exact choice, origin, facing, server message, item count and claim status. Start with a flat, loaded and editable site, click within eight blocks and compare both possible entries. These inclusive offsets are relative to the placement origin for a north-facing build. Rotate the rectangle around the origin for the other directions.
+
+| House | X | Y | Z |
+| --- | --- | --- | --- |
+| Mage’s Academy | −23 to 23 | −1 to 31 | 1 to 36 |
+| Wizard’s Tower | −22 to 22 | −1 to 56 | 1 to 43 |
+
+On a disposable site put a chest just inside the far corner, including an omitted cell if available. [The placement check](https://github.com/Tyr-Development/Tyr-Prefab/blob/05e32470cfe23a0098966cefb26187ac64e8a677/src/main/java/io/github/heatwaveqc/tyr/prefab/NativeCatalogHouse.java) scans the whole rectangle for block entities and unbreakable blocks. Expect rejection before construction with the item retained. Remove the chest, retry and check one consumption. Repeat with a denied claim and with a clear site in each direction. The original failure cause remains unknown.
+
+### Night checks
+
+A conservative screen sampled 315 distinct two-air-block approaches with non-air support beside beds and stocked containers. Propagating through explicit air only, subtracting one per face, left 15 approaches without a light path. Sources were lanterns and lit Crystalix at 15, torches at 14 and soul lanterns at 10. The pinned Crystalix 3.0.3 glass emits 15 only for the `light=light` state, including the Lodge glazing. This screen excludes skylight, terrain and propagation through non-air blocks. It cannot certify spawning or identify every dark floor.
+
+| Live priority | Flagged approaches | First local XYZ |
+| --- | ---: | --- |
+| Adventurer’s Inn | 7 | 12, 7, 17 |
+| Farmer’s Homestead | 6 | 15, 3, 5 |
+| Dark Citadel | 2 | 38, 13, 15 |
+
+Check actual block light, door swings, gate clearance, both Shrine steps, cellar access and mob paths on ordinary terrain at night outside sanctuary protection. Keep the Citadel farm separate. The screen leaves lighting and spawning behavior unchanged pending live findings.
+
+### December 30 roster cross-check
+
+The [classification and housing review](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/1137) covers 19 designs. L_Ender's Cataclysm is Substantial and shares the Dark Citadel under the existing build specification. Its eight locator Eyes are branch-specific. Keep their native acquisition and boss progression. The four new gameplay pins have no separate Major or Substantial assignment.
+
+| Addition | Where to start |
+| --- | --- |
+| Wither Skeleton Tweaks | Dark Citadel. Combine nine earned fragments into a skull. |
+| Samurai Dynasty | Mage’s Academy. Blast iron to start making steel. |
+| Wizard Samurai | Mage’s Academy. Use the Iron’s staff, copper spell book and stations. The high-tier katana still needs a Nether Star. |
+| Flowerary | Elven Garden. Start with the bucket and shears. Use three panes to make the pollen jar. |
+
+Client graphics, resources and provider libraries add no school. This review leaves the 34 stocked containers unchanged. Optional starter chests remain off under Tyr-Prefab #41.

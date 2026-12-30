@@ -14,7 +14,7 @@ import tempfile
 from pathlib import Path
 from audit_emc_coverage import items, emc_values
 from audit_emc_snapshot import validate
-from generate_adventurer_shop import ROOT, POLICY, generate, quote
+from generate_adventurer_shop import ROOT, POLICY, PARDON, generate, quote
 
 ARCHIVE = ROOT / "docs/qa/thanksgiving-2026-11-25/collection/emc"
 TAG_ROOT = ROOT / "kubejs/data/tmm/tags/item/shop"
@@ -72,6 +72,11 @@ def provisional_candidate(facts, values, policy, template):
         raise ValueError("Expected the approved 16/1 base policy")
     verified = values.get("tmm:coin") == 64
     mapped = dict(values) if verified else {}
+    # The 0.1.3-dev provider postdates the archive. Replay the explicit
+    # ProjectE anchor only for this pinned shop item, never generic fallbacks.
+    if verified and PARDON in facts:
+        anchors = json.loads((ROOT / "config/ProjectE/custom_emc.json").read_text())["entries"]
+        mapped[PARDON] = next(e["emc"] for e in anchors if e["id"] == PARDON)
     # The old census predates the reviewed direct-drop ore roots. Use the
     # actual pack mappings and require the corresponding measured output.
     roots = ROOT / "kubejs/data/projecte/pe_custom_conversions/defaults.json"
@@ -85,7 +90,8 @@ def provisional_candidate(facts, values, policy, template):
         metals = json.loads(roots.with_name("metals.json").read_text())
         anchors = {v["tag"]: v["emc_value"] for v in metals["values"]["before"]}
         for item, family in policy["ore_family_overrides"].items():
-            tag = "c:ores/" + family
+            # Nether gold shares the price anchor but has a distinct drop family.
+            tag = "c:ores/" + ("gold" if family == "gold_nuggets" else family)
             if item in facts and item in mapped and tag in anchors:
                 mapped[item] = anchors[tag]
         for metal in ("iron", "copper", "gold"):
@@ -141,7 +147,9 @@ def preview(archive, out):
     facts, unresolved, absent = explicit_policy_facts(registry)
     candidate, audit = generate(facts, values, policy, template)
     # Historical review remains distinct from the provisional stock proposal.
-    provisional, rollout = provisional_candidate(facts, values, policy, template)
+    # Separate the current pinned item from the unmodified historical audit.
+    provisional_facts, _, _ = explicit_policy_facts(registry | {PARDON})
+    provisional, rollout = provisional_candidate(provisional_facts, values, policy, template)
     if receipt:
         import hashlib
         expected = (json.dumps(provisional, indent=2) + "\n").encode()

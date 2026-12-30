@@ -69,9 +69,9 @@ class GettingStartedA(unittest.TestCase):
         self.assertEqual(len(self.authored),len(self.resolved))
         self.assertEqual(len(self.resolved),len(self.blocks))
         self.assertEqual(len(self.resolved),len(self.positions))
-        self.assertEqual(len(self.resolved),36)
-        self.assertEqual(len({x["quest_id"] for x in self.resolved}),36)
-        self.assertEqual(len({x["task_id"] for x in self.resolved}),36)
+        self.assertEqual(len(self.resolved),56)
+        self.assertEqual(len({x["quest_id"] for x in self.resolved}),56)
+        self.assertEqual(len({x["task_id"] for x in self.resolved}),56)
         self.assertEqual(self.by_title["Welcome to Too Much Magic"]["quest_id"],
                          "544D301000100001")
         self.assertEqual(self.by_title[FIRST_MAGIC]["quest_id"],

@@ -59,7 +59,7 @@
 			size: 1.6d
 			rewards: [
 				{ id: "544D903001500001", type: "xp", xp: 2, team_reward: false }
-				{ id: "544DA03001500002", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DA03001500002", type: "item", item: { id: "theurgy:alchemical_salt_strata", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D403001500001", type: "checkmark" }
@@ -73,7 +73,7 @@
 			dependencies: ["544D303001500001"]
 			rewards: [
 				{ id: "544D6A1500000001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7A1500000001", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A1500000001", type: "item", item: { id: "theurgy:alchemical_salt_mineral", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000001", type: "item", item: { id: "theurgy:pyromantic_brazier", count: 1 }, count: 1L, consume_items: false }
@@ -115,7 +115,7 @@
 			dependencies: ["544D303001500001"]
 			rewards: [
 				{ id: "544D6A1500000004", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D7A1500000004", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7A1500000004", type: "item", item: { id: "theurgy:sal_ammoniac_crystal", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000004", type: "item", item: { id: "theurgy:sal_ammoniac_accumulator", count: 1 }, count: 1L, consume_items: false }
@@ -129,7 +129,7 @@
 			dependencies: ["544D3A1500000001", "544D3A1500000004"]
 			rewards: [
 				{ id: "544D6A1500000005", type: "xp", xp: 35, team_reward: false }
-				{ id: "544D7A1500000005", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7A1500000005", type: "item", item: { id: "theurgy:alchemical_salt_plant", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000005", type: "item", item: { id: "theurgy:liquefaction_cauldron", count: 1 }, count: 1L, consume_items: false }
@@ -143,7 +143,7 @@
 			dependencies: ["544D3A1500000002", "544D3A1500000003", "544D3A1500000005"]
 			rewards: [
 				{ id: "544D6A1500000006", type: "xp", xp: 50, team_reward: false }
-				{ id: "544D7A1500000006", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7A1500000006", type: "item", item: { id: "theurgy:alchemical_salt_creature", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000006", type: "item", item: { id: "theurgy:incubator", count: 1 }, count: 1L, consume_items: false }
@@ -159,7 +159,7 @@
 			size: 1.4d
 			rewards: [
 				{ id: "544D6A1500000007", type: "xp", xp: 60, team_reward: false }
-				{ id: "544D7A1500000007", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7A1500000007", type: "item", item: { id: "theurgy:alchemical_salt_plant", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000007", type: "checkmark" }
@@ -175,7 +175,7 @@
 			size: 1.4d
 			rewards: [
 				{ id: "544D6A1500000008", type: "xp", xp: 40, team_reward: false }
-				{ id: "544D7A1500000008", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A1500000008", type: "item", item: { id: "theurgy:alchemical_salt_plant", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000008", type: "checkmark" }
@@ -191,7 +191,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A1500000009", type: "xp", xp: 40, team_reward: false }
-				{ id: "544D7A1500000009", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A1500000009", type: "item", item: { id: "theurgy:alchemical_salt_mineral", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000009", type: "item", item: { id: "theurgy:fermentation_vat", count: 1 }, count: 1L, consume_items: false }
@@ -207,7 +207,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A150000000A", type: "xp", xp: 45, team_reward: false }
-				{ id: "544D7A150000000A", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7A150000000A", type: "item", item: { id: "theurgy:sal_ammoniac_crystal", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A150000000A", type: "item", item: { id: "theurgy:digestion_vat", count: 1 }, count: 1L, consume_items: false }
@@ -223,7 +223,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A150000000B", type: "xp", xp: 50, team_reward: false }
-				{ id: "544D7A150000000B", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A150000000B", type: "item", item: { id: "theurgy:alchemical_salt_strata", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A150000000B", type: "checkmark" }
@@ -239,7 +239,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A150000000C", type: "xp", xp: 50, team_reward: false }
-				{ id: "544D7A150000000C", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7A150000000C", type: "item", item: { id: "theurgy:alchemical_salt_plant", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A150000000C", type: "item", item: { id: "theurgy:mercury_catalyst", count: 1 }, count: 1L, consume_items: false }
@@ -255,7 +255,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A150000000D", type: "xp", xp: 70, team_reward: false }
-				{ id: "544D7A150000000D", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A150000000D", type: "item", item: { id: "theurgy:alchemical_salt_creature", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A150000000D", type: "item", item: { id: "theurgy:reformation_target_pedestal", count: 1 }, count: 1L, consume_items: false }
@@ -271,7 +271,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A150000000E", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7A150000000E", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7A150000000E", type: "item", item: { id: "theurgy:copper_wire", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A150000000E", type: "item", item: { id: "theurgy:divination_rod_t1", count: 1 }, count: 1L, consume_items: false }
@@ -287,7 +287,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A150000000F", type: "xp", xp: 35, team_reward: false }
-				{ id: "544D7A150000000F", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7A150000000F", type: "item", item: { id: "theurgy:copper_wire", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A150000000F", type: "item", item: { id: "theurgy:divination_rod_t2", count: 1 }, count: 1L, consume_items: false }
@@ -303,7 +303,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A1500000010", type: "xp", xp: 45, team_reward: false }
-				{ id: "544D7A1500000010", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 10, team_reward: false }
+				{ id: "544D7A1500000010", type: "item", item: { id: "theurgy:sal_ammoniac_crystal", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000010", type: "item", item: { id: "theurgy:caloric_flux_emitter", count: 1 }, count: 1L, consume_items: false }
@@ -319,7 +319,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A1500000011", type: "xp", xp: 40, team_reward: false }
-				{ id: "544D7A1500000011", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A1500000011", type: "item", item: { id: "theurgy:copper_wire", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000011", type: "item", item: { id: "theurgy:logistics_item_extractor", count: 1 }, count: 1L, consume_items: false }
@@ -335,7 +335,7 @@
 			shape: "rsquare"
 			rewards: [
 				{ id: "544D6A1500000012", type: "xp", xp: 45, team_reward: false }
-				{ id: "544D7A1500000012", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7A1500000012", type: "item", item: { id: "theurgy:copper_wire", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000012", type: "item", item: { id: "theurgy:logistics_fluid_inserter", count: 1 }, count: 1L, consume_items: false }
@@ -352,7 +352,7 @@
 			size: 1.7d
 			rewards: [
 				{ id: "544D6A1500000013", type: "xp", xp: 70, team_reward: false }
-				{ id: "544D7A1500000013", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7A1500000013", type: "item", item: { id: "theurgy:alchemical_salt_mineral", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D4A1500000013", type: "checkmark" }

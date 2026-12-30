@@ -1195,63 +1195,67 @@
   "first_party_release_receipts": {
     "traders_vengeance": {
       "repository": "Tyr-Development/Traders-Vengeance",
-      "tag": "v0.1.2-dev",
-      "source_commit": "4243dac40a326aa2315ef6c6e049456a83d76d6d",
-      "filename": "traders_vengeance-0.1.2-dev.jar",
-      "sha256": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
-      "size": 305921,
+      "tag": "v0.1.3-dev",
+      "source_commit": "be3d2326044ca89acf70072f4efc2992682ee87a",
+      "filename": "traders_vengeance-0.1.3-dev.jar",
+      "sha256": "9c8d3115fe085d05b1d40487c23c4e671929b6bca580a0b6d2fbc59021139044",
+      "size": 308929,
       "previous": {
-        "repository": "heatwaveqc/Traders-Vengeance",
-        "tag": "v0.1.1-dev",
-        "source_commit": "69f2f2465947c48405bc974891d866f3ca46483f",
-        "filename": "traders_vengeance-0.1.1-dev.jar",
-        "sha256": "0cc4f741a63876c5d22ce6ba9632b7668ad4676b56479271143f24acfb224209",
-        "size": 305586
+        "repository": "Tyr-Development/Traders-Vengeance",
+        "tag": "v0.1.2-dev",
+        "source_commit": "4243dac40a326aa2315ef6c6e049456a83d76d6d",
+        "filename": "traders_vengeance-0.1.2-dev.jar",
+        "sha256": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+        "size": 305921,
+        "release_id": 493475400,
+        "asset_id": 923730441,
+        "public_verification_run": 51387694138
       },
-      "release_id": 493475400,
-      "asset_id": 923730441,
+      "release_id": 504477257,
+      "asset_id": 973900459,
       "immutable": true,
-      "main_ci": 51158612047,
-      "staging_run": 51159433933,
-      "staging_artifact": 17590860440,
-      "staging_archive_sha256": "7a439e09df60733f645c54bddae76763ed0524b9a539b4ed23c619b1b10bef91",
+      "main_ci": 52832514975,
+      "staging_run": 52832949732,
+      "staging_artifact": 18274012691,
+      "staging_archive_sha256": "a375d1be083937240f92f8518d3afc1676e38532d020f1b70037aa4d6c0d0605",
       "native_irons": "[1.21.1-3.16.4]",
       "tests": 17,
       "original_assets_matched": 19,
       "runtime_acceptance": false,
-      "public_verification_run": 51387694138,
+      "public_verification_run": 52834568067,
       "canonical_repository": "Tyr-Development/Traders-Vengeance",
-      "public_url": "https://github.com/Tyr-Development/Traders-Vengeance/releases/download/v0.1.2-dev/traders_vengeance-0.1.2-dev.jar"
+      "public_url": "https://github.com/Tyr-Development/Traders-Vengeance/releases/download/v0.1.3-dev/traders_vengeance-0.1.3-dev.jar",
+      "library_sha256": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54"
     },
     "tyr_library": {
       "repository": "Tyr-Development/Tyr-Library",
-      "tag": "v0.3.0",
-      "source_commit": "32e3de99f25df86e47b3691405c12531de19a68d",
-      "filename": "tyr_library-0.3.0.jar",
-      "sha256": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c",
-      "size": 125047,
-      "release_id": 493740486,
-      "asset_id": 924599893,
+      "tag": "v0.4.0",
+      "source_commit": "52fdc3bce9d9203885d772cfc6ed9c967291cfec",
+      "filename": "tyr_library-0.4.0.jar",
+      "sha256": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54",
+      "size": 138189,
+      "release_id": 504352861,
+      "asset_id": 973362356,
       "immutable": true,
-      "main_ci": 51199517832,
-      "staging_run": 51199979627,
-      "staging_artifact": 17607093662,
-      "staging_archive_sha256": "91472e525c726bf6d413e385ec261ef46631f46c5cf28cfeb4b7ae701ac6494b",
+      "main_ci": 52812156364,
+      "staging_run": 52812728304,
+      "staging_artifact": 18266269083,
+      "staging_archive_sha256": "9fba34581db286d3f45d4dbb518689781432776b94b4f430afe824a7a4524a64",
       "native_minecraft": "[1.21.1]",
       "native_neoforge": "[21.1.265,21.2)",
-      "tests": 44,
+      "tests": 49,
       "runtime_acceptance": false,
-      "public_verification_run": 51234041428,
+      "public_verification_run": 52824876560,
       "previous": {
-        "repository": "heatwaveqc/Tyr-Library",
-        "tag": "v0.2.1",
-        "source_commit": "2a40429c467fb42ea861a03c03c4a500a9268a79",
-        "filename": "tyr_library-0.2.1.jar",
-        "sha256": "cbb13ba65e39b63d5821aaaed63cb52a7c24986e3103f5c9e8d67893f34554b1",
-        "size": 100326,
-        "release_id": 473289394,
-        "asset_id": 848959911,
-        "public_verification_run": 47997097078
+        "repository": "Tyr-Development/Tyr-Library",
+        "tag": "v0.3.0",
+        "source_commit": "32e3de99f25df86e47b3691405c12531de19a68d",
+        "filename": "tyr_library-0.3.0.jar",
+        "sha256": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c",
+        "size": 125047,
+        "release_id": 493740486,
+        "asset_id": 924599893,
+        "public_verification_run": 51234041428
       }
     },
     "tmm_safe_spawn": {
@@ -1348,42 +1352,42 @@
     },
     "tyr_progression": {
       "repository": "Tyr-Development/Tyr-Progression",
-      "tag": "v0.1.8-dev",
-      "source_commit": "2a8fab843bb1d989b68303a12bdbf25836a55940",
-      "filename": "tyr_progression-0.1.8-dev.jar",
-      "sha256": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc",
-      "size": 5006818,
-      "release_id": 495483152,
-      "asset_id": 931638889,
+      "tag": "v0.1.11-dev",
+      "source_commit": "7f2d32453a20edd0068710f358a48425a092cdf7",
+      "filename": "tyr_progression-0.1.11-dev.jar",
+      "sha256": "a7ee8556eb5840b7a59ebfac6d7f26346afbf7eeef0bc69b590fbe2c2df298da",
+      "size": 5594356,
+      "release_id": 504521862,
+      "asset_id": 974093602,
       "immutable": true,
-      "main_ci": 51479952970,
-      "staging_run": 51482515640,
-      "staging_artifact": 17727345381,
-      "staging_archive_sha256": "ceb4459074555f10f32a830a550103d5922cca2974824d9682acce204e5735d5",
-      "public_verification_run": 51482515640,
+      "main_ci": 52836289014,
+      "staging_run": 52838103959,
+      "staging_artifact": 18276349862,
+      "staging_archive_sha256": "0788a5cfa979df6d05906f0b298d62f30f6603a0c497776b506bdea1f7a7ea59",
+      "public_verification_run": 52838103959,
       "canonical_repository": "Tyr-Development/Tyr-Progression",
-      "public_url": "https://github.com/Tyr-Development/Tyr-Progression/releases/download/v0.1.8-dev/tyr_progression-0.1.8-dev.jar",
-      "tests": 1037,
+      "public_url": "https://github.com/Tyr-Development/Tyr-Progression/releases/download/v0.1.11-dev/tyr_progression-0.1.11-dev.jar",
+      "tests": 1165,
       "runtime_acceptance": false,
-      "library_sha256": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c",
+      "library_sha256": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54",
       "pack_cutover_review": {
-        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Progression/actions/runs/51479952970",
+        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Progression/actions/runs/52836289014",
         "provider_lock_parity": "https://github.com/heatwaveqc/Tyr-Progression/pull/69",
         "ownership_review": "https://github.com/heatwaveqc/Tyr-Progression/pull/70",
-        "rights_review": "https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8016029011"
+        "rights_review": "https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8234377447"
       },
-      "cutover_status": "Verified the immutable 0.1.8-dev release and CI evidence. Library 0.3.0 remains selected. Check equipment transitions, companion bonuses, rituals, HUD order and weapon swaps in the installed pack.",
+      "cutover_status": "Verified 0.1.11-dev with the Library 0.4.0 compile lock and required [0.4.0,) range. Retest melee and indirect damage credit, Hunter brewing after reload, path unlocks and the HUD on matched builds.",
       "retired_source_checkpoint": "4f4321d8e2df915034935118d7f63e88edc93d06",
       "path_git_blob_sha1": {
-        "core.json": "d64b891c3fd14c9f82f6244702f19a745de4d118",
+        "core.json": "6d88714b72f034e1335e9d8dc86dbe2417296884",
         "dragon.json": "94ed7c10da645df6f30942146c1e891e131c556d",
-        "gilded.json": "1f41d1debb6df4edb440978b555e988f7acc2704",
+        "gilded.json": "fbd43e1e1292d13cd13cd64d34b4728432888e23",
         "hunter.json": "f5cdbd2c4804d95cb42e4f3b974e1ab0c77dd57e",
         "lich.json": "e360592e422619d0845e11135b89844dec6042d1",
-        "monk.json": "63261fe419944195b7caf71f96eef6ec8a5cfcbe",
+        "monk.json": "9af450dd5dee7c965ebc54a623216fc84e71731b",
         "newbie.json": "ff0789b6046e04860fdb5272c2837b134f45155a",
         "normie.json": "a0dbc166e73565b66ee5fc688042fa0712d6e684",
-        "sexy_demon.json": "a3f366b3888dbaa513afb889c9f7b2e25b283173"
+        "sexy_demon.json": "7aa96383bf4e4b49bdcca89309927e8846c18cb9"
       },
       "bio_mutagen_recipe": {
         "path": "data/tyr_progression/recipe/bio_mutagen.json",
@@ -1426,7 +1430,7 @@
         }
       },
       "specialized_abi_replay": {
-        "source_commit": "2a8fab843bb1d989b68303a12bdbf25836a55940",
+        "source_commit": "7f2d32453a20edd0068710f358a48425a092cdf7",
         "source_blobs": {
           "tools/e4_payment_abi_ci.py": "493abaf895c6bc5950cb8d8cb0b0dc129c90eef9",
           "tools/e5b_lich_abi.py": "cd9c7c3f908b02ec4dd2073b9a23af413d4959f8",
@@ -1443,11 +1447,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/PrimalRitualCatalog.java": "9884f66dfbebc3d0ea515643a9af6c15ea64bd68",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MalumRitualCatalog.java": "571ad4973425f98976d53d876977a1e267ec646b"
         },
-        "upstream_run": 51479952970,
-        "upstream_job": 159089816848,
+        "upstream_run": 52836289014,
+        "upstream_job": 163558348342,
         "upstream_step": "Compile, run module checks, build local JAR",
-        "diagnostic_artifact": 17726150466,
-        "diagnostic_archive_sha256": "cc7288932a40c6e393e162296483d9de37ffc6a520854a0bc25f54c34a8f8c77",
+        "diagnostic_artifact": 18275714230,
+        "diagnostic_archive_sha256": "94873d5fea76eac7fd4eea7cbfc78b93604137c741efa5742fc8ed09e301b56d",
         "upgrades": {
           "goety": {
             "filename": "goety-3.2.3.jar",
@@ -1456,8 +1460,8 @@
             "legacy_sha256": "507ad7c4462fe4d888a6458ad6dfbf1f320eadd626d714c96061c109493d888f",
             "legacy_url": "https://cdn.modrinth.com/data/4ZVIxU8x/versions/xLTYSsZD/goety-3.2.2.jar",
             "report": "historical-abi",
-            "log_sha256": "b002a1c0d10a15abb3cd69859df8752041b928c9a10a2d62ec4575b602753d68",
-            "review": "Exact released source CI historical report: 52 registered anchors verified, zero holds; 360->361 native rituals, 11 plinth outputs 1->3, wolf conversion soul cost 5->500, one new unawarded monstrous_core recipe. Independently reviewed versioned GoetyRitualCatalog.lookup preserves old base rows and adjusts only those 12 known recipe shapes; legacy audit rechecks the complete old+addon catalogue."
+            "log_sha256": "a9f5909b56401f012afb045b271286168346db9befb95e2df343485415261197",
+            "review": "Exact released source CI historical report: 46 registered anchors verified, zero holds; 360->361 native rituals, 11 plinth outputs 1->3, wolf conversion soul cost 5->500, one new unawarded monstrous_core recipe. Independently reviewed versioned GoetyRitualCatalog.lookup preserves old base rows and adjusts only those 12 known recipe shapes; legacy audit rechecks the complete old+addon catalogue."
           },
           "dragon-survival": {
             "filename": "DragonSurvival-1.21.1-v2.0.76-30.11.2026-all.jar",
@@ -1466,8 +1470,8 @@
             "legacy_sha256": "a9acbb500a98087cbaf2ad545eeecc4f0fdc6d33f893bd564374a183bfbc75a2",
             "legacy_url": "https://mediafilez.forgecdn.net/files/9539/454/DragonSurvival-1.21.1-v2.0.74-09.11.2026-all.jar",
             "report": "additional-abi",
-            "log_sha256": "e61948ea001f91af72c9c36ec4ad729de89da9a666a26e015a16ca7c2d175b8a",
-            "review": "Exact release report checked 12 Dragon Survival anchors with zero holds. Replay uses the historical provider for the earlier form checks. Runtime QA pending."
+            "log_sha256": "4ff411dc5a5f7355f239ca3321276ef93adb88f4f7d7a3c18e10bfce297eeef5",
+            "review": "Exact release report checked 14 Dragon Survival anchors with zero holds. Replay uses the historical provider for the earlier form checks. Runtime QA pending."
           },
           "the-bumblezone": {
             "filename": "the_bumblezone-7.20.2+1.21.1-neoforge.jar",
@@ -1476,7 +1480,7 @@
             "legacy_sha256": "859d87b44d3d17c63f38317ac34d124e30b6de8c3043fa61ee987ff8b1f236d6",
             "legacy_url": "https://cdn.modrinth.com/data/38tpSycf/versions/LwGXnQCW/the_bumblezone-7.17.3%2B1.21.1-neoforge.jar",
             "report": "historical-abi",
-            "log_sha256": "b002a1c0d10a15abb3cd69859df8752041b928c9a10a2d62ec4575b602753d68",
+            "log_sha256": "a9f5909b56401f012afb045b271286168346db9befb95e2df343485415261197",
             "review": "Exact released source CI historical report: two registered cosmic crystal/white essence anchors verified, zero holds, referenced event class and configuration methods inspected. Old special boss audit is rerun against exact historical Bumblezone plus current other boss providers."
           },
           "just-another-witchery-remake": {
@@ -1486,8 +1490,8 @@
             "legacy_sha256": "81557ceb1b878d2aa8df5fcbcc468b82479d1e38d38097873a6ffb225324e256",
             "legacy_url": "https://cdn.modrinth.com/data/LCO8KZvC/versions/TWcJbsjg/witchery-0.5.39%2Bmc1.21.1.jar",
             "report": "jawr-abi",
-            "log_sha256": "20194bd27cbf6edcfa1c8c8d2172581da53f327d1f8523454b199d3ba5a6b63e",
-            "review": "Exact source CI checked 56 Witchery and 23 Forbidden Magic anchors with zero holds. Retain the original semantic review in design/DEPLOYMENT-RECOVERY-JAWR-2026-12-06.md. Runtime weaving pending."
+            "log_sha256": "3eb38b257610b46c0852c268c9d9abdc00ba37788e666364d31a6fe8a6b516e3",
+            "review": "Exact source CI checked 70 Witchery and 24 Forbidden Magic anchors with zero holds. Retain the original semantic review in design/DEPLOYMENT-RECOVERY-JAWR-2026-12-06.md. Runtime weaving pending."
           },
           "jawr-forbidden-magic": {
             "filename": "witchery_forbidden_magic-0.5.42+mc1.21.1.jar",
@@ -1496,22 +1500,22 @@
             "legacy_sha256": "e1f8a919946bc7997106fce1163dcfb5e436ae0f4482bbe7f4b0a81d35028fc0",
             "legacy_url": "https://cdn.modrinth.com/data/pitZv4pV/versions/YgPMe2M7/witchery_forbidden_magic-0.5.37%2Bmc1.21.1.jar",
             "report": "jawr-abi",
-            "log_sha256": "20194bd27cbf6edcfa1c8c8d2172581da53f327d1f8523454b199d3ba5a6b63e",
-            "review": "Exact source CI checked 56 Witchery and 23 Forbidden Magic anchors with zero holds. Retain the original semantic review in design/DEPLOYMENT-RECOVERY-JAWR-2026-12-06.md. Runtime weaving pending."
+            "log_sha256": "3eb38b257610b46c0852c268c9d9abdc00ba37788e666364d31a6fe8a6b516e3",
+            "review": "Exact source CI checked 70 Witchery and 24 Forbidden Magic anchors with zero holds. Retain the original semantic review in design/DEPLOYMENT-RECOVERY-JAWR-2026-12-06.md. Runtime weaving pending."
           }
         },
-        "note": "All 14 replay source blobs unchanged. Exact CI archive verified. Dragon Survival has 12 checked targets. Botania 3.0.1 adds ManaRepairHandler.onPlayerTick and its single ItemStack.is anchor relative to 2.0.2. Test equipped mana repair in game."
+        "note": "All 14 replay source blobs match. The main CI archive reports 14 Dragon Survival targets. Botania 3.0.1 adds the optional ManaRepairHandler.onPlayerTick method and its one ItemStack.is call compared with 2.0.2. Test equipped mana repair in game."
       },
       "previous": {
         "repository": "Tyr-Development/Tyr-Progression",
-        "tag": "v0.1.7-dev",
-        "source_commit": "dfc8882567e9424ab13c2d91f806ebea4e4c09af",
-        "filename": "tyr_progression-0.1.7-dev.jar",
-        "sha256": "1c034a3201e10faababaecb76452e95d5a35d5a8d15eb971f2ebc9f77bf23119",
-        "size": 5003430,
-        "release_id": 494900596,
-        "asset_id": 929170289,
-        "public_verification_run": 51381393685
+        "tag": "v0.1.8-dev",
+        "source_commit": "2a8fab843bb1d989b68303a12bdbf25836a55940",
+        "filename": "tyr_progression-0.1.8-dev.jar",
+        "sha256": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc",
+        "size": 5006818,
+        "release_id": 495483152,
+        "asset_id": 931638889,
+        "public_verification_run": 51482515640
       }
     },
     "tmm_economy": {
@@ -1529,7 +1533,7 @@
       "staging_artifact": 17686047886,
       "staging_archive_sha256": "a2b5d98eca4d7e01ddde47cc29d8da8bdfe28ec8a1ad73cddf74eeb8607f4e16",
       "public_verification_run": 51391847254,
-      "library_sha256": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c",
+      "library_sha256": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54",
       "pack_cutover_review": {
         "upstream_checks": "https://github.com/Tyr-Development/Tyr-Economy/actions/runs/51388819672",
         "provider_lock_parity": "https://github.com/heatwaveqc/Tyr-Economy/pull/29",
@@ -1537,7 +1541,7 @@
         "rights_review": "https://github.com/Tyr-Development/Tyr-Economy/issues/4#issuecomment-8001402774"
       },
       "runtime_acceptance": false,
-      "cutover_status": "Verified immutable assets against the staging archive. Both consumers require Library [0.2.1,) and compile against 0.2.1. Runtime QA with 0.3.0 pending.",
+      "cutover_status": "Economy 0.1.5-dev retains its 0.2.1 compile lock and required [0.2.1,) range. Runtime QA with Library 0.4.0 pending.",
       "retired_source_checkpoint": "4f4321d8e2df915034935118d7f63e88edc93d06",
       "previous": {
         "repository": "heatwaveqc/Tyr-Economy",
@@ -1583,7 +1587,7 @@
       }
     }
   },
-  "library_consumer_hold": "Paired with Progression v0.1.8-dev and Economy v0.1.5-dev. Both retain the 0.2.1 compile lock and require Tyr Library [0.2.1,) AFTER on BOTH sides. Selected runtime is 0.3.0. Keep native dependency closure and duplicate class checks before assembly.",
+  "library_consumer_hold": "Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev require Tyr Library [0.4.0,). Economy 0.1.5-dev requires [0.2.1,). All require AFTER on BOTH sides. Verify dependency closure and duplicate classes with 0.4.0 before assembly.",
   "utilities_pack_configuration": {
     "source_release": "v0.1.4-dev",
     "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
@@ -1932,9 +1936,9 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/buy/iron_gear.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/buy/iron_gear.json",
-        "blob": "50bf1cab9e44f6f5dfe43b3b20b0ed14191fdfd3",
-        "hash": "d60a33ffb4f263f2a1b031f782fdc63ba85892dc9c106204ebfb54f47bd5a07b",
-        "entries": 9,
+        "blob": "207204044a585e97303fd70a2281b7656bc5fa56",
+        "hash": "38fa588b3cf55bce0326b97a7792bf6ac7e376cbfb1828f4185e4323cca58037",
+        "entries": 10,
         "donor_blob": "15da1bc393771c70ffe931bb5d9f48ce5b16979b",
         "replace": false
       },
@@ -1990,9 +1994,9 @@
       {
         "path": "kubejs/data/tmm/tags/item/shop/eligible/overworld.json",
         "donor": "compat/economy/src/main/resources/data/tmm/tags/item/shop/eligible/overworld.json",
-        "blob": "7a5ae99cb0fb44f04b79e4a9fb8bd6122bf924bf",
-        "hash": "170301775b2e4fa044b2cfe5401385dc3f9de8da0808ef3a77f98a1fa7d81048",
-        "entries": 150,
+        "blob": "eefe94c0fc652cb814d9d207c8fdd61b70cc25cd",
+        "hash": "83005b4c9bc205938fc4a0b5ab3dac16270adef2f2b1889a95b6e3463c05979d",
+        "entries": 151,
         "donor_blob": "81b75d83714f10812b5d423fecba2ade589158a4",
         "replace": false
       },

@@ -268,7 +268,7 @@ def main() -> None:
                 assert not any(l.startswith("narrator:") for l in opts.splitlines()), "Never force narrator off"
                 assert "guiScale:3" in opts
                 assert "soundCategory_master:0.55" in opts
-                assert opts.splitlines().count('resourcePacks:["vanilla"]') == 1
+                assert opts.splitlines().count('resourcePacks:["vanilla","file/Faithful 64x - Release 6.zip"]') == 1
                 assert "cathobb" not in opts.lower()
                 assert not any(l.startswith("key_") for l in opts.splitlines())
                 cfg = z.read("instance.cfg").decode()
@@ -285,6 +285,7 @@ def main() -> None:
                 assert expected_mods == {"schema": 1, "source_commit": commit, "mods": for_side(inventory(ROOT), "client", addons)}
                 assert "raw.githubusercontent.com" in cfg and commit in cfg
                 guide = z.read("INSTALL-AND-TEST.txt").decode()
+                assert "Faithful 64x Release 6" in guide and "https://faithfulpack.net/license" in guide
                 assert "scripts/audit_client_inventory.py" in guide, "Optional manual QA audit instructions missing"
                 assert "Windows QA pre-launch checks" not in guide
                 meta = json.loads(z.read("BUILD-MANIFEST.json"))

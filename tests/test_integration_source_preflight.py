@@ -197,10 +197,12 @@ class RetirementQuestTests(unittest.TestCase):
                 staged = json.loads(json.dumps(canonical))
                 manifest = {"mods": [{"id": "jawr"}], "excluded": []}
                 if restore_retired:
+                    # Use the saved exploration group identity across display-name changes.
+                    group = next(g for g in staged["groups"] if g["id"] == "544D104000000000")
                     for filename, mod in (("vampirism.snbt", "vampirism"),
                                           ("werewolves.snbt", "werewolves")):
-                        staged["chapters"].append({"filename": filename, "category": "Exploration & Combat"})
-                        next(g for g in staged["groups"] if g["name"] == "Exploration & Combat")["count"] += 1
+                        staged["chapters"].append({"filename": filename, "category": group["name"]})
+                        group["count"] += 1
                         path = root / "config/ftbquests/quests/chapters" / filename
                         path.parent.mkdir(parents=True, exist_ok=True)
                         path.write_text("retired placeholder", encoding="utf-8")

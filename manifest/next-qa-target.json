@@ -2,6 +2,52 @@
   "schema": 1,
   "scope": "2026-11-22 owner-approved recovery intake — source pins, NOT full-build authorization",
   "scheduled_mods": {
+    "wither-skeleton-tweaks": {
+      "issue": 1220,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Nether-only conversion with bows and skull fragments. Keep normal bows and stone swords in loot.",
+      "side": "both",
+      "requires": [
+        "placebo"
+      ],
+      "filename": "WitherSkeletonTweaks-1.21.1-10.1.1.jar",
+      "hash": "ba874c8380b853d9ccf226174430e4fbbf9b0762f6daeaac4fbfb0bc5b6b2ac05c5e9a99a832bf8c825be6cc624697ed57f85ca22d2cfc4dcaa9645056bfaa3c",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+    },
+    "samurai-dynasty": {
+      "issue": 1221,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Verify katana, armor and biome generation. No new Path requirements.",
+      "side": "both",
+      "requires": [
+        "azurelib",
+        "curios-api",
+        "oh-the-trees-youll-grow",
+        "terrablender"
+      ],
+      "filename": "samurai_dynasty-0.1.10-1.21.1.jar",
+      "hash": "4012d3a4218586f11dfc87b6322a29a02c1882dcd4ce39ef6f5e8176a86a3c48a05f9bbe5a05ef02cfeb9f17dc321cc713574a2ad8dde0e3db996c8ad7c1bf48",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+    },
+    "wizard-samurai": {
+      "issue": 1221,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Verify native spellbook, armor, spells and equipment alongside Iron’s Spells.",
+      "side": "both",
+      "requires": [
+        "samurai-dynasty",
+        "azurelib",
+        "irons-spells",
+        "curios-api",
+        "geckolib"
+      ],
+      "filename": "wizard_samurai-1.5.4.11.jar",
+      "hash": "898d36d2df34a1dd44425af59d455f6589c941363916bef008e4bce701d0bcb5d607521c11787b17ba3e3a5ceb70536ff7e579b2b4e3ed9a6d289037886cf279",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+    },
     "lithosphere": {
       "issue": 837,
       "owner": "Worldgen integration",
@@ -117,15 +163,16 @@
       "reason": "Cataclysm: Spellbooks 1.1.15-1.21 selected for QA. ADD-03 verify boss gates and spell compatibility."
     },
     "azurelib": {
-      "issue": 1085,
+      "issue": 1221,
       "owner": "Mod intake and pack integration",
       "side": "both",
-      "filename": "azurelib-neo-1.21.1-3.1.16.jar",
+      "filename": "azurelib-neo-1.21.1-3.2.17.jar",
       "requires": [],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001474353",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088",
       "status": "included",
-      "hash": "cb63fbeba4630f2766f549808aceb913e73c075f80015628221728180a445ad127b337910917046d077d8382463c14dbfcf933c81b184ded63d6ddffed41848d",
-      "reason": "AzureLib 3.1.16 selected for QA. Shared prerequisite for ADD-03 and ADD-04."
+      "hash": "f71ea7694d35b1fc6bc8cbbbe4a79e78374907d01335d714bd2b88446dda06cb4e51b46f149cc295e78221c66c8ed2a405f0b966629ef6a9a1a5774dec3b941b",
+      "reason": "Wizard Samurai requires 3.2.2 or newer. Recheck Cataclysm Spellbooks and Discerning the Eldritch animations.",
+      "supersedes": "azurelib-neo-1.21.1-3.1.16.jar"
     },
     "aces-spell-utils": {
       "issue": 1085,
@@ -309,27 +356,27 @@
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Immutable v0.3.0 verified with the coupled #1153 Library and consumer selection.",
+      "reason": "Verified 0.4.0 supplies shared damage attribution on both sides and satisfies Economy’s existing minimum.",
       "side": "both",
-      "filename": "tyr_library-0.3.0.jar",
-      "supersedes": "tyr_library-0.2.1.jar",
+      "filename": "tyr_library-0.4.0.jar",
+      "supersedes": "tyr_library-0.3.0.jar",
       "requires": [],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
-      "hash": "81379cc017528d6b297bb57567409918fc90ca06b222c988cc27181e09b54a6c"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8234792291",
+      "hash": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54"
     },
     "tyr_progression": {
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Verified immutable v0.1.8-dev with the #221 tick changes and main-hand updates. Keep Library 0.3.0.",
+      "reason": "Verified 0.1.11-dev uses Library 0.4.0 for damage attribution. Match builds for Hunter, challenge HUD and path updates.",
       "side": "both",
-      "filename": "tyr_progression-0.1.8-dev.jar",
-      "supersedes": "tyr_progression-0.1.7-dev.jar",
+      "filename": "tyr_progression-0.1.11-dev.jar",
+      "supersedes": "tyr_progression-0.1.8-dev.jar",
       "requires": [
         "tyr_library"
       ],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8016407251",
-      "hash": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8234792291",
+      "hash": "a7ee8556eb5840b7a59ebfac6d7f26346afbf7eeef0bc69b590fbe2c2df298da"
     },
     "tmm_economy": {
       "issue": 431,
@@ -364,15 +411,83 @@
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Verified v0.1.2-dev and exact native Iron’s Spells lock. Test in conjunction with the #1129 script.",
+      "reason": "Verified 0.1.3-dev uses shared attribution with Progression. Keep the exact native Iron’s Spells lock and #1129 stock script.",
       "side": "both",
-      "filename": "traders_vengeance-0.1.2-dev.jar",
-      "supersedes": "traders_vengeance-0.1.1-dev.jar",
-      "hash": "a1506e689912c61884e86cef8632b630f7856a0df97f6e1ec936cdc7f01cace2",
+      "filename": "traders_vengeance-0.1.3-dev.jar",
+      "supersedes": "traders_vengeance-0.1.2-dev.jar",
+      "hash": "9c8d3115fe085d05b1d40487c23c4e671929b6bca580a0b6d2fbc59021139044",
       "requires": [
-        "irons-spells"
+        "irons-spells",
+        "tyr_library"
       ],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001605089"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8234792291"
+    },
+    "terrablender": {
+      "issue": 1221,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Required beta library for Samurai Dynasty. Verify biome distribution with Lithosphere on new worlds.",
+      "side": "both",
+      "requires": [],
+      "filename": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "hash": "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+    },
+    "oh-the-trees-youll-grow": {
+      "issue": 1221,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Required tree library for Samurai Dynasty.",
+      "side": "both",
+      "requires": [],
+      "filename": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar",
+      "hash": "ac733a77ded66c847948cae570cff178f8c1b7401983041405021044b2494c430f53b5518a5c7645565a5c612e5bed2f9e944c2681522a3261c53844fc435605",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+    },
+    "distant-horizons": {
+      "issue": 1205,
+      "owner": "Mod intake and pack integration",
+      "status": "included",
+      "reason": "Client trial with distant generation initially off. Check renderer and integrated-server stalls before changing modes.",
+      "side": "client",
+      "requires": [],
+      "filename": "DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "hash": "0d939a77f8431c2c609617633b13c7fd9bc407c2a1c5fd73b8362e55c64705544e7bd2d0944f5c2069fce7cd081f7334f4e5a231cdc5cdaf156b7420e83e130b",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+    },
+    "flowerary": {
+      "issue": 774,
+      "owner": "Mod intake and pack integration",
+      "side": "both",
+      "filename": "flowerary-1.21.1-1.1.1.jar",
+      "requires": [],
+      "status": "included",
+      "reason": "Flower cross-pollination and growing. Verify mutations, harvest and Market restrictions.",
+      "hash": "e37b64caf7b44806992d57a47d01fc49abfb9ae7e1d1a565e0f4bdf6bbce85fe7b39aa4df6616fe0c58c74bd7f3f16127f7dd673a1e39dfb31e051fc9a016038",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/774#issuecomment-8236464421"
+    },
+    "goblin-traders": {
+      "issue": 842,
+      "owner": "Mod intake and pack integration",
+      "status": "blocked",
+      "reason": "GOB-01. Review custom trades with the owner, particularly skulls, templates and resource exchanges. Activate with Framework only after the table and spawn review.",
+      "side": "both",
+      "filename": "goblintraders-neoforge-1.21.1-1.11.2.jar",
+      "hash": "020a4c812b83edf4c5bbd6cf1dee61ada945792632571e5814ad31f254e4fe1bd7e20e64c195d2997949711888f18f7ae96f0375a1e19262ec0284015ac27d83",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8237054003",
+      "requires": [
+        "framework"
+      ]
+    },
+    "framework": {
+      "issue": 842,
+      "owner": "Mod intake and pack integration",
+      "status": "blocked",
+      "reason": "GOB-01 dependency. Pin with Goblin Traders after its trade decision and test server login, client rendering and reload.",
+      "side": "both",
+      "filename": "framework-neoforge-1.21.1-0.13.11.jar",
+      "hash": "bcc662c5588d0bd898f0878913b6d94d13e8fe7d58b54ae4fa15cf584a6ed5a4d202533f71f7ca40affcbd221da3d29d8b3af06329ae84faf75c68da99f27551",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8237054003"
     }
   },
   "required_mod_ids": [
@@ -653,7 +768,14 @@
     "yungs-better-strongholds",
     "yungs-better-witch-huts",
     "yungs-bridges",
-    "yungs-extras"
+    "yungs-extras",
+    "terrablender",
+    "oh-the-trees-youll-grow",
+    "samurai-dynasty",
+    "wizard-samurai",
+    "wither-skeleton-tweaks",
+    "distant-horizons",
+    "flowerary"
   ],
   "required_first_party_mod_ids": [
     "tyr_library",
@@ -828,7 +950,9 @@
     "December 23 #1153 · Library 0.3.0 with Progression 0.1.7-dev and Economy 0.1.5-dev. Recheck Lone Druid, purchases, Curios and ProjectE pricing on the installed candidate.",
     "December 23 · OpenGL 4.3+ required for QA clients. Include Gleam on the client only. Include Streams with Lithosphere and Magical Psi Revival with its recipes on both sides. Enable Utilities pearl ticket suppression with Vanilla Backport and Platform. Recheck all combined behavior on a fresh world.",
     "December 23 #1164 · Temporarily disable Safe Spawn after repeated search timeouts on Lithosphere. Use vanilla initial spawn selection without frozen-ocean guarantees. Retain Utilities and all other compatibility settings.",
-    "Progression 0.1.8-dev replaces 0.1.7-dev for #431. Check armor and spectator transitions, pets, regeneration, ritual timing, HUD updates and weapon swaps. Keep Safe Spawn disabled per #1164."
+    "Progression 0.1.8-dev replaces 0.1.7-dev for #431. Check armor and spectator transitions, pets, regeneration, ritual timing, HUD updates and weapon swaps. Keep Safe Spawn disabled per #1164.",
+    "2026-12-30 #431 · Select Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev with Library 0.4.0 on both sides. Keep Economy at 0.1.5-dev. Leave Safe Spawn disabled per #1164. Check direct and attributed damage, Hunter brewing and HUD refresh in game.",
+    "#294 · Faithful 64x Release 6 is the fresh client default. Retain existing user selections, no Cathobb. See manifest/resourcepacks.json."
   ],
   "safe_spawn_enabled": false
 }

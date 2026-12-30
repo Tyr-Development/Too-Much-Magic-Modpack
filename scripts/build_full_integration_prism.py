@@ -219,6 +219,10 @@ Native first-login house, starter supplies and optional mining shaft remain unch
 No custom-house free graduation entitlement is granted; #418 remains on hold
 pending nonduplication reconciliation. Custom Addon material costs still apply.
 
+Fresh profiles select Faithful 64x Release 6 by Faithful Resource Pack.
+Website https://faithfulpack.net/  License https://faithfulpack.net/license
+Packwiz fetches the original archive, including its LICENSE.txt, from Modrinth.
+
 Other mods download by packwiz; selected first-party JARs bundled.
 Packwiz installs/updates mods directly from the immutable hash-pinned pack.
 Full client inventory verification is optional, not an executable launch gate.

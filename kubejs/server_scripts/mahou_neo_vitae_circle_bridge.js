@@ -7,8 +7,6 @@
 const TMM_NEO_TO_MAHOU = Object.freeze({
   'neovitae:iron_dust': 'mahoutsukai:powdered_iron',
   'neovitae:gold_dust': 'mahoutsukai:powdered_gold',
-  'neovitae:diamond_dust': 'mahoutsukai:powdered_diamond',
-  'neovitae:emerald_dust': 'mahoutsukai:powdered_emerald',
   'neovitae:quartz_dust': 'mahoutsukai:powdered_quartz'
 })
 
@@ -58,7 +56,8 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.player.UseItemOnBlockE
   }
 
   if (result != null && result.consumesAction()) {
-    if (!player.isCreative()) originalHeld.shrink(1)
+    // Mahou 1.36.31 can return SUCCESS even when addCatalyst declined.
+    if (fakeCatalyst.isEmpty() && !player.isCreative()) originalHeld.shrink(1)
     event.cancelWithResult(result)
   }
 })

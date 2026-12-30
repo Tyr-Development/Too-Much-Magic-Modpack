@@ -1,39 +1,38 @@
-// Too Much Magic: conventional materials only. Gate special ores independently.
-// GAMEPLAY TEST CANDIDATE; see docs/MATERIAL-UNIFICATION.md.
+// #1218. Keep legacy shared powders useful without putting Mahou's two
+// gemstone catalysts in a furnace tag that would turn one gem into two.
 ServerEvents.tags('item', event => {
-  // Mahou powders are spell catalysts, not ordinary industrial dust. Keep
-  // their exact items obtainable and tag-compatible for smelting. Almost
-  // Unified's ignored_items excludes them from output substitution; all
-  // other matching conventional dust outputs converge on Neo Vitae.
-  for (const material of ['iron', 'gold', 'diamond', 'emerald', 'quartz']) {
+  for (const material of ['iron', 'gold', 'quartz']) {
     event.add('c:dusts/' + material, 'mahoutsukai:powdered_' + material)
   }
+  event.add('tmm:mahou_gold_catalysts', 'mahoutsukai:powdered_gold')
+  event.add('tmm:mahou_gold_catalysts', 'neovitae:gold_dust')
 })
 
 ServerEvents.recipes(event => {
-  // Preserve native Mahou recipes/tool remainders; change only ingot -> raw metal.
-  for (const [material, ingot] of [['iron', 'minecraft:iron_ingot'], ['gold', 'minecraft:gold_ingot']]) {
-    for (const suffix of ['', '_2']) {
-      event.replaceInput(
-        { id: 'mahoutsukai:powdered_' + material + suffix },
-        ingot,
-        Ingredient.of('#c:raw_materials/' + material)
-      )
+  // Keep the native tool item and shapeless crafting remainder. Write exact
+  // inputs and counts after AU instead of matching a possibly rewritten ingot.
+  for (const material of ['iron', 'gold', 'copper', 'lead', 'silver', 'quartz']) {
+    let nativeRecipe = ['iron', 'gold', 'quartz'].includes(material)
+    for (const count of [1, 2]) {
+      let id = (nativeRecipe ? 'mahoutsukai:powdered_' : 'tmm:mahou/') + material + (count === 2 ? '_2' : '')
+      let input = {tag: 'c:raw_materials/' + material}
+      if (material === 'quartz') {
+        input = count === 1 ? {item: 'minecraft:quartz'} : {tag: 'c:ores/quartz'}
+      }
+      if (nativeRecipe) event.remove({id: id})
+      event.custom({
+        type: 'minecraft:crafting_shapeless',
+        ingredients: [input, {item: count === 1 ? 'mahoutsukai:hammer' : 'mahoutsukai:mortar_and_pestle'}],
+        result: {id: 'neovitae:' + material + '_dust', count: count}
+      }).id(id)
     }
   }
 
-  // Gem dust may be reconstituted by other mods; prevent gem -> 2 dust -> 2 gems.
-  // 1:1 hammer conversions stay intact; the 2x mortar now requires a silk-touch ore.
-  for (const [material, gem, oreTag] of [
-    ['diamond', 'minecraft:diamond', '#c:ores/diamond'],
-    ['emerald', 'minecraft:emerald', '#c:ores/emerald'],
-    ['quartz', 'minecraft:quartz', '#c:ores/quartz']
-  ]) {
-    event.replaceInput(
-      { id: 'mahoutsukai:powdered_' + material + '_2' },
-      gem,
-      Ingredient.of(oreTag)
-    )
+  // Only these two native recipes consume a shared powder. Mana Circuit and
+  // First Sorcery still use the distinct native emerald and diamond catalysts.
+  for (const recipe of ['mahoujin_projector', 'mystic_code']) {
+    event.replaceInput({id: 'mahoutsukai:' + recipe}, 'mahoutsukai:powdered_gold',
+      Ingredient.of('#tmm:mahou_gold_catalysts'))
   }
 
   // Do NOT add extra furnace recipes here: the already-loaded, AU-unified
