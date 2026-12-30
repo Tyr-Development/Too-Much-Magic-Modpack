@@ -679,6 +679,12 @@ Include the TMM biome modifier and its optional entity type tag. Botania Revived
 - **SAM-1221 / ADD-03 / ADD-04** · Revalidate existing Cataclysm and Eldritch animations first. Equip the katana and armor, cast with the new spellbook, check role tags and compare both new forests, shrine spacing and biome borders in disposable fresh and migrated worlds. Check client joins and reload.
 - **DH-1205** · Verify the 128-chunk explored-terrain baseline with distant generation off. The low CPU preset scales with the local processor count. Select it in the client for comparisons. Keep ordinary render distance fixed. Measure warm and cold frame times, integrated server stalls and terrain parity separately. Compare pre-existing chunks and features near Einsargen rooms per Utilities #64.
 
+## #294 · Faithful 64x and #774 · Flowerary
+
+- **A** · Faithful 64x Release 6, pack format 34. Run the isolated Packwiz fixture for `faithful-64x` with both sides. Only the client should receive the unmodified ZIP. Verify the seed, Packwiz filename and `manifest/resourcepacks.json` match. Server and client require Flowerary 1.1.1.
+- **C** · Check a fresh import, resource reload and a profile with existing choices. Inspect furnace states, animation, UI, native mod textures and frame time. Confirm the original Faithful license is in the downloaded archive. Cathobb stays excluded.
+- **C** · Test Flowerary growth and cross-pollination, seed retention, patterns and rendering across saves. Check Market, Dryad, ordinary flowers, tag unification and EMC for unintended progression skips.
+
 ## December 30 · Shop and Market follow-up (#523, #1093)
 
 Include the revised Q Shop template, ProjectE custom values and three Replication item tags. Check effective values against a fresh #47 export. All gameplay cases await a matched build.
