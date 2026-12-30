@@ -1,5 +1,5 @@
 {
-  "comment": "Owner-approved non-transmutable documents: Bountiful's signed decrees and bounty slips. Keep the craftable bountyboard ordinarily priced. Merge existing personal custom-EMC entries rather than overwriting on migration. Owner-approved physical money: tmm:coin = 16 EMC, tmm:penny = 1 EMC; both deliberately transmutable. Owner-approved Curious Scroll permanent slot entitlements: shop-only, zero EMC; do not learn or transmute.",
+  "comment": "Owner-approved non-transmutable documents: Bountiful's signed decrees and bounty slips. Keep the craftable bountyboard ordinarily priced. Merge existing personal custom-EMC entries rather than overwriting on migration. Owner-approved physical money: tmm:coin = 16 EMC, tmm:penny = 1 EMC; both deliberately transmutable. Owner-approved Curious Scroll permanent slot entitlements: shop-only, zero EMC; do not learn or transmute. Pardon Scroll is transmutable at 80% of its fixed one-million coin cost (16 base EMC per coin).",
   "entries": [
     {
       "id": "bountiful:decree",
@@ -16,6 +16,10 @@
     {
       "id": "tmm:penny",
       "emc": 1
+    },
+    {
+      "id": "traders_vengeance:pardon_scroll",
+      "emc": 12800000
     },
     {
       "id": "tyr_progression:curious_scroll_curio",

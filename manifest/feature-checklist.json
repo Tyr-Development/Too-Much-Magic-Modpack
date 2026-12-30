@@ -264,7 +264,7 @@
       "area": "Shop and economy",
       "title": "Adventurers’ Shop tabs and wholesale lots",
       "state": "source_ready",
-      "acceptance": "Buy gear and sell full raw stacks, including modded goods. Confirm fixed scrolls, component offers, day and week refresh, no ordinary artifact or relic trade.",
+      "acceptance": "Buy gear and sell full raw stacks, including modded goods. Confirm a one-million-coin physical Pardon Scroll, personal Curious Scroll prices, component offers, day and week refresh, no ordinary artifact or relic trade.",
       "source": "manifest/quest_shop_catalog.json",
       "evidence": ""
     },
@@ -273,7 +273,7 @@
       "area": "Shop and economy",
       "title": "Prospector’s Supplies and gemstone returns",
       "state": "source_ready",
-      "acceptance": "Check actual ore charges and mineral payouts, End gate and mining yields. Standard single-drop gems first have positive expected shop returns at Fortune IX.",
+      "acceptance": "Check ore charges and payouts, Nether gold and End gates, and separate nugget and raw-gold yields. The vanilla Fortune model first predicts shop profit at XLIII for diamond and emerald. Check attainable levels in play.",
       "source": "manifest/adventurer-shop-policy.json",
       "evidence": ""
     },
@@ -408,8 +408,8 @@
       "area": "Magic schools and cross-mod casting",
       "title": "Magic seeds and Farming for Blockheads gating",
       "state": "planned",
-      "acceptance": "Market seeds enforce chosen magical scarcity; no alternate shop or loot bypass",
-      "source": "docs/PROGRESSION.md",
+      "acceptance": "Verify the 13 protected #1093 starters are absent from the Market and Q Shop. Preserve native discovery, ordinary seeds and tea.",
+      "source": "scripts/test_generate_adventurer_shop.py",
       "evidence": ""
     },
     {
