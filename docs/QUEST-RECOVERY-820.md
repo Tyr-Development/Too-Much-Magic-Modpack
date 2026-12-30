@@ -40,7 +40,7 @@ FTB Quests 2101.1.39 reads `entityTypeTag` and a long `value`. Its kill task tes
 |---|---:|---:|---:|---:|---:|---:|
 | Coins per member once | 10 | 20 | 40 | 100 | 200 | 250 |
 
-Each family pays 620, up to 2,480 per player. Zombies, skeletons, spiders and creepers have 26, 19, 16 and 21 independent coverage boxes respectively. The three persistent Born in Chaos aliases share boxes with their ordinary forms. Twilight's Lich Minion is included. The potentially friendly Zombified Ratlin stays out until its status is established. Two Goety hostile conversions add to tallies pending independent survival checks. Keep technical splits, pets and friendly summons out. Reconcile every eligible kind with the current registry and survival survey before claiming exhaustiveness. A hostile variant with an unknown route is a QA question. An unreachable mandatory box is a defect.
+Each family pays 620, up to 2,480 per player. Zombies, skeletons, spiders and creepers have 27, 19, 16 and 24 independent coverage boxes respectively. The three persistent Born in Chaos aliases share boxes with their ordinary forms. Twilight's Lich Minion is included. The follow-up survey confirmed natural spawns for Zombified Ratlin, Gumbeeper, Nucleeper and Botania’s default-enabled Manaseal Creeper. Test the exact server module settings before live acceptance. Two Goety hostile conversions add to tallies pending independent survival checks. Keep technical splits, pets and friendly summons out. Reconcile every eligible kind with the current registry and survival survey before claiming exhaustiveness. A hostile variant with an unknown route is a QA question. An unreachable mandatory box is a defect.
 
 ## Reward evidence
 

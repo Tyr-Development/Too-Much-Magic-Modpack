@@ -65,14 +65,20 @@ class Recovery(unittest.TestCase):
                 if r["criterion"]["type"] == "coverage":
                     targets = r["criterion"]["entities"]
                     self.assertEqual(len(targets), len(set(targets)))
-                    self.assertTrue(set(targets) <= members)
+                    aliases = {m for m in members if m.endswith("_not_despawn")}
+                    conversions = {"goety:hostile_zombie_vindicator", "goety:hostile_skeleton_pillager"}
+                    self.assertEqual(set(targets), members - aliases - conversions)
                     self.assertEqual(len(targets), len(r["task_ids"]))
                     with self.assertRaises(ValueError):
                         check_kill(r, block + "min_required_tasks: 1", payouts)
         self.assertTrue({"minecraft:zombie", "minecraft:husk", "minecraft:drowned",
                          "creaturefeature:minds", "born_in_chaos_v1:zombie_clown_not_despawn"}
                         <= set(board["tmm:hunts/zombies"]["authored"]))
-        self.assertFalse({"minecraft:zombie_horse", "twilightforest:loyal_zombie", "goety:zombie_vindicator"} & seen)
+        self.assertIn("eternal_starlight:zombified_ratlin", board["tmm:hunts/zombies"]["authored"])
+        self.assertTrue({"alexscaves:gumbeeper", "alexscaves:nucleeper", "botania:manaseal_creeper"}
+                        <= set(board["tmm:hunts/creepers"]["authored"]))
+        self.assertFalse({"goety_cataclysm:zombie_amethyst_crab", "rootsclassic:phantom_skeleton",
+                          "minecraft:zombie_horse", "twilightforest:loyal_zombie", "goety:zombie_vindicator"} & seen)
         index = tomllib.loads((ROOT / "index.toml").read_text())
         hashes = {entry["file"]: entry["hash"] for entry in index["files"]}
         for tag in TAGS.glob("*.json"):

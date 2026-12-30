@@ -26324,7 +26324,7 @@
     {
       "chapter": "Monster Hunting",
       "title": "Zombies · Every Kind",
-      "description": "Open the tasks to find the missing faces. Defeat one of every listed kind of zombies as a team. Any order works, even before the first purse. Repeated kills add to the tally but cannot fill another kind’s box. Each player may claim 250 coins once.",
+      "description": "Defeat one of each listed zombie type as a team. Check the tasks for empty boxes. Any order works, even before the first purse. Another kill of the same kind only helps the running total. Each player can claim 250 coins once.\n\nBegin with a village, a desert and a shore. Look for Blossom, Detritus and Minds from Creature Feature. Try Iron’s catacombs and the Sunken City for Drowned Hosts. The Twilight Lich calls minions. In Eternal Starlight’s Dark Swamp, the Zombified Ratlin fights back and can alert its neighbors. Leave ordinary Ratlins alone.\n\nFor the wild horde, look in Occultism’s Dictionary of Spirits under the drowned and husk rituals. Try a strong possessed breeze for the other Wild Husk. A persistent clown or decaying zombie fills the same box as its wandering twin.",
       "criterion": {
         "type": "coverage",
         "family": "zombies",
@@ -26354,7 +26354,8 @@
           "occultism:wild_husk",
           "occultism:wild_horde_drowned",
           "occultism:wild_horde_husk",
-          "occultism:possessed_zombie_piglin"
+          "occultism:possessed_zombie_piglin",
+          "eternal_starlight:zombified_ratlin"
         ]
       },
       "reward": {
@@ -26477,7 +26478,7 @@
     {
       "chapter": "Monster Hunting",
       "title": "Skeletons · Every Kind",
-      "description": "Open the tasks to find the missing faces. Defeat one of every listed kind of skeletons as a team. Any order works, even before the first purse. Repeated kills add to the tally but cannot fill another kind’s box. Each player may claim 250 coins once.",
+      "description": "Defeat one of each listed skeleton type as a team. Check the tasks for empty boxes. Any order works, even before the first purse. Another kill of the same kind only helps the running total. Each player can claim 250 coins once.\n\nCheck snowy ground for strays, swamps for bogged and a fortress for wither skeletons. Try the Twilight Forest for a Skeleton Druid. Look for the Lonestar Skeleton in Eternal Starlight’s Crystallized Desert.\n\nIn Occultism, compare the Wild Hunt with the different possessed breezes. The weak one can bring a skeleton, the ordinary one a stray and the strong one a bogged. The Skeleton Thrasher has one box even if it stays put.",
       "criterion": {
         "type": "coverage",
         "family": "skeletons",
@@ -26623,7 +26624,7 @@
     {
       "chapter": "Monster Hunting",
       "title": "Spiders · Every Kind",
-      "description": "Open the tasks to find the missing faces. Defeat one of every listed kind of spiders as a team. Any order works, even before the first purse. Repeated kills add to the tally but cannot fill another kind’s box. Each player may claim 250 coins once.",
+      "description": "Defeat one of each listed spider type as a team. Check the tasks for empty boxes. Any order works, even before the first purse. Another kill of the same kind only helps the running total. Each player can claim 250 coins once.\n\nStart at night and in the webs of a mineshaft. Take milk. In the Twilight Forest look for a hedge maze, a hollow tree and the Dark Forest. Search the Aurorian dungeons and check Iron’s ice spider dens.\n\nTry an ordinary possessed breeze in Occultism for its two wild spiders. For Bone and Web Spiders, investigate Goety’s crypts and spider dens. Servants and companion jumping spiders can stay at home.",
       "criterion": {
         "type": "coverage",
         "family": "spiders",
@@ -26766,7 +26767,7 @@
     {
       "chapter": "Monster Hunting",
       "title": "Creepers · Every Kind",
-      "description": "Open the tasks to find the missing faces. Defeat one of every listed kind of creepers as a team. Any order works, even before the first purse. Repeated kills add to the tally but cannot fill another kind’s box. Each player may claim 250 coins once.",
+      "description": "Defeat one of each listed creeper type as a team. Check the tasks for empty boxes. Any order works, even before the first purse. Another kill of the same kind only helps the running total. Each player can claim 250 coins once.\n\nKeep your distance. Explore the coast, bamboo jungles, caves, swamps and dry country for Creeper Overhaul’s local varieties. The Skeleton Creeper from The Graveyard belongs on this card.\n\nOpen Alex’s Caves for the Candy Cavity and Toxic Caves. The Gumbeeper lives in the first and the Nucleeper in the second. Hunt Botania’s Manaseal Creeper in the Overworld with a bow. Its blast can drain your mana. Try the wild creeper ritual in Occultism’s Dictionary of Spirits.",
       "criterion": {
         "type": "coverage",
         "family": "creepers",
@@ -26791,7 +26792,10 @@
           "creeperoverhaul:savannah_creeper",
           "creeperoverhaul:snowy_creeper",
           "creeperoverhaul:spruce_creeper",
-          "creeperoverhaul:swamp_creeper"
+          "creeperoverhaul:swamp_creeper",
+          "alexscaves:gumbeeper",
+          "alexscaves:nucleeper",
+          "botania:manaseal_creeper"
         ]
       },
       "reward": {
