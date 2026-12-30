@@ -1,0 +1,228 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "farming_gardening"
+	group: "544D106000000000"
+	icon: { id: "farm_and_charm:barley_seeds" }
+	id: "544DC00100020000"
+	images: [
+		{ id: "564DE00500020001", image: "#62C4F0", order: 1, x: 2.0490d, y: -3.5857d, width: 7.9039d, height: 0.15d, rotation: -60.2551d, position_locked: true, click_action: "open_quest:544DE00500020001", hover: ["Open A Second Harvest"] },
+		{ id: "564DE00500030001", image: "#62C4F0", order: 1, x: 6.0000d, y: -7.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500030001", hover: ["Open Four Corners of an Orchard"] },
+		{ id: "564DE00500040001", image: "#62C4F0", order: 1, x: 2.0857d, y: -1.5643d, width: 4.2133d, height: 0.15d, rotation: -36.8699d, position_locked: true, click_action: "open_quest:544DE00500040001", hover: ["Open Two Lives of Soil"] },
+		{ id: "564DE00500050001", image: "#62C4F0", order: 1, x: 6.0000d, y: -3.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500050001", hover: ["Open Pump Before Planting"] },
+		{ id: "564DE00500060001", image: "#62C4F0", order: 1, x: 10.0000d, y: -3.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500060001", hover: ["Open Rain in One Row"] },
+		{ id: "564DE00500070001", image: "#62C4F0", order: 1, x: 14.0000d, y: -3.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500070001", hover: ["Open A Cart That Sows"] },
+		{ id: "564DE00500080001", image: "#62C4F0", order: 1, x: 2.0857d, y: 0.5214d, width: 3.4534d, height: 0.15d, rotation: 14.0362d, position_locked: true, click_action: "open_quest:544DE00500080001", hover: ["Open Visitors at the Trough"] },
+		{ id: "564DE00500090001", image: "#62C4F0", order: 1, x: 6.0000d, y: 1.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500090001", hover: ["Open Count Your Chickens"] },
+		{ id: "564DE005000A0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 1.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005000A0001", hover: ["Open A Place for Each Pet"] },
+		{ id: "564DE005000B0001", image: "#62C4F0", order: 1, x: 2.0490d, y: 3.5857d, width: 7.9039d, height: 0.15d, rotation: 60.2551d, position_locked: true, click_action: "open_quest:544DE005000B0001", hover: ["Open A Flower with Your Name"] },
+		{ id: "564DE005000C0001", image: "#62C4F0", order: 1, x: 6.0000d, y: 6.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE005000C0001", hover: ["Open The Garden Remembers"] },
+		{ id: "564DE005000D0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 5.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005000D0001", hover: ["Open Send a Little Spring"] },
+		{ id: "564DE00700050001", image: "#62C4F0", order: 1, x: 6.0000d, y: 8.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00700050001", hover: ["Open Flowers in the Margins"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 8.0d, y: 1.0d, width: 24.7d, height: 24.7d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/carrot.png", x: 0.0d, y: -10.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE00500010001"
+			icon: { id: "farm_and_charm:barley_seeds" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE00500010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500010004", type: "item", item: { id: "farm_and_charm:oat_seeds", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500010002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00500020001"
+			icon: { id: "farm_and_charm:strawberry" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500020004", type: "item", item: { id: "farm_and_charm:lettuce_seeds", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500020002", type: "item", item: { id: "farm_and_charm:strawberry", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			id: "544DE00500030001"
+			icon: { id: "pamhc2trees:starfruit_sapling" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500030004", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500030002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			id: "544DE00500040001"
+			icon: { id: "farm_and_charm:fertilized_soil" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500040003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500040004", type: "item", item: { id: "farm_and_charm:fertilizer", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500040002", type: "item", item: { id: "farm_and_charm:fertilized_soil", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			id: "544DE00500050001"
+			icon: { id: "farm_and_charm:timber_well" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500050003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500050004", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500050002", type: "item", item: { id: "farm_and_charm:timber_well", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			id: "544DE00500060001"
+			icon: { id: "farm_and_charm:water_sprinkler" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500060003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500060004", type: "item", item: { id: "farm_and_charm:tomato_seeds", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500060002", type: "item", item: { id: "farm_and_charm:water_sprinkler", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			id: "544DE00500070001"
+			icon: { id: "farm_and_charm:seeder" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500070003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500070004", type: "item", item: { id: "farm_and_charm:barley_seeds", count: 1 }, count: 5, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500070002", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			id: "544DE00500080001"
+			icon: { id: "farm_and_charm:feeding_trough" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500080003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500080004", type: "item", item: { id: "farm_and_charm:chicken_feed", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500080002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "544DE00500090001"
+			icon: { id: "farm_and_charm:chicken_coop" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500090003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500090004", type: "item", item: { id: "minecraft:lead", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500090002", type: "item", item: { id: "farm_and_charm:chicken_coop", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			id: "544DE005000A0001"
+			icon: { id: "farm_and_charm:pet_bowl" }
+			optional: true
+			rewards: [
+				{ id: "544DE005000A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005000A0004", type: "item", item: { id: "minecraft:name_tag", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005000A0002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			id: "544DE005000B0001"
+			icon: { id: "tmm_friendship_garden:short_flower" }
+			optional: true
+			rewards: [
+				{ id: "544DE005000B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005000B0004", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005000B0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			id: "544DE005000C0001"
+			icon: { id: "minecraft:poppy" }
+			optional: true
+			rewards: [
+				{ id: "544DE005000C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005000C0004", type: "item", item: { id: "minecraft:flower_pot", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005000C0002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			id: "544DE005000D0001"
+			icon: { id: "minecraft:splash_potion" }
+			optional: true
+			rewards: [
+				{ id: "544DE005000D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005000D0004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005000D0002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			id: "544DE00700050001"
+			icon: { id: "minecraft:pink_petals" }
+			optional: true
+			rewards: [
+				{ id: "544DE00700050003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00700050004", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00700050002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 9.0d
+		}
+	]
+}

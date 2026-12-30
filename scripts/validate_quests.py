@@ -4,15 +4,18 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 # Direct CLI and importlib-based test loading both use the same serializer.
 try:
+    from scripts import quest_gifts
     from scripts.quest_routes import project_guides, without_guides
     from scripts.quest_text import quote_quest_text, validate_quest_locale, self_test as check_quest_text_escaping
 except ModuleNotFoundError as exc:
     if exc.name != "scripts":
         raise
+    import quest_gifts
     from quest_routes import project_guides, without_guides
     from quest_text import quote_quest_text, validate_quest_locale, self_test as check_quest_text_escaping
 
@@ -32,7 +35,11 @@ except ModuleNotFoundError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTS = ROOT / "config" / "ftbquests" / "quests"
-EXPECTED = {"Introduction": 4, "Progression": 5, "Magic": 28, "Exploration & Combat": 21, "Endgame": 3}
+EXPECTED = {
+    "Welcome!": 3, "Progression": 3, "So Much Room For Activities!": 7,
+    "Major Magic Mods": 23, "Substantial Magic": 18,
+    "Dimensions and Exploration": 14, "Challenges": 7,
+}
 ID_RE = re.compile(r"^[0-9A-F]{16}$")
 
 
@@ -129,6 +136,44 @@ def is_starter_material(item_id: str) -> bool:
             or name.endswith(("_planks", "_log", "_wood", "_hyphae")))
 
 
+def check_kill(row, block, payouts):
+    c, key = row["criterion"], row["quest_id"]
+    folder = ROOT / "kubejs/data/tmm/tags/entity_type/hunts"
+    expected = []
+    if c["type"] == "kill":
+        ensure(key not in payouts and row["chapter"] == "Boss Hunter"
+               and c == {"type": "kill", "id": "minecraft:wither", "count": 1}, "Unknown hunt")
+        expected.append((row["task_id"], c["id"], "", 1))
+    else:
+        coverage = c["type"] == "coverage"
+        family = c["family"] if coverage else c["id"]
+        ensure(family in {"zombies", "skeletons", "spiders", "creepers"}, "Unknown hunt family")
+        members = json.loads((folder / (family + ".json")).read_text())["values"]
+        # Conversion-only Goety hostiles tally, pending survival evidence for mandatory coverage.
+        members = [m for m in members if m not in {"goety:hostile_zombie_vindicator", "goety:hostile_skeleton_pillager"}]
+        coins = 250 if coverage else {5: 10, 10: 20, 20: 40, 50: 100, 100: 200}[c["count"]]
+        ensure(key in payouts and row["reward"]["coin"] == coins, f"Hunt pay drift: {key}")
+        if coverage:
+            ensure(len(members) == len(set(members)) and members, "Empty or duplicate family list")
+            for task_id, member in zip(row["task_ids"], members, strict=True):
+                if member.startswith("#"):
+                    alias = member.removeprefix("#tmm:hunts/")
+                    primary = json.loads((folder / (alias + ".json")).read_text())["values"][0]
+                    expected.append((task_id, primary, member[1:], 1))
+                else:
+                    expected.append((task_id, member, "", 1))
+            ensure(c["entities"] == [e[1] for e in expected], f"Incomplete family: {family}")
+        else:
+            expected.append((row["task_id"], members[0], f"tmm:hunts/{family}", c["count"]))
+    tasks = block.split("tasks: [", 1)[1].split("]", 1)[0]
+    ensure(tasks.count("type:") == len(expected) and "min_required_tasks" not in block,
+           f"All listed types must count on {key}")
+    for tid, entity, tag, count in expected:
+        selector = f'entityTypeTag: "{tag}", ' if tag else ""
+        ensure(f'{{ id: "{tid}", type: "kill", entity: "{entity}", {selector}value: {count}L }}' in tasks,
+               f"Wrong kill selector on {key}")
+
+
 def main() -> None:
     chapters_spec = json.loads((ROOT / "manifest" / "quest_chapters.json").read_text(encoding="utf-8"))
     authored = json.loads((ROOT / "manifest" / "quest_content.json").read_text(encoding="utf-8"))
@@ -141,11 +186,16 @@ def main() -> None:
     ars_v5 = len(ars_rows) == 82
     ars_delta = len(ars_rows) - 49
     magic = json.loads((ROOT / "manifest/magic_walkthroughs.json").read_text(encoding="utf-8"))
-    ensure(set(magic) == {c["name"] for c in chapters_spec["chapters"] if c["category"] == "Magic"}
-           - {"Ars Nouveau", "Theurgy", "Scriptor Magicae"}, "Missing Magic walkthrough")
+    ensure(set(magic) == {
+        "Astral Sorcery", "Botania Revived", "Eidolon: Repraised", "Enchanted: Witchcraft",
+        "EvilCraft", "Forbidden & Arcanus", "Goety", "Hex Casting", "Hexerei",
+        "Iron's Spells 'n Spellbooks", "Mahou Tsukai", "Malum", "Neo Vitae", "Occultism",
+        "Pastel", "Primal Magick", "Psi", "Roots Classic", "Totemic", "Just Another Witchery Remake",
+        "Embers Re-Ignited", "Reliquary Reincarnations", "Aura Cascade", "Corail Tombstone", "Thaumaturge",
+    }, "Missing Magic walkthrough")
     additional = chapters_spec["walkthroughs"]
     ensure(set(additional) == {
-        "Road to the Endgame",
+        "Basic", "Advanced",
         "Replication",
         "Draconic Evolution",
         "ProjectE",
@@ -184,17 +234,23 @@ def main() -> None:
     groups = chapters_spec["groups"]
     chapters = chapters_spec["chapters"]
     ensure({g["name"]: g["count"] for g in groups} == EXPECTED, "Wrong group counts")
-    ensure(len(groups) == 5 and len(chapters) == sum(EXPECTED.values()), "Chapter inventory mismatch")
-    # Count each chapter once. Unwritten chapters carry a single overview.
+    ensure([g["name"] for g in groups] == list(EXPECTED) and len(chapters) == sum(EXPECTED.values()), "Chapter inventory mismatch")
+    for group in groups:
+        members = [c for c in chapters if c["group_id"] == group["id"]]
+        ensure(sorted(c["order_index"] for c in members) == list(range(group["count"]))
+               and all(c["category"] == group["name"] for c in members), "Group membership drift")
     chapter_counts = {
-        **walkthrough_counts, "Information": 23, "Vanilla": 13, "Tips & Tricks": 30,
-        "Food & Fishing": 22, "Alcohol is Magic": 19, "Ars Nouveau": 49 + ars_delta,
-        "Skills & Factions": 18, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
-        "Friendship is Magic": 21, "A Sufficiently Advanced Magic": 14,
-        "Gateways to Eternity": 1,
+        **walkthrough_counts, "Information": 24, "Vanilla": 32, "Tips & Tricks": 35,
+        "Food & Cooking": 32, "Alcohol is Magic": 30, "Ars Nouveau": 49 + ars_delta,
+        "Paths and Transformations": 49, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
+        "Friendship is Magic": 21, "A Sufficiently Advanced Magic": 14, "Gateways to Eternity": 10,
+        "Monster Hunting": 33, "Dungeons & Ruins": 10, "Inkbound": 18, "Comfy Living": 8,
+        "Farming & Gardening": 14, "Gone Fishing": 12,
+        **dict.fromkeys(["Master Angler", "The Grand Feast", "The Menagerie", "Boss Hunter",
+                         "World Traveller", "Treasure Hunter", "Too Much Magic"], 2),
     }
-    ensure(chapter_counts.keys() <= {c["name"] for c in chapters}, "Missing authored chapter")
-    quest_count = sum(chapter_counts.get(c["name"], 1) for c in chapters)
+    ensure(chapter_counts.keys() == {c["name"] for c in chapters}, "Missing authored chapter")
+    quest_count = sum(chapter_counts.values())
     from build_theurgy_quest_pilot import check_spec as check_theurgy_spec, render as render_theurgy
     pilot = json.loads((ROOT / "manifest/theurgy_quest_pilot.json").read_text(encoding="utf-8"))
     check_theurgy_spec(pilot)
@@ -218,7 +274,7 @@ def main() -> None:
     ensure(len(authored["quests"]) == len(resolved["quests"]) == authored_count, "Unexpected authored quest count")
     ensure([q["title"] for q in authored["quests"]] == [q["title"] for q in resolved["quests"]], "Authored/resolved quest order differs")
     names = {c["name"] for c in chapters}
-    ensure({"Information", "Vanilla", "Tips & Tricks", "Food & Fishing"} <= names, "Intro chapter missing")
+    ensure({"Information", "Vanilla", "Tips & Tricks", "Food & Cooking"} <= names, "Intro chapter missing")
 
     grptext = (QUESTS / "chapter_groups.snbt").read_text(encoding="utf-8")
     scan_snbt(grptext, "chapter_groups")
@@ -251,6 +307,7 @@ def main() -> None:
     item_tasks: dict[str, list[tuple[str, int]]] = {}
     advancement_tasks: dict[str, str] = {}
     reward_items: list[tuple[str, str, int]] = []
+    hunt_payouts: set[str] = set()
     coin_quests: set[str] = set()
     intentional_sale_ids = {"minecraft:copper_ingot", "minecraft:copper_block", "minecraft:iron_ingot", "minecraft:iron_block", "minecraft:emerald", "minecraft:emerald_block", "minecraft:diamond", "minecraft:diamond_block"}
     skip_commands = {
@@ -321,7 +378,7 @@ def main() -> None:
                 desc = authored_record["description"]
                 ensure(isinstance(desc, str) and bool(desc.strip()), f"Empty authoring description for {qid}")
                 wanted_desc = f'quest.{qid}.quest_desc: [{quote_quest_text(desc)}]'
-                if c["name"] in walkthroughs or c["name"] in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"}:
+                if c["name"] not in {"Theurgy", "Ars Nouveau"}:
                     wanted_desc = f'quest.{qid}.quest_desc: [' + ", ".join(quote_quest_text(x) for x in desc.split("\n\n")) + "]"
                 ensure(wanted_desc in lang_text, f"Quest description differs from its authoring source: {qid}")
             ensure(qid not in all_blocks, f"Duplicate quest ID: {qid}")
@@ -391,6 +448,10 @@ def main() -> None:
                        f"Wrong special starter rewards on {qid}")
             if item_matches:
                 reward_items.extend((qid, item_id, int(count)) for item_id, count in item_matches)
+            elif coins is not None and c["name"] == "Monster Hunting":
+                ensure(rewards.count("team_reward: false") == 2 and "can_repeat:" not in block
+                       and "dependencies:" not in block, f"Contracts must run together and pay once per player: {qid}")
+                hunt_payouts.add(qid)
             elif coins is not None:
                 coin_quests.add(qid)
                 ensure(rewards.count("team_reward: true") == 1 and rewards.count("team_reward: false") == 1,
@@ -443,7 +504,7 @@ def main() -> None:
             ensure((qid, q["reward"]["item"], q["reward"]["count"]) in reward_items,
                    f"Wrong item reward or count in {q['title']}")
         elif "coin" in q["reward"]:
-            ensure(qid in coin_quests and f'command: "qshop currency give {{p}} coins {q["reward"]["coin"]}"' in block, f"Wrong coin command reward in {q['title']}")
+            ensure(qid in coin_quests | hunt_payouts and f'command: "qshop currency give {{p}} coins {q["reward"]["coin"]}"' in block, f"Wrong coin command reward in {q['title']}")
         elif "command" in q["reward"]:
             good_command = (
                 (qid == "544D309000100001"
@@ -504,6 +565,8 @@ def main() -> None:
             ensure("advancement:" not in block, "Legacy first-log advancement task survived")
         if q["criterion"]["type"] == "advancement":
             ensure(advancement_tasks.get(q["criterion"]["id"]) == qid, f"Wrong advancement for {q['title']}")
+        if q["criterion"]["type"] in {"kill", "killtag", "coverage"}:
+            check_kill(q, block, hunt_payouts)
         if q["criterion"]["type"] == "checkmark":
             ensure('type: "checkmark"' in block, f"Missing manual checkmark {q['title']}")
 
@@ -513,9 +576,21 @@ def main() -> None:
     shortcuts = [(qid, item_id) for qid, item_id, _ in reward_items if item_id in item_tasks]
     ensure(not shortcuts, f"Fixed gifts overlap item objectives: {shortcuts}")
     exclusive = len(exclusive_gift_quests(reward_items))
-    ensure(5 * exclusive >= 4 * len(all_blocks),
-           f"Fewer than 80% of quests have a book-exclusive gift: {exclusive}/{len(all_blocks)}")
-    print(f"PASS: {exclusive}/{len(all_blocks)} quests offer an item unique to that quest")
+    print(f"INFO: {exclusive}/{len(all_blocks)} quests offer an item unique to that quest")
+    board = [resolved_by_id[key]["criterion"] for key in hunt_payouts]
+    expected_board = {(group, goal) for group in ("zombies", "skeletons", "spiders", "creepers")
+                      for goal in (5, 10, 20, 50, 100, "coverage")}
+    ensure(len(board) == 24 and all(c["type"] in {"killtag", "coverage"} for c in board)
+           and {(c.get("family", c.get("id")), c.get("count", "coverage")) for c in board} == expected_board,
+           "Lost or duplicate personal hunt contract")
+    bags = (QUESTS / "reward_tables/sleeping_bags.snbt").read_text(encoding="utf-8")
+    options = re.findall(r'run give @s (\S+) (\d+)"', bags)
+    ensure(len(options) == len(set(options)) == bags.count('type: "command"') == 16,
+           "Sleeping bag candidate drift")
+    choices = [(q["quest_id"], item, int(n)) for q in resolved["quests"] if "sleep_choice" in q["reward"]
+               for item, n in options]
+    ensure(len(choices) == 16, "Missing personal sleeping bag options")
+    quest_gifts.validate(resolved_by_id, all_blocks, reward_items, choices, "--write-gifts" in sys.argv)
     expected_advancement_tasks = {q["criterion"]["id"]: q["quest_id"] for q in resolved["quests"] if q["criterion"]["type"] == "advancement"}
     ensure(advancement_tasks == expected_advancement_tasks, "Unexpected advancement objective overlap")
     if ars_v5:
@@ -526,11 +601,11 @@ def main() -> None:
     ensure([q["quest_id"] for q in resolved["quests"] if q["criterion"]["type"] == "item_tag"] == list(material_tags),
            "Wrong native material tag filters")
     progression = json.loads((ROOT / "manifest" / "progression_quest_content.json").read_text(encoding="utf-8"))
-    planned = {"Vanilla": 1, "Road to the Endgame": 24,
-               "Skills & Factions": 17, "A Sufficiently Advanced Magic": 13}
+    planned = {"Vanilla": 1, "Basic": 16, "Advanced": 8,
+               "Paths and Transformations": 17, "A Sufficiently Advanced Magic": 13}
     ensure(len(progression["quests"]) == 55 and progression["counts"] == planned,
            "Full Progression source count or chapter distribution drift")
-    guides = [q for q in progression["quests"] if q["chapter"] == "Road to the Endgame"
+    guides = [q for q in progression["quests"] if q["chapter"] in {"Basic", "Advanced"}
               and q["role"] == "guide"]
     ensure(len(guides) == 9 and all(q["criterion"]["type"] == "checkmark" for q in guides),
            "Roadmap must not duplicate boss/material progression tasks")
@@ -708,7 +783,7 @@ def main() -> None:
            "Missing housing reward/table title")
     print(f"PASS: {len(entries)} personal graduation choices with stable IDs and trusted reward commands")
     print("PASS: Theurgy 20-node/5-panel layout and stable dependency/reward IDs validated")
-    print(f"PASS: five groups, {len(chapters)} chapters, {len(all_blocks)} quests; all give XP; explicit XP-only exceptions; others grant fixed items or justified coin")
+    print(f"PASS: seven groups, {len(chapters)} chapters, {len(all_blocks)} quests; all give XP; explicit XP-only exceptions; others grant fixed items or justified coin")
     print("PASS: shared item criteria restricted to intentional copper/iron/emerald/diamond sales; no item reward completes a task")
     print("NOT A GAME TEST: item registries, FTB GUI, reward claims, teams and server progression remain unverified")
 

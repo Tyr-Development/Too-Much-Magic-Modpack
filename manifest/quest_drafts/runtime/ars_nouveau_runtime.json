@@ -30,8 +30,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:ink_sac",
-        "count": 2
+        "item": "ars_nouveau:blank_parchment",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -52,7 +52,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "Your First Spellbook",
-      "description": "I wanted to leave a light on for you. I seem to have sent it in pieces.\n\nKeep your working pick. Nine iron and seven sticks make a spare pick, axe, shovel and sword. Craft those four tools with a book. Having the Novice spellbook earns this reward. Claim the Magelight glyph and use it to learn it.\n\nHold the book, open Spell Crafting (default C) and pick an empty slot. Choose Touch, then Conjure Magelight. Name it, click Create, close the book and right-click the wall beside your door.\n\nGot Night Vision? Check the first glyph. Self lights the way for you. Touch leaves a light for whoever comes home next. Try Touch then Break on stone, or Projectile then Harm on a hostile mob, in separate slots.\n\nNotebook · Getting Started / 1 - Spell Books, 3 - Spellcrafting",
+      "description": "I wanted to leave a light on for you. I seem to have sent it in pieces.\n\nKeep your working pick. Nine iron and seven sticks make a spare pick, axe, shovel and sword. Craft those four tools with a book. Having the Novice spellbook earns this reward. Claim the Magelight glyph and use it to learn it.\n\nIn Controls, find (Spell Book) Open Book. Assign a free key if it is blank. Hold the spellbook, press that key and pick an empty slot. Choose Touch, then Conjure Magelight. Name it, click Create, close the book and right-click the wall beside your door.\n\nGot Night Vision? Check the first glyph. Self lights the way for you. Touch leaves a light for whoever comes home next. Try Touch then Break on stone, or Projectile then Harm on a hostile mob, in separate slots.\n\nNotebook · Getting Started / 1 - Spell Books, 3 - Spellcrafting",
       "criterion": {
         "type": "advancement",
         "id": "ars_nouveau:novice_spell_book"
@@ -212,7 +212,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "Follow the Source",
-      "description": "Build a relay from six gold and a Source Gem Block. To link it, first build Eight Pedestals and a Plan. Center a stick in the apparatus with two gems and gold on the pedestals for a Dominion Wand.\n\nUse the wand on a sending jar, then the relay. Now select the relay, then a second jar. Stay within 30 blocks per hop. Watch the second level rise. My lever can pause the relay. Add collectors, splitters or depositors only after one hop works.\n\nRecipes · Source Relay and relay variants · Notebook · Getting Started / 8 - Source",
+      "description": "Build a relay from six gold and a Source Gem Block. To link it, first build Eight Pedestals and a Plan. Center a stick in the apparatus with two gems and gold on the pedestals for a Dominion Wand.\n\nUse the wand on a sending jar, then the relay. Now select the relay, then a second jar. Stay within 30 blocks per hop. Watch the second level rise. Add a lever if you want to pause the relay. Add collectors, splitters or depositors only after one hop works.\n\nRecipes · Source Relay and relay variants · Notebook · Getting Started / 8 - Source",
       "criterion": {
         "type": "item",
         "id": "ars_nouveau:relay",
@@ -220,8 +220,8 @@
       },
       "reward": {
         "xp": 30,
-        "item": "minecraft:lever",
-        "count": 2
+        "item": "ars_nouveau:archwood_slab",
+        "count": 6
       },
       "depends": "A Jar for the Harvest",
       "optional": true,
@@ -611,14 +611,14 @@
     {
       "chapter": "Ars Nouveau",
       "title": "A Drygmy’s First Payday",
-      "description": "Look near animals for a wild Drygmy or use its hay bale gateway. Offer a spare Wilden Horn. A Wing or Spike also works in your main hand. Wait for the token. If short of parts, see Call the Wilden.\n\nCenter the token at the apparatus with a fish, wheat, apple, carrot, seeds and three gems. The charm earns credit and costs no stored Source. Use it on the mossy cobblestone I’ve sent and wait for a henge.\n\nPut a chest beside the henge, a charged jar nearby and animals in a pen within ten blocks. The henge needs Source to work. See A Second Harvest for a steady supply. Watch for a deposit, a recharge and a second deposit. Then you can leave the little fellow to his work.\n\nYour first farm needs no ritual. A Guest Behind Glass offers an optional upgrade.\n\nNotebook · Crafting / Drygmy Charm · Recipes · Drygmy Henge · Ritual Index / Containment",
+      "description": "Look near animals for a wild Drygmy or use its hay bale gateway. Offer a spare Wilden Horn. A Wing or Spike also works in your main hand. Wait for the token. If short of parts, see Call the Wilden.\n\nCenter the token at the apparatus with a fish, wheat, apple, carrot, seeds and three gems. The charm earns credit and costs no stored Source. Use it on a block of mossy cobblestone and wait for a henge.\n\nPut a chest beside the henge, a charged jar nearby and animals in a pen within ten blocks. The henge needs Source to work. See A Second Harvest for a steady supply. Watch for a deposit, a recharge and a second deposit. Then you can leave the little fellow to his work.\n\nYour first farm needs no ritual. A Guest Behind Glass offers an optional upgrade.\n\nNotebook · Crafting / Drygmy Charm · Recipes · Drygmy Henge · Ritual Index / Containment",
       "criterion": {
         "type": "advancement",
         "id": "ars_nouveau:drygmy_charm"
       },
       "reward": {
         "xp": 50,
-        "item": "minecraft:mossy_cobblestone",
+        "item": "ars_nouveau:sourceberry_bush",
         "count": 1
       },
       "depends": "Eight Pedestals and a Plan",
@@ -743,7 +743,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "Craft from a Magical Library",
-      "description": "Make a bookshelf from three books and six planks. Add four wooden slabs for a lectern. Surround it with four chests at the apparatus. Use the Dominion Wand on an inventory, then the Storage Lectern within 30 blocks.\n\nDeposit a named item, find it and craft from linked stock. For more connections, add my Book and Quill to Awakening before activation. Use the resulting Bookwyrm Charm on the lectern.\n\nNotebook · Crafting / Storage Lectern · Ritual Index / Awakening · Recipes · Storage Lectern",
+      "description": "Make a bookshelf from three books and six planks. Add four wooden slabs for a lectern. Surround it with four chests at the apparatus. Use the Dominion Wand on an inventory, then the Storage Lectern within 30 blocks.\n\nDeposit a named item, find it and craft from linked stock. For more connections, add a Book and Quill to Awakening before activation. Use the resulting Bookwyrm Charm on the lectern.\n\nNotebook · Crafting / Storage Lectern · Ritual Index / Awakening · Recipes · Storage Lectern",
       "criterion": {
         "type": "item",
         "id": "ars_nouveau:storage_lectern",
@@ -751,8 +751,8 @@
       },
       "reward": {
         "xp": 45,
-        "item": "minecraft:writable_book",
-        "count": 2
+        "item": "ars_nouveau:blank_parchment",
+        "count": 1
       },
       "depends": "Eight Pedestals and a Plan",
       "optional": true,
@@ -947,8 +947,8 @@
       },
       "reward": {
         "xp": 45,
-        "item": "minecraft:amethyst_block",
-        "count": 8
+        "item": "ars_nouveau:blank_thread",
+        "count": 1
       },
       "depends": "Leave Room for Rituals",
       "optional": true,
@@ -1112,7 +1112,7 @@
       },
       "reward": {
         "xp": 50,
-        "item": "minecraft:comparator",
+        "item": "ars_nouveau:archwood_button",
         "count": 1
       },
       "depends": "Keep One End Fixed",
@@ -1214,7 +1214,7 @@
       },
       "reward": {
         "xp": 55,
-        "item": "minecraft:cauldron",
+        "item": "ars_nouveau:sourceberry_bush",
         "count": 1
       },
       "depends": "A Clock, a Button and a Gem",
@@ -1540,7 +1540,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "An Offering in Reserve",
-      "description": "Throw Demon’s Dream fruit into fire. Put andesite through the spirit fire for Otherstone. Make a five-stone bowl and surround it with eight gold. Center that golden bowl with four silver ingots, two Sourcestone, a jar and a spare Drygmy Token. Pay 5,000 Source.\n\nI asked you to fight the Invasion, champion. I confess I’d hoped that bowl was for soup.\n\nThe first Golden Sacrificial Bowl went into the altar. Put the replacement I’ve sent directly above it. Use a separate filled jar matching the Dictionary’s sacrifice and provide Source. Check whether the ritual accepts it. Credit is for the altar alone. A creature you can catch may still be ineligible.\n\nRecipes · Sacrificial Altar\nDictionary of Spirits · Sacrifices",
+      "description": "Throw Demon’s Dream fruit into fire. Put andesite through the spirit fire for Otherstone. Make a five-stone bowl and surround it with eight gold. Center that golden bowl with four silver ingots, two Sourcestone, a jar and a spare Drygmy Token. Pay 5,000 Source.\n\nI asked you to fight the Invasion, champion. I confess I’d hoped that bowl was for soup.\n\nThe first Golden Sacrificial Bowl went into the altar. Make a second Golden Sacrificial Bowl and put it directly above the altar. Use a separate filled jar matching the Dictionary’s sacrifice and provide Source. Check whether the ritual accepts it. Credit is for the altar alone. A creature you can catch may still be ineligible.\n\nRecipes · Sacrificial Altar\nDictionary of Spirits · Sacrifices",
       "criterion": {
         "type": "item",
         "id": "ars_ocultas:altar",
@@ -1548,7 +1548,7 @@
       },
       "reward": {
         "xp": 80,
-        "item": "occultism:golden_sacrificial_bowl",
+        "item": "ars_nouveau:blank_parchment",
         "count": 1
       },
       "depends": "A Spirit Attuned Gem",
@@ -1707,7 +1707,7 @@
       },
       "reward": {
         "xp": 35,
-        "item": "farmersdelight:pumpkin_soup",
+        "item": "ars_nouveau:sourceberry_bush",
         "count": 2
       },
       "depends": "Write Your First Glyph",
@@ -1732,7 +1732,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "Dinner for Four",
-      "description": "Look for wild cabbages and grow more on farmland. Drop four harvested cabbages where you can target the items. Repeat Touch, Cut, Sensitive for two leaves apiece.\n\nTry Pierce to process more items and Area of Effect to reach a wider patch. Gather eight leaves. You can prepare dinner with an ordinary cutting board too. I’ve packed the first course.\n\nRecipes · Cut glyph and imported Farmer's Delight cutting recipes",
+      "description": "Look for wild cabbages and grow more on farmland. Drop four harvested cabbages where you can target the items. Repeat Touch, Cut, Sensitive for two leaves apiece.\n\nTry Pierce to process more items and Area of Effect to reach a wider patch. Gather eight leaves. You can prepare dinner with an ordinary cutting board too. Plant the Sourceberry bushes near your kitchen for dessert.\n\nRecipes · Cut glyph and imported Farmer's Delight cutting recipes",
       "criterion": {
         "type": "item",
         "id": "farmersdelight:cabbage_leaf",
@@ -1740,8 +1740,8 @@
       },
       "reward": {
         "xp": 40,
-        "item": "farmersdelight:cabbage_rolls",
-        "count": 2
+        "item": "ars_nouveau:sourceberry_bush",
+        "count": 3
       },
       "depends": "A Knife Made of Magic",
       "optional": true,
@@ -1975,8 +1975,8 @@
       },
       "reward": {
         "xp": 35,
-        "item": "minecraft:rotten_flesh",
-        "count": 32
+        "item": "ars_nouveau:blank_glyph",
+        "count": 1
       },
       "depends": "Eight Pedestals and a Plan",
       "optional": true,
@@ -2067,7 +2067,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "A Bag That Isn’t a Warehouse",
-      "description": "A side trip, if your pockets are full. Combine five purple wool, two string, a gold ingot and an Ender Pearl. Place the barrel I give you and use the Handy Haversack’s binding controls to select it. Limit pickups to cobblestone for your first test.\n\nDrop a piece and pick it up. Check the barrel at home. The bag routes items to that inventory. Make sure the destination stays loaded and has space before you leave for the mines.\n\nRecipes · Handy Haversack · native item tooltip and controls",
+      "description": "A side trip, if your pockets are full. Combine five purple wool, two string, a gold ingot and an Ender Pearl. Place the Archwood Chest and use the Handy Haversack’s binding controls to select it. Limit pickups to cobblestone for your first test.\n\nDrop a piece and pick it up. Check the chest at home. The bag routes items to that inventory. Make sure the destination stays loaded and has space before you leave for the mines.\n\nRecipes · Handy Haversack · native item tooltip and controls",
       "criterion": {
         "type": "item",
         "id": "ars_additions:handy_haversack",
@@ -2075,7 +2075,7 @@
       },
       "reward": {
         "xp": 35,
-        "item": "minecraft:barrel",
+        "item": "ars_nouveau:archwood_chest",
         "count": 1
       },
       "depends": "Three Ways to Begin",
@@ -2107,8 +2107,8 @@
       },
       "reward": {
         "xp": 60,
-        "item": "minecraft:comparator",
-        "count": 2
+        "item": "ars_nouveau:archwood_pressure_plate",
+        "count": 1
       },
       "depends": "Follow the Source",
       "optional": true,
@@ -2140,7 +2140,7 @@
       },
       "reward": {
         "xp": 45,
-        "item": "minecraft:spyglass",
+        "item": "ars_nouveau:blank_parchment",
         "count": 1
       },
       "depends": "Leave Room for Rituals",
@@ -2198,7 +2198,7 @@
     {
       "chapter": "Ars Nouveau",
       "title": "A Song for the Fishing Pond",
-      "description": "Look near coral in a warm ocean. Offer a sea pickle to a Siren and recover the token. At the apparatus, surround the token with a Prismarine Shard, three fish and three gems.\n\nUse the charm on my Prismarine for a shrine. Give it a varied pond, aquatic plants, a chest beside it and Source. Check the first fishing haul and wait for a second. The charm earns credit before you choose between a worker and a familiar.\n\nNotebook · Crafting / Siren Charm · Recipes · Siren Charm",
+      "description": "Look near coral in a warm ocean. Offer a sea pickle to a Siren and recover the token. At the apparatus, surround the token with a Prismarine Shard, three fish and three gems.\n\nUse the charm on a block of Prismarine for a shrine. Give it a varied pond, aquatic plants, a chest beside it and Source. Check the first fishing haul and wait for a second. The charm earns credit before you choose between a worker and a familiar.\n\nNotebook · Crafting / Siren Charm · Recipes · Siren Charm",
       "criterion": {
         "type": "item",
         "id": "ars_elemental:siren_charm",
@@ -2206,8 +2206,8 @@
       },
       "reward": {
         "xp": 50,
-        "item": "minecraft:prismarine",
-        "count": 1
+        "item": "ars_nouveau:sourceberry_bush",
+        "count": 2
       },
       "depends": "Eight Pedestals and a Plan",
       "optional": true,
@@ -2671,8 +2671,8 @@
       },
       "reward": {
         "xp": 45,
-        "item": "minecraft:gravel",
-        "count": 16
+        "item": "ars_nouveau:archwood_fence",
+        "count": 6
       },
       "depends": "Eight Pedestals and a Plan",
       "optional": true,
@@ -3076,11 +3076,17 @@
     "ars_nouveau:arcanist_leggings",
     "ars_nouveau:arcanist_robes",
     "ars_nouveau:archmage_spell_book",
+    "ars_nouveau:archwood_button",
+    "ars_nouveau:archwood_chest",
+    "ars_nouveau:archwood_fence",
+    "ars_nouveau:archwood_pressure_plate",
+    "ars_nouveau:archwood_slab",
     "ars_nouveau:basic_spell_turret",
     "ars_nouveau:battlemage_boots",
     "ars_nouveau:battlemage_hood",
     "ars_nouveau:battlemage_leggings",
     "ars_nouveau:battlemage_robes",
+    "ars_nouveau:blank_glyph",
     "ars_nouveau:blank_parchment",
     "ars_nouveau:blank_thread",
     "ars_nouveau:bookwyrm_charm",
@@ -3161,23 +3167,8 @@
     "ars_nouveau:worn_notebook",
     "ars_ocultas:altar",
     "farmersdelight:cabbage_leaf",
-    "farmersdelight:cabbage_rolls",
     "farmersdelight:pumpkin_slice",
-    "farmersdelight:pumpkin_soup",
     "ftbfiltersystem:smart_filter",
-    "minecraft:amethyst_block",
-    "minecraft:barrel",
-    "minecraft:cauldron",
-    "minecraft:comparator",
-    "minecraft:gravel",
-    "minecraft:ink_sac",
-    "minecraft:lever",
-    "minecraft:mossy_cobblestone",
-    "minecraft:prismarine",
-    "minecraft:rotten_flesh",
-    "minecraft:spyglass",
-    "minecraft:writable_book",
-    "occultism:golden_sacrificial_bowl",
     "occultism:spirit_attuned_gem"
   ],
   "validation": {

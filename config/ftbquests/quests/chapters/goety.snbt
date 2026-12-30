@@ -17,7 +17,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 7
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -75,7 +75,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000004", type: "item", item: { id: "minecraft:bone", count: 1 }, count: 5, team_reward: false }
+				{ id: "544D7C0706000004", type: "item", item: { id: "goety:crypt_stone", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -107,7 +107,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000006", type: "item", item: { id: "minecraft:deepslate_tile_wall", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0706000006", type: "item", item: { id: "goety:dark_fabric", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -123,7 +123,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000007", type: "item", item: { id: "minecraft:coarse_dirt", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0706000007", type: "item", item: { id: "goety:crypt_bricks_slab", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000009", type: "item", item: { id: "minecraft:light_gray_stained_glass", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0706000009", type: "item", item: { id: "goety:crypt_bricks_wall", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C070500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C070600000A", type: "item", item: { id: "minecraft:nether_brick_fence", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C070600000A", type: "item", item: { id: "goety:crypt_tiles", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C070500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C070600000B", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7C070600000B", type: "item", item: { id: "goety:crypt_bricks_stairs", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -219,7 +219,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C070500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C070600000D", type: "item", item: { id: "minecraft:blackstone_wall", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C070600000D", type: "item", item: { id: "goety:crypt_stone", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -235,7 +235,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C070500000E", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C070600000E", type: "item", item: { id: "minecraft:sandstone_wall", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C070600000E", type: "item", item: { id: "goety:dark_fabric", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -267,7 +267,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000010", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0706000010", type: "item", item: { id: "minecraft:sculk", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0706000010", type: "item", item: { id: "goety:crypt_bricks_slab", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -283,7 +283,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000011", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000011", type: "item", item: { id: "minecraft:black_candle", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7C0706000011", type: "item", item: { id: "goety:crypt_bricks_wall", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -299,7 +299,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0705000012", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0706000012", type: "item", item: { id: "minecraft:crimson_roots", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0706000012", type: "item", item: { id: "goety:crypt_tiles", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [

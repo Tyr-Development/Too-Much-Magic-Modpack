@@ -6,9 +6,20 @@
 	icon: { id: "minecraft:slime_ball" }
 	id: "544D204000300000"
 	images: [
-		{ id: "584D504001600000", image: "#62C4F0", order: 1, x: -2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D504001600000", hover: ["Open Gather Ender Pearls"] }
+		{ id: "584D504001600000", image: "#62C4F0", order: 1, x: -2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D504001600000", hover: ["Open Gather Ender Pearls"] },
+		{ id: "564DE004000F0001", image: "#62C4F0", order: 1, x: 2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE004000F0001", hover: ["Open Who Gets the Credit?"] },
+		{ id: "564DE00400100001", image: "#62C4F0", order: 1, x: 6.0000d, y: -3.0000d, width: 7.0911d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544DE00400100001", hover: ["Open A Pen Beyond the Arena"] },
+		{ id: "564DE00400110001", image: "#62C4F0", order: 1, x: 10.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400110001", hover: ["Open Overworldian Nights"] },
+		{ id: "564DE00400120001", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400120001", hover: ["Open Out of the Fire"] },
+		{ id: "564DE00400130001", image: "#62C4F0", order: 1, x: 10.0000d, y: -1.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00400130001", hover: ["Open No Last Wave"] },
+		{ id: "564DE00400140001", image: "#62C4F0", order: 1, x: 10.0000d, y: 1.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00400140001", hover: ["Open The Butcher’s Door"] },
+		{ id: "564DE00400150001", image: "#62C4F0", order: 1, x: 6.0000d, y: 3.0000d, width: 7.0911d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544DE00400150001", hover: ["Open Something Behind You"] },
+		{ id: "564DE00400160001", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400160001", hover: ["Open The Guest of Honor"] },
+		{ id: "564DE00400170001", image: "#62C4F0", order: 1, x: 14.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00400170001", hover: ["Open Ice on the Grass"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 8.0d, y: 0.0d, width: 24.7d, height: 24.7d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/slime_ball.png", x: 0.0d, y: -9.0d, width: 2.4d, height: 2.4d, position_locked: true }
 	]
-	order_index: 2
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [
 		{ id: "574D504001600000", linked_quest: "544D504001600000", x: -4.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
@@ -28,6 +39,132 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			id: "544DE004000F0001"
+			icon: { id: "minecraft:clock" }
+			optional: true
+			rewards: [
+				{ id: "544DE004000F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE004000F0004", type: "item", item: { id: "minecraft:yellow_banner", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE004000F0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00400100001"
+			icon: { id: "minecraft:oxeye_daisy" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400100003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400100004", type: "item", item: { id: "minecraft:oak_fence", count: 1 }, count: 12, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400100002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00400110001"
+			icon: { id: "minecraft:spider_eye" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400110003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400110004", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400110002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			id: "544DE00400120001"
+			icon: { id: "minecraft:blaze_powder" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400120003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400120004", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 16, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400120002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE00400130001"
+			icon: { id: "minecraft:magma_cream" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400130003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400130004", type: "item", item: { id: "minecraft:nether_brick_slab", count: 1 }, count: 12, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400130002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "544DE00400140001"
+			icon: { id: "minecraft:wither_skeleton_skull" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400140003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400140004", type: "item", item: { id: "minecraft:golden_carrot", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400140002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "544DE00400150001"
+			icon: { id: "minecraft:ender_pearl" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400150003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400150004", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400150002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "544DE00400160001"
+			icon: { id: "minecraft:hay_block" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400160003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400160004", type: "item", item: { id: "minecraft:oak_fence_gate", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400160002", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			id: "544DE00400170001"
+			icon: { id: "minecraft:packed_ice" }
+			optional: true
+			rewards: [
+				{ id: "544DE00400170003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00400170004", type: "item", item: { id: "minecraft:spruce_trapdoor", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00400170002", type: "checkmark" }
+			]
+			x: 16.0d
+			y: 6.0d
 		}
 	]
 }

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "apotheosis"
-	group: "544D104000000000"
+	group: "544D105000000000"
 	icon: { id: "apotheosis:godforged_pearl" }
 	id: "544D204000500000"
 	images: [
@@ -22,7 +22,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 4
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,7 +32,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D904000500001", type: "xp", xp: 2, team_reward: false }
-				{ id: "544DA04000500002", type: "item", item: { id: "minecraft:leather_helmet", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DA04000500002", type: "item", item: { id: "apotheosis:gem_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -48,7 +48,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0605000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0606000002", type: "item", item: { id: "minecraft:chainmail_boots", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0606000002", type: "item", item: { id: "apotheosis:timeworn_fabric", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -64,7 +64,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0605000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0606000003", type: "item", item: { id: "minecraft:chainmail_helmet", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0606000003", type: "item", item: { id: "apotheosis:gem_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -80,7 +80,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0605000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0606000004", type: "item", item: { id: "minecraft:iron_helmet", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0606000004", type: "item", item: { id: "apotheosis:mysterious_scrap_metal", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -158,7 +158,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0605000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0606000009", type: "item", item: { id: "minecraft:chainmail_leggings", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0606000009", type: "item", item: { id: "apotheosis:gem_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -174,7 +174,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C060600000A", type: "item", item: { id: "furniture:dark_oak_clock", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C060600000A", type: "item", item: { id: "apotheosis:timeworn_fabric", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -190,7 +190,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C060600000B", type: "item", item: { id: "minecraft:nether_brick_slab", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D8C060600000B", type: "item", item: { id: "apotheosis:gem_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -206,7 +206,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000C", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C060600000C", type: "item", item: { id: "minecraft:cyan_candle", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C060600000C", type: "item", item: { id: "apotheosis:mysterious_scrap_metal", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -222,7 +222,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C060600000D", type: "item", item: { id: "minecraft:sculk_vein", count: 1 }, count: 5, team_reward: false }
+				{ id: "544D8C060600000D", type: "item", item: { id: "apotheosis:gem_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -237,7 +237,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C060600000E", type: "item", item: { id: "furniture:spruce_desk", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C060600000E", type: "item", item: { id: "apotheosis:timeworn_fabric", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -252,7 +252,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C060500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C060600000F", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C060600000F", type: "item", item: { id: "apotheosis:gem_dust", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -267,7 +267,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0605000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0606000010", type: "item", item: { id: "minecraft:cobbled_deepslate_wall", count: 1 }, count: 12, team_reward: false }
+				{ id: "544D8C0606000010", type: "item", item: { id: "apotheosis:mysterious_scrap_metal", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [

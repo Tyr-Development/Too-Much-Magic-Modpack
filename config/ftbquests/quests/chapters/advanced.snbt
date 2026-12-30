@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "advanced"
+	group: "544D102000000000"
+	icon: { id: "replication:memory_chip" }
+	id: "544DC00100010000"
+	images: [
+		{ id: "564D302000300001", image: "#62C4F0", order: 1, x: -4.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D302000300001", hover: ["Open Two Ways to Make More"] },
+		{ id: "564D505000A00000", image: "#62C4F0", order: 1, x: 0.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D505000A00000", hover: ["Open Leave Room for the Circle"] },
+		{ id: "564D506000100000", image: "#62C4F0", order: 1, x: 4.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000100000", hover: ["Open What to Make Renewable"] },
+		{ id: "564D506000200000", image: "#62C4F0", order: 1, x: 8.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000200000", hover: ["Open Beyond the Dragon"] },
+		{ id: "564D506000300000", image: "#62C4F0", order: 1, x: 12.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000300000", hover: ["Open Which Trophy Goes Where?"] },
+		{ id: "564D506000400000", image: "#62C4F0", order: 1, x: 16.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000400000", hover: ["Open The Long Shift"] },
+		{ id: "564D506000500000", image: "#62C4F0", order: 1, x: 20.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000500000", hover: ["Open What Chaos Actually Buys"] },
+		{ id: "564D506000600000", image: "#62C4F0", order: 1, x: 24.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000600000", hover: ["Open A World You Can Rebuild"] },
+		{ id: "584D8C1803000010", image: "#62C4F0", order: 1, x: -6.5000d, y: 1.2500d, width: 1.9443d, height: 0.15d, rotation: 111.8014d, position_locked: true, click_action: "open_quest:544D8C1803000010", hover: ["Open One Stack, One Destination"] },
+		{ id: "584D305000300001", image: "#62C4F0", order: 1, x: -2.0000d, y: 1.3571d, width: 1.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D305000300001", hover: ["Open A Copy Needs an Original"] },
+		{ id: "584D305000200001", image: "#62C4F0", order: 1, x: 2.5000d, y: 1.2500d, width: 1.9443d, height: 0.15d, rotation: 68.1986d, position_locked: true, click_action: "open_quest:544D305000200001", hover: ["Open A Price in Twelve Parts"] },
+		{ id: "584D508000100000", image: "#62C4F0", order: 1, x: 18.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D508000100000", hover: ["Open Tech Overview: Energy Without a Tech Pack"] },
+		{ id: "584D303000300001", image: "#62C4F0", order: 1, x: 6.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D303000300001", hover: ["Open Our First Garden"] },
+		{ id: "584D304000100001", image: "#62C4F0", order: 1, x: 14.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D304000100001", hover: ["Open Which eye did you bring?"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 10.0d, y: 0.0d, width: 43.3d, height: 43.3d, rotation: 0.0d, position_locked: true }
+	]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [
+		{ id: "574D8C1803000010", linked_quest: "544D8C1803000010", x: -7.0d, y: 2.5d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D305000300001", linked_quest: "544D305000300001", x: -2.0d, y: 2.5d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D305000200001", linked_quest: "544D305000200001", x: 3.0d, y: 2.5d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D508000100000", linked_quest: "544D508000100000", x: 18.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D303000300001", linked_quest: "544D303000300001", x: 6.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D304000100001", linked_quest: "544D304000100001", x: 14.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true }
+	]
+	quests: [
+		{
+			id: "544D505000100000"
+			icon: { id: "ars_nouveau:dominion_wand" }
+			optional: true
+			rewards: [
+				{ id: "544D605000100001", type: "xp", xp: 15, team_reward: false }
+				{ id: "544D705000100002", type: "item", item: { id: "farmersdelight:white_canvas_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D805000100000", type: "checkmark" }
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "544D505000A00000"
+			icon: { id: "occultism:golden_sacrificial_bowl" }
+			optional: true
+			rewards: [
+				{ id: "544D605000A00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D705000A00002", type: "item", item: { id: "minecraft:candle", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D805000A00000", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "544D506000100000"
+			icon: { id: "minecraft:diamond_pickaxe" }
+			optional: true
+			rewards: [
+				{ id: "544D606000100001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000100002", type: "item", item: { id: "minecraft:gold_nugget", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D806000100000", type: "checkmark" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "544D506000200000"
+			icon: { id: "minecraft:ender_eye" }
+			optional: true
+			rewards: [
+				{ id: "544D606000200001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000200002", type: "item", item: { id: "bakery:chocolate_gateau_slice", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D806000200000", type: "checkmark" }
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "544D506000300000"
+			icon: { id: "cataclysm:abyssal_egg" }
+			optional: true
+			rewards: [
+				{ id: "544D606000300001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000300002", type: "item", item: { id: "farmersdelight:light_blue_canvas_sign", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D806000300000", type: "checkmark" }
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			id: "544D506000400000"
+			icon: { id: "occultism:miner_ancient_eldritch" }
+			optional: true
+			rewards: [
+				{ id: "544D606000400001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000400002", type: "item", item: { id: "minecraft:birch_hanging_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D806000400000", type: "checkmark" }
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "544D506000500000"
+			icon: { id: "draconicevolution:chaos_shard" }
+			optional: true
+			rewards: [
+				{ id: "544D606000500001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000500002", type: "item", item: { id: "minecraft:magenta_stained_glass_pane", count: 1 }, count: 8, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D806000500000", type: "checkmark" }
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			id: "544D506000600000"
+			icon: { id: "projecte:transmutation_table" }
+			optional: true
+			rewards: [
+				{ id: "544D606000600001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D706000600002", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D806000600000", type: "checkmark" }
+			]
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			id: "544D302000300001"
+			icon: { id: "replication:memory_chip" }
+			optional: true
+			rewards: [
+				{ id: "544D902000300001", type: "xp", xp: 2, team_reward: false }
+				{ id: "544DA02000300002", type: "item", item: { id: "minecraft:sand", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D402000300001", type: "checkmark" }
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+}

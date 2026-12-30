@@ -2,19 +2,36 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "food_fishing"
-	group: "544D101000000000"
-	icon: { id: "minecraft:fishing_rod" }
+	group: "544D106000000000"
+	icon: { id: "farmersdelight:cooking_pot" }
 	id: "544D201000300000"
 	images: [
-		{ id: "564D503000200000", image: "#62C4F0", order: 1, x: -2.0000d, y: -3.0000d, width: 9.1969d, height: 0.15d, rotation: -63.4349d, position_locked: true, click_action: "open_quest:544D503000200000", hover: ["Open Start with Seeds"] },
-		{ id: "564D503000500000", image: "#62C4F0", order: 1, x: -2.0000d, y: -1.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D503000500000", hover: ["Open A Patch of Sugar Cane"] },
-		{ id: "564D503000600000", image: "#62C4F0", order: 1, x: -2.0000d, y: 1.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000600000", hover: ["Open Raise a Chicken Dinner"] },
-		{ id: "564D503000F00000", image: "#62C4F0", order: 1, x: 4.5000d, y: 1.0000d, width: 2.3800d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000F00000", hover: ["Open Light a Campfire"] },
-		{ id: "564D503000700000", image: "#62C4F0", order: 1, x: -2.0000d, y: 3.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D503000700000", hover: ["Open Gather Eggs"] },
-		{ id: "564D503000800000", image: "#62C4F0", order: 1, x: 1.5000d, y: 5.0000d, width: 2.3800d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000800000", hover: ["Open Fresh Milk"] },
-		{ id: "564D503000900000", image: "#62C4F0", order: 1, x: -2.0000d, y: 6.0000d, width: 11.3684d, height: 0.15d, rotation: 68.1986d, position_locked: true, click_action: "open_quest:544D503000900000", hover: ["Open Ready Your Fishing Rod"] }
+		{ id: "564D503000200000", image: "#62C4F0", order: 1, x: 2.0000d, y: -7.2500d, width: 16.3912d, height: 0.15d, rotation: -74.5778d, position_locked: true, click_action: "open_quest:544D503000200000", hover: ["Open Start with Seeds"] },
+		{ id: "564D503000500000", image: "#62C4F0", order: 1, x: 2.0000d, y: -2.7500d, width: 6.5777d, height: 0.15d, rotation: -53.9726d, position_locked: true, click_action: "open_quest:544D503000500000", hover: ["Open A Patch of Sugar Cane"] },
+		{ id: "564D503000600000", image: "#62C4F0", order: 1, x: 2.0000d, y: 2.2500d, width: 5.5663d, height: 0.15d, rotation: 48.3665d, position_locked: true, click_action: "open_quest:544D503000600000", hover: ["Open Raise a Chicken Dinner"] },
+		{ id: "564D503000F00000", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000F00000", hover: ["Open Light a Campfire"] },
+		{ id: "564D503000700000", image: "#62C4F0", order: 1, x: 2.0000d, y: 7.2500d, width: 16.3912d, height: 0.15d, rotation: 74.5778d, position_locked: true, click_action: "open_quest:544D503000700000", hover: ["Open Gather Eggs"] },
+		{ id: "564D503000800000", image: "#62C4F0", order: 1, x: 6.0000d, y: 14.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D503000800000", hover: ["Open Fresh Milk"] },
+		{ id: "564DE00500100001", image: "#62C4F0", order: 1, x: 22.0000d, y: -22.5000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500100001", hover: ["Open Supper from the River"] },
+		{ id: "564DE00500110001", image: "#62C4F0", order: 1, x: 30.0000d, y: -25.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500110001", hover: ["Open The Pantry Test"] },
+		{ id: "564DE00500120001", image: "#62C4F0", order: 1, x: 18.0000d, y: -17.5000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE00500120001", hover: ["Open The Other Cutting Board"] },
+		{ id: "564DE00500130001", image: "#62C4F0", order: 1, x: 22.0000d, y: -15.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500130001", hover: ["Open Turn for Flour"] },
+		{ id: "564DE00500140001", image: "#62C4F0", order: 1, x: 26.0000d, y: -15.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500140001", hover: ["Open A Dozen Starters"] },
+		{ id: "564DE00500150001", image: "#62C4F0", order: 1, x: 30.0000d, y: -16.5000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500150001", hover: ["Open Flour on My Sleeves"] },
+		{ id: "564DE00500160001", image: "#62C4F0", order: 1, x: 34.0000d, y: -17.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500160001", hover: ["Open Three Ways to Heat"] },
+		{ id: "564DE00500170001", image: "#62C4F0", order: 1, x: 30.0000d, y: -14.5000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500170001", hover: ["Open The Drying Hatch"] },
+		{ id: "564DE00500180001", image: "#62C4F0", order: 1, x: 38.0000d, y: -17.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500180001", hover: ["Open The Baker’s Bench"] },
+		{ id: "564DE00500190001", image: "#62C4F0", order: 1, x: 42.0000d, y: -17.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500190001", hover: ["Open Three Jars Before Sunset"] },
+		{ id: "564DE005001A0001", image: "#62C4F0", order: 1, x: 46.0000d, y: -17.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005001A0001", hover: ["Open A Table for the Road"] },
+		{ id: "564DE005001B0001", image: "#62C4F0", order: 1, x: 14.0000d, y: 4.5000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005001B0001", hover: ["Open Cookie Monster"] },
+		{ id: "564DE005001C0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 1.5000d, width: 7.0911d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544DE005001C0001", hover: ["Open That's an Ore-o?"] },
+		{ id: "564DE005001D0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 3.5000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE005001D0001", hover: ["Open The Fortunate Son"] },
+		{ id: "564DE005001E0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 5.5000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE005001E0001", hover: ["Open A Sweet Rush"] },
+		{ id: "564DE005001F0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 7.5000d, width: 7.0911d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544DE005001F0001", hover: ["Open Sweethearts"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 24.0d, y: -5.5d, width: 62.0d, height: 62.0d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/bowl.png", x: 0.0d, y: -28.5d, width: 2.4d, height: 2.4d, position_locked: true }
 	]
-	order_index: 2
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -29,8 +46,8 @@
 			tasks: [
 				{ id: "544D401000300001", type: "checkmark" }
 			]
-			x: -4.0d
-			y: 1.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "544D503000200000"
@@ -42,8 +59,8 @@
 			tasks: [
 				{ id: "544D803000200000", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 } }
 			]
-			x: 0.0d
-			y: -7.0d
+			x: 4.0d
+			y: -14.5d
 		}
 		{
 			id: "544D503000300000"
@@ -56,8 +73,8 @@
 			tasks: [
 				{ id: "544D803000300000", type: "item", item: { id: "minecraft:stone_hoe", count: 1 } }
 			]
-			x: 3.0d
-			y: -7.0d
+			x: 8.0d
+			y: -14.5d
 		}
 		{
 			id: "544D503000400000"
@@ -70,8 +87,8 @@
 			tasks: [
 				{ id: "544D803000400000", type: "item", item: { id: "minecraft:wheat", count: 1 }, count: 4L }
 			]
-			x: 6.0d
-			y: -7.0d
+			x: 12.0d
+			y: -14.5d
 		}
 		{
 			id: "544D503000500000"
@@ -83,8 +100,8 @@
 			tasks: [
 				{ id: "544D803000500000", type: "item", item: { id: "minecraft:sugar_cane", count: 1 }, count: 3L }
 			]
-			x: 0.0d
-			y: -3.0d
+			x: 4.0d
+			y: -5.5d
 		}
 		{
 			id: "544D503000600000"
@@ -96,8 +113,8 @@
 			tasks: [
 				{ id: "544D803000600000", type: "item", item: { id: "minecraft:chicken", count: 1 } }
 			]
-			x: 0.0d
-			y: 1.0d
+			x: 4.0d
+			y: 4.5d
 		}
 		{
 			id: "544D503000700000"
@@ -109,8 +126,8 @@
 			tasks: [
 				{ id: "544D803000700000", type: "item", item: { id: "minecraft:egg", count: 1 }, count: 2L }
 			]
-			x: 0.0d
-			y: 5.0d
+			x: 4.0d
+			y: 14.5d
 		}
 		{
 			id: "544D503000800000"
@@ -122,92 +139,8 @@
 			tasks: [
 				{ id: "544D803000800000", type: "item", item: { id: "minecraft:milk_bucket", count: 1 } }
 			]
-			x: 3.0d
-			y: 5.0d
-		}
-		{
-			id: "544D503000900000"
-			icon: { id: "minecraft:fishing_rod" }
-			rewards: [
-				{ id: "544D603000900001", type: "xp", xp: 10 }
-				{ id: "544D703000900002", type: "item", item: { id: "aquaculture:tackle_box", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D803000900000", type: "item", item: { id: "minecraft:fishing_rod", count: 1 } }
-			]
-			x: 0.0d
-			y: 11.0d
-		}
-		{
-			id: "544D503000A00000"
-			icon: { id: "minecraft:cod" }
-			dependencies: ["544D503000900000"]
-			rewards: [
-				{ id: "544D603000A00001", type: "xp", xp: 15 }
-				{ id: "544D703000A00002", type: "item", item: { id: "farmersdelight:baked_cod_stew", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D803000A00000", type: "item", item: { id: "minecraft:cod", count: 1 } }
-			]
-			x: 3.0d
-			y: 8.0d
-		}
-		{
-			id: "544D503000B00000"
-			icon: { id: "minecraft:salmon" }
-			dependencies: ["544D503000900000"]
-			rewards: [
-				{ id: "544D603000B00001", type: "xp", xp: 15 }
-				{ id: "544D703000B00002", type: "item", item: { id: "minecraft:cooked_salmon", count: 1 }, count: 2 }
-			]
-			tasks: [
-				{ id: "544D803000B00000", type: "item", item: { id: "minecraft:salmon", count: 1 } }
-			]
-			x: 3.0d
-			y: 14.0d
-		}
-		{
-			id: "544D503000C00000"
-			icon: { id: "aquaculture:iron_fishing_rod" }
-			dependencies: ["544D503000900000"]
-			rewards: [
-				{ id: "544D603000C00001", type: "xp", xp: 30 }
-				{ id: "544D703000C00002", type: "item", item: { id: "aquaculture:iron_hook", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D803000C00000", type: "item", item: { id: "aquaculture:iron_fishing_rod", count: 1 } }
-			]
-			x: 3.0d
-			y: 11.0d
-		}
-		{
-			id: "544D503000D00000"
-			icon: { id: "aquaculture:gold_fishing_rod" }
-			dependencies: ["544D503000C00000"]
-			rewards: [
-				{ id: "544D603000D00001", type: "xp", xp: 40 }
-				{ id: "544D703000D00002", type: "item", item: { id: "aquaculture:gold_hook", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D803000D00000", type: "item", item: { id: "aquaculture:gold_fishing_rod", count: 1 } }
-			]
-			x: 6.0d
-			y: 11.0d
-		}
-		{
-			id: "544D503000E00000"
-			icon: { id: "aquaculture:neptunium_fishing_rod" }
-			dependencies: ["544D503000D00000"]
-			optional: true
-			rewards: [
-				{ id: "544D603000E00001", type: "xp", xp: 100 }
-				{ id: "544D703000E00002", type: "item", item: { id: "aquaculture:double_hook", count: 1 }, count: 1 }
-			]
-			tasks: [
-				{ id: "544D803000E00000", type: "item", item: { id: "aquaculture:neptunium_fishing_rod", count: 1 } }
-			]
-			x: 9.0d
-			y: 11.0d
+			x: 8.0d
+			y: 14.5d
 		}
 		{
 			id: "544D503000F00000"
@@ -219,8 +152,8 @@
 			tasks: [
 				{ id: "544D803000F00000", type: "item", item: { id: "minecraft:campfire", count: 1 } }
 			]
-			x: 6.0d
-			y: 1.0d
+			x: 12.0d
+			y: 4.5d
 		}
 		{
 			id: "544D503001000000"
@@ -233,8 +166,8 @@
 			tasks: [
 				{ id: "544D803001000000", type: "item", item: { id: "farmersdelight:cutting_board", count: 1 } }
 			]
-			x: 9.0d
-			y: -7.0d
+			x: 16.0d
+			y: -19.5d
 		}
 		{
 			id: "544D503001100000"
@@ -247,8 +180,8 @@
 			tasks: [
 				{ id: "544D803001100000", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 } }
 			]
-			x: 12.0d
-			y: -7.0d
+			x: 20.0d
+			y: -23.5d
 		}
 		{
 			id: "544D503001200000"
@@ -261,8 +194,8 @@
 			tasks: [
 				{ id: "544D803001200000", type: "item", item: { id: "farmingforblockheads:market", count: 1 } }
 			]
-			x: 6.0d
-			y: -3.0d
+			x: 16.0d
+			y: -9.5d
 		}
 		{
 			id: "544D503001300000"
@@ -276,8 +209,8 @@
 			tasks: [
 				{ id: "544D803001300000", type: "item", item: { id: "pamhc2foodcore:friedchickenitem", count: 1 } }
 			]
-			x: 3.0d
-			y: 1.0d
+			x: 8.0d
+			y: 4.5d
 		}
 		{
 			id: "544D503001400000"
@@ -291,8 +224,8 @@
 			tasks: [
 				{ id: "544D803001400000", type: "item", item: { id: "pamhc2trees:starfruititem", count: 1 } }
 			]
-			x: 3.0d
-			y: -3.0d
+			x: 8.0d
+			y: -5.5d
 		}
 		{
 			id: "544D503001500000"
@@ -304,8 +237,8 @@
 				{ id: "544D703001500002", type: "item", item: { id: "farmersdelight:bamboo_basket", count: 1 }, count: 1 }
 			]
 			tasks: [{ id: "544D803001500000", type: "item", item: { id: "cookingforblockheads:cooking_table", count: 1 } }]
-			x: 15.0d
-			y: -7.0d
+			x: 24.0d
+			y: -25.5d
 		}
 		{
 			id: "544D503001600000"
@@ -317,8 +250,232 @@
 				{ id: "544D703001600002", type: "item", item: { id: "farmersdelight:wheat_dough", count: 1 }, count: 4 }
 			]
 			tasks: [{ id: "544D803001600000", type: "item", item: { id: "cookingforblockheads:white_oven", count: 1 } }]
-			x: 18.0d
-			y: -7.0d
+			x: 28.0d
+			y: -25.5d
+		}
+		{
+			id: "544DE00500100001"
+			icon: { id: "aquaculturedelight:bass_stew" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500100003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500100004", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500100002", type: "item", item: { id: "aquaculturedelight:bass_stew", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 24.0d
+			y: -21.5d
+		}
+		{
+			id: "544DE00500110001"
+			icon: { id: "cookingforblockheads:white_fridge" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500110003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500110004", type: "item", item: { id: "minecraft:carrot", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500110002", type: "checkmark" }
+			]
+			x: 32.0d
+			y: -25.5d
+		}
+		{
+			id: "544DE00500120001"
+			icon: { id: "farm_and_charm:cutting_board" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500120003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500120004", type: "item", item: { id: "farm_and_charm:rope", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500120002", type: "item", item: { id: "farm_and_charm:cutting_board", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -15.5d
+		}
+		{
+			id: "544DE00500130001"
+			icon: { id: "farm_and_charm:mincer" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500130003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500130004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500130002", type: "item", item: { id: "farm_and_charm:mincer", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 24.0d
+			y: -15.5d
+		}
+		{
+			id: "544DE00500140001"
+			icon: { id: "farm_and_charm:yeast" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500140003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500140004", type: "item", item: { id: "minecraft:bowl", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500140002", type: "item", item: { id: "farm_and_charm:yeast", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 28.0d
+			y: -15.5d
+		}
+		{
+			id: "544DE00500150001"
+			icon: { id: "farm_and_charm:crafting_bowl" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500150003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500150004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500150002", type: "item", item: { id: "farm_and_charm:crafting_bowl", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 32.0d
+			y: -17.5d
+		}
+		{
+			id: "544DE00500160001"
+			icon: { id: "farm_and_charm:stove" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500160003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500160004", type: "item", item: { id: "minecraft:coal", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500160002", type: "item", item: { id: "farm_and_charm:stove", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 36.0d
+			y: -17.5d
+		}
+		{
+			id: "544DE00500170001"
+			icon: { id: "farm_and_charm:silo_wood" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500170003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500170004", type: "item", item: { id: "minecraft:rotten_flesh", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500170002", type: "item", item: { id: "farm_and_charm:silo_wood", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 32.0d
+			y: -13.5d
+		}
+		{
+			id: "544DE00500180001"
+			icon: { id: "bakery:baker_station" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500180003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500180004", type: "item", item: { id: "bakery:jar", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500180002", type: "item", item: { id: "bakery:baker_station", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 40.0d
+			y: -17.5d
+		}
+		{
+			id: "544DE00500190001"
+			icon: { id: "bakery:small_cooking_pot" }
+			optional: true
+			rewards: [
+				{ id: "544DE00500190003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00500190004", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE00500190002", type: "item", item: { id: "bakery:small_cooking_pot", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 44.0d
+			y: -17.5d
+		}
+		{
+			id: "544DE005001A0001"
+			icon: { id: "bakery:cake_stand" }
+			optional: true
+			rewards: [
+				{ id: "544DE005001A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005001A0004", type: "item", item: { id: "bakery:tray", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005001A0002", type: "checkmark" }
+			]
+			x: 48.0d
+			y: -17.5d
+		}
+		{
+			id: "544DE005001B0001"
+			icon: { id: "crispy:plain_cookie" }
+			optional: true
+			rewards: [
+				{ id: "544DE005001B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005001B0004", type: "item", item: { id: "minecraft:cocoa_beans", count: 1 }, count: 6, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005001B0002", type: "item", item: { id: "crispy:plain_cookie", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			id: "544DE005001C0001"
+			icon: { id: "crispy:oreo" }
+			optional: true
+			rewards: [
+				{ id: "544DE005001C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005001C0004", type: "item", item: { id: "minecraft:cocoa_beans", count: 1 }, count: 6, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005001C0002", type: "item", item: { id: "crispy:oreo", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: -1.5d
+		}
+		{
+			id: "544DE005001D0001"
+			icon: { id: "crispy:fortune_cookie" }
+			optional: true
+			rewards: [
+				{ id: "544DE005001D0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005001D0004", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005001D0002", type: "checkmark" }
+			]
+			x: 20.0d
+			y: 2.5d
+		}
+		{
+			id: "544DE005001E0001"
+			icon: { id: "crispy:cinnamon_roll" }
+			optional: true
+			rewards: [
+				{ id: "544DE005001E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005001E0004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005001E0002", type: "item", item: { id: "crispy:cinnamon_roll", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: 6.5d
+		}
+		{
+			id: "544DE005001F0001"
+			icon: { id: "crispy:heart_cookie" }
+			optional: true
+			rewards: [
+				{ id: "544DE005001F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE005001F0004", type: "item", item: { id: "minecraft:sweet_berries", count: 1 }, count: 4, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE005001F0002", type: "item", item: { id: "crispy:heart_cookie", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: 10.5d
 		}
 	]
 }
