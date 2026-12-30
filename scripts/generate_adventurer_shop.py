@@ -8,14 +8,13 @@ import argparse
 import base64
 import binascii
 import re
-import hashlib
 import json
 from fractions import Fraction
 from pathlib import Path
 from uuid import UUID, uuid5
 
 from audit_emc_coverage import items, emc_values
-from audit_emc_snapshot import validate
+from audit_emc_snapshot import validate, shop_payload
 from emc_quote_units import runtime_currency_policy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -268,7 +267,8 @@ def generate(facts, values, policy, template, gem_variants=()):
             elif ns in blocked_namespaces:
                 reason = "component_review"
             elif direction == "SELL" and (is_raw_metal(item, tags, policy)
-                    or "c:ores" in tags or "c:foods/cooked_meat" in tags
+                    or item in policy["ore_family_overrides"] or "c:ores" in tags
+                    or any(t.startswith("c:ores/") for t in tags) or "c:foods/cooked_meat" in tags
                     or "c:foods/cooked_fish" in tags or path.startswith("cooked_")):
                 reason = "excluded"
             elif direction == "BUY" and item in ("forbidden_arcanus:stella_arcanum",
@@ -301,7 +301,8 @@ def generate(facts, values, policy, template, gem_variants=()):
             if reason is None:
                 unit = values.get(item, 0)
                 direct = policy["direct_ores"].get(record.get("ore_family"))
-                if direct and (not unit or 2 * unit != 3 * direct["base_yield_twice"] * values.get(direct["drop"], 0)):
+                if direct and (not unit or 2 * unit != direct["multiplier"] * direct["base_yield_twice"]
+                               * values.get(direct["drop"], 0)):
                     reason = "ore_appraisal_mismatch"
                     result = None
                 elif direction == "BUY" and item == "minecraft:arrow":
@@ -375,27 +376,10 @@ def generate(facts, values, policy, template, gem_variants=()):
 
 
 def load_snapshot(path, expected_sha):
-    report = validate(path, expected_sha)
-    fact_file = path / "shop-items.json"
-    raw = fact_file.read_bytes()
+    report = validate(path, expected_sha, include_food=False)
     meta = json.loads((path / "metadata.json").read_text())
-    if hashlib.sha256(raw).hexdigest() != meta.get("shop_items_sha256"):
-        raise ValueError("Shop facts missing or digest mismatch; recapture augmented #47 export")
-    payload = json.loads(raw)
-    if (payload.get("schema_version") != 2
-        or payload.get("source_sha_label") != report["source_sha_label"]
-        or payload.get("projecte_map_generation") != report["projecte_map_generation"]):
-        raise ValueError("Shop facts are not from this EMC snapshot")
+    payload = shop_payload(path, meta, report, items(path / "items.json"))
     facts = payload["items"]
-    if set(facts) != items(path / "items.json"):
-        raise ValueError("Shop fact registry differs from EMC snapshot")
-    for key, row in facts.items():
-        if (type(row.get("max_stack")) is not int or row["max_stack"] < 1
-            or type(row.get("food")) is not bool or type(row.get("spawn_egg")) is not bool
-            or type(row.get("block_item")) is not bool or type(row.get("relic_template")) is not bool
-            or not isinstance(row.get("tags"), list)
-            or any(not isinstance(t, str) or ":" not in t for t in row["tags"])):
-            raise ValueError("Invalid shop facts: " + key)
     variants = validate_gem_variants(payload.get("gem_variants"), payload.get("gem_provider"))
     if variants and "apotheosis:gem" not in facts:
         raise ValueError("Gem variants absent from same registry snapshot")

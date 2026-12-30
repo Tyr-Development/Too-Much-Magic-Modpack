@@ -162,8 +162,8 @@ def verify_storage_archive(z, root=ROOT):
             raise ValueError("Released Economy storage tag differs from retained pack copy: " + name)
 
 
-def verify_library_dependency(dependencies, tag):
-    """Retain legacy exact pins and the reviewed minimum for stable Library releases."""
+def verify_library_dependency(dependencies, tag, mod):
+    """Accept legacy exact pins or the reviewed minimum for this product."""
     library = [d for d in dependencies if d["modId"] == "tyr_library"]
     if (len(library) != 1 or library[0].get("type") != "required"
             or library[0].get("side") != "BOTH" or library[0].get("ordering") != "AFTER"):
@@ -172,10 +172,10 @@ def verify_library_dependency(dependencies, tag):
     declared = library[0].get("versionRange")
     if declared == f"[{version}]":
         return
-    # Only the audited floor is allowed. Native dependency closure also checks
-    # the actual selected JARs with Maven's range semantics before assembly.
-    if (declared != "[0.2.1,)" or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version)
-            or tuple(map(int, version.split("."))) < (0, 2, 1)):
+    # Shared damage attribution first shipped in Library 0.4.0.
+    floor = {"tyr_progression": "0.4.0", "tmm_economy": "0.2.1"}[mod]
+    if (declared != f"[{floor},)" or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version)
+            or tuple(map(int, version.split("."))) < tuple(map(int, floor.split(".")))):
         raise ValueError("Extracted product Library dependency differs from selected release")
 
 
@@ -185,7 +185,7 @@ def verify_product_jar(jar, mod, pins, *, path_blobs=None):
         metadata = tomllib.loads(z.read("META-INF/neoforge.mods.toml").decode())
         if [m["modId"] for m in metadata["mods"]] != [mod]:
             raise ValueError("Unexpected extracted product native ID")
-        verify_library_dependency(metadata["dependencies"][mod], pins["tyr_library"]["tag"])
+        verify_library_dependency(metadata["dependencies"][mod], pins["tyr_library"]["tag"], mod)
         if any(n.startswith("io/github/heatwaveqc/tyr/library/") and n.endswith(".class") for n in z.namelist()):
             raise ValueError("Bundled duplicate Library classes")
         verify_scroll_ownership(z, metadata, mod)

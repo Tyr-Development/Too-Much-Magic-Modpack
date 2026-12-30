@@ -76,3 +76,16 @@ From Tyr-Progression `ba4fa17b98247886db520217aaf61974c1c06da8`: Condition.java 
 ## Native observations, state and transaction extraction (Library #4)
 
 Original Tyr mechanics adapted from Progression bfabe2dbf2aead93c84fada49fb9ff672853ac9a; exact paths/blobs in docs/observation-state-transaction-contract.md. Existing TMM MIT grant retained. No native provider classes or assets copied; no new redistributed dependency.
+
+## Damage attribution (Library #53)
+
+By heatwaveqc, ChatGPT, and the Tyr Progression and Tyr Library contributors.
+Adapted from [Tyr-Progression 951c3cda45df628a1985a7a5fe466c17fa8d25b9](https://github.com/Tyr-Development/Tyr-Progression/tree/951c3cda45df628a1985a7a5fe466c17fa8d25b9/src/main/java/io/github/heatwaveqc/tyr/progression), under the Too Much Magic MIT notice above.
+
+- foundation/NativeAttackScope.java (blob ea1fc6c22b2629a4a0ccaa0c50954b1ce326ce16)
+- mxp/hooks/MahouBoundaryDamage.java (blob dd3e4599b777bcd775b3315f709a7121477a5950)
+- mxp/mixin/MahouBoundaryDamageMixin.java (blob 97b6c5411c9df443e9724c4b69299278bf7992df)
+- mxp/mixin/MahouTerminalDamageMixin.java (blob 6a0c701ff1e5da22ae0b99eb231f748d64c05b92)
+- runtime/OwnedMagicDamage.java (blob faa530d12fd901076dfabfc647ad12bb4dc6ebcc)
+
+No Mahou Tsukai or Ars Nouveau implementation or assets are distributed here.

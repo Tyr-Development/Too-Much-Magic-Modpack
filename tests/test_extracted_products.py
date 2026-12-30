@@ -43,15 +43,28 @@ class ExtractedProductsTest(unittest.TestCase):
         dep = {"modId": "tyr_library", "versionRange": "[0.2.1,)", "ordering": "AFTER",
                "side": "BOTH", "type": "required"}
         for tag in ("v0.2.1", "v0.3.0", "v0.10.0", "v1.0.0"):
-            verify_library_dependency([dep], tag)
+            verify_library_dependency([dep], tag, "tmm_economy")
         for tag in ("v0.2.0", "v0.2.1-dev", "v0.3", "vlatest"):
             with self.subTest(tag=tag), self.assertRaises(ValueError):
-                verify_library_dependency([dep], tag)
+                verify_library_dependency([dep], tag, "tmm_economy")
         for deps in ([], [dep, dep], [dict(dep, type="optional")], [dict(dep, side="CLIENT")],
                      [dict(dep, ordering="NONE")], [dict(dep, versionRange="[0.2.1]")],
                      [dict(dep, versionRange="[0.2.0,)")], [dict(dep, versionRange="(0.2.1,)")]):
             with self.subTest(deps=deps), self.assertRaises(ValueError):
-                verify_library_dependency(deps, "v0.3.0")
+                verify_library_dependency(deps, "v0.3.0", "tmm_economy")
+
+    def test_attribution_requires_library_040(self):
+        dep = {"modId": "tyr_library", "versionRange": "[0.4.0,)", "ordering": "AFTER",
+               "side": "BOTH", "type": "required"}
+        for tag in ("v0.4.0", "v0.10.0"):
+            verify_library_dependency([dep], tag, "tyr_progression")
+        for tag in ("v0.3.9", "v0.4.0-dev"):
+            with self.subTest(tag=tag), self.assertRaises(ValueError):
+                verify_library_dependency([dep], tag, "tyr_progression")
+        with self.assertRaises(ValueError):
+            verify_library_dependency([dict(dep, versionRange="[0.2.1,)")], "v0.4.0", "tyr_progression")
+        with self.assertRaises(ValueError):
+            verify_library_dependency([dep], "v0.4.0", "tmm_economy")
 
     def test_transferred_release_owners(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -42,7 +42,7 @@ On an authorized client launch, join the disposable world and wait for EMI to fi
 python scripts/qa-surveys/emi_trial.py compare "<stock>/minecraft/kubejs/export/tmm-emi" "<jemi>/minecraft/kubejs/export/tmm-emi" "<tmrv>/minecraft/kubejs/export/tmm-emi"
 ```
 
-Comparison accepts directories or individual JSON files. Exit 1 indicates candidate findings or invalid input, 2 indicates incomplete automated evidence, and 0 means the selected automated checks found no candidate problems. Stock findings establish a baseline. A negative handler simulation needs the missing-ingredient setup above. A visual check of the button, player isolation, crafting and performance remain separate. Keep exports private until reviewed. Remove the trial by discarding the disposable copies.
+Comparison accepts directories or individual JSON files. Exit 1 indicates candidate findings or invalid input, 2 indicates incomplete automated evidence, and 0 means the selected automated checks found no candidate problems. Stock findings establish a baseline. A category populated in every stock capture must stay populated in every candidate capture. A category populated only sometimes must appear with recipes at least once in each candidate profile. Check the precise unlock timing separately. A negative handler simulation needs the missing-ingredient setup above. A visual check of the button, player isolation, crafting and performance remain separate. Keep exports private until reviewed. Remove the trial by discarding the disposable copies.
 
 ## If raw JEMI exposes locked Workbench recipes
 

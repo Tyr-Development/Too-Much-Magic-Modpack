@@ -105,10 +105,10 @@ class WalkthroughTests(unittest.TestCase):
         sales = [q for q in self.rows if q["chapter"] == ROAD and "coin" in q["reward"]]
         self.assertEqual(len(sales), 16)
         for start, counts, amounts in (
-            (1, (8, 32, 16, 256), (40, 140, 420, 1620)),
+            (1, (8, 32, 16, 256), (630, 1890, 5670, 22680)),
             (5, (2, 8, 16, 128), (20000, 60000, 740000, 1480000)),
             (9, (1, 4, 8, 64), (5000, 15400, 186000, 368000)),
-            (23, (8, 32, 16, 256), (80, 280, 840, 3240)),
+            (23, (8, 32, 16, 256), (1260, 3780, 11340, 45360)),
         ):
             for tier, (amount, coins) in enumerate(zip(counts, amounts)):
                 suffix = f"{start + tier:04X}0000"
