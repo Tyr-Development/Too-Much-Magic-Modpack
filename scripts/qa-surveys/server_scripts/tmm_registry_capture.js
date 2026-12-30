@@ -122,7 +122,7 @@ var TMMRegistryCapture = (function () {
             shard_character_target:SHARD_CHARACTERS,caveat:'A single native getter/codec or disk write can exceed the cooperative budget.'},
           limits:['Default stacks only; arbitrary component variants not enumerated.',
             'Unknown codecs/getters remain explicit; exact native JSON text retained alongside parsed views.',
-            'Generic Recipe.CODEC and optional ResourceManager traversal omitted; recipe IDs/types/results captured.',
+            'Generic Recipe.CODEC and optional ResourceManager traversal omitted; recipe IDs/types/results captured. Only Replication matter values use a dedicated recipe codec.',
             'Native attribute hooks may initialize caches on detached default stacks.']}};
       job.codecs={enchantment:() => cls('net.minecraft.world.item.enchantment.Enchantment').DIRECT_CODEC,
         damage_type:() => cls('net.minecraft.world.damagesource.DamageType').DIRECT_CODEC,
@@ -176,10 +176,21 @@ var TMMRegistryCapture = (function () {
             })}};
           } else {
             let recipe=next.value();
-            row={registry:'recipe',id:String(next.id()),value:{type:probe(() => String(job.R.RECIPE_TYPE.getKey(recipe.getType()))),
-              output:encoded(job,() => [cls('net.minecraft.world.item.ItemStack').CODEC,
-                recipe['getResultItem(net.minecraft.core.HolderLookup$Provider)'](job.server.registryAccess())]),
-              native_value:{status:'unknown',reason:'Generic recipe codec quarantined; IDs/types/default outputs observed'}}};
+            let type=probe(() => String(job.R.RECIPE_TYPE.getKey(recipe.getType())));
+            let result=probe(() => recipe['getResultItem(net.minecraft.core.HolderLookup$Provider)'](job.server.registryAccess()));
+            let v={type:type,output:result.status==='observed'
+              ? encoded(job,() => [cls('net.minecraft.world.item.ItemStack').CODEC,result.value]) : result,
+              native_value:{status:'unknown',reason:'Generic recipe codec quarantined'}};
+            // An empty display stack is valid for matter anchors, but ItemStack.CODEC rejects it.
+            v.result_summary=result.status==='observed' ? probe(() => ({
+              id:String(job.R.ITEM.getKey(result.value.getItem())),count:result.value.getCount()
+            })) : result;
+            if (type.value==='replication:matter_value') {
+              v.matter_payload=encoded(job,() => [
+                cls('com.buuz135.replication.recipe.MatterValueRecipe').CODEC.codec(),recipe
+              ]);
+            }
+            row={registry:'recipe',id:String(next.id()),value:v};
           }
           add(job,row);task.count++;rows++;
         } catch(e) {
