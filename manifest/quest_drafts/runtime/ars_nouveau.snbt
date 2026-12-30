@@ -50,7 +50,7 @@
 			size: 1.6d
 			rewards: [
 				{ id: "544D903000100001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544DB43000000000", type: "item", item: { id: "minecraft:ink_sac", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DB43000000000", type: "item", item: { id: "ars_nouveau:blank_parchment", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D403000100001", type: "checkmark" }
@@ -141,7 +141,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000060000", type: "xp", xp: 30, team_reward: false }
-				{ id: "544DB43000060000", type: "item", item: { id: "minecraft:lever", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DB43000060000", type: "item", item: { id: "ars_nouveau:archwood_slab", count: 1 }, count: 6, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000060000", type: "item", item: { id: "ars_nouveau:relay", count: 1 }, count: 1L, consume_items: false }
@@ -325,7 +325,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000120000", type: "xp", xp: 50, team_reward: false }
-				{ id: "544DB43000120000", type: "item", item: { id: "minecraft:mossy_cobblestone", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB43000120000", type: "item", item: { id: "ars_nouveau:sourceberry_bush", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000120000", type: "advancement", advancement: "ars_nouveau:drygmy_charm", criterion: "" }
@@ -385,7 +385,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000160000", type: "xp", xp: 45, team_reward: false }
-				{ id: "544DB43000160000", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DB43000160000", type: "item", item: { id: "ars_nouveau:blank_parchment", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000160000", type: "item", item: { id: "ars_nouveau:storage_lectern", count: 1 }, count: 1L, consume_items: false }
@@ -475,7 +475,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330001C0000", type: "xp", xp: 45, team_reward: false }
-				{ id: "544DB430001C0000", type: "item", item: { id: "minecraft:amethyst_block", count: 1 }, count: 8, team_reward: false }
+				{ id: "544DB430001C0000", type: "item", item: { id: "ars_nouveau:blank_thread", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230001C0000", type: "advancement", advancement: "ars_nouveau:amethyst_golem_charm", criterion: "" }
@@ -550,7 +550,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000210000", type: "xp", xp: 50, team_reward: false }
-				{ id: "544DB43000210000", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB43000210000", type: "item", item: { id: "ars_nouveau:archwood_button", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000210000", type: "item", item: { id: "ars_controle:temporal_stability_sensor", count: 1 }, count: 1L, consume_items: false }
@@ -594,7 +594,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000240000", type: "xp", xp: 55, team_reward: false }
-				{ id: "544DB43000240000", type: "item", item: { id: "minecraft:cauldron", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB43000240000", type: "item", item: { id: "ars_nouveau:sourceberry_bush", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000240000", type: "item", item: { id: "ars_elemental:everfull_urn", count: 1 }, count: 1L, consume_items: false }
@@ -684,7 +684,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330002A0000", type: "xp", xp: 80, team_reward: false }
-				{ id: "544DB430002A0000", type: "item", item: { id: "occultism:golden_sacrificial_bowl", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB430002A0000", type: "item", item: { id: "ars_nouveau:blank_parchment", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230002A0000", type: "item", item: { id: "ars_ocultas:altar", count: 1 }, count: 1L, consume_items: false }
@@ -759,7 +759,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330002F0000", type: "xp", xp: 35, team_reward: false }
-				{ id: "544DB430002F0000", type: "item", item: { id: "farmersdelight:pumpkin_soup", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DB430002F0000", type: "item", item: { id: "ars_nouveau:sourceberry_bush", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230002F0000", type: "item", item: { id: "farmersdelight:pumpkin_slice", count: 1 }, count: 4L, consume_items: false }
@@ -774,7 +774,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000300000", type: "xp", xp: 40, team_reward: false }
-				{ id: "544DB43000300000", type: "item", item: { id: "farmersdelight:cabbage_rolls", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DB43000300000", type: "item", item: { id: "ars_nouveau:sourceberry_bush", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000300000", type: "item", item: { id: "farmersdelight:cabbage_leaf", count: 1 }, count: 8L, consume_items: false }
@@ -880,7 +880,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB33000370000", type: "xp", xp: 35, team_reward: false }
-				{ id: "544DB43000370000", type: "item", item: { id: "minecraft:rotten_flesh", count: 1 }, count: 32, team_reward: false }
+				{ id: "544DB43000370000", type: "item", item: { id: "ars_nouveau:blank_glyph", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB23000370000", type: "item", item: { id: "ars_additions:xp_jar", count: 1 }, count: 1L, consume_items: false }
@@ -925,7 +925,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330003A0000", type: "xp", xp: 35, team_reward: false }
-				{ id: "544DB430003A0000", type: "item", item: { id: "minecraft:barrel", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB430003A0000", type: "item", item: { id: "ars_nouveau:archwood_chest", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230003A0000", type: "item", item: { id: "ars_additions:handy_haversack", count: 1 }, count: 1L, consume_items: false }
@@ -940,7 +940,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330003B0000", type: "xp", xp: 60, team_reward: false }
-				{ id: "544DB430003B0000", type: "item", item: { id: "minecraft:comparator", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DB430003B0000", type: "item", item: { id: "ars_nouveau:archwood_pressure_plate", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230003B0000", type: "item", item: { id: "ars_controle:scryers_linkage", count: 1 }, count: 1L, consume_items: false }
@@ -955,7 +955,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330003C0000", type: "xp", xp: 45, team_reward: false }
-				{ id: "544DB430003C0000", type: "item", item: { id: "minecraft:spyglass", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB430003C0000", type: "item", item: { id: "ars_nouveau:blank_parchment", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230003C0000", type: "item", item: { id: "ars_additions:wayfinder", count: 1 }, count: 1L, consume_items: false }
@@ -985,7 +985,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330003E0000", type: "xp", xp: 50, team_reward: false }
-				{ id: "544DB430003E0000", type: "item", item: { id: "minecraft:prismarine", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB430003E0000", type: "item", item: { id: "ars_nouveau:sourceberry_bush", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230003E0000", type: "item", item: { id: "ars_elemental:siren_charm", count: 1 }, count: 1L, consume_items: false }
@@ -1195,7 +1195,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB330004C0000", type: "xp", xp: 45, team_reward: false }
-				{ id: "544DB430004C0000", type: "item", item: { id: "minecraft:gravel", count: 1 }, count: 16, team_reward: false }
+				{ id: "544DB430004C0000", type: "item", item: { id: "ars_nouveau:archwood_fence", count: 1 }, count: 6, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DB230004C0000", type: "item", item: { id: "ars_nouveau:alakarkinos_charm", count: 1 }, count: 1L, consume_items: false }

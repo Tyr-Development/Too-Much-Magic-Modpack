@@ -1,37 +1,47 @@
 {
   "schema_version": 1,
-  "source": "docs/QUEST-CHAPTER-INVENTORY.md",
-  "status": "authored_with_remaining_overviews",
+  "source": "docs/QUEST-RECOVERY-820.md",
+  "status": "authored_starter_collections",
   "groups": [
     {
-      "name": "Introduction",
+      "name": "Welcome!",
       "id": "544D101000000000",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Progression",
       "id": "544D102000000000",
-      "count": 5
-    },
-    {
-      "name": "Magic",
-      "id": "544D103000000000",
-      "count": 28
-    },
-    {
-      "name": "Exploration & Combat",
-      "id": "544D104000000000",
-      "count": 21
-    },
-    {
-      "name": "Endgame",
-      "id": "544D105000000000",
       "count": 3
+    },
+    {
+      "name": "So Much Room For Activities!",
+      "id": "544D106000000000",
+      "count": 7
+    },
+    {
+      "name": "Major Magic Mods",
+      "id": "544D103000000000",
+      "count": 23
+    },
+    {
+      "name": "Substantial Magic",
+      "id": "544D105000000000",
+      "count": 18
+    },
+    {
+      "name": "Dimensions and Exploration",
+      "id": "544D104000000000",
+      "count": 14
+    },
+    {
+      "name": "Challenges",
+      "id": "544D107000000000",
+      "count": 7
     }
   ],
   "chapters": [
     {
-      "category": "Introduction",
+      "category": "Welcome!",
       "group_id": "544D101000000000",
       "chapter_id": "544D4D1000000001",
       "name": "Information",
@@ -39,7 +49,7 @@
       "order_index": 0,
       "icon": "minecraft:nether_star",
       "mod_ids": [
-        "ftb-quests"
+        "ftb-quests-forge"
       ],
       "overview_quest_id": "544D301000100001",
       "overview_task_id": "544D401000100001",
@@ -97,11 +107,15 @@
         [
           "Choose Your Destiny",
           "Where Your Experience Goes"
+        ],
+        [
+          "A Dangerous World",
+          "When the Moon Goes Out"
         ]
       ]
     },
     {
-      "category": "Introduction",
+      "category": "Welcome!",
       "group_id": "544D101000000000",
       "chapter_id": "544D201000200000",
       "name": "Tips & Tricks",
@@ -120,13 +134,11 @@
         "default-options",
         "enchantment-descriptions",
         "extreme-sound-muffler",
-        "ftb-chunks",
+        "ftb-chunks-forge",
         "harvest-with-ease",
         "inventory-tweaks-refoxed",
         "jade",
         "jei",
-        "just-enough-professions",
-        "just-enough-resources-jer",
         "just-zoom",
         "keybind-bundles",
         "keysets",
@@ -138,10 +150,13 @@
         "oracle-index",
         "polymorph",
         "prefab",
-        "quest-shop",
+        "q-shop",
         "smart-keep-inventory",
         "trashslot",
-        "treechop"
+        "treechop",
+        "samurai-dynasty",
+        "wizard-samurai",
+        "cobblegen-galore"
       ],
       "overview_quest_id": "544D301000200001",
       "overview_task_id": "544D401000200001",
@@ -176,7 +191,7 @@
           "Tips & Tricks Index",
           "Claim Your Base",
           "Prefab: A Head Start on Housing",
-          "TreeChop and Leaves Be Gone",
+          "TreeChop: Mind the Roof",
           "Harvest with Ease"
         ],
         [
@@ -204,19 +219,39 @@
           "Understand Character Growth",
           "Need Early Flight? Compare Brooms",
           "Vengeance Pickaxe: Fortune with a Price"
+        ],
+        [
+          "TreeChop: Mind the Roof",
+          "Leaves Be Gone"
+        ],
+        [
+          "Double Raw Ore: Occultism or Mahou?",
+          "CobbleGen Galore"
+        ],
+        [
+          "Read Enchantments and Detailed Tooltips",
+          "Fifteen Shelves and a Candle"
+        ],
+        [
+          "Fifteen Shelves and a Candle",
+          "Three Bottles at a Time"
+        ],
+        [
+          "Browse Better Advancements",
+          "A Sword Beside the Spellbook"
         ]
-      ]
+      ],
+      "authored_positions": true
     },
     {
-      "category": "Introduction",
-      "group_id": "544D101000000000",
+      "category": "So Much Room For Activities!",
+      "group_id": "544D106000000000",
       "chapter_id": "544D201000300000",
-      "name": "Food & Fishing",
+      "name": "Food & Cooking",
       "filename": "food_fishing.snbt",
-      "order_index": 2,
-      "icon": "minecraft:fishing_rod",
+      "order_index": 3,
+      "icon": "farmersdelight:cooking_pot",
       "mod_ids": [
-        "aquaculture",
         "farmers-delight",
         "farming-for-blockheads",
         "harvest-with-ease",
@@ -224,21 +259,23 @@
         "pams-harvestcraft-2-food-core",
         "pams-harvestcraft-2-food-extended",
         "pams-harvestcraft-2-trees",
-        "cooking-for-blockheads"
+        "cooking-for-blockheads",
+        "crispy",
+        "lets-do-farm-and-charm"
       ],
       "overview_quest_id": "544D301000300001",
       "overview_task_id": "544D401000300001",
       "guide_paths": [
         [
-          "Food & Fishing Index",
+          "Food & Cooking Index",
           "Start with Seeds"
         ],
         [
-          "Food & Fishing Index",
+          "Food & Cooking Index",
           "A Patch of Sugar Cane"
         ],
         [
-          "Food & Fishing Index",
+          "Food & Cooking Index",
           "Raise a Chicken Dinner"
         ],
         [
@@ -246,31 +283,142 @@
           "Light a Campfire"
         ],
         [
-          "Food & Fishing Index",
+          "Food & Cooking Index",
           "Gather Eggs",
           "Fresh Milk"
         ],
         [
-          "Food & Fishing Index",
-          "Ready Your Fishing Rod"
+          "Farmer's Delight: Cooking Pot",
+          "Supper from the River"
+        ],
+        [
+          "Cooking for Blockheads: Oven",
+          "The Pantry Test"
+        ],
+        [
+          "Farmer's Delight: Cutting Board",
+          "The Other Cutting Board"
+        ],
+        [
+          "The Other Cutting Board",
+          "Turn for Flour"
+        ],
+        [
+          "Turn for Flour",
+          "A Dozen Starters"
+        ],
+        [
+          "A Dozen Starters",
+          "Flour on My Sleeves"
+        ],
+        [
+          "Flour on My Sleeves",
+          "Three Ways to Heat"
+        ],
+        [
+          "A Dozen Starters",
+          "The Drying Hatch"
+        ],
+        [
+          "Three Ways to Heat",
+          "The Baker’s Bench"
+        ],
+        [
+          "The Baker’s Bench",
+          "Three Jars Before Sunset"
+        ],
+        [
+          "Three Jars Before Sunset",
+          "A Table for the Road"
+        ],
+        [
+          "Light a Campfire",
+          "Cookie Monster"
+        ],
+        [
+          "Cookie Monster",
+          "That's an Ore-o?"
+        ],
+        [
+          "Cookie Monster",
+          "The Fortunate Son"
+        ],
+        [
+          "Cookie Monster",
+          "A Sweet Rush"
+        ],
+        [
+          "Cookie Monster",
+          "Sweethearts"
         ]
-      ]
+      ],
+      "subtitle": "Start a kitchen, try the mill and bring something sweet to the table.",
+      "authored_positions": true
     },
     {
-      "category": "Introduction",
-      "group_id": "544D101000000000",
+      "category": "So Much Room For Activities!",
+      "group_id": "544D106000000000",
       "chapter_id": "21C0000000000000",
       "name": "Alcohol is Magic",
       "filename": "alcohol_is_magic.snbt",
-      "order_index": 3,
+      "order_index": 4,
       "icon": "brewinandchewin:keg",
       "mod_ids": [
         "brewin-and-chewin",
         "cocktails-delight",
-        "lets-do-beachparty"
+        "lets-do-beachparty",
+        "lets-do-brewery",
+        "lets-do-herbalbrews"
       ],
       "overview_quest_id": "21C1000000000001",
-      "overview_task_id": "21C2000000000001"
+      "overview_task_id": "21C2000000000001",
+      "guide_paths": [
+        [
+          "Welcome to the Magic of Alcohol",
+          "A Field for the Kettle"
+        ],
+        [
+          "A Field for the Kettle",
+          "Leave Room for Steam"
+        ],
+        [
+          "Leave Room for Steam",
+          "Mind the Whistle"
+        ],
+        [
+          "Mind the Whistle",
+          "A Quiet Week"
+        ],
+        [
+          "Mind the Whistle",
+          "A Copper Still"
+        ],
+        [
+          "A Copper Still",
+          "The Last Shift"
+        ],
+        [
+          "Welcome to the Magic of Alcohol",
+          "Nine Leaves to Dry"
+        ],
+        [
+          "Nine Leaves to Dry",
+          "A Proper Cup"
+        ],
+        [
+          "A Proper Cup",
+          "Another Shade of Tea"
+        ],
+        [
+          "A Proper Cup",
+          "A Second Pour"
+        ],
+        [
+          "Another Shade of Tea",
+          "Something for the Flask"
+        ]
+      ],
+      "authored_positions": true
     },
     {
       "category": "Progression",
@@ -293,34 +441,103 @@
           "Find Your First Iron",
           "Iron Materials",
           "Diamond"
+        ],
+        [
+          "Diamond",
+          "One Diamond, Two Choices"
+        ],
+        [
+          "One Diamond, Two Choices",
+          "A Bucket Between Worlds"
+        ],
+        [
+          "A Bucket Between Worlds",
+          "The Door Behind You"
+        ],
+        [
+          "The Door Behind You",
+          "A Fortress in the Haze"
+        ],
+        [
+          "A Fortress in the Haze",
+          "One Rod for the Stand"
+        ],
+        [
+          "One Rod for the Stand",
+          "Gold Behind Blackstone"
+        ],
+        [
+          "Gold Behind Blackstone",
+          "Keep a Spare Pattern"
+        ],
+        [
+          "Keep a Spare Pattern",
+          "A Seam of Debris"
+        ],
+        [
+          "A Seam of Debris",
+          "One Heirloom at a Time"
+        ],
+        [
+          "A Fortress in the Haze",
+          "Follow a Falling Eye"
+        ],
+        [
+          "Follow a Falling Eye",
+          "A Library Below Ground"
+        ],
+        [
+          "A Library Below Ground",
+          "An Invitation You Can Decline"
+        ],
+        [
+          "An Invitation You Can Decline",
+          "The Far Side of the Pool"
+        ],
+        [
+          "The Far Side of the Pool",
+          "When She Lands"
+        ],
+        [
+          "When She Lands",
+          "Through the Fountain"
+        ],
+        [
+          "A Fortress in the Haze",
+          "Three Skulls, Far from Home"
+        ],
+        [
+          "Three Skulls, Far from Home",
+          "A Light People Can Find"
+        ],
+        [
+          "Build a Bookshelf",
+          "A Ring of Letters"
+        ],
+        [
+          "A Ring of Letters",
+          "The Name on the Blade"
         ]
-      ]
+      ],
+      "subtitle": "Diamond qualifies you for Graduation. The rest of your journey is up to you.",
+      "authored_positions": true
     },
     {
       "category": "Progression",
       "group_id": "544D102000000000",
       "chapter_id": "544D202000300000",
-      "name": "Road to the Endgame",
+      "name": "Basic",
       "filename": "endgame_roadmap.snbt",
       "order_index": 1,
       "icon": "minecraft:compass",
       "mod_ids": [],
-      "overview_quest_id": "544D302000300001",
-      "overview_task_id": "544D402000300001",
+      "overview_quest_id": "544D302000100001",
+      "overview_task_id": "544D402000100001",
       "guide_paths": [
         [
           "Start With a Problem",
           "Choose a Magical Tradition",
-          "Equip the Expedition",
-          "Map Out Your Infrastructure",
-          "Two Ways to Make More",
-          "Leave Room for the Circle",
-          "What to Make Renewable",
-          "Beyond the Dragon",
-          "Which Trophy Goes Where?",
-          "The Long Shift",
-          "What Chaos Actually Buys",
-          "A World You Can Rebuild"
+          "Equip the Expedition"
         ],
         [
           "Choose a Magical Tradition",
@@ -349,7 +566,7 @@
           "Sell Emeralds I — First Trade"
         ],
         [
-          "What to Make Renewable",
+          "Sell Copper IV — Industrial Exchange",
           "Sell Diamonds I — First Trade",
           "Sell Iron I — First Trade"
         ],
@@ -358,28 +575,17 @@
           "Five Waves of Slime"
         ],
         [
-          "Map Out Your Infrastructure",
-          "One Stack, One Destination"
-        ],
-        [
-          "Two Ways to Make More",
-          "A Copy Needs an Original"
-        ],
-        [
-          "Leave Room for the Circle",
-          "A Price in Twelve Parts"
-        ],
-        [
-          "The Long Shift",
-          "Tech Overview: Energy Without a Tech Pack"
+          "Equip the Expedition",
+          "Map Out Your Infrastructure"
         ]
-      ]
+      ],
+      "subtitle": "Gather supplies and try a school. The lower lanes hold sixteen sales contracts."
     },
     {
-      "category": "Progression",
-      "group_id": "544D102000000000",
+      "category": "Welcome!",
+      "group_id": "544D101000000000",
       "chapter_id": "544D202000400000",
-      "name": "Skills & Factions",
+      "name": "Paths and Transformations",
       "filename": "skills_advancement.snbt",
       "order_index": 2,
       "icon": "minecraft:target",
@@ -431,16 +637,142 @@
         [
           "Check Path Compatibility",
           "Lichdom: Goety"
+        ],
+        [
+          "Read the Two Skill Systems",
+          "Newbie and Normie"
+        ],
+        [
+          "Newbie and Normie",
+          "Earn and Invest MXP"
+        ],
+        [
+          "Earn and Invest MXP",
+          "Changing Your Path"
+        ],
+        [
+          "Check Path Compatibility",
+          "Multiclassing"
+        ],
+        [
+          "Multiclassing",
+          "Dedicated Human"
+        ],
+        [
+          "The Monk Path",
+          "Unlimited Monk"
+        ],
+        [
+          "The Hunter Path",
+          "Hunter Brewing"
+        ],
+        [
+          "The Hunter Path",
+          "Bare Zerker"
+        ],
+        [
+          "Bare Zerker",
+          "Rōnin"
+        ],
+        [
+          "Check Path Compatibility",
+          "Beastfriend"
+        ],
+        [
+          "Beastfriend",
+          "Hearthkeeper"
+        ],
+        [
+          "Open the Skill Interface",
+          "Scholar"
+        ],
+        [
+          "Scholar",
+          "Comparative Magic"
+        ],
+        [
+          "The Gilded Path",
+          "Dwarf"
+        ],
+        [
+          "Dwarf",
+          "Smith"
+        ],
+        [
+          "Smith",
+          "Golem"
+        ],
+        [
+          "Golem",
+          "Fitting and Repairs"
+        ],
+        [
+          "Hearthkeeper",
+          "Hearth Fae"
+        ],
+        [
+          "Hearth Fae",
+          "Pixie"
+        ],
+        [
+          "Hearth Fae",
+          "Dryad"
+        ],
+        [
+          "The Gilded Path",
+          "Sexy Demon"
+        ],
+        [
+          "Sexy Demon",
+          "Spawn"
+        ],
+        [
+          "Dryad",
+          "Sapient Slime"
+        ],
+        [
+          "Becoming a Dragon",
+          "Cave Dragon"
+        ],
+        [
+          "Becoming a Dragon",
+          "Sea Dragon"
+        ],
+        [
+          "Becoming a Dragon",
+          "Forest Dragon"
+        ],
+        [
+          "The Archlich",
+          "Hybrid Forms"
+        ],
+        [
+          "Hybrid Forms",
+          "Greater Forms"
+        ],
+        [
+          "Cave Dragon",
+          "A Second Lineage"
+        ],
+        [
+          "A Second Lineage",
+          "True Dragon"
+        ],
+        [
+          "The Monk Path",
+          "Leap of Faith"
         ]
-      ]
+      ],
+      "subtitle": "Choose a profession, a transformation or a human life. Check the cost of changing first.",
+      "authored_positions": true
     },
     {
-      "category": "Progression",
-      "group_id": "544D102000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D202000500000",
       "name": "A Sufficiently Advanced Magic",
       "filename": "a_sufficiently_advanced_magic.snbt",
-      "order_index": 3,
+      "order_index": 15,
       "icon": "draconicevolution:generator",
       "mod_ids": [
         "draconic-evolution",
@@ -461,12 +793,12 @@
       ]
     },
     {
-      "category": "Progression",
-      "group_id": "544D102000000000",
+      "category": "So Much Room For Activities!",
+      "group_id": "544D106000000000",
       "chapter_id": "544D8C1801000000",
       "name": "Storage & Logistics",
       "filename": "storage_and_logistics.snbt",
-      "order_index": 4,
+      "order_index": 0,
       "icon": "arcanearchives:tome_arcana",
       "mod_ids": [
         "arcane-archives-reborn",
@@ -511,7 +843,7 @@
       ]
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000100000",
       "name": "Ars Nouveau",
@@ -532,7 +864,7 @@
       "overview_task_id": "544D403000100001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000200000",
       "name": "Astral Sorcery",
@@ -546,12 +878,12 @@
       "overview_task_id": "544D403000200001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000300000",
       "name": "Botania Revived",
       "filename": "botania_revived.snbt",
-      "order_index": 2,
+      "order_index": 3,
       "icon": "botania:pure_daisy",
       "mod_ids": [
         "botania-revived",
@@ -561,8 +893,8 @@
       "overview_task_id": "544D403000300001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000400000",
       "name": "Eidolon: Repraised",
       "filename": "eidolon_repraised.snbt",
@@ -575,12 +907,12 @@
       "overview_task_id": "544D403000400001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000500000",
       "name": "Enchanted: Witchcraft",
       "filename": "enchanted_witchcraft.snbt",
-      "order_index": 4,
+      "order_index": 5,
       "icon": "enchanted:witch_oven",
       "mod_ids": [
         "enchanted-witchcraft"
@@ -589,12 +921,12 @@
       "overview_task_id": "544D403000500001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000600000",
       "name": "EvilCraft",
       "filename": "evilcraft.snbt",
-      "order_index": 5,
+      "order_index": 7,
       "icon": "evilcraft:blood_extractor",
       "mod_ids": [
         "evilcraft"
@@ -603,12 +935,12 @@
       "overview_task_id": "544D403000600001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000700000",
       "name": "Forbidden & Arcanus",
       "filename": "forbidden_arcanus.snbt",
-      "order_index": 6,
+      "order_index": 9,
       "icon": "forbidden_arcanus:arcane_crystal",
       "mod_ids": [
         "forbidden-arcanus"
@@ -617,12 +949,12 @@
       "overview_task_id": "544D403000700001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000800000",
       "name": "Goety",
       "filename": "goety.snbt",
-      "order_index": 7,
+      "order_index": 4,
       "icon": "goety:dark_wand",
       "mod_ids": [
         "goety",
@@ -632,12 +964,12 @@
       "overview_task_id": "544D403000800001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000900000",
       "name": "Hex Casting",
       "filename": "hex_casting.snbt",
-      "order_index": 8,
+      "order_index": 10,
       "icon": "hexcasting:staff/oak",
       "mod_ids": [
         "hexcast-neoforged"
@@ -646,12 +978,12 @@
       "overview_task_id": "544D403000900001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000A00000",
       "name": "Hexerei",
       "filename": "hexerei.snbt",
-      "order_index": 9,
+      "order_index": 11,
       "icon": "hexerei:book_of_shadows",
       "mod_ids": [
         "hexerei"
@@ -660,26 +992,26 @@
       "overview_task_id": "544D403000A00001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000B00000",
       "name": "Iron's Spells 'n Spellbooks",
       "filename": "irons_spells_n_spellbooks.snbt",
-      "order_index": 10,
+      "order_index": 5,
       "icon": "irons_spellbooks:copper_spell_book",
       "mod_ids": [
-        "irons-spells"
+        "irons-spells-n-spellbooks"
       ],
       "overview_quest_id": "544D303000B00001",
       "overview_task_id": "544D403000B00001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203000C00000",
       "name": "Mahou Tsukai",
       "filename": "mahou_tsukai.snbt",
-      "order_index": 11,
+      "order_index": 12,
       "icon": "mahoutsukai:dagger",
       "mod_ids": [
         "mahou-tsukai"
@@ -688,27 +1020,27 @@
       "overview_task_id": "544D403000C00001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000D00000",
       "name": "Malum",
       "filename": "malum.snbt",
-      "order_index": 12,
+      "order_index": 7,
       "icon": "malum:crude_scythe",
       "mod_ids": [
         "malum",
-        "gaze-malum"
+        "gaze-a-malum-addon"
       ],
       "overview_quest_id": "544D303000D00001",
       "overview_task_id": "544D403000D00001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000E00000",
       "name": "Neo Vitae",
       "filename": "neo_vitae.snbt",
-      "order_index": 13,
+      "order_index": 8,
       "icon": "neovitae:blood_orb_weak",
       "mod_ids": [
         "neovitae"
@@ -717,12 +1049,12 @@
       "overview_task_id": "544D403000E00001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203000F00000",
       "name": "Occultism",
       "filename": "occultism.snbt",
-      "order_index": 14,
+      "order_index": 9,
       "icon": "occultism:dictionary_of_spirits",
       "mod_ids": [
         "occultism"
@@ -731,12 +1063,12 @@
       "overview_task_id": "544D403000F00001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203001000000",
       "name": "Pastel",
       "filename": "pastel.snbt",
-      "order_index": 15,
+      "order_index": 10,
       "icon": "pastel:paintbrush",
       "mod_ids": [
         "pastel"
@@ -745,12 +1077,12 @@
       "overview_task_id": "544D403001000001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203001100000",
       "name": "Primal Magick",
       "filename": "primal_magick.snbt",
-      "order_index": 16,
+      "order_index": 11,
       "icon": "primalmagick:grimoire",
       "mod_ids": [
         "primal-magick"
@@ -759,27 +1091,27 @@
       "overview_task_id": "544D403001100001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203001200000",
       "name": "Psi",
       "filename": "psi.snbt",
-      "order_index": 17,
+      "order_index": 13,
       "icon": "psi:programmer",
       "mod_ids": [
         "psi",
-        "psi-tweaks"
+        "psitweaks"
       ],
       "overview_quest_id": "544D303001200001",
       "overview_task_id": "544D403001200001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203001300000",
       "name": "Roots Classic",
       "filename": "roots_classic.snbt",
-      "order_index": 18,
+      "order_index": 15,
       "icon": "rootsclassic:runic_tablet",
       "mod_ids": [
         "roots-classic"
@@ -788,12 +1120,12 @@
       "overview_task_id": "544D403001300001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203001400000",
       "name": "Scriptor Magicae",
       "filename": "scriptor_magicae.snbt",
-      "order_index": 19,
+      "order_index": 16,
       "icon": "scriptor:dictionary",
       "mod_ids": [
         "scriptor-magicae"
@@ -802,7 +1134,7 @@
       "overview_task_id": "544D403001400001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203001500000",
       "name": "Theurgy",
@@ -816,41 +1148,41 @@
       "overview_task_id": "544D403001500001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203001600000",
       "name": "Totemic",
       "filename": "totemic.snbt",
-      "order_index": 21,
+      "order_index": 17,
       "icon": "totemic:drum",
       "mod_ids": [
-        "totemic"
+        "fenns_totemic"
       ],
       "overview_quest_id": "544D303001600001",
       "overview_task_id": "544D403001600001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D203001700000",
       "name": "Just Another Witchery Remake",
       "filename": "just_another_witchery_remake.snbt",
-      "order_index": 22,
+      "order_index": 6,
       "icon": "witchery:guidebook",
       "mod_ids": [
-        "witchery-remake",
-        "forbidden-magic"
+        "just-another-witchery-remake",
+        "jawr-forbidden-magic"
       ],
       "overview_quest_id": "544D303001700001",
       "overview_task_id": "544D403001700001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203001800000",
       "name": "Embers Re-Ignited",
       "filename": "embers_re_ignited.snbt",
-      "order_index": 23,
+      "order_index": 4,
       "icon": "embers:ember_bore",
       "mod_ids": [
         "embers-re-ignited"
@@ -859,12 +1191,12 @@
       "overview_task_id": "544D403001800001"
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D203001900000",
       "name": "Reliquary Reincarnations",
       "filename": "reliquary_reincarnations.snbt",
-      "order_index": 24,
+      "order_index": 13,
       "icon": "reliquary:harvest_rod",
       "mod_ids": [
         "reliquary-reincarnations"
@@ -873,12 +1205,12 @@
       "overview_task_id": "544D403001900001"
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D8C0901000000",
       "name": "Aura Cascade",
       "filename": "aura_cascade.snbt",
-      "order_index": 25,
+      "order_index": 2,
       "icon": "aura:encyclopedia_aura",
       "mod_ids": [
         "aura-cascade-reimagined"
@@ -917,12 +1249,12 @@
       ]
     },
     {
-      "category": "Magic",
-      "group_id": "544D103000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D8C0A01000000",
       "name": "Corail Tombstone",
       "filename": "corail_tombstone.snbt",
-      "order_index": 26,
+      "order_index": 2,
       "icon": "tombstone:grave_dust",
       "mod_ids": [
         "corail-tombstone"
@@ -969,12 +1301,12 @@
       ]
     },
     {
-      "category": "Magic",
+      "category": "Major Magic Mods",
       "group_id": "544D103000000000",
       "chapter_id": "544D113002000000",
       "name": "Thaumaturge",
       "filename": "thaumaturge.snbt",
-      "order_index": 27,
+      "order_index": 14,
       "icon": "thaumaturge:thaumonomicon",
       "mod_ids": [
         "thaumaturge"
@@ -983,12 +1315,12 @@
       "overview_task_id": "544D113004000001"
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D204000100000",
       "name": "L_Ender's Cataclysm",
       "filename": "l_enders_cataclysm.snbt",
-      "order_index": 0,
+      "order_index": 12,
       "icon": "minecraft:netherite_sword",
       "mod_ids": [
         "l_enders-cataclysm"
@@ -1063,12 +1395,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D204000200000",
       "name": "Deeper and Darker",
       "filename": "deeper_and_darker.snbt",
-      "order_index": 1,
+      "order_index": 13,
       "icon": "minecraft:echo_shard",
       "mod_ids": [
         "deeperdarker"
@@ -1134,12 +1466,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D204000300000",
       "name": "Gateways to Eternity",
       "filename": "gateways_to_eternity.snbt",
-      "order_index": 2,
+      "order_index": 1,
       "icon": "minecraft:slime_ball",
       "mod_ids": [
         "gateways-to-eternity"
@@ -1150,16 +1482,54 @@
         [
           "Five Waves of Slime",
           "Gather Ender Pearls"
+        ],
+        [
+          "Five Waves of Slime",
+          "Who Gets the Credit?"
+        ],
+        [
+          "Who Gets the Credit?",
+          "A Pen Beyond the Arena"
+        ],
+        [
+          "A Pen Beyond the Arena",
+          "Overworldian Nights"
+        ],
+        [
+          "Who Gets the Credit?",
+          "Out of the Fire"
+        ],
+        [
+          "Out of the Fire",
+          "No Last Wave"
+        ],
+        [
+          "Out of the Fire",
+          "The Butcher’s Door"
+        ],
+        [
+          "Who Gets the Credit?",
+          "Something Behind You"
+        ],
+        [
+          "Something Behind You",
+          "The Guest of Honor"
+        ],
+        [
+          "The Guest of Honor",
+          "Ice on the Grass"
         ]
-      ]
+      ],
+      "subtitle": "A spare pearl, a clear arena and a clock. See Basic for the first recipe.",
+      "authored_positions": true
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D204000400000",
       "name": "Feywild",
       "filename": "feywild.snbt",
-      "order_index": 3,
+      "order_index": 8,
       "icon": "feywild:fey_gem",
       "mod_ids": [
         "feywild",
@@ -1192,12 +1562,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D204000500000",
       "name": "Apotheosis",
       "filename": "apotheosis.snbt",
-      "order_index": 4,
+      "order_index": 0,
       "icon": "apotheosis:godforged_pearl",
       "mod_ids": [
         "apotheosis",
@@ -1228,12 +1598,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D204000600000",
       "name": "Artifacts",
       "filename": "artifacts.snbt",
-      "order_index": 5,
+      "order_index": 1,
       "icon": "artifacts:cloud_in_a_bottle",
       "mod_ids": [
         "artifacts",
@@ -1264,8 +1634,8 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Substantial Magic",
+      "group_id": "544D105000000000",
       "chapter_id": "544D204000700000",
       "name": "Enigmatic Legacy+",
       "filename": "enigmatic_legacy.snbt",
@@ -1299,12 +1669,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D7A0100000000",
       "name": "Friendship is Magic",
       "filename": "friendship_is_magic.snbt",
-      "order_index": 7,
+      "order_index": 17,
       "icon": "unicornacademy:fairy_gemstone",
       "mod_ids": [
         "unicorn-academy-bonded-magic-unofficial"
@@ -1320,12 +1690,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D8C0B01000000",
       "name": "But I Want to Be a Horse Girl",
       "filename": "horse_girl.snbt",
-      "order_index": 8,
+      "order_index": 18,
       "icon": "swem:english_saddle_black",
       "mod_ids": [
         "swem",
@@ -1368,12 +1738,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D8C0C01000000",
       "name": "Disney Princess",
       "filename": "disney_princess.snbt",
-      "order_index": 9,
+      "order_index": 19,
       "icon": "crittersandcompanions:acorn",
       "mod_ids": [
         "critters-and-companions",
@@ -1413,12 +1783,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
-      "group_id": "544D104000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D8C0D01000000",
       "name": "Friends Like These",
       "filename": "friends_like_these.snbt",
-      "order_index": 10,
+      "order_index": 21,
       "icon": "golemoverhaul:candle_golem_block",
       "mod_ids": [
         "winter-overhaul",
@@ -1456,12 +1826,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C0E01000000",
       "name": "Alex's Caves",
       "filename": "alexs_caves.snbt",
-      "order_index": 11,
+      "order_index": 2,
       "icon": "alexscaves:cave_book",
       "mod_ids": [
         "alexs-caves-continued"
@@ -1500,12 +1870,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C0F01000000",
       "name": "The End",
       "filename": "the_end.snbt",
-      "order_index": 12,
+      "order_index": 3,
       "icon": "minecraft:ender_eye",
       "mod_ids": [
         "betterend-new-dawn",
@@ -1538,12 +1908,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1001000000",
       "name": "The Twilight Forest",
       "filename": "twilight_forest.snbt",
-      "order_index": 13,
+      "order_index": 4,
       "icon": "twilightforest:magic_map",
       "mod_ids": [
         "twilight-forest",
@@ -1569,12 +1939,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1101000000",
       "name": "The Bumblezone",
       "filename": "bumblezone.snbt",
-      "order_index": 14,
+      "order_index": 5,
       "icon": "the_bumblezone:honey_bucket",
       "mod_ids": [
         "the-bumblezone"
@@ -1599,12 +1969,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1201000000",
       "name": "The Aether",
       "filename": "aether.snbt",
-      "order_index": 15,
+      "order_index": 6,
       "icon": "aether:book_of_lore",
       "mod_ids": [
         "aether"
@@ -1633,12 +2003,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1301000000",
       "name": "Aquamirae",
       "filename": "aquamirae.snbt",
-      "order_index": 16,
+      "order_index": 7,
       "icon": "aquamirae:logbook",
       "mod_ids": [
         "aquamirae",
@@ -1670,12 +2040,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1401000000",
       "name": "The Aurorian",
       "filename": "aurorian.snbt",
-      "order_index": 17,
+      "order_index": 8,
       "icon": "theaurorian:aurorian_portal_frame",
       "mod_ids": [
         "the-aurorian-unofficial-port"
@@ -1702,12 +2072,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1501000000",
       "name": "Eternal Starlight",
       "filename": "eternal_starlight.snbt",
-      "order_index": 18,
+      "order_index": 9,
       "icon": "eternal_starlight:orb_of_prophecy",
       "mod_ids": [
         "eternal-starlight"
@@ -1744,12 +2114,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1601000000",
       "name": "Dive Into the Abyss",
       "filename": "dive_into_the_abyss.snbt",
-      "order_index": 19,
+      "order_index": 10,
       "icon": "wardentools:abyss_diver",
       "mod_ids": [
         "dive-into-the-abyss"
@@ -1781,12 +2151,12 @@
       ]
     },
     {
-      "category": "Exploration & Combat",
+      "category": "Dimensions and Exploration",
       "group_id": "544D104000000000",
       "chapter_id": "544D8C1701000000",
       "name": "Voidscape",
       "filename": "voidscape.snbt",
-      "order_index": 20,
+      "order_index": 11,
       "icon": "voidscape:voidic_crystal",
       "mod_ids": [
         "voidscape"
@@ -1817,12 +2187,12 @@
       ]
     },
     {
-      "category": "Endgame",
-      "group_id": "544D105000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D205000100000",
       "name": "Draconic Evolution",
       "filename": "draconic_evolution.snbt",
-      "order_index": 0,
+      "order_index": 16,
       "icon": "draconicevolution:draconium_core",
       "mod_ids": [
         "draconic-evolution"
@@ -1864,12 +2234,12 @@
       ]
     },
     {
-      "category": "Endgame",
-      "group_id": "544D105000000000",
+      "category": "Major Magic Mods",
+      "group_id": "544D103000000000",
       "chapter_id": "544D205000200000",
       "name": "ProjectE",
       "filename": "projecte.snbt",
-      "order_index": 1,
+      "order_index": 12,
       "icon": "projecte:philosophers_stone",
       "mod_ids": [
         "projecte",
@@ -1925,12 +2295,12 @@
       ]
     },
     {
-      "category": "Endgame",
+      "category": "Substantial Magic",
       "group_id": "544D105000000000",
       "chapter_id": "544D205000300000",
       "name": "Replication",
       "filename": "replication.snbt",
-      "order_index": 2,
+      "order_index": 14,
       "icon": "replication:replicator",
       "mod_ids": [
         "replication"
@@ -1957,13 +2327,655 @@
           "A Little Power First"
         ]
       ]
+    },
+    {
+      "name": "Advanced",
+      "chapter_id": "544DC00100010000",
+      "filename": "advanced.snbt",
+      "subtitle": "Which infrastructure to build next, where to take it and when to stop.",
+      "mod_ids": [],
+      "guide_paths": [
+        [
+          "Map Out Your Infrastructure",
+          "Two Ways to Make More",
+          "Leave Room for the Circle",
+          "What to Make Renewable",
+          "Beyond the Dragon",
+          "Which Trophy Goes Where?",
+          "The Long Shift",
+          "What Chaos Actually Buys",
+          "A World You Can Rebuild"
+        ],
+        [
+          "Map Out Your Infrastructure",
+          "One Stack, One Destination"
+        ],
+        [
+          "Two Ways to Make More",
+          "A Copy Needs an Original"
+        ],
+        [
+          "Leave Room for the Circle",
+          "A Price in Twelve Parts"
+        ],
+        [
+          "The Long Shift",
+          "Tech Overview: Energy Without a Tech Pack"
+        ],
+        [
+          "What to Make Renewable",
+          "Our First Garden"
+        ],
+        [
+          "Which Trophy Goes Where?",
+          "Which eye did you bring?"
+        ]
+      ],
+      "group_id": "544D102000000000",
+      "category": "Progression",
+      "order_index": 2,
+      "overview_quest_id": "544D302000300001",
+      "overview_task_id": "544D402000300001",
+      "icon": "replication:memory_chip"
+    },
+    {
+      "name": "Farming & Gardening",
+      "chapter_id": "544DC00100020000",
+      "filename": "farming_gardening.snbt",
+      "subtitle": "Soil, irrigation, livestock and a flower that remembers a friend.",
+      "mod_ids": [
+        "lets-do-farm-and-charm",
+        "farming-for-blockheads",
+        "flowerary"
+      ],
+      "group_id": "544D106000000000",
+      "category": "So Much Room For Activities!",
+      "order_index": 2,
+      "guide_paths": [
+        [
+          "A Plot by the Door",
+          "A Second Harvest"
+        ],
+        [
+          "A Second Harvest",
+          "Four Corners of an Orchard"
+        ],
+        [
+          "A Plot by the Door",
+          "Two Lives of Soil"
+        ],
+        [
+          "Two Lives of Soil",
+          "Pump Before Planting"
+        ],
+        [
+          "Pump Before Planting",
+          "Rain in One Row"
+        ],
+        [
+          "Rain in One Row",
+          "A Cart That Sows"
+        ],
+        [
+          "A Plot by the Door",
+          "Visitors at the Trough"
+        ],
+        [
+          "Visitors at the Trough",
+          "Count Your Chickens"
+        ],
+        [
+          "Count Your Chickens",
+          "A Place for Each Pet"
+        ],
+        [
+          "A Plot by the Door",
+          "A Flower with Your Name"
+        ],
+        [
+          "A Flower with Your Name",
+          "The Garden Remembers"
+        ],
+        [
+          "The Garden Remembers",
+          "Send a Little Spring"
+        ],
+        [
+          "A Flower with Your Name",
+          "Flowers in the Margins"
+        ]
+      ],
+      "overview_quest_id": "544DE00500010001",
+      "overview_task_id": "544DE00500010002",
+      "icon": "farm_and_charm:barley_seeds",
+      "authored_positions": true
+    },
+    {
+      "name": "Gone Fishing",
+      "chapter_id": "544DC00100030000",
+      "filename": "gone_fishing.snbt",
+      "subtitle": "First catch, better tackle and places where water is scarce.",
+      "mod_ids": [
+        "aquaculture",
+        "aquaculture-delight",
+        "lava-fishing"
+      ],
+      "group_id": "544D106000000000",
+      "category": "So Much Room For Activities!",
+      "order_index": 5,
+      "guide_paths": [
+        [
+          "Aquaculture: Iron Rod",
+          "A Little Bell"
+        ],
+        [
+          "Catch a Cod",
+          "Inland Waters"
+        ],
+        [
+          "Aquaculture: Gold Rod",
+          "What Neptune Left"
+        ],
+        [
+          "Aquaculture: Iron Rod",
+          "The Hot Seat"
+        ],
+        [
+          "The Hot Seat",
+          "A Diamond Detour"
+        ],
+        [
+          "The Hot Seat",
+          "Into the Depths"
+        ]
+      ],
+      "overview_quest_id": "544D503000900000",
+      "overview_task_id": "544D803000900000",
+      "icon": "minecraft:fishing_rod",
+      "authored_positions": true
+    },
+    {
+      "name": "Comfy Living",
+      "chapter_id": "544DC00100040000",
+      "filename": "comfy_living.snbt",
+      "subtitle": "Turn a first shelter into a place to come home to.",
+      "mod_ids": [
+        "lets-do-furniture",
+        "rechiseled",
+        "crystalix"
+      ],
+      "group_id": "544D106000000000",
+      "category": "So Much Room For Activities!",
+      "order_index": 1,
+      "guide_paths": [
+        [
+          "One Window Facing Home",
+          "A Sample Wall"
+        ],
+        [
+          "A Sample Wall",
+          "Light through Crystalix"
+        ],
+        [
+          "One Window Facing Home",
+          "A Change of Clothes"
+        ],
+        [
+          "A Change of Clothes",
+          "A Yard for Practice"
+        ],
+        [
+          "One Window Facing Home",
+          "An Indoor Pond"
+        ],
+        [
+          "An Indoor Pond",
+          "A Warm Bath"
+        ],
+        [
+          "One Window Facing Home",
+          "The Afternoon Shift"
+        ]
+      ],
+      "overview_quest_id": "544DE00500330001",
+      "overview_task_id": "544DE00500330002",
+      "icon": "furniture:oak_shutter",
+      "authored_positions": true
+    },
+    {
+      "name": "Monster Hunting",
+      "chapter_id": "544DC00100050000",
+      "filename": "monster_hunting.snbt",
+      "subtitle": "Team tallies, personal purses. Open a family card for individual targets.",
+      "mod_ids": [
+        "creature-feature",
+        "mowzies-mobs",
+        "the-graveyard",
+        "born-in-chaos"
+      ],
+      "group_id": "544D106000000000",
+      "category": "So Much Room For Activities!",
+      "order_index": 6,
+      "guide_paths": [
+        [
+          "Terms of the Hunt",
+          "Zombies · 5"
+        ],
+        [
+          "Zombies · 5",
+          "Zombies · 10"
+        ],
+        [
+          "Zombies · 10",
+          "Zombies · 20"
+        ],
+        [
+          "Zombies · 20",
+          "Zombies · 50"
+        ],
+        [
+          "Zombies · 50",
+          "Zombies · 100"
+        ],
+        [
+          "Zombies · 100",
+          "Zombies · Every Kind"
+        ],
+        [
+          "Terms of the Hunt",
+          "Skeletons · 5"
+        ],
+        [
+          "Skeletons · 5",
+          "Skeletons · 10"
+        ],
+        [
+          "Skeletons · 10",
+          "Skeletons · 20"
+        ],
+        [
+          "Skeletons · 20",
+          "Skeletons · 50"
+        ],
+        [
+          "Skeletons · 50",
+          "Skeletons · 100"
+        ],
+        [
+          "Skeletons · 100",
+          "Skeletons · Every Kind"
+        ],
+        [
+          "Terms of the Hunt",
+          "Spiders · 5"
+        ],
+        [
+          "Spiders · 5",
+          "Spiders · 10"
+        ],
+        [
+          "Spiders · 10",
+          "Spiders · 20"
+        ],
+        [
+          "Spiders · 20",
+          "Spiders · 50"
+        ],
+        [
+          "Spiders · 50",
+          "Spiders · 100"
+        ],
+        [
+          "Spiders · 100",
+          "Spiders · Every Kind"
+        ],
+        [
+          "Terms of the Hunt",
+          "Creepers · 5"
+        ],
+        [
+          "Creepers · 5",
+          "Creepers · 10"
+        ],
+        [
+          "Creepers · 10",
+          "Creepers · 20"
+        ],
+        [
+          "Creepers · 20",
+          "Creepers · 50"
+        ],
+        [
+          "Creepers · 50",
+          "Creepers · 100"
+        ],
+        [
+          "Creepers · 100",
+          "Creepers · Every Kind"
+        ],
+        [
+          "Terms of the Hunt",
+          "Face the Other Way"
+        ],
+        [
+          "Face the Other Way",
+          "A Canary’s Warning"
+        ],
+        [
+          "Terms of the Hunt",
+          "The Axe Comes Down"
+        ],
+        [
+          "The Axe Comes Down",
+          "A Pick for a Chase"
+        ],
+        [
+          "Terms of the Hunt",
+          "Below the Headstones"
+        ],
+        [
+          "Below the Headstones",
+          "A Prison, Still Occupied"
+        ],
+        [
+          "Terms of the Hunt",
+          "A Sound in the Dark"
+        ],
+        [
+          "A Sound in the Dark",
+          "Something for the Smell"
+        ]
+      ],
+      "overview_quest_id": "544DE00200010001",
+      "overview_task_id": "544DE00200010002",
+      "icon": "minecraft:iron_sword",
+      "authored_positions": true
+    },
+    {
+      "name": "Dungeons & Ruins",
+      "chapter_id": "544DC00100060000",
+      "filename": "dungeons_ruins.snbt",
+      "subtitle": "A safe way into the ruins and a marked road home.",
+      "mod_ids": [
+        "dungeon-crawl",
+        "yungs-better-dungeons",
+        "yungs-better-mineshafts",
+        "lootr"
+      ],
+      "group_id": "544D104000000000",
+      "category": "Dimensions and Exploration",
+      "order_index": 0,
+      "guide_paths": [
+        [
+          "A Line Back to Daylight",
+          "The Stair in the House"
+        ],
+        [
+          "The Stair in the House",
+          "The Room Behind the Room"
+        ],
+        [
+          "The Room Behind the Room",
+          "Take One Landing"
+        ],
+        [
+          "Take One Landing",
+          "Somebody Else’s Treasure"
+        ],
+        [
+          "A Line Back to Daylight",
+          "Follow the Rails"
+        ],
+        [
+          "Follow the Rails",
+          "Look Under Your Feet"
+        ],
+        [
+          "A Line Back to Daylight",
+          "Across the Marsh"
+        ],
+        [
+          "Across the Marsh",
+          "A Door Underwater"
+        ],
+        [
+          "A Door Underwater",
+          "Three Roads Beyond"
+        ]
+      ],
+      "overview_quest_id": "544DE00400040001",
+      "overview_task_id": "544DE00400040002",
+      "icon": "minecraft:map",
+      "authored_positions": true
+    },
+    {
+      "name": "Inkbound",
+      "chapter_id": "544DC00100070000",
+      "filename": "inkbound.snbt",
+      "subtitle": "Write an Age, test its return route and build a working library.",
+      "mod_ids": [
+        "inkbound"
+      ],
+      "group_id": "544D103000000000",
+      "category": "Major Magic Mods",
+      "order_index": 22,
+      "guide_paths": [
+        [
+          "A World in the Margins",
+          "Never Run Out of Ink"
+        ],
+        [
+          "Never Run Out of Ink",
+          "Write the Way Home"
+        ],
+        [
+          "Write the Way Home",
+          "A Bookmark at Home"
+        ],
+        [
+          "A Bookmark at Home",
+          "Five Pages of Summer"
+        ],
+        [
+          "Five Pages of Summer",
+          "The Sentence on the Desk"
+        ],
+        [
+          "The Sentence on the Desk",
+          "Bind Your First Age"
+        ],
+        [
+          "Bind Your First Age",
+          "The First Round Trip"
+        ],
+        [
+          "The First Round Trip",
+          "If You Lose the Book"
+        ],
+        [
+          "The First Round Trip",
+          "A Library in Ruins"
+        ],
+        [
+          "A Library in Ruins",
+          "The Archivist Next Door"
+        ],
+        [
+          "Five Pages of Summer",
+          "Keep the Original"
+        ],
+        [
+          "The Sentence on the Desk",
+          "What the Margin Costs"
+        ],
+        [
+          "What the Margin Costs",
+          "A Sky of Your Own"
+        ],
+        [
+          "A Sky of Your Own",
+          "Borrow a Landscape"
+        ],
+        [
+          "A Bookmark at Home",
+          "A Book That Follows"
+        ],
+        [
+          "A Book That Follows",
+          "A Door for Two"
+        ],
+        [
+          "A Door for Two",
+          "The Atlas Stays Here"
+        ]
+      ],
+      "overview_quest_id": "544DE00400180001",
+      "overview_task_id": "544DE00400180002",
+      "icon": "inkbound:field_guide",
+      "authored_positions": true
+    },
+    {
+      "name": "Master Angler",
+      "chapter_id": "544DC00100080000",
+      "filename": "master_angler.snbt",
+      "subtitle": "First cast to catch journal. Start the collection at the water’s edge.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 0,
+      "guide_paths": [
+        [
+          "A Ripple at Dawn",
+          "The Catch Book"
+        ]
+      ],
+      "overview_quest_id": "544DE00200020001",
+      "overview_task_id": "544DE00200020002",
+      "icon": "minecraft:fishing_rod",
+      "authored_positions": true
+    },
+    {
+      "name": "The Grand Feast",
+      "chapter_id": "544DC00100090000",
+      "filename": "the_grand_feast.snbt",
+      "subtitle": "One bite at a time, from vanilla meals to shared feasts.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 1,
+      "guide_paths": [
+        [
+          "The Long Table",
+          "Save Someone a Seat"
+        ]
+      ],
+      "overview_quest_id": "544DE00200040001",
+      "overview_task_id": "544DE00200040002",
+      "icon": "minecraft:rabbit_stew",
+      "authored_positions": true
+    },
+    {
+      "name": "The Menagerie",
+      "chapter_id": "544DC001000A0000",
+      "filename": "the_menagerie.snbt",
+      "subtitle": "Track different species, then compare the hunting board.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 2,
+      "guide_paths": [
+        [
+          "A First Entry",
+          "More Than One Night"
+        ]
+      ],
+      "overview_quest_id": "544DE00200060001",
+      "overview_task_id": "544DE00200060002",
+      "icon": "minecraft:wooden_sword",
+      "authored_positions": true
+    },
+    {
+      "name": "Boss Hunter",
+      "chapter_id": "544DC001000B0000",
+      "filename": "boss_hunter.snbt",
+      "subtitle": "Keep a record of finished fights and the roads to them.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 3,
+      "guide_paths": [
+        [
+          "A Roof of Stone",
+          "The Names on the Doors"
+        ]
+      ],
+      "overview_quest_id": "544DE00200080001",
+      "overview_task_id": "544DE00200080002",
+      "icon": "minecraft:nether_star",
+      "authored_positions": true
+    },
+    {
+      "name": "World Traveller",
+      "chapter_id": "544DC001000C0000",
+      "filename": "world_traveller.snbt",
+      "subtitle": "Visit the biomes on foot. Record the way home.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 4,
+      "guide_paths": [
+        [
+          "An Atlas in Boots",
+          "The Way Back"
+        ]
+      ],
+      "overview_quest_id": "544DE002000A0001",
+      "overview_task_id": "544DE002000A0002",
+      "icon": "minecraft:leather_boots",
+      "authored_positions": true
+    },
+    {
+      "name": "Treasure Hunter",
+      "chapter_id": "544DC001000D0000",
+      "filename": "treasure_hunter.snbt",
+      "subtitle": "Find, identify and exhibit treasures.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 5,
+      "guide_paths": [
+        [
+          "Find a First Artifact",
+          "Keep the Label"
+        ]
+      ],
+      "overview_quest_id": "544DE002000C0001",
+      "overview_task_id": "544DE002000C0002",
+      "icon": "minecraft:brush",
+      "authored_positions": true
+    },
+    {
+      "name": "Too Much Magic",
+      "chapter_id": "544DC001000E0000",
+      "filename": "too_much_magic.snbt",
+      "subtitle": "Keep your own record across all six collections.",
+      "mod_ids": [],
+      "group_id": "544D107000000000",
+      "category": "Challenges",
+      "order_index": 6,
+      "guide_paths": [
+        [
+          "A Place at My Table",
+          "Bring a Friend Home"
+        ]
+      ],
+      "overview_quest_id": "544DE002000E0001",
+      "overview_task_id": "544DE002000E0002",
+      "icon": "minecraft:written_book",
+      "authored_positions": true
     }
   ],
   "walkthroughs": {
-    "Road to the Endgame": {
-      "count": 43,
-      "subtitle": "Follow the central route. Supplies above, optional sales below. Pick the magic that suits you."
-    },
     "Replication": {
       "count": 16,
       "subtitle": "Turn spare materials into a pattern library and print your first order."
@@ -2055,6 +3067,14 @@
     "Deeper and Darker": {
       "count": 30,
       "subtitle": "Through the Ancient City and home again"
+    },
+    "Basic": {
+      "count": 34,
+      "subtitle": "Gather supplies and try a school. The lower lanes hold sixteen sales contracts."
+    },
+    "Advanced": {
+      "subtitle": "Which infrastructure to build next, where to take it and when to stop.",
+      "count": 9
     }
   }
 }

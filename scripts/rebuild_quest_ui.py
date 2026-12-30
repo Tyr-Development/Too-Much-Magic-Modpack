@@ -70,6 +70,7 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Information", "Your First Bag", -12, 2)
     put("Information", "Playing Together", -8, 2)
     put("Information", "A Dangerous World", -4, 2)
+    put("Information", "When the Moon Goes Out", 4, 6)
     put("Information", "Food and Physiology", 0, 2)
     put("Information", "Put me in Coach!", 6, -4)
     put("Information", "I'm ready to play!", 6, 0)
@@ -82,111 +83,10 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Information", "Find an Everyday Magical Shortcut", -4, 6)
     put("Information", "The Rest of the Pack Is Yours", 0, 8)
     put("Information", "Take Your Magic Into the World", -4, 10)
-    put("Gateways to Eternity", "Five Waves of Slime", 0, 0)
-    put("Vanilla", "Punch a Tree", -12, 0)
-    put("Vanilla", "Make a Crafting Table", -8, 0)
-    put("Vanilla", "Wooden Materials", -12, -5)
-    put("Vanilla", "Gather Stone", -4, 0)
-    put("Vanilla", "Stone Materials", -8, -5)
-    put("Vanilla", "A Place for Your Things", -8, 5)
-    put("Vanilla", "Light the Furnace", 0, 5)
-    put("Vanilla", "Find Your First Iron", 0, 0)
-    put("Vanilla", "Iron Materials", 0, -5)
-    put("Vanilla", "A Little Protection", 4, 0)
-    put("Vanilla", "Begin a Library", -4, 5)
-    put("Vanilla", "Build a Bookshelf", -4, 9)
-    put("Vanilla", "Diamond", 5, -5)
-
-    # The central index links independent reference branches.
-    tips = [
-        ("Tips & Tricks Index", 0, 0),
-        ("Identify Blocks with Jade", -8, -4),
-        ("Sort Your Inventory", -4, 0),
-        ("Use Crafting Tweaks", -8, 0),
-        ("Search the Controls Screen", 4, -4),
-        ("Gather Your Guidebooks", -4, -4),
-        ("Claim Your Base", -4, 4),
-        ("Understand Lootr Chests", 8, 0),
-        ("Plan for Death", 12, 0),
-        ("Search Biomes", 4, 0),
-        ("Resolve Recipe Conflicts", -12, 0),
-        ("Understand Character Growth", 4, 4),
-        ("Zoom and Overlay Controls", 4, -8),
-        ("Smelt Without Fuel: Scriptor Lectern", -4, 8),
-        ("Double Raw Ore: Occultism or Mahou?", -8, 8),
-        ("Need Early Flight? Compare Brooms", 4, 8),
-        ("Vengeance Pickaxe: Fortune with a Price", 8, 8),
-        ("Comforts: Sleep Away from Home", 12, 4),
-        ("AppleSkin: Know When to Eat", -20, -4),
-        ("Where Do Ores and Villager Trades Come From?", -16, -4),
-        ("Read Enchantments and Detailed Tooltips", -12, -4),
-        ("Quiet the World with Extreme Sound Muffler", 8, -8),
-        ("Use KeySets and KeyBind Bundles", 8, -4),
-        ("TrashSlot: Delete Only What You Mean To", -16, 0),
-        ("Harvest with Ease", -16, 4),
-        ("TreeChop and Leaves Be Gone", -12, 4),
-        ("What Does Smart Keep Inventory Protect?", 16, 0),
-        ("Prefab: A Head Start on Housing", -8, 4),
-        ("Browse Better Advancements", 8, 4),
-        ("Keep Controls Across Updates", 12, -4),
-    ]
-    for title, x, y in tips:
-        put("Tips & Tricks", title, x, y)
-
-    food = [
-        ("Food & Fishing Index", -4, 1),
-        ("Start with Seeds", 0, -7),
-        ("Prepare a Field", 3, -7),
-        ("Bring in the Wheat", 6, -7),
-        ("A Patch of Sugar Cane", 0, -3),
-        ("Pam's HarvestCraft: Starfruit", 3, -3),
-        ("Find the Seed Market", 6, -3),
-        ("Raise a Chicken Dinner", 0, 1),
-        ("Gather Eggs", 0, 5),
-        ("Fresh Milk", 3, 5),
-        ("Light a Campfire", 6, 1),
-        ("Pam's HarvestCraft: Fried Chicken", 3, 1),
-        ("Farmer's Delight: Cutting Board", 9, -7),
-        ("Farmer's Delight: Cooking Pot", 12, -7),
-        ("Cooking for Blockheads: Cooking Table", 15, -7),
-        ("Cooking for Blockheads: Oven", 18, -7),
-        ("Ready Your Fishing Rod", 0, 11),
-        ("Catch a Cod", 3, 8),
-        ("Catch a Salmon", 3, 14),
-        ("Aquaculture: Iron Rod", 3, 11),
-        ("Aquaculture: Gold Rod", 6, 11),
-        ("Aquaculture: Neptunium Rod", 9, 11),
-    ]
-    for title, x, y in food:
-        put("Food & Fishing", title, x, y)
-
-    alcohol = [
-        ("Welcome to the Magic of Alcohol", 0, 0),
-        ("Read the Brewer's In-Game Reference", 3, 0),
-        ("Build a Keg", 6, 0),
-        ("Make Your Serving Tankards", 9, 0),
-        ("Prime the Keg and Read Its Temperature", 12, 0),
-        ("First Brew: Beer", 15, 0),
-        ("A Honey Mead Batch", 15, 4),
-        ("A Keg Makes Food, Too", 15, 8),
-        ("Transfer a Full Keg", 18, 4),
-        ("Cocktails Delight: Learn the Two Workflows", 3, 6),
-        ("Ferment White Rum", 6, 6),
-        ("Mix a Drink and Check Its Side Effects", 9, 6),
-        ("The Piña Colada Ingredient Puzzle", 12, 6),
-        ("Find Coconuts and Palm Wood", 3, 12),
-        ("Construct a Palm Bar", 6, 12),
-        ("Build a Mini Fridge for Ice", 9, 12),
-        ("Serve a Coconut Cocktail", 12, 12),
-        ("Place, Sip, and Compare Effects", 15, 12),
-        ("Open the Beach Bungalow", 18, 12),
-    ]
-    for title, x, y in alcohol:
-        put("Alcohol is Magic", title, x, y)
-
-    # The compatibility hub shows alternatives, never an order of transformation.
+    # The authored maps keep coordinates beside the matching title and icon.
+    mapped = {c["name"] for c in SPEC["chapters"] if c.get("authored_positions")}
     for row in AUTHOR["quests"]:
-        if row["chapter"] == "Skills & Factions":
+        if row["chapter"] in mapped:
             put(row["chapter"], row["title"], *row["position"])
     tech = "A Sufficiently Advanced Magic"
     put(tech, "A Little Power First", 0, 0)
@@ -230,11 +130,9 @@ SUBTITLE = {
     "Theurgy": "Hermetica, alchemical vessels, Niter, Reformation, and mercurial logistics.",
     **{name: spec["subtitle"] for name, spec in WALKTHROUGHS.items()},
     "Information": "Getting Started • Supplies above, first magic below. Two optional checkmarks on the right end Newbie mode.",
-    "Vanilla": "Optional survival tutorial • Find one diamond to qualify for Graduation in Information.",
+    **{c["name"]: c["subtitle"] for c in SPEC["chapters"] if c.get("subtitle")},
     "Tips & Tricks": "Guides, controls, crafting, survival comfort and useful magical shortcuts.",
-    "Food & Fishing": "Farming, fishing, food preparation and modular kitchens.",
-    "Alcohol is Magic": "Fermentation, cocktails, tropical bars and beverage effects.",
-    "Skills & Factions": "Compare Core, professions, transformations and Improvable Skills.",
+    "Alcohol is Magic": "Start with a keg, a brewery or a tea kettle. Finish with a round for the table.",
     "A Sufficiently Advanced Magic": "Name your first computer, store power and rehearse a full reactor shutdown.",
 }
 
@@ -288,7 +186,7 @@ def rewrite_quest_block(block: str, id_to_chapter: dict, positions: dict) -> tup
         if item is None or not isinstance(item.get("description"), str):
             raise ValueError(f"Missing authored quest description: {chapter} / {title}")
         block = apply_icon(block, item["icon"], "\t\t\t")
-        description = item["description"].split("\n\n") if chapter in WALKTHROUGHS or chapter in {"Information", "Vanilla", "Friendship is Magic", "Scriptor Magicae"} else [item["description"]]
+        description = item["description"].split("\n\n") if chapter not in {"Theurgy", "Ars Nouveau"} else [item["description"]]
     else:
         title = "Chapter Overview"
         description = [
@@ -427,6 +325,26 @@ def main() -> None:
     # Custom task titles must be emitted into the FTB localization table.
     task_translations = ['\ttask.544D4D1200000001.title: "Any Log or Stem"']
     task_translations += [f'\ttask.{companion_ids["quests"][n["key"]]["task_id"]}.title: {q(n["task_label"])}' for n in companion["quests"]]
+    # KillTask normally displays the raw tag name. Distinguish equally named
+    # variants on the family cards and keep the cumulative total visible.
+    for row in RESOLVED["quests"]:
+        goal = row["criterion"]
+        if goal["type"] == "killtag":
+            label = f"Defeat {goal['count']} {goal['id']} of any listed kind"
+            task_translations.append(f'\ttask.{row["task_id"]}.title: {q(label)}')
+        elif goal["type"] == "coverage":
+            for tid, entity in zip(row["task_ids"], goal["entities"], strict=True):
+                provider, species = entity.split(":")
+                if species not in {"decaying_zombie", "zombie_clown", "skeleton_thrasher", "rising_zombie"}:
+                    continue
+                if provider == "minecraft":
+                    continue
+                source = {"born_in_chaos_v1": "Born in Chaos", "twilightforest": "Twilight Forest",
+                          "creaturefeature": "Creature Feature", "creeperoverhaul": "Creeper Overhaul",
+                          "theaurorian": "The Aurorian", "irons_spellbooks": "Iron’s Spells",
+                          "dungeonsdelight": "Dungeon’s Delight"}.get(provider, provider.replace("_", " ").title())
+                label = species.replace("_", " ").title() + " · " + source
+                task_translations.append(f'\ttask.{tid}.title: {q(label)}')
     task_translations += [
         '\ttask.544D801000400000.title: "Any Plank"',
         '\ttask.544D801000600000.title: "One Stone Tool Material"',
@@ -473,7 +391,7 @@ def main() -> None:
         json.dumps(ledger, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"PASS: generated one FTB Quests en_us.snbt for {len(SPEC['chapters'])} chapters; {len(seen)} named quests, {intro_count} authored")
     print("PASS: quest, task and reward IDs preserved; inline title/description/undefined removed")
-    print("PASS: new chapter layouts, five labeled groups, packwiz hash chain updated")
+    print("PASS: new chapter layouts, seven labeled groups, packwiz hash chain updated")
 
 
 if __name__ == "__main__":

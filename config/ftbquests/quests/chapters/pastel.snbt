@@ -17,7 +17,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 15
+	order_index: 10
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -27,7 +27,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D903001000001", type: "xp", xp: 2 }
-				{ id: "544DA03001000002", type: "item", item: { id: "minecraft:dandelion", count: 1 }, count: 5 }
+				{ id: "544DA03001000002", type: "item", item: { id: "pastel:amethyst_powder", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
@@ -91,7 +91,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0F05000005", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0F06000005", type: "item", item: { id: "minecraft:smooth_basalt", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0F06000005", type: "item", item: { id: "pastel:blue_pigment", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [

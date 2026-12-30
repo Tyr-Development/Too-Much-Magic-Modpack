@@ -1,0 +1,48 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "too_much_magic"
+	group: "544D107000000000"
+	icon: { id: "minecraft:written_book" }
+	id: "544DC001000E0000"
+	images: [
+		{ id: "564DE002000F0001", image: "#62C4F0", order: 1, x: 2.0857d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE002000F0001", hover: ["Open Bring a Friend Home"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 2.0d, y: 0.0d, width: 10.7d, height: 10.7d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/writable_book.png", x: 0.0d, y: -3.0d, width: 2.4d, height: 2.4d, position_locked: true }
+	]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544DE002000E0001"
+			icon: { id: "minecraft:written_book" }
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE002000E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE002000E0004", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE002000E0002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE002000F0001"
+			icon: { id: "minecraft:campfire" }
+			optional: true
+			rewards: [
+				{ id: "544DE002000F0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE002000F0004", type: "item", item: { id: "minecraft:lantern", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544DE002000F0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

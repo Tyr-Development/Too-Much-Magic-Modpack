@@ -27,6 +27,7 @@
 		{ id: "584D303000F00001", image: "#62C4F0", order: 1, x: -12.0000d, y: 10.6286d, width: 4.4133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D303000F00001", hover: ["Open What the Grass Conceals"] },
 		{ id: "584D303001400001", image: "#62C4F0", order: 1, x: -9.8971d, y: 10.6286d, width: 5.6855d, height: 0.15d, rotation: 51.3402d, position_locked: true, click_action: "open_quest:544D303001400001", hover: ["Open The Words We Lost"] },
 		{ id: "584D302000400001", image: "#62C4F0", order: 1, x: 0.0000d, y: -8.5000d, width: 4.7133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D302000400001", hover: ["Open Where Your Experience Goes"] },
+		{ id: "564DE00700040001", image: "#62C4F0", order: 1, x: 0.0000d, y: 4.0000d, width: 9.1969d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00700040001", hover: ["Open When the Moon Goes Out"] },
 		{ image: "minecraft:textures/item/bread.png", x: -16.0d, y: -11.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/book.png", x: -16.0d, y: -2.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/amethyst_shard.png", x: -16.0d, y: 8.0d, width: 2.5d, height: 2.5d },
@@ -59,6 +60,39 @@
 			y: -6.0d
 		}
 		{
+			id: "544D301000110001"
+			icon: { id: "minecraft:lever" }
+			optional: true
+			rewards: [
+				{ id: "544D601000110001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D701000110001", type: "item", item: { id: "minecraft:stone_button", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D401000110001", type: "checkmark" }
+			]
+			x: -4.0d
+			y: -11.0d
+		}
+		{
+			id: "544D309000100001"
+			icon: { id: "prefab:item_house" }
+			optional: true
+			shape: "octagon"
+			size: 1.6d
+			dependencies: ["544D820100000009", "544D82010000000A", "544D504001400000"]
+			dependency_requirement: "one_completed"
+			rewards: [
+				{ id: "544D609000100001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D709000100001", type: "command", command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "prefab:item_house" } }
+				{ id: "544D7A0000000001", type: "choice", table_id: 6074645612811255810L, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D409000100001", type: "checkmark" }
+			]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
 			id: "544D502000200000"
 			icon: { id: "minecraft:iron_ingot" }
 			optional: true
@@ -71,6 +105,127 @@
 			]
 			x: -8.0d
 			y: -6.0d
+		}
+		{
+			id: "544D502000800000"
+			icon: { id: "minecraft:gold_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544D602000800001", type: "xp", xp: 5, team_reward: false }
+				{ id: "544D702000800002", type: "item", item: { id: "furniture:oak_cabinet", count: 1 }, count: 1, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D802000800000", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "544D502001000000"
+			icon: { id: "minecraft:emerald" }
+			optional: true
+			rewards: [
+				{ id: "544D602001000001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D702001000002", type: "item", item: { id: "farmersdelight:yellow_hanging_canvas_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D802001000000", type: "checkmark" }
+			]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			id: "544D501000D00000"
+			icon: { id: "ars_nouveau:novice_spell_book" }
+			optional: true
+			shape: "hexagon"
+			size: 1.6d
+			rewards: [
+				{ id: "544D601000D00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701000D00002", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000D00000", type: "checkmark" }
+			]
+			x: -12.0d
+			y: 8.0d
+		}
+		{
+			id: "544D501000E00000"
+			icon: { id: "ars_nouveau:glyph_break" }
+			optional: true
+			dependencies: ["544D501000F00000"]
+			rewards: [
+				{ id: "544D601000E00001", type: "xp", xp: 20, team_reward: false }
+				{ id: "544D701000E00002", type: "item", item: { id: "farmersdelight:lime_canvas_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000E00000", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			id: "544D501000F00000"
+			icon: { id: "ars_nouveau:glyph_light" }
+			optional: true
+			dependencies: ["544D501000D00000"]
+			rewards: [
+				{ id: "544D601000F00001", type: "xp", xp: 30, team_reward: false }
+				{ id: "544D701000F00002", type: "item", item: { id: "furniture:lamp_yellow", count: 1 }, count: 2, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801000F00000", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			id: "544D501001100000"
+			icon: { id: "minecraft:spyglass" }
+			optional: true
+			dependencies: ["544D501000F00000"]
+			rewards: [
+				{ id: "544D601001100001", type: "xp", xp: 25, team_reward: false }
+				{ id: "544D701001100002", type: "item", item: { id: "farmersdelight:grilled_salmon", count: 1 }, count: 3, team_reward: false }
+			]
+			tasks: [
+				{ id: "544D801001100000", type: "checkmark" }
+			]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			id: "544D501001200000"
+			icon: { id: "minecraft:compass" }
+			optional: true
+			dependencies: ["544D501000F00000"]
+			rewards: [
+				{ id: "544D601001200001", type: "xp", xp: 30, team_reward: false }
+				{ id: "544D701001200002", type: "item", item: { id: "furniture:explorers_box", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.5d
+			tasks: [
+				{ id: "544D801001200000", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "544D502001500000"
+			icon: { id: "akashictome:tome" }
+			optional: true
+			shape: "gear"
+			size: 1.6d
+			rewards: [
+				{ id: "544D602001500001", type: "xp", xp: 10, team_reward: false }
+				{ id: "544D702001500002", type: "command", command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "akashictome:tome" } }
+			]
+			tasks: [
+				{ id: "544D802001500000", type: "checkmark" }
+			]
+			x: -12.0d
+			y: -11.0d
 		}
 		{
 			id: "544D820100000001"
@@ -115,20 +270,6 @@
 			y: -2.0d
 		}
 		{
-			id: "544D502001000000"
-			icon: { id: "minecraft:emerald" }
-			optional: true
-			rewards: [
-				{ id: "544D602001000001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D702001000002", type: "item", item: { id: "farmersdelight:yellow_hanging_canvas_sign", count: 1 }, count: 2, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D802001000000", type: "checkmark" }
-			]
-			x: -8.0d
-			y: -2.0d
-		}
-		{
 			id: "544D820100000004"
 			icon: { id: "bountiful:bountyboard" }
 			optional: true
@@ -140,20 +281,6 @@
 				{ id: "544D820200000004", type: "checkmark" }
 			]
 			x: -4.0d
-			y: -2.0d
-		}
-		{
-			id: "544D502000800000"
-			icon: { id: "minecraft:gold_ingot" }
-			optional: true
-			rewards: [
-				{ id: "544D602000800001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D702000800002", type: "item", item: { id: "furniture:oak_cabinet", count: 1 }, count: 1, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D802000800000", type: "checkmark" }
-			]
-			x: 0.0d
 			y: -2.0d
 		}
 		{
@@ -246,41 +373,6 @@
 			y: 0.0d
 		}
 		{
-			id: "544D309000100001"
-			icon: { id: "prefab:item_house" }
-			optional: true
-			shape: "octagon"
-			size: 1.6d
-			dependencies: ["544D820100000009", "544D82010000000A", "544D504001400000"]
-			dependency_requirement: "one_completed"
-			rewards: [
-				{ id: "544D609000100001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D709000100001", type: "command", command: "tmmnewbie admin graduate {p}", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "prefab:item_house" } }
-				{ id: "544D7A0000000001", type: "choice", table_id: 6074645612811255810L, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D409000100001", type: "checkmark" }
-			]
-			x: 11.0d
-			y: -2.0d
-		}
-		{
-			id: "544D502001500000"
-			icon: { id: "akashictome:tome" }
-			optional: true
-			shape: "gear"
-			size: 1.6d
-			rewards: [
-				{ id: "544D602001500001", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D702001500002", type: "command", command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false, exclude_from_claim_all: true, icon: { id: "akashictome:tome" } }
-			]
-			tasks: [
-				{ id: "544D802001500000", type: "checkmark" }
-			]
-			x: -12.0d
-			y: -11.0d
-		}
-		{
 			id: "544D82010000000B"
 			icon: { id: "comforts:sleeping_bag_blue" }
 			optional: true
@@ -295,95 +387,18 @@
 			y: -11.0d
 		}
 		{
-			id: "544D301000110001"
-			icon: { id: "minecraft:lever" }
+			id: "544DE00700040001"
+			icon: { id: "minecraft:lantern" }
 			optional: true
 			rewards: [
-				{ id: "544D601000110001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D701000110001", type: "item", item: { id: "minecraft:stone_button", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DE00700040003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE00700040004", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8, team_reward: false }
 			]
 			tasks: [
-				{ id: "544D401000110001", type: "checkmark" }
+				{ id: "544DE00700040002", type: "checkmark" }
 			]
-			x: -4.0d
-			y: -11.0d
-		}
-		{
-			id: "544D501000D00000"
-			icon: { id: "ars_nouveau:novice_spell_book" }
-			optional: true
-			shape: "hexagon"
-			size: 1.6d
-			rewards: [
-				{ id: "544D601000D00001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701000D00002", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D801000D00000", type: "checkmark" }
-			]
-			x: -12.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501000E00000"
-			icon: { id: "ars_nouveau:glyph_break" }
-			optional: true
-			dependencies: ["544D501000F00000"]
-			rewards: [
-				{ id: "544D601000E00001", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D701000E00002", type: "item", item: { id: "farmersdelight:lime_canvas_sign", count: 1 }, count: 2, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D801000E00000", type: "checkmark" }
-			]
-			x: -4.0d
+			x: 4.0d
 			y: 6.0d
-		}
-		{
-			id: "544D501000F00000"
-			icon: { id: "ars_nouveau:glyph_light" }
-			optional: true
-			dependencies: ["544D501000D00000"]
-			rewards: [
-				{ id: "544D601000F00001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D701000F00002", type: "item", item: { id: "furniture:lamp_yellow", count: 1 }, count: 2, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D801000F00000", type: "checkmark" }
-			]
-			x: -8.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501001200000"
-			icon: { id: "minecraft:compass" }
-			optional: true
-			dependencies: ["544D501000F00000"]
-			rewards: [
-				{ id: "544D601001200001", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D701001200002", type: "item", item: { id: "furniture:explorers_box", count: 1 }, count: 1, team_reward: false }
-			]
-			size: 1.5d
-			tasks: [
-				{ id: "544D801001200000", type: "checkmark" }
-			]
-			x: 0.0d
-			y: 8.0d
-		}
-		{
-			id: "544D501001100000"
-			icon: { id: "minecraft:spyglass" }
-			optional: true
-			dependencies: ["544D501000F00000"]
-			rewards: [
-				{ id: "544D601001100001", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D701001100002", type: "item", item: { id: "farmersdelight:grilled_salmon", count: 1 }, count: 3, team_reward: false }
-			]
-			tasks: [
-				{ id: "544D801001100000", type: "checkmark" }
-			]
-			x: -4.0d
-			y: 10.0d
 		}
 	]
 }

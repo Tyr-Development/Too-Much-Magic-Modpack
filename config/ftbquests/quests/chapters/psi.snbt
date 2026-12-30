@@ -17,7 +17,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 17
+	order_index: 13
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -139,7 +139,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C1105000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C1106000008", type: "item", item: { id: "minecraft:quartz", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C1106000008", type: "item", item: { id: "psi:cad_colorizer_empty", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C110500000C", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C110600000C", type: "item", item: { id: "minecraft:light_gray_concrete", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C110600000C", type: "item", item: { id: "psi:cad_colorizer_psi", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -235,7 +235,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C110500000E", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C110600000E", type: "item", item: { id: "minecraft:ender_eye", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C110600000E", type: "item", item: { id: "psi:cad_colorizer_rainbow", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [

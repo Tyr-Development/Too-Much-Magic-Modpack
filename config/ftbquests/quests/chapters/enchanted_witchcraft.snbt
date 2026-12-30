@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "enchanted_witchcraft"
-	group: "544D103000000000"
+	group: "544D105000000000"
 	icon: { id: "enchanted:witch_oven" }
 	id: "544D203000500000"
 	images: [
@@ -17,7 +17,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 4
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -139,7 +139,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0405000008", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0406000008", type: "item", item: { id: "minecraft:hay_block", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0406000008", type: "item", item: { id: "enchanted:soft_clay_jar", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -155,7 +155,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0405000009", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0406000009", type: "item", item: { id: "minecraft:light_gray_carpet", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7C0406000009", type: "item", item: { id: "enchanted:garlic", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -171,7 +171,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C040500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C040600000A", type: "item", item: { id: "minecraft:brown_wool", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C040600000A", type: "item", item: { id: "enchanted:clay_jar", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -187,7 +187,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C040500000B", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C040600000B", type: "item", item: { id: "minecraft:oak_trapdoor", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C040600000B", type: "item", item: { id: "enchanted:belladonna_seeds", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -203,7 +203,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C040500000C", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C040600000C", type: "item", item: { id: "minecraft:crimson_sign", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C040600000C", type: "item", item: { id: "enchanted:snowbell_seeds", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -219,7 +219,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C040500000D", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C040600000D", type: "item", item: { id: "minecraft:magenta_glazed_terracotta", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7C040600000D", type: "item", item: { id: "enchanted:water_artichoke_seeds", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [

@@ -22,7 +22,7 @@
 			position_locked: true
 		}
 	]
-	order_index: 14
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,7 +32,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1105000001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1106000001", type: "item", item: { id: "minecraft:allium", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D8C1106000001", type: "item", item: { id: "the_bumblezone:bee_bread", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -267,7 +267,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C1105000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1106000010", type: "item", item: { id: "minecraft:flint", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D8C1106000010", type: "item", item: { id: "the_bumblezone:bee_soup", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [

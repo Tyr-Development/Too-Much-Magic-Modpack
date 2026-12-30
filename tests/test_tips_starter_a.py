@@ -24,12 +24,13 @@ class TipsStarterA(unittest.TestCase):
                     if q["chapter"] == "Tips & Tricks"]
         resolved = [q for q in load("manifest/quest_content_resolved.json")["quests"]
                     if q["chapter"] == "Tips & Tricks"]
-        self.assertEqual(len(authored), 30)
-        self.assertEqual(len(resolved), 30)
-        self.assertEqual(len({q["title"] for q in authored}), 30)
-        self.assertTrue(all(q["criterion"]["type"] == "checkmark" and q["optional"]
-                            and not q.get("depends") for q in authored))
-        self.assertEqual(len({q["quest_id"] for q in resolved}), 30)
+        self.assertEqual(len(authored), 35)
+        self.assertEqual(len(resolved), 35)
+        self.assertEqual(len({q["title"] for q in authored}), 35)
+        self.assertTrue(all(q["optional"] and not q.get("depends") for q in authored))
+        self.assertEqual([(q["title"], q["criterion"]) for q in authored if q["criterion"]["type"] != "checkmark"],
+                         [("CobbleGen Galore", {"type": "item", "id": "cobblegengalore:block_gen_stone", "count": 1})])
+        self.assertEqual(len({q["quest_id"] for q in resolved}), 35)
         kit = next(q for q in load("manifest/quest_content_resolved.json")["quests"]
                    if q["quest_id"] == STARTER_ID)
         self.assertEqual(kit["chapter"], "Information")
@@ -145,8 +146,8 @@ class TipsStarterA(unittest.TestCase):
     def test_ftb_live_ids_positions_and_reward_contract(self):
         chapter = (QUESTDIR / "chapters/tips_tricks.snbt").read_text()
         ids = re.findall(r'^\t\t\tid: "([0-9A-F]{16})"', chapter, re.M)
-        self.assertEqual(len(ids), 30)
-        self.assertEqual(len(set(ids)), 30)
+        self.assertEqual(len(ids), 35)
+        self.assertEqual(len(set(ids)), 35)
         self.assertIn('command: "execute as {p} run function tmm:rewards/starter_kit", permission_level: 2, team_reward: false', (QUESTDIR / "chapters/intro.snbt").read_text())
         self.assertIn('image: "minecraft:textures/item/book.png"', chapter)
         self.assertEqual(chapter.count('image: "minecraft:textures/item/'), 5)
@@ -156,9 +157,9 @@ class TipsStarterA(unittest.TestCase):
                 self.assertIn("quest." + q["quest_id"] + ".title:", loc)
         layout = load("manifest/quest_layouts.json")
         self.assertEqual(layout["quest_count"], len(layout["positions"]))
-        self.assertEqual(len([q for q in layout["positions"] if q["chapter"] == "Tips & Tricks"]), 30)
+        self.assertEqual(len([q for q in layout["positions"] if q["chapter"] == "Tips & Tricks"]), 35)
         self.assertEqual(len({tuple(x["position"]) for x in layout["positions"]
-                              if x["chapter"] == "Tips & Tricks"}), 30)
+                              if x["chapter"] == "Tips & Tricks"}), 35)
 
     def test_packwiz_references_starter_files_and_hash_chain(self):
         pack = tomllib.loads((ROOT / "pack.toml").read_text())
