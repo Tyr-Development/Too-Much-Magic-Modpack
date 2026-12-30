@@ -29,8 +29,24 @@
           "finalize_spawn": true
         }
       ],
-      "max_wave_time": 1000,
-      "setup_time": 160
+      "max_wave_time": 1800,
+      "setup_time": 160,
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:mob_effect",
+          "effect": {
+            "effect": "minecraft:resistance",
+            "amplifier": 0,
+            "visible": true
+          }
+        }
+      ]
     },
     {
       "entities": [
@@ -40,8 +56,24 @@
           "finalize_spawn": true
         }
       ],
-      "max_wave_time": 1000,
-      "setup_time": 160
+      "max_wave_time": 2600,
+      "setup_time": 160,
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 1.0
+        },
+        {
+          "type": "gateways:mob_effect",
+          "effect": {
+            "effect": "minecraft:resistance",
+            "amplifier": 1,
+            "visible": true
+          }
+        }
+      ]
     }
   ],
   "rewards": [
@@ -56,6 +88,11 @@
         "id": "improvableskills:parchment_fragment",
         "count": 1
       }
+    },
+    {
+      "type": "gateways:loot_table",
+      "loot_table": "tmm:gateways/mob_caster_ice",
+      "desc": "reward.tmm.caster_supplies"
     }
   ],
   "failures": []
