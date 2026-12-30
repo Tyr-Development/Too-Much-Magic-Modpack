@@ -19,6 +19,7 @@ from emc_quote_units import runtime_currency_policy
 
 ROOT = Path(__file__).resolve().parents[1]
 POLICY = ROOT / "manifest/adventurer-shop-policy.json"
+PARDON = "traders_vengeance:pardon_scroll"
 NICE_COUNTS = (1, 2, 4, 8, 16, 32, 64)
 NICE_PRICE_STEPS = (100, 50, 25, 10, 5, 2, 1)
 UUID_NS = UUID("bf5bb0e1-0429-4a67-9630-4a14c928e6b2")
@@ -266,6 +267,8 @@ def generate(facts, values, policy, template, gem_variants=()):
                 reason = "not_ore_block"
             elif ns in blocked_namespaces:
                 reason = "component_review"
+            elif item == PARDON and (direction != "BUY" or cat != "iron_gear"):
+                reason = "excluded"
             elif direction == "SELL" and (is_raw_metal(item, tags, policy)
                     or item in policy["ore_family_overrides"] or "c:ores" in tags
                     or any(t.startswith("c:ores/") for t in tags) or "c:foods/cooked_meat" in tags
@@ -305,6 +308,12 @@ def generate(facts, values, policy, template, gem_variants=()):
                                * values.get(direct["drop"], 0)):
                     reason = "ore_appraisal_mismatch"
                     result = None
+                elif item == PARDON:
+                    # The physical item has a fixed wallet price. Hold a stale
+                    # mapping instead of letting a later census silently reprice it.
+                    result = quote(unit, 1, "BUY", policy)
+                    if not result or result[1] != 1_000_000:
+                        reason = "pardon_appraisal_mismatch"
                 elif direction == "BUY" and item == "minecraft:arrow":
                     count = row["max_stack"]
                     total = count * unit * policy["convenience_multiplier"]
