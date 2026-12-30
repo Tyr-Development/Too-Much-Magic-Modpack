@@ -146,27 +146,33 @@
   "direct_ores": {
     "diamond": {
       "drop": "minecraft:diamond",
-      "base_yield_twice": 2
+      "base_yield_twice": 2,
+      "multiplier": 14
     },
     "emerald": {
       "drop": "minecraft:emerald",
-      "base_yield_twice": 2
+      "base_yield_twice": 2,
+      "multiplier": 14
     },
     "coal": {
       "drop": "minecraft:coal",
-      "base_yield_twice": 2
+      "base_yield_twice": 2,
+      "multiplier": 3
     },
     "lapis": {
       "drop": "minecraft:lapis_lazuli",
-      "base_yield_twice": 13
+      "base_yield_twice": 13,
+      "multiplier": 3
     },
     "redstone": {
       "drop": "minecraft:redstone",
-      "base_yield_twice": 9
+      "base_yield_twice": 9,
+      "multiplier": 3
     },
     "quartz": {
       "drop": "minecraft:quartz",
-      "base_yield_twice": 2
+      "base_yield_twice": 2,
+      "multiplier": 14
     }
   },
   "convenience_multiplier": 10
