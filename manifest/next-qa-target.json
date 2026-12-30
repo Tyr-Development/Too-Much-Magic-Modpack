@@ -465,6 +465,29 @@
       "reason": "Flower cross-pollination and growing. Verify mutations, harvest and Market restrictions.",
       "hash": "e37b64caf7b44806992d57a47d01fc49abfb9ae7e1d1a565e0f4bdf6bbce85fe7b39aa4df6616fe0c58c74bd7f3f16127f7dd673a1e39dfb31e051fc9a016038",
       "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/774#issuecomment-8236464421"
+    },
+    "goblin-traders": {
+      "issue": 842,
+      "owner": "Mod intake and pack integration",
+      "status": "blocked",
+      "reason": "GOB-01. Review custom trades with the owner, particularly skulls, templates and resource exchanges. Activate with Framework only after the table and spawn review.",
+      "side": "both",
+      "filename": "goblintraders-neoforge-1.21.1-1.11.2.jar",
+      "hash": "020a4c812b83edf4c5bbd6cf1dee61ada945792632571e5814ad31f254e4fe1bd7e20e64c195d2997949711888f18f7ae96f0375a1e19262ec0284015ac27d83",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8237054003",
+      "requires": [
+        "framework"
+      ]
+    },
+    "framework": {
+      "issue": 842,
+      "owner": "Mod intake and pack integration",
+      "status": "blocked",
+      "reason": "GOB-01 dependency. Pin with Goblin Traders after its trade decision and test server login, client rendering and reload.",
+      "side": "both",
+      "filename": "framework-neoforge-1.21.1-0.13.11.jar",
+      "hash": "bcc662c5588d0bd898f0878913b6d94d13e8fe7d58b54ae4fa15cf584a6ed5a4d202533f71f7ca40affcbd221da3d29d8b3af06329ae84faf75c68da99f27551",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8237054003"
     }
   },
   "required_mod_ids": [
