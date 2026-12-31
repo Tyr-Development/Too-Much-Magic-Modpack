@@ -1,0 +1,96 @@
+name: TMM public provider metadata survey (NO GAME BOOT)
+on:
+  pull_request:
+    branches: [test/full-integration]
+    paths:
+      - 'scripts/survey_third_party_versions.py'
+      - 'tests/test_survey_third_party_versions.py'
+      - '.github/workflows/provider-survey-public.yml'
+      - 'scripts/verify_provider_targets.py'
+      - 'docs/qa/provider-targets-20261204.json'
+permissions:
+  contents: read
+jobs:
+  public-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Run offline provider fixtures
+        run: python3 -m unittest discover -s tests -p test_survey_third_party_versions.py -v
+      - name: Public metadata only (no credentials)
+        run: python3 scripts/survey_third_party_versions.py --output "$RUNNER_TEMP/tmm-provider-survey.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: tmm-public-provider-survey
+          path: ${{ runner.temp }}/tmm-provider-survey.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Bounded candidate binary audit (no install or execution)
+        run: python3 scripts/verify_provider_targets.py --output "$RUNNER_TEMP/tmm-provider-binary-audit.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: tmm-provider-binary-audit
+          path: ${{ runner.temp }}/tmm-provider-binary-audit.json
+          if-no-files-found: error
+          retention-days: 30
+  authenticated-metadata:
+    # Owner-directed, bounded one-workstream pilot. Never execute the mutable
+    # PR checkout with a credential; use the independently reviewed source.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.number == 1035 &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref == 'feature/tmm-provider-survey-20261204' &&
+      github.event.pull_request.base.sha == '3b624a852564d814e68fdba3bd0a052eebba7885' &&
+      github.actor == 'heatwaveqc'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '5f6f82eead9f91c194a3bfde203a7830b22fca16'
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Authenticate and survey reviewed exact checkout
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+        run: |
+          python3 -B - <<'PY'
+          import os
+          import sys
+          sys.path.insert(0, "scripts")
+          import survey_third_party_versions as survey
+          key = os.environ.get("CURSEFORGE_API_KEY")
+          if not key:
+              sys.exit("CurseForge credential absent (value not disclosed)")
+          _, pins = survey.inventory(survey.ROOT)
+          pin = next(p for p in pins if set(p["identities"]) == {"curseforge"})
+          identity = pin["identities"]["curseforge"]
+          try:
+              response = survey.metadata(
+                  survey.CF + "/mods/" + survey.quote(identity["project"], safe="") +
+                  "/files/" + survey.quote(identity["version"], safe=""), key
+              )
+              row = response["data"]
+              if (str(row["modId"]) != identity["project"] or
+                      str(row["id"]) != identity["version"]):
+                  sys.exit("CurseForge authentication probe identity mismatch")
+          except (survey.SurveyError, KeyError, TypeError, ValueError):
+              sys.exit("CurseForge credential/authentication probe failed; no credential disclosed")
+          print("CurseForge credential present; pinned file metadata request authenticated")
+          PY
+          python3 -B scripts/survey_third_party_versions.py --output "$RUNNER_TEMP/tmm-authenticated-provider-survey.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: tmm-authenticated-provider-survey
+          path: ${{ runner.temp }}/tmm-authenticated-provider-survey.json
+          if-no-files-found: error
+          retention-days: 30

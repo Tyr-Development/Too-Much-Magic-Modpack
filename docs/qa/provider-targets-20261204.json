@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "source_head": "e22e6f7f52041778f2b6ac487bfa889aab29cf13",
+  "prospective_source": "0db25f4093c16c81d247e513ae0c5fc019ebdf1d",
+  "baseline": "3b624a852564d814e68fdba3bd0a052eebba7885",
+  "index_sha256": "bf20bdcbf49610ab191db474170cd6365ecc992af30e4761d9cb75f19b17d921",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "run": 47464211302,
+  "artifact": 15908553220,
+  "counts": {
+    "candidate_dependency_hold": 8,
+    "candidate_metadata_only": 23,
+    "held_no_provider_identity": 2,
+    "held_prerelease_baseline": 10,
+    "lookup_failed": 133,
+    "no_newer_stable_metadata": 79
+  },
+  "note": "Exact provider-advertised snapshot from hosted logs. Not an approved lock or native compatibility result.",
+  "candidates": [
+    {
+      "slug": "alexs-caves-continued",
+      "status": "candidate_dependency_hold",
+      "from": "alexscaves-1.1.2-neoforge+1.21.1.jar",
+      "to": "alexscaves-1.1.3-neoforge+1.21.1.jar",
+      "provider": "modrinth",
+      "project": "cO2CvXug",
+      "version": "ReYW4B9C",
+      "hashes": {
+        "sha1": "830099d350b8e80860a952e8491714ff7d78d957",
+        "sha512": "d090711aaaa6562f84288b82e0587521e6fb6d68162e68e6205a93f52c9ef0f406ab834d6e834e6c3f45f49f41efe209071ffb5a3621f8ed50bad256e1aeb0b9"
+      }
+    },
+    {
+      "slug": "balm",
+      "status": "candidate_metadata_only",
+      "from": "balm-neoforge-1.21.1-21.0.67.jar",
+      "to": "balm-neoforge-1.21.1-21.0.68.jar",
+      "provider": "modrinth",
+      "project": "MBAkmtvl",
+      "version": "b9HO7oBA",
+      "hashes": {
+        "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+        "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760"
+      }
+    },
+    {
+      "slug": "bclib-new-dawn",
+      "status": "candidate_metadata_only",
+      "from": "bclib-21.0.26.jar",
+      "to": "bclib-21.0.31.jar",
+      "provider": "modrinth",
+      "project": "7bdKEtKC",
+      "version": "Ye6oLivk",
+      "hashes": {
+        "sha1": "43ad37f773bb20f94a83bccbd7fd47935401ddc6",
+        "sha512": "591fcb57f5e661a56ca8d73007330a95abe4d977b014d428d35728e890da70c4d8c9b1602094bd450871f2167a5acc3daea8342ea8ac0257030ed731ae1e2ccb"
+      }
+    },
+    {
+      "slug": "blueprint",
+      "status": "candidate_metadata_only",
+      "from": "blueprint-1.21.1-8.1.0.jar",
+      "to": "blueprint-1.21.1-8.2.0.jar",
+      "provider": "modrinth",
+      "project": "VsM5EDoI",
+      "version": "FHOjk8Ez",
+      "hashes": {
+        "sha1": "b947d5faef872a3f4c856a814c994d70f2065666",
+        "sha512": "0b523c2d53a56676286ddd13adbe65b1a24f5af6040dbec6af9a38cc535b7ba2531a1879afb7a496c407683eacbfbed22701053861a5fd12271b08ac93239db4"
+      }
+    },
+    {
+      "slug": "controlling",
+      "status": "candidate_metadata_only",
+      "from": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "to": "Controlling-neoforge-1.21.1-19.0.7.jar",
+      "provider": "modrinth",
+      "project": "xv94TkTM",
+      "version": "oxEkNE0l",
+      "hashes": {
+        "sha1": "64b06920d5af018ae39f95fb32543e25f620e093",
+        "sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916"
+      }
+    },
+    {
+      "slug": "cooking-for-blockheads",
+      "status": "candidate_metadata_only",
+      "from": "cookingforblockheads-neoforge-1.21.1-21.1.24.jar",
+      "to": "cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
+      "provider": "modrinth",
+      "project": "vJnhuDde",
+      "version": "kwme0Brg",
+      "hashes": {
+        "sha1": "c9684a4ed229c7ff0fed0f6b61c0741d291463ae",
+        "sha512": "3ed1c9dc3da0a00b2cbed671f8935f18fe8ecee53fa0d7f1e47665ca65d991d4f6dda1a6bffed375d2d7ebdc7f0982e3f6bac5d56c243a62428964086ffc6548"
+      }
+    },
+    {
+      "slug": "critters-and-companions",
+      "status": "candidate_dependency_hold",
+      "from": "crittersandcompanions-neoforge-1.21.1-2.4.0.jar",
+      "to": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+      "provider": "modrinth",
+      "project": "Yd4wb5wZ",
+      "version": "aeDUpTJS",
+      "hashes": {
+        "sha1": "957286bd79fd0b735c2e9619a249dde77292ca06",
+        "sha512": "f93bb48b07122d1c93cd931169752814c46f2ed964da987ab5ce654e8f70242c57265c3853bbb357f5fd95c412e775bf7b9a2abeb2a2a0858eae95c8d8ba451d"
+      }
+    },
+    {
+      "slug": "curios",
+      "status": "candidate_metadata_only",
+      "from": "curios-neoforge-9.5.1+1.21.1.jar",
+      "to": "curios-neoforge-9.6.1+1.21.1.jar",
+      "provider": "modrinth",
+      "project": "vvuO3ImH",
+      "version": "8lywiRts",
+      "hashes": {
+        "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+        "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0"
+      }
+    },
+    {
+      "slug": "cyclops-core",
+      "status": "candidate_metadata_only",
+      "from": "cyclopscore-1.21.1-neoforge-1.30.1.jar",
+      "to": "cyclopscore-1.21.1-neoforge-1.30.2.jar",
+      "provider": "modrinth",
+      "project": "Z9DM0LJ4",
+      "version": "mbABgx56",
+      "hashes": {
+        "sha1": "6c83f6be971795ac1448f5b8007de3aa6abaa98e",
+        "sha512": "c5e7d8680963501908eec19b009e2f8b7265768a13f69bb4d581ad71d16c2e2aa11497da64ac7bae9a561009663fea7fc655a7029a68e3d2579a53f63419564b"
+      }
+    },
+    {
+      "slug": "entityculling",
+      "status": "candidate_metadata_only",
+      "from": "entityculling-neoforge-1.12.1-mc1.21.1.jar",
+      "to": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+      "provider": "modrinth",
+      "project": "NNAgCjsB",
+      "version": "8uamSG2K",
+      "hashes": {
+        "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
+        "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa"
+      }
+    },
+    {
+      "slug": "eternal-starlight",
+      "status": "candidate_metadata_only",
+      "from": "eternalstarlight-0.9.1+1.21.1+neoforge.jar",
+      "to": "eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar",
+      "provider": "modrinth",
+      "project": "XvcfUGfB",
+      "version": "nKBrKgEI",
+      "hashes": {
+        "sha1": "5a71d99646b12e3a98423c6fd3ee15400bb27450",
+        "sha512": "e83f24bf301f2103958ce2757cba3f7b3f9a4c9cbc3042940a504d287f77af8428acca253a64b92bbc89faab3d7aa924ac5bf7258c2a9aae8a05341b3b3a8e98"
+      }
+    },
+    {
+      "slug": "evilcraft",
+      "status": "candidate_metadata_only",
+      "from": "evilcraft-1.21.1-neoforge-1.2.102.jar",
+      "to": "evilcraft-1.21.1-neoforge-1.2.103.jar",
+      "provider": "modrinth",
+      "project": "3ANq2btA",
+      "version": "Xq3b1K2q",
+      "hashes": {
+        "sha1": "ca1fdffb09463d3ef9fce96d4f1aa0a5da7a5f8e",
+        "sha512": "10d3b323b695bcce153ef4dacad7c78c7589b03ddb5ef38c17463ec086b6066c033a84f243ecd4064dcc64ef8a8f9511d33a37b32050cc32dbd553353e032049"
+      }
+    },
+    {
+      "slug": "fusion-connected-textures",
+      "status": "candidate_metadata_only",
+      "from": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "to": "fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "provider": "modrinth",
+      "project": "p19vrgc2",
+      "version": "bMsje0Q7",
+      "hashes": {
+        "sha1": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8",
+        "sha512": "1d7d353816c092b6eab640dc63c7a52615a71572cfecde593d3790b0b47160008b938f50955ff4308fceee67308badcdd215aa8936a1cf2388db0dec9015c986"
+      }
+    },
+    {
+      "slug": "ghost",
+      "status": "candidate_metadata_only",
+      "from": "ghosts-neoforge-1.21.1-1.3.4.jar",
+      "to": "ghosts-neoforge-1.21.1-1.4.0.jar",
+      "provider": "modrinth",
+      "project": "gJKLGvbS",
+      "version": "klEeRQLv",
+      "hashes": {
+        "sha1": "eee3d073eda9f1aa70aeedc99cc7432d8a7e7132",
+        "sha512": "46fa74d65d64c4e6a660ed01c80da0bf2353a1de08cfc66d7e007096f2b4327900526488c335daba0d69b8ce1b6502a1c6fb681432367b0842441aec86bd5613"
+      }
+    },
+    {
+      "slug": "irons-lib",
+      "status": "candidate_metadata_only",
+      "from": "irons_lib-1.21.1-2.3.0.jar",
+      "to": "irons_lib-1.21.1-2.4.0.jar",
+      "provider": "modrinth",
+      "project": "9nfaJPtX",
+      "version": "26w23ufT",
+      "hashes": {
+        "sha1": "de1eda4fd210ac622ef8df8e3245366ca0da5491",
+        "sha512": "48d6996d935be45c6da1013a493559fcc781d994662e4d51b8bf2086ae77e80f92831b885c5f413fd2640bad15b32abd935af327daabc9e8497dae1ec12027ed"
+      }
+    },
+    {
+      "slug": "irons-spells-n-spellbooks",
+      "status": "candidate_metadata_only",
+      "from": "irons_spellbooks-1.21.1-3.16.3.jar",
+      "to": "irons_spellbooks-1.21.1-3.16.4.jar",
+      "provider": "modrinth",
+      "project": "s4OWxYQQ",
+      "version": "Gzh2DpBL",
+      "hashes": {
+        "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+        "sha512": "05309957ea3fee35c337b001b8a6d9d457a2d299f1c36ab376de18fae10a8d7ae61688b0a746ddde15667bab532627999e7c8ae140f23e9af721c4a0e642d957"
+      }
+    },
+    {
+      "slug": "jawr-forbidden-magic",
+      "status": "candidate_metadata_only",
+      "from": "witchery_forbidden_magic-0.5.37+mc1.21.1.jar",
+      "to": "witchery_forbidden_magic-0.5.42+mc1.21.1.jar",
+      "provider": "modrinth",
+      "project": "pitZv4pV",
+      "version": "CE3XBUXp",
+      "hashes": {
+        "sha1": "ac42366a3ebb9b29e333844c778a02e4615c0a58",
+        "sha512": "0009999e2ff26a3fe30f76786b40b67b439dd33d5c7465e283d28f0bcf31dd55b6a6f8fabd5264d92f0fb86c2b0677a325379a34d997de1a94fe8b2abb770dc7"
+      }
+    },
+    {
+      "slug": "just-another-witchery-remake",
+      "status": "candidate_metadata_only",
+      "from": "witchery-0.5.39+mc1.21.1.jar",
+      "to": "witchery-0.5.42+mc1.21.1.jar",
+      "provider": "modrinth",
+      "project": "LCO8KZvC",
+      "version": "CiFDLZF3",
+      "hashes": {
+        "sha1": "bf83c2dc02b0f8e3ff404e36a8a84a45fb247e32",
+        "sha512": "ee9a6ef92a6e14a9a1d34ea99630502ccb08012af48b8207a1ba39fa2398dfc9872b4ffd51d96a3d20692b7d98d1562c2e8d4162be0b7f9adcb1215da6d978ea"
+      }
+    },
+    {
+      "slug": "modernfix",
+      "status": "candidate_metadata_only",
+      "from": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "to": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "provider": "modrinth",
+      "project": "nmDcB62a",
+      "version": "bxqTIGhS",
+      "hashes": {
+        "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+        "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90"
+      }
+    },
+    {
+      "slug": "neovitae",
+      "status": "candidate_dependency_hold",
+      "from": "neovitae-1.21.1-1.1.54.jar",
+      "to": "neovitae-1.21.1-1.1.55.jar",
+      "provider": "modrinth",
+      "project": "rvaW4C93",
+      "version": "BbmpgYXw",
+      "hashes": {
+        "sha1": "59660508e4328579f847aa848475ae9249d5464f",
+        "sha512": "6384cacfcc0d4a57eefe3e02972dc5642ff7a3ad6ad43554fa0407e573c5ee87d49da2207bdedc02424eba15d058fca4cb22e6f68c7d4ae4be08faafb3097d88"
+      }
+    },
+    {
+      "slug": "octolib",
+      "status": "candidate_dependency_hold",
+      "from": "OctoLib-NEOFORGE-0.6.2+1.21.jar",
+      "to": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+      "provider": "modrinth",
+      "project": "RH2KUdKJ",
+      "version": "aIleBDMN",
+      "hashes": {
+        "sha1": "13f9804713b57daf4b1f3a519dabd3225c51ef67",
+        "sha512": "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e"
+      }
+    },
+    {
+      "slug": "prefab-custom-addon",
+      "status": "candidate_dependency_hold",
+      "from": "prefab-custom-addon-2.7.1.jar",
+      "to": "prefab-custom-addon-3.0.0.jar",
+      "provider": "modrinth",
+      "project": "i4msNeGb",
+      "version": "VcAXS84P",
+      "hashes": {
+        "sha1": "49879f6f3b46c56b5e17e88283a05d0d3045913b",
+        "sha512": "9dc6c08f03f27b2f5ad573f89fabdc5097166fdde5c7dbebe250ddc6863d8c379767bbd3e439d1c7b15460a121b1a15f4d6c79419e16acb5fdedfedbc6a55da9"
+      }
+    },
+    {
+      "slug": "project-expansion",
+      "status": "candidate_dependency_hold",
+      "from": "projectexpansion-1.21.1-1.0.6.jar",
+      "to": "projectexpansion-1.21.1-2.0.1.jar",
+      "provider": "modrinth",
+      "project": "a7yNQPzW",
+      "version": "1s4psqCj",
+      "hashes": {
+        "sha1": "99493a842e986427e474a4aa5288731cdb14997d",
+        "sha512": "83d59e6aac9e6285b1095da3621e90b0ac90c194fe72a3a3efe9b5b6a9bf48dbac234da9dede870d81aada98ed31ea4aa85d12582cde34dcd9be5305a0427207"
+      }
+    },
+    {
+      "slug": "puzzles-lib",
+      "status": "candidate_metadata_only",
+      "from": "PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar",
+      "to": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "provider": "modrinth",
+      "project": "QAGBst4M",
+      "version": "kmN5PWk9",
+      "hashes": {
+        "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
+        "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
+      }
+    },
+    {
+      "slug": "rechiseled",
+      "status": "candidate_dependency_hold",
+      "from": "rechiseled-1.2.5-neoforge-mc1.21.jar",
+      "to": "rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "provider": "modrinth",
+      "project": "B0g2vT6l",
+      "version": "6muGRqvu",
+      "hashes": {
+        "sha1": "a7ca83d2f99520233bfa9ce769a157fe05201639",
+        "sha512": "fc7556e42439e526edddafdbde108cd1326fd5742d75ae73fe9519f57af18b75cd2861053247b65fa3acd9c58e186bc540496d1e7095a3206b401d9459958e34"
+      }
+    },
+    {
+      "slug": "reliquary-reincarnations",
+      "status": "candidate_metadata_only",
+      "from": "reliquary-1.21.1-2.0.85.1599.jar",
+      "to": "reliquary-1.21.1-2.0.87.1606.jar",
+      "provider": "modrinth",
+      "project": "fQO83PId",
+      "version": "QVuRkPfR",
+      "hashes": {
+        "sha1": "1538b3afcd75ceae4a1856fc9dc405d29c5c5035",
+        "sha512": "284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba"
+      }
+    },
+    {
+      "slug": "supermartijn642s-core-lib",
+      "status": "candidate_metadata_only",
+      "from": "supermartijn642corelib-1.1.20-neoforge-mc1.21.jar",
+      "to": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "provider": "modrinth",
+      "project": "rOUBggPv",
+      "version": "Bmsxj5pY",
+      "hashes": {
+        "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
+        "sha512": "58b1e2becece6a41e49b62312a452bb4b8669ba802f0036c5f724ca75a17fd511a75646bf300fc787095402a30755cbd97f4d7d29e2265bc28420a88cfc65cc4"
+      }
+    },
+    {
+      "slug": "the-bumblezone",
+      "status": "candidate_metadata_only",
+      "from": "the_bumblezone-7.17.3+1.21.1-neoforge.jar",
+      "to": "the_bumblezone-7.20.2+1.21.1-neoforge.jar",
+      "provider": "modrinth",
+      "project": "38tpSycf",
+      "version": "AMCf0ZjG",
+      "hashes": {
+        "sha1": "8def797c3a5df97e6ca70db824bb8b90c689b550",
+        "sha512": "5445e929d9a8b42862c19d8ec17831751a363f02b9cf5b57c078bfc8147d8bd0b931e549fbb8ec39f18edb4f0643a95bd305a6685a7922ff2d9cb4f9aeb7a217"
+      }
+    },
+    {
+      "slug": "theurgy",
+      "status": "candidate_dependency_hold",
+      "from": "theurgy-1.21.1-neoforge-1.79.0.jar",
+      "to": "theurgy-1.21.1-neoforge-1.80.0.jar",
+      "provider": "modrinth",
+      "project": "uOVMgoil",
+      "version": "lFzzW1Ux",
+      "hashes": {
+        "sha1": "c42f8a041fbe51e4c330759d72ac1cb5793dd8c2",
+        "sha512": "e6212c399a38868953dca2c7d51035aa87b4e7b03e87dec474ce5be154f85c9704c3c099bfdd401d1b8b9d481c5a21e41c9ff420f7b8ef84fe29dfb8aeb0824d"
+      }
+    },
+    {
+      "slug": "worldweaver-new-dawn",
+      "status": "candidate_metadata_only",
+      "from": "worldweaver-21.0.25.jar",
+      "to": "worldweaver-21.0.34.jar",
+      "provider": "modrinth",
+      "project": "R8uGDQpB",
+      "version": "7P9V2qa6",
+      "hashes": {
+        "sha1": "ce8eb2cb5dc28fb2b875b30bb23e499a02761ab9",
+        "sha512": "bf35f02d4fbdc4c0a46b3ac5d8a22aa35863de70b42fe3a763181341e15752293b4e93d220547e7278da02df26ce04eb12bec613823efbcb526680cd81fca74a"
+      }
+    },
+    {
+      "slug": "wunderlib-new-dawn",
+      "status": "candidate_metadata_only",
+      "from": "wunderlib-21.0.10.jar",
+      "to": "wunderlib-21.0.11.jar",
+      "provider": "modrinth",
+      "project": "HZmhgdJk",
+      "version": "OMcJPqz0",
+      "hashes": {
+        "sha1": "58a8354e9ecb70a04b51f080ce3c2864a1cf3700",
+        "sha512": "05e70d969d52d4c970d2914d767cce30f083cd1a2ce25c38da222435946d43074d2b998b611d6a867c90401c88e6305505c6ffb91543af9015ff35c3d53f76eb"
+      }
+    }
+  ]
+}
