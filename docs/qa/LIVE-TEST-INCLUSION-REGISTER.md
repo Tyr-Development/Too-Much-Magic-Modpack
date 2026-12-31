@@ -1,5 +1,12 @@
 # Next live-test inclusion register
 
+## December 31 · Progression 0.1.12-dev (#431, #1190, #274)
+
+Use Library 0.4.0 and the same Progression release on both sides. [Source and release evidence](https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8265683493). Revalidate the earlier wizard, training and Mahou cases.
+
+- **A** · Check the published JAR, nine bundled Path resources, companion whitelist and 14 ABI replay inputs. Match Wizard in the open-interface lesson and all five companion professions in the Unlimited lesson. Preserve the Lich overlay and Hunter exclusions.
+- **B/C** · In a fresh world graduate and browse Wizard → Path Rites. Check that previewing offers no enrollment. On a copied older save, confirm one refund of retired ranks, paid spell modifiers, repeat-action MXP, permanent firsts, two players, relog and restart. Test one late companion, two before mastery and rejection of a late second companion. Toggle Dedicated Human and verify ranks return. Check Fae feeding, paid and unpaid catalyst exchange and the separate diamond and emerald powders.
+
 ## December 31 · Utilities 0.1.5-dev and Economy 0.1.6-dev (#431, #1226, #274)
 
 [Provider verification](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8264597011) covers the exact JARs on both sides. Revalidate affected cases on the new snapshot. Keep the legacy Safe Spawn search disabled.
