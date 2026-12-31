@@ -1260,25 +1260,24 @@
     },
     "tmm_safe_spawn": {
       "repository": "Tyr-Development/Tyr-Utilities",
-      "tag": "v0.1.4-dev",
-      "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
-      "filename": "tmm_safe_spawn-0.1.4-dev.jar",
-      "sha256": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
-      "size": 136722,
-      "release_id": 493499727,
-      "asset_id": 923814143,
+      "tag": "v0.1.5-dev",
+      "source_commit": "63e37ba52584ca8989390183b4298880be33c582",
+      "filename": "tmm_safe_spawn-0.1.5-dev.jar",
+      "sha256": "05963607eb3ec6024204fc3cb9f59751cde66dc3380c96b93898c233bae1cc9b",
+      "size": 285448,
+      "release_id": 505739965,
+      "asset_id": 979745081,
       "immutable": true,
-      "main_ci": 51161997040,
-      "staging_run": 51163299051,
-      "staging_artifact": 17592231171,
-      "staging_archive_sha256": "af230c9e362d290528bb7ce9ad3ec0c28f6fdedb6ecc52083a8e6877d56759ac",
+      "main_ci": 53020844835,
+      "staging_run": 53022037025,
+      "staging_artifact": 18352099240,
+      "staging_archive_sha256": "2f13b1208b2f44eb8069f46e72018f3a76aef52f08a9211eccd7ec710f10ddbf",
       "native_minecraft": "[1.21.1]",
       "native_neoforge": "[21.1.265,21.1.266)",
-      "tests": 32,
-      "provider_locks_matched": 18,
+      "tests": 78,
       "worldgen_registry_audit": {
-        "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
-        "run": 51161997040,
+        "source_commit": "63e37ba52584ca8989390183b4298880be33c582",
+        "run": 53020844835,
         "job": "tectonic-registry-check",
         "conclusion": "success",
         "providers": {
@@ -1297,7 +1296,7 @@
           "filename": "infinity_cave-0.7-NeoForge-1.21.1.jar",
           "sha512": "e96cb77cf8fb3ff1fa6af7bd08a57e5cad017be3917b91b3ecec781d5886f7c137d84a3e4f3bb90d2d7500e9ff2d678663dea3060fa803e024a439a26a4125a3"
         },
-        "job_id": 158009437143,
+        "job_id": 164173420530,
         "local_generation": {
           "terrain": "lithosphere",
           "source_contract": "6ce6c8d65d18bf9f36469296c24cfab11305ed26",
@@ -1310,7 +1309,7 @@
             "height": 640,
             "logical_height": 640
           },
-          "scope": "TMM local-router (terrain), exact Utilities release source, five providers, two native registry loads. No server or chunk generation."
+          "scope": "Historical TMM five-provider native Lithosphere trial on 0.1.4-dev. Router and provider inputs unchanged. Recheck the new Utilities JAR during server smoke and fresh-world QA."
         },
         "diagnostic_artifact": 17591691242,
         "diagnostic_archive_sha256": "9d11d3727adaeffc939fab21d9c4521a3826a63cbf57305e884fce7377137ddc"
@@ -1338,17 +1337,22 @@
       ],
       "goety_capability": true,
       "runtime_acceptance": false,
-      "cutover_hold": "Seven-provider native registry test 51376409928 passed. Verify fresh chunks, Safe Spawn, inventory tooltips, pearl ticket suppression, FTB Chunks and teleportation in QA.",
+      "cutover_hold": "Check terrain, hub arrivals, bed precedence, portal destinations, inventory tooltips, pearl tickets, FTB Chunks and candle components in QA. Keep legacy Safe Spawn disabled.",
       "previous": {
-        "repository": "heatwaveqc/Tyr-Utilities",
-        "tag": "v0.1.3-dev",
-        "source_commit": "efda2ed9b492c1434be417ecdc958a926c753dae",
-        "filename": "tmm_safe_spawn-0.1.3-dev.jar",
-        "sha256": "f9a7db595cc86cdfa35b8bd293115ab7633840ca4a0be8f12b0527711d8a7f65",
-        "size": 123596
+        "repository": "Tyr-Development/Tyr-Utilities",
+        "tag": "v0.1.4-dev",
+        "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
+        "filename": "tmm_safe_spawn-0.1.4-dev.jar",
+        "sha256": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
+        "size": 136722,
+        "release_id": 493499727,
+        "asset_id": 923814143,
+        "public_verification_run": 51374594955
       },
-      "public_verification_run": 51374594955,
-      "cutover_status": "Verified immutable release and exact source. The Utilities CI checks the router and Tectonic control. The linked TMM native job verifies the five Lithosphere inputs on this release source."
+      "public_verification_run": 53031466420,
+      "cutover_status": "Utilities 0.1.5-dev supplies the welcome hall and Foliot candle ritual. Keep the inventory fix enabled and legacy Safe Spawn disabled.",
+      "public_url": "https://github.com/Tyr-Development/Tyr-Utilities/releases/download/v0.1.5-dev/tmm_safe_spawn-0.1.5-dev.jar",
+      "tests_skipped": 2
     },
     "tyr_progression": {
       "repository": "Tyr-Development/Tyr-Progression",
@@ -1520,43 +1524,43 @@
     },
     "tmm_economy": {
       "repository": "Tyr-Development/Tyr-Economy",
-      "tag": "v0.1.5-dev",
-      "source_commit": "731247f5e48684e01db45c11fc61194be81df90e",
-      "filename": "tmm_economy-0.1.5-dev.jar",
-      "sha256": "e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4",
-      "size": 676637,
-      "release_id": 494938845,
-      "asset_id": 929320946,
+      "tag": "v0.1.6-dev",
+      "source_commit": "9527946c75e3c9cd58932e3ebc255fe08ef3e323",
+      "filename": "tmm_economy-0.1.6-dev.jar",
+      "sha256": "10cf669d40441b8b81a84078f7acc57a6df291df3af73ed4c661fd7fac78a5fb",
+      "size": 731944,
+      "release_id": 505731198,
+      "asset_id": 979701141,
       "immutable": true,
-      "main_ci": 51388819672,
-      "staging_run": 51389638356,
-      "staging_artifact": 17686047886,
-      "staging_archive_sha256": "a2b5d98eca4d7e01ddde47cc29d8da8bdfe28ec8a1ad73cddf74eeb8607f4e16",
-      "public_verification_run": 51391847254,
+      "main_ci": 53019828108,
+      "staging_run": 53020504922,
+      "staging_artifact": 18352207898,
+      "staging_archive_sha256": "8d3afe111bdc8f6585d6e316382c4a10c777eaf764ead7f14d3f59c669479126",
+      "public_verification_run": 53021566703,
       "library_sha256": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54",
       "pack_cutover_review": {
-        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Economy/actions/runs/51388819672",
+        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Economy/actions/runs/53019828108",
         "provider_lock_parity": "https://github.com/heatwaveqc/Tyr-Economy/pull/29",
         "ownership_review": "https://github.com/heatwaveqc/Tyr-Economy/pull/30",
-        "rights_review": "https://github.com/Tyr-Development/Tyr-Economy/issues/4#issuecomment-8001402774"
+        "rights_review": "https://github.com/Tyr-Development/Tyr-Economy/issues/4#issuecomment-8263025568"
       },
       "runtime_acceptance": false,
-      "cutover_status": "Economy 0.1.5-dev retains its 0.2.1 compile lock and required [0.2.1,) range. Runtime QA with Library 0.4.0 pending.",
+      "cutover_status": "Economy 0.1.6-dev with Library 0.4.0 and ProjectE adds seven rotating diamond offers. Verify personal prices and Summit eligibility.",
       "retired_source_checkpoint": "4f4321d8e2df915034935118d7f63e88edc93d06",
       "previous": {
-        "repository": "heatwaveqc/Tyr-Economy",
-        "tag": "v0.1.2-dev",
-        "source_commit": "659f10fb64f800a9050efa8e465522d863231623",
-        "filename": "tmm_economy-0.1.2-dev.jar",
-        "sha256": "2589f541bb02be2047a79b5f580106ee60138bb16d929fa5b10e7ddc2e401e69",
-        "size": 651529,
-        "release_id": 473530777,
-        "asset_id": 849835015,
-        "public_verification_run": 48037356448
+        "repository": "Tyr-Development/Tyr-Economy",
+        "tag": "v0.1.5-dev",
+        "source_commit": "731247f5e48684e01db45c11fc61194be81df90e",
+        "filename": "tmm_economy-0.1.5-dev.jar",
+        "sha256": "e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4",
+        "size": 676637,
+        "release_id": 494938845,
+        "asset_id": 929320946,
+        "public_verification_run": 51391847254
       },
-      "tests": 157,
+      "tests": 173,
       "emc_crash_repair": "Retains the ProjectE flight selector repair and Project Expansion loader correction. No provider binary pin change. Client tick-zero acceptance pending.",
-      "public_url": "https://github.com/Tyr-Development/Tyr-Economy/releases/download/v0.1.5-dev/tmm_economy-0.1.5-dev.jar"
+      "public_url": "https://github.com/Tyr-Development/Tyr-Economy/releases/download/v0.1.6-dev/tmm_economy-0.1.6-dev.jar"
     },
     "tyr_prefab": {
       "repository": "Tyr-Development/Tyr-Prefab",
@@ -1587,10 +1591,10 @@
       }
     }
   },
-  "library_consumer_hold": "Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev require Tyr Library [0.4.0,). Economy 0.1.5-dev requires [0.2.1,). All require AFTER on BOTH sides. Verify dependency closure and duplicate classes with 0.4.0 before assembly.",
+  "library_consumer_hold": "Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev require Tyr Library [0.4.0,). Economy 0.1.6-dev requires [0.2.1,). All require AFTER on BOTH sides. Verify dependency closure and duplicate classes with 0.4.0 before assembly.",
   "utilities_pack_configuration": {
-    "source_release": "v0.1.4-dev",
-    "source_commit": "ea7c772a73a8cf270a3b781d6d5aa821a28634a1",
+    "source_release": "v0.1.5-dev",
+    "source_commit": "63e37ba52584ca8989390183b4298880be33c582",
     "common": {
       "path": "config/tyr-utilities-compatibility.toml",
       "values": {

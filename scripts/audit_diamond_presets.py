@@ -9,16 +9,13 @@ import tomllib
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-PENDING = ROOT / "integration/pending/diamond-stock/diamond_stock.json"
 LIVE = ROOT / "config/tyr_economy/diamond_stock.json"
 PROVIDERS = ("apothic-enchanting", "ars-nouveau", "corail-tombstone", "evilcraft", "primal-magick")
 VANILLA_SHA1 = "30c73b1c5da787909b2f73340419fdf13b9def88"
 
 
 def catalog():
-    if PENDING.exists() == LIVE.exists():
-        raise ValueError("Expected exactly one copy of diamond_stock.json")
-    return json.loads((LIVE if LIVE.exists() else PENDING).read_text(encoding="utf8"))
+    return json.loads(LIVE.read_text(encoding="utf-8"))
 
 
 def providers(client, folder):

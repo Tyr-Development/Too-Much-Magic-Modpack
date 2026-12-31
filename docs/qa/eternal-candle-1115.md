@@ -1,8 +1,6 @@
 # Eternal Candle consumer for #1115
 
-These files stay outside the Packwiz index. Installed Utilities 0.1.4-dev lacks this ritual. Wait for an approved pin change to a verified [Tyr Utilities](https://github.com/Tyr-Development/Tyr-Utilities) release that includes the `CandleRitual` and `EnchantedCandle` adapters. Verify Occultism 1.227.0 and the unchanged filename `hexerei-0.5.0.3.jar` on both sides.
-
-In that change, move the two files under this directory’s `kubejs/` into the matching live paths. Merge the four strings from `en_us.additions.json` into `kubejs/assets/tmm/lang/en_us.json`. Add the recipe and Dictionary entry to Packwiz and refresh the locks. Move the contract test to the live paths and replace its isolation check with a hash check.
+Utilities 0.1.5-dev registers the candle ingredient and ritual for Occultism 1.227.0 and Hexerei 0.5.0.3. The recipe, Dictionary entry and English text ship together in KubeJS.
 
 The 60-second duration follows the common ink Foliot precedent. The preview shows water breathing. The custom ingredient and native ritual accept enchanted Hexerei candles with valid layers and preserve the real consumed item’s appearance, effect, particles, other multipliers and components. Plain and already eternal candles are excluded. No tick hook, new candle item or economy rule is required.
 

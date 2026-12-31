@@ -1,5 +1,13 @@
 # Next live-test inclusion register
 
+## December 31 · Utilities 0.1.5-dev and Economy 0.1.6-dev (#431, #1226, #274)
+
+[Provider verification](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8264597011) covers the exact JARs on both sides. Revalidate affected cases on the new snapshot. Keep the legacy Safe Spawn search disabled.
+
+- **A** · Verify the registered versions, terrain providers, correct side inventory, scheduled roster, quest text, recipe and catalog hashes. Repeat the #47 census on the installed build.
+- **B/C** · On a fresh world use two players to check a first arrival, stairs and labels, one-way Ars portals to land, ocean and caves, blocked destinations, protection, Newbie glide and RTP. Check existing saves, beds, anchors, ordinary deaths and relog. Record seed and generation cost. Recheck #507, #64 and #74 in Utilities.
+- **C** · Run the [candle checks](eternal-candle-1115.md) and [shop checks](diamond-stock-523.md). Include unusual candle components, seven simultaneous offers, eight rotations, exact previews and wallet debits, personal Curious Scroll escalation and opposite Summit preferences. Leave the separate Bountiful pilot off.
+
 ## December 30 · Seven quest groups and personal purses (#820, #1190, #410, #274)
 
 Required for the next authorized run, including the **A-list inventory survey**. Earlier build results remain historical. [Sources, exact commands, survey fields and exclusions](../QUEST-RECOVERY-820.md). Regression status is revalidation required for C-QA08 and the cases below. No live pass recorded.
