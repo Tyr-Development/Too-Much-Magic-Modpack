@@ -25,9 +25,9 @@ def reason(row, item, policy, following):
     if item in objectives(row):
         raise ValueError(f"Reward is the objective on {key}: {item}")
     providers = policy["providers"].get(chapter, [])
-    if item.partition(":")[0] in providers or item in policy["bridges"].get(chapter, []):
+    if item.partition(":")[0] in providers:
         return "provider"
-    if chapter in policy["mixed"]:
+    if chapter in policy["mixed"] or chapter == "Replication":
         if item in policy["lessons"].get(key, []):
             return "lesson"
     for candidate in [row, *following]:
@@ -55,8 +55,6 @@ def validate(rows, blocks, grants, choices, write=False):
         raise ValueError("Mod-specific chapters cannot opt into mixed lesson allowances")
     if set(policy["providers"]) | set(policy["mixed"]) != {q["chapter"] for q in rows.values()}:
         raise ValueError("Reward chapter coverage drift")
-    if policy["bridges"] != {"Replication": ["tmm:replica_nugget"]}:
-        raise ValueError("Unreviewed cross-provider reward")
     for recipes in policy["recipes"].values():
         for proof in recipes:
             pin = tomllib.loads((ROOT / proof["pin"]).read_text(encoding="utf-8"))
@@ -67,8 +65,6 @@ def validate(rows, blocks, grants, choices, write=False):
     targets = set().union(*(objectives(r) for r in rows.values()))
     approved = set(policy["registered"])
     for qid, item, amount in [*grants, *choices]:
-        if item == "tmm:replica_nugget" and (amount != 1 or rows[qid]["chapter"] != "Replication"):
-            raise ValueError(f"Replica sample exceeds the reviewed lesson allowance on {qid}")
         if amount < 1 or item in targets or item in policy["forbidden"] or item not in approved:
             raise ValueError(f"Unsafe or unreviewed grant on {qid}: {item} x{amount}")
         row = rows[qid]

@@ -12055,7 +12055,7 @@
       },
       "depends": "The Third Ring",
       "optional": true,
-      "description": "Compare the Tabula recipe for an eligible ore with a Silk Touch block in the Athanor.\n\nFit a Resonator and use Basic Cutting Fluid. Take the fragments through gravel and dust to ingots. Compare actual yields before building the line.",
+      "description": "Keep the Athanor’s output slots clear. Extract items as they finish or bonus fragments can be lost, even if a stack still has a little room. Check that your receiving chest has space.\n\nCompare the Tabula recipe for an eligible ore with a Silk Touch block in the Athanor.\n\nFit a Resonator and use Basic Cutting Fluid. Take the fragments through gravel and dust to ingots. Compare actual yields before building the line.",
       "position": [
         8.0,
         22.4
@@ -15510,12 +15510,12 @@
       },
       "reward": {
         "xp": 2,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:deepslate",
+        "count": 64
       },
       "depends": null,
       "optional": true,
-      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Both draw from a pool. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.\n\nRead the top row for matter and the middle for patterns. If you have power and a chip but no delivery, open Why Is It Waiting? below. At the far end I have a small order for you. Our street could use some new windows.",
+      "description": "Ordinary digging will not find a new Replica vein here. Put mana and deepslate beside a Botania Orechid, or run an Ancient Eldritch miner in an Occultism Dimensional Mineshaft. Try the stack of deepslate I’ve left you. Both methods draw from a pool, so expect other ores along the way. Check the ore’s production tabs in EMI. Mine it, then smelt or blast Raw Replica.\n\nRead the top row for matter and the middle for patterns. If you have power and a chip but no delivery, open Why Is It Waiting? below. At the far end I have a small order for you. Our street could use some new windows.",
       "position": [
         -4.0,
         0.0
@@ -15537,7 +15537,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Start with a Replica Ingot. Nine of our little nuggets also make one. Set aside enough metal for the entire circuit before expanding it. Search EMI for the Network Pipe, Tank, Disintegrator, Chamber, Chip, Chip Storage, Replicator and Terminal.",
+      "description": "Start with a Replica Ingot. Budget 42 ingots for the first dirt order, including a batch of pipes, three tanks and a blank chip. Two tanks go into the Disintegrator. Each extra tank costs four more ingots. Search EMI for the Network Pipe, Tank, Disintegrator, Chamber, Chip, Chip Storage, Replicator and Terminal.",
       "position": [
         0.0,
         -4.0
@@ -15618,12 +15618,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:slime_ball",
+        "count": 4
       },
       "depends": "A Spoonful of Earth",
       "optional": true,
-      "description": "Craft a Terminal with six ingots, two diamonds and a pane. Connect and open it. Use the button left of search to inspect dirt. Compare its Earth cost with your stock. Search earth>10 for rich donors or *metallic for pure metal. Also look up Nether, Organic, Ender, Metallic, Precious, Living and Quantum. A huge pile of Earth still makes a very poor diamond.",
+      "description": "Craft a Terminal with six ingots, two diamonds and a pane. Connect and open it. Use the button left of search to inspect dirt. Compare its Earth cost with your stock. Search earth>10 for rich donors or *metallic for pure metal. Also look up Nether, Organic, Ender, Metallic, Precious, Living and Quantum. A huge pile of Earth still makes a very poor diamond. I’ve brought slimeballs. Look one up before feeding it in. Do you have room for both Living and Earth?",
       "position": [
         16.0,
         -4.0
@@ -15726,12 +15726,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:sand",
+        "count": 8
       },
       "depends": "One Worker",
       "optional": true,
-      "description": "Request one dirt in the Terminal. Watch Earth move into the reservation, then collect the dirt from the Terminal or the worker. You just turned a room full of machinery into a shovel. I am absurdly proud of you. Tick once the order really arrives.\n\nGather two blocks of sand. Scan one if you still need its pattern. Feed the other to the Disintegrator and compare its Earth yield with dirt.",
+      "description": "Request one dirt in the Terminal. Watch Earth move into the reservation, then collect the dirt from the Terminal or the worker. You just turned a room full of machinery into a shovel. I am absurdly proud of you. Tick once the order really arrives.\n\nTake two blocks from the sand I’ve left you. Scan one if you still need its pattern. Feed the other to the Disintegrator and compare its Earth yield with dirt.",
       "position": [
         16.0,
         0.0
@@ -15746,12 +15746,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
+        "item": "minecraft:lever",
         "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Look in the Terminal first. No sand pattern? Check for a complete scan on a chip inside connected Chip Storage. Pattern visible but too expensive? Compare Earth available with Earth already reserved. One sand normally needs two Earth. Feed the Disintegrator two dirt for a single order.\n\nStill waiting? Check energy, redstone mode and empty output slots on both worker and Terminal. Cancel a spare request before ordering again. Some stonecutting products refuse scanning or disintegration. Try plain dirt to isolate the fault.",
+      "description": "Look in the Terminal first. No sand pattern? Check for a complete scan on a chip inside connected Chip Storage. Pattern visible but too expensive? Compare Earth available with Earth already reserved. One sand normally needs two Earth. Feed the Disintegrator two dirt for a single order.\n\nStill waiting? Check energy, redstone mode and empty output slots on both worker and Terminal. Cancel a spare request before ordering again. Some stonecutting products refuse scanning or disintegration. Try plain dirt to isolate the fault. Use the lever to test the worker’s redstone mode. Flip it back before walking away.",
       "position": [
         0.0,
         4.0
@@ -15768,12 +15768,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:purple_stained_glass_pane",
+        "count": 8
       },
       "depends": null,
       "optional": true,
-      "description": "Frame one Replica Ingot in eight purple stained glass panes. Sneak and use the enclosure on the worker. Run a familiar order again. It takes four fifths of the usual time, drawing 88 FE per working tick instead of 80. This enclosure also fits one of the Stone ritual’s offering groups.\n\nSave a sheet of paper for the Motor blueprint in A Pattern You Cannot Guess. If you chose the enclosure for ProjectE, set one aside before dressing another worker.",
+      "description": "Frame one Replica Ingot in eight purple stained glass panes. Sneak and use the enclosure on the worker. Run a familiar order again. It takes four fifths of the usual time, drawing 88 FE per working tick instead of 80. This enclosure also fits one of the Stone ritual’s offering groups.\n\nSave a sheet of paper for the Motor blueprint in A Pattern You Cannot Guess. Use these eight panes and one more Replica Ingot to dress a second worker or set an enclosure aside for ProjectE.",
       "position": [
         4.0,
         4.0
@@ -15790,12 +15790,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:glow_item_frame",
+        "count": 4
       },
       "depends": null,
       "optional": true,
-      "description": "Look up the Motor blueprint in EMI. Gather six Replica Ingots, blaze powder, paper and a piston. Sneak and use a single blueprint on Chip Storage with room on a chip. Check for a complete Motor pattern in the Terminal. The drawing is spent in teaching it.\n\nMark the four tanks you’ll draw from in Print the Upgrade. A label is cheaper than a second blueprint.",
+      "description": "Look up the Motor blueprint in EMI. Gather six Replica Ingots, blaze powder, paper and a piston. Sneak and use a single blueprint on Chip Storage with room on a chip. Check for a complete Motor pattern in the Terminal. The drawing is spent in teaching it.\n\nMark the four tanks you’ll draw from in Print the Upgrade. Put the four glow item frames on the wall above them. Show a sample donor for each. I want to know which tank needs filling from across the room.",
       "position": [
         8.0,
         4.0
@@ -15812,12 +15812,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:hopper",
+        "count": 2
       },
       "depends": "A Pattern You Cannot Guess",
       "optional": true,
-      "description": "Stock 162 Metallic, 48 Precious, one Quantum and 22 Nether for the Motor. Use MatterOpedia to choose donors. Print it and fit it to a worker. Start the slider at 100. At 20 a cycle is short but the failure chance reaches half. Time several successful deliveries before choosing.\n\nTime two identical orders at different settings. Count the retries in the total.",
+      "description": "Stock 162 Metallic, 48 Precious, one Quantum and 22 Nether for the Motor. Use MatterOpedia to choose donors. Print it and fit it to a worker. Start the slider at 100. At 20 a cycle is short but the failure chance reaches half. Time several successful deliveries before choosing.\n\nTime two identical orders at different settings. Count the retries in the total. Use these two hoppers to feed separate collection chests while you compare batches.",
       "position": [
         12.0,
         4.0
@@ -15832,12 +15832,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "tmm:replica_nugget",
-        "count": 1
+        "item": "minecraft:sea_lantern",
+        "count": 16
       },
       "depends": "A Very Expensive Clod",
       "optional": true,
-      "description": "Can we make enough glass for the street? In the Terminal, check the sand pattern and its Earth cost. At two Earth per sand, process twelve dirt. Pause other orders. Try three sand on one worker. Collect them. Connect a second powered worker, request three more in parallel and compare the time. Watch both workers and count the outputs at the Terminal and machines.\n\nSmelt the six sand. Craft two rows of glass into sixteen panes. Send the panes from Mine to Works using Storage & Logistics → One Stack, One Destination. If the count is short, check reserved matter and both outputs before ordering more.\n\nSneak-click an unwanted task to cancel it. Before trying Infinite Mode, set a cheap filter, give it output space and test a stop switch with a lever. It spends real matter. Stop it before leaving.\n\nSixteen panes. A whole street can leave the shutters open tonight. I think I prefer your shovel this way.",
+      "description": "Can we make enough glass for the street? In the Terminal, check the sand pattern and its Earth cost. At two Earth per sand, process twelve dirt. Pause other orders. Try three sand on one worker. Collect them. Connect a second powered worker, request three more in parallel and compare the time. Watch both workers and count the outputs at the Terminal and machines.\n\nSmelt the six sand. Craft two rows of glass into sixteen panes. Send the panes from Mine to Works using Storage & Logistics → One Stack, One Destination. If the count is short, check reserved matter and both outputs before ordering more.\n\nSneak-click an unwanted task to cancel it. Before trying Infinite Mode, set a cheap filter, give it output space and test a stop switch with a lever. It spends real matter. Stop it before leaving.\n\nSixteen panes. A whole street can leave the shutters open tonight. Set a sea lantern behind each window. I want to see the street lit up when you come home.",
       "position": [
         16.0,
         4.0
