@@ -469,12 +469,12 @@
     "goblin-traders": {
       "issue": 842,
       "owner": "Mod intake and pack integration",
-      "status": "blocked",
-      "reason": "GOB-01. Review custom trades with the owner, particularly skulls, templates and resource exchanges. Activate with Framework only after the table and spawn review.",
+      "status": "owner-deferred",
+      "reason": "Owner deferred Goblin Traders from the next full QA build on 2026-12-31. Retain candidate and revisit after owner-approved trade design (skulls, templates and resource loops) and a future build selection.",
       "side": "both",
       "filename": "goblintraders-neoforge-1.21.1-1.11.2.jar",
       "hash": "020a4c812b83edf4c5bbd6cf1dee61ada945792632571e5814ad31f254e4fe1bd7e20e64c195d2997949711888f18f7ae96f0375a1e19262ec0284015ac27d83",
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8237054003",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8262528233",
       "requires": [
         "framework"
       ]
@@ -482,12 +482,12 @@
     "framework": {
       "issue": 842,
       "owner": "Mod intake and pack integration",
-      "status": "blocked",
-      "reason": "GOB-01 dependency. Pin with Goblin Traders after its trade decision and test server login, client rendering and reload.",
+      "status": "owner-deferred",
+      "reason": "Owner-deferred dependency of Goblin Traders for this next QA build. Revisit with GOB-01 after approved trade design and subsequent selection; verify server login, client rendering and reload before acceptance.",
       "side": "both",
       "filename": "framework-neoforge-1.21.1-0.13.11.jar",
       "hash": "bcc662c5588d0bd898f0878913b6d94d13e8fe7d58b54ae4fa15cf584a6ed5a4d202533f71f7ca40affcbd221da3d29d8b3af06329ae84faf75c68da99f27551",
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8237054003"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842#issuecomment-8262528233"
     }
   },
   "required_mod_ids": [
