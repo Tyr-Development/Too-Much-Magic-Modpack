@@ -164,11 +164,6 @@
       "inkbound"
     ]
   },
-  "bridges": {
-    "Replication": [
-      "tmm:replica_nugget"
-    ]
-  },
   "mixed": {
     "Information": "Welcome gifts, personal kit and bedding, navigation and supplies for a first spell.",
     "Vanilla": "Food, light, tools, combat and travel supplies for the survival route.",
@@ -416,6 +411,17 @@
           "minecraft:redstone_lamp",
           "reliquary:catalyzing_gland",
           "reliquary:nebulous_heart"
+        ]
+      }
+    ],
+    "replication:replicator_enclosure": [
+      {
+        "pin": "mods/replication.pw.toml",
+        "digest": "a72b1b2a9a9d7f65c7d525e2e49d34297ace3dd216c7c0a9bf200ae80f670bcb0669df2ebccd98960b54d60e941f0662ecf3a689660d66c64dd04134f1a8a91c",
+        "path": "data/replication/recipe/replicator_enclosure.json",
+        "inputs": [
+          "minecraft:purple_stained_glass_pane",
+          "replication:replica_ingot"
         ]
       }
     ]
@@ -1530,6 +1536,27 @@
     ],
     "544DE00700060001": [
       "minecraft:scaffolding"
+    ],
+    "544D305000300001": [
+      "minecraft:deepslate"
+    ],
+    "544D8C0203000006": [
+      "minecraft:slime_ball"
+    ],
+    "544D8C020300000B": [
+      "minecraft:sand"
+    ],
+    "544D8C020300000C": [
+      "minecraft:lever"
+    ],
+    "544D8C020300000E": [
+      "minecraft:glow_item_frame"
+    ],
+    "544D8C020300000F": [
+      "minecraft:hopper"
+    ],
+    "544D8C0203000010": [
+      "minecraft:sea_lantern"
     ]
   },
   "registered": [
@@ -1968,6 +1995,7 @@
     "minecraft:crying_obsidian",
     "minecraft:cyan_banner",
     "minecraft:dandelion",
+    "minecraft:deepslate",
     "minecraft:dried_kelp_block",
     "minecraft:end_stone_bricks",
     "minecraft:feather",
@@ -1995,6 +2023,7 @@
     "minecraft:honey_block",
     "minecraft:honey_bottle",
     "minecraft:honeycomb",
+    "minecraft:hopper",
     "minecraft:ice",
     "minecraft:ink_sac",
     "minecraft:iron_axe",
@@ -2043,6 +2072,7 @@
     "minecraft:prismarine_brick_slab",
     "minecraft:prismarine_slab",
     "minecraft:pumpkin",
+    "minecraft:purple_stained_glass_pane",
     "minecraft:purple_wool",
     "minecraft:quartz_block",
     "minecraft:rabbit",
@@ -2060,6 +2090,7 @@
     "minecraft:sand",
     "minecraft:sandstone",
     "minecraft:scaffolding",
+    "minecraft:sea_lantern",
     "minecraft:seagrass",
     "minecraft:shears",
     "minecraft:slime_ball",
@@ -2265,7 +2296,6 @@
     "theurgy:alchemical_salt_strata",
     "theurgy:copper_wire",
     "theurgy:sal_ammoniac_crystal",
-    "tmm:replica_nugget",
     "tombstone:blue_marble",
     "tombstone:carmin_marble",
     "tombstone:dark_marble",
