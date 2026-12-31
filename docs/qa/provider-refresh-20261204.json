@@ -1356,34 +1356,34 @@
     },
     "tyr_progression": {
       "repository": "Tyr-Development/Tyr-Progression",
-      "tag": "v0.1.11-dev",
-      "source_commit": "7f2d32453a20edd0068710f358a48425a092cdf7",
-      "filename": "tyr_progression-0.1.11-dev.jar",
-      "sha256": "a7ee8556eb5840b7a59ebfac6d7f26346afbf7eeef0bc69b590fbe2c2df298da",
-      "size": 5594356,
-      "release_id": 504521862,
-      "asset_id": 974093602,
+      "tag": "v0.1.12-dev",
+      "source_commit": "1244dfa787a74e84e70724884cce3da3dd52b7a1",
+      "filename": "tyr_progression-0.1.12-dev.jar",
+      "sha256": "05ceb33b13b28f19b11325ba6042bb8e97f5804b9982f0028ceebbfe528cb39f",
+      "size": 5618120,
+      "release_id": 505857008,
+      "asset_id": 980334910,
       "immutable": true,
-      "main_ci": 52836289014,
-      "staging_run": 52838103959,
-      "staging_artifact": 18276349862,
-      "staging_archive_sha256": "0788a5cfa979df6d05906f0b298d62f30f6603a0c497776b506bdea1f7a7ea59",
-      "public_verification_run": 52838103959,
+      "main_ci": 53037818466,
+      "staging_run": 53040076860,
+      "staging_artifact": 18361936715,
+      "staging_archive_sha256": "a3dcb36edf12c33a3f85f18de7eeed6d849fec957a170570bdd14d15e9c8db37",
+      "public_verification_run": 53040076860,
       "canonical_repository": "Tyr-Development/Tyr-Progression",
-      "public_url": "https://github.com/Tyr-Development/Tyr-Progression/releases/download/v0.1.11-dev/tyr_progression-0.1.11-dev.jar",
-      "tests": 1165,
+      "public_url": "https://github.com/Tyr-Development/Tyr-Progression/releases/download/v0.1.12-dev/tyr_progression-0.1.12-dev.jar",
+      "tests": 1181,
       "runtime_acceptance": false,
       "library_sha256": "2ddbc6a6121c367b4aa87de57df04287086184a3eb1c14d0b3d80d99ec304c54",
       "pack_cutover_review": {
-        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Progression/actions/runs/52836289014",
+        "upstream_checks": "https://github.com/Tyr-Development/Tyr-Progression/actions/runs/53037818466",
         "provider_lock_parity": "https://github.com/heatwaveqc/Tyr-Progression/pull/69",
         "ownership_review": "https://github.com/heatwaveqc/Tyr-Progression/pull/70",
-        "rights_review": "https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8234377447"
+        "rights_review": "https://github.com/Tyr-Development/Tyr-Progression/issues/10#issuecomment-8265683493"
       },
-      "cutover_status": "Verified 0.1.11-dev with the Library 0.4.0 compile lock and required [0.4.0,) range. Retest melee and indirect damage credit, Hunter brewing after reload, path unlocks and the HUD on matched builds.",
+      "cutover_status": "Progression 0.1.12-dev with Library 0.4.0 includes Wizard, repeat-action MXP repair, Mahou compatibility and configurable Unlimited Monk companions.",
       "retired_source_checkpoint": "4f4321d8e2df915034935118d7f63e88edc93d06",
       "path_git_blob_sha1": {
-        "core.json": "6d88714b72f034e1335e9d8dc86dbe2417296884",
+        "core.json": "a2f06fc1c3c1d15ee453388ecb929896430bcdac",
         "dragon.json": "94ed7c10da645df6f30942146c1e891e131c556d",
         "gilded.json": "fbd43e1e1292d13cd13cd64d34b4728432888e23",
         "hunter.json": "f5cdbd2c4804d95cb42e4f3b974e1ab0c77dd57e",
@@ -1434,7 +1434,7 @@
         }
       },
       "specialized_abi_replay": {
-        "source_commit": "7f2d32453a20edd0068710f358a48425a092cdf7",
+        "source_commit": "1244dfa787a74e84e70724884cce3da3dd52b7a1",
         "source_blobs": {
           "tools/e4_payment_abi_ci.py": "493abaf895c6bc5950cb8d8cb0b0dc129c90eef9",
           "tools/e5b_lich_abi.py": "cd9c7c3f908b02ec4dd2073b9a23af413d4959f8",
@@ -1451,11 +1451,11 @@
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/PrimalRitualCatalog.java": "9884f66dfbebc3d0ea515643a9af6c15ea64bd68",
           "src/main/java/io/github/heatwaveqc/tyr/progression/mxp/core/MalumRitualCatalog.java": "571ad4973425f98976d53d876977a1e267ec646b"
         },
-        "upstream_run": 52836289014,
-        "upstream_job": 163558348342,
+        "upstream_run": 53037818466,
+        "upstream_job": 164229657441,
         "upstream_step": "Compile, run module checks, build local JAR",
-        "diagnostic_artifact": 18275714230,
-        "diagnostic_archive_sha256": "94873d5fea76eac7fd4eea7cbfc78b93604137c741efa5742fc8ed09e301b56d",
+        "diagnostic_artifact": 18361120407,
+        "diagnostic_archive_sha256": "1140d72116977decd9c7e0a18692ca84e3d7d8ab308d6d38f76631e3fab8e531",
         "upgrades": {
           "goety": {
             "filename": "goety-3.2.3.jar",
@@ -1508,18 +1508,18 @@
             "review": "Exact source CI checked 70 Witchery and 24 Forbidden Magic anchors with zero holds. Retain the original semantic review in design/DEPLOYMENT-RECOVERY-JAWR-2026-12-06.md. Runtime weaving pending."
           }
         },
-        "note": "All 14 replay source blobs match. The main CI archive reports 14 Dragon Survival targets. Botania 3.0.1 adds the optional ManaRepairHandler.onPlayerTick method and its one ItemStack.is call compared with 2.0.2. Test equipped mana repair in game."
+        "note": "All 14 replay source blobs match the reviewed release tree. Recheck the exact provider pins in hosted CI. Compared with 2.0.2, Botania 3.0.1 adds the optional ManaRepairHandler.onPlayerTick method and its one ItemStack.is call. Test equipped mana repair in game."
       },
       "previous": {
         "repository": "Tyr-Development/Tyr-Progression",
-        "tag": "v0.1.8-dev",
-        "source_commit": "2a8fab843bb1d989b68303a12bdbf25836a55940",
-        "filename": "tyr_progression-0.1.8-dev.jar",
-        "sha256": "4e8422b29717c6c581e173772fbc938bd1793ae349933d4fc1eb409d91a909dc",
-        "size": 5006818,
-        "release_id": 495483152,
-        "asset_id": 931638889,
-        "public_verification_run": 51482515640
+        "tag": "v0.1.11-dev",
+        "source_commit": "7f2d32453a20edd0068710f358a48425a092cdf7",
+        "filename": "tyr_progression-0.1.11-dev.jar",
+        "sha256": "a7ee8556eb5840b7a59ebfac6d7f26346afbf7eeef0bc69b590fbe2c2df298da",
+        "size": 5594356,
+        "release_id": 504521862,
+        "asset_id": 974093602,
+        "public_verification_run": 52838103959
       }
     },
     "tmm_economy": {
@@ -1591,7 +1591,7 @@
       }
     }
   },
-  "library_consumer_hold": "Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev require Tyr Library [0.4.0,). Economy 0.1.6-dev requires [0.2.1,). All require AFTER on BOTH sides. Verify dependency closure and duplicate classes with 0.4.0 before assembly.",
+  "library_consumer_hold": "Progression 0.1.12-dev and Trader’s Vengeance 0.1.3-dev require Tyr Library [0.4.0,). Economy 0.1.6-dev requires [0.2.1,). All require AFTER on BOTH sides. Verify dependency closure and duplicate classes with 0.4.0 before assembly.",
   "utilities_pack_configuration": {
     "source_release": "v0.1.5-dev",
     "source_commit": "63e37ba52584ca8989390183b4298880be33c582",
