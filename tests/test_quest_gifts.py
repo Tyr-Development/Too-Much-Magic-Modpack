@@ -4,7 +4,7 @@ from scripts.quest_gifts import reason, successors
 
 class GiftEvidence(unittest.TestCase):
     def setUp(self):
-        self.policy = dict(providers={"Brew": ["brew"]}, mixed={"Camp": "Provisions"}, bridges={},
+        self.policy = dict(providers={"Brew": ["brew"]}, mixed={"Camp": "Provisions"},
                            lessons={"a": ["minecraft:bread"]}, tags={"#c:dusts": ["other:dust"]},
                            recipes={"brew:kettle": [{"inputs": ["#c:dusts", "other:iron"]}]})
         self.a = dict(chapter="Brew", quest_id="a", title="Start", criterion={"type": "checkmark"})
@@ -32,3 +32,14 @@ class GiftEvidence(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "other:lamp"):
             for gift in ("minecraft:bread", "other:lamp"):
                 reason(camp, gift, self.policy, [])
+
+    def test_replication_supplies_are_lesson_specific(self):
+        import json
+        from scripts.quest_gifts import POLICY
+
+        policy = json.loads(POLICY.read_text())
+        row = dict(self.a, chapter="Replication", quest_id="544D305000300001")
+        self.assertEqual(reason(row, "minecraft:deepslate", policy, []), "lesson")
+        for other in ("minecraft:lever", "tmm:replica_nugget", "minecraft:diamond"):
+            with self.assertRaises(ValueError):
+                reason(row, other, policy, [])
