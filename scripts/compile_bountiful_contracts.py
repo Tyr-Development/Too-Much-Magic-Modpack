@@ -341,10 +341,31 @@ def compile_candidate(catalog, audit, review):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--audit",type=Path,required=True)
-    p.add_argument("--review",type=Path,required=True)
-    p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--audit",type=Path)
+    p.add_argument("--review",type=Path)
+    p.add_argument("--out",type=Path)
+    p.add_argument("--paired", choices=("staples", "report"),
+                   help="Print the isolated two-hunt pilot or the offline ledger review to stdout")
+    p.add_argument("--snapshot", type=Path, help="Same-invocation #47 export for paired report")
+    p.add_argument("--expected-source-sha")
+    p.add_argument("--expected-denomination-multiplier", type=int)
+    p.add_argument("--capturing-snapshot", type=Path, help="TMM_CAPTURING_SNAPSHOT JSON payload")
     a=p.parse_args()
+    legacy = (a.audit, a.review, a.out)
+    snapshot = (a.snapshot, a.expected_source_sha, a.expected_denomination_multiplier)
+    if a.paired != "report" and (any(x is not None for x in snapshot) or a.capturing_snapshot):
+        p.error("snapshot evidence is only used with --paired report")
+    if a.paired:
+        if any(legacy):
+            p.error("paired offers cannot be combined with native pool output")
+        from bountiful_offers import pilot, report
+        if any(x is not None for x in snapshot) and None in snapshot:
+            p.error("supply the snapshot, expected source SHA and denomination multiplier together")
+        payload = pilot() if a.paired == "staples" else report(*snapshot, a.capturing_snapshot)
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+        return
+    if not all(legacy):
+        p.error("native pools require --audit, --review and --out")
     out=a.out.resolve()
     if out == ROOT or ROOT in out.parents:
         raise ValueError("output must be an isolated directory outside the checkout")
