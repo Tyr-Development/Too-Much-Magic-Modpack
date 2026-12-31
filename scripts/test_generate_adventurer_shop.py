@@ -445,12 +445,15 @@ class ProvisionalShopTest(unittest.TestCase):
                       if e["item"]["item"] == "minecraft:nether_gold_ore")
         self.assertEqual(nether["requiredStages"], ["tmm_shop_nether"])
         self.assertEqual(nether["requiredStageDescriptions"], ["Visit the Nether"])
-        self.assertEqual(quotes["BUY", "minecraft:nether_gold_ore"], (2, 5670))
-        for metal, lot, buy, sell in (("iron", 2, 709, 806), ("copper", 4, 709, 403),
-                                      ("gold", 2, 5670, 6450)):
-            self.assertEqual(quotes["BUY", "minecraft:deepslate_" + metal + "_ore"], (lot, buy))
+        self.assertEqual(quotes["BUY", "minecraft:nether_gold_ore"], (1, 2970))
+        for ore in ("embers:deepslate_lead_ore", "occultism:silver_ore_deepslate"):
+            self.assertEqual(quotes["BUY", ore], (1, 742))
+        for metal, buy, sell, raw in (("iron", 371, 806, Fraction(22, 7)),
+                                      ("copper", 650, 403, 11),
+                                      ("gold", 2970, 6450, Fraction(22, 7))):
+            self.assertEqual(quotes["BUY", "minecraft:deepslate_" + metal + "_ore"], (1, buy))
             self.assertEqual(quotes["SELL", "minecraft:" + metal + "_ingot"], (64, sell))
-            self.assertGreater(Fraction(buy, lot), 18 * Fraction(sell, 64))
+            self.assertGreater(buy, raw * 6 * Fraction(sell, 64))
         for item in set(P["ore_family_overrides"]) | set(P["raw_metal_ids"]):
             self.assertNotIn(("SELL", item), quotes)
         for cat in CATALOG["categories"] + CATALOG["sale_categories"]:
@@ -469,10 +472,13 @@ class ResourceEconomyTest(unittest.TestCase):
     def test_ordinary_roots_and_conversions(self):
         metals = self.roots("metals", "projecte")
         drops = self.roots("defaults", "projecte")
+        # Fortune V ore_drops rolls 0..6 and clamps zero to one.
+        fortune = Fraction(sum(max(1, roll) for roll in range(7)), 7)
         for name, unit in (("copper", 126), ("iron", 252), ("tin", 252), ("silver", 504),
                            ("lead", 504), ("nickel", 1008), ("gold", 2016), ("uranium", 4032)):
+            base = Fraction(sum(range(2, 6)), 4) if name == "copper" else 1
             for form, expected in (("ingots/", unit), ("dusts/", unit), ("nuggets/", unit // 9),
-                                   ("raw_materials/", 6 * unit), ("ores/", 18 * unit),
+                                   ("raw_materials/", 6 * unit), ("ores/", base * fortune * 6 * unit),
                                    ("storage_blocks/", 9 * unit), ("storage_blocks/raw_", 54 * unit)):
                 self.assertEqual(metals["c:" + form + name], expected)
             self.assertEqual(unit % 9, 0)
