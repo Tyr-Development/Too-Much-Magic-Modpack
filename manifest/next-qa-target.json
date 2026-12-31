@@ -34,8 +34,8 @@
     "wizard-samurai": {
       "issue": 1221,
       "owner": "Mod intake and pack integration",
-      "status": "included",
-      "reason": "Verify native spellbook, armor, spells and equipment alongside Iron’s Spells.",
+      "status": "owner-deferred",
+      "reason": "Owner deferred Wizard Samurai for this build only (#1221). CurseForge 9354215 requires manual download and Modrinth 1.5.2 cannot use the current AzureLib. Retain Samurai Dynasty and revisit an authorized unattended source.",
       "side": "both",
       "requires": [
         "samurai-dynasty",
@@ -46,7 +46,7 @@
       ],
       "filename": "wizard_samurai-1.5.4.11.jar",
       "hash": "898d36d2df34a1dd44425af59d455f6589c941363916bef008e4bce701d0bcb5d607521c11787b17ba3e3a5ceb70536ff7e579b2b4e3ed9a6d289037886cf279",
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/1221#issuecomment-8266540720"
     },
     "lithosphere": {
       "issue": 837,
@@ -171,7 +171,7 @@
       "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8236245088",
       "status": "included",
       "hash": "f71ea7694d35b1fc6bc8cbbbe4a79e78374907d01335d714bd2b88446dda06cb4e51b46f149cc295e78221c66c8ed2a405f0b966629ef6a9a1a5774dec3b941b",
-      "reason": "Wizard Samurai requires 3.2.2 or newer. Recheck Cataclysm Spellbooks and Discerning the Eldritch animations.",
+      "reason": "Retain the tested AzureLib pin for Samurai Dynasty, Cataclysm Spellbooks and Discerning the Eldritch. Recheck animations.",
       "supersedes": "azurelib-neo-1.21.1-3.1.16.jar"
     },
     "aces-spell-utils": {
@@ -772,7 +772,6 @@
     "terrablender",
     "oh-the-trees-youll-grow",
     "samurai-dynasty",
-    "wizard-samurai",
     "wither-skeleton-tweaks",
     "distant-horizons",
     "flowerary"
@@ -955,7 +954,8 @@
     "#294 · Faithful 64x Release 6 is the fresh client default. Retain existing user selections, no Cathobb. See manifest/resourcepacks.json.",
     "December 31 #431 · Utilities 0.1.5-dev supplies the welcome hall and Foliot candle ritual. Keep the inventory fix enabled and legacy Safe Spawn disabled.",
     "December 31 #431 · Economy 0.1.6-dev with Library 0.4.0 and ProjectE adds seven rotating diamond offers. Verify personal prices and Summit eligibility.",
-    "December 31 #431 · Progression 0.1.12-dev with Library 0.4.0 includes Wizard, repeat-action MXP repair, Mahou compatibility and configurable Unlimited Monk companions."
+    "December 31 #431 · Progression 0.1.12-dev with Library 0.4.0 includes Wizard, repeat-action MXP repair, Mahou compatibility and configurable Unlimited Monk companions.",
+    "December 31 · Owner deferred Wizard Samurai for this build only (#1221). CurseForge 9354215 requires manual download and Modrinth 1.5.2 cannot use the current AzureLib. Retain Samurai Dynasty and revisit an authorized unattended source."
   ],
   "safe_spawn_enabled": false
 }
