@@ -1,5 +1,7 @@
 """TMM #523 content guarantees independent of the optional Economy provider."""
+import hashlib
 import json
+import tomllib
 from pathlib import Path
 import sys
 import unittest
@@ -13,6 +15,11 @@ class DiamondPresets(unittest.TestCase):
     def test_roster(self):
         data = catalog()
         policy = json.loads((ROOT / "manifest/adventurer-shop-policy.json").read_text())["diamond_stock"]
+        path = policy["catalog"]
+        self.assertEqual(path, "config/tyr_economy/diamond_stock.json")
+        files = tomllib.loads((ROOT / "index.toml").read_text())["files"]
+        self.assertEqual([row["hash"] for row in files if row["file"] == path],
+                         [hashlib.sha256((ROOT / path).read_bytes()).hexdigest()])
         self.assertEqual(data["schema"], 1)
         self.assertEqual({"minecraft:diamond_" + slot for slot in data["slots"]}, set(policy["items"]))
         self.assertEqual(len(data["slots"]), 7)
