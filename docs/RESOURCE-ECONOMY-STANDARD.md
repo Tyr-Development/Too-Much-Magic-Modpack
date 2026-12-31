@@ -8,12 +8,16 @@ All numbers below use base EMC. The Economy runtime applies the installed denomi
 
 | Metal | Nugget | Ingot or dust | Raw | Ore | Refined block | Raw block |
 |---|---:|---:|---:|---:|---:|---:|
-| Copper | 14 | 126 | 756 | 2,268 | 1,134 | 6,804 |
-| Iron and tin | 28 | 252 | 1,512 | 4,536 | 2,268 | 13,608 |
-| Silver and lead | 56 | 504 | 3,024 | 9,072 | 4,536 | 27,216 |
-| Nickel | 112 | 1,008 | 6,048 | 18,144 | 9,072 | 54,432 |
-| Gold | 224 | 2,016 | 12,096 | 36,288 | 18,144 | 108,864 |
-| Uranium | 448 | 4,032 | 24,192 | 72,576 | 36,288 | 217,728 |
+| Copper | 14 | 126 | 756 | 8,316 | 1,134 | 6,804 |
+| Iron and tin | 28 | 252 | 1,512 | 4,752 | 2,268 | 13,608 |
+| Silver and lead | 56 | 504 | 3,024 | 9,504 | 4,536 | 27,216 |
+| Nickel | 112 | 1,008 | 6,048 | 19,008 | 9,072 | 54,432 |
+| Gold | 224 | 2,016 | 12,096 | 38,016 | 18,144 | 108,864 |
+| Uranium | 448 | 4,032 | 24,192 | 76,032 | 36,288 | 217,728 |
+
+The owner’s December 31 revision targets average break-even in base EMC for Fortune V followed by six ingots per raw material. The seven equally likely ore_drops multipliers are 1, 1, 2, 3, 4, 5 and 6. A single raw drop therefore prices the ore at 22/7 × 6 = 132/7 ingots. Copper starts with 2–5 raw, so its mean is 3.5 × 22/7 = 11 raw, worth 66 ingots. Use exact fractions until pricing. Lower yields cost EMC and more productive routes can earn a surplus.
+
+This is a common tag price for conventional ores. Nether gold drops nuggets when mined and shares the intact gold ore processing tag and shop price. The raw-drop average applies to ordinary gold in stone and deepslate. Verify loaded tag membership, effective Fortune, extra drops and special routes separately.
 
 Tag values do not introduce material forms or grant acquisition. Keep the conventional provider whitelist and the exclusions for magical variants. In particular, do not merge every member of c:gems/quartz or c:gems/emerald. Diamond and emerald ore in stone or deepslate and ordinary Nether and Primal Magick quartz ore use 14 times one gem (114,688, 229,376 and 3,584 respectively). Coal stays at 384. Lapis and redstone retain three times 6.5 × 864 and 4.5 × 64 respectively. Require actual loot and progression evidence for special stone variants, magical variants and other multi-drop families. No change to refined gems, manual harvesting or Fortune.
 
@@ -30,15 +34,17 @@ The provisional catalogue replays the historical registry and reviewed ordinary 
 | BUY one diamond ore | 8,960 |
 | BUY one emerald ore | 17,920 |
 | BUY one ordinary quartz ore | 280 |
-| BUY four copper or two iron ores | 709 |
-| BUY two gold ores | 5,670 |
+| BUY one copper ore | 650 |
+| BUY one iron ore | 371 |
+| BUY one silver or lead ore | 742 |
+| BUY one gold ore | 2,970 |
 | SELL 64 copper / iron / gold ingots | 403 / 806 / 6,450 |
 | Copper consuming contracts I–IV | 630 / 1,890 / 5,670 / 22,680 |
 | Iron consuming contracts I–IV | 1,260 / 3,780 / 11,340 / 45,360 |
 
 * There is no ordinary raw-metal or ore SELL in the catalogue. BUY access is distinct from the ability to convert mined goods using ProjectE. Test the saved shop, player-created stock, physical token exchange, other wallets, automation and pre/post-unlock behavior. The wandering trader uses independent emerald offers. Bountiful’s historical review is a separate pilot.
 * The 125% BUY and 80% wholesale SELL targets now require more than 21.875 ordinary loose gems per purchased ore before rounding. Vanilla ore_drops expectation first crosses the checked diamond and emerald offers at Fortune XLIII, previously IX. This arithmetic does not establish that such a level is attainable. Confirm actual enhanced harvesting and automated rates with the owner before release.
-* The first three metal tiers pay 10×, 7.5× and 5× once. Industrial Exchange consumes 256 blocks at 1.25× with the existing repeat cooldown. A direct ore purchase followed by 18 refined units and wholesale SELL loses value. In contrast, a player able to turn physical currency into learned blocks and claim the premium can gain 25% per repeat before other costs. Verify actual gates, team/claim behavior, cooldown units and any automation. Measure emerald and diamond exchanges and round-off separately. Do not infer a universal anti-arbitrage guarantee from the absence of ore SELL.
+* The first three metal tiers pay 10×, 7.5× and 5× once. Industrial Exchange consumes 256 blocks at 1.25× with the existing repeat cooldown. At the Fortune V and 6× baseline, buying ore then selling the ingots wholesale loses value on average. Industrial Exchange instead pays the same 125% rate targeted by ore BUY, subject to coin rounding. A player able to convert physical currency into learned blocks and claim the premium can gain 25% per repeat before other costs. Verify actual gates, team/claim behavior, cooldown units and any automation. Measure emerald and diamond exchanges and round-off separately. Do not infer a universal anti-arbitrage guarantee from the absence of ore SELL.
 * Existing ore and equipment stacks can redeem for more. Compare matched pre/post stock, account balances and queued rewards on a disposable copy. Include full-stack, long-value, existing-world refresh and rollback checks. Preserve the original save and ledger.
 
 ### Production and provider checks
