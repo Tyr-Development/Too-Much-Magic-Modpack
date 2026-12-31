@@ -2,9 +2,7 @@
 
 The [December 30 direction](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/523#issuecomment-8236365002) keeps seven visible offers and eight named alternatives per slot. The first four in each list preserve the November roster, including the [four Reactive replacements](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/523#issuecomment-7087204604). Use ordinary supported levels even if an optional configuration could raise the cap. The fifth through eighth choices add new combinations. One item per slot is vanilla-only. Only two have ordinary Mending.
 
-## Activation with the next provider pin
-
-The current 0.1.5-dev binary ignores this format. Keep these files outside the index until a verified Economy release contains [#51](https://github.com/Tyr-Development/Tyr-Economy/pull/51). In the same pin change move only `diamond_stock.json` to `config/tyr_economy/diamond_stock.json`, index it, and update the index digest. In `manifest/adventurer-shop-policy.json` retire the vanilla-only `allowed_enchant_namespace` field in favor of the catalog path. Keep the empty managed tab, ordinary iron, existing IDs and seven-day schedule. Removing the catalog restores standalone generation, so pair any rollback with the previous pin and policy.
+Economy 0.1.6-dev reads `config/tyr_economy/diamond_stock.json`. The empty managed tab, ordinary iron, existing IDs and seven-day schedule remain in place. To roll back, restore the previous provider, policy and index together.
 
 Prices use the existing 2× standard and 4× premium appraisals. The standard band covers focused builds and significant drawbacks. Premium rewards combinations of sustained attack, salvage, defense or casting. Check the real preview and debit even on cursed items. There are no rolled affixes, spell components or Pastel unlocks here.
 

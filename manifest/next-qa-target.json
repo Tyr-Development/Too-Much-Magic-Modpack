@@ -335,12 +335,12 @@
       "issue": 507,
       "owner": "Utilities release and pack integration",
       "status": "included",
-      "reason": "Utilities 0.1.4-dev includes the terrain repair and enables inventoryBookFix in this pack.",
+      "reason": "Utilities 0.1.5-dev supplies the welcome hall and Foliot candle ritual. Keep the inventory fix enabled and legacy Safe Spawn disabled.",
       "side": "both",
-      "supersedes": "tmm_safe_spawn-0.1.3-dev.jar",
-      "filename": "tmm_safe_spawn-0.1.4-dev.jar",
-      "hash": "fb73f8eb0a81d2b6a5f546847d90e50f9d34cbccb0c2e3d707ba8227248ed901",
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-7999649330"
+      "supersedes": "tmm_safe_spawn-0.1.4-dev.jar",
+      "filename": "tmm_safe_spawn-0.1.5-dev.jar",
+      "hash": "05963607eb3ec6024204fc3cb9f59751cde66dc3380c96b93898c233bae1cc9b",
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8264597011"
     },
     "gleam": {
       "issue": 1145,
@@ -382,16 +382,16 @@
       "issue": 431,
       "owner": "Pack integration",
       "status": "included",
-      "reason": "Immutable v0.1.5-dev verified with the coupled #1153 Library and consumer selection.",
+      "reason": "Economy 0.1.6-dev with Library 0.4.0 and ProjectE adds seven rotating diamond offers. Verify personal prices and Summit eligibility.",
       "side": "both",
-      "filename": "tmm_economy-0.1.5-dev.jar",
-      "supersedes": "tmm_economy-0.1.2-dev.jar",
+      "filename": "tmm_economy-0.1.6-dev.jar",
+      "supersedes": "tmm_economy-0.1.5-dev.jar",
       "requires": [
         "tyr_library",
         "projecte"
       ],
-      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8001791023",
-      "hash": "e5c8d2dd9230485098dfeb7d4f1c7d52ed85a3e18e3c8950e691e1e18df7add4"
+      "evidence": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431#issuecomment-8264597011",
+      "hash": "10cf669d40441b8b81a84078f7acc57a6df291df3af73ed4c661fd7fac78a5fb"
     },
     "tyr_prefab": {
       "issue": 431,
@@ -952,7 +952,9 @@
     "December 23 #1164 · Temporarily disable Safe Spawn after repeated search timeouts on Lithosphere. Use vanilla initial spawn selection without frozen-ocean guarantees. Retain Utilities and all other compatibility settings.",
     "Progression 0.1.8-dev replaces 0.1.7-dev for #431. Check armor and spectator transitions, pets, regeneration, ritual timing, HUD updates and weapon swaps. Keep Safe Spawn disabled per #1164.",
     "2026-12-30 #431 · Select Progression 0.1.11-dev and Trader’s Vengeance 0.1.3-dev with Library 0.4.0 on both sides. Keep Economy at 0.1.5-dev. Leave Safe Spawn disabled per #1164. Check direct and attributed damage, Hunter brewing and HUD refresh in game.",
-    "#294 · Faithful 64x Release 6 is the fresh client default. Retain existing user selections, no Cathobb. See manifest/resourcepacks.json."
+    "#294 · Faithful 64x Release 6 is the fresh client default. Retain existing user selections, no Cathobb. See manifest/resourcepacks.json.",
+    "December 31 #431 · Utilities 0.1.5-dev supplies the welcome hall and Foliot candle ritual. Keep the inventory fix enabled and legacy Safe Spawn disabled.",
+    "December 31 #431 · Economy 0.1.6-dev with Library 0.4.0 and ProjectE adds seven rotating diamond offers. Verify personal prices and Summit eligibility."
   ],
   "safe_spawn_enabled": false
 }
