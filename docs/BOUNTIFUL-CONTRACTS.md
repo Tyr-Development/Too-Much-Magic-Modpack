@@ -1,6 +1,106 @@
 # Bountiful contract implementation — #365
 
-## Current owner policy — 2026-11-23 (#365/#523)
+## Paired contract review · December 30, 2026 · #365 and #523
+
+The [December ledger](../manifest/bountiful-paired-contracts.json) preserves the JSON data from
+Mei's `TMM-Bounty-Ledger.html` against `dcc15ec018b749961a0ff32ee537e38601f2e96a`.
+The proposed wages and quantities are offline design inputs. The indexed native v2 pilot at
+`a7f0d202b1b2a6ea46699697a798bb4352baf067` still offers 24 physical coins for hunting.
+Do not put higher fees into those proximity-based pools. Their independent worth matching
+cannot guarantee the correct objective or settle a personal kill.
+
+Run these read-only checks from the pack root with Python 3.12.
+
+```sh
+python3 scripts/compile_bountiful_contracts.py --paired report
+python3 scripts/compile_bountiful_contracts.py --paired staples
+python3 -m unittest discover -s tests -p 'test_bountiful*.py'
+python3 scripts/build_bountiful_live_pilot.py --verify
+python3 scripts/build_bountiful_live_pilot.py --current-economy --verify
+```
+
+The first command reports evidence and holds. The second prints the two-offer schema 1
+fixture for Tyr Economy's optional `config/tyr_economy/bounties.json` reader. Both write
+only to stdout. The fixture pairs eight zombies or six skeletons with 1,200 coins and
+20 minutes. The checked-in Adventuring Gear tab charges 1,073 for the full iron suit,
+sword and 64 arrows, leaving 127. No new pool, provider pin, quest, recipe, saved slip,
+player balance or board state changes in this slice.
+
+### What the model checks
+
+- [Fixed terms and rotations](../scripts/bountiful_offers.py) use three decree sockets and 21
+  visible places. The Inn starts with hunting, culinary and fishing. Reserve seven places
+  per installed decree, cap hunting at seven, then fill gaps with distinct shipments. A
+  player can always request another staple. The server round advances every 120 loaded
+  seconds. Premium identity uses the player's ID, original posting round and offer ID,
+  so a different board or a later redemption cannot change the claim. Persist this key
+  in the native consumer. The offline model keeps no player state.
+- The full simulated roster covers 128 species in 43 rounds. Local, field and dangerous
+  lists contain 11, 86 and 29 species. Two distinct field choices appear each round.
+  Seeded lists cycle without reshuffling at wraparound. Pass only verified, accessible
+  hints to `board`. Empty route data leaves both staples. Prove two accessible local
+  field routes for newcomers before enabling rotations. Check each player's access again
+  before acceptance. Keep all 78 reserve species out.
+- All 206 IDs occur in creature review r6 and the November 29 installed entity index.
+  The November 18 census records all candidate egg and delivery item IDs. Egg names,
+  capture eligibility and an actual survival route are separate checks. Supply the JSON
+  payload from Economy's `TMM_CAPTURING_SNAPSHOT` log via `--capturing-snapshot` with
+  `--paired report`. Reconcile the native canonical pair, effective deny list and held
+  variants. Verify survival acquisition, hostility, ownership, transformations and a
+  functioning spawner before offering that exact species by offhand egg or completed slip.
+  Keep the egg. Use the measured repeat cycle without the search premium. A verified
+  wild source can stand alone.
+- The 59 lots include 55 ordinary candidates and four industrial **benchmarks**.
+  Keep the existing repeatable fourth sales and their prerequisites. No duplicate Mining
+  orders. Consolidation requires a separate owner decision and atomic removal of the old
+  IV payments while retaining quest IDs, directions and the first three bonuses.
+  All 228 ledger sale rows match the shop at review. Exclude the 1:1 Coin Exchange.
+- For five coin offers and up to two materials per ordinary row, only consider useful,
+  distinct approved items worth at least the displaced coin quote at 16 base EMC per coin.
+  Show the exact item, count and opportunity cost. Otherwise keep the coins. The 24
+  school and 13 form/class drafts remain held, including Occultism's locked rewards
+  and signed applications. Paper plus bone conflicts with the werewolf application.
+  Paper plus ectoplasm conflicts across Goety and Goety Lich. Resolve those overlaps and
+  check loaded recipe conflicts before adding any drafts, including Salvage with rotten
+  flesh, Farming with wheat, Mining with cobblestone and Forestry with an oak log.
+
+### Pricing and remaining acceptance
+
+Add `--snapshot DIR --expected-source-sha SHA --expected-denomination-multiplier N`
+to `--paired report` for the same-invocation #47 export, including shop facts. Verify the
+installed manifest and source label separately. The existing shop reader checks the
+export and coin/penny scaling. Prices compare mapped goods to the same mapped coin.
+The November 29 shop subset has stack evidence for 16 lots. The report leaves current
+capacity and ingredient totals unknown until measured. Require the shipment to fit in
+27 main slots, leaving the hotbar free for a slip and equipment. Check exact progress,
+consume once on successful redemption and leave partial or remote stock alone.
+
+The four ledger trials use assumed wall times. Apply the higher of 150% of lot EMC,
+120% of the best repeatable payout for that lot, or costs plus 120% of outside net
+income over the full cycle. Round up to whole coins. Combat fees use shared board
+levels 0, 5, 15 and 25 at ×1, ×2, ×4 and ×8. Cover costs plus a 50% lead over the
+best comparable delivery or outside rate and round up to tens. Ignore loot in pricing.
+Publish fixed terms after measuring full production, handling, active time and competing
+routes at comparable equipment stages. The hypothetical 60-emerald/minute order would
+require 46,320 per 20-second slip. Measure the farm before considering a fee change.
+
+Before rollout, verify the released Economy provider against Bountiful 8.0.0-beta.2
+and Q Shop 1.8.5 on both sides. Keep old slips redeemable on their original terms,
+retire old postings only at migration and preserve decree IDs and board reputation.
+In a separately approved disposable build, check the following.
+
+- Land the final exact-target hit with melee, bow, Ars or Iron's. Check manual area
+  damage and attributed lingering damage. Exclude nearby players, passive farms, fake
+  players, pets, autonomous casts and summons. Confirm one active personal combat
+  assignment alongside deliveries. Preserve team family milestones and Rōnin redemptions.
+- Test both finite Gateways plus an incorrect encounter. Require victory and a personal
+  qualifying kill in the same instance. Keep normal loot. Pay the supplying contractor
+  a single measured replacement allowance on victory, independent of reputation.
+- Exercise expiry, rotation during a job, shared boards, repeat clicks, full inventories,
+  wallet failure, reconnect, prior saves and two players. Check balance changes and
+  that a failed hand-in preserves the redeemable slip and grants no vow progress.
+
+## Historical owner policy — 2026-11-23 (#365/#523)
 
 Pure material contracts deliberately target payout ≈150% of consumed EMC. Native v2 uses actual reward EMC and multiplies item objective unit worth by 1.5 × (1 + native global filler modifier), canceling that global modifier for the neutral-reputation delivery target without altering native entity/Gateway effort units. Reputation and integer rounding/min/max can vary realized returns; no no-positive-cycle gate. Hunting pays six physical coins in the current pilot; culinary and fishing offer both native coins and thematic items. Physical coins exchange 1:1 with Q Shop, so no custom transaction or command reward is required. Historical native_v1 remains only to reproduce the frozen donor; current review is `manifest/bountiful-current-economy-review.json`. Verify current generated files with `python scripts/build_bountiful_live_pilot.py --current-economy --verify`. Reprice once current same-build EMC census is available. No economic exploit suite; normal source and manual gameplay acceptance. The historical design notes below are superseded wherever they contradict this policy.
 
