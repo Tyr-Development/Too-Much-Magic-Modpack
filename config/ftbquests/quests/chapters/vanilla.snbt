@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D4D1100000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "vanilla"
@@ -29,13 +30,44 @@
 		{ id: "564DE00100110001", image: "#62C4F0", order: 1, x: 27.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00100110001", hover: ["Open A Light People Can Find"] },
 		{ id: "564DE00100120001", image: "#62C4F0", order: 1, x: -4.0000d, y: 11.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00100120001", hover: ["Open A Ring of Letters"] },
 		{ id: "564DE00100130001", image: "#62C4F0", order: 1, x: -2.0000d, y: 13.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00100130001", hover: ["Open The Name on the Blade"] },
+		{ id: "584D820100000007", image: "#62C4F0", order: 1, x: -14.1286d, y: 0.0000d, width: 3.2467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D820100000007", hover: ["Open A Dangerous World"] },
+		{ id: "584D502001600000", image: "#62C4F0", order: 1, x: -10.0000d, y: 5.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001600000", hover: ["Open Comforts: Sleep Away from Home"] },
+		{ id: "584DE00700040001", image: "#62C4F0", order: 1, x: 0.0000d, y: 7.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00700040001", hover: ["Open When the Moon Goes Out"] },
+		{ id: "584D502002100000", image: "#62C4F0", order: 1, x: 5.0000d, y: -7.6286d, width: 4.4133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D502002100000", hover: ["Open Browse Better Advancements"] },
+		{ id: "584D820100000001", image: "#62C4F0", order: 1, x: 9.0000d, y: -7.5000d, width: 4.7133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D820100000001", hover: ["Open Being a Newbie"] },
+		{ id: "584D504001200000", image: "#62C4F0", order: 1, x: 13.0000d, y: -2.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D504001200000", hover: ["Open Bring a Water Bucket"] },
+		{ id: "584D505000500000", image: "#62C4F0", order: 1, x: 13.0000d, y: -7.5000d, width: 4.7133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D505000500000", hover: ["Open Build a Portal Reserve"] },
+		{ id: "584D504001500000", image: "#62C4F0", order: 1, x: 21.0000d, y: -7.5000d, width: 4.7133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D504001500000", hover: ["Open Reach the Nether for Ingredients"] },
+		{ id: "584D505000700000", image: "#62C4F0", order: 1, x: 37.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D505000700000", hover: ["Open Recover Ancient Debris Products"] },
+		{ id: "584D8C0F03000001", image: "#62C4F0", order: 1, x: 33.0000d, y: -2.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C0F03000001", hover: ["Open The Last Few Eyes"] },
+		{ id: "584D8C0F03000002", image: "#62C4F0", order: 1, x: 37.0000d, y: -2.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C0F03000002", hover: ["Open Bring a Bottle"] },
+		{ id: "584D8C0F03000003", image: "#62C4F0", order: 1, x: 45.0000d, y: -2.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C0F03000003", hover: ["Open Across the Gap"] },
+		{ id: "584DE00200080001", image: "#62C4F0", order: 1, x: 25.0000d, y: 2.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00200080001", hover: ["Open A Roof of Stone"] },
+		{ id: "584DE00700010001", image: "#62C4F0", order: 1, x: -6.0000d, y: 13.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE00700010001", hover: ["Open Fifteen Shelves and a Candle"] },
+		{ id: "584D505000300000", image: "#62C4F0", order: 1, x: 2.0000d, y: 13.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D505000300000", hover: ["Open Bring an Anvil"] },
 		{ image: "minecraft:textures/item/iron_pickaxe.png", x: -4.0d, y: -9.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/book.png", x: -8.0d, y: 9.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/coal.png", x: 5.0d, y: 5.0d, width: 2.5d, height: 2.5d }
 	]
 	order_index: 0
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D820100000007", linked_quest: "544D820100000007", x: -16.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D502001600000", linked_quest: "544D502001600000", x: -12.0d, y: 5.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00700040001", linked_quest: "544DE00700040001", x: 0.0d, y: 9.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D502002100000", linked_quest: "544D502002100000", x: 5.0d, y: -10.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D820100000001", linked_quest: "544D820100000001", x: 9.0d, y: -10.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D504001200000", linked_quest: "544D504001200000", x: 13.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D505000500000", linked_quest: "544D505000500000", x: 13.0d, y: -10.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D504001500000", linked_quest: "544D504001500000", x: 21.0d, y: -10.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D505000700000", linked_quest: "544D505000700000", x: 37.0d, y: -14.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C0F03000001", linked_quest: "544D8C0F03000001", x: 33.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C0F03000002", linked_quest: "544D8C0F03000002", x: 37.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C0F03000003", linked_quest: "544D8C0F03000003", x: 45.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00200080001", linked_quest: "544DE00200080001", x: 25.0d, y: 5.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00700010001", linked_quest: "544DE00700010001", x: -8.0d, y: 13.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D505000300000", linked_quest: "544D505000300000", x: 4.0d, y: 13.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D4D1100000001"
@@ -397,7 +429,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DE001000C0003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544DE001000C0004", type: "item", item: { id: "minecraft:baked_potato", count: 1 }, count: 5, team_reward: false }
+				{ id: "544DE001000C0004", type: "item", item: { id: "minecraft:orange_banner", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DE001000C0002", type: "checkmark" }
@@ -412,7 +444,7 @@
 			shape: "diamond"
 			rewards: [
 				{ id: "544DE001000D0003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544DE001000D0004", type: "item", item: { id: "minecraft:end_stone_bricks", count: 1 }, count: 16, team_reward: false }
+				{ id: "544DE001000E0004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DE001000D0002", type: "advancement", advancement: "minecraft:story/enter_the_end" }
@@ -426,7 +458,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DE001000E0003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544DE001000E0004", type: "item", item: { id: "minecraft:glass_bottle", count: 1 }, count: 4, team_reward: false }
+				{ id: "544DE001000D0004", type: "item", item: { id: "minecraft:carved_pumpkin", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DE001000E0002", type: "checkmark" }
