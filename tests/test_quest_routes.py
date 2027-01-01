@@ -121,6 +121,28 @@ class QuestRoutes(unittest.TestCase):
             self.assertTrue(any(self.titles[start] == a and self.titles[end] == b
                                 for *_, guides in self.maps.values() for start, end in guides))
 
+    def test_tips_open_on_the_index_and_link_to_existing_lessons(self):
+        chapter, text, _, required, guides = self.maps["Tips & Tricks"]
+        self.assertIn(f'autofocus_id: "{chapter["overview_quest_id"]}"', text)
+        self.assertFalse(required)
+        rows = {q["quest_id"]: q for q in manifest("quest_content_resolved")["quests"]}
+        exits = {(rows[a]["title"], rows[b]["chapter"], rows[b]["title"]) for a, b in guides
+                 if rows[b]["chapter"] != chapter["name"]}
+        self.assertTrue({
+            ("Tips & Tricks Index", "Information", "Claim Your Starter Supplies"),
+            ("Claim Your Base", "Information", "Graduation"),
+            ("Plan for Death", "Corail Tombstone", "If You Find a Key"),
+            ("Comforts: Sleep Away from Home", "Information", "Rest Easy"),
+            ("Three Bottles at a Time", "Alcohol is Magic", "Nine Leaves to Dry"),
+        } <= exits)
+        # Every exit has a text route even if the player misses its line.
+        descriptions = {q["title"]: q["description"] for q in manifest("quest_content")["quests"]
+                        if q["chapter"] == chapter["name"]}
+        for origin, destination, title in exits:
+            body = descriptions[origin].replace("’", "'")
+            self.assertIn(destination, body)
+            self.assertIn(title, body)
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):
