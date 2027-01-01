@@ -129,6 +129,35 @@ class QuestRoutes(unittest.TestCase):
         with self.assertRaises(ValueError):
             project_guides(text, dict(chapter, guide_paths=duplicate), self.titles)
 
+    def test_written_chapter_directions_follow_current_titles(self):
+        # Native links survive a chapter move. Directions in prose can go stale.
+        def plain(s):
+            return s.replace("’", "'")
+
+        chapters = {}
+        for row in manifest("quest_content_resolved")["quests"]:
+            chapters.setdefault(row["chapter"], []).append(plain(row["title"]))
+        for lesson in manifest("quest_content")["quests"]:
+            body = plain(lesson["description"])
+            for chapter, titles in chapters.items():
+                for destination in body.split(plain(chapter) + " → ")[1:]:
+                    self.assertTrue(destination.startswith(tuple(titles)),
+                                    (lesson["title"], chapter, destination[:60]))
+
+    def test_first_session_points_to_prerequisites_before_their_use(self):
+        rows = {(q["chapter"], q["title"]): q for q in manifest("quest_content")["quests"]}
+        portal = rows["Information", "Being a Newbie"]["description"]
+        for title in ("A Dangerous World", "Rest Easy", "When the Moon Goes Out"):
+            self.assertIn(title, portal)
+        for lesson, chapter, target in (
+                ("When the Moon Goes Out", "Vanilla", "Light the Furnace"),
+                ("Try a First Spell or Ritual", "Scriptor Magicae", "A Desk for Two")):
+            text = rows["Information", lesson]["description"]
+            previous = rows[chapter, target]["depends"]
+            self.assertLess(text.index(previous), text.index(target))
+        count = rows["Vanilla", "Gather Stone"]["criterion"]["count"]
+        self.assertIn(f"{count} cobblestone", rows["Information", "When the Moon Goes Out"]["description"])
+
     def test_line_stops_before_each_icon(self):
         x, y, width, angle = segment((0, 0, 2), (3, 0, 1))
         self.assertEqual((y, angle), (0, 0))
