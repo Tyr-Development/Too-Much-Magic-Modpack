@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D301000200001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "tips_tricks"
@@ -40,15 +41,42 @@
 		{ id: "564DE00700010001", image: "#62C4F0", order: 1, x: -12.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00700010001", hover: ["Open Fifteen Shelves and a Candle"] },
 		{ id: "564DE00700020001", image: "#62C4F0", order: 1, x: -14.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE00700020001", hover: ["Open Three Bottles at a Time"] },
 		{ id: "564DE00700030001", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE00700030001", hover: ["Open A Sword Beside the Spellbook"] },
+		{ id: "584D502001500000", image: "#62C4F0", order: 1, x: 0.0000d, y: -2.6071d, width: 4.4633d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D502001500000", hover: ["Open Claim Your Starter Supplies"] },
+		{ id: "584D309000100001", image: "#62C4F0", order: 1, x: -2.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D309000100001", hover: ["Open Graduation"] },
+		{ id: "584D8C0A03000004", image: "#62C4F0", order: 1, x: 14.0000d, y: -2.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D8C0A03000004", hover: ["Open If You Find a Key"] },
+		{ id: "584D82010000000B", image: "#62C4F0", order: 1, x: 14.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D82010000000B", hover: ["Open Rest Easy"] },
+		{ id: "584D7B0300000015", image: "#62C4F0", order: 1, x: -4.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7B0300000015", hover: ["Open The Night Shift"] },
+		{ id: "584D7C0E03000005", image: "#62C4F0", order: 1, x: -10.0000d, y: 10.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D7C0E03000005", hover: ["Open One Ingot in Each Bowl"] },
+		{ id: "584D7C0903000009", image: "#62C4F0", order: 1, x: 4.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0903000009", hover: ["Open The First Flight"] },
+		{ id: "584D7C050300000A", image: "#62C4F0", order: 1, x: 6.0000d, y: 10.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D7C050300000A", hover: ["Open A Seat Above the Clouds"] },
+		{ id: "584D304000500001", image: "#62C4F0", order: 1, x: -12.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D304000500001", hover: ["Open A Name in Color"] },
+		{ id: "584D8C060300000A", image: "#62C4F0", order: 1, x: -10.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C060300000A", hover: ["Open Read the Three Numbers"] },
+		{ id: "584DE00100050001", image: "#62C4F0", order: 1, x: -16.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00100050001", hover: ["Open One Rod for the Stand"] },
+		{ id: "584DE00500260001", image: "#62C4F0", order: 1, x: -18.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE00500260001", hover: ["Open Nine Leaves to Dry"] },
+		{ id: "584D7C0A03000004", image: "#62C4F0", order: 1, x: 12.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0A03000004", hover: ["Open A First Cast"] },
 		{ image: "minecraft:textures/item/book.png", x: -4.0d, y: -9.0d, width: 2.0d, height: 2.0d },
-		{ image: "minecraft:textures/item/lever.png", x: 16.0d, y: -6.0d, width: 2.0d, height: 2.0d },
+		{ image: "minecraft:textures/item/lever.png", x: 16.0d, y: -8.0d, width: 2.0d, height: 2.0d },
 		{ image: "minecraft:textures/item/chest.png", x: -20.0d, y: 2.0d, width: 2.0d, height: 2.0d },
 		{ image: "minecraft:textures/item/compass.png", x: 20.0d, y: 2.0d, width: 2.0d, height: 2.0d },
 		{ image: "minecraft:textures/item/blaze_powder.png", x: 0.0d, y: 11.0d, width: 2.0d, height: 2.0d }
 	]
 	order_index: 1
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D502001500000", linked_quest: "544D502001500000", x: 0.0d, y: -5.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D309000100001", linked_quest: "544D309000100001", x: 0.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C0A03000004", linked_quest: "544D8C0A03000004", x: 16.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D82010000000B", linked_quest: "544D82010000000B", x: 16.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7B0300000015", linked_quest: "544D7B0300000015", x: -4.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0E03000005", linked_quest: "544D7C0E03000005", x: -12.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0903000009", linked_quest: "544D7C0903000009", x: 4.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C050300000A", linked_quest: "544D7C050300000A", x: 8.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D304000500001", linked_quest: "544D304000500001", x: -12.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C060300000A", linked_quest: "544D8C060300000A", x: -8.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00100050001", linked_quest: "544DE00100050001", x: -16.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00500260001", linked_quest: "544DE00500260001", x: -20.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0A03000004", linked_quest: "544D7C0A03000004", x: 12.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D301000200001"
