@@ -3,7 +3,7 @@
   "source": "scripts/rebuild_quest_ui.py",
   "source_of_titles": "manifest/quest_content.json and manifest/quest_content_resolved.json",
   "notes": "Stable signed IDs and authored quest positions. Client rendering pending.",
-  "quest_count": 1356,
+  "quest_count": 1357,
   "chapters": 75,
   "positions": [
     {
@@ -219,6 +219,15 @@
       "position": [
         4,
         6
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE11900000001",
+      "chapter": "Information",
+      "position": [
+        11,
+        3
       ],
       "authored": true
     },

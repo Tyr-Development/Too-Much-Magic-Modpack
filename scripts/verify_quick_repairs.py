@@ -33,7 +33,12 @@ def main():
     verify_bio_mutagen(rec)
     intro = read("config/ftbquests/quests/chapters/intro.snbt")
     assert intro.count('id: "enigmaticlegacyplus:unwitnessed_amulet"') == 1
-    assert intro.count('id: "enigmaticlegacyplus:cursed_ring"') == 1
+    # Hard Mode uses the ring as both its map icon and its one personal item.
+    hard_mode = intro.split('id: "544DE11900000001"', 1)[1].split("\n\t\t}", 1)[0]
+    assert 'icon: { id: "enigmaticlegacyplus:cursed_ring" }' in hard_mode
+    assert intro.count('item: { id: "enigmaticlegacyplus:cursed_ring"') == 1
+    assert ('id: "544D701000100003", type: "item", item: { id: "enigmaticlegacyplus:cursed_ring", '
+            'count: 1 }, count: 1, team_reward: false, exclude_from_claim_all: true') in hard_mode
     assert intro.count('id: "ars_elemental:curio_bag"') == 2 # icon + reward
     assert not (ROOT / "kubejs/data/tmm/function/rewards/first_log.mcfunction").exists()
     vanilla = read("config/ftbquests/quests/chapters/vanilla.snbt")
@@ -60,7 +65,7 @@ def main():
               "transform_altar = true", "no_humans_allowed = false"):
         assert s in dragon, s
     enig = read("defaultconfigs/enigmaticlegacyplus-server.toml")
-    assert "[sevenCurses]" in enig and "giveStarterGear = false" in enig
+    assert "[sevenCurses]" in enig and "giveStarterGear = false" in enig and "autoEquip = false" in enig
     sources = json.loads(read("manifest/integration-sources.json"))
     # Historical retirement-only QA deferred the draft; once source is merged,
     # require exact original provenance PLUS a positive pending-JAR gate instead.

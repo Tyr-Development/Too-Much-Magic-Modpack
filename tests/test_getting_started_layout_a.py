@@ -69,9 +69,9 @@ class GettingStartedA(unittest.TestCase):
         self.assertEqual(len(self.authored),len(self.resolved))
         self.assertEqual(len(self.resolved),len(self.blocks))
         self.assertEqual(len(self.resolved),len(self.positions))
-        self.assertEqual(len(self.resolved),56)
-        self.assertEqual(len({x["quest_id"] for x in self.resolved}),56)
-        self.assertEqual(len({x["task_id"] for x in self.resolved}),56)
+        self.assertEqual(len(self.resolved),57)
+        self.assertEqual(len({x["quest_id"] for x in self.resolved}),57)
+        self.assertEqual(len({x["task_id"] for x in self.resolved}),57)
         self.assertEqual(self.by_title["Welcome to Too Much Magic"]["quest_id"],
                          "544D301000100001")
         self.assertEqual(self.by_title[FIRST_MAGIC]["quest_id"],
@@ -87,11 +87,47 @@ class GettingStartedA(unittest.TestCase):
             self.assertEqual(q["optional"],self.authored_by_title[q["title"]]["optional"])
         welcome=self.blocks[self.by_title["Welcome to Too Much Magic"]["quest_id"]]
         self.assertIn("enigmaticlegacyplus:unwitnessed_amulet",welcome)
-        self.assertIn("enigmaticlegacyplus:cursed_ring",welcome)
+        self.assertNotIn("enigmaticlegacyplus:cursed_ring",welcome)
         self.assertNotIn('item: { id: "akashictome:tome"',self.text)
         self.assertNotIn("minecraft:cooked_beef",self.text)
         self.assertNotIn("comforts:sleeping_bag_white",self.text)
         self.assertIn('team_reward: false',self.blocks[self.by_title["Graduation"]["quest_id"]])
+
+    def test_first_login_points_to_a_personal_claim_and_keeps_receipts(self):
+        login = (ROOT/"kubejs/data/tmm/function/rewards/starter_first_login.mcfunction").read_text()
+        [message] = [json.loads(line.removeprefix("tellraw @s ")) for line in login.splitlines()
+                     if line.startswith("tellraw @s ")]
+        self.assertIn("key.inventory", [part.get("keybind") for part in message])
+        self.assertIn("Quests → Welcome! → Information → Claim Your Starter Supplies",
+                      "".join(part.get("text", "") for part in message))
+        self.assertIn('autofocus_id: "544D301000100001"', CHAPTER.read_text())
+        for title, receipt, item, count in (
+                ("Welcome to Too Much Magic", "544D701000100002", "enigmaticlegacyplus:unwitnessed_amulet", 1),
+                ("Choose Your Magic Controls", "544D701000110001", "minecraft:ladder", 3),
+                ("Magic Instead • EMI", "544D702000200002", "minecraft:charcoal", 2),
+                ("Hard Mode • Seven Curses", "544D701000100003", "enigmaticlegacyplus:cursed_ring", 1)):
+            row = self.by_title[title]
+            self.assertEqual(row["item_reward_id"], receipt)
+            self.assertEqual(row["reward"], {"xp": 5, "item": item, "count": count})
+            self.assertEqual(self.text.count(f'id: "{receipt}"'), 1)
+            reward = next(line for line in self.blocks[row["quest_id"]].splitlines() if receipt in line)
+            self.assertIn(f'id: "{item}", count: 1 }}, count: {count}, team_reward: false', reward)
+
+    def test_readable_warning_personal_offer_and_no_required_curse(self):
+        title = "Hard Mode • Seven Curses"
+        hard = self.by_title[title]
+        self.assertEqual(hard["quest_id"], "544DE11900000001")
+        self.assertEqual(hard["xp_reward_id"], "544DE11900000003")
+        block = self.blocks[hard["quest_id"]]
+        self.assertIn('type: "checkmark"', block)
+        self.assertNotIn("dependencies:", block)
+        self.assertEqual(block.count("team_reward: false, exclude_from_claim_all: true"), 2)
+        self.assertFalse(any(q.get("depends") == title for q in self.resolved))
+        for page in ("Welcome to Too Much Magic", title):
+            warning = self.authored_by_title[page]["description"]
+            for word in ("Worthy", "Newbie", "15 minutes", "45 hours", "Dimness Charm"):
+                self.assertIn(word, warning)
+        self.assertIn("Soul Crystal", self.authored_by_title[title]["description"])
 
     def test_start_anywhere_and_keep_diamond_independent(self):
         for title in [FIRST_MAGIC, "Claim Your Starter Supplies", "Rest Easy", "Your First Bag",

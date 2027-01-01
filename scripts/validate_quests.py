@@ -240,7 +240,7 @@ def main() -> None:
         ensure(sorted(c["order_index"] for c in members) == list(range(group["count"]))
                and all(c["category"] == group["name"] for c in members), "Group membership drift")
     chapter_counts = {
-        **walkthrough_counts, "Information": 24, "Vanilla": 32, "Tips & Tricks": 35,
+        **walkthrough_counts, "Information": 25, "Vanilla": 32, "Tips & Tricks": 35,
         "Food & Cooking": 32, "Alcohol is Magic": 30, "Ars Nouveau": 49 + ars_delta,
         "Paths and Transformations": 49, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
         "Friendship is Magic": 21, "A Sufficiently Advanced Magic": 14, "Gateways to Eternity": 10,
@@ -432,20 +432,22 @@ def main() -> None:
             ensure((item_matches and all(int(count) > 0 for _, count in item_matches)) or (coins is not None and int(coins.group(1)) > 0)
                    or qid in ars_xp_only or newbie_graduation or starter_kit_claim or info_rewardless or sleep or skip,
                    f"Missing fixed item or approved command reward on {qid}")
-            # Welcome retains both existing items. The bag includes its Bundle slot budget.
-            starter_rewards = {
-                "544D301000100001": {("enigmaticlegacyplus:unwitnessed_amulet", "1"),
-                                     ("enigmaticlegacyplus:cursed_ring", "1")},
-            }
-            expected_reward_count = (0 if qid in ars_xp_only or info_rewardless or sleep else (2 if qid in starter_rewards or bag else 1))
+            # Only the pouch also includes a Bundle slot budget.
+            expected_reward_count = (0 if qid in ars_xp_only or info_rewardless or sleep else (2 if bag else 1))
             ensure(rewards.count('type: "choice"') == int(newbie_graduation or sleep),
                    f"Unexpected choice reward: {qid}")
             ensure(rewards.count('type: "xp"') == 1 and
                    rewards.count('type: "item"') + rewards.count('type: "command"') == expected_reward_count,
                    f"Unexpected rewards on {qid}")
-            if qid in starter_rewards:
-                ensure(len(item_matches) == 2 and set(item_matches) == starter_rewards[qid],
-                       f"Wrong special starter rewards on {qid}")
+            if qid == "544D301000100001":
+                ensure(item_matches == [("enigmaticlegacyplus:unwitnessed_amulet", "1")],
+                       "Welcome must keep only the amulet alongside XP")
+            if qid == "544DE11900000001":
+                ensure(c["name"] == "Information" and "optional: true" in block
+                       and 'type: "checkmark"' in tasks and "dependencies:" not in block
+                       and 'id: "544D701000100003", type: "item"' in rewards
+                       and rewards.count("team_reward: false, exclude_from_claim_all: true") == 2,
+                       "Hard Mode needs the original ring receipt and personal opt-in")
             if item_matches:
                 reward_items.extend((qid, item_id, int(count)) for item_id, count in item_matches)
             elif coins is not None and c["name"] == "Monster Hunting":
@@ -493,6 +495,8 @@ def main() -> None:
                 ensure(f'id: "{c["overview_task_id"]}"' in tasks, f"Changed stable overview task ID {path.name}")
 
     ensure(len(all_blocks) == quest_count, f"Expected {quest_count} quests, found {len(all_blocks)}")
+    ensure([(qid, n) for qid, item, n in reward_items if item == "enigmaticlegacyplus:cursed_ring"]
+           == [("544DE11900000001", 1)], "Offer one cursed ring only on Hard Mode")
     for q in resolved["quests"]:
         qid = q["quest_id"]
         ensure(qid in all_blocks, f"Authored quest missing {q['title']}")

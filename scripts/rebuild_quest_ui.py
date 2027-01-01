@@ -75,6 +75,7 @@ def layout() -> dict[str, dict[str, tuple[int, int]]]:
     put("Information", "Put me in Coach!", 6, -4)
     put("Information", "I'm ready to play!", 6, 0)
     put("Information", "Graduation", 11, -2)
+    put("Information", "Hard Mode • Seven Curses", 11, 3)
     put("Information", "Claim Your Starter Supplies", -12, -11)
     put("Information", "Rest Easy", -8, -11)
     put("Information", "Choose Your Magic Controls", -4, -11)
@@ -129,7 +130,7 @@ SUBTITLE = {
     "Friendship is Magic": "Unicorn Academy - a guide to bonded magic",
     "Theurgy": "Hermetica, alchemical vessels, Niter, Reformation, and mercurial logistics.",
     **{name: spec["subtitle"] for name, spec in WALKTHROUGHS.items()},
-    "Information": "Getting Started • Supplies above, first magic below. Two optional checkmarks on the right end Newbie mode.",
+    "Information": "Start at the star. Supplies above, first magic below. Checking both skips on the right ends Newbie mode immediately.",
     **{c["name"]: c["subtitle"] for c in SPEC["chapters"] if c.get("subtitle")},
     "Tips & Tricks": "Guides, controls, crafting, survival comfort and useful magical shortcuts.",
     "Alcohol is Magic": "Start with a keg, a brewery or a tea kettle. Finish with a round for the table.",
@@ -346,6 +347,7 @@ def main() -> None:
                 label = species.replace("_", " ").title() + " · " + source
                 task_translations.append(f'\ttask.{tid}.title: {q(label)}')
     task_translations += [
+        '\ttask.544DE11900000002.title: "Read the warning (no commitment)"',
         '\ttask.544D801000400000.title: "Any Plank"',
         '\ttask.544D801000600000.title: "One Stone Tool Material"',
         '\treward.544D709000100001.title: "Graduate to Normie"',
