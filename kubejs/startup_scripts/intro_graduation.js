@@ -6,6 +6,13 @@ const TmmNewbie = Java.loadClass('io.github.heatwaveqc.tyr.progression.runtime.N
 
 function tmmIntroClaim(reward, player) {
   const id = String(reward.getCodeString())
+  // Hard Mode is readable from arrival. Neither the shared check nor a
+  // diamond is personal graduation. Keep the original ring receipt.
+  if (id === '544D701000100003' || id === '544DE11900000003') {
+    if (!TmmNewbie.isNewbie(player)) return TmmClaimResult.pass()
+    player.tell('Hard Mode is optional after Graduation. Check your own mode with /tmmnewbie status.')
+    return TmmClaimResult.interruptFalse()
+  }
   const house = id.startsWith('544D7A10') || id === '544D7A0000000001'
   if (!house && id !== '544D709000100001') return TmmClaimResult.pass()
 

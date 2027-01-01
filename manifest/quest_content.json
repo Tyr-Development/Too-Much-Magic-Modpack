@@ -15,7 +15,7 @@
     {
       "chapter": "Information",
       "title": "Welcome to Too Much Magic",
-      "description": "I called you here to help me face the Invasion. I should have sent a picnic basket. Open Claim Your Starter Supplies for supper and a little library.\n\nClick a blue line to open a suggested stop. You can take another path. Quest arrows show prerequisites. Tick checkmarks yourself. An item task counts what you carry, even a gift. You keep it unless you agree to a sale. Claim each reward separately.\n\nLeave the Ring of the Seven Curses in your pack. Equipping it binds it to you and changes what you lose when you die. Read An Offer You May Refuse in Enigmatic Legacy+ before deciding.\n\nPick Your First Magic is open now. To graduate, find a diamond and visit Graduation, or tick both Put me in Coach! and I'm ready to play! in either order. The second skip ends Newbie protection immediately.",
+      "description": "I called for a champion to help me face the Invasion. I laid on a little cake for your arrival. I seem to have got the scale wrong.\n\nConsidering Hard Mode? Read Hard Mode • Seven Curses below Graduation now. Time alive without the ring counts against Worthy, even as a Newbie. At the usual settings without a Dimness Charm, 15 minutes uncursed can mean about 45 hours wearing it to qualify for certain relics. You can ignore the ring entirely.\n\nStart with Claim Your Starter Supplies above the star. Read Being a Newbie for travel and A Dangerous World for shelter before taking a portal. The world keeps moving while you read.\n\nBlue lines open suggestions. Arrows show requirements. Tick after reading or trying the experiment, then click each reward you want. If a friend ticked first, look for your own rewards. Read the Unwitnessed Amulet’s tooltip before you turn it into something else.\n\nPick Your First Magic is open now. A diamond lets you choose Graduation later. Checking both skips on the right ends Newbie protection immediately.",
       "criterion": {
         "type": "checkmark"
       },
@@ -37,20 +37,20 @@
     {
       "chapter": "Information",
       "title": "Choose Your Magic Controls",
-      "description": "Look for Open Quests and Open Discipline Skills under Options → Controls → Key Binds. Set any empty bindings and test them separately.\n\nOpen Options → Controls → Key Binds. Search for the mod you want to try. Bind just the actions you need, then search by key for conflicts. Tips & Tricks covers profiles and controls you can keep across updates.\n\nPut the button by your desk. If the door opens when you meant to cast, at least I’ll know where to look for you.",
+      "description": "Go to Options → Controls → Key Binds. Find Open Quests and Open Discipline Skills. Give each a different free key. Search by key if two actions share one. Back in the world, open the book, close it, then try the skills screen. If the wrong thing opens, check that key again.\n\nTick when you can get back here. After an update, check your keys before a fight. For conflicts, open Tips & Tricks → Use KeySets and KeyBind Bundles.\n\nThree ladders for a practice wall. Use them on the face of three blocks, one above another. Walk into them to climb. Stop moving and hold Sneak halfway up to stay put. Release to come down. I like this test a great deal better at three blocks than at thirty.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:stone_button",
-        "count": 1
+        "item": "minecraft:ladder",
+        "count": 3
       },
       "depends": null,
       "optional": true,
       "overview": true,
       "first_log": false,
-      "icon": "minecraft:lever",
+      "icon": "minecraft:ladder",
       "position": [
         -4,
         -11
@@ -59,7 +59,7 @@
     {
       "chapter": "Information",
       "title": "Graduation",
-      "description": "If you found a diamond, tick this task and click Graduate to Normie when you’re ready to lose Newbie protection. If you checked both skips yourself, you’ve already graduated. Either way, you start as a wizard. Your casting tree opens automatically and costs no profession slot.\n\nLeave a slot free and choose your one Starter House. The house entries all give the native blueprint. Right-click it at a clear site, choose the design in Prefab and check the preview before you build.\n\nI’ll still be here when you need me.",
+      "description": "Ready to give up Newbie travel and protection on death? Set a safe respawn first. Open Tips & Tricks → Plan for Death. After graduation, look for a grave key if you die. Corail Tombstone → If You Find a Key explains how to use it. Your form can change what happens.\n\nRun /tmmnewbie status. Already Regular after both skips? You’re done. Still a Newbie? Get a diamond into your own inventory for Diamonds!, tick here and click Graduate to Normie when ready. A teammate’s diamond or one skip can open this page early. Check for Regular before collecting a house.\n\nIn survival, leave a slot free. Choose Your Home gives one Starter House blueprint. Remember the design you liked. Right-click at a clear site and choose that design again in Prefab. Walk around the preview. If a wall cuts through your workshop or the door hangs over a drop, move and preview again before building.\n\nUse your bed again if you moved it. Your Wizard tree is open. The Hard Mode offer below is optional. I’ll still be here when you need me.",
       "criterion": {
         "type": "checkmark"
       },
@@ -348,20 +348,20 @@
     {
       "chapter": "Information",
       "title": "Magic Instead • EMI",
-      "description": "Open your inventory and search EMI for Iron Ingot. Hover over the result and press R (Recipes). Find the furnace recipe that smelts Raw Iron. Return to the ingot and press U (Uses). Find the Iron Pickaxe. You can do all of this with empty hands.\n\nThose are the default keys. Check Controls if you rebound them. Try the same search with a magical tool. For a missing ritual or custom process, check the school’s quest and guide before giving up. Try an Occultism spirit for crushing ore.\n\nPress U over a clay ball. Find the recipe for bricks. How many balls would you need for a block of clay?",
+      "description": "I’d like you to find a light you can make again. Open your inventory. In EMI’s search box type charcoal. Hover over Charcoal and press R for View Recipes. Find the furnace with a log in the top slot. Back at the list, press U for View Uses. Look for a torch.\n\nNo recipe? Clear the search, type torch and try R on Torch. The fuel may cycle between coal and charcoal. If the keys do nothing, check their names in Key Binds. You can look all this up empty-handed.\n\nTick when you know what goes under the charcoal. Claim two pieces. In your inventory put one above a stick for four torches. Save the other to smelt more logs in a furnace. Vanilla → Light the Furnace shows where the fuel goes.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:clay_ball",
-        "count": 4
+        "item": "minecraft:charcoal",
+        "count": 2
       },
       "depends": null,
       "optional": true,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:iron_ingot",
+      "icon": "minecraft:charcoal",
       "position": [
         -8,
         -6
@@ -480,7 +480,7 @@
     {
       "chapter": "Information",
       "title": "Curious Purchases",
-      "description": "Check the Curios panel beside your inventory. A Curious Scroll adds capacity for the slot named on it. In the shop, choose Curious Scrolls and read the slot name before buying. Hold the scroll and right-click to use it. A successful use consumes the scroll.\n\nSome equipment has its own requirements. Start with Your First Bag before spending your coins.\n\nA cabinet for the things you’ve taken off. Try the Curios slots before you decide which pieces to put away.",
+      "description": "Open the Curios panel beside your inventory. Find the slot your item names. Is it empty, occupied or missing? Take off an ordinary piece you can remove and put it in this cabinet before you pay for more room.\n\nIf you need another slot, open Adventurers' Shop → Curious Scrolls. Match the name exactly. Bundle holds the Trinkets Pouch. A Ring slot won’t help with that. Your first Ring scroll starts at 768 coins and the next at 1,536. Check your quote. To use a scroll, hold it and right-click. It disappears on success. Reopen Curios and count the slots.\n\nTick when you know which scroll you’d need. You can save your money. Your First Bag covers the first Bundle.",
       "criterion": {
         "type": "checkmark"
       },
@@ -493,7 +493,7 @@
       "optional": true,
       "overview": false,
       "first_log": false,
-      "icon": "minecraft:gold_ingot",
+      "icon": "tyr_progression:curious_scroll_bundle",
       "position": [
         0,
         -2
@@ -1134,7 +1134,7 @@
     {
       "chapter": "Information",
       "title": "The Magic Market",
-      "description": "Click the Adventurers’ Shop button in the questbook. Browse a tab and check the price and quantity on an offer. You can close it without buying anything.\n\nPhysical coins and the balance shown here are different until you exchange them. Use the currency tab to move coins between the two.",
+      "description": "Open Adventurers' Shop in the questbook. Check Minerals. Selling copper here takes a full stack of 64. Compare the price and quantity with Sell Copper I — First Trade before you part with any metal. You can close the shop without trading.\n\nLoose coins in your pack won’t pay for lunch here. Open Coin Exchange. Sell a physical coin to add one to your wallet. Buy one to take it back out. Check the balance before trading more.\n\nTick when you can explain the two copper offers. Hang one sign over the goods you mean to sell and one over the supplies you mean to keep. I have sold my last shovel twice.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2777,7 +2777,7 @@
     {
       "chapter": "Information",
       "title": "Pick Your First Magic",
-      "description": "What would you like to be able to do first?\n\nLight the doorstep yourself? Choose Ars Nouveau → Three Ways to Begin, then Your First Spellbook. Prefer a helper at the forge? Start at Occultism → What the Grass Conceals and work toward One Ingot in Each Bowl. For a mystery, try Scriptor Magicae → The Words We Lost.\n\nOpen one of the three school links below me. Pick a lesson to try. This leaves every other school open and your Path undecided.\n\nHere’s leather for your first books.",
+      "description": "What would you like to be able to do by supper? Open one of the three links below me.\n\nA light for your door? Try Ars Nouveau → Three Ways to Begin, then Your First Spellbook. A helper at the forge? Start at Occultism → What the Grass Conceals and follow the crusher lessons to One Ingot in Each Bowl. A mystery? Try Scriptor Magicae → The Words We Lost, then A Book in an Unknown Hand.\n\nTick when you’ve chosen an experiment. You can try the others later. Combine each piece of leather with three paper for a book. Come back to Try a First Spell or Ritual when you have a result to show me.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2799,7 +2799,7 @@
     {
       "chapter": "Information",
       "title": "Find an Everyday Magical Shortcut",
-      "description": "Which chore did you do twice yesterday? Try doing it once with magic.\n\nWith your Ars book, save Touch followed by Break in a spare slot and use it on stone. Watch your Mana return. With a crusher, smelt the dust from one raw iron and count the ingots. With Scriptor, look up Within Earshot for a lectern that helps you mine.\n\nOne useful trick is enough. Tomorrow there will be another chore. I’m quite certain of it.\n\nPut a sign over your new shortcut. Write down the bit that took you three tries. Tomorrow’s you will thank you.",
+      "description": "Which chore did you do twice yesterday? Try doing it once with magic.\n\nSave Touch followed by Break in a spare Ars slot. Use it on ordinary stone, collect the drop and watch your Mana refill. Or smelt both dusts from one raw iron and count your ingots. Got just one? Check whether you fed the furnace the raw ore instead of the dust.\n\nFor a longer project, follow Scriptor Magicae → Within Earshot. Walk away from the lectern until Haste fades, then come back and watch for it again.\n\nTick after one useful comparison. Mark the input and output with these two signs. Include the bit that took you three tries. Tomorrow’s you will thank you.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2821,7 +2821,7 @@
     {
       "chapter": "Information",
       "title": "Try a First Spell or Ritual",
-      "description": "Let me see what you made. In Ars Nouveau, claim the glyph from Your First Spellbook and leave a light by your door. With Occultism, drop one raw iron for the Foliot Crusher and collect the dust. In Scriptor, follow A Book in an Unknown Hand, then A Desk for Two to read what you found before casting.\n\nAny one result will do, including a spell from another school. Tick when you see it work. I own thousands of books. None of them has yet lit my doorstep by itself.\n\nTwo lamps for your doorstep if you chose a school that has yet to teach you light.",
+      "description": "Many books have graced my doorstep. So far none has lit it. Tick when you see one spell or ritual work. Any school will do.\n\nArs Nouveau • Claim and use the glyph from Your First Spellbook. Save Touch followed by Conjure Magelight and use the book on a wall. Look for a light left behind. Got Night Vision? Change Self to Touch.\n\nOccultism • At One Ingot in Each Bowl, drop one raw iron near the Foliot Crusher. Listen for crushing and pick up two dusts. No spirit? Check the projected circle and candle heights before spending more.\n\nScriptor Magicae • Follow A Desk for Two to read a book safely. If you found Magelight, use the spellbook on a bare wall and look for orange light. Unfamiliar words? Compare entries at the desk first.\n\nTwo lamps, one for each side of the door. I’ll know where to knock.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2867,7 +2867,7 @@
     {
       "chapter": "Information",
       "title": "Take Your Magic Into the World",
-      "description": "Mark home on your map. Pack food, torches and a way back. On a short trip, light the side of each fork that leads home with Touch and Conjure Magelight. Then turn around and follow your lights.\n\nChose the crusher? Leave it safe at home. Bring back ore from the trip and compare its yield with the raw ore you smelt yourself. Any one field test counts.\n\nThree portions for the return journey. Save one for whoever forgot to pack lunch.",
+      "description": "Mark home, pack food and torches and pick a short route you could walk back in daylight. A test that brings you home tells me more than a grand expedition that doesn’t.\n\nLeave a Magelight on the homeward side of each fork. Turn around and follow the lights. Can’t see the last one? Go back to it while you still know the way and put another halfway between.\n\nUsing a crusher? Leave it safe at home. Bring back two raw iron. Smelt one directly. Crush the other, smelt the dust and compare the two piles. Any one field test counts.\n\nTick on your return. Three portions of grilled salmon. Save one for whoever forgot to pack lunch.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2889,7 +2889,7 @@
     {
       "chapter": "Information",
       "title": "The Rest of the Pack Is Yours",
-      "description": "I once asked a champion to save the world. She planted an orchard. It fed a village through the winter.\n\nIf you fancy following her, open Food & Cooking and look for Starfruit. Or choose a Path in Paths and Transformations, or another school in Magic. The two errands beside this one can wait.\n\nLeave the light on. Someone else may be finding their way home tonight.",
+      "description": "I once asked a champion to help me save the world. She planted an orchard. It fed a village through the winter.\n\nIf you’d like to try her way, open Food & Cooking → Pam's HarvestCraft: Starfruit. Or visit Paths and Transformations → Read the Two Skill Systems. Or go back to Pick Your First Magic and choose the question you nearly asked me the first time.\n\nTick when you have a plan for tomorrow. The other two errands can wait. Put a keepsake from your first journey in the Explorer’s Box.\n\nLeave the light on. Someone else may be finding their way home tonight.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2999,7 +2999,7 @@
     {
       "chapter": "Information",
       "title": "Claim Your Starter Supplies",
-      "description": "Here’s that picnic. Tick the box and claim the supplies icon for two steaks and a filled Akashic Tome.\n\nHold it, right-click and choose the Worn Notebook. Close the book. With it still in hand, left-click empty air. Look for the Tome in your hand again. Right-click and choose the Dictionary of Spirits. You can switch back the same way.\n\nRest Easy has a sleeping bag. Your First Bag has a pouch and slot money. Claim each for yourself.",
+      "description": "I found the picnic basket. Make room for two stacks, tick here and click Akashic Tome and Two Steaks. See both in your inventory? A friend can tick for the team. Each of you claims your own picnic once.\n\nPut the Tome on your hotbar and select it. Right-click, choose the Worn Notebook and open it. Close the page. With the book still in hand, look up and left-click empty air. When the Tome returns, right-click and choose the Dictionary of Spirits. Repeat to get the Notebook back.\n\nSave a steak for the road. When the hunger bar drops, hold Use with the steak selected until you take a bite. Visit Rest Easy for a bedroll and Being a Newbie for the way home. The log above me opens Vanilla → Punch a Tree.",
       "criterion": {
         "type": "checkmark"
       },
@@ -15215,7 +15215,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Starting inside a giant cake? Read the signs over the portals. The first two floors have vanilla biomes. Climb the ladder for the others. A Ready portal takes you one way, so pick a spot before stepping in.\n\nStill searching? Try another door or use /rtp. The open ocean starts on a tiny platform. Choose dry coast for a beach. Stay inside the roof rim unless you can glide safely.\n\nI can keep your belongings and experience safe when you die as a Newbie. Set a home with /sethome and return with /home. You also have /back and /rtp. The Nether and the End come after graduation.\n\nYou can learn magic now. Path experience (MXP) waits until you graduate, when these protections and travel commands end.",
+      "description": "Before you step through a portal, try /tmmnewbie status. As a Newbie you keep your gear and experience on death. You have one home. When you find a campsite, type /sethome, walk a few steps and try /home. Use /back to return to your previous location or /rtp for a random destination. Give /rtp ten minutes between trips.\n\nOn the cake, read the signs and look for Ready. The trip is one way. Try another portal if yours is still looking. For a first camp I’d pick a dry coast with trees nearby. Open ocean can leave you on a little platform. Stuck there? Try /rtp. Stay inside the roof rim.\n\nYou can start learning magic here. Graduation ends those protections and travel privileges, starts Path experience and opens travel to the Nether and the End. Tick when you have a way home in mind.\n\nBread with jam. I did remember one thing about breakfast.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:feather",
@@ -15237,7 +15237,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Open Welcome! → Paths and Transformations and start with Read the Two Skill Systems. Search Controls for Tyr Progression to find your skill screen. Read the lesson for the Path you want before attempting its rite.\n\nGraduation opens your casting tree automatically, even if you took both skips. You can leave the choice of profession or transformation for later. Learning a spell from a book is a separate matter.\n\nI’ve left you a journal. Write down the conditions of a Path that appeals to you. Leave room to change your mind.",
+      "description": "Which experience will you spend? Open Where Your Experience Goes above me, then Read the Two Skill Systems in Paths and Transformations. Improvable Skills can spend ordinary levels you might want for enchanting. Your Path earns its own experience, MXP, after graduation.\n\nYou’ll begin as a Wizard. Open Discipline Skills and look for Reservoir I once you’ve graduated. Your casting tree opens automatically and costs no profession slot. You can learn a spell from a book before then.\n\nTick once you can tell the two costs apart. Use this journal to copy the conditions of a rite that interests you. Leave room to change your mind.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:writable_book",
@@ -15259,7 +15259,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "A sale spends the goods you submit. In Basic, open Sell Copper I and check the quantity before offering anything. The coin reward goes to your own wallet. Keep the copper for your workshop if you need it.\n\nYou can also sell eligible goods in the shop. Compare the count and the price there before making a trade.",
+      "description": "How much copper can you spare? Follow the line left to Basic → Sell Copper I — First Trade. Read the offer before submitting anything. That first contract spends eight copper ingots and pays 630 coins once. Keep the ingots if you need them for tools.\n\nSubmitting goods spends them. Claim the coin reward and check your balance in Adventurers' Shop. Later orders ask for more. Sell Copper IV — Industrial Exchange can be repeated after its cooldown. Compare the shop’s own sell offers before you commit.\n\nTick here when you can tell which goods would leave your hands. No sale required. Craft my crate back into potatoes and keep a few to plant.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:copper_ingot",
@@ -15281,7 +15281,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Picked the Adventurer’s Inn? Your Bounty Board is inside. For another home, look up Bounty Board in EMI or buy one from Adventurers’ Shop → Adventuring Gear. Villages here don’t have boards.\n\nCheck the decrees on the board. Craft one with paper and a bone for hunting, paper and bread for cooking, or paper and raw cod for fishing.\n\nRead the work, reward and time limit before you agree. Carry the slip while you work, then use it on the board to collect. Anyone can hunt. Taking a job leaves your choice of Path open.",
+      "description": "Want a paid errand? Look inside the Adventurer's Inn, search EMI for Bounty Board or check Adventurers' Shop → Adventuring Gear. The villages here don’t supply boards. Try a hunting decree made from paper and a bone. For cooking use bread instead, or raw cod for fishing.\n\nCheck the board’s decrees, job, reward and time left. Take a slip you can finish, keep it with you and use the completed slip on the board to collect. If time runs out, take a shorter job.\n\nPrefer to hunt together? Open Monster Hunting. The team tally grows across trips. Each of you can claim a given threshold once. No slip or Hunter profession needed.\n\nTick here when you know which kind of work you want. Eat the wrap before you set off.",
       "first_log": false,
       "overview": false,
       "icon": "bountiful:bountyboard",
@@ -15304,7 +15304,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Claim your Curio Bag, called the Trinkets Pouch, and the 16 coins for a Bundle scroll here. If you need the slot, open Adventurers’ Shop → Curious Scrolls, buy Bundle and right-click the scroll. Equip the bag in that slot. Search Controls for Open trinkets pouch. Try that key with the pouch on your hotbar or equipped. Keep other bags outside it.\n\nYou may save the coins. Neither a purchase nor equipping the bag is required to graduate.\n\nNeed a bigger backpack? Open Storage & Logistics → What Fits in a Pocket? to compare portable storage with sending things home.",
+      "description": "Tick and claim both the Trinkets Pouch and 16 Coins for a Bundle Scroll. Search Key Binds for Open trinkets pouch. Try the key with the pouch on your hotbar. Put in a torch, close it and take the torch back out. Please keep other bags outside.\n\nTo wear it, look for a free Bundle slot in Curios. Need one? In Adventurers' Shop → Curious Scrolls, your first Bundle costs 16 coins. Your second costs 32. Check the quote before buying. Use the scroll, then put the pouch in the new slot.\n\nYou can keep the coins and use the hotbar. For a larger bag, open Storage & Logistics → What Fits in a Pocket?",
       "first_log": false,
       "overview": false,
       "icon": "ars_elemental:curio_bag",
@@ -15326,7 +15326,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "A teammate can finish a shared task while you are away. You still decide when to graduate and collect your own supplies. A team checkmark never ends your Newbie protection by itself.\n\nAsk before claiming land around a shared base in FTB Chunks. When you find a Lootr chest, let each friend open it for their own loot. Use the sign to label a shared chest.",
+      "description": "One of you can finish a shared task while the other is out gathering wood. Compare Claim Your Starter Supplies. One tick can show on both screens. Each of you can still claim your own meal. Check /tmmnewbie status separately. Your friend’s graduation leaves your protections alone.\n\nAsk before claiming land around a shared base in FTB Chunks. Each friend should open a Lootr chest for their own spoils. Decide which ordinary chest anyone can empty.\n\nTick when you’ve picked a house rule. Use these signs to mark the shared chest and the one you’re saving for a project. Playing alone? Tomorrow’s you can forget which is which quite as easily.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:player_head",
@@ -15348,7 +15348,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "I can return your gear. I can’t promise the cave is empty. Light a way out and keep blocks on hand to close a tunnel behind you. Check the world tier before taking on an Apotheosis challenge.\n\nAfter graduation, set a safe respawn and make a plan for recovering your gear before a dangerous trip.\n\nA meal for the road. Eat it before the fight, while both your hands are free.",
+      "description": "A roof before dusk, please. Find a tree. Aim at the trunk and hold Attack until a log drops. Walk over it. In your inventory turn a log into planks, then fill all four squares with one plank each for a crafting table. Stack two planks vertically for sticks. Place the table and use it for a bigger grid. See Vanilla → Punch a Tree for the tool lessons.\n\nFor tonight, gather dirt. Use blocks to close in a small room with two blocks of headroom and a roof. Light it inside and mark the entrance outside. Seal the gap behind you. When the Moon Goes Out has torches. Rest Easy explains how to set your respawn.\n\nIn a village, ask yourself whether you’d do that in someone else’s home. Word gets around.\n\nTick when you have a plan for tonight. Have the bacon and eggs before you go back outside. Check your world tier before taking on an Apotheosis challenge.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:shield",
@@ -15370,7 +15370,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Steaks from Claim Your Starter Supplies make a good first meal. The hunger preview shows what a meal will restore. A new body can change your diet, so check the form’s rules and pack suitable food before transforming.\n\nFood & Cooking has a simple first farm. I’d start it before my last meal.",
+      "description": "Watch the hunger bar as you hold a meal. Compare the preview with the space you have left. If you can’t take a bite, you may already be full. Save the second steak.\n\nTick when you’ve picked a place to grow supper. Use a hoe on dirt or grass beside water, then plant these three cabbage seeds on the tilled soil. Keep the patch lit and walk around it. Jumping on dinner is a fine way to get dirt again.\n\nOpen Food & Cooking for the next crop. Read a new form’s diet before transforming. I can pack you a lunch. I can’t promise you’ll still eat it.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:apple",
@@ -15391,7 +15391,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Skip the Vanilla tutorial? This and I'm ready to play! are the two confirmations. Check them in either order. The second ends Newbie mode immediately. You lose Newbie inventory, XP and travel protections. Your casting tree opens. Skipped lessons give no free rewards.\n\nIf a teammate already ticked this box, click Confirm for Myself here. Otherwise the checkmark is enough.",
+      "description": "Skip the tutorial? If you already confirmed I'm ready to play!, checking this box ends Newbie mode immediately. You lose the Newbie gear and XP protection on death and access to /home, /back and /rtp.\n\nEither skip can come first. If a teammate ticked here, use Confirm for Myself only if you mean it. One personal confirmation alone leaves you a Newbie. You can walk away.\n\nAfter both, check /tmmnewbie status for Regular. Visit Graduation for your house. Skipping leaves the Vanilla lessons and their rewards for you to earn later.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:goat_horn",
@@ -15412,7 +15412,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Warning! This skips the tutorial together with Put me in Coach! As soon as both are checked for you, your Newbie protections end. You can die and leave gear behind. You can still play Vanilla later to earn its rewards.\n\nA shared checkmark? Click Confirm for Myself. Once both skips are yours, your casting tree opens and you can collect your house at Graduation.",
+      "description": "This is a tutorial skip. If you already confirmed Put me in Coach!, checking here ends Newbie mode immediately. You can leave gear and experience behind when you die. Your Newbie travel commands end too. Set a safe respawn first if you need one.\n\nYou can start with this box. If a friend checked it for the team, Confirm for Myself is your own yes. Stop after one to keep your protections.\n\nAfter both, /tmmnewbie status should say Regular. Your casting tree opens. You can collect your home at Graduation and play the Vanilla lessons whenever you like.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:iron_sword",
@@ -15433,7 +15433,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Choose one sleeping bag in your favorite color. Place it and use it at night to sleep on the road without moving your respawn. Pick it up before you leave. If you already received the white bag in an older starter kit, that was your choice.",
+      "description": "Pick a color, tick here and choose one sleeping bag. Use it on the ground, then use the bag at night. If monsters are close, get behind a lit wall first. Break the bag and take it along in the morning. Already got the white bag in an older picnic? That was your one choice.\n\nA bag leaves your respawn where it was. To move it, collect three wool of one color from sheep. Two iron ingots set diagonally make shears. On a crafting table lay them in a row above three planks. Place the bed in a sheltered spot in the Overworld. Use it and look for Respawn point set.\n\nLeave the bed there with clear floor and headroom beside it. If you move it, use it again. I once carried mine for six miles before realizing where I’d wake up.",
       "first_log": false,
       "overview": false,
       "icon": "comforts:sleeping_bag_blue",
@@ -29596,7 +29596,7 @@
     {
       "chapter": "Information",
       "title": "When the Moon Goes Out",
-      "description": "That light on the hill is still a house. On a moonless, rainy night, you might see very little between here and there. Stop somewhere safe and let your eyes adjust. You may make out the nearest ground. Take a torch into caves. Expect deeper darkness after Graduation.\n\nOpen Ars Nouveau → Your First Spellbook for a light you can leave on a wall. For sight you can carry, look into the Monk’s night vision or follow the tiers in Astral Sorcery. Mark your front step now. I would like you to find it again.",
+      "description": "That light on the hill is still a house. Rain and a moonless night can hide the ground between you and it. Stand somewhere safe and let your eyes adjust. Expect deeper darkness after Graduation. A cave can stay black.\n\nTick once you know which way leads home. Put two of these eight torches by your door. On the way out of a tunnel, which wall will have the lights? Place them on your right going in and follow them on your left coming out. At a fork, mark the passage home with a pair.\n\nDown to your last torch? Make a wooden pick at a crafting table with three planks across the top and two sticks down the middle. Mine eight stone for cobblestone. See Vanilla → Light the Furnace, then Magic Instead • EMI. Before graduating, follow the line below to Tips & Tricks → Plan for Death.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29612,6 +29612,26 @@
         4,
         6
       ]
+    },
+    {
+      "chapter": "Information",
+      "title": "Hard Mode • Seven Curses",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "enigmaticlegacyplus:cursed_ring",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "icon": "enigmaticlegacyplus:cursed_ring",
+      "position": [
+        11,
+        3
+      ],
+      "description": "You owe me no suffering. Read this now and decide after your own Graduation. You can decline by leaving the ring here. Nothing else in Information needs it.\n\nWorthy matters for later relics. Every minute alive without the ring counts against it, including Newbie time. At the usual settings without a Dimness Charm, 15 minutes uncursed can take about 45 hours wearing it to overcome. You can wear it before you’re Worthy.\n\nEquipping the Ring of the Seven Curses in a Ring slot binds it. You can’t simply take it off. Expect double damage, weaker armor, less damage against monsters, hostile neutral creatures, lasting fire and sleepless nights. You gain extra Looting, Fortune and experience, special drops and access to cursed relics.\n\nEach death can take a tenth of your maximum health, up to nine lost fragments. Return to the place you died and approach your own floating Soul Crystal to recover that fragment. Retrieving your gear is a separate errand.\n\nThe line below opens Enigmatic Legacy+ → An Offer You May Refuse. For redemption, read A Way Back. Craft The Acknowledgment with a book and a lantern. Its Loss of Soul entry only opens after you equip the ring.\n\nThe checkmark means you’ve read this. Once /tmmnewbie status says Regular, click the ring reward yourself if you want it. No house required. Claiming leaves it unequipped. If you already claimed it on Welcome, you keep that one."
     },
     {
       "chapter": "Farming & Gardening",

@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D301000100001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "intro"
@@ -28,6 +29,11 @@
 		{ id: "584D303001400001", image: "#62C4F0", order: 1, x: -9.8971d, y: 10.6286d, width: 5.6855d, height: 0.15d, rotation: 51.3402d, position_locked: true, click_action: "open_quest:544D303001400001", hover: ["Open The Words We Lost"] },
 		{ id: "584D302000400001", image: "#62C4F0", order: 1, x: 0.0000d, y: -8.5000d, width: 4.7133d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D302000400001", hover: ["Open Where Your Experience Goes"] },
 		{ id: "564DE00700040001", image: "#62C4F0", order: 1, x: 0.0000d, y: 4.0000d, width: 9.1969d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00700040001", hover: ["Open When the Moon Goes Out"] },
+		{ id: "584D4D1100000001", image: "#62C4F0", order: 1, x: -12.0000d, y: -13.1286d, width: 3.2467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D4D1100000001", hover: ["Open Punch a Tree"] },
+		{ id: "584D504000100000", image: "#62C4F0", order: 1, x: -14.0000d, y: -4.0000d, width: 5.0654d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D504000100000", hover: ["Open Sell Copper I — First Trade"] },
+		{ id: "584D502000B00000", image: "#62C4F0", order: 1, x: 4.0000d, y: 8.5000d, width: 4.7133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D502000B00000", hover: ["Open Plan for Death"] },
+		{ id: "564DE11900000001", image: "#62C4F0", order: 1, x: 11.0000d, y: 0.5429d, width: 4.2133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE11900000001", hover: ["Open Hard Mode • Seven Curses"] },
+		{ id: "584D8C080300000D", image: "#62C4F0", order: 1, x: 11.0000d, y: 5.5857d, width: 4.5133d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C080300000D", hover: ["Open An Offer You May Refuse"] },
 		{ image: "minecraft:textures/item/bread.png", x: -16.0d, y: -11.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/book.png", x: -16.0d, y: -2.0d, width: 2.5d, height: 2.5d },
 		{ image: "minecraft:textures/item/amethyst_shard.png", x: -16.0d, y: 8.0d, width: 2.5d, height: 2.5d },
@@ -39,7 +45,11 @@
 		{ id: "574D303000100001", linked_quest: "544D303000100001", x: -16.0d, y: 13.0d, size: 1.0d, hide_dependency_lines: true },
 		{ id: "574D303000F00001", linked_quest: "544D303000F00001", x: -12.0d, y: 13.0d, size: 1.0d, hide_dependency_lines: true },
 		{ id: "574D303001400001", linked_quest: "544D303001400001", x: -8.0d, y: 13.0d, size: 1.0d, hide_dependency_lines: true },
-		{ id: "574D302000400001", linked_quest: "544D302000400001", x: 0.0d, y: -11.0d, size: 1.0d, hide_dependency_lines: true }
+		{ id: "574D302000400001", linked_quest: "544D302000400001", x: 0.0d, y: -11.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D4D1100000001", linked_quest: "544D4D1100000001", x: -12.0d, y: -15.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D504000100000", linked_quest: "544D504000100000", x: -16.0d, y: -6.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D502000B00000", linked_quest: "544D502000B00000", x: 4.0d, y: 11.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C080300000D", linked_quest: "544D8C080300000D", x: 11.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true }
 	]
 	quests: [
 		{
@@ -51,7 +61,6 @@
 			rewards: [
 				{ id: "544D601000100001", type: "xp", xp: 5, team_reward: false }
 				{ id: "544D701000100002", type: "item", item: { id: "enigmaticlegacyplus:unwitnessed_amulet", count: 1 }, count: 1, team_reward: false }
-				{ id: "544D701000100003", type: "item", item: { id: "enigmaticlegacyplus:cursed_ring", count: 1 }, count: 1, team_reward: false, exclude_from_claim_all: true }
 			]
 			tasks: [
 				{ id: "544D401000100001", type: "checkmark" }
@@ -61,11 +70,11 @@
 		}
 		{
 			id: "544D301000110001"
-			icon: { id: "minecraft:lever" }
+			icon: { id: "minecraft:ladder" }
 			optional: true
 			rewards: [
 				{ id: "544D601000110001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D701000110001", type: "item", item: { id: "minecraft:stone_button", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D701000110001", type: "item", item: { id: "minecraft:ladder", count: 1 }, count: 3, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D401000110001", type: "checkmark" }
@@ -94,11 +103,11 @@
 		}
 		{
 			id: "544D502000200000"
-			icon: { id: "minecraft:iron_ingot" }
+			icon: { id: "minecraft:charcoal" }
 			optional: true
 			rewards: [
 				{ id: "544D602000200001", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D702000200002", type: "item", item: { id: "minecraft:clay_ball", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D702000200002", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2, team_reward: false }
 			]
 			tasks: [
 				{ id: "544D802000200000", type: "checkmark" }
@@ -108,7 +117,7 @@
 		}
 		{
 			id: "544D502000800000"
-			icon: { id: "minecraft:gold_ingot" }
+			icon: { id: "tyr_progression:curious_scroll_bundle" }
 			optional: true
 			rewards: [
 				{ id: "544D602000800001", type: "xp", xp: 5, team_reward: false }
@@ -399,6 +408,22 @@
 			]
 			x: 4.0d
 			y: 6.0d
+		}
+		{
+			id: "544DE11900000001"
+			icon: { id: "enigmaticlegacyplus:cursed_ring" }
+			optional: true
+			shape: "octagon"
+			size: 1.4d
+			rewards: [
+				{ id: "544DE11900000003", type: "xp", xp: 5, team_reward: false, exclude_from_claim_all: true }
+				{ id: "544D701000100003", type: "item", item: { id: "enigmaticlegacyplus:cursed_ring", count: 1 }, count: 1, team_reward: false, exclude_from_claim_all: true }
+			]
+			tasks: [
+				{ id: "544DE11900000002", type: "checkmark" }
+			]
+			x: 11.0d
+			y: 3.0d
 		}
 	]
 }

@@ -28,11 +28,23 @@ class Recovery(unittest.TestCase):
     def test_legacy_tasks_links_and_receipts(self):
         # Compare with the original 5fc73bc8 native book. Ignore chapter moves,
         # layouts, descriptions and gift contents. Include every secondary ID.
+        # The ring moved from Welcome to Hard Mode. FTB's personal QuestKey
+        # uses the UUID and reward ID. Normalize just that verified move for
+        # the historical digest, keeping all other ordering and tasks exact.
+        ring = "544D701000100003"
+        self.assertEqual([k for k, b in self.blocks.items() if ring in b], ["544DE11900000001"])
+        [receipt] = re.findall(r'id: "([0-9A-F]{16})", type: "item", item: \{ id: "enigmaticlegacyplus:cursed_ring", '
+                               r'count: 1 \}, count: 1, team_reward: false, exclude_from_claim_all: true',
+                               self.blocks["544DE11900000001"])
+        self.assertEqual(receipt, ring)
         legacy = {}
         for key, block in self.blocks.items():
             if key.startswith("544DE"):
                 continue
-            legacy[key] = (re.findall(r'\bid: "([0-9A-F]{16})"', block)[1:],
+            ids = re.findall(r'\bid: "([0-9A-F]{16})"', block)[1:]
+            if key == "544D301000100001":
+                ids.insert(ids.index("544D401000100001"), receipt)
+            legacy[key] = (ids,
                            re.findall(r'dependencies: (.*)', block),
                            block.split("tasks: [", 1)[1].rsplit("]", 1)[0])
         self.assertEqual(len(legacy), 1161)

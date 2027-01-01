@@ -273,9 +273,12 @@ function checkIntroClaim(handler) {
     isCreative: () => false, isSpectator: () => false, getInventory: () => ({getFreeSlot: () => 0})}
   let claim = id => handler.run({getCodeString: () => id}, player)
   expect(claim('other') && !claim('544D709000100001') && !claim('544D7A0000000001'), 'newbie claim gate')
+  expect(claim('544D701000100002') && !claim('544D701000100003') && !claim('544DE11900000003'), 'amulet only')
   player.isAdvancementDone = id => id === 'minecraft:story/mine_diamond'
   expect(claim('544D709000100001') && !claim('544D7A1000000001'), 'diamond graduation')
+  expect(!claim('544D701000100003') && !claim('544DE11900000003'), 'diamond alone cannot unlock Hard Mode')
   player.newbie = false
+  expect(claim('544D701000100003') && claim('544DE11900000003'), 'personal graduation suffices')
   expect(claim('544D7A1000000001'), 'graduated house claim')
   player.getInventory = () => ({getFreeSlot: () => -1})
   expect(!claim('544D7A1000000001'), 'full inventory')

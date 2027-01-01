@@ -110,6 +110,13 @@ class QuestRoutes(unittest.TestCase):
         schools = [self.titles[end] for start, end in intro if self.titles[start] == "Pick Your First Magic"]
         for title in ("Three Ways to Begin", "What the Grass Conceals", "The Words We Lost"):
             self.assertIn(title, schools)
+        routes = {(self.titles[a], self.titles[b]) for a, b in intro}
+        self.assertTrue({("Claim Your Starter Supplies", "Punch a Tree"),
+                         ("Making Money", "Sell Copper I — First Trade"),
+                         ("When the Moon Goes Out", "Plan for Death"),
+                         ("Graduation", "Hard Mode • Seven Curses"),
+                         ("Hard Mode • Seven Curses", "An Offer You May Refuse")} <= routes)
+        self.assertFalse(any("544DE11900000001" in deps for deps in self.parents.values()))
         for a, b in (("Five Waves of Slime", "Gather Ender Pearls"), ("Gather Ender Pearls", "Five Waves of Slime")):
             self.assertTrue(any(self.titles[start] == a and self.titles[end] == b
                                 for *_, guides in self.maps.values() for start, end in guides))
