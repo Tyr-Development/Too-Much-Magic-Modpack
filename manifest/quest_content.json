@@ -159,7 +159,7 @@
     {
       "chapter": "Vanilla",
       "title": "Gather Stone",
-      "description": "Mine stone with a pickaxe and gather 16 cobblestone. The torches will help you mark a safe path. Put them on one side as you head in so you can follow the other side out.",
+      "description": "Mine ordinary stone with a pick. Carry 16 cobblestone at once after Make a Crafting Table. All 16 stay yours. Eight will make a furnace for Light the Furnace. If you made one early, finish gathering first, then use a pick to collect the empty furnace again.\n\nTake these eight torches into the next tunnel. Place them on the right going in and follow them on your left going home.",
       "criterion": {
         "type": "item",
         "id": "minecraft:cobblestone",
@@ -2777,7 +2777,7 @@
     {
       "chapter": "Information",
       "title": "Pick Your First Magic",
-      "description": "What would you like to be able to do by supper? Open one of the three links below me.\n\nA light for your door? Try Ars Nouveau → Three Ways to Begin, then Your First Spellbook. A helper at the forge? Start at Occultism → What the Grass Conceals and follow the crusher lessons to One Ingot in Each Bowl. A mystery? Try Scriptor Magicae → The Words We Lost, then A Book in an Unknown Hand.\n\nTick when you’ve chosen an experiment. You can try the others later. Combine each piece of leather with three paper for a book. Come back to Try a First Spell or Ritual when you have a result to show me.",
+      "description": "What would you like to be able to do by supper? Open one of the three links below me.\n\nA light for your door? Try Ars Nouveau → Three Ways to Begin, then Your First Spellbook.\n\nA helper at the forge? Start at Occultism → What the Grass Conceals and follow the crusher lessons to One Ingot in Each Bowl.\n\nA mystery? Try Scriptor Magicae → The Words We Lost. Find a tome with A Book in an Unknown Hand. For a place to read it, follow A Place for Every Word before A Desk for Two.\n\nTick when you’ve chosen an experiment. You can try the others later. Combine each piece of leather with three paper for a book. Come back to Try a First Spell or Ritual when you have a result to show me.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2821,7 +2821,7 @@
     {
       "chapter": "Information",
       "title": "Try a First Spell or Ritual",
-      "description": "Many books have graced my doorstep. So far none has lit it. Tick when you see one spell or ritual work. Any school will do.\n\nArs Nouveau • Claim and use the glyph from Your First Spellbook. Save Touch followed by Conjure Magelight and use the book on a wall. Look for a light left behind. Got Night Vision? Change Self to Touch.\n\nOccultism • At One Ingot in Each Bowl, drop one raw iron near the Foliot Crusher. Listen for crushing and pick up two dusts. No spirit? Check the projected circle and candle heights before spending more.\n\nScriptor Magicae • Follow A Desk for Two to read a book safely. If you found Magelight, use the spellbook on a bare wall and look for orange light. Unfamiliar words? Compare entries at the desk first.\n\nTwo lamps, one for each side of the door. I’ll know where to knock.",
+      "description": "Many books have graced my doorstep. So far none has lit it. Tick when you see one spell or ritual work. Any school will do.\n\nArs Nouveau • Claim and use the glyph from Your First Spellbook. Save Touch followed by Conjure Magelight and use the book on a wall. Look for a light left behind. Got Night Vision? Change Self to Touch.\n\nOccultism • At One Ingot in Each Bowl, drop one raw iron near the Foliot Crusher. Listen for crushing and pick up two dusts. No spirit? Check the projected circle and candle heights before spending more.\n\nScriptor Magicae • Get your Scriptionary in A Place for Every Word before A Desk for Two. At the desk, put it above the spellbook. With Magelight, right-click a bare wall for orange light. With Hasten Mining, right-click the book in empty air and look for Haste on yourself. Unsure what you found? Compare another Worn Tome from The Village Linguist before you cast.\n\nTwo lamps, one for each side of the door. I’ll know where to knock.",
       "criterion": {
         "type": "checkmark"
       },
@@ -2999,7 +2999,7 @@
     {
       "chapter": "Information",
       "title": "Claim Your Starter Supplies",
-      "description": "I found the picnic basket. Make room for two stacks, tick here and click Akashic Tome and Two Steaks. See both in your inventory? A friend can tick for the team. Each of you claims your own picnic once.\n\nPut the Tome on your hotbar and select it. Right-click, choose the Worn Notebook and open it. Close the page. With the book still in hand, look up and left-click empty air. When the Tome returns, right-click and choose the Dictionary of Spirits. Repeat to get the Notebook back.\n\nSave a steak for the road. When the hunger bar drops, hold Use with the steak selected until you take a bite. Visit Rest Easy for a bedroll and Being a Newbie for the way home. The log above me opens Vanilla → Punch a Tree.",
+      "description": "I found the picnic basket. Make room for two stacks, tick here and click Akashic Tome and Two Steaks. See both in your inventory? A friend can tick for the team. Each of you claims your own picnic once.\n\nPut the Tome on your hotbar and select it. Right-click, choose the Worn Notebook and open it. Close the page. With the book still in hand, look up and left-click empty air. When the Tome returns, right-click and choose the Dictionary of Spirits. Repeat to get the Notebook back.\n\nSave a steak for the road. When the hunger bar drops, hold Use with the steak selected until you take a bite.\n\nBefore the one-way trip, open Being a Newbie. Rest Easy has a sleeping bag, A Dangerous World shows how to build a shelter and When the Moon Goes Out has eight torches. The log above me opens Vanilla → Punch a Tree.",
       "criterion": {
         "type": "checkmark"
       },
@@ -7450,7 +7450,7 @@
       },
       "depends": "The Words We Lost",
       "optional": true,
-      "description": "Search plains village houses, ruined portals and mineshaft chests for a Worn Tome. The Village Linguist offers another route. Right-click a tome with room in your pack. You’ll trade it for a spellbook. See A Desk for Two to read it safely.\n\nIf you find Magelight, use the book on a bare wall. Look for orange light. Look at that! I knew I’d recognize it when I saw it.\n\nCredit comes from the discovery advancement. Restoring a scrap can trigger it too. If one brought you here, keep looking for a book to cast.\n\nHandbook · Casting from Tomes",
+      "description": "Search plains village houses, ruined portals and mineshaft chests for a Worn Tome. Right-click it with room in your pack. It turns into a spellbook. For desk credit, get the Scriptionary in A Place for Every Word first. A Desk for Two shows how to compare the words.\n\nMagelight? Right-click a bare wall and look for orange light. I knew I’d recognize it! Hasten Mining? Right-click the spellbook in empty air and check yourself for Haste. Let the cooldown pass between casts.\n\nIf you can’t tell what the words do, set that book aside. Look for a second Worn Tome or trade for one through The Village Linguist. A mystery is lovely. A surprise explosion in a library is quite another matter.\n\nCredit comes from the discovery advancement. Restoring a scrap can trigger it too. If one brought you here, keep looking for a book to cast.\n\nHandbook · Casting from Tomes",
       "position": [
         3.7,
         2.7
@@ -12217,7 +12217,7 @@
       },
       "depends": "A Name in Blue",
       "optional": true,
-      "description": "Set four ordinary Sacrificial Bowls within eight blocks of the Golden Sacrificial Bowl. Put one ingot in each. You need iron, gold, copper and silver. Right-click the golden bowl with your bound Foliot book. Give the ritual about a minute.\n\nDrop one raw iron near the spirit. Sparks and a crushing sound mean it’s working. Look for two dusts. If the ritual never started, check the projected circle, candle heights and the name on the book.\n\nTick when you collect the dust. Kindly let it finish before handing it a mountain.\n\nSmelt both dusts with a piece of coal. See Basic → Map Out Your Infrastructure for the delivery test.",
+      "description": "Set four ordinary Sacrificial Bowls within eight blocks of the Golden Sacrificial Bowl. Put one ingot in each. You need iron, gold, copper and silver. Right-click the golden bowl with your bound Foliot book. Give the ritual about a minute.\n\nDrop one raw iron near the spirit. Sparks and a crushing sound mean it’s working. Look for two dusts. If the ritual never started, check the projected circle, candle heights and the name on the book.\n\nTick when you collect the dust. Kindly let it finish before handing it a mountain.\n\nSmelt both dusts with one piece of coal. Keep the two iron ingots. Advanced → Map Out Your Infrastructure has signs for your chests. Then open Storage & Logistics → One Stack, One Destination and see if a courier can get both ingots to the workshop.",
       "position": [
         2.8,
         10.5
@@ -15215,7 +15215,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Before you step through a portal, try /tmmnewbie status. As a Newbie you keep your gear and experience on death. You have one home. When you find a campsite, type /sethome, walk a few steps and try /home. Use /back to return to your previous location or /rtp for a random destination. Give /rtp ten minutes between trips.\n\nOn the cake, read the signs and look for Ready. The trip is one way. Try another portal if yours is still looking. For a first camp I’d pick a dry coast with trees nearby. Open ocean can leave you on a little platform. Stuck there? Try /rtp. Stay inside the roof rim.\n\nYou can start learning magic here. Graduation ends those protections and travel privileges, starts Path experience and opens travel to the Nether and the End. Tick when you have a way home in mind.\n\nBread with jam. I did remember one thing about breakfast.",
+      "description": "Before you step through a portal, try /tmmnewbie status. As a Newbie you keep your gear and experience on death. You have one home. When you find a campsite, type /sethome, walk a few steps and try /home. Use /back to return to your previous location or /rtp for a random destination. Give /rtp ten minutes between trips.\n\nBefore choosing a door, open A Dangerous World for a roof and When the Moon Goes Out for eight torches. Rest Easy has a sleeping bag for the road. A bag leaves your respawn in place. Use a bed to set a new one.\n\nOn the cake, look for Ready. The trip is one way. Try another portal if yours is still searching. I’d pick a dry coast with trees nearby. Open ocean can leave you on a little platform. Stuck there? Try /rtp. Stay inside the roof rim.\n\nYou can start learning magic here. Graduation ends those protections and travel privileges, starts Path experience and opens travel to the Nether and the End. Tick when you have a way home in mind.\n\nBread with jam. I did remember one thing about breakfast.",
       "first_log": false,
       "overview": false,
       "icon": "minecraft:feather",
@@ -17957,7 +17957,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read Seven Curses and the warning in Information. Equipping the ring binds it and changes death, soul loss and access to cursed loot. Read the Soul Compass and owner-bound Soul Crystal entries first. Tick after deciding, even if your answer is no. I would like you here by choice.\n\nFind yourself a bed if you’d prefer to sleep on this decision. It’s a very good decision to sleep on.",
+      "description": "Start with Information → Hard Mode • Seven Curses. You can read the cost now and leave the ring unclaimed. Tick here once you’ve decided, even if your answer is no. I would like you here by choice.\n\nEquipping the Ring of the Seven Curses binds it. Death can leave a piece of your maximum health in a Soul Crystal. Return to where you died and approach your own crystal to recover the fragment. Collecting your gear is a separate trip.\n\nAlready wearing it? Open The Acknowledgment → Loss of Soul. That page appears after you equip the ring. Please don’t put it on just to turn a page.",
       "position": [
         0.0,
         4.0
@@ -29596,7 +29596,7 @@
     {
       "chapter": "Information",
       "title": "When the Moon Goes Out",
-      "description": "That light on the hill is still a house. Rain and a moonless night can hide the ground between you and it. Stand somewhere safe and let your eyes adjust. Expect deeper darkness after Graduation. A cave can stay black.\n\nTick once you know which way leads home. Put two of these eight torches by your door. On the way out of a tunnel, which wall will have the lights? Place them on your right going in and follow them on your left coming out. At a fork, mark the passage home with a pair.\n\nDown to your last torch? Make a wooden pick at a crafting table with three planks across the top and two sticks down the middle. Mine eight stone for cobblestone. See Vanilla → Light the Furnace, then Magic Instead • EMI. Before graduating, follow the line below to Tips & Tricks → Plan for Death.",
+      "description": "That light on the hill is still a house. Rain and a moonless night can hide the ground between you and it. Stand somewhere safe and let your eyes adjust. Expect deeper darkness after Graduation. A cave can stay black.\n\nTick once you know which way leads home. Put two of these eight torches by your door. On the way out of a tunnel, which wall will have the lights? Place them on your right going in and follow them on your left coming out. At a fork, mark the passage home with a pair.\n\nRunning low? At a crafting table put three planks across the top and two sticks down the middle for a wooden pick. Follow Vanilla → Gather Stone. Hold 16 cobblestone at once before spending eight on a furnace. The quest leaves you all 16.\n\nBuilt it already? Keep it. Gather 16 cobblestone, then break the empty furnace with a pick and collect it for Light the Furnace. Smelt a log above a plank. Put the charcoal above a stick for four torches. Magic Instead • EMI shows how to find that recipe again.\n\nBefore graduating, follow the line below to Tips & Tricks → Plan for Death.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29631,7 +29631,7 @@
         11,
         3
       ],
-      "description": "You owe me no suffering. Read this now and decide after your own Graduation. You can decline by leaving the ring here. Nothing else in Information needs it.\n\nWorthy matters for later relics. Every minute alive without the ring counts against it, including Newbie time. At the usual settings without a Dimness Charm, 15 minutes uncursed can take about 45 hours wearing it to overcome. You can wear it before you’re Worthy.\n\nEquipping the Ring of the Seven Curses in a Ring slot binds it. You can’t simply take it off. Expect double damage, weaker armor, less damage against monsters, hostile neutral creatures, lasting fire and sleepless nights. You gain extra Looting, Fortune and experience, special drops and access to cursed relics.\n\nEach death can take a tenth of your maximum health, up to nine lost fragments. Return to the place you died and approach your own floating Soul Crystal to recover that fragment. Retrieving your gear is a separate errand.\n\nThe line below opens Enigmatic Legacy+ → An Offer You May Refuse. For redemption, read A Way Back. Craft The Acknowledgment with a book and a lantern. Its Loss of Soul entry only opens after you equip the ring.\n\nThe checkmark means you’ve read this. Once /tmmnewbie status says Regular, click the ring reward yourself if you want it. No house required. Claiming leaves it unequipped. If you already claimed it on Welcome, you keep that one."
+      "description": "You owe me no suffering. Read this now and decide after your own Graduation. You can decline by leaving the ring here. Nothing else in Information needs it.\n\nWorthy matters for later relics. Every minute alive without the ring counts against it, including Newbie time. At the usual settings without a Dimness Charm, 15 minutes uncursed can take about 45 hours wearing it to overcome. You can wear it before you’re Worthy.\n\nEquipping the Ring of the Seven Curses in a Ring slot binds it. You can’t simply take it off. Expect double damage, weaker armor, less damage against monsters, hostile neutral creatures, lasting fire and sleepless nights. You gain extra Looting, Fortune and experience, special drops and access to cursed relics.\n\nEach death can take a tenth of your maximum health, up to nine lost fragments. Return to the place you died and approach your own floating Soul Crystal to recover that fragment. Retrieving your gear is a separate errand.\n\nThe line below opens Enigmatic Legacy+ → An Offer You May Refuse. You can say no. If you want to study redemption, follow the reading lessons there to A Way Back. Craft The Acknowledgment with a book and a lantern. Its Loss of Soul entry opens only after you equip the ring.\n\nThe checkmark means you’ve read this. Once /tmmnewbie status says Regular, click the ring reward yourself if you want it. No house required. Claiming leaves it unequipped. If you already claimed it on Welcome, you keep that one."
     },
     {
       "chapter": "Farming & Gardening",
