@@ -12,11 +12,32 @@ neoForge {
 }
 repositories { mavenCentral() }
 def auditDir = providers.gradleProperty('auditDir')
+def terrainProvider = providers.gradleProperty('terrainProvider').orNull
+def withAlex = providers.gradleProperty('withAlex').orElse('false').get() == 'true'
+def withStreams = providers.gradleProperty('withStreams').orElse('false').get() == 'true'
+def caveProfile = terrainProvider in ['infinity', 'tectonic-caves', 'lithosphere-caves']
+if (terrainProvider != null) {
+    if (!(terrainProvider in ['tectonic', 'tectonic-raised', 'tectonic-amplified', 'lithosphere', 'infinity', 'tectonic-caves', 'lithosphere-caves'])) throw new GradleException('Unknown terrain provider: ' + terrainProvider)
+    // Separate native test invocation/classpath. Do not activate the original
+    // compatibility fixture's dependency declarations or repair mixins.
+    // Tectonic + Infinity uses the already verified picker repair; the other
+    // combinations must not require Tectonic or apply that repair.
+    if (terrainProvider == 'lithosphere-caves') sourceSets.main.resources.setSrcDirs(['src/lithosphereCaveProfile/resources'])
+    else if (terrainProvider != 'tectonic-caves') sourceSets.main.resources.setSrcDirs(['src/terrainProfile/resources'])
+}
+if ((withAlex || withStreams) && (!caveProfile || terrainProvider == 'infinity')) throw new GradleException('Addons require a combined cave candidate')
+if (withStreams && !withAlex) throw new GradleException('Streams test follows the Alex control')
 dependencies {
     if (auditDir.isPresent()) {
-        testRuntimeOnly files("${auditDir.get()}/tectonic-3.0.28-neoforge-21.1.jar",
-            "${auditDir.get()}/lithostitched-1.8.1-neoforge-21.1.jar",
-            "${auditDir.get()}/infinity_cave-0.7-NeoForge-1.21.1.jar")
+        testRuntimeOnly files("${auditDir.get()}/lithostitched-1.8.1-neoforge-21.1.jar")
+        if (terrainProvider == null || terrainProvider.startsWith('tectonic'))
+            testRuntimeOnly files("${auditDir.get()}/tectonic-3.0.28-neoforge-21.1.jar")
+        if (terrainProvider == null || caveProfile)
+            testRuntimeOnly files("${auditDir.get()}/infinity_cave-0.7-NeoForge-1.21.1.jar")
+        if (withAlex) testRuntimeOnly files("${auditDir.get()}/alexscaves-1.1.2-neoforge+1.21.1.jar", "${auditDir.get()}/codxlib-1.5.1-neoforge+1.21.1.jar")
+        if (withStreams) testRuntimeOnly files(providers.gradleProperty('streamsJar').get())
+        if (terrainProvider != null && terrainProvider.startsWith('lithosphere'))
+            testRuntimeOnly files(providers.gradleProperty('lithosphereJar').get())
     }
     testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
@@ -24,6 +45,17 @@ dependencies {
 tasks.named('test', Test) {
     useJUnitPlatform()
     if (providers.gradleProperty('routerPack').isPresent()) systemProperty 'tmm.routerPack', providers.gradleProperty('routerPack').get()
+    if (terrainProvider != null) {
+        systemProperty 'tmm.terrainProvider', terrainProvider
+        systemProperty 'tmm.withAlex', withAlex.toString()
+        systemProperty 'tmm.withStreams', withStreams.toString()
+        systemProperty 'tmm.terrainProfileDir', providers.gradleProperty('terrainProfileDir').get()
+        if (terrainProvider == 'infinity') systemProperty 'tmm.deepResourceDir', providers.gradleProperty('deepResourceDir').get()
+        if (caveProfile && terrainProvider != 'infinity') systemProperty 'tmm.tallCavePack', providers.gradleProperty('tallCavePack').get()
+        filter { includeTestsMatching (caveProfile ? '*NativeCaveCompositionControl' : '*NativeTerrainProfileControl'); failOnNoMatchingTests = true }
+    } else {
+        exclude '**/NativeTerrainProfileControl.class', '**/NativeCaveCompositionControl.class'
+    }
     doFirst { if (!auditDir.isPresent()) throw new GradleException('Exact pinned auditDir required for native test') }
     maxHeapSize = '2g'
     testLogging { events 'passed','failed','skipped'; showStandardStreams = true; exceptionFormat = 'full' }

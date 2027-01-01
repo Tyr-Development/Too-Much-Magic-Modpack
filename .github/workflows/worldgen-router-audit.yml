@@ -6,6 +6,9 @@ on:
       - '.github/workflows/worldgen-audit-pilot.yml'
       - 'scripts/worldgen_audit_dispatch.py'
       - 'scripts/generate_worldgen_router_pack.py'
+      - 'scripts/generate_worldgen_tall_cave_packs.py'
+      - 'scripts/compare_worldgen_tall_caves.py'
+      - 'scripts/inspect_streams_reflowing_candidate.py'
       - 'tests/fixtures/worldgen/infinity-tectonic-picker/**'
       - '.github/workflows/worldgen-router-audit.yml'
 permissions:
@@ -27,7 +30,7 @@ jobs:
           path: audit-tools
           persist-credentials: false
       - name: Verify exact existing worldgen pins without server boot
-        run: python scripts/run_worldgen_cave_control.py --tools audit-tools --work "$RUNNER_TEMP/router-pins" --tectonic --aquifer-candidate --pins-only
+        run: python scripts/run_worldgen_cave_control.py --tools audit-tools --work "$RUNNER_TEMP/router-pins" --tectonic --alex --aquifer-candidate --pins-only
       - name: Compare exact bundled base pack JSON and density graphs
         run: python scripts/audit_worldgen_router.py "$RUNNER_TEMP/router-pins/server/mods" "$RUNNER_TEMP/router-report"
       - name: Generate Overworld-only compatibility datapack
@@ -39,8 +42,53 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.2.1'
+      - name: Fetch exact Lithosphere candidate data (no game)
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --retry 2 'https://cdn.modrinth.com/data/iv9jp2k9/versions/U5WCfdKO/lithosphere-1.9.jar' --output "$RUNNER_TEMP/lithosphere-1.9.jar"
+          printf '%s  %s\n' '7dc6b4d03091c63dcaf238948120236c72c67167516ae0148c31d371e7d8776c6e62da5e6e8549397b20f78c39f8a4f4c77057eecf4bf135c1bf8da574b0444a' "$RUNNER_TEMP/lithosphere-1.9.jar" | sha512sum --check
       - name: Load candidate in native registries and sample seeded density functions (NO SERVER)
         run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -ProuterPack="$RUNNER_TEMP/router-report/tmm-cave-router"
+      - name: Profile isolated Tectonic native data (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=tectonic -PterrainProfileDir="$RUNNER_TEMP/router-report"
+      - name: Profile isolated Lithosphere native data (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=lithosphere -PlithosphereJar="$RUNNER_TEMP/lithosphere-1.9.jar" -PterrainProfileDir="$RUNNER_TEMP/router-report"
+      - name: Profile raised-ceiling Tectonic (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=tectonic-raised -PterrainProfileDir="$RUNNER_TEMP/router-report"
+      - name: Profile amplified Tectonic (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=tectonic-amplified -PterrainProfileDir="$RUNNER_TEMP/router-report"
+      - name: Sample independent Infinity Cave native control (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=infinity -PterrainProfileDir="$RUNNER_TEMP/router-report" -PdeepResourceDir="$RUNNER_TEMP/deep-baseline"
+      - name: Derive experimental tall cave packs from verified archives
+        run: python scripts/generate_worldgen_tall_cave_packs.py --mods "$RUNNER_TEMP/router-pins/server/mods" --lithosphere "$RUNNER_TEMP/lithosphere-1.9.jar" --originals "$RUNNER_TEMP/deep-baseline" --output "$RUNNER_TEMP/tall-cave-packs"
+      - name: Validate tall Tectonic with Infinity Cave (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=tectonic-caves -PterrainProfileDir="$RUNNER_TEMP/router-report" -PtallCavePack="$RUNNER_TEMP/tall-cave-packs/tectonic-caves/tmm-tall-cave-router"
+      - name: Validate tall Lithosphere with Infinity Cave (NO SERVER)
+        run: gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test -PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider=lithosphere-caves -PlithosphereJar="$RUNNER_TEMP/lithosphere-1.9.jar" -PterrainProfileDir="$RUNNER_TEMP/router-report" -PtallCavePack="$RUNNER_TEMP/tall-cave-packs/lithosphere-caves/tmm-tall-cave-router"
+      - name: Compare both against independent deep cave baseline
+        run: python scripts/compare_worldgen_tall_caves.py "$RUNNER_TEMP/router-report"
+      - name: Inspect exact public Streams Reflowing candidate (NO MOD EXECUTION)
+        if: ${{ !cancelled() }}
+        run: python scripts/inspect_streams_reflowing_candidate.py --work "$RUNNER_TEMP/streams-pin" --report "$RUNNER_TEMP/router-report"
+      - name: Native Alex and Streams compatibility (NO SERVER)
+        run: |
+          set -euo pipefail
+          status=0
+          for terrain in tectonic lithosphere; do
+            common=(-PauditDir="$RUNNER_TEMP/router-pins/server/mods" -PterrainProvider="$terrain-caves" -PterrainProfileDir="$RUNNER_TEMP/router-report" -PtallCavePack="$RUNNER_TEMP/tall-cave-packs/$terrain-caves/tmm-tall-cave-router" -PwithAlex=true)
+            if [[ "$terrain" == lithosphere ]]; then
+              common+=(-PlithosphereJar="$RUNNER_TEMP/lithosphere-1.9.jar")
+            fi
+            if gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test "${common[@]}"; then
+              gradle --no-daemon -p tests/fixtures/worldgen/infinity-tectonic-picker clean test "${common[@]}" -PwithStreams=true -PstreamsJar="$RUNNER_TEMP/streams-pin/StreamsReflowing-1.21.1-neoforge-2.17.4.jar" || status=1
+            else
+              status=1
+              echo "Skipping Streams on $terrain because its Alex control failed."
+            fi
+          done
+          exit "$status"
+      - name: Compare addon density and biome samples against matched controls
+        run: python scripts/compare_worldgen_tall_caves.py "$RUNNER_TEMP/router-report" --addons
       - uses: actions/upload-artifact@v4
         if: always()
         with:
