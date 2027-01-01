@@ -93,6 +93,24 @@ class GettingStartedA(unittest.TestCase):
         self.assertNotIn("comforts:sleeping_bag_white",self.text)
         self.assertIn('team_reward: false',self.blocks[self.by_title["Graduation"]["quest_id"]])
 
+    def test_end_entry_carries_the_original_bottle_receipt(self):
+        # The player UUID and reward ID survive a move between quests. The
+        # former bricks now fund tactics, never an early stack of End blocks.
+        entry = self.by_title["The Far Side of the Pool"]
+        tactics = self.by_title["When She Lands"]
+        self.assertEqual(entry["criterion"], {"type": "advancement", "id": "minecraft:story/enter_the_end"})
+        self.assertIsNone(entry["depends"])
+        self.assertEqual(tactics["criterion"], {"type": "checkmark"})
+        for row, receipt, item, count in (
+                (entry, "544DE001000E0004", "minecraft:glass_bottle", 4),
+                (tactics, "544DE001000D0004", "minecraft:carved_pumpkin", 1)):
+            self.assertEqual(row["item_reward_id"], receipt)
+            self.assertEqual((row["reward"]["item"], row["reward"]["count"]), (item, count))
+            self.assertEqual(self.text.count(f'id: "{receipt}"'), 1)
+            self.assertIn(f'{{ id: "{receipt}", type: "item", item: {{ id: "{item}", count: 1 }}, '
+                          f'count: {count}, team_reward: false }}', self.blocks[row["quest_id"]])
+        self.assertNotIn('item: { id: "minecraft:dragon_breath"', self.text)
+
     def test_first_login_points_to_a_personal_claim_and_keeps_receipts(self):
         login = (ROOT/"kubejs/data/tmm/function/rewards/starter_first_login.mcfunction").read_text()
         [message] = [json.loads(line.removeprefix("tellraw @s ")) for line in login.splitlines()

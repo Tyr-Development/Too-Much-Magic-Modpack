@@ -143,6 +143,21 @@ class QuestRoutes(unittest.TestCase):
             self.assertIn(destination, body)
             self.assertIn(title, body)
 
+    def test_vanilla_guides_reach_shelter_and_breath_before_the_fight_ends(self):
+        chapter, text, _, _, guides = self.maps["Vanilla"]
+        self.assertIn(f'autofocus_id: "{chapter["overview_quest_id"]}"', text)
+        routes = {(self.titles[a], self.titles[b]) for a, b in guides}
+        self.assertTrue({
+            ("Punch a Tree", "A Dangerous World"),
+            ("A Place for Your Things", "Comforts: Sleep Away from Home"),
+            ("Light the Furnace", "When the Moon Goes Out"),
+            ("An Invitation You Can Decline", "The Last Few Eyes"),
+            ("The Far Side of the Pool", "Bring a Bottle"),
+        } <= routes)
+        ids = {title: key for key, title in self.titles.items()}
+        self.assertEqual(self.parents[ids["Bring a Bottle"]], [ids["The Last Few Eyes"]])
+        self.assertFalse(self.parents[ids["The Last Few Eyes"]])
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

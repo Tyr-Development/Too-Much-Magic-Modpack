@@ -87,7 +87,7 @@
     {
       "chapter": "Vanilla",
       "title": "Punch a Tree",
-      "description": "Hold any log or stem. A log makes planks in the small crafting grid in your inventory. Save a few planks for sticks. Your Curio Bag is yours to collect in Information even if you skip this lesson.",
+      "description": "I found your first tree. I’ll let you two get acquainted. Stand close, aim at the trunk and hold Attack until a log drops. Walk over it. Having a log or stem in your pack is enough for this lesson.\n\nStill at the cake? Start with Information → Claim Your Starter Supplies and read Information → A Dangerous World before the one-way trip. Eat a steak when you’re hungry. If daylight’s fading, get under a lit roof first. Dig dirt by hand and wall yourself in if you must.\n\nFor tools, gather four oak logs. Open your inventory and stack three logs in one square of the little crafting grid. Take all twelve planks. Keep one log for charcoal. Claim the two sticks and go to Make a Crafting Table. You can collect your Trinkets Pouch in Information → Your First Bag at any time.",
       "criterion": {
         "type": "item_tag",
         "id": "minecraft:logs",
@@ -111,7 +111,7 @@
     {
       "chapter": "Vanilla",
       "title": "Make a Crafting Table",
-      "description": "Fill the four squares of your inventory crafting grid with planks. Place the table and right-click it for a larger grid. Try two planks in a column to make sticks.",
+      "description": "After Punch a Tree, put one plank in each of the four inventory crafting squares. Take the crafting table into your pack before placing it on solid ground. Right-click it. Three squares across? Good. Two across means you’re still in your pockets.\n\nYou have eight planks left from the first three logs. Follow Wooden Materials for the pick, then Gather Stone. For tonight’s room, open A Place for Your Things below. If you already placed the table before the log counted, break it and pick it up again.\n\nUse the six slabs for a little porch roof. Mind your head.",
       "criterion": {
         "type": "item",
         "id": "minecraft:crafting_table",
@@ -135,7 +135,7 @@
     {
       "chapter": "Vanilla",
       "title": "Wooden Materials",
-      "description": "Hold one plank of any wood. At a crafting table, put three planks across the top and two sticks down the middle for your first pickaxe. Use it to mine exposed stone.",
+      "description": "One plank in your pack earns this. For the tool, use your crafting table. Three planks across the top, then one stick in the middle and one below it. Take the wooden pickaxe. Missed the sticks from Punch a Tree? Two planks in a column make four.\n\nUse the shovel here on dirt for a first room. Switch to the pick before breaking gray stone. Hold Attack, then walk over the cobblestone. Take sixteen to Gather Stone before you spend any.",
       "criterion": {
         "type": "item_tag",
         "id": "minecraft:planks",
@@ -159,7 +159,7 @@
     {
       "chapter": "Vanilla",
       "title": "Gather Stone",
-      "description": "Mine ordinary stone with a pick. Carry 16 cobblestone at once after Make a Crafting Table. All 16 stay yours. Eight will make a furnace for Light the Furnace. If you made one early, finish gathering first, then use a pick to collect the empty furnace again.\n\nTake these eight torches into the next tunnel. Place them on the right going in and follow them on your left going home.",
+      "description": "After Make a Crafting Table, carry 16 cobblestone at once. Keep all sixteen. Plain stone works. Cobbled deepslate can make tools but won’t fill this count. Hold the pick and mine a stairway down if the surface is bare. Leave a way back up.\n\nTake eight torches. Put two by your door and carry the rest. Going down, place lights on the right. On the way home keep them on your left.\n\nReady? Spend eight on Light the Furnace and three on a stone pick. Already built the furnace? Gather sixteen, then empty the furnace and pick it up with a pickaxe.",
       "criterion": {
         "type": "item",
         "id": "minecraft:cobblestone",
@@ -183,7 +183,7 @@
     {
       "chapter": "Vanilla",
       "title": "Stone Materials",
-      "description": "Hold one cobblestone, cobbled deepslate or blackstone. Replace the three planks in a wooden pickaxe recipe with stone material. Take the stone pickaxe to mine iron.",
+      "description": "A piece of cobblestone, cobbled deepslate or blackstone earns this. Finish the sixteen ordinary cobblestone in Gather Stone first. Put three across the top of the table and two sticks down the middle. Stack two planks vertically to make four more sticks.\n\nTake the stone pick to Find Your First Iron. A wooden pick will break the ore and leave you empty-handed.\n\nHungry? Hold Use with a cooked porkchop selected until you eat. Keep the second for the climb out.",
       "criterion": {
         "type": "item_tag",
         "id": "minecraft:stone_tool_materials",
@@ -207,7 +207,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Place for Your Things",
-      "description": "Make a ring of eight planks around an empty center for a chest. Place it at your base and leave room for the lid. Store a spare light and food before going underground.",
+      "description": "I’d like you to have a door to come back to. After Make a Crafting Table, dig into a dry bank or build four walls and a roof. Leave a room three blocks across, three deep and two high inside. Light it with the torches from Gather Stone or Information → When the Moon Goes Out. Close the entrance with dirt until you have a door. Two full columns of matching planks make three doors.\n\nEight planks around an empty center make a chest. Hold it for credit, then place it with room for the lid. Store food, a pick and light. Use these signs to mark the supplies and the exit.\n\nShear sheep for three matching wool. Lay them over three planks. Put the bed inside in the Overworld, leave a clear space beside it and use it. Look for Respawn point set. Keep two blocks of headroom over the clear floor beside it. If you move the bed, use it again.\n\nNo wool yet? Follow Find Your First Iron. Two ingots diagonally make shears. For tonight see Tips & Tricks → Comforts: Sleep Away from Home and Information → Rest Easy. A sleeping bag leaves your old respawn in place.",
       "criterion": {
         "type": "item",
         "id": "minecraft:chest",
@@ -231,7 +231,7 @@
     {
       "chapter": "Vanilla",
       "title": "Light the Furnace",
-      "description": "Place eight cobblestone around an empty center. Set down the furnace. Put the material to smelt above the fuel and collect the result on the right.\n\nA dried kelp block burns for quite a while. Have a full batch ready before you light it.",
+      "description": "Hold sixteen cobblestone for Gather Stone before spending eight around an empty center. Pick up the furnace for credit, place it and open it. Put your saved log above a spare plank. Watch the flame and arrow, then take the charcoal on the right.\n\nCharcoal above one stick gives four torches. Replace a light at your door and walk far enough to spot it on the way back. See Information → When the Moon Goes Out for darker nights.\n\nNothing cooking? Check that the top slot holds a log. The dried kelp block here is fuel for a long batch. Save it until you have one.",
       "criterion": {
         "type": "item",
         "id": "minecraft:furnace",
@@ -255,7 +255,7 @@
     {
       "chapter": "Vanilla",
       "title": "Find Your First Iron",
-      "description": "Mine iron ore with a stone pick or better and collect three Raw Iron. Smelt them with the coal here. Iron Materials shows how to make a pick. I’d like you to have one before I send you looking for silver.\n\nLater, with gold, copper, silver and a way to bind a spirit, save another raw iron. Open Advanced → Map Out Your Infrastructure. We’ll see if we can get two ingots out of it.",
+      "description": "After Gather Stone, take a stone pick or better to a hillside or shallow cave. Look for tan flecks in stone. With your pick selected, check the block name with Jade. Carry three Raw Iron together. If you already smelted them, keep the next three raw.\n\nTake the coal. One piece will smelt all three in a furnace. Save two for light. See Iron Materials before you spend the ingots.\n\nLater, set aside another raw iron for a Crusher. When you have iron, copper, gold and silver, open Advanced → Map Out Your Infrastructure. I’d like two ingots out of that last piece.",
       "criterion": {
         "type": "item",
         "id": "minecraft:raw_iron",
@@ -279,7 +279,7 @@
     {
       "chapter": "Vanilla",
       "title": "Iron Materials",
-      "description": "Hold one Iron Ingot. Smelting Raw Iron makes one. Three ingots across the top of the crafting grid and two sticks down the middle make an iron pickaxe. Take one to mine diamonds.",
+      "description": "Get one iron ingot into your own inventory for Acquire Hardware. Taking it out of a furnace works. Finding one works too.\n\nThree iron ingots across the top of the table and two sticks down the middle make the pick for Diamond. Save two more ingots for shears if the bed in A Place for Your Things is still missing.\n\nTake these two stuffed potatoes. One for the road and one for the day the road turns out to be a ravine.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:story/smelt_iron"
@@ -302,7 +302,7 @@
     {
       "chapter": "Vanilla",
       "title": "Begin a Library",
-      "description": "Grow sugar cane beside water. Make paper from a row of three cane, then combine three paper and leather to craft a book. Keep the Akashic Tome for reading.\n\nTea for your first evening in the library. You’ll want a table for the cup.",
+      "description": "After Make a Crafting Table, look for sugar cane on the water’s edge. Take the upper stalks and leave the bottom to grow again. A row of three makes three paper. Add leather from a cow. Four rabbit hides can make a piece of leather too.\n\nHold the ordinary book for credit. Your Akashic Tome can keep its pages. For Build a Bookshelf you’ll need two more books.\n\nHere’s a cup of black tea for the reading room. To grow your own tea, try Alcohol is Magic → Nine Leaves to Dry.",
       "criterion": {
         "type": "item",
         "id": "minecraft:book",
@@ -1822,7 +1822,7 @@
         "type": "advancement",
         "id": "minecraft:story/mine_diamond"
       },
-      "description": "Explore deep caves with an iron pickaxe or better. Mine diamond ore or find a loose diamond in loot. Get one diamond into your inventory for the Diamonds! advancement. A diamond pickaxe is optional.\n\nReturn to Information → Graduation whenever you choose. Keeping the diamond is up to you. I won’t take it as tuition.",
+      "description": "Take an iron pick or better below Y 0 in the Overworld. Use F3 to check your height. Dig a lit stair down, stop above the bedrock and try a side tunnel near Y −54. Leave space to step back from lava. Dig around a blue-flecked block before you stand on it.\n\nGet one diamond into your own inventory for Diamonds! A loose diamond from a chest also works. A teammate may have lit up this quest first. Tips & Tricks → Browse Better Advancements shows how to check your own record.\n\nBring the pie up to daylight. Read One Diamond, Two Choices before you decide about Information → Graduation. I won’t take the diamond as tuition.",
       "reward": {
         "xp": 35,
         "item": "farmersdelight:apple_pie",
@@ -2753,7 +2753,7 @@
     {
       "chapter": "Vanilla",
       "title": "Build a Bookshelf",
-      "description": "Place three books across the center of a crafting table with a row of planks above and below. Leave an air gap between bookshelves and a vanilla enchanting table.",
+      "description": "After Begin a Library, place three books across the middle row with three planks above and three below. Take the bookshelf before placing it. That’s the whole task.\n\nFor a working library, leave one empty block between shelf and enchanting table. Put this lamp by the reading chair, clear of the gap. See A Ring of Letters for the rest of the room.",
       "criterion": {
         "type": "item",
         "id": "minecraft:bookshelf",
@@ -2843,7 +2843,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Little Protection",
-      "description": "Make an iron chestplate with eight ingots, leaving the top middle space empty. Equip it before the next trip. Keep food and a clear path back to daylight.",
+      "description": "After Find Your First Iron, save another eight ingots. Fill the table except for top center. Take the iron chestplate into your pack, then put it in the chest armor slot. Look for the armor symbols above your hearts.\n\nFor a shield, put an iron ingot between two planks at the top, three planks across the middle and one at bottom center. Put it in your off hand and hold Use with your main hand empty. Face the threat.\n\nPack the bacon. A shield won’t get you home on an empty stomach.",
       "criterion": {
         "type": "item",
         "id": "minecraft:iron_chestplate",
@@ -20815,7 +20815,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Carry spare Eyes of Ender, building blocks, water and a ranged weapon. Follow several throws from different positions, search the stronghold and mark the portal room. Fill the empty sockets once you can travel. You may have to defeat the dragon to leave the central island.\n\nPack a few empty glass bottles. Bring a Bottle will show you what to catch.",
+      "description": "Follow Vanilla → Follow a Falling Eye to the stronghold. Bring more Eyes than you expect to need. Mark the way out and fill the empty sockets while standing outside the frame. Read Vanilla → An Invitation You Can Decline before stepping in. A new island can leave you without an exit until the dragon falls.\n\nTick when you have a return plan. Take the two berries. Pack blocks, water and a bow. On arrival claim the four empty bottles in Vanilla → The Far Side of the Pool. If you took that gift in an older book, bring your own. Three glass in a V make three.\n\nRead Bring a Bottle before the fight ends.",
       "position": [
         -4.0,
         0.0
@@ -20835,7 +20835,7 @@
       },
       "depends": "The Last Few Eyes",
       "optional": true,
-      "description": "Secure a route off the arrival platform. Break the crystals feeding the dragon, watch for breath on the ground and attack when she perches. Use a bottle at the edge of a lingering breath cloud. Mark the exit fountain and a gateway after the fight.\n\nTake a spyglass to the outer islands. Look for the silhouette of a ship above an End City.",
+      "description": "Open The Last Few Eyes first. Find solid footing off the arrival platform. Keep an empty glass bottle on your hotbar. Watch where the dragon’s fireball lands. The low purple cloud hurts. Stand on clear ground at its edge and right-click into the cloud before it fades. Check the bottle for Dragon’s Breath. Still empty? Step away and try the next cloud before she dies.\n\nThe advancement You Need a Mint shows you’ve held the breath. A gift can earn that too. Tick after you’ve caught a breath yourself. If she’s already gone, keep the bottles and tick when you’ve found an active fountain to take you home. Don’t start a new fight just for this lesson.\n\nThe central fountain leads home. Mark a smaller gateway for Across the Gap. Leave this lantern where you’ll see it on your way back. Take a spyglass to the outer islands and look above an End City for a ship.",
       "position": [
         0.0,
         -6.0
@@ -25515,7 +25515,7 @@
     {
       "chapter": "Vanilla",
       "title": "One Diamond, Two Choices",
-      "description": "A diamond qualifies you for Graduation in Information. Claim it yourself before trying the Nether or End. A friend's progress cannot make that choice for you. If you would like to stay here and learn a school of magic first, I can wait.\n\nThree diamonds across the top and two sticks down the middle make a pick that can lift obsidian. These lessons are optional. No one needs to see your pick.",
+      "description": "You can keep learning magic here as long as you like. A personal Diamonds! lets you choose Information → Graduation. It doesn’t make the choice. Set a bed and read Tips & Tricks → Plan for Death before giving up Newbie protection.\n\nCheck /tmmnewbie status yourself. Regular opens the trip ahead. Still a Newbie? Information → Being a Newbie explains the limits. A friend deciding to graduate can’t send you through a portal.\n\nTick once you’ve chosen whether to go. Take the bread either way. For the mined portal route, save three diamonds. Put them across the top with two sticks down the middle for a diamond pick.",
       "criterion": {
         "type": "checkmark"
       },
@@ -25535,7 +25535,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Bucket Between Worlds",
-      "description": "Pour water across still lava to form obsidian. Collect your water, check for lava under the block and mine from safe footing with a diamond pick or better. Build a standing frame with a two by three opening. Ten obsidian suffice if you leave the corners out. Strike the inside with flint and steel. Basic has a separate lesson for your portal reserve.",
+      "description": "Ready for the Nether? At the table, shape three iron ingots into a V for a bucket. Use it on still water. See Basic → Bring a Water Bucket. Pour the water beside a lava pool so it flows across the sources. Flowing lava can leave cobblestone instead. Collect the water again.\n\nFrom solid ground, check for lava underneath and use a diamond pick or better on the obsidian. Hold ten blocks together for Basic → Build a Portal Reserve.\n\nBuild upright. Two across the bottom, two across the top and three up each side leave an opening two wide and three high. Skip the corners. Put a lintel of these stone bricks above the frame. Break gravel until flint drops, then combine flint and an iron ingot. Use the flint and steel inside the frame. Tick when you see purple. You can wait to enter.",
       "criterion": {
         "type": "checkmark"
       },
@@ -25555,7 +25555,7 @@
     {
       "chapter": "Vanilla",
       "title": "The Door Behind You",
-      "description": "Graduate first. Wear a piece of gold for ordinary piglins, leave the bed at home and take spare flint and steel. Note the coordinates on both sides. On arrival, enclose your portal in stone and mark one face. Water from a bucket evaporates here. A lit purple doorway is a lovely thing to find twice.",
+      "description": "Check /tmmnewbie status for Regular. Leave the bed at home. Beds explode in the Nether. For ordinary piglins, wear golden boots. Put two gold ingots down each side of the grid. Pack spare flint and steel, cobblestone and food. Note the Overworld coordinates with F3.\n\nStep through and wait for the world to change. Arrival earns credit. Step clear, record this side’s coordinates and shelter the portal in stone. Mark the way in with the mossy bricks. Try the return before your first long walk.\n\nA ghast put the portal out? Relight the inside. Don’t pour out your water. It evaporates here. Keep solid blocks handy for lava.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:story/enter_the_nether"
@@ -25576,7 +25576,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Fortress in the Haze",
-      "description": "Look across open lava seas for dark red bridges and towers. YUNG’s fortresses can sprawl. Mark each turn home and cut a two-block-high refuge for tall wither skeletons. Take a shield and a bow. Wait behind cover for a blaze to finish its volley before stepping out. See Basic for the separate rod task.",
+      "description": "Look for dark red bridges and towers across open lava seas. Mark turns from your portal. Enter the fortress itself. Both the old fortresses and YUNG’s count. Seeing a bridge from across the lava won’t do.\n\nTake a bow, a shield and these arrows. Hover over Bow in EMI and press R to place three sticks and three strings. Spiders drop string. Cut a two-block-high refuge with a corner. Wither skeletons are tall, and some can shoot back. Wait behind cover until a blaze finishes firing, then step out.\n\nKill blazes yourself for a chance at rods. Keep looking if the first drops none. Check Basic → Reach the Nether for Ingredients with one rod. Bring more for brewing and Eyes.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:nether/find_fortress"
@@ -25597,7 +25597,7 @@
     {
       "chapter": "Vanilla",
       "title": "One Rod for the Stand",
-      "description": "Save a rod for a brewing stand. Crush another for fuel. Fill these bottles with water, add Nether Wart over them in a fueled stand for Awkward Potions, then Magma Cream for Fire Resistance. Redstone extends the duration. Check the label before you cross lava. I love your confidence. I prefer a label.",
+      "description": "Find Nether Wart on soul sand near fortress stairs. Plant some back home on soul sand. Save one blaze rod for the stand and turn the next into two blaze powder. Set the whole rod above a row of three cobblestone.\n\nNeed bottles before the first brew? Three glass in a V make three, or claim the practice set in Tips & Tricks → Three Bottles at a Time. Fill at water and put them below. Fuel with powder. Add Nether Wart. Wait until the labels say Awkward Potion.\n\nCombine a slimeball and blaze powder for Magma Cream. Brew it into the bottles. Check for Fire Resistance and take one out. Removing a brewed potion earns credit. Use these three empty bottles for a second batch. Redstone extends the effect.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:nether/brew_potion"
@@ -25618,7 +25618,7 @@
     {
       "chapter": "Vanilla",
       "title": "Gold Behind Blackstone",
-      "description": "Look for a great mass of blackstone with broken ramparts. Piglin brutes attack even if you wear gold. Block off corridors before opening a chest or touching gold. Look in bastion chests for a Netherite Upgrade template. The treasure room has the most dangerous approach. Give yourself a way back up.",
+      "description": "Look for broken blackstone ramparts in the Nether. Enter the bastion to earn credit. Save the golden carrots for a retreat.\n\nGold helps with ordinary piglins. Brutes attack anyway. Block off approaches before opening a chest or digging gold. Mark your route with stone. If the way in becomes a drop, build your way out first.\n\nLook in chests for a Netherite Upgrade Smithing Template. Treasure rooms are dangerous. If a chest comes up short, try another wing or another bastion. Take the first pattern home intact.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:nether/find_bastion"
@@ -25639,7 +25639,7 @@
     {
       "chapter": "Vanilla",
       "title": "Keep a Spare Pattern",
-      "description": "The smithing table consumes each upgrade template. Make a spare before you use your last one. Put the template above netherrack in a crafting grid and surround both with seven diamonds. Check the duplication recipe with R in EMI. Take one copy home.",
+      "description": "Hold one Netherite Upgrade Smithing Template. The smithing table spends it. I’d like you to keep the last one.\n\nAt a crafting table put netherrack in the center, the template above it and seven diamonds in the remaining spaces. Check for two templates before taking them. Store one and use the other. These eight netherrack are for the next copies.",
       "criterion": {
         "type": "item",
         "id": "minecraft:netherite_upgrade_smithing_template",
@@ -25661,7 +25661,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Seam of Debris",
-      "description": "Tunnel near Nether Y 15 with a diamond pick or better. Leave solid footing and plug any lava before continuing. Look above and below the first brown, spiral-ended block. Smelt debris into scrap. Keep four scrap and four gold ingots for one netherite ingot. The scrap task lives in Basic.",
+      "description": "Press F3 and check Y in the Nether. Try a side tunnel near 15 with solid blocks on your bar and room to back up. Plug lava before going on. Look for a brown block with a pale spiral on the end. Use a diamond pick or better. Check above and below the find.\n\nCollect Ancient Debris before smelting it. One piece earns credit and makes one scrap in the furnace. See Basic → Recover Ancient Debris Products. Keep four scrap for an ingot.\n\nFive baked potatoes for the long dig. After all this time below ground I expect you’ll recognize them.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:nether/obtain_ancient_debris"
@@ -25682,7 +25682,7 @@
     {
       "chapter": "Vanilla",
       "title": "One Heirloom at a Time",
-      "description": "Combine four scrap and four gold ingots in the crafting grid. In a smithing table, put the upgrade template on the left, a diamond tool or piece of armor in the middle and the ingot on the right. Check the result before taking it. Your enchantments should carry over. Use this grindstone only on unwanted enchantments.",
+      "description": "Combine four Netherite Scrap and four gold ingots. Holding the Netherite Ingot earns credit. You can stop there.\n\nFor a smithing table put two iron ingots over a square of four planks. Make the spare in Keep a Spare Pattern first. Put the upgrade template on the left, a diamond pick in the middle and the ingot on the right. Check the result and enchantments before taking it. The template and ingot are spent.\n\nTake that pick to Iron’s Mithril. Tips & Tricks → Where Do Ores and Villager Trades Come From? has the depth. The grindstone is for unwanted enchantments. It can strip the ones you love, too.",
       "criterion": {
         "type": "item",
         "id": "minecraft:netherite_ingot",
@@ -25704,7 +25704,7 @@
     {
       "chapter": "Vanilla",
       "title": "Follow a Falling Eye",
-      "description": "Combine a pearl and blaze powder. Throw an Eye of Ender in the Overworld, note the direction and pick it up if it drops. Walk several hundred blocks before checking again. When the eye reverses or dips, dig stairs down. Bring spares for breaks and up to twelve empty portal frames. You can pursue this route in diamond gear.",
+      "description": "Hunt Endermen at night from under a two-block-high roof. Aim low until you’re ready. Use a sword. A kill can drop an Ender Pearl. No luck? Try another or trade with a cleric who offers pearls.\n\nCombine one pearl and one blaze powder. Carry the Eye of Ender for credit. A portal has twelve sockets and some throws break the Eye. Pack extras. You can make this trip in diamond gear.\n\nIn the Overworld, use an Eye outdoors. Watch where it goes and collect it if it falls. Walk a few hundred blocks that way before checking again. If the Eye turns back, shorten your steps. When it dives, dig stairs. The compass here points toward world spawn in the Overworld. Mark home separately.",
       "criterion": {
         "type": "item",
         "id": "minecraft:ender_eye",
@@ -25726,7 +25726,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Library Below Ground",
-      "description": "In YUNG’s stronghold, mark searched doors and work back from dead ends. Listen for silverfish. The portal room has a ring of twelve frames around lava. Secure the room before filling gaps. Setting the last eye opens the whole pool. Keep your feet off the middle.",
+      "description": "Enter the stronghold. YUNG’s halls count too. You can earn credit before you ever see a library. Leave a lantern at the entrance and mark the turns back to it. When a passage ends, return to the last fork. Listen for silverfish.\n\nFind twelve frames around a pool above lava. Secure the room, watch the spawner and count empty sockets. Short on Eyes? Mark the way back and return with more.\n\nUse one Eye on each empty frame from outside the ring. The last opens the whole pool. Keep your feet off the middle. Read An Invitation You Can Decline before stepping in.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:story/follow_ender_eye"
@@ -25747,14 +25747,14 @@
     {
       "chapter": "Vanilla",
       "title": "An Invitation You Can Decline",
-      "description": "The exit fountain can be dark while the dragon lives. To leave her alone, stop here, mark the stronghold and return upstairs. If someone else already won, confirm the central exit works before relying on it. No kill is required for Graduation. This checkmark records your decision. I would rather see you home than have another trophy.",
+      "description": "Stop on this side of the pool. The End can keep you there until the dragon falls. If you’d like to leave her in peace, mark this room and walk home. Graduation never required this fight.\n\nTick when you’ve made your choice. Put one orange banner at the last fork and the other outside the portal room. I can find a particular orange flag rather more easily than a particular gray stair.\n\nGoing in? Open The End → The Last Few Eyes. Set a bed in a sealed, lit room nearby in the Overworld. Leave spare gear by it. If someone already fought here, ask whether the fountain is open before you count on a way back.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:baked_potato",
-        "count": 5
+        "item": "minecraft:orange_banner",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -25767,15 +25767,15 @@
     {
       "chapter": "Vanilla",
       "title": "The Far Side of the Pool",
-      "description": "For the fight, set your spawn by sleeping outside the portal in the Overworld. Pack blocks, a bow, arrows, water and slow falling potions. On arrival, crouch to bridge or dig stairs to the surface. Stay away from the edge. Beds explode here. Read The End for what lies beyond the island.",
+      "description": "Check for Regular with /tmmnewbie status. Pack solid blocks, a bow, arrows, a sword, food, a water bucket and a pick. For Slow Falling, brew a membrane dropped by a phantom into Awkward Potions. Already took four bottles from When She Lands in an older book? Bring them along. For spares, craft three glass in a V at home.\n\nStep into the pool. Look for the advancement called “The End?” Once you have safe footing, claim four empty glass bottles here and put them on your hotbar. If you collected them earlier, you already have my share.\n\nCrouch to bridge from the platform or dig stairs out. Beds explode here. On a fresh island, coming within 25 blocks of the center can wake the dragon. Get everyone ready first.\n\nWhile she’s alive, open The End → Bring a Bottle after The Last Few Eyes. You can catch her breath without standing in it.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:story/enter_the_end"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:end_stone_bricks",
-        "count": 16
+        "item": "minecraft:glass_bottle",
+        "count": 4
       },
       "depends": null,
       "optional": true,
@@ -25788,14 +25788,14 @@
     {
       "chapter": "Vanilla",
       "title": "When She Lands",
-      "description": "Shoot exposed healing crystals. Climb to open the iron cages only when you have a safe descent. Back away before breaking a crystal. Avoid the purple breath. When she perches, approach from the side and strike her head with a melee weapon. Retreat when she rises. This is a tactics checkmark. The fight is optional.",
+      "description": "Tick once you have a plan for the crystals and the breath. Try the carved pumpkin in your helmet slot before you go. It keeps a glance from angering Endermen, but narrows your view. If you prefer armor, watch your feet.\n\nShoot exposed crystals. For a cage, arrange a safe descent, open a gap in the bars with a pick and get clear before shooting. Crystals explode.\n\nBefore the dragon dies, keep an empty glass bottle ready. When her shot leaves a low purple cloud, stand just outside it and use the bottle on the edge. Look for Dragon’s Breath in your pack. Missed it? Back away and wait for the next cloud.\n\nWhen she perches, come in from the side, strike her head with your sword and retreat as she rises. You can leave the fighting to someone else.",
       "criterion": {
         "type": "checkmark"
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:glass_bottle",
-        "count": 4
+        "item": "minecraft:carved_pumpkin",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -25808,7 +25808,7 @@
     {
       "chapter": "Vanilla",
       "title": "Through the Fountain",
-      "description": "After victory look for the starry portal in the central fountain. Walk into it to return. For the outer islands, build a safe approach to a small bedrock gateway and throw a pearl through its center. Take note of the return gateway. Keep these rockets for an Elytra. This task follows the vanilla advancement and promises no egg or personal loot.",
+      "description": "This lesson checks Free the End. You need credit for killing the dragon. Stepping into the fountain won’t earn it. If a friend earned the kill, you can still go home. Neither a trophy nor an egg is required.\n\nLook for a starry surface in the central fountain. Walk into it to go home. If it’s dark, check for a living dragon and give the victory sequence time to finish. Keep clear of the edge while you wait.\n\nThe small bedrock gateway leads outward. For that trip, read The End → Across the Gap after Bring a Bottle. Build a safe approach and throw a pearl through its center. Mark the return gateway. Save these rockets for an Elytra.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:end/kill_dragon"
@@ -25829,7 +25829,7 @@
     {
       "chapter": "Vanilla",
       "title": "Three Skulls, Far from Home",
-      "description": "Wither skeletons in a Nether fortress can drop skulls. Looting helps. Choose a remote site where an escape will hurt no one. Place four soul sand blocks in a T, leaving air below both arms. Three skulls go on top. Place the last only when everyone is ready. Back away before the initial explosion.",
+      "description": "Hunt wither skeletons in a Nether fortress. A whole Wither Skeleton Skull earns credit. The Wither takes three. Looting helps. If you get shards, press U over one in EMI and check the skull recipe. Bring a shield against bows and retreat around a bend to eat.\n\nChoose a remote site where an escape won’t cost someone a home. Read Boss Hunter → A Roof of Stone. Place four soul sand in a T with air below each arm. Three skulls go across the top. Leave the last one off until everyone is ready.\n\nEat the golden apple before the last skull. Get behind cover as soon as you place it. The first explosion gives you very little time to admire your work.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:nether/get_wither_skull"
@@ -25850,7 +25850,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Light People Can Find",
-      "description": "Use a bow at range, then switch to melee when the Wither resists arrows. Milk clears Wither and beneficial effects together. Look up Beacon in EMI for the star, glass and obsidian recipe. Set it atop a solid three by three square of iron blocks with sky above. Feed it an ingot, choose an effect and confirm. Look for the beam.",
+      "description": "Keep cover between you and the Wither. Use a bow at range. Switch to melee when its shield turns arrows away. Milk clears Wither along with your helpful effects. After victory collect the Nether Star.\n\nFor a beacon put three obsidian along the bottom, the star in the middle and glass in the other five spaces. Save this tinted glass for marking the path, well clear of the beam. Use ordinary glass for the recipe.\n\nSet the beacon on the middle of a solid three by three square of iron blocks under open sky. That’s 81 ingots. Stay nearby. A working first layer earns Bring Home the Beacon. No beam? Check all nine blocks and the column above. Open the beacon, pick a power, pay one iron ingot and confirm. Look for the effect.\n\nI can see your light from here.",
       "criterion": {
         "type": "advancement",
         "id": "minecraft:nether/create_beacon"
@@ -25871,7 +25871,7 @@
     {
       "chapter": "Vanilla",
       "title": "A Ring of Letters",
-      "description": "Leave one air block between an enchanting table and the shelves. Keep that gap clear, even of candles. Surround the gap with up to fifteen ordinary bookshelves for a first library. Put a tool and lapis in the table to preview offers. Check the shelf stats before changing your arrangement. Apotheosis explains upgrades.",
+      "description": "For an enchanting table put three obsidian across the bottom, one between two diamonds in the middle and a book on top. Leave an empty block between table and shelves. Fifteen bookshelves can go around the outside of that gap with one space left for you.\n\nSet a tool and lapis in the table. Read an offer before spending levels. Check the numbers in Tips & Tricks → Fifteen Shelves and a Candle. Keep the gap clear. Even a torch can get in the way.\n\nTick when you can point out where a candle could go. Try one of the three by a shelf and compare Arcana. Leave the others by the reading chair.",
       "criterion": {
         "type": "checkmark"
       },
@@ -25891,7 +25891,7 @@
     {
       "chapter": "Vanilla",
       "title": "The Name on the Blade",
-      "description": "Put a worn enchanted tool in the left anvil slot and a matching spare or compatible repair material in the right. Check the level cost. A book goes on the right when adding an enchantment. Try naming this tag first. If the price turns red, take both items back and save your levels.",
+      "description": "Keep 31 iron ingots for Basic → Bring an Anvil. Turn 27 into three blocks. Put those across the top of a crafting table, one ingot in the center and three below. Place the anvil on solid ground.\n\nPut a worn enchanted tool on the left and a matching spare or suitable repair material on the right. For an enchantment, try a compatible enchanted book on the right instead. Read the level cost. Red? Check the combination and your levels. You can take both items back before you take the result.\n\nTick once you’ve compared the costs. For a gentler first job, put this name tag on the left by itself, type a name and take it out. Who’s waiting for you at home?",
       "criterion": {
         "type": "checkmark"
       },
