@@ -42,6 +42,14 @@ class Recovery(unittest.TestCase):
         foliot = "544D7C0E03000004"
         djinni = "544D7C0E03000006"
         shortcuts = {
+            # Iron's Spells has several independent entry points.
+            "544D7C0A03000004": (None, "544D7C0A03000003"),  # found book
+            "544D7C0A03000006": (None, "544D7C0A03000005"),  # looted scrolls
+            "544D7C0A0300000C": (None, "544D7C0A03000004"),  # independent mine
+            "544D7C0A0300000D": (None, "544D7C0A0300000C"),  # Bone Vault
+            "544D7C0A0300000E": (None, "544D7C0A0300000C"),  # Citadel
+            "544D7C0A0300000F": (None, "544D7C0A03000005"),  # source ink first
+            "544D7C0A03000010": (None, "544D7C0A03000006"),  # binding without anvil
             "544D7C0E0300000D": (foliot, djinni),  # Transporter
             "544D7C0E03000010": (foliot, djinni),  # Familiar
             "544D7C0E03000012": ("544D7C0E0300000B", "544D7C0E0300000C"),  # Actuator

@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "firebolt": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "type": "irons_spellbooks:firebolt"
+            }
+          },
+          "blocked": false,
+          "taken": {
+            "min": 0.001
+          }
+        }
+      }
+    }
+  }
+}

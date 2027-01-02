@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "ice_spider_den": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "irons_spellbooks:ice_spider_den"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
