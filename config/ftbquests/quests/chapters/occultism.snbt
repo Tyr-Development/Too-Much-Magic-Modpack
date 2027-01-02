@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D303000F00001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "occultism"
@@ -6,20 +7,59 @@
 	icon: { id: "occultism:dictionary_of_spirits" }
 	id: "544D203000F00000"
 	images: [
+		{ id: "564DE24A00010001", image: "#62C4F0", order: 1, x: 8.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE24A00010001", hover: ["Open Hire a Courier"] },
+		{ id: "564DE24A00020001", image: "#62C4F0", order: 1, x: 8.0000d, y: 14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE24A00020001", hover: ["Open Sweep the Floor"] },
+		{ id: "564DE24A00030001", image: "#62C4F0", order: 1, x: -2.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE24A00030001", hover: ["Open Four Metals, One Worker"] },
+		{ id: "564DE24A00040001", image: "#62C4F0", order: 1, x: -8.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE24A00040001", hover: ["Open An Anvil on Two Feet"] },
+		{ id: "564DE24A00050001", image: "#62C4F0", order: 1, x: -10.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE24A00050001", hover: ["Open A Nose for Treasure"] },
+		{ id: "564DE24A00060001", image: "#62C4F0", order: 1, x: -8.0000d, y: 14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE24A00060001", hover: ["Open A Star by Your Name"] },
+		{ id: "564DE24A00070001", image: "#62C4F0", order: 1, x: -2.0000d, y: 22.0000d, width: 5.0654d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544DE24A00070001", hover: ["Open A Borrowed End"] },
+		{ id: "564DE24A00080001", image: "#62C4F0", order: 1, x: 2.0000d, y: 22.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544DE24A00080001", hover: ["Open A Pinch of Knowledge"] },
+		{ id: "564DE24A00090001", image: "#62C4F0", order: 1, x: 2.0000d, y: 10.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544DE24A00090001", hover: ["Open A Stone for Two"] },
+		{ id: "564DE24A000A0001", image: "#62C4F0", order: 1, x: 2.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24A000A0001", hover: ["Open Blue Sky by Supper"] },
+		{ id: "564DE24A000B0001", image: "#62C4F0", order: 1, x: -10.0000d, y: 28.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE24A000B0001", hover: ["Open The First Pick"] },
+		{ id: "564DE24A000C0001", image: "#62C4F0", order: 1, x: 6.1071d, y: 36.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24A000C0001", hover: ["Open One Real Increase"] },
+		{ id: "564DE24A000D0001", image: "#62C4F0", order: 1, x: 4.0000d, y: 38.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE24A000D0001", hover: ["Open An Enderman at the Door"] },
+		{ id: "564DE24A000E0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 32.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24A000E0001", hover: ["Open The Door That Takes You"] },
+		{ id: "564DE24A000F0001", image: "#62C4F0", order: 1, x: -16.0000d, y: 38.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE24A000F0001", hover: ["Open A Sword Behind Glass"] },
+		{ id: "564DE24A00100001", image: "#62C4F0", order: 1, x: -6.0000d, y: 34.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE24A00100001", hover: ["Open Run the Master First"] },
+		{ id: "564DE24A00110001", image: "#62C4F0", order: 1, x: -8.0000d, y: 42.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE24A00110001", hover: ["Open Thirteen Minutes"] },
+		{ id: "564DE24A00120001", image: "#62C4F0", order: 1, x: -20.0000d, y: 42.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE24A00120001", hover: ["Open A Very Expensive Appetite"] },
+		{ id: "564DE24A00130001", image: "#62C4F0", order: 1, x: -16.0000d, y: 30.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE24A00130001", hover: ["Open Honey With a Sting"] },
+		{ id: "564DE24A00140001", image: "#62C4F0", order: 1, x: -22.0000d, y: 36.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE24A00140001", hover: ["Open Black as Midnight"] },
+		{ id: "564DE24A00150001", image: "#62C4F0", order: 1, x: -2.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE24A00150001", hover: ["Open A Skull for the Circle"] },
+		{ id: "564DE24A00160001", image: "#62C4F0", order: 1, x: -6.0000d, y: 28.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24A00160001", hover: ["Open Glass for the Unseen"] },
+		{ id: "584D8C0603000005", image: "#62C4F0", order: 1, x: -2.0000d, y: 10.0000d, width: 5.0654d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D8C0603000005", hover: ["Open Take It Apart"] },
+		{ id: "584E8C1803000010", image: "#62C4F0", order: 1, x: 10.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1803000010", hover: ["Open One Stack, One Destination"] },
+		{ id: "584E505000100000", image: "#62C4F0", order: 1, x: 2.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D505000100000", hover: ["Open Map Out Your Infrastructure"] },
+		{ id: "584D8C180300000E", image: "#62C4F0", order: 1, x: 6.0000d, y: 28.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000E", hover: ["Open A Warehouse You Can Reach"] },
+		{ id: "584D505000800000", image: "#62C4F0", order: 1, x: 14.0000d, y: 32.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D505000800000", hover: ["Open Construct a Lodestone"] },
+		{ id: "584D506000400000", image: "#62C4F0", order: 1, x: -5.8929d, y: 40.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000400000", hover: ["Open The Long Shift"] },
+		{ id: "584D8C0403000005", image: "#62C4F0", order: 1, x: -6.0000d, y: 44.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000005", hover: ["Open The Last Three Bowls"] },
+		{ id: "584E305000300001", image: "#62C4F0", order: 1, x: -10.0000d, y: 44.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D305000300001", hover: ["Open A Copy Needs an Original"] },
 		{
 			id: "544D7C0E03000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 0.0d
-			y: 11.8d
-			width: 38.1d
-			height: 38.1d
+			x: -4.0d
+			y: 22.0d
+			width: 56.0d
+			height: 56.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 9
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D8C0603000005", linked_quest: "544D8C0603000005", x: -4.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574E8C1803000010", linked_quest: "544D8C1803000010", x: 12.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574E505000100000", linked_quest: "544D505000100000", x: 4.0d, y: 16.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C180300000E", linked_quest: "544D8C180300000E", x: 8.0d, y: 28.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D505000800000", linked_quest: "544D505000800000", x: 16.0d, y: 32.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D506000400000", linked_quest: "544D506000400000", x: -4.0d, y: 40.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C0403000005", linked_quest: "544D8C0403000005", x: -4.0d, y: 44.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574E305000300001", linked_quest: "544D305000300001", x: -12.0d, y: 44.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D303000F00001"
@@ -33,7 +73,7 @@
 			tasks: [
 				{ id: "544D403000F00001", type: "checkmark" }
 			]
-			x: 2.8d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -49,8 +89,8 @@
 			tasks: [
 				{ id: "544D7C0E04000002", type: "checkmark" }
 			]
-			x: 2.8d
-			y: 2.6d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0E03000003"
@@ -65,8 +105,8 @@
 			tasks: [
 				{ id: "544D7C0E04000003", type: "item", item: { id: "occultism:chalk_white", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 2.8d
-			y: 5.2d
+			x: 0.0d
+			y: 8.0d
 		}
 		{
 			id: "544D7C0E03000004"
@@ -75,14 +115,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000004", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E06000004", type: "item", item: { id: "occultism:datura_seeds", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C0E06000004", type: "item", item: { id: "occultism:awakened_feather", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E04000004", type: "checkmark" }
 			]
-			x: 2.8d
-			y: 7.9d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			id: "544D7C0E03000005"
@@ -97,8 +137,8 @@
 			tasks: [
 				{ id: "544D7C0E04000005", type: "checkmark" }
 			]
-			x: 2.8d
-			y: 10.5d
+			x: 0.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0E03000006"
@@ -107,14 +147,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E06000006", type: "item", item: { id: "occultism:spirit_torch", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0E06000006", type: "item", item: { id: "occultism:spirit_torch", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E04000006", type: "checkmark" }
 			]
-			x: 2.8d
-			y: 13.1d
+			x: 0.0d
+			y: 24.0d
 		}
 		{
 			id: "544D7C0E03000007"
@@ -123,14 +163,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E06000007", type: "item", item: { id: "occultism:otherstone_bricks", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D7C0E06000007", type: "item", item: { id: "occultism:otherstone_slab", count: 1 }, count: 5, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E04000007", type: "item", item: { id: "occultism:iesnium_ingot", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -5.6d
-			y: 15.7d
+			x: -8.0d
+			y: 28.0d
 		}
 		{
 			id: "544D7C0E03000008"
@@ -139,14 +179,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000008", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E06000008", type: "item", item: { id: "occultism:copper_sacrificial_bowl", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0E06000008", type: "item", item: { id: "occultism:otherplanks_fence", count: 1 }, count: 12, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E04000008", type: "item", item: { id: "occultism:chalk_red", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -9.0d
-			y: 18.4d
+			x: -16.0d
+			y: 32.0d
 		}
 		{
 			id: "544D7C0E03000009"
@@ -155,14 +195,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E06000009", type: "item", item: { id: "occultism:silver_sacrificial_bowl", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0E06000009", type: "item", item: { id: "occultism:silver_sacrificial_bowl", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E04000009", type: "item", item: { id: "occultism:chalk_blue", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -11.2d
-			y: 21.0d
+			x: -20.0d
+			y: 36.0d
 		}
 		{
 			id: "544D7C0E0300000A"
@@ -177,8 +217,8 @@
 			tasks: [
 				{ id: "544D7C0E0400000A", type: "checkmark" }
 			]
-			x: -11.2d
-			y: 23.6d
+			x: -20.0d
+			y: 40.0d
 		}
 		{
 			id: "544D7C0E0300000B"
@@ -187,14 +227,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E0500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E0600000B", type: "item", item: { id: "occultism:large_candle_purple", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0E0600000B", type: "item", item: { id: "occultism:otherplanks_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E0400000B", type: "item", item: { id: "occultism:storage_controller", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 2.2d
-			y: 15.7d
+			x: 4.0d
+			y: 28.0d
 		}
 		{
 			id: "544D7C0E0300000C"
@@ -209,24 +249,24 @@
 			tasks: [
 				{ id: "544D7C0E0400000C", type: "item", item: { id: "occultism:storage_remote", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 2.2d
-			y: 18.4d
+			x: 8.0d
+			y: 32.0d
 		}
 		{
 			id: "544D7C0E0300000D"
 			icon: { id: "occultism:book_of_calling_foliot_transport_items" }
-			dependencies: ["544D7C0E03000006"]
+			dependencies: ["544D7C0E03000004"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0E0500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E0600000D", type: "item", item: { id: "occultism:chiseled_otherstone_bricks", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0E0600000D", type: "item", item: { id: "occultism:otherplanks_hanging_sign", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E0400000D", type: "checkmark" }
 			]
-			x: 6.8d
-			y: 15.7d
+			x: 8.0d
+			y: 12.0d
 		}
 		{
 			id: "544D7C0E0300000E"
@@ -241,8 +281,8 @@
 			tasks: [
 				{ id: "544D7C0E0400000E", type: "item", item: { id: "occultism:dimensional_mineshaft", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -2.2d
-			y: 18.4d
+			x: -8.0d
+			y: 32.0d
 		}
 		{
 			id: "544D7C0E0300000F"
@@ -251,30 +291,30 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E0500000F", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0E0600000F", type: "item", item: { id: "occultism:datura_seeds", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C0E0600000F", type: "item", item: { id: "occultism:spirit_lantern", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D7C0E0400000F", type: "checkmark" }
 			]
-			x: -2.2d
-			y: 21.0d
+			x: -8.0d
+			y: 40.0d
 		}
 		{
 			id: "544D7C0E03000010"
 			icon: { id: "occultism:soul_gem" }
-			dependencies: ["544D7C0E03000006"]
+			dependencies: ["544D7C0E03000004"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0E06000010", type: "item", item: { id: "occultism:polished_otherstone", count: 1 }, count: 6, team_reward: false }
+				{ id: "544D7C0E06000010", type: "item", item: { id: "occultism:otherplanks_fence_gate", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0E04000010", type: "checkmark" }
 			]
-			x: 11.2d
-			y: 15.7d
+			x: -8.0d
+			y: 12.0d
 		}
 		{
 			id: "544D7C0E03000011"
@@ -283,19 +323,19 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000011", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0E06000011", type: "item", item: { id: "occultism:chiseled_otherstone_bricks", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0E06000011", type: "item", item: { id: "occultism:datura_seeds", count: 1 }, count: 16, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D7C0E04000011", type: "checkmark" }
 			]
-			x: -6.8d
-			y: 21.0d
+			x: -16.0d
+			y: 36.0d
 		}
 		{
 			id: "544D7C0E03000012"
 			icon: { id: "occultism:storage_stabilizer_tier3" }
-			dependencies: ["544D7C0E0300000C"]
+			dependencies: ["544D7C0E0300000B"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0E05000012", type: "xp", xp: 10, team_reward: false }
@@ -305,8 +345,338 @@
 			tasks: [
 				{ id: "544D7C0E04000012", type: "checkmark" }
 			]
-			x: 2.2d
-			y: 21.0d
+			x: 4.0d
+			y: 36.0d
+		}
+		{
+			id: "544DE24A00010001"
+			icon: { id: "occultism:otherplanks_sign" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00010004", type: "item", item: { id: "occultism:otherstone_pressure_plate", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00010002", type: "advancement", advancement: "occultism:occultism/summon_foliot_transport_items", criterion: "" }
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE24A00020001"
+			icon: { id: "occultism:book_of_calling_foliot_cleaner" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00020004", type: "item", item: { id: "occultism:otherplanks_trapdoor", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00020002", type: "advancement", advancement: "occultism:occultism/summon_foliot_cleaner", criterion: "" }
+			]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE24A00030001"
+			icon: { id: "occultism:copper_sacrificial_bowl" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00030004", type: "item", item: { id: "occultism:purified_ink", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00030002", type: "advancement", advancement: "occultism:occultism/summon_foliot_crusher", criterion: "" }
+			]
+			x: -4.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE24A00040001"
+			icon: { id: "occultism:otherstone_pedestal" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00040003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00040004", type: "item", item: { id: "occultism:otherstone_bricks_wall", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00040002", type: "advancement", advancement: "occultism:occultism/familiar_blacksmith", criterion: "" }
+			]
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE24A00050001"
+			icon: { id: "occultism:otherplanks_fence_gate" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00050003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00050004", type: "item", item: { id: "occultism:otherplanks_button", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00050002", type: "advancement", advancement: "occultism:occultism/familiar_greedy", criterion: "" }
+			]
+			x: -12.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE24A00060001"
+			icon: { id: "occultism:spirit_lantern" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00060003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE24A00060004", type: "item", item: { id: "occultism:spirit_campfire", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00060002", type: "advancement", advancement: "occultism:occultism/familiar/blacksmith_upgrade", criterion: "" }
+			]
+			x: -8.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE24A00070001"
+			icon: { id: "occultism:chalk_gold" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00070003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00070004", type: "item", item: { id: "occultism:otherworld_ashes", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00070002", type: "advancement", advancement: "occultism:occultism/possess_endermite", criterion: "" }
+			]
+			x: -4.0d
+			y: 20.0d
+		}
+		{
+			id: "544DE24A00080001"
+			icon: { id: "occultism:research_fragment_dust" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00080003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00080004", type: "item", item: { id: "occultism:burnt_otherstone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00080002", type: "advancement", advancement: "occultism:occultism/craft_research_fragment_dust", criterion: "" }
+			]
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			id: "544DE24A00090001"
+			icon: { id: "occultism:otherstone" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00090003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00090004", type: "item", item: { id: "occultism:otherstone_slab", count: 1 }, count: 5, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00090002", type: "advancement", advancement: "occultism:occultism/summon_foliot_otherstone_trader", criterion: "" }
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE24A000A0001"
+			icon: { id: "occultism:otherflower" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A000A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A000A0004", type: "item", item: { id: "occultism:otherworld_sapling_natural", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A000A0002", type: "advancement", advancement: "occultism:occultism/summon_djinni_clear_weather", criterion: "" }
+			]
+			x: 4.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE24A000B0001"
+			icon: { id: "occultism:infused_pickaxe" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A000B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A000B0004", type: "item", item: { id: "occultism:otherstone_bricks", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A000B0002", type: "advancement", advancement: "occultism:occultism/craft_infused_pickaxe", criterion: "" }
+			]
+			x: -12.0d
+			y: 28.0d
+		}
+		{
+			id: "544DE24A000C0001"
+			icon: { id: "occultism:storage_stabilizer_tier1" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A000C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A000C0004", type: "item", item: { id: "occultism:otherstone_frame", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A000C0002", type: "advancement", advancement: "occultism:occultism/craft_stabilizer_tier1", criterion: "" }
+			]
+			x: 8.0d
+			y: 36.0d
+		}
+		{
+			id: "544DE24A000D0001"
+			icon: { id: "occultism:storage_stabilizer_tier5" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A000D0003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE24A000D0004", type: "item", item: { id: "occultism:otherglass_natural", count: 1 }, count: 16, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A000D0002", type: "advancement", advancement: "occultism:occultism/misc_stabilizer_tier5", criterion: "" }
+			]
+			x: 4.0d
+			y: 40.0d
+		}
+		{
+			id: "544DE24A000E0001"
+			icon: { id: "occultism:entity_wormhole" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A000E0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A000E0004", type: "item", item: { id: "occultism:otherstone_bricks_slab", count: 1 }, count: 10, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A000E0002", type: "advancement", advancement: "occultism:occultism/craft_entity_wormhole", criterion: "" }
+			]
+			x: 12.0d
+			y: 32.0d
+		}
+		{
+			id: "544DE24A000F0001"
+			icon: { id: "occultism:fragile_soul_gem" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A000F0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE24A000F0004", type: "item", item: { id: "occultism:datura", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A000F0002", type: "advancement", advancement: "occultism:occultism/craft_dimensional_battlefield", criterion: "" }
+			]
+			x: -16.0d
+			y: 40.0d
+		}
+		{
+			id: "544DE24A00100001"
+			icon: { id: "occultism:miner_marid_master" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00100003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE24A00100004", type: "item", item: { id: "occultism:otherstone_button", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00100002", type: "advancement", advancement: "occultism:occultism/craft_miner_marid_master", criterion: "" }
+			]
+			x: -4.0d
+			y: 36.0d
+		}
+		{
+			id: "544DE24A00110001"
+			icon: { id: "occultism:mining_dim_core" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00110003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE24A00110004", type: "item", item: { id: "occultism:iesnium_sacrificial_bowl", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00110002", type: "advancement", advancement: "occultism:occultism/misc_miner_ancient_eldritch", criterion: "" }
+			]
+			x: -8.0d
+			y: 44.0d
+		}
+		{
+			id: "544DE24A00120001"
+			icon: { id: "occultism:marid_essence" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00120003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE24A00120004", type: "item", item: { id: "occultism:otherworld_sapling", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00120002", type: "advancement", advancement: "occultism:occultism/summon_marid_crusher", criterion: "" }
+			]
+			x: -20.0d
+			y: 44.0d
+		}
+		{
+			id: "544DE24A00130001"
+			icon: { id: "occultism:cursed_honey" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00130003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00130004", type: "item", item: { id: "occultism:large_candle", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00130002", type: "advancement", advancement: "occultism:occultism/possess_bee", criterion: "" }
+			]
+			x: -16.0d
+			y: 28.0d
+		}
+		{
+			id: "544DE24A00140001"
+			icon: { id: "occultism:chalk_black" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00140003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00140004", type: "item", item: { id: "occultism:spirit_torch", count: 1 }, count: 12, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00140002", type: "advancement", advancement: "occultism:occultism/craft_witherite_dust", criterion: "" }
+			]
+			x: -24.0d
+			y: 36.0d
+		}
+		{
+			id: "544DE24A00150001"
+			icon: { id: "occultism:chalk_light_gray" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00150003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00150004", type: "item", item: { id: "occultism:otherstone_wall", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00150002", type: "advancement", advancement: "occultism:occultism/possess_skeleton", criterion: "" }
+			]
+			x: -4.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE24A00160001"
+			icon: { id: "occultism:otherworld_goggles" }
+			optional: true
+			rewards: [
+				{ id: "544DE24A00160003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24A00160004", type: "item", item: { id: "occultism:polished_otherstone", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24A00160002", type: "advancement", advancement: "occultism:occultism/craft_infused_lenses", criterion: "" }
+			]
+			x: -4.0d
+			y: 28.0d
 		}
 	]
 }

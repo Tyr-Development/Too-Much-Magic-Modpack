@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D8C1803000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "storage_and_logistics"
@@ -6,30 +7,56 @@
 	icon: { id: "arcanearchives:tome_arcana" }
 	id: "544D8C1801000000"
 	images: [
-		{ id: "564D8C1803000002", image: "#62C4F0", order: 1, x: -1.9286d, y: -3.1071d, width: 6.7906d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544D8C1803000002", hover: ["Open Grow Your First Shelf"] },
-		{ id: "564D8C1803000007", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C1803000007", hover: ["Open I Know It’s Here Somewhere"] },
-		{ id: "564D8C180300000B", image: "#62C4F0", order: 1, x: 13.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000B", hover: ["Open The Last Place You Look"] },
-		{ id: "564D8C180300000C", image: "#62C4F0", order: 1, x: -1.8929d, y: 1.0536d, width: 3.6999d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D8C180300000C", hover: ["Open What Fits in a Pocket?"] },
-		{ id: "564D8C180300000D", image: "#62C4F0", order: 1, x: 1.9571d, y: 2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000D", hover: ["Open A Library You Can Empty"] },
-		{ id: "564D8C180300000E", image: "#62C4F0", order: 1, x: 6.0000d, y: 2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000E", hover: ["Open A Warehouse You Can Reach"] },
-		{ id: "564D8C180300000F", image: "#62C4F0", order: 1, x: 10.0000d, y: 2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000F", hover: ["Open Bring a Crafting Table Along"] },
-		{ id: "564D8C1803000010", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C1803000010", hover: ["Open One Stack, One Destination"] },
-		{ id: "564D8C1803000012", image: "#62C4F0", order: 1, x: 5.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1803000012", hover: ["Open Ask for Exactly Eight"] },
-		{ id: "564D8C1803000013", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1803000013", hover: ["Open Collect at the Source"] },
+		{ id: "564D8C1803000002", image: "#62C4F0", order: 1, x: -1.9464d, y: -4.1071d, width: 8.9174d, height: 0.15d, rotation: -63.4349d, position_locked: true, click_action: "open_quest:544D8C1803000002", hover: ["Open Grow Your First Shelf"] },
+		{ id: "564D8C1803000007", image: "#62C4F0", order: 1, x: -1.8929d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D8C1803000007", hover: ["Open I Know It’s Here Somewhere"] },
+		{ id: "564D8C180300000B", image: "#62C4F0", order: 1, x: 13.9571d, y: -4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000B", hover: ["Open The Last Place You Look"] },
+		{ id: "564D8C180300000C", image: "#62C4F0", order: 1, x: -1.8929d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D8C180300000C", hover: ["Open What Fits in a Pocket?"] },
+		{ id: "564D8C180300000D", image: "#62C4F0", order: 1, x: 1.9571d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000D", hover: ["Open A Library You Can Empty"] },
+		{ id: "564D8C180300000E", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000E", hover: ["Open A Warehouse You Can Reach"] },
+		{ id: "564D8C180300000F", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C180300000F", hover: ["Open Bring a Crafting Table Along"] },
+		{ id: "564D8C1803000010", image: "#62C4F0", order: 1, x: -1.9464d, y: 4.1071d, width: 8.9174d, height: 0.15d, rotation: 63.4349d, position_locked: true, click_action: "open_quest:544D8C1803000010", hover: ["Open One Stack, One Destination"] },
+		{ id: "564D8C1803000012", image: "#62C4F0", order: 1, x: 5.9571d, y: 8.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1803000012", hover: ["Open Ask for Exactly Eight"] },
+		{ id: "564D8C1803000013", image: "#62C4F0", order: 1, x: 10.0000d, y: 8.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1803000013", hover: ["Open Collect at the Source"] },
+		{ id: "564DE24B00010001", image: "#62C4F0", order: 1, x: 0.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE24B00010001", hover: ["Open A Sandwich for Later"] },
+		{ id: "564DE24B00020001", image: "#62C4F0", order: 1, x: 18.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24B00020001", hover: ["Open Leave the Water at Home"] },
+		{ id: "564DE24B00030001", image: "#62C4F0", order: 1, x: 18.0429d, y: -4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24B00030001", hover: ["Open A Key to My Storeroom"] },
+		{ id: "584D7C0E03000004", image: "#62C4F0", order: 1, x: 2.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D7C0E03000004", hover: ["Open A Name in Blue"] },
+		{ id: "584D8C090300000C", image: "#62C4F0", order: 1, x: 6.0429d, y: 1.9571d, width: 4.9240d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D8C090300000C", hover: ["Open A Librarian With a View"] },
+		{ id: "584D7C0E03000012", image: "#62C4F0", order: 1, x: 10.0429d, y: 1.9571d, width: 4.9240d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D7C0E03000012", hover: ["Open Room for Another Thousand"] },
+		{ id: "584DB13000160000", image: "#62C4F0", order: 1, x: 14.0429d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB13000160000", hover: ["Open Craft from a Magical Library"] },
+		{ id: "584DB13000100000", image: "#62C4F0", order: 1, x: -2.0000d, y: 10.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544DB13000100000", hover: ["Open Hire a Small Orange Courier"] },
+		{ id: "584D7C0E0300000D", image: "#62C4F0", order: 1, x: 0.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0E0300000D", hover: ["Open The Workshop Has Opinions"] },
+		{ id: "584D506000600000", image: "#62C4F0", order: 1, x: 4.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D506000600000", hover: ["Open A World You Can Rebuild"] },
+		{ id: "584D7C020300000A", image: "#62C4F0", order: 1, x: 8.0000d, y: 10.0429d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C020300000A", hover: ["Open Ask the Warehouse"] },
+		{ id: "584D7C0F03000005", image: "#62C4F0", order: 1, x: 12.0000d, y: 10.0429d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0F03000005", hover: ["Open Midnight Has a Color"] },
+		{ id: "584D7C0F0300000B", image: "#62C4F0", order: 1, x: 14.0429d, y: 8.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D7C0F0300000B", hover: ["Open A Fire Beneath the Sea"] },
+		{ id: "584F820100000005", image: "#62C4F0", order: 1, x: -6.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D820100000005", hover: ["Open Your First Bag"] },
 		{
 			id: "544D8C1802000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 6.0d
-			y: 0.0d
-			width: 26.0d
-			height: 26.0d
+			x: 8.0d
+			y: 2.0d
+			width: 32.0d
+			height: 32.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 0
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574D7C0E03000004", linked_quest: "544D7C0E03000004", x: 4.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C090300000C", linked_quest: "544D8C090300000C", x: 8.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0E03000012", linked_quest: "544D7C0E03000012", x: 12.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DB13000160000", linked_quest: "544DB13000160000", x: 16.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DB13000100000", linked_quest: "544DB13000100000", x: -4.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0E0300000D", linked_quest: "544D7C0E0300000D", x: 0.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D506000600000", linked_quest: "544D506000600000", x: 4.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C020300000A", linked_quest: "544D7C020300000A", x: 8.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0F03000005", linked_quest: "544D7C0F03000005", x: 12.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D7C0F0300000B", linked_quest: "544D7C0F0300000B", x: 16.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574F820100000005", linked_quest: "544D820100000005", x: -8.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D8C1803000001"
@@ -59,7 +86,7 @@
 				{ id: "544D8C1804000002", type: "item", item: { id: "arcanearchives:radiant_resonator", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1803000003"
@@ -75,7 +102,7 @@
 				{ id: "544D8C1804000003", type: "item", item: { id: "arcanearchives:radiant_chest", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 4.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1803000004"
@@ -91,7 +118,7 @@
 				{ id: "544D8C1804000004", type: "item", item: { id: "arcanearchives:gemcutters_table", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 8.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1803000005"
@@ -107,7 +134,7 @@
 				{ id: "544D8C1804000005", type: "item", item: { id: "arcanearchives:radiant_trove", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 12.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1803000006"
@@ -123,7 +150,7 @@
 				{ id: "544D8C1804000006", type: "item", item: { id: "arcanearchives:radiant_tank", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 16.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1803000007"
@@ -138,7 +165,7 @@
 				{ id: "544D8C1804000007", type: "item", item: { id: "arcanearchives:manifest", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C1803000008"
@@ -154,7 +181,7 @@
 				{ id: "544D8C1804000008", type: "item", item: { id: "arcanearchives:monitoring_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 4.0d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C1803000009"
@@ -170,7 +197,7 @@
 				{ id: "544D8C1804000009", type: "item", item: { id: "arcanearchives:brazier_of_hoarding", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 8.0d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C180300000A"
@@ -186,7 +213,7 @@
 				{ id: "544D8C180400000A", type: "checkmark" }
 			]
 			x: 12.0d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C180300000B"
@@ -201,7 +228,7 @@
 				{ id: "544D8C180400000B", type: "checkmark" }
 			]
 			x: 16.0d
-			y: -2.0d
+			y: -4.0d
 		}
 		{
 			id: "544D8C180300000C"
@@ -216,7 +243,7 @@
 				{ id: "544D8C180400000C", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C180300000D"
@@ -231,7 +258,7 @@
 				{ id: "544D8C180400000D", type: "checkmark" }
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C180300000E"
@@ -246,7 +273,7 @@
 				{ id: "544D8C180400000E", type: "checkmark" }
 			]
 			x: 8.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C180300000F"
@@ -261,7 +288,7 @@
 				{ id: "544D8C180400000F", type: "checkmark" }
 			]
 			x: 12.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			id: "544D8C1803000010"
@@ -276,7 +303,7 @@
 				{ id: "544D8C1804000010", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			id: "544D8C1803000011"
@@ -292,7 +319,7 @@
 				{ id: "544D8C1804000011", type: "checkmark" }
 			]
 			x: 4.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			id: "544D8C1803000012"
@@ -307,7 +334,7 @@
 				{ id: "544D8C1804000012", type: "checkmark" }
 			]
 			x: 8.0d
-			y: 6.0d
+			y: 8.0d
 		}
 		{
 			id: "544D8C1803000013"
@@ -322,7 +349,52 @@
 				{ id: "544D8C1804000013", type: "checkmark" }
 			]
 			x: 12.0d
-			y: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE24B00010001"
+			icon: { id: "occultism:satchel" }
+			optional: true
+			rewards: [
+				{ id: "544DE24B00010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24B00010004", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24B00010002", type: "advancement", advancement: "occultism:occultism/craft_satchel", criterion: "" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE24B00020001"
+			icon: { id: "arcanearchives:radiant_amphora" }
+			optional: true
+			rewards: [
+				{ id: "544DE24B00020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24B00020004", type: "item", item: { id: "minecraft:blue_carpet", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24B00020002", type: "advancement", advancement: "arcanearchives:amphora", criterion: "" }
+			]
+			x: 20.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE24B00030001"
+			icon: { id: "arcanearchives:letter_invitation" }
+			optional: true
+			rewards: [
+				{ id: "544DE24B00030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24B00030004", type: "item", item: { id: "furniture:dark_oak_cabinet", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24B00030002", type: "checkmark" }
+			]
+			x: 20.0d
+			y: -4.0d
 		}
 	]
 }

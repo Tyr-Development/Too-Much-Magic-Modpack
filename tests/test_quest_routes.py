@@ -194,6 +194,73 @@ class QuestRoutes(unittest.TestCase):
                 else:
                     self.assertIn("One-time", body)
 
+    def test_spirit_workshop_distinguishes_rituals_from_operations(self):
+        chapter, text, _, native, guides = self.maps["Occultism"]
+        self.assertIn(f'autofocus_id: "{chapter["overview_quest_id"]}"', text)
+        names = self.titles
+        parents = {names[q]: names[p] for p, q in native}
+        self.assertEqual(parents["The Workshop Has Opinions"], "A Name in Blue")
+        self.assertEqual(parents["A Friend With a Trade"], "A Name in Blue")
+        self.assertEqual(parents["Room for Another Thousand"], "An Entire Room in a Block")
+        lessons = {x["title"]: x for x in manifest("quest_content")["quests"]
+                   if x["chapter"] == "Occultism"}
+        # These are true advancement IDs, including invisible ritual completions.
+        # A summons cannot prove that a delivery arrived or capacity increased.
+        proofs = {
+            "Four Metals, One Worker": "summon_foliot_crusher",
+            "Hire a Courier": "summon_foliot_transport_items",
+            "A Star by Your Name": "familiar/blacksmith_upgrade",
+            "One Real Increase": "craft_stabilizer_tier1",
+            "Run the Master First": "craft_miner_marid_master",
+            "Thirteen Minutes": "misc_miner_ancient_eldritch",
+        }
+        for lesson, path in proofs.items():
+            self.assertEqual(lessons[lesson]["criterion"],
+                             {"type": "advancement", "id": f"occultism:occultism/{path}"})
+            self.assertIsNone(lessons[lesson]["depends"])
+        for trial in ("One Ingot in Each Bowl", "The Workshop Has Opinions",
+                      "Room for Another Thousand", "A Very Long Shift"):
+            self.assertEqual(lessons[trial]["criterion"]["type"], "checkmark")
+        self.assertEqual(len(lessons), 40)
+        self.assertEqual(sum(r["criterion"]["type"] == "advancement" for r in lessons.values()), 22)
+        self.assertIn(("The Workshop Has Opinions", "One Stack, One Destination"),
+                      {(names[a], names[b]) for a, b in guides})
+
+    def test_two_maps_can_open_the_same_lesson_without_sharing_an_image_id(self):
+        # The navigation image belongs to this map. The real quest and its
+        # reward stay in Storage & Logistics regardless of where we start.
+        destination = next(q for q, title in self.titles.items() if title == "One Stack, One Destination")
+        images = set()
+        for name in ("Occultism", "Advanced"):
+            _, text, _, _, guides = self.maps[name]
+            self.assertEqual([q for _, q in guides if q == destination], [destination])
+            image, = re.findall(r'\{ id: "([0-9A-F]{16})", image: "#62C4F0", [^\n]*'
+                                rf'click_action: "open_quest:{destination}"', text)
+            images.add(image)
+        self.assertEqual(len(images), 2)
+
+    def test_both_couriers_reach_the_same_blocked_delivery_trial(self):
+        chapters = {(row["chapter"], row["title"]): row for row in manifest("quest_content")["quests"]}
+        name = "Storage & Logistics"
+        lesson = "One Stack, One Destination"
+        _, _, _, _, guides = self.maps[name]
+        exits = {self.titles[q] for p, q in guides if self.titles[p] == lesson}
+        self.assertEqual(exits, {"The Workshop Has Opinions", "Hire a Small Orange Courier"})
+        trial = chapters[name, lesson]
+        self.assertEqual(trial["criterion"]["type"], "checkmark")
+        self.assertEqual(trial["reward"]["item"], "minecraft:comparator")
+        self.assertEqual(chapters[name, "Leave Room for the Next Batch"]["depends"], lesson)
+        body = trial["description"]
+        steps = ["Set Extract", "Set Deposit", "empty-handed", "whitelist", "glass panes",
+                 "two iron ingots", "Fill every slot", "eight sand", "freeing one slot"]
+        offsets = [body.index(step) for step in steps]
+        self.assertEqual(offsets, sorted(offsets))
+        for chapter in (name, "Occultism"):
+            for (book, title), row in chapters.items():
+                if book == chapter:
+                    self.assertNotIn("Crafting Rituals", row["description"], title)
+        self.assertIn("Binding Rituals", chapters[name, "A Sandwich for Later"]["description"])
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

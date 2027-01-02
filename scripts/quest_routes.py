@@ -18,6 +18,7 @@ except ModuleNotFoundError as exc:
 PITCH = 7 / 6
 GUIDE = re.compile(r'(?m)^\t\t\{ id: "5[68][0-9A-F]{14}", image: "#62C4F0", .+\},?\n')
 LINK = re.compile(r'linked_quest: "([0-9A-F]{16})", x: ([-.\d]+)d, y: ([-.\d]+)d')
+LINK_WITH_ID = re.compile(r'id: "(57[0-9A-F]{14})", ' + LINK.pattern)
 POINT = re.compile(r'\n\t\t\tid: "([0-9A-F]{16})"(.*?)\n\t\t\tx: ([-.\d]+)d\n\t\t\ty: ([-.\d]+)d', re.S)
 
 
@@ -55,14 +56,14 @@ def project_guides(text: str, chapter: dict, titles: dict[str, str]) -> str:
         if titles[qid] in points:
             raise ValueError(f"Repeated title in {chapter['name']}: {titles[qid]}")
         size = re.search(r'\n\t\t\tsize: ([.\d]+)d', body)
-        points[titles[qid]] = (qid, (float(x), float(y), float(size[1]) if size else 1), "56")
-    for qid, x, y in LINK.findall(header):
+        points[titles[qid]] = (qid, (float(x), float(y), float(size[1]) if size else 1), "56" + qid[2:])
+    for link_id, qid, x, y in LINK_WITH_ID.findall(header):
         if titles[qid] in points:
             raise ValueError(f"Repeated map destination {qid}")
-        points[titles[qid]] = (qid, (float(x), float(y), 1), "58")
+        points[titles[qid]] = (qid, (float(x), float(y), 1), "58" + link_id[2:])
 
-    # A guide has one incoming line per destination. The reserved 56 and 58
-    # prefixes separate quest icons from links to those same quests elsewhere.
+    # Each map can link to the same quest. Key its image to the local link
+    # and keep the click target on the original quest, with its one receipt.
     lines = []
     destinations = set()
     for path in chapter["guide_paths"]:
@@ -70,14 +71,14 @@ def project_guides(text: str, chapter: dict, titles: dict[str, str]) -> str:
             raise ValueError(f"Invalid path in {chapter['name']}: {path}")
         for start, end in pairwise(path):
             _, a, _ = points[start]
-            qid, b, prefix = points[end]
+            qid, b, image_id = points[end]
             if qid in destinations:
                 raise ValueError(f"Repeated guide to {end} in {chapter['name']}")
             destinations.add(qid)
             x, y, width, angle = segment(a, b)
             hover = dump_quest_text_list(["Open " + end])
             lines.append(
-                f'\t\t{{ id: "{prefix}{qid[2:]}", image: "#62C4F0", order: 1, '
+                f'\t\t{{ id: "{image_id}", image: "#62C4F0", order: 1, '
                 f'x: {x:.4f}d, y: {y:.4f}d, width: {width:.4f}d, height: 0.15d, '
                 f'rotation: {angle:.4f}d, position_locked: true, '
                 f'click_action: "open_quest:{qid}", hover: {hover} }}'
