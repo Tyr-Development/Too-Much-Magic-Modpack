@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D303000300001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "botania_revived"
@@ -6,20 +7,38 @@
 	icon: { id: "botania:pure_daisy" }
 	id: "544D203000300000"
 	images: [
+		{ id: "564DE24C00010001", image: "#62C4F0", order: 1, x: -2.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00010001", hover: ["Open An Open Door"] },
+		{ id: "564DE24C00030001", image: "#62C4F0", order: 1, x: -2.0000d, y: 28.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00030001", hover: ["Open A Guardian Falls"] },
+		{ id: "564DE24C00040001", image: "#62C4F0", order: 1, x: -2.0000d, y: 32.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00040001", hover: ["Open The Stronger Guardian"] },
+		{ id: "564DE24C00050001", image: "#62C4F0", order: 1, x: -2.0000d, y: 36.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00050001", hover: ["Open The Third Trial"] },
+		{ id: "564DE24C00060001", image: "#62C4F0", order: 1, x: 6.0000d, y: 28.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00060001", hover: ["Open The Last Reflection"] },
+		{ id: "564DE24C00070001", image: "#62C4F0", order: 1, x: -1.8929d, y: 40.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00070001", hover: ["Open Beyond the Last Rank"] },
+		{ id: "564DE24C00080001", image: "#62C4F0", order: 1, x: 6.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE24C00080001", hover: ["Open Fuel for Two Metals"] },
+		{ id: "564DE24C00090001", image: "#62C4F0", order: 1, x: -6.0000d, y: 18.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544DE24C00090001", hover: ["Open Four Seasons at the Altar"] },
+		{ id: "564DE24C000A0001", image: "#62C4F0", order: 1, x: 2.0000d, y: 18.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE24C000A0001", hover: ["Open A Bottle for the Road"] },
+		{ id: "584F305000300001", image: "#62C4F0", order: 1, x: -14.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D305000300001", hover: ["Open A Copy Needs an Original"] },
+		{ id: "584F305000100001", image: "#62C4F0", order: 1, x: -12.0000d, y: 22.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D305000100001", hover: ["Open The Purple Thread"] },
+		{ id: "584F8C1803000012", image: "#62C4F0", order: 1, x: -14.0000d, y: 28.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1803000012", hover: ["Open Ask for Exactly Eight"] },
+		{ id: "584F302000500001", image: "#62C4F0", order: 1, x: 10.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D302000500001", hover: ["Open A Little Power First"] },
 		{
 			id: "544D7C0203000000"
 			image: "tmm:textures/questpics/magic/background.png"
 			x: 0.0d
-			y: 13.0d
-			width: 42.0d
-			height: 42.0d
+			y: 20.0d
+			width: 48.0d
+			height: 48.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 3
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "574F305000300001", linked_quest: "544D305000300001", x: -16.0d, y: 24.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574F305000100001", linked_quest: "544D305000100001", x: -12.0d, y: 20.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574F8C1803000012", linked_quest: "544D8C1803000012", x: -16.0d, y: 28.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574F302000500001", linked_quest: "544D302000500001", x: 12.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D303000300001"
@@ -33,7 +52,7 @@
 			tasks: [
 				{ id: "544D403000300001", type: "checkmark" }
 			]
-			x: 2.2d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -49,8 +68,8 @@
 			tasks: [
 				{ id: "544D7C0204000002", type: "item", item: { id: "botania:pure_daisy", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 2.2d
-			y: 2.6d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0203000003"
@@ -65,8 +84,8 @@
 			tasks: [
 				{ id: "544D7C0204000003", type: "item", item: { id: "botania:endoflame", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 2.2d
-			y: 5.2d
+			x: 0.0d
+			y: 8.0d
 		}
 		{
 			id: "544D7C0203000004"
@@ -81,8 +100,8 @@
 			tasks: [
 				{ id: "544D7C0204000004", type: "item", item: { id: "botania:mana_pool", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 2.2d
-			y: 7.8d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			id: "544D7C0203000005"
@@ -97,8 +116,8 @@
 			tasks: [
 				{ id: "544D7C0204000005", type: "item", item: { id: "botania:runic_altar", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -9.0d
-			y: 10.4d
+			x: -4.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0203000006"
@@ -107,14 +126,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0205000006", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0206000006", type: "item", item: { id: "botania:livingwood_twig", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7C0206000006", type: "item", item: { id: "botania:vial", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0204000006", type: "checkmark" }
 			]
-			x: 4.5d
-			y: 10.4d
+			x: 0.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0203000007"
@@ -129,8 +148,8 @@
 			tasks: [
 				{ id: "544D7C0204000007", type: "checkmark" }
 			]
-			x: -13.5d
-			y: 13.0d
+			x: -12.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0203000008"
@@ -145,8 +164,8 @@
 			tasks: [
 				{ id: "544D7C0204000008", type: "item", item: { id: "botania:terrasteel_ingot", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -4.5d
-			y: 13.0d
+			x: -4.0d
+			y: 20.0d
 		}
 		{
 			id: "544D7C0203000009"
@@ -161,8 +180,8 @@
 			tasks: [
 				{ id: "544D7C0204000009", type: "item", item: { id: "botania:elementium_ingot", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -4.5d
-			y: 15.6d
+			x: -4.0d
+			y: 24.0d
 		}
 		{
 			id: "544D7C020300000A"
@@ -177,8 +196,8 @@
 			tasks: [
 				{ id: "544D7C020400000A", type: "checkmark" }
 			]
-			x: -9.0d
-			y: 18.2d
+			x: -12.0d
+			y: 28.0d
 		}
 		{
 			id: "544D7C020300000B"
@@ -193,8 +212,8 @@
 			tasks: [
 				{ id: "544D7C020400000B", type: "checkmark" }
 			]
-			x: -4.5d
-			y: 18.2d
+			x: -4.0d
+			y: 28.0d
 		}
 		{
 			id: "544D7C020300000C"
@@ -203,14 +222,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C020500000C", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C020600000C", type: "item", item: { id: "botania:light_blue_shiny_flower", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C020600000C", type: "item", item: { id: "botania:dreamwood_wall", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C020400000C", type: "checkmark" }
 			]
-			x: -4.5d
-			y: 20.8d
+			x: -4.0d
+			y: 32.0d
 		}
 		{
 			id: "544D7C020300000D"
@@ -225,8 +244,8 @@
 			tasks: [
 				{ id: "544D7C020400000D", type: "checkmark" }
 			]
-			x: 9.0d
-			y: 11.4d
+			x: 4.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C020300000E"
@@ -235,14 +254,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C020500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C020600000E", type: "item", item: { id: "botania:pink_mushroom", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C020600000E", type: "item", item: { id: "extrabotany:potato_chips", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C020400000E", type: "checkmark" }
 			]
-			x: -4.5d
-			y: 23.4d
+			x: -4.0d
+			y: 36.0d
 		}
 		{
 			id: "544D7C020300000F"
@@ -251,14 +270,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C020500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C020600000F", type: "item", item: { id: "botania:lens_normal", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C020600000F", type: "item", item: { id: "botania:mana_cookie", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C020400000F", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 18.2d
+			x: 4.0d
+			y: 28.0d
 		}
 		{
 			id: "544D7C0203000010"
@@ -267,14 +286,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0205000010", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0206000010", type: "item", item: { id: "botania:livingrock", count: 1 }, count: 5, team_reward: false }
+				{ id: "544D7C0206000010", type: "item", item: { id: "botania:livingwood_wall", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D7C0204000010", type: "checkmark" }
 			]
-			x: -4.5d
-			y: 26.0d
+			x: -4.0d
+			y: 40.0d
 		}
 		{
 			id: "544D7C0203000011"
@@ -289,8 +308,159 @@
 			tasks: [
 				{ id: "544D7C0204000011", type: "item", item: { id: "botania:mana_fluxfield", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 13.5d
-			y: 10.4d
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE24C00010001"
+			icon: { id: "botania:alfheim_portal" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24C00010004", type: "item", item: { id: "botania:redstone_root", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00010002", type: "advancement", advancement: "botania:main/elf_portal_open", criterion: "" }
+			]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE24C00020001"
+			icon: { id: "botania:orechid" }
+			dependencies: ["544D7C0203000009"]
+			optional: true
+			rewards: [
+				{ id: "544DE24C00020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24C00020004", type: "item", item: { id: "botania:mana_glass_pane", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00020002", type: "checkmark" }
+			]
+			x: -12.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE24C00030001"
+			icon: { id: "botania:gaia_pylon" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00030003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE24C00030004", type: "item", item: { id: "botania:black_lotus", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00030002", type: "advancement", advancement: "botania:main/gaia_guardian_kill", criterion: "" }
+			]
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			id: "544DE24C00040001"
+			icon: { id: "botania:dice" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00040003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE24C00040004", type: "item", item: { id: "botania:cosmetic_botanist_emblem", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00040002", type: "advancement", advancement: "botania:challenge/gaia_guardian_hardmode", criterion: "" }
+			]
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			id: "544DE24C00050001"
+			icon: { id: "extrabotany:pandoras_box" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00050003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE24C00050004", type: "item", item: { id: "extrabotany:gaia_quartz_pillar", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00050002", type: "advancement", advancement: "extrabotany:main/gaia_trial", criterion: "" }
+			]
+			x: 0.0d
+			y: 36.0d
+		}
+		{
+			id: "544DE24C00060001"
+			icon: { id: "extrabotany:hero_medal" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00060003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE24C00060004", type: "item", item: { id: "extrabotany:fox_mask", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00060002", type: "advancement", advancement: "extrabotany:main/ego_defeat", criterion: "" }
+			]
+			x: 8.0d
+			y: 28.0d
+		}
+		{
+			id: "544DE24C00070001"
+			icon: { id: "extrabotany:gaia_quartz" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00070003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE24C00070004", type: "item", item: { id: "botania:cosmetic_ancient_mask", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00070002", type: "advancement", advancement: "extrabotany:main/herrscher_defeat", criterion: "" }
+			]
+			x: 0.0d
+			y: 40.0d
+		}
+		{
+			id: "544DE24C00080001"
+			icon: { id: "extrabotany:spirit_fragment" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00080003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24C00080004", type: "item", item: { id: "extrabotany:gilded_potato", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00080002", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE24C00090001"
+			icon: { id: "botania:rune_summer" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C00090003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24C00090004", type: "item", item: { id: "botania:mana_powder", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C00090002", type: "checkmark" }
+			]
+			x: -8.0d
+			y: 20.0d
+		}
+		{
+			id: "544DE24C000A0001"
+			icon: { id: "botania:brewery" }
+			optional: true
+			rewards: [
+				{ id: "544DE24C000A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE24C000A0004", type: "item", item: { id: "botania:livingwood_twig", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE24C000A0002", type: "checkmark" }
+			]
+			x: 4.0d
+			y: 20.0d
 		}
 	]
 }

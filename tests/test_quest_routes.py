@@ -261,6 +261,72 @@ class QuestRoutes(unittest.TestCase):
                     self.assertNotIn("Crafting Rituals", row["description"], title)
         self.assertIn("Binding Rituals", chapters[name, "A Sandwich for Later"]["description"])
 
+    def test_orechid_follows_alfheim_and_guardians_check_kills(self):
+        chapter, text, points, native, guides = self.maps["Botania Revived"]
+        self.assertIn(f'autofocus_id: "{chapter["overview_quest_id"]}"', text)
+        names = self.titles
+        orechid = "Orechid on Deepslate"
+        self.assertIn(("A Parcel for Alfheim", orechid), [(names[a], names[b]) for a, b in native])
+        self.assertEqual({names[b] for a, b in guides if names[a] == orechid},
+                         {"A Copy Needs an Original", "The Purple Thread"})
+        # The first native predicate accepts either Guardian. Only the second
+        # requires hardMode. Extra Botany has three separate entity types.
+        for title, proof in {
+            "An Open Door": "botania:main/elf_portal_open",
+            "A Guardian Falls": "botania:main/gaia_guardian_kill",
+            "The Stronger Guardian": "botania:challenge/gaia_guardian_hardmode",
+            "The Third Trial": "extrabotany:main/gaia_trial",
+            "The Last Reflection": "extrabotany:main/ego_defeat",
+            "Beyond the Last Rank": "extrabotany:main/herrscher_defeat",
+        }.items():
+            qid, = [q for q in points if names[q] == title]
+            self.assertIn(f'type: "advancement", advancement: "{proof}"', self.blocks[qid])
+            self.assertEqual(self.parents[qid], [])
+
+    def test_replica_routes_reach_the_supplier_and_the_counted_delivery(self):
+        def exits(chapter, title):
+            return {self.titles[b] for a, b in self.maps[chapter][4] if self.titles[a] == title}
+
+        for chapter, root in (("Replication", "A Copy Needs an Original"),
+                              ("Draconic Evolution", "The Purple Thread")):
+            self.assertTrue({"Orechid on Deepslate", "A Very Long Shift"} <= exits(chapter, root))
+        delivery = "A Factory With an Off Switch"
+        self.assertEqual(exits("Replication", delivery),
+                         {"One Stack, One Destination", "A World You Can Rebuild"})
+        lessons = {q["title"]: q for q in manifest("quest_content")["quests"]
+                   if q["chapter"] == "Replication"}
+        self.assertEqual(lessons[delivery]["depends"], "A Very Expensive Clod")
+        self.assertEqual(lessons[delivery]["reward"]["item"], "minecraft:sea_lantern")
+        self.assertEqual(lessons[delivery]["reward"]["count"], 16)
+        body = lessons[delivery]["description"]
+        steps = ["Set aside", "twelve Earth", "Order six sand once", "while matter is reserved",
+                 "six glass", "sixteen plain glass panes", "Empty Mine and Works",
+                 "Transporter whitelist", "all sixteen reach Works"]
+        offsets = [body.index(step) for step in steps]
+        self.assertEqual(offsets, sorted(offsets))
+
+    def test_window_repair_has_two_suppliers_and_a_direct_path_past_side_trips(self):
+        _, text, points, native, guides = self.maps["Advanced"]
+        names = self.titles
+        start = "Map Out Your Infrastructure"
+        choice = "Two Ways to Make More"
+        repair = "A World You Can Rebuild"
+        entry, = [q for q in points if names[q] == start]
+        self.assertIn(f'autofocus_id: "{entry}"', text)
+        self.assertFalse(native)
+        edges = {(names[a], names[b]) for a, b in guides}
+        self.assertTrue({
+            (start, "One Stack, One Destination"), (start, choice), (choice, repair),
+            (choice, "A Copy Needs an Original"), (choice, "A Price in Twelve Parts"),
+            (repair, "Teach the Table"), (repair, "A Factory With an Off Switch"),
+        } <= edges)
+        finale, = [q for q in manifest("quest_content")["quests"]
+                   if q["chapter"] == "Advanced" and q["title"] == repair]
+        self.assertEqual(finale["criterion"]["type"], "checkmark")
+        self.assertEqual(finale["reward"]["item"], "minecraft:lantern")
+        self.assertLess(finale["description"].index("Count all sixteen at Works"),
+                        finale["description"].index("Fit the missing pane"))
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

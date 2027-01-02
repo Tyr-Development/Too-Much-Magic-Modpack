@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D305000300001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "replication"
@@ -12,13 +13,19 @@
 		{ id: "564D8C020300000D", image: "#62C4F0", order: 1, x: 1.9571d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C020300000D", hover: ["Open A Purple Jacket"] },
 		{ id: "564D8C020300000E", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C020300000E", hover: ["Open A Pattern You Cannot Guess"] },
 		{ id: "584D302000500001", image: "#62C4F0", order: 1, x: -6.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D302000500001", hover: ["Open A Little Power First"] },
+		{ id: "5850E24C00020001", image: "#62C4F0", order: 1, x: -4.0000d, y: -2.1071d, width: 3.2967d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE24C00020001", hover: ["Open Orechid on Deepslate"] },
+		{ id: "58507C0E0300000F", image: "#62C4F0", order: 1, x: -4.0000d, y: 2.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0E0300000F", hover: ["Open A Very Long Shift"] },
+		{ id: "5850508001500000", image: "#62C4F0", order: 1, x: 4.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D508001500000", hover: ["Open Craft a Draconic Generator"] },
+		{ id: "58508C1803000010", image: "#62C4F0", order: 1, x: 16.0000d, y: 6.0429d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C1803000010", hover: ["Open One Stack, One Destination"] },
+		{ id: "5850506000600000", image: "#62C4F0", order: 1, x: 18.0429d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D506000600000", hover: ["Open A World You Can Rebuild"] },
+		{ id: "58508C0403000005", image: "#62C4F0", order: 1, x: 4.0000d, y: 6.0429d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C0403000005", hover: ["Open The Last Three Bowls"] },
 		{
 			id: "544D8C0202000000"
 			image: "tmm:textures/questpics/magic/background.png"
 			x: 6.0d
 			y: 0.0d
-			width: 26.0d
-			height: 26.0d
+			width: 34.0d
+			height: 34.0d
 			rotation: 0.0d
 			position_locked: true
 		}
@@ -26,7 +33,13 @@
 	order_index: 14
 	progression_mode: "flexible"
 	quest_links: [
-		{ id: "574D302000500001", linked_quest: "544D302000500001", x: -8.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
+		{ id: "574D302000500001", linked_quest: "544D302000500001", x: -8.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5750E24C00020001", linked_quest: "544DE24C00020001", x: -4.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57507C0E0300000F", linked_quest: "544D7C0E0300000F", x: -4.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5750508001500000", linked_quest: "544D508001500000", x: 4.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57508C1803000010", linked_quest: "544D8C1803000010", x: 16.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5750506000600000", linked_quest: "544D506000600000", x: 20.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57508C0403000005", linked_quest: "544D8C0403000005", x: 4.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true }
 	]
 	quests: [
 		{
