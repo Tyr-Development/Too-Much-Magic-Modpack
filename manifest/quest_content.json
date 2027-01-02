@@ -22500,7 +22500,8 @@
       "chapter": "The Twilight Forest",
       "title": "A Pool in a Clearing",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:root"
       },
       "reward": {
         "xp": 5,
@@ -22509,7 +22510,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Make a two by two pool of water in the ground and surround it with plants. Toss in a diamond and stand back. When travel is open to you, step through and mark your way home. Follow the Twilight Forest advancements for protected regions. A check here cannot lift a curse.\n\nAfter Six Shields, the path forks into swamp, dark forest and snow. Visit them in any order. Three Roads Meet is where you’ll need all three. If a region still turns you back, check its advancement before you make the trip again.",
+      "description": "I know a place where the last hour of daylight has lasted for centuries. Pack for a long evening.\n\nFinish Newbie mode first. See Information → Graduation and Vanilla → Diamond. Outdoors in the Overworld, make a square of four water sources over solid ground. Surround it with a full border of grass blocks and flowers. Throw in one diamond. Stand back. The lightning can start fires.\n\nMaking a portal or entering the forest counts. If it stays water, check the corners, the water level and the space around you. Stand in the portal for a few seconds. Mark the far side and take the same pool home. On an older journey your completed lessons stay ticked. Check personal advancements for the wards.",
       "position": [
         -4,
         0
@@ -22531,7 +22532,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Combine a Raven Feather, Torchberries and Glowstone Dust. Surround the focus with paper and use your Magic Map. Mark the hedge mazes, hollow hills and the Naga Courtyard. Try a small hill before taking on a tower.",
+      "description": "Look for ravens in the forest and Torchberries hanging from cave ceilings. Bring Glowstone Dust from the Nether. Combine one Raven Feather, Torchberries and dust for a Magic Map Focus. A Death Tome can also drop one.\n\nCarry the focus to earn a Firefly Jar. Mark your pool with it. Put paper all around the focus for a Blank Magic Map. Take it into the forest before you use it.\n\nFound the Naga already? Skip to The Courtyard. Read Before the Chest Fades before you draw a weapon.",
       "position": [
         0,
         0
@@ -22542,18 +22543,19 @@
       "chapter": "The Twilight Forest",
       "title": "The Courtyard",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_naga"
       },
       "reward": {
         "xp": 5,
         "item": "twilightforest:cooked_venison",
         "count": 3
       },
-      "depends": "Here Be Serpents",
+      "depends": null,
       "optional": true,
-      "description": "Draw out the Naga’s charge. Block it and press the attack while she is stunned. Keep the scales for armor and save a boss trophy for the Dark Forest. Check your own Naga advancement before approaching the Lich Tower.",
+      "description": "Keep space in your pack. When a boss falls, everyone should check their own chest promptly. Twilight Lootr’s usual timer is three minutes. See Before the Chest Fades.\n\nFind the walled Naga Courtyard. Take a shield, bait a charge and punish the stun. Strike the head when it’s still. Don’t chase the tail across the courtyard.\n\nTime To Even The Scales can come from the kill, participation, a Naga Scale or a trophy. Check your own advancements before entering the Lich Tower. A teammate’s tick won’t lower your ward. Take the venison for the stairs.",
       "position": [
-        4,
+        8,
         0
       ],
       "icon": "twilightforest:naga_scale"
@@ -22562,7 +22564,8 @@
       "chapter": "The Twilight Forest",
       "title": "Six Shields",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_lich"
       },
       "reward": {
         "xp": 5,
@@ -22571,9 +22574,9 @@
       },
       "depends": "The Courtyard",
       "optional": true,
-      "description": "Send the Lich’s bolts back at the shielded caster. Break all six shields, deal with the summons and close in for the last phase. Claim a scepter and check your Lich advancement. The swamp, forest and snow routes are now independent. Each party member should check their own progress.",
+      "description": "At the Lich Tower, mark stair landings and leave yourself room to dodge. Ignore the doubles. Bat the real Lich’s bolts back at the shielded caster to take down six shields. Clear his summoned company and close in for the last phase.\n\nBring Out Your Dead needs Naga progress plus Lich credit. A kill, fight credit, trophy or any of the four scepters can do it. Open your personal loot while it lasts. Leave the Cicada Jar at the exit and follow the sound.\n\nSwamp, Dark Forest and snow are open in any order. You’ll need all three.",
       "position": [
-        8,
+        12,
         0
       ],
       "icon": "twilightforest:twilight_scepter"
@@ -22591,9 +22594,9 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look for a Moonworm Queen in hill loot and recharge her with Torchberries. Try lighting a wall across a gap. In a Quest Grove, feed the ram one wool of each of the sixteen colors. Try its Crumble Horn on a spare wall away from home.",
+      "description": "Look through a Large Hollow Hill or a Lich Tower room for a Moonworm Queen. Use her on a block to leave a light. Hold and release for a shot at the ceiling. Check her remaining durability.\n\nPut the worn Queen in a crafting grid with Torchberries. Preview the repair before taking her back. One occupied Torchberry slot restores up to 64 durability. Tick when you’ve placed a light somewhere you couldn’t reach by hand and repaired her.\n\nKeep the four fireflies for low doorways. I’ll take the high ceilings.",
       "position": [
-        4,
+        0,
         -4
       ],
       "icon": "twilightforest:moonworm_queen"
@@ -22602,7 +22605,8 @@
       "chapter": "The Twilight Forest",
       "title": "The Swamp Route",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_labyrinth"
       },
       "reward": {
         "xp": 5,
@@ -22611,10 +22615,10 @@
       },
       "depends": "Six Shields",
       "optional": true,
-      "description": "Find a Labyrinth in the swamp after the Lich. Use a Maze Map Focus to map the passages. Track down the Minoshroom and eat the Meef Stroganoff. Carrying the bowl still leaves you vulnerable to the Fire Swamp.",
+      "description": "After the Lich, look for the Labyrinth under a Swamp mound. Take blocks and torches. Leave room for a bowl. Mark the descent. Try A Map for One Floor for the winding passages. Find the drop to the second level and look for the fenced room.\n\nSidestep the Minoshroom’s charge and back off when he prepares to slam the floor. Take Meef Stroganoff and eat it. A bowl in your pack won’t earn Mighty Stroganoff. If you’re full, save the bowl until you’re hungry.\n\nMy three Meef Steaks are for the next trip. They won’t open the Fire Swamp.",
       "position": [
-        12,
-        -4
+        16,
+        -8
       ],
       "icon": "twilightforest:meef_stroganoff"
     },
@@ -22622,7 +22626,8 @@
       "chapter": "The Twilight Forest",
       "title": "Count the Heads",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_hydra"
       },
       "reward": {
         "xp": 5,
@@ -22631,10 +22636,10 @@
       },
       "depends": "The Swamp Route",
       "optional": true,
-      "description": "Attack the Hydra’s open mouths and keep moving between volleys. Collect Fiery Blood and check the Hydra advancement. Try a fiery pick on an ore you can afford to smelt. Save your Silk Touch pick for blocks you want intact.\n\nVenison for the road. I was going to send a portion for each head, but you kept changing the count.",
+      "description": "Check Mighty Stroganoff before crossing into the Fire Swamp. If you burn on the way in, retreat to the ordinary Swamp and check your own advancement.\n\nFight the Hydra near its mound. Move sideways between volleys. Close the distance enough to strike a live head when its mouth opens. Hitting the body from the next hill is a very long way to spend an afternoon.\n\nHydra Slayer takes the previous step plus a kill, fight credit or trophy. Check the chest for Fiery Blood. Pack the jerky and look for the other two roads.",
       "position": [
-        16,
-        -4
+        24,
+        -8
       ],
       "icon": "twilightforest:fiery_blood"
     },
@@ -22642,7 +22647,8 @@
       "chapter": "The Twilight Forest",
       "title": "The Dark Forest Route",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_knights"
       },
       "reward": {
         "xp": 5,
@@ -22651,9 +22657,9 @@
       },
       "depends": "Six Shields",
       "optional": true,
-      "description": "Take a boss trophy to the pedestal at the Knight Stronghold. Place it after the Lich and enter the tomb. Defeat the whole Knight Phantom squad. Check the chest for Knightmetal gear and your advancements for access to the Dark Tower.",
+      "description": "Open A Head for the Door first. Inside the Knight Stronghold, mark forks and look for the tomb where the Knight Phantoms gather. Keep a wall at your back when you need cover and move when the squad changes formation.\n\nTarget visible knights and clear the whole group. One fallen knight won’t settle the room. Carminite Acclimation checks the pedestal step and either the group victory or a Knight Phantom Trophy. Check every player before heading to the Dark Tower.\n\nPick up Armor Shards on the way out. Sixteen Ingots shows how to turn them into a chain.",
       "position": [
-        12,
+        20,
         0
       ],
       "icon": "twilightforest:knight_phantom_trophy"
@@ -22662,7 +22668,8 @@
       "chapter": "The Twilight Forest",
       "title": "A Trap in the Tower",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_ur_ghast"
       },
       "reward": {
         "xp": 5,
@@ -22671,9 +22678,9 @@
       },
       "depends": "The Dark Forest Route",
       "optional": true,
-      "description": "Follow the keys and tower devices up to the Ur-Ghast. Let three Carminite Ghastlings die near a trap to charge it. Trigger it with redstone to pull the boss down. Take shelter during a tantrum, recharge and repeat. Look for Fiery Tears.",
+      "description": "In the Dark Tower, search side rooms for Tower Keys. Bring four together at a locked barrier. Follow the devices and keep a way back from the roof. Open Three Little Screams before the fight.\n\nThe Ur-Ghast takes very little damage during a tantrum. Work the traps, dodge the tears and attack while the boss is caught. Tears of Fire follows Knight progress and accepts a kill, fight credit or trophy.\n\nUse matching ordinary potions with the Brittle Potion Flask in your inventory. Start with two of the same brew. Watch the available doses. The flask wears out.",
       "position": [
-        16,
+        24,
         0
       ],
       "icon": "twilightforest:fiery_tears"
@@ -22682,7 +22689,8 @@
       "chapter": "The Twilight Forest",
       "title": "The Snow Route",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_yeti"
       },
       "reward": {
         "xp": 5,
@@ -22691,10 +22699,10 @@
       },
       "depends": "Six Shields",
       "optional": true,
-      "description": "After the Lich, find the Yeti Cave. Save your arrows while the Alpha Yeti shrugs off projectiles. Dodge the rampage and close in when he tires. Take the fur and confirm access to the glacier.",
+      "description": "After the Lich, follow the snow to a big cave. Leave space to move between the ice and the wall. The Alpha Yeti can shrug off the opening volley. Start with a close hit, run clear of the rampage and falling ice, then strike while he tires.\n\nAlpha Fur takes Lich progress and a kill, fight credit, trophy or Alpha Yeti Fur. Ordinary Arctic Fur won’t satisfy it. If the Glacier still turns you back, check which fur you picked up. Save the blueberries for the climb.",
       "position": [
-        12,
-        4
+        16,
+        8
       ],
       "icon": "twilightforest:alpha_yeti_fur"
     },
@@ -22702,19 +22710,20 @@
       "chapter": "The Twilight Forest",
       "title": "Above the Glacier",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_glacier"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:cooked_venison",
-        "count": 2
+        "item": "twilightforest:ice_bomb",
+        "count": 3
       },
       "depends": "The Snow Route",
       "optional": true,
-      "description": "Climb the Aurora Palace to the Snow Queen. Clear the summons, step aside when she drops and make the most of her beam phase. Check for a bow and trophy. A Glass Sword from the palace is a spectacularly short-lived souvenir.",
+      "description": "Climb the Aurora Palace. Mark each crossing and keep a way down. At the Snow Queen, clear the creatures she summons. Move out from under her drops. Stay out of the beam and strike past the ice shield when she’s exposed.\n\nClear Skies takes Alpha Yeti progress plus a kill, fight credit or trophy. Check the personal loot for a bow. The Seeker Bow helps track a target. The Tri-Bow spreads the shot.\n\nTry the three Ice Bombs on open ground. Mind where your friends are standing.",
       "position": [
-        16,
-        4
+        24,
+        8
       ],
       "icon": "twilightforest:snow_queen_trophy"
     },
@@ -22722,7 +22731,8 @@
       "chapter": "The Twilight Forest",
       "title": "Three Roads Meet",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_merge"
       },
       "reward": {
         "xp": 5,
@@ -22731,9 +22741,9 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Check Hydra, Knight Phantoms and Ur-Ghast, then Alpha Yeti and Snow Queen in your advancements. The Highlands need all three routes. Search the Troll Caves for Magic Beans. Plant them on Uberous Soil under the clouds and climb.",
+      "description": "Hydra Slayer. Tears of Fire. Clear Skies. Open your own Twilight Forest advancements and find all three.\n\nUltimate Showdown checks those three on one player. Two paths on your side and the third on a friend’s can fill out the team’s map while leaving your Highlands closed. Follow the missing road back to its last personal milestone. An old tick in this book won’t grant it.\n\nTake a Berry Medley for the climb. At the edge of the Highlands look down first. The stairs into the clouds grow from a cave.",
       "position": [
-        20,
+        28,
         0
       ],
       "icon": "twilightforest:magic_beans",
@@ -22747,38 +22757,40 @@
       "chapter": "The Twilight Forest",
       "title": "Back Underground",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_troll"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:giant_leaves",
+        "item": "twilightforest:giant_log",
         "count": 1
       },
       "depends": "Three Roads Meet",
       "optional": true,
-      "description": "Defeat a giant and bring the Giant Pickaxe down to the giant obsidian vault in the caves. Retrieve the Lamp of Cinders. Try it on thorns to open a path to the Final Plateau. Take the lamp along to the castle.",
+      "description": "Go back under the Highlands with a Giant’s Pickaxe. Look for a vault of giant obsidian. Stand to one side and check your footing before you open it. Search inside for a Lamp of Cinders. If you find a different treasure, keep searching the caves.\n\nI Wish For More Burning checks the lamp and Ultimate Showdown. Keep the lamp. You’ll need it for the thorns and again at the end.\n\nOne Giant Log crafts into 64 oak logs. Make planks for the last stretch. Save a few to mark the way home.",
       "position": [
-        24,
+        40,
         0
       ],
-      "icon": "twilightforest:giant_pickaxe"
+      "icon": "twilightforest:giant_obsidian"
     },
     {
       "chapter": "The Twilight Forest",
       "title": "The Castle Keeper",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilight_forest_final_boss:a_tussel_with_calamity"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:berry_medley",
-        "count": 1
+        "item": "twilightforest:knightmetal_ingot",
+        "count": 3
       },
       "depends": "Back Underground",
       "optional": true,
-      "description": "Climb to the top of the Final Castle. There really is someone up here. Clear the Keeper’s living summons before attacking him yourself. Swap arrows for direct blows in the later phases. After the fight give the chest about ten seconds to appear.",
+      "description": "At the top of the Final Castle, clear every summoned helper when the Castle Keeper stops taking damage. Watch for replacements after each hit. When the armour cracks, try direct melee. Arrows and wind charges can stop working. Attacks without a player behind them may fail too.\n\nA Tussel with Calamity can come from a kill, fight credit or the finished Cube. Check for victory yourself. Stay for the chest. It can take about ten seconds to arrive, then each eligible player should open it promptly.\n\nLook for the Talisman of the Cube. My three Knightmetal Ingots cover the loose pieces in Sixteen Ingots.",
       "position": [
-        28,
+        48,
         0
       ],
       "icon": "twilightforest:cube_talisman"
@@ -22791,14 +22803,14 @@
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:blackberry",
-        "count": 4
+        "item": "twilightforest:giant_cobblestone",
+        "count": 1
       },
       "depends": "The Castle Keeper",
       "optional": true,
-      "description": "Check the Cube of Annihilation recipe using the Cube Talisman, Block and Chain and Lamp of Cinders. Choose a clear test site. Check the space behind your target before using the cube. It would be a shame to lose the castle on your way out.",
+      "description": "Three things you’re about to spend. A Talisman of the Cube, a Block and Chain and your Lamp of Cinders. Finish the thorn crossing and bring everyone through first. Craft the three together.\n\nTry the Cube of Annihilation one disposable wall at a time. Leave an empty space behind it. Hold use to send the Cube out and release to call it back. Move away from buildings and portals before experimenting. If a block resists, test ordinary stone away from claims.\n\nTick after you’ve seen what vanishes and got the Cube back. Turn this Giant Cobblestone into 64 blocks and mend the hole. I liked that wall.",
       "position": [
-        32,
+        52,
         0
       ],
       "icon": "twilightforest:cube_of_annihilation"
@@ -22807,21 +22819,22 @@
       "chapter": "The Twilight Forest",
       "title": "Before the Chest Fades",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilight_lootr:boss_chest"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:cicada",
-        "count": 1
+        "item": "twilightforest:red_thread",
+        "count": 6
       },
       "depends": null,
       "optional": true,
-      "description": "At each boss, have everyone who took part open their own eligible loot promptly. A personal chest can disappear in three minutes. Compare the tiers of Keeping and Life charms before your next trip. There is no need to die for this lesson.",
+      "description": "Read this before the first Naga. Make space. When the fight ends, stay close. Let every eligible player open the boss chest and take their own loot straight away. The usual decay time is three minutes. An open menu isn’t storage.\n\nRecent damage dealt or received can matter. So can being near the chest when it forms. Seeing a boss bar alone tells you very little. A late return may find an empty floor.\n\nBossing Around checks opening a personal boss chest. It says nothing about who landed the last blow. Lay Red Thread to lead the others back.",
       "position": [
-        0,
+        4,
         4
       ],
-      "icon": "twilightforest:charm_of_keeping_1"
+      "icon": "minecraft:chest"
     },
     {
       "chapter": "The Twilight Forest",
@@ -22836,12 +22849,602 @@
       },
       "depends": null,
       "optional": true,
-      "description": "If you have a spare Maze Map Focus, look up the Uncrafting Table. Compare the cost of repairing and recrafting a simple tool in its preview. Try the local leather treatment and drying recipes for wearable gear, then inspect a modifier before fitting it.",
+      "description": "A spare Maze Map Focus surrounded by eight crafting tables makes an Uncrafting Table. Try a Medium Hollow Hill for a finished one. Keep your first focus for a map if you’re still lost.\n\nPut a spare wooden pickaxe in the input. Compare the recovered parts and XP cost with a worn tool. Inspect the recrafting preview before accepting. Damaged parts can be lost. This pack disables ingredient switching and ordinary shapeless reversal. Try a simple shaped recipe if the grid stays dark.\n\nTick for comparing the costs. The Duskberries are for the trip to the next hill.",
       "position": [
-        4,
+        0,
         4
       ],
       "icon": "twilightforest:maze_map_focus"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Ink in the Leaves",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:magic_map"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:raven_feather",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        0
+      ],
+      "icon": "twilightforest:filled_magic_map",
+      "description": "Use a Blank Magic Map inside the Twilight Forest. Carry the filled map and walk until a landmark appears. Match the winding serpent to a Naga Courtyard, then look for the nearby tower. Watch the symbols move under your marker as you approach.\n\nI Can See Forever checks a filled Magic Map. A focus or a blank won’t do. Leave your first map at the portal if you like. My feather goes into the focus for a second region.\n\nRead Before the Chest Fades before taking on the Naga."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "An Eight-Legged Shortcut",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hedge"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:oak_drying_rack",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        -4
+      ],
+      "icon": "minecraft:cobweb",
+      "description": "Hedge Maze. Daylight above, spiders below. Take a shield, mark the entrance and retreat along clear paths. Hedge Spider or Swarm Spider, either will do. The kill needs to happen inside the maze.\n\nSet up my Oak Drying Rack under shelter. Try raw venison and give it about five minutes while you stay nearby. Pack the finished jerky. You can make another rack with three matching wooden slabs in a row."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Small Hill",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hill1"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:liveroot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        -8
+      ],
+      "icon": "minecraft:iron_pickaxe",
+      "description": "For your first Hollow Hill, find a small round mound and approach from the side. Light a path back. Defeat a Redcap inside the Small Hollow Hill. A similar red hat in another cave won’t count.\n\nCraft each Liveroot with one raw iron and a gold nugget for two Raw Ironwood. Smelt the result. My two roots give you four ingots in all. Keep two for hilt and blade work or save them for a suit."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Hiss in the Middle",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hill2"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:ironwood_ingot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        -12
+      ],
+      "icon": "minecraft:tnt",
+      "description": "Take a shield and leave room to retreat in a Medium Hollow Hill. Look for a Redcap Sapper. When the fuse starts, get behind solid stone. Defeat the sapper inside this size of hill. Try the chests for an Uncrafting Table before spending a focus.\n\nTwo more Ironwood Ingots bring the last batch to six. Try an Ironwood Pickaxe before committing the rest to armour. Check its mining level first."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Voice in the Vault",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hill3"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:ore_magnet",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        -16
+      ],
+      "icon": "minecraft:ghast_tear",
+      "description": "A Large Hollow Hill has room for a Wraith to come at you from above. Light the floor, keep your exit in view and look up between fights. Defeat the Wraith inside the hill.\n\nStand by a bare stone wall. Hold the Ore Magnet for at least half a second and release towards the rock. Compare the wall before and after. The magnet draws an existing vein closer. A miss can mean there’s nothing suitable along that line.\n\nCheck the chests for the Moonworm Queen in Leave a Little Light."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Wear the Scales",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:naga_armors"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:tanned_leather",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        -4
+      ],
+      "icon": "twilightforest:naga_chestplate",
+      "description": "Short of scales? Look for another courtyard and make sure you’ve emptied your share of the first chest. Use the usual armour patterns. Craft a Naga Scale Tunic with eight scales and Naga Scale Leggings with seven.\n\nBoth recipes count here. Wearing a borrowed suit won’t finish the pair. Compare the enchantments before choosing your travelling armour.\n\nOne Tanned Leather goes toward the goggles in A Coat for the Road."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Four Ways to Hold a Tower",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:lich_scepters"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "twilightforest:greater_potion_flask",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        12,
+        -4
+      ],
+      "icon": "twilightforest:fortification_scepter",
+      "description": "The Lich can leave different scepters. Collect all four across repeat visits. A single scepter can open the next road.\n\nTry recharging a worn one in the crafting grid. Use an Ender Pearl for the Scepter of Twilight, a fermented spider eye for Life Draining, a golden apple for Fortification or rotten flesh and a Potion of Strength for the Zombie Scepter. Preview the charge before spending anything.\n\nTake the Greater Potion Flask. Try two matching ordinary potions in it and drink one dose. Save the other for the next tower."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Map for One Floor",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:maze_map"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:red_thread",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        16,
+        -12
+      ],
+      "icon": "twilightforest:maze_map",
+      "description": "In the Labyrinth, check rooms and hunt Minotaurs for a Maze Map Focus. Neither guarantees it. Try the rooms of a Knight Stronghold for another chance.\n\nSurround the focus with paper. Crafting a Blank Maze Map counts. Use it on the floor you want to chart. Notice how little it tells you about the floor below. Place my Red Thread at the turns that lead back to the shaft.\n\nPlanning to chart ore? Keep a second map blank."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Very Expensive Margin",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:ore_map"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:ore_meter",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        16,
+        -16
+      ],
+      "icon": "twilightforest:ore_map",
+      "description": "That unmarked map is about to get very expensive. Check that you can spare a whole block each of diamond, gold and iron.\n\nCraft those three blocks with a Blank Maze Map to make a Blank Maze/Ore Map. Use it near the level you want to explore. A filled map is the wrong ingredient.\n\nUse the Ore Meter to scan nearby rock. Wait for a result before moving on. Compare what it finds with what your map shows. The meter is for finding ore. A Voice in the Vault offers a way to move it."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Beyond the Iron Bars",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:mazebreaker"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:steeleaf_ingot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        20,
+        -12
+      ],
+      "icon": "twilightforest:mazebreaker_pickaxe",
+      "description": "In the lower Labyrinth look for a sealed treasury off the regular passages. Check for traps before breaking your way in. Look under the floor from the side and deal with any explosives before reaching for a chest. If the room is bare, try another Labyrinth.\n\nBring out the Mazebreaker. Compare one stubborn maze block with ordinary stone. It excels on particular blocks and the usual repair ingredient won’t mend it.\n\nUse these three Steeleaf with two sticks for a second pick. Save the treasure for the walls that need it."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Head for the Door",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:progress_trophy_pedestal"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:firefly_jar",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        16,
+        -4
+      ],
+      "icon": "twilightforest:trophy_pedestal",
+      "description": "Look below the Dark Forest canopy for ruined stonework and a staircase to a Trophy Pedestal. Bring a boss trophy from a personal chest. Put the trophy on the pedestal and watch the shielded entrance.\n\nTrophied Champion checks your Lich progress and the pedestal event. Before the party splits up, check who has the advancement. A door opened by a friend can leave you a step behind. If you missed it, take your own trophy to an unused entrance.\n\nSet one Firefly Jar at the stairs and one at the turn into the stronghold."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Three Little Screams",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:ghast_trap"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:towerwood",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        24,
+        4
+      ],
+      "icon": "twilightforest:ghast_trap",
+      "description": "Find a Ghast Trap on the Dark Tower roof. Find the control beside it or bring a lever. Lure Carminite Ghastlings close to that same trap and kill at least three there. Listen for the charge before giving it redstone power.\n\nActivate the trap as the Ur-Ghast passes over. Watch the pull. If nothing happens, let the signal drop, bring more Ghastlings closer and try again. Activating the trap earns this lesson. The boss can still be very much alive.\n\nKeep the Towerwood for patching gaps in the walkways."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Slice of the Evidence",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:experiment_115"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:raspberry",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        24,
+        -4
+      ],
+      "icon": "twilightforest:experiment_115",
+      "description": "I found something in the Dark Tower. It came in slices. My questions have gone unanswered.\n\nLook for Experiment 115 in caches and rooms with keys. Eat one slice when hungry for this lesson. Set eight more aside if you want a renewable serving at home.\n\nTry my raspberries with a bowl, a Blueberry, a Blackberry and a Maloberry. One of these meals has an ingredient list I understand."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Missing Slice",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:experiment_115_self_replenishing"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:berry_medley",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        20,
+        -4
+      ],
+      "icon": "minecraft:redstone",
+      "description": "Place Experiment 115 and keep adding slices to the same block until there are eight. Use one redstone dust on the full serving. Look for the change before trying a bite. If nothing happens, check whether a slice is missing.\n\nLeave at least one portion on the block. Wait nearby for it to grow back. Eating the last portion removes your experiment. The advancement checks the redstone treatment.\n\nI’ve packed two Berry Medleys for the wait."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "White on White",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:arctic_armor_dyed"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:arctic_fur",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        16,
+        12
+      ],
+      "icon": "twilightforest:arctic_helmet",
+      "description": "Ordinary Yetis and Winter Wolves can drop Arctic Fur. Make the Arctic Hood, Jacket, Leggings and Boots in the usual patterns. You’ll need 24 pieces. Combine each piece of armour with dye and bring all four dyed pieces into your inventory.\n\nA plain piece still needs colour. Check the hood as well as the boots. Alpha Yeti Fur makes different gear.\n\nUse the four spare furs for a second pair of boots. Leave them undyed to see the difference."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "One Perfect Strike",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:break_glass_sword"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:ice_bomb",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        24,
+        12
+      ],
+      "icon": "twilightforest:glass_sword",
+      "description": "Check rooms inside the Aurora Palace for a Glass Sword. Read the damage and durability before using it. If you want it for display, leave this lesson until you find another.\n\nStrike an enemy with it. The sword breaks in one hit. The break is what counts here. Keep a second weapon ready and make sure you have room to retreat.\n\nTake these four Ice Bombs for the next encounter. I won’t pretend they make another sword."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Higher Than the Weather",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:beanstalk"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:giant_leaves",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        32,
+        -4
+      ],
+      "icon": "twilightforest:uberous_soil",
+      "description": "Search Troll Cave gardens for Magic Beans. Trolls can drop them too. Carry them before you plant. Return to the surface and look for glowing Uberous Soil under a cloud with giants on it.\n\nUse the beans on the soil. Give the stalk clear space overhead. Check Jack and the Beanstalk. Ordinary farmland won’t do. Climb with blocks and something to break a fall. Mark where the stalk meets the cloud.\n\nPlace the Giant Leaves well away from your footholds. You’ll be able to spot the landing from a long way off."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Miner in the Clouds",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:giants"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:giant_cobblestone",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        36,
+        -4
+      ],
+      "icon": "twilightforest:giant_sword",
+      "description": "The giant dressed rather like you may be the one you need. Check what he’s holding. Fight the Giant Miner on a broad section of cloud, away from the edge. Keep your exit clear. An Armored Giant is a different opponent.\n\nI’m on Cloud Nine checks the Giant Miner kill and Magic Beans. Look in your pack for the Giant’s Pickaxe yourself. Mind the Floor checks it separately. If you came down without it, go back for the drop or look for another miner.\n\nCraft my Giant Cobblestone into a stack of ordinary blocks for the way down."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Mind the Floor",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:giant_pickaxe",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:giant_log",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        40,
+        -4
+      ],
+      "icon": "twilightforest:giant_pickaxe",
+      "description": "Keep the Giant’s Pickaxe in your inventory for this lesson. A friend can lend you theirs. If you still need one, go up the beanstalk and look for a Giant Miner.\n\nTry it on a free-standing mass of stone. Give it room in every direction. A matching four by four by four cube can come away as a giant block. Don’t start on the floor under your feet.\n\nTake my Giant Log for scaffolding. A crafting grid turns it into a full stack of oak logs. Now go Back Underground."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Past the Last Thorn",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:progression_end"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "twilightforest:charm_of_life_1",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        44,
+        4
+      ],
+      "icon": "twilightforest:lamp_of_cinders",
+      "description": "Keep the Lamp of Cinders. Use it on the nearest thorns. Hold and release for a wider burn. Walk through the burnt growth, checking your footing as it crumbles. Mark the route for the party.\n\nEnter the Final Plateau after getting the lamp advancement. End of Progression is the forest’s own title for this point. Look up. There’s a castle and someone’s still in it.\n\nCarry the Charm of Life I for the climb. It can be spent to save you from a fatal hit. Keep your usual recovery plan too."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Tool for the End of the World",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilight_forest_final_boss:no_stone_left_unturned"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "twilightforest:keepsake_casket",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        52,
+        4
+      ],
+      "icon": "twilightforest:knightmetal_ring",
+      "description": "Look for the Talisman of the Cube in the Castle Keeper’s chest. Keep your Block and Chain intact and save the Lamp of Cinders until the last person is clear of the thorns.\n\nCombine the three in a crafting grid. Carry the Cube of Annihilation for No Stone Left Unturned. That’s the tool accounted for. Try A Very Clean Cut to learn control.\n\nI’ve packed a Keepsake Casket. Carried at death, it can place a container for remaining items near the spot. Other protections can change what’s left to store. Don’t risk a death just to test it."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Last Colour",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:quest_ram"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "twilightforest:transformation_powder",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -8,
+        0
+      ],
+      "icon": "twilightforest:quest_ram_trophy",
+      "description": "Take all sixteen wool colours to a Quest Grove in the Enchanted Forest. Offer the Questing Ram one colour at a time. Look at the stripes on its body before going home for more. A second red won’t fill a missing pink.\n\nFinish the last stripe. Check for the reward bundle, trophy and Crumble Horn. Try the horn on spare stone away from home. It takes durability and the result can vary.\n\nTwo pinches of Transformation Powder are for a different experiment. Try one on a chicken and one on the resulting penguin to bring it back."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Coat for the Road",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:craft_travellers_gear"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:red_thread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -4,
+        4
+      ],
+      "icon": "twilightforest:travellers_goggles",
+      "description": "Use a water bottle, Sickly Twilight Oak Sapling, Root Strands and Twilight Oak Leaves for Tannin. Bring shears to gather the leaves. Mix tannin with leather. Leave the Treated Leather on a Drying Rack for about five minutes nearby. Three oak slabs in a row make a rack.\n\nFor Traveller’s Goggles put Tanned Leather in the top corners and middle, plain glass panes on either side of the middle and gold ingots in the bottom corners. Wear them and try the zoom.\n\nCrafting any of the six Traveller’s pieces counts. My three Red Thread are for the goggles."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Thread Through the Trees",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:modify_travellers_gear"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:tannin",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -4,
+        8
+      ],
+      "icon": "twilightforest:red_thread",
+      "description": "Use the Traveller’s Goggles from A Coat for the Road. Put Red Thread above, left and right of the goggles in the crafting grid. Check for Red Thread Vision before taking them. Adding any supported modifier earns the lesson.\n\nLay spare thread around a corner. Compare the view through the wall with and without the goggles. Try Labyrinth rooms and dead ends if you need more thread.\n\nTreat two leather with my tannin. Dry them and put two string above two Tanned Leather, leaving the middle column empty, for Traveller’s Gloves."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "In the Roots of the Highlands",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:troll"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:meef_jerky",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        28,
+        -4
+      ],
+      "icon": "twilightforest:trollsteinn",
+      "description": "Wait for Ultimate Showdown before exploring the Highlands. If the rain burns, back out and check Three Roads Meet on your own character.\n\nFollow the caves under the Highlands. Fight a Troll inside a Troll Cave for this lesson. Leave space to dodge and watch for the garden. Pick up any Magic Beans before climbing out. No drop? Check the garden chests or try another Troll.\n\nI’ve sent Meef Jerky for the climb. Higher Than the Weather works even if you found the beans in a chest."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "One Slot to Remember",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:charm_of_keeping_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:mason_jar",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        4
+      ],
+      "icon": "twilightforest:charm_of_keeping_1",
+      "description": "Look for a Charm of Keeping I in a hollow tree cache, a Labyrinth room or a Dark Tower cache. Carrying it counts. Put the tool you’d most miss in your selected hotbar slot.\n\nThe first charm can save that item, armour and offhand when spent. Four make a II for the whole hotbar. Four of those make a III for the main inventory too. Don’t assume every accessory slot is covered. Avoid a deliberate death. Your other protections can intervene first.\n\nPut a Firefly and a Cicada into separate Mason Jars. Leave the light by your bed and the sound near your spare tools."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Sixteen Ingots",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:block_and_chain",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:armor_shard_cluster",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        20,
+        4
+      ],
+      "icon": "twilightforest:block_and_chain",
+      "description": "Collect Armor Shards from Goblin Knights, Block and Chain Goblins and Helmet Crabs in the Knight Stronghold. Nine shards make a cluster. Smelt or blast a cluster for one Knightmetal Ingot.\n\nFor a Block and Chain you’ll need sixteen ingots in all. Nine make the block. Four around an empty centre make a Knightmetal Loop. Combine the loop and block with the last three loose ingots.\n\nCarry the weapon and practise away from your base. Keep it for the Cube. My spare cluster starts the next batch."
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Heart in the Trunk",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:firefly",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -4,
+        -4
+      ],
+      "icon": "twilightforest:sorting_sapling",
+      "description": "Look for a cache inside a hollow tree. Try another tree if the sapling you want is missing. Plant it somewhere with room. Once it grows, find the special block in the trunk and use it to switch the effect on.\n\nTry a Sorting Tree Sapling first. Put a chest with two pieces of dirt beside the trunk and a second chest already holding dirt a little farther out. Check both counts. A Tree of Time can speed nearby work. A Miner’s Tree moves existing ore. A Tree of Transformation can change the local biome. Test that one far from home.\n\nToggle the core off and tick for a change you observed. Use the four fireflies to mark the test plot."
     },
     {
       "chapter": "The Bumblezone",

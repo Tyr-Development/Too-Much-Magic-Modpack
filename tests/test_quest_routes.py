@@ -567,6 +567,29 @@ class QuestRoutes(unittest.TestCase):
                          {"The Words We Lost": 1, "In Your Own Hand": 3})
         self.assertEqual(rows["A Place for Every Word"]["reward"]["item"], "scriptor:player_tag")
 
+    def test_twilight_personal_progress_and_team_routes(self):
+        _, _, points, _, guides = self.maps["The Twilight Forest"]
+        ids = {self.titles[q]: q for q in points}
+        for start, end in (("Ink in the Leaves", "Before the Chest Fades"),
+                           ("Ink in the Leaves", "The Courtyard"),
+                           ("A Head for the Door", "The Dark Forest Route"),
+                           ("Mind the Floor", "Back Underground"),
+                           ("Past the Last Thorn", "The Castle Keeper"),
+                           ("A Tool for the End of the World", "A Very Clean Cut")):
+            self.assertIn((ids[start], ids[end]), guides)
+        self.assertFalse(self.parents[ids["The Courtyard"]])
+        self.assertIn('advancement: "twilightforest:progress_merge", criterion: ""',
+                      self.blocks[ids["Three Roads Meet"]])
+        self.assertIn('advancement: "twilightforest:giants"', self.blocks[ids["The Miner in the Clouds"]])
+        self.assertIn('type: "item", item: { id: "twilightforest:giant_pickaxe"',
+                      self.blocks[ids["Mind the Floor"]])
+        self.assertIn('consume_items: false', self.blocks[ids["Mind the Floor"]])
+        self.assertIn('advancement: "twilight_forest_final_boss:no_stone_left_unturned"',
+                      self.blocks[ids["A Tool for the End of the World"]])
+        self.assertIn('type: "checkmark"', self.blocks[ids["A Very Clean Cut"]])
+        self.assertEqual({self.titles[pid] for pid in self.parents[ids["Three Roads Meet"]]},
+                         {"Count the Heads", "A Trap in the Tower", "Above the Glacier"})
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

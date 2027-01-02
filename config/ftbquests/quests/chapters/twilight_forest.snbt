@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D8C1003000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "twilight_forest"
@@ -7,23 +8,61 @@
 	id: "544D8C1001000000"
 	images: [
 		{ id: "564D8C1003000002", image: "#62C4F0", order: 1, x: -1.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1003000002", hover: ["Open Here Be Serpents"] },
-		{ id: "564D8C1003000005", image: "#62C4F0", order: 1, x: 4.0000d, y: -1.9571d, width: 3.4467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D8C1003000005", hover: ["Open Leave a Little Light"] },
-		{ id: "564D8C1003000010", image: "#62C4F0", order: 1, x: 0.0000d, y: 1.9571d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C1003000010", hover: ["Open Before the Chest Fades"] },
-		{ id: "564D8C1003000011", image: "#62C4F0", order: 1, x: 2.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1003000011", hover: ["Open Things Fall Apart"] },
+		{ id: "564DE29C00010001", image: "#62C4F0", order: 1, x: 2.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE29C00010001", hover: ["Open Ink in the Leaves"] },
+		{ id: "564D8C1003000003", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C1003000003", hover: ["Open The Courtyard"] },
+		{ id: "564D8C1003000005", image: "#62C4F0", order: 1, x: 0.0000d, y: -1.9571d, width: 3.4467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D8C1003000005", hover: ["Open Leave a Little Light"] },
+		{ id: "564DE29C00030001", image: "#62C4F0", order: 1, x: 0.0000d, y: -6.0429d, width: 3.4467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00030001", hover: ["Open A Small Hill"] },
+		{ id: "564DE29C00040001", image: "#62C4F0", order: 1, x: 0.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00040001", hover: ["Open A Hiss in the Middle"] },
+		{ id: "564DE29C00050001", image: "#62C4F0", order: 1, x: 0.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00050001", hover: ["Open A Voice in the Vault"] },
+		{ id: "564DE29C00020001", image: "#62C4F0", order: 1, x: 4.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00020001", hover: ["Open An Eight-Legged Shortcut"] },
+		{ id: "564D8C1003000010", image: "#62C4F0", order: 1, x: 4.0000d, y: 1.9571d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C1003000010", hover: ["Open Before the Chest Fades"] },
+		{ id: "564D8C1003000011", image: "#62C4F0", order: 1, x: 2.0000d, y: 4.0000d, width: 3.3467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D8C1003000011", hover: ["Open Things Fall Apart"] },
+		{ id: "564DE29C001A0001", image: "#62C4F0", order: 1, x: 6.0429d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE29C001A0001", hover: ["Open One Slot to Remember"] },
+		{ id: "564DE29C00060001", image: "#62C4F0", order: 1, x: 8.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00060001", hover: ["Open Wear the Scales"] },
+		{ id: "564DE29C00070001", image: "#62C4F0", order: 1, x: 12.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00070001", hover: ["Open Four Ways to Hold a Tower"] },
+		{ id: "564DE29C00080001", image: "#62C4F0", order: 1, x: 16.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00080001", hover: ["Open A Map for One Floor"] },
+		{ id: "564DE29C00090001", image: "#62C4F0", order: 1, x: 16.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00090001", hover: ["Open A Very Expensive Margin"] },
+		{ id: "564DE29C000A0001", image: "#62C4F0", order: 1, x: 18.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE29C000A0001", hover: ["Open Beyond the Iron Bars"] },
+		{ id: "564DE29C000B0001", image: "#62C4F0", order: 1, x: 14.0000d, y: -2.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544DE29C000B0001", hover: ["Open A Head for the Door"] },
+		{ id: "564D8C1003000008", image: "#62C4F0", order: 1, x: 17.9571d, y: -2.0429d, width: 4.9240d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D8C1003000008", hover: ["Open The Dark Forest Route"] },
+		{ id: "564DE29C000C0001", image: "#62C4F0", order: 1, x: 24.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE29C000C0001", hover: ["Open Three Little Screams"] },
+		{ id: "564DE29C000D0001", image: "#62C4F0", order: 1, x: 24.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C000D0001", hover: ["Open A Slice of the Evidence"] },
+		{ id: "564DE29C000E0001", image: "#62C4F0", order: 1, x: 22.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE29C000E0001", hover: ["Open The Missing Slice"] },
+		{ id: "564DE29C000F0001", image: "#62C4F0", order: 1, x: 16.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE29C000F0001", hover: ["Open White on White"] },
+		{ id: "564DE29C00100001", image: "#62C4F0", order: 1, x: 24.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE29C00100001", hover: ["Open One Perfect Strike"] },
+		{ id: "564DE29C00190001", image: "#62C4F0", order: 1, x: 28.0000d, y: -2.0429d, width: 3.4467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C00190001", hover: ["Open In the Roots of the Highlands"] },
+		{ id: "564DE29C00110001", image: "#62C4F0", order: 1, x: 30.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE29C00110001", hover: ["Open Higher Than the Weather"] },
+		{ id: "564DE29C00120001", image: "#62C4F0", order: 1, x: 34.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE29C00120001", hover: ["Open The Miner in the Clouds"] },
+		{ id: "564DE29C00130001", image: "#62C4F0", order: 1, x: 38.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE29C00130001", hover: ["Open Mind the Floor"] },
+		{ id: "564D8C100300000D", image: "#62C4F0", order: 1, x: 40.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C100300000D", hover: ["Open Back Underground"] },
+		{ id: "564DE29C00140001", image: "#62C4F0", order: 1, x: 42.0000d, y: 2.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE29C00140001", hover: ["Open Past the Last Thorn"] },
+		{ id: "564D8C100300000E", image: "#62C4F0", order: 1, x: 46.0000d, y: 2.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D8C100300000E", hover: ["Open The Castle Keeper"] },
+		{ id: "564DE29C00150001", image: "#62C4F0", order: 1, x: 50.0000d, y: 2.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE29C00150001", hover: ["Open A Tool for the End of the World"] },
+		{ id: "564D8C100300000F", image: "#62C4F0", order: 1, x: 52.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D8C100300000F", hover: ["Open A Very Clean Cut"] },
+		{ id: "564DE29C00160001", image: "#62C4F0", order: 1, x: -6.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE29C00160001", hover: ["Open The Last Colour"] },
+		{ id: "564DE29C00170001", image: "#62C4F0", order: 1, x: -4.0000d, y: 2.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE29C00170001", hover: ["Open A Coat for the Road"] },
+		{ id: "564DE29C00180001", image: "#62C4F0", order: 1, x: -4.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE29C00180001", hover: ["Open A Thread Through the Trees"] },
+		{ id: "564DE29C001B0001", image: "#62C4F0", order: 1, x: 20.0000d, y: 2.0429d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE29C001B0001", hover: ["Open Sixteen Ingots"] },
+		{ id: "564DE29C001C0001", image: "#62C4F0", order: 1, x: -4.0000d, y: -2.1071d, width: 3.2967d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE29C001C0001", hover: ["Open A Heart in the Trunk"] },
+		{ id: "5858309000100001", image: "#62C4F0", order: 1, x: -6.1071d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D309000100001", hover: ["Open Graduation"] },
+		{ id: "5858504001400000", image: "#62C4F0", order: 1, x: -6.1071d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D504001400000", hover: ["Open Diamond"] },
 		{
 			id: "544D8C1002000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 12.0d
-			y: 0.0d
-			width: 40.0d
-			height: 40.0d
+			x: 22.0d
+			y: -2.0d
+			width: 72.0d
+			height: 72.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 4
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5758309000100001", linked_quest: "544D309000100001", x: -8.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5758504001400000", linked_quest: "544D504001400000", x: -8.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D8C1003000001"
@@ -35,7 +74,7 @@
 			]
 			size: 1.5d
 			tasks: [
-				{ id: "544D8C1004000001", type: "checkmark" }
+				{ id: "544D8C1004000001", type: "advancement", advancement: "twilightforest:root", criterion: "" }
 			]
 			x: -4.0d
 			y: 0.0d
@@ -58,7 +97,6 @@
 		{
 			id: "544D8C1003000003"
 			icon: { id: "twilightforest:naga_scale" }
-			dependencies: ["544D8C1003000002"]
 			optional: true
 			rewards: [
 				{ id: "544D8C1005000003", type: "xp", xp: 5, team_reward: false }
@@ -66,9 +104,9 @@
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C1004000003", type: "checkmark" }
+				{ id: "544D8C1004000003", type: "advancement", advancement: "twilightforest:progress_naga", criterion: "" }
 			]
-			x: 4.0d
+			x: 8.0d
 			y: 0.0d
 		}
 		{
@@ -82,9 +120,9 @@
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C1004000004", type: "checkmark" }
+				{ id: "544D8C1004000004", type: "advancement", advancement: "twilightforest:progress_lich", criterion: "" }
 			]
-			x: 8.0d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -99,7 +137,7 @@
 			tasks: [
 				{ id: "544D8C1004000005", type: "checkmark" }
 			]
-			x: 4.0d
+			x: 0.0d
 			y: -4.0d
 		}
 		{
@@ -113,10 +151,10 @@
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C1004000006", type: "checkmark" }
+				{ id: "544D8C1004000006", type: "advancement", advancement: "twilightforest:progress_labyrinth", criterion: "" }
 			]
-			x: 12.0d
-			y: -4.0d
+			x: 16.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1003000007"
@@ -129,10 +167,10 @@
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C1004000007", type: "checkmark" }
+				{ id: "544D8C1004000007", type: "advancement", advancement: "twilightforest:progress_hydra", criterion: "" }
 			]
-			x: 16.0d
-			y: -4.0d
+			x: 24.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C1003000008"
@@ -145,9 +183,9 @@
 			]
 			size: 1.2d
 			tasks: [
-				{ id: "544D8C1004000008", type: "checkmark" }
+				{ id: "544D8C1004000008", type: "advancement", advancement: "twilightforest:progress_knights", criterion: "" }
 			]
-			x: 12.0d
+			x: 20.0d
 			y: 0.0d
 		}
 		{
@@ -161,9 +199,9 @@
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C1004000009", type: "checkmark" }
+				{ id: "544D8C1004000009", type: "advancement", advancement: "twilightforest:progress_ur_ghast", criterion: "" }
 			]
-			x: 16.0d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -177,10 +215,10 @@
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C100400000A", type: "checkmark" }
+				{ id: "544D8C100400000A", type: "advancement", advancement: "twilightforest:progress_yeti", criterion: "" }
 			]
-			x: 12.0d
-			y: 4.0d
+			x: 16.0d
+			y: 8.0d
 		}
 		{
 			id: "544D8C100300000B"
@@ -189,14 +227,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000B", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C100600000B", type: "item", item: { id: "twilightforest:cooked_venison", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C100600000B", type: "item", item: { id: "twilightforest:ice_bomb", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C100400000B", type: "checkmark" }
+				{ id: "544D8C100400000B", type: "advancement", advancement: "twilightforest:progress_glacier", criterion: "" }
 			]
-			x: 16.0d
-			y: 4.0d
+			x: 24.0d
+			y: 8.0d
 		}
 		{
 			id: "544D8C100300000C"
@@ -209,25 +247,25 @@
 			]
 			size: 1.2d
 			tasks: [
-				{ id: "544D8C100400000C", type: "checkmark" }
+				{ id: "544D8C100400000C", type: "advancement", advancement: "twilightforest:progress_merge", criterion: "" }
 			]
-			x: 20.0d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
 			id: "544D8C100300000D"
-			icon: { id: "twilightforest:giant_pickaxe" }
+			icon: { id: "twilightforest:giant_obsidian" }
 			dependencies: ["544D8C100300000C"]
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000D", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C100600000D", type: "item", item: { id: "twilightforest:giant_leaves", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C100600000D", type: "item", item: { id: "twilightforest:giant_log", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C100400000D", type: "checkmark" }
+				{ id: "544D8C100400000D", type: "advancement", advancement: "twilightforest:progress_troll", criterion: "" }
 			]
-			x: 24.0d
+			x: 40.0d
 			y: 0.0d
 		}
 		{
@@ -237,13 +275,13 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C100600000E", type: "item", item: { id: "twilightforest:berry_medley", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C100600000E", type: "item", item: { id: "twilightforest:knightmetal_ingot", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D8C100400000E", type: "checkmark" }
+				{ id: "544D8C100400000E", type: "advancement", advancement: "twilight_forest_final_boss:a_tussel_with_calamity", criterion: "" }
 			]
-			x: 28.0d
+			x: 48.0d
 			y: 0.0d
 		}
 		{
@@ -253,28 +291,28 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C100500000F", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C100600000F", type: "item", item: { id: "twilightforest:blackberry", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C100600000F", type: "item", item: { id: "twilightforest:giant_cobblestone", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D8C100400000F", type: "checkmark" }
 			]
-			x: 32.0d
+			x: 52.0d
 			y: 0.0d
 		}
 		{
 			id: "544D8C1003000010"
-			icon: { id: "twilightforest:charm_of_keeping_1" }
+			icon: { id: "minecraft:chest" }
 			optional: true
 			rewards: [
 				{ id: "544D8C1005000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C1006000010", type: "item", item: { id: "twilightforest:cicada", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C1006000010", type: "item", item: { id: "twilightforest:red_thread", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
-				{ id: "544D8C1004000010", type: "checkmark" }
+				{ id: "544D8C1004000010", type: "advancement", advancement: "twilight_lootr:boss_chest", criterion: "" }
 			]
-			x: 0.0d
+			x: 4.0d
 			y: 4.0d
 		}
 		{
@@ -289,8 +327,428 @@
 			tasks: [
 				{ id: "544D8C1004000011", type: "checkmark" }
 			]
-			x: 4.0d
+			x: 0.0d
 			y: 4.0d
+		}
+		{
+			id: "544DE29C00010001"
+			icon: { id: "twilightforest:filled_magic_map" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00010003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00010004", type: "item", item: { id: "twilightforest:raven_feather", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00010002", type: "advancement", advancement: "twilightforest:magic_map", criterion: "" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE29C00020001"
+			icon: { id: "minecraft:cobweb" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00020003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00020004", type: "item", item: { id: "twilightforest:oak_drying_rack", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00020002", type: "advancement", advancement: "twilightforest:hedge", criterion: "" }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C00030001"
+			icon: { id: "minecraft:iron_pickaxe" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00030003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00030004", type: "item", item: { id: "twilightforest:liveroot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00030002", type: "advancement", advancement: "twilightforest:hill1", criterion: "" }
+			]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE29C00040001"
+			icon: { id: "minecraft:tnt" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00040003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00040004", type: "item", item: { id: "twilightforest:ironwood_ingot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00040002", type: "advancement", advancement: "twilightforest:hill2", criterion: "" }
+			]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE29C00050001"
+			icon: { id: "minecraft:ghast_tear" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00050003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE29C00050004", type: "item", item: { id: "twilightforest:ore_magnet", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00050002", type: "advancement", advancement: "twilightforest:hill3", criterion: "" }
+			]
+			x: 0.0d
+			y: -16.0d
+		}
+		{
+			id: "544DE29C00060001"
+			icon: { id: "twilightforest:naga_chestplate" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00060003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00060004", type: "item", item: { id: "twilightforest:tanned_leather", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00060002", type: "advancement", advancement: "twilightforest:naga_armors", criterion: "" }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C00070001"
+			icon: { id: "twilightforest:fortification_scepter" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00070003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE29C00070004", type: "item", item: { id: "twilightforest:greater_potion_flask", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00070002", type: "advancement", advancement: "twilightforest:lich_scepters", criterion: "" }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C00080001"
+			icon: { id: "twilightforest:maze_map" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00080003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00080004", type: "item", item: { id: "twilightforest:red_thread", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00080002", type: "advancement", advancement: "twilightforest:maze_map", criterion: "" }
+			]
+			x: 16.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE29C00090001"
+			icon: { id: "twilightforest:ore_map" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00090003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE29C00090004", type: "item", item: { id: "twilightforest:ore_meter", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00090002", type: "advancement", advancement: "twilightforest:ore_map", criterion: "" }
+			]
+			x: 16.0d
+			y: -16.0d
+		}
+		{
+			id: "544DE29C000A0001"
+			icon: { id: "twilightforest:mazebreaker_pickaxe" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C000A0003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE29C000A0004", type: "item", item: { id: "twilightforest:steeleaf_ingot", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C000A0002", type: "advancement", advancement: "twilightforest:mazebreaker", criterion: "" }
+			]
+			x: 20.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE29C000B0001"
+			icon: { id: "twilightforest:trophy_pedestal" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C000B0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C000B0004", type: "item", item: { id: "twilightforest:firefly_jar", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C000B0002", type: "advancement", advancement: "twilightforest:progress_trophy_pedestal", criterion: "" }
+			]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C000C0001"
+			icon: { id: "twilightforest:ghast_trap" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C000C0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C000C0004", type: "item", item: { id: "twilightforest:towerwood", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C000C0002", type: "advancement", advancement: "twilightforest:ghast_trap", criterion: "" }
+			]
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE29C000D0001"
+			icon: { id: "twilightforest:experiment_115" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C000D0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C000D0004", type: "item", item: { id: "twilightforest:raspberry", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C000D0002", type: "advancement", advancement: "twilightforest:experiment_115", criterion: "" }
+			]
+			x: 24.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C000E0001"
+			icon: { id: "minecraft:redstone" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C000E0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C000E0004", type: "item", item: { id: "twilightforest:berry_medley", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C000E0002", type: "advancement", advancement: "twilightforest:experiment_115_self_replenishing", criterion: "" }
+			]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C000F0001"
+			icon: { id: "twilightforest:arctic_helmet" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C000F0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C000F0004", type: "item", item: { id: "twilightforest:arctic_fur", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C000F0002", type: "advancement", advancement: "twilightforest:arctic_armor_dyed", criterion: "" }
+			]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE29C00100001"
+			icon: { id: "twilightforest:glass_sword" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00100003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00100004", type: "item", item: { id: "twilightforest:ice_bomb", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00100002", type: "advancement", advancement: "twilightforest:break_glass_sword", criterion: "" }
+			]
+			x: 24.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE29C00110001"
+			icon: { id: "twilightforest:uberous_soil" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00110003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00110004", type: "item", item: { id: "twilightforest:giant_leaves", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00110002", type: "advancement", advancement: "twilightforest:beanstalk", criterion: "" }
+			]
+			x: 32.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C00120001"
+			icon: { id: "twilightforest:giant_sword" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00120003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE29C00120004", type: "item", item: { id: "twilightforest:giant_cobblestone", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00120002", type: "advancement", advancement: "twilightforest:giants", criterion: "" }
+			]
+			x: 36.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C00130001"
+			icon: { id: "twilightforest:giant_pickaxe" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00130003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE29C00130004", type: "item", item: { id: "twilightforest:giant_log", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00130002", type: "item", item: { id: "twilightforest:giant_pickaxe", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 40.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C00140001"
+			icon: { id: "twilightforest:lamp_of_cinders" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00140003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE29C00140004", type: "item", item: { id: "twilightforest:charm_of_life_1", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00140002", type: "advancement", advancement: "twilightforest:progression_end", criterion: "" }
+			]
+			x: 44.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE29C00150001"
+			icon: { id: "twilightforest:knightmetal_ring" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00150003", type: "xp", xp: 25, team_reward: false }
+				{ id: "544DE29C00150004", type: "item", item: { id: "twilightforest:keepsake_casket", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00150002", type: "advancement", advancement: "twilight_forest_final_boss:no_stone_left_unturned", criterion: "" }
+			]
+			x: 52.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE29C00160001"
+			icon: { id: "twilightforest:quest_ram_trophy" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00160003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE29C00160004", type: "item", item: { id: "twilightforest:transformation_powder", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00160002", type: "advancement", advancement: "twilightforest:quest_ram", criterion: "" }
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE29C00170001"
+			icon: { id: "twilightforest:travellers_goggles" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00170003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00170004", type: "item", item: { id: "twilightforest:red_thread", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00170002", type: "advancement", advancement: "twilightforest:craft_travellers_gear", criterion: "" }
+			]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE29C00180001"
+			icon: { id: "twilightforest:red_thread" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00180003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00180004", type: "item", item: { id: "twilightforest:tannin", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00180002", type: "advancement", advancement: "twilightforest:modify_travellers_gear", criterion: "" }
+			]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE29C00190001"
+			icon: { id: "twilightforest:trollsteinn" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C00190003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C00190004", type: "item", item: { id: "twilightforest:meef_jerky", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C00190002", type: "advancement", advancement: "twilightforest:troll", criterion: "" }
+			]
+			x: 28.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE29C001A0001"
+			icon: { id: "twilightforest:charm_of_keeping_1" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C001A0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C001A0004", type: "item", item: { id: "twilightforest:mason_jar", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C001A0002", type: "item", item: { id: "twilightforest:charm_of_keeping_1", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE29C001B0001"
+			icon: { id: "twilightforest:block_and_chain" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C001B0003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE29C001B0004", type: "item", item: { id: "twilightforest:armor_shard_cluster", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C001B0002", type: "item", item: { id: "twilightforest:block_and_chain", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE29C001C0001"
+			icon: { id: "twilightforest:sorting_sapling" }
+			optional: true
+			rewards: [
+				{ id: "544DE29C001C0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE29C001C0004", type: "item", item: { id: "twilightforest:firefly", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE29C001C0002", type: "checkmark" }
+			]
+			x: -4.0d
+			y: -4.0d
 		}
 	]
 }

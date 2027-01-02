@@ -3,7 +3,7 @@
   "source": "scripts/rebuild_quest_ui.py",
   "source_of_titles": "manifest/quest_content.json and manifest/quest_content_resolved.json",
   "notes": "Stable signed IDs and authored quest positions. Client rendering pending.",
-  "quest_count": 1426,
+  "quest_count": 1454,
   "chapters": 75,
   "positions": [
     {
@@ -10108,7 +10108,7 @@
       "quest_id": "544D8C1003000003",
       "chapter": "The Twilight Forest",
       "position": [
-        4,
+        8,
         0
       ],
       "authored": true
@@ -10117,7 +10117,7 @@
       "quest_id": "544D8C1003000004",
       "chapter": "The Twilight Forest",
       "position": [
-        8,
+        12,
         0
       ],
       "authored": true
@@ -10126,7 +10126,7 @@
       "quest_id": "544D8C1003000005",
       "chapter": "The Twilight Forest",
       "position": [
-        4,
+        0,
         -4
       ],
       "authored": true
@@ -10135,8 +10135,8 @@
       "quest_id": "544D8C1003000006",
       "chapter": "The Twilight Forest",
       "position": [
-        12,
-        -4
+        16,
+        -8
       ],
       "authored": true
     },
@@ -10144,49 +10144,13 @@
       "quest_id": "544D8C1003000007",
       "chapter": "The Twilight Forest",
       "position": [
-        16,
-        -4
+        24,
+        -8
       ],
       "authored": true
     },
     {
       "quest_id": "544D8C1003000008",
-      "chapter": "The Twilight Forest",
-      "position": [
-        12,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D8C1003000009",
-      "chapter": "The Twilight Forest",
-      "position": [
-        16,
-        0
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D8C100300000A",
-      "chapter": "The Twilight Forest",
-      "position": [
-        12,
-        4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D8C100300000B",
-      "chapter": "The Twilight Forest",
-      "position": [
-        16,
-        4
-      ],
-      "authored": true
-    },
-    {
-      "quest_id": "544D8C100300000C",
       "chapter": "The Twilight Forest",
       "position": [
         20,
@@ -10195,7 +10159,7 @@
       "authored": true
     },
     {
-      "quest_id": "544D8C100300000D",
+      "quest_id": "544D8C1003000009",
       "chapter": "The Twilight Forest",
       "position": [
         24,
@@ -10204,7 +10168,25 @@
       "authored": true
     },
     {
-      "quest_id": "544D8C100300000E",
+      "quest_id": "544D8C100300000A",
+      "chapter": "The Twilight Forest",
+      "position": [
+        16,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000B",
+      "chapter": "The Twilight Forest",
+      "position": [
+        24,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000C",
       "chapter": "The Twilight Forest",
       "position": [
         28,
@@ -10213,10 +10195,28 @@
       "authored": true
     },
     {
+      "quest_id": "544D8C100300000D",
+      "chapter": "The Twilight Forest",
+      "position": [
+        40,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544D8C100300000E",
+      "chapter": "The Twilight Forest",
+      "position": [
+        48,
+        0
+      ],
+      "authored": true
+    },
+    {
       "quest_id": "544D8C100300000F",
       "chapter": "The Twilight Forest",
       "position": [
-        32,
+        52,
         0
       ],
       "authored": true
@@ -10225,7 +10225,7 @@
       "quest_id": "544D8C1003000010",
       "chapter": "The Twilight Forest",
       "position": [
-        0,
+        4,
         4
       ],
       "authored": true
@@ -10234,8 +10234,260 @@
       "quest_id": "544D8C1003000011",
       "chapter": "The Twilight Forest",
       "position": [
-        4,
+        0,
         4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00010001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        4,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00020001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        4,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00030001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0,
+        -8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00040001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0,
+        -12
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00050001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        0,
+        -16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00060001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        8,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00070001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        12,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00080001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        16,
+        -12
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00090001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        16,
+        -16
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C000A0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        20,
+        -12
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C000B0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        16,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C000C0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        24,
+        4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C000D0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        24,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C000E0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        20,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C000F0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        16,
+        12
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00100001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        24,
+        12
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00110001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        32,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00120001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        36,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00130001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        40,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00140001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        44,
+        4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00150001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        52,
+        4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00160001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        -8,
+        0
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00170001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        -4,
+        4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00180001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        -4,
+        8
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C00190001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        28,
+        -4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C001A0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        8,
+        4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C001B0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        20,
+        4
+      ],
+      "authored": true
+    },
+    {
+      "quest_id": "544DE29C001C0001",
+      "chapter": "The Twilight Forest",
+      "position": [
+        -4,
+        -4
       ],
       "authored": true
     },
