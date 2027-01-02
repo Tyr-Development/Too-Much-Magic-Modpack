@@ -241,7 +241,7 @@ def main() -> None:
                and all(c["category"] == group["name"] for c in members), "Group membership drift")
     chapter_counts = {
         **walkthrough_counts, "Information": 25, "Vanilla": 32, "Tips & Tricks": 35,
-        "Food & Cooking": 32, "Alcohol is Magic": 30, "Ars Nouveau": 49 + ars_delta,
+        "Food & Cooking": 32, "Alcohol is Magic": 47, "Ars Nouveau": 49 + ars_delta,
         "Paths and Transformations": 49, "Scriptor Magicae": scriptor_count, "Theurgy": 20,
         "Friendship is Magic": 21, "A Sufficiently Advanced Magic": 14, "Gateways to Eternity": 10,
         "Monster Hunting": 33, "Dungeons & Ruins": 10, "Inkbound": 18, "Comfy Living": 8,
