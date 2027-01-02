@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D302000400001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "skills_advancement"
@@ -6,54 +7,73 @@
 	icon: { id: "minecraft:target" }
 	id: "544D202000400000"
 	images: [
-		{ id: "564D507000700000", image: "#62C4F0", order: 1, x: 17.0000d, y: 2.0000d, width: 9.1969d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544D507000700000", hover: ["Open Check Path Compatibility"] },
-		{ id: "564DB10000000001", image: "#62C4F0", order: 1, x: 25.0000d, y: -10.0000d, width: 32.8138d, height: 0.15d, rotation: -74.0546d, position_locked: true, click_action: "open_quest:544DB10000000001", hover: ["Open The Monk Path"] },
-		{ id: "564DB10000000002", image: "#62C4F0", order: 1, x: 25.0000d, y: -6.0000d, width: 23.9337d, height: 0.15d, rotation: -68.1986d, position_locked: true, click_action: "open_quest:544DB10000000002", hover: ["Open The Hunter Path"] },
-		{ id: "564DB10000000003", image: "#62C4F0", order: 1, x: 25.0000d, y: -2.0000d, width: 15.5041d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544DB10000000003", hover: ["Open The Gilded Path"] },
-		{ id: "564DB10000000004", image: "#62C4F0", order: 1, x: 25.0000d, y: 1.0000d, width: 10.2967d, height: 0.15d, rotation: -36.8699d, position_locked: true, click_action: "open_quest:544DB10000000004", hover: ["Open Becoming a Vampire"] },
-		{ id: "564DB10000000005", image: "#62C4F0", order: 1, x: 33.0000d, y: -2.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000005", hover: ["Open Becoming a Werewolf"] },
-		{ id: "564DB10000000006", image: "#62C4F0", order: 1, x: 25.0000d, y: 6.0000d, width: 9.1969d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DB10000000006", hover: ["Open Becoming a Dragon"] },
-		{ id: "564DB1000000000A", image: "#62C4F0", order: 1, x: 33.0000d, y: 5.0000d, width: 10.2967d, height: 0.15d, rotation: -36.8699d, position_locked: true, click_action: "open_quest:544DB1000000000A", hover: ["Open The Dracolich"] },
-		{ id: "564DB10000000007", image: "#62C4F0", order: 1, x: 25.0000d, y: 11.0000d, width: 17.5402d, height: 0.15d, rotation: 60.2551d, position_locked: true, click_action: "open_quest:544DB10000000007", hover: ["Open Lichdom: Forbidden Magic"] },
-		{ id: "564DB10000000009", image: "#62C4F0", order: 1, x: 33.0000d, y: 18.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000009", hover: ["Open The Archlich"] },
-		{ id: "564DB10000000008", image: "#62C4F0", order: 1, x: 25.0000d, y: 13.0000d, width: 21.7664d, height: 0.15d, rotation: 66.0375d, position_locked: true, click_action: "open_quest:544DB10000000008", hover: ["Open Lichdom: Goety"] },
-		{ id: "564DE006000A0001", image: "#62C4F0", order: 1, x: 17.0000d, y: 19.0000d, width: 44.1632d, height: 0.15d, rotation: 78.1113d, position_locked: true, click_action: "open_quest:544DE006000A0001", hover: ["Open Newbie and Normie"] },
-		{ id: "564DE006000B0001", image: "#62C4F0", order: 1, x: 25.0000d, y: 38.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006000B0001", hover: ["Open Earn and Invest MXP"] },
-		{ id: "564DE006000C0001", image: "#62C4F0", order: 1, x: 33.0000d, y: 38.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006000C0001", hover: ["Open Changing Your Path"] },
-		{ id: "564DE006000D0001", image: "#62C4F0", order: 1, x: 25.0000d, y: 15.0000d, width: 26.1269d, height: 0.15d, rotation: 70.0169d, position_locked: true, click_action: "open_quest:544DE006000D0001", hover: ["Open Multiclassing"] },
-		{ id: "564DE006000E0001", image: "#62C4F0", order: 1, x: 33.0000d, y: 26.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006000E0001", hover: ["Open Dedicated Human"] },
-		{ id: "564DE006000F0001", image: "#62C4F0", order: 1, x: 33.0000d, y: -25.0000d, width: 8.4698d, height: 0.15d, rotation: -14.0362d, position_locked: true, click_action: "open_quest:544DE006000F0001", hover: ["Open Unlimited Monk"] },
-		{ id: "564DE00600100001", image: "#62C4F0", order: 1, x: 33.0000d, y: -17.0000d, width: 8.4698d, height: 0.15d, rotation: -14.0362d, position_locked: true, click_action: "open_quest:544DE00600100001", hover: ["Open Hunter Brewing"] },
-		{ id: "564DE00600110001", image: "#62C4F0", order: 1, x: 33.0000d, y: -15.0000d, width: 8.4698d, height: 0.15d, rotation: 14.0362d, position_locked: true, click_action: "open_quest:544DE00600110001", hover: ["Open Bare Zerker"] },
-		{ id: "564DE00600120001", image: "#62C4F0", order: 1, x: 41.0000d, y: -14.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600120001", hover: ["Open Rōnin"] },
-		{ id: "564DE00600130001", image: "#62C4F0", order: 1, x: 25.0000d, y: 18.0000d, width: 32.8138d, height: 0.15d, rotation: 74.0546d, position_locked: true, click_action: "open_quest:544DE00600130001", hover: ["Open Beastfriend"] },
-		{ id: "564DE00600140001", image: "#62C4F0", order: 1, x: 33.0000d, y: 32.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600140001", hover: ["Open Hearthkeeper"] },
-		{ id: "564DE00600150001", image: "#62C4F0", order: 1, x: 25.0000d, y: -36.0000d, width: 9.1969d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00600150001", hover: ["Open Scholar"] },
-		{ id: "564DE00600160001", image: "#62C4F0", order: 1, x: 33.0000d, y: -34.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600160001", hover: ["Open Comparative Magic"] },
-		{ id: "564DE00600170001", image: "#62C4F0", order: 1, x: 33.0000d, y: -9.0000d, width: 8.4698d, height: 0.15d, rotation: -14.0362d, position_locked: true, click_action: "open_quest:544DE00600170001", hover: ["Open Dwarf"] },
-		{ id: "564DE00600180001", image: "#62C4F0", order: 1, x: 41.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600180001", hover: ["Open Smith"] },
-		{ id: "564DE00600190001", image: "#62C4F0", order: 1, x: 49.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600190001", hover: ["Open Golem"] },
-		{ id: "564DE006001A0001", image: "#62C4F0", order: 1, x: 57.0000d, y: -10.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001A0001", hover: ["Open Fitting and Repairs"] },
-		{ id: "564DE006001B0001", image: "#62C4F0", order: 1, x: 41.0000d, y: 32.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001B0001", hover: ["Open Hearth Fae"] },
-		{ id: "564DE006001C0001", image: "#62C4F0", order: 1, x: 49.0000d, y: 31.0000d, width: 8.4698d, height: 0.15d, rotation: -14.0362d, position_locked: true, click_action: "open_quest:544DE006001C0001", hover: ["Open Pixie"] },
-		{ id: "564DE006001D0001", image: "#62C4F0", order: 1, x: 49.0000d, y: 33.0000d, width: 8.4698d, height: 0.15d, rotation: 14.0362d, position_locked: true, click_action: "open_quest:544DE006001D0001", hover: ["Open Dryad"] },
-		{ id: "564DE006001E0001", image: "#62C4F0", order: 1, x: 33.0000d, y: -7.0000d, width: 8.4698d, height: 0.15d, rotation: 14.0362d, position_locked: true, click_action: "open_quest:544DE006001E0001", hover: ["Open Sexy Demon"] },
-		{ id: "564DE006001F0001", image: "#62C4F0", order: 1, x: 41.0000d, y: -6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001F0001", hover: ["Open Spawn"] },
-		{ id: "564DE00600200001", image: "#62C4F0", order: 1, x: 57.0000d, y: 34.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600200001", hover: ["Open Sapient Slime"] },
-		{ id: "564DE00600210001", image: "#62C4F0", order: 1, x: 33.0000d, y: 7.0000d, width: 8.4698d, height: 0.15d, rotation: -14.0362d, position_locked: true, click_action: "open_quest:544DE00600210001", hover: ["Open Cave Dragon"] },
-		{ id: "564DE00600220001", image: "#62C4F0", order: 1, x: 33.0000d, y: 9.0000d, width: 8.4698d, height: 0.15d, rotation: 14.0362d, position_locked: true, click_action: "open_quest:544DE00600220001", hover: ["Open Sea Dragon"] },
-		{ id: "564DE00600230001", image: "#62C4F0", order: 1, x: 33.0000d, y: 11.0000d, width: 10.2967d, height: 0.15d, rotation: 36.8699d, position_locked: true, click_action: "open_quest:544DE00600230001", hover: ["Open Forest Dragon"] },
-		{ id: "564DE00600240001", image: "#62C4F0", order: 1, x: 41.0000d, y: 18.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600240001", hover: ["Open Hybrid Forms"] },
-		{ id: "564DE00600250001", image: "#62C4F0", order: 1, x: 49.0000d, y: 18.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600250001", hover: ["Open Greater Forms"] },
-		{ id: "564DE00600260001", image: "#62C4F0", order: 1, x: 41.0000d, y: 6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600260001", hover: ["Open A Second Lineage"] },
-		{ id: "564DE00600270001", image: "#62C4F0", order: 1, x: 49.0000d, y: 6.0000d, width: 8.2133d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600270001", hover: ["Open True Dragon"] },
-		{ id: "564DE00700060001", image: "#62C4F0", order: 1, x: 33.0000d, y: -23.0000d, width: 8.4698d, height: 0.15d, rotation: 14.0362d, position_locked: true, click_action: "open_quest:544DE00700060001", hover: ["Open Leap of Faith"] },
-		{ image: "tmm:textures/questpics/magic/background.png", x: 30.5d, y: -2.0d, width: 99.3d, height: 99.3d, rotation: 0.0d, position_locked: true },
-		{ image: "minecraft:textures/item/golden_apple.png", x: 0.0d, y: -45.0d, width: 2.4d, height: 2.4d, position_locked: true }
+		{ id: "564D507000700000", image: "#62C4F0", order: 1, x: 2.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D507000700000", hover: ["Open Check Path Compatibility"] },
+		{ id: "564DE006000A0001", image: "#62C4F0", order: 1, x: 0.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE006000A0001", hover: ["Open Newbie and Normie"] },
+		{ id: "564DE006000B0001", image: "#62C4F0", order: 1, x: 0.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE006000B0001", hover: ["Open Earn and Invest MXP"] },
+		{ id: "564DE006000C0001", image: "#62C4F0", order: 1, x: 0.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE006000C0001", hover: ["Open Changing Your Path"] },
+		{ id: "564DE006000D0001", image: "#62C4F0", order: 1, x: 6.0000d, y: -4.0000d, width: 9.1969d, height: 0.15d, rotation: -63.4349d, position_locked: true, click_action: "open_quest:544DE006000D0001", hover: ["Open Multiclassing"] },
+		{ id: "564DE006000E0001", image: "#62C4F0", order: 1, x: 8.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE006000E0001", hover: ["Open Dedicated Human"] },
+		{ id: "564DB10000000001", image: "#62C4F0", order: 1, x: 10.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000001", hover: ["Open The Monk Path"] },
+		{ id: "564DE00600150001", image: "#62C4F0", order: 1, x: 14.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600150001", hover: ["Open Scholar"] },
+		{ id: "564DB10000000002", image: "#62C4F0", order: 1, x: 18.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000002", hover: ["Open The Hunter Path"] },
+		{ id: "564DE00600100001", image: "#62C4F0", order: 1, x: 20.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00600100001", hover: ["Open Hunter Brewing"] },
+		{ id: "564DE006000F0001", image: "#62C4F0", order: 1, x: 12.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE006000F0001", hover: ["Open Unlimited Monk"] },
+		{ id: "564DE00700060001", image: "#62C4F0", order: 1, x: 12.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00700060001", hover: ["Open Leap of Faith"] },
+		{ id: "564DE00600160001", image: "#62C4F0", order: 1, x: 16.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00600160001", hover: ["Open Comparative Magic"] },
+		{ id: "564DE00600110001", image: "#62C4F0", order: 1, x: 20.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00600110001", hover: ["Open Bare Zerker"] },
+		{ id: "564DE00600120001", image: "#62C4F0", order: 1, x: 22.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600120001", hover: ["Open Rōnin"] },
+		{ id: "564DB10000000003", image: "#62C4F0", order: 1, x: 6.0000d, y: -2.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544DB10000000003", hover: ["Open The Gilded Path"] },
+		{ id: "564DE00600170001", image: "#62C4F0", order: 1, x: 10.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600170001", hover: ["Open Dwarf"] },
+		{ id: "564DE00600180001", image: "#62C4F0", order: 1, x: 14.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600180001", hover: ["Open Smith"] },
+		{ id: "564DE00600190001", image: "#62C4F0", order: 1, x: 18.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600190001", hover: ["Open Golem"] },
+		{ id: "564DE006001A0001", image: "#62C4F0", order: 1, x: 22.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001A0001", hover: ["Open Fitting and Repairs"] },
+		{ id: "564DE006001E0001", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001E0001", hover: ["Open Sexy Demon"] },
+		{ id: "564DE006001F0001", image: "#62C4F0", order: 1, x: 10.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001F0001", hover: ["Open Spawn"] },
+		{ id: "564DE00600240001", image: "#62C4F0", order: 1, x: 16.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00600240001", hover: ["Open Hybrid Forms"] },
+		{ id: "564DE00600250001", image: "#62C4F0", order: 1, x: 18.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600250001", hover: ["Open Greater Forms"] },
+		{ id: "564DE00600130001", image: "#62C4F0", order: 1, x: 6.0000d, y: 2.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE00600130001", hover: ["Open Beastfriend"] },
+		{ id: "564DE00600140001", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600140001", hover: ["Open Hearthkeeper"] },
+		{ id: "564DE006001B0001", image: "#62C4F0", order: 1, x: 14.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001B0001", hover: ["Open Hearth Fae"] },
+		{ id: "564DE006001C0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE006001C0001", hover: ["Open Pixie"] },
+		{ id: "564DE006001D0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 6.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE006001D0001", hover: ["Open Dryad"] },
+		{ id: "564DE00600200001", image: "#62C4F0", order: 1, x: 22.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600200001", hover: ["Open Sapient Slime"] },
+		{ id: "564DB10000000004", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 9.1969d, height: 0.15d, rotation: 63.4349d, position_locked: true, click_action: "open_quest:544DB10000000004", hover: ["Open Becoming a Vampire"] },
+		{ id: "564DB10000000005", image: "#62C4F0", order: 1, x: 10.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000005", hover: ["Open Becoming a Werewolf"] },
+		{ id: "564DB10000000006", image: "#62C4F0", order: 1, x: 4.0000d, y: 6.0000d, width: 12.8800d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DB10000000006", hover: ["Open Becoming a Dragon"] },
+		{ id: "564DB1000000000A", image: "#62C4F0", order: 1, x: 4.0000d, y: 14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DB1000000000A", hover: ["Open The Dracolich"] },
+		{ id: "564DB10000000007", image: "#62C4F0", order: 1, x: 2.0000d, y: 18.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544DB10000000007", hover: ["Open Lichdom: Forbidden Magic"] },
+		{ id: "564DB10000000009", image: "#62C4F0", order: 1, x: -2.0000d, y: 22.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544DB10000000009", hover: ["Open The Archlich"] },
+		{ id: "564DB10000000008", image: "#62C4F0", order: 1, x: 0.0000d, y: 22.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DB10000000008", hover: ["Open Lichdom: Goety"] },
+		{ id: "564DE00600210001", image: "#62C4F0", order: 1, x: 6.0000d, y: 14.0000d, width: 5.0654d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544DE00600210001", hover: ["Open Cave Dragon"] },
+		{ id: "564DE00600260001", image: "#62C4F0", order: 1, x: 10.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600260001", hover: ["Open A Second Lineage"] },
+		{ id: "564DE00600270001", image: "#62C4F0", order: 1, x: 14.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00600270001", hover: ["Open True Dragon"] },
+		{ id: "564DE00600220001", image: "#62C4F0", order: 1, x: 6.0000d, y: 16.0000d, width: 9.1969d, height: 0.15d, rotation: 63.4349d, position_locked: true, click_action: "open_quest:544DE00600220001", hover: ["Open Sea Dragon"] },
+		{ id: "564DE00600230001", image: "#62C4F0", order: 1, x: 6.0000d, y: 18.0000d, width: 13.5832d, height: 0.15d, rotation: 71.5651d, position_locked: true, click_action: "open_quest:544DE00600230001", hover: ["Open Forest Dragon"] },
+		{ id: "5855309000100001", image: "#62C4F0", order: 1, x: -2.0000d, y: 6.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D309000100001", hover: ["Open Graduation"] },
+		{ id: "5855505000200000", image: "#62C4F0", order: 1, x: 16.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D505000200000", hover: ["Open Install an Enchanting Table"] },
+		{ id: "5855505000400000", image: "#62C4F0", order: 1, x: 22.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D505000400000", hover: ["Open Build a Brewing Stand"] },
+		{ id: "5855000000000006", image: "#62C4F0", order: 1, x: 26.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:21C1000000000006", hover: ["Open First Brew: Beer"] },
+		{ id: "58557C1603000011", image: "#62C4F0", order: 1, x: 8.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C1603000011", hover: ["Open A Guest Named Elle"] },
+		{ id: "58557C1603000014", image: "#62C4F0", order: 1, x: 12.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C1603000014", hover: ["Open A Different Moon"] },
+		{ id: "58557C160300000F", image: "#62C4F0", order: 1, x: -2.0000d, y: 20.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D7C160300000F", hover: ["Open A Vessel With a Name"] },
+		{ id: "58557C070300000F", image: "#62C4F0", order: 1, x: 0.0000d, y: 26.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C070300000F", hover: ["Open Your Soul Has an Address"] },
+		{ id: "5855303000F00001", image: "#62C4F0", order: 1, x: 16.0000d, y: -18.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D303000F00001", hover: ["Open What the Grass Conceals"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 12.0d, y: 4.0d, width: 58.0d, height: 58.0d, rotation: 0.0d, position_locked: true },
+		{ image: "minecraft:textures/item/golden_apple.png", x: -4.0d, y: -16.0d, width: 2.4d, height: 2.4d, position_locked: true }
 	]
 	order_index: 2
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5755309000100001", linked_quest: "544D309000100001", x: -4.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5755505000200000", linked_quest: "544D505000200000", x: 16.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5755505000400000", linked_quest: "544D505000400000", x: 24.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5755000000000006", linked_quest: "21C1000000000006", x: 28.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57557C1603000011", linked_quest: "544D7C1603000011", x: 8.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57557C1603000014", linked_quest: "544D7C1603000014", x: 12.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57557C160300000F", linked_quest: "544D7C160300000F", x: -4.0d, y: 20.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57557C070300000F", linked_quest: "544D7C070300000F", x: 0.0d, y: 28.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5755303000F00001", linked_quest: "544D303000F00001", x: 16.0d, y: -20.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D507000100000"
@@ -67,7 +87,7 @@
 			tasks: [
 				{ id: "544D807000100000", type: "checkmark" }
 			]
-			x: 13.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -82,8 +102,8 @@
 			tasks: [
 				{ id: "544D807000200000", type: "checkmark" }
 			]
-			x: 21.0d
-			y: -38.0d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			id: "544D507000300000"
@@ -97,8 +117,8 @@
 			tasks: [
 				{ id: "544D807000300000", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -42.0d
+			x: -4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D507000400000"
@@ -112,8 +132,8 @@
 			tasks: [
 				{ id: "544D807000400000", type: "checkmark" }
 			]
-			x: 21.0d
-			y: -30.0d
+			x: -4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D507000500000"
@@ -127,8 +147,8 @@
 			tasks: [
 				{ id: "544D807000500000", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -38.0d
+			x: 0.0d
+			y: -8.0d
 		}
 		{
 			id: "544D507000600000"
@@ -142,8 +162,8 @@
 			tasks: [
 				{ id: "544D807000600000", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -42.0d
+			x: -4.0d
+			y: -12.0d
 		}
 		{
 			id: "544D507000700000"
@@ -156,8 +176,8 @@
 			tasks: [
 				{ id: "544D807000700000", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 4.0d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			id: "544DB10000000001"
@@ -170,8 +190,8 @@
 			tasks: [
 				{ id: "544DB20000000001", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -24.0d
+			x: 12.0d
+			y: -12.0d
 		}
 		{
 			id: "544DB10000000002"
@@ -184,8 +204,8 @@
 			tasks: [
 				{ id: "544DB20000000002", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -16.0d
+			x: 20.0d
+			y: -12.0d
 		}
 		{
 			id: "544DB10000000003"
@@ -198,8 +218,8 @@
 			tasks: [
 				{ id: "544DB20000000003", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -8.0d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			id: "544DB10000000004"
@@ -212,8 +232,8 @@
 			tasks: [
 				{ id: "544DB20000000004", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -2.0d
+			x: 8.0d
+			y: 8.0d
 		}
 		{
 			id: "544DB10000000005"
@@ -226,8 +246,8 @@
 			tasks: [
 				{ id: "544DB20000000005", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -2.0d
+			x: 12.0d
+			y: 8.0d
 		}
 		{
 			id: "544DB10000000006"
@@ -240,8 +260,8 @@
 			tasks: [
 				{ id: "544DB20000000006", type: "checkmark" }
 			]
-			x: 29.0d
-			y: 8.0d
+			x: 4.0d
+			y: 12.0d
 		}
 		{
 			id: "544DB10000000007"
@@ -254,8 +274,8 @@
 			tasks: [
 				{ id: "544DB20000000007", type: "checkmark" }
 			]
-			x: 29.0d
-			y: 18.0d
+			x: 0.0d
+			y: 20.0d
 		}
 		{
 			id: "544DB10000000008"
@@ -268,8 +288,8 @@
 			tasks: [
 				{ id: "544DB20000000008", type: "checkmark" }
 			]
-			x: 29.0d
-			y: 22.0d
+			x: 0.0d
+			y: 24.0d
 		}
 		{
 			id: "544DB10000000009"
@@ -282,8 +302,8 @@
 			tasks: [
 				{ id: "544DB20000000009", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 18.0d
+			x: -4.0d
+			y: 24.0d
 		}
 		{
 			id: "544DB1000000000A"
@@ -296,8 +316,8 @@
 			tasks: [
 				{ id: "544DB2000000000A", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 2.0d
+			x: 4.0d
+			y: 16.0d
 		}
 		{
 			id: "544D302000400001"
@@ -311,7 +331,7 @@
 			tasks: [
 				{ id: "544D402000400001", type: "checkmark" }
 			]
-			x: 0.0d
+			x: -4.0d
 			y: 0.0d
 		}
 		{
@@ -325,8 +345,8 @@
 			tasks: [
 				{ id: "544DE006000A0002", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 38.0d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			id: "544DE006000B0001"
@@ -339,8 +359,8 @@
 			tasks: [
 				{ id: "544DE006000B0002", type: "checkmark" }
 			]
-			x: 29.0d
-			y: 38.0d
+			x: 0.0d
+			y: 8.0d
 		}
 		{
 			id: "544DE006000C0001"
@@ -353,8 +373,8 @@
 			tasks: [
 				{ id: "544DE006000C0002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 38.0d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			id: "544DE006000D0001"
@@ -367,8 +387,8 @@
 			tasks: [
 				{ id: "544DE006000D0002", type: "checkmark" }
 			]
-			x: 29.0d
-			y: 26.0d
+			x: 8.0d
+			y: -8.0d
 		}
 		{
 			id: "544DE006000E0001"
@@ -381,8 +401,8 @@
 			tasks: [
 				{ id: "544DE006000E0002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 26.0d
+			x: 8.0d
+			y: -12.0d
 		}
 		{
 			id: "544DE006000F0001"
@@ -395,8 +415,8 @@
 			tasks: [
 				{ id: "544DE006000F0002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -26.0d
+			x: 12.0d
+			y: -16.0d
 		}
 		{
 			id: "544DE00600100001"
@@ -409,8 +429,8 @@
 			tasks: [
 				{ id: "544DE00600100002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -18.0d
+			x: 20.0d
+			y: -16.0d
 		}
 		{
 			id: "544DE00600110001"
@@ -423,8 +443,8 @@
 			tasks: [
 				{ id: "544DE00600110002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -14.0d
+			x: 20.0d
+			y: -8.0d
 		}
 		{
 			id: "544DE00600120001"
@@ -437,8 +457,8 @@
 			tasks: [
 				{ id: "544DE00600120002", type: "checkmark" }
 			]
-			x: 45.0d
-			y: -14.0d
+			x: 24.0d
+			y: -8.0d
 		}
 		{
 			id: "544DE00600130001"
@@ -451,8 +471,8 @@
 			tasks: [
 				{ id: "544DE00600130002", type: "checkmark" }
 			]
-			x: 29.0d
-			y: 32.0d
+			x: 8.0d
+			y: 4.0d
 		}
 		{
 			id: "544DE00600140001"
@@ -465,8 +485,8 @@
 			tasks: [
 				{ id: "544DE00600140002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 32.0d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			id: "544DE00600150001"
@@ -479,8 +499,8 @@
 			tasks: [
 				{ id: "544DE00600150002", type: "checkmark" }
 			]
-			x: 29.0d
-			y: -34.0d
+			x: 16.0d
+			y: -12.0d
 		}
 		{
 			id: "544DE00600160001"
@@ -493,8 +513,8 @@
 			tasks: [
 				{ id: "544DE00600160002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -34.0d
+			x: 16.0d
+			y: -16.0d
 		}
 		{
 			id: "544DE00600170001"
@@ -507,8 +527,8 @@
 			tasks: [
 				{ id: "544DE00600170002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -10.0d
+			x: 12.0d
+			y: -4.0d
 		}
 		{
 			id: "544DE00600180001"
@@ -521,8 +541,8 @@
 			tasks: [
 				{ id: "544DE00600180002", type: "checkmark" }
 			]
-			x: 45.0d
-			y: -10.0d
+			x: 16.0d
+			y: -4.0d
 		}
 		{
 			id: "544DE00600190001"
@@ -535,8 +555,8 @@
 			tasks: [
 				{ id: "544DE00600190002", type: "checkmark" }
 			]
-			x: 53.0d
-			y: -10.0d
+			x: 20.0d
+			y: -4.0d
 		}
 		{
 			id: "544DE006001A0001"
@@ -549,8 +569,8 @@
 			tasks: [
 				{ id: "544DE006001A0002", type: "checkmark" }
 			]
-			x: 61.0d
-			y: -10.0d
+			x: 24.0d
+			y: -4.0d
 		}
 		{
 			id: "544DE006001B0001"
@@ -563,8 +583,8 @@
 			tasks: [
 				{ id: "544DE006001B0002", type: "checkmark" }
 			]
-			x: 45.0d
-			y: 32.0d
+			x: 16.0d
+			y: 4.0d
 		}
 		{
 			id: "544DE006001C0001"
@@ -577,8 +597,8 @@
 			tasks: [
 				{ id: "544DE006001C0002", type: "checkmark" }
 			]
-			x: 53.0d
-			y: 30.0d
+			x: 20.0d
+			y: 4.0d
 		}
 		{
 			id: "544DE006001D0001"
@@ -591,8 +611,8 @@
 			tasks: [
 				{ id: "544DE006001D0002", type: "checkmark" }
 			]
-			x: 53.0d
-			y: 34.0d
+			x: 20.0d
+			y: 8.0d
 		}
 		{
 			id: "544DE006001E0001"
@@ -605,8 +625,8 @@
 			tasks: [
 				{ id: "544DE006001E0002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -6.0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			id: "544DE006001F0001"
@@ -619,8 +639,8 @@
 			tasks: [
 				{ id: "544DE006001F0002", type: "checkmark" }
 			]
-			x: 45.0d
-			y: -6.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			id: "544DE00600200001"
@@ -633,8 +653,8 @@
 			tasks: [
 				{ id: "544DE00600200002", type: "checkmark" }
 			]
-			x: 61.0d
-			y: 34.0d
+			x: 24.0d
+			y: 8.0d
 		}
 		{
 			id: "544DE00600210001"
@@ -647,8 +667,8 @@
 			tasks: [
 				{ id: "544DE00600210002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 6.0d
+			x: 8.0d
+			y: 16.0d
 		}
 		{
 			id: "544DE00600220001"
@@ -661,8 +681,8 @@
 			tasks: [
 				{ id: "544DE00600220002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 10.0d
+			x: 8.0d
+			y: 20.0d
 		}
 		{
 			id: "544DE00600230001"
@@ -675,8 +695,8 @@
 			tasks: [
 				{ id: "544DE00600230002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: 14.0d
+			x: 8.0d
+			y: 24.0d
 		}
 		{
 			id: "544DE00600240001"
@@ -689,8 +709,8 @@
 			tasks: [
 				{ id: "544DE00600240002", type: "checkmark" }
 			]
-			x: 45.0d
-			y: 18.0d
+			x: 16.0d
+			y: 0.0d
 		}
 		{
 			id: "544DE00600250001"
@@ -703,8 +723,8 @@
 			tasks: [
 				{ id: "544DE00600250002", type: "checkmark" }
 			]
-			x: 53.0d
-			y: 18.0d
+			x: 20.0d
+			y: 0.0d
 		}
 		{
 			id: "544DE00600260001"
@@ -717,8 +737,8 @@
 			tasks: [
 				{ id: "544DE00600260002", type: "checkmark" }
 			]
-			x: 45.0d
-			y: 6.0d
+			x: 12.0d
+			y: 16.0d
 		}
 		{
 			id: "544DE00600270001"
@@ -731,8 +751,8 @@
 			tasks: [
 				{ id: "544DE00600270002", type: "checkmark" }
 			]
-			x: 53.0d
-			y: 6.0d
+			x: 16.0d
+			y: 16.0d
 		}
 		{
 			id: "544DE00700060001"
@@ -745,8 +765,8 @@
 			tasks: [
 				{ id: "544DE00700060002", type: "checkmark" }
 			]
-			x: 37.0d
-			y: -22.0d
+			x: 12.0d
+			y: -8.0d
 		}
 	]
 }

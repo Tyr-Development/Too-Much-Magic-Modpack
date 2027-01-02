@@ -425,6 +425,41 @@ class QuestRoutes(unittest.TestCase):
         self.assertEqual(self.parents[ids["Seven Places"]], [ids["Reconstruct a Treasure"]])
         self.assertEqual(self.parents[ids["What the Cube Cost"]], [ids["Six Different Answers"]])
 
+    def test_three_professions_are_a_readable_plan_in_order(self):
+        name = "Paths and Transformations"
+        _, text, points, _, guides = self.maps[name]
+        ids = {self.titles[q]: q for q in points}
+        self.assertIn(f'autofocus_id: "{ids["Where Your Experience Goes"]}"', text)
+        for path in (("Check Path Compatibility", "Multiclassing", "Dedicated Human",
+                      "The Monk Path", "Scholar", "The Hunter Path", "Hunter Brewing"),
+                     ("The Monk Path", "Unlimited Monk"),
+                     ("Scholar", "Comparative Magic", "What the Grass Conceals"),
+                     ("Scholar", "Install an Enchanting Table"),
+                     ("The Hunter Path", "Build a Brewing Stand")):
+            for a, b in pairwise(path):
+                self.assertIn((ids[a], ids[b]), guides)
+        for row in manifest("quest_content_resolved")["quests"]:
+            if row["chapter"] == name:
+                self.assertEqual(row["criterion"], {"type": "checkmark"})
+                self.assertTrue(row["optional"])
+                self.assertNotIn('type: "command"', self.blocks[row["quest_id"]])
+
+    def test_paths_hand_off_to_rite_and_recovery_instructions(self):
+        _, _, _, _, guides = self.maps["Paths and Transformations"]
+        links = {(self.titles[a], self.titles[b]) for a, b in guides}
+        for edge in [("Newbie and Normie", "Graduation"), ("Rōnin", "First Brew: Beer"),
+                     ("Becoming a Vampire", "A Guest Named Elle"),
+                     ("Becoming a Werewolf", "A Different Moon"),
+                     ("Lichdom: Forbidden Magic", "A Vessel With a Name"),
+                     ("Lichdom: Goety", "Your Soul Has an Address")]:
+            self.assertIn(edge, links)
+        lessons = {q["title"]: q["description"] for q in manifest("quest_content")["quests"]
+                   if q["chapter"] == "Paths and Transformations"}
+        for title, clue in [("The Monk Path", "Deep Breath"), ("The Hunter Path", "No free profession slot"),
+                            ("Scholar", "Brushings"), ("Scholar", "Purification"),
+                            ("Unlimited Monk", "before finishing Classic")]:
+            self.assertIn(clue, lessons[title])
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):
