@@ -28114,7 +28114,7 @@
     },
     {
       "chapter": "Alcohol is Magic",
-      "title": "A Proper Cup",
+      "title": "An Iron Tea Kettle",
       "criterion": {
         "type": "item",
         "id": "herbalbrews:tea_kettle",
@@ -28122,8 +28122,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:blaze_powder",
-        "count": 2
+        "item": "minecraft:bucket",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -28142,8 +28142,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "minecraft:sugar",
-        "count": 4
+        "item": "minecraft:glass",
+        "count": 6
       },
       "depends": null,
       "optional": true,
@@ -28191,6 +28191,331 @@
       "task_id": "544DE005002A0002",
       "xp_reward_id": "544DE005002A0003",
       "item_reward_id": "544DE005002A0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Tea at the Market",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/find_tea_blossom"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:bone_meal",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00010001",
+      "task_id": "544DE30C00010002",
+      "xp_reward_id": "544DE30C00010003",
+      "item_reward_id": "544DE30C00010004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "The First Green Leaf",
+      "criterion": {
+        "type": "item",
+        "id": "herbalbrews:green_tea_leaf",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:oak_sign",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00020001",
+      "task_id": "544DE30C00020002",
+      "xp_reward_id": "544DE30C00020003",
+      "item_reward_id": "544DE30C00020004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "A Block for the Drying Yard",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/let_it_dry"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:iron_nugget",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00030001",
+      "task_id": "544DE30C00030002",
+      "xp_reward_id": "544DE30C00030003",
+      "item_reward_id": "544DE30C00030004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "An Empty Stove",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/place_stove"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:stick",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00040001",
+      "task_id": "544DE30C00040002",
+      "xp_reward_id": "544DE30C00040003",
+      "item_reward_id": "544DE30C00040004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Watch the Two Gauges",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/place_tea_kettle"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blaze_powder",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00050001",
+      "task_id": "544DE30C00050002",
+      "xp_reward_id": "544DE30C00050003",
+      "item_reward_id": "544DE30C00050004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Green Tea on the Counter",
+      "criterion": {
+        "type": "item",
+        "id": "herbalbrews:green_tea",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:glass_pane",
+        "count": 7
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00060001",
+      "task_id": "544DE30C00060002",
+      "xp_reward_id": "544DE30C00060003",
+      "item_reward_id": "544DE30C00060004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "A Proper Cup",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/herbalbrews_green_tea"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "herbalbrews:coffee_beans",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00070001",
+      "task_id": "544DE30C00070002",
+      "xp_reward_id": "544DE30C00070003",
+      "item_reward_id": "544DE30C00070004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "The Other Green Block",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/let_it_dry_2"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:sugar",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00080001",
+      "task_id": "544DE30C00080002",
+      "xp_reward_id": "544DE30C00080003",
+      "item_reward_id": "544DE30C00080004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Leave the Middle Empty",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/let_it_dry_3"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "minecraft:hopper",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00090001",
+      "task_id": "544DE30C00090002",
+      "xp_reward_id": "544DE30C00090003",
+      "item_reward_id": "544DE30C00090004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Ten Seconds of Rooibos",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/herbalbrews_rooibos_tea"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "herbalbrews:yerba_mate_leaf",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C000A0001",
+      "task_id": "544DE30C000A0002",
+      "xp_reward_id": "544DE30C000A0003",
+      "item_reward_id": "544DE30C000A0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "One Jug, One Toast",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/place_jug"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "herbalbrews:hibiscus",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C000B0001",
+      "task_id": "544DE30C000B0002",
+      "xp_reward_id": "544DE30C000B0003",
+      "item_reward_id": "544DE30C000B0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Coffee for the Night Shift",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/drink_coffee"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "herbalbrews:wild_coffee_plant",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C000C0001",
+      "task_id": "544DE30C000C0002",
+      "xp_reward_id": "544DE30C000C0003",
+      "item_reward_id": "544DE30C000C0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Three Potions in One Pocket",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/get_a_flask"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:magma_cream",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C000D0001",
+      "task_id": "544DE30C000D0002",
+      "xp_reward_id": "544DE30C000D0003",
+      "item_reward_id": "544DE30C000D0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "A Menu of Nine",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/craft_everything"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "minecraft:item_frame",
+        "count": 9
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C000E0001",
+      "task_id": "544DE30C000E0002",
+      "xp_reward_id": "544DE30C000E0003",
+      "item_reward_id": "544DE30C000E0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Seven at Once",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/all_effects"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "herbalbrews:top_hat",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C000F0001",
+      "task_id": "544DE30C000F0002",
+      "xp_reward_id": "544DE30C000F0003",
+      "item_reward_id": "544DE30C000F0004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "Five Ingots and a Stirring Stick",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/place_cauldron"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:redstone",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00100001",
+      "task_id": "544DE30C00100002",
+      "xp_reward_id": "544DE30C00100003",
+      "item_reward_id": "544DE30C00100004"
+    },
+    {
+      "chapter": "Alcohol is Magic",
+      "title": "The Longer Shift",
+      "criterion": {
+        "type": "advancement",
+        "id": "herbalbrews:main/drink_milk_coffee"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:flower_pot",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE30C00110001",
+      "task_id": "544DE30C00110002",
+      "xp_reward_id": "544DE30C00110003",
+      "item_reward_id": "544DE30C00110004"
     },
     {
       "chapter": "Gone Fishing",

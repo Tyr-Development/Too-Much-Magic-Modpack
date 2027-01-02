@@ -590,6 +590,47 @@ class QuestRoutes(unittest.TestCase):
         self.assertEqual({self.titles[pid] for pid in self.parents[ids["Three Roads Meet"]]},
                          {"Count the Heads", "A Trap in the Tower", "Above the Glacier"})
 
+    def test_herbalbrews_directions_and_first_serving(self):
+        rows = manifest("quest_content_resolved")["quests"]
+        tea = {r["title"]: r for r in rows if r["chapter"] == "Alcohol is Magic"}
+        start = tea["Tea at the Market"]["quest_id"]
+        for book, source in [("Food & Cooking", "Find the Seed Market"),
+                             ("Tips & Tricks", "AppleSkin: Know When to Eat")]:
+            _, text, _, _, guides = self.maps[book]
+            self.assertIn(f'linked_quest: "{start}"', text)
+            self.assertIn((source, start), [(self.titles[a], b) for a, b in guides])
+        _, _, _, _, guides = self.maps["Alcohol is Magic"]
+        route = ["Tea at the Market", "The First Green Leaf", "A Block for the Drying Yard",
+                 "Nine Leaves to Dry", "An Empty Stove", "Watch the Two Gauges",
+                 "Green Tea on the Counter", "A Proper Cup"]
+        self.assertTrue(set(pairwise(route)) <= {(self.titles[a], self.titles[b]) for a, b in guides})
+        self.assertTrue(all(not self.parents[tea[t]["quest_id"]] for t in route))
+        for title, item, count in [("Nine Leaves to Dry", "glass_bottle", 4),
+                                   ("Watch the Two Gauges", "blaze_powder", 2)]:
+            reward = tea[title]["reward"]
+            self.assertEqual((reward["item"], reward["count"]), ("minecraft:" + item, count))
+        kettle = tea["An Iron Tea Kettle"]
+        self.assertEqual(kettle["quest_id"], "544DE00500270001")
+        self.assertEqual(kettle["criterion"]["id"], "herbalbrews:tea_kettle")
+        self.assertEqual(tea["Watch the Two Gauges"]["criterion"]["id"],
+                         "herbalbrews:main/place_tea_kettle")
+        self.assertEqual(tea["Green Tea on the Counter"]["criterion"]["id"], "herbalbrews:green_tea")
+
+    def test_herbalbrews_drinking_is_separate_from_possession(self):
+        rows = manifest("quest_content_resolved")["quests"]
+        book = {r["title"]: r for r in rows if r["chapter"] == "Alcohol is Magic"}
+        for title, item in [("A Proper Cup", "green_tea"), ("Ten Seconds of Rooibos", "rooibos_tea")]:
+            goal = "quests/herbalbrews_" + item
+            path = ROOT / "kubejs/data/tmm/advancement" / (goal + ".json")
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), {
+                "criteria": {"drink": {"trigger": "minecraft:consume_item",
+                                      "conditions": {"item": {"items": ["herbalbrews:" + item]}}}}
+            })
+            self.assertIn(f'advancement: "tmm:{goal}", criterion: ""', self.blocks[book[title]["quest_id"]])
+        for title, goal in [("A Menu of Nine", "craft_everything"), ("Seven at Once", "all_effects"),
+                            ("Three Potions in One Pocket", "get_a_flask")]:
+            self.assertEqual(book[title]["criterion"]["id"], "herbalbrews:main/" + goal)
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

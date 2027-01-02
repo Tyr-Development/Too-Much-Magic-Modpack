@@ -1,4 +1,5 @@
 {
+	autofocus_id: "21C1000000000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "alcohol_is_magic"
@@ -12,17 +13,37 @@
 		{ id: "564DE00500230001", image: "#62C4F0", order: 1, x: 14.0000d, y: 3.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500230001", hover: ["Open A Quiet Week"] },
 		{ id: "564DE00500240001", image: "#62C4F0", order: 1, x: 14.0000d, y: 5.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500240001", hover: ["Open A Copper Still"] },
 		{ id: "564DE00500250001", image: "#62C4F0", order: 1, x: 18.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500250001", hover: ["Open The Last Shift"] },
-		{ id: "564DE00500260001", image: "#62C4F0", order: 1, x: 2.0000d, y: 6.0000d, width: 13.5832d, height: 0.15d, rotation: 71.5651d, position_locked: true, click_action: "open_quest:544DE00500260001", hover: ["Open Nine Leaves to Dry"] },
-		{ id: "564DE00500270001", image: "#62C4F0", order: 1, x: 6.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500270001", hover: ["Open A Proper Cup"] },
-		{ id: "564DE00500280001", image: "#62C4F0", order: 1, x: 10.0000d, y: 11.0000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE00500280001", hover: ["Open Another Shade of Tea"] },
-		{ id: "564DE00500290001", image: "#62C4F0", order: 1, x: 10.0000d, y: 13.0000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE00500290001", hover: ["Open A Second Pour"] },
-		{ id: "564DE005002A0001", image: "#62C4F0", order: 1, x: 14.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE005002A0001", hover: ["Open Something for the Flask"] },
-		{ image: "tmm:textures/questpics/magic/background.png", x: 12.0d, y: -6.0d, width: 52.7d, height: 52.7d, rotation: 0.0d, position_locked: true },
+		{ id: "564DE30C00010001", image: "#62C4F0", order: 1, x: 2.0000d, y: 6.0000d, width: 13.5832d, height: 0.15d, rotation: 71.5651d, position_locked: true, click_action: "open_quest:544DE30C00010001", hover: ["Open Tea at the Market"] },
+		{ id: "564DE30C00020001", image: "#62C4F0", order: 1, x: 6.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00020001", hover: ["Open The First Green Leaf"] },
+		{ id: "564DE30C00030001", image: "#62C4F0", order: 1, x: 10.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00030001", hover: ["Open A Block for the Drying Yard"] },
+		{ id: "564DE00500260001", image: "#62C4F0", order: 1, x: 14.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE00500260001", hover: ["Open Nine Leaves to Dry"] },
+		{ id: "564DE30C00040001", image: "#62C4F0", order: 1, x: 18.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00040001", hover: ["Open An Empty Stove"] },
+		{ id: "564DE00500270001", image: "#62C4F0", order: 1, x: 20.0000d, y: 14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00500270001", hover: ["Open An Iron Tea Kettle"] },
+		{ id: "564DE30C00050001", image: "#62C4F0", order: 1, x: 22.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00050001", hover: ["Open Watch the Two Gauges"] },
+		{ id: "564DE30C00060001", image: "#62C4F0", order: 1, x: 26.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00060001", hover: ["Open Green Tea on the Counter"] },
+		{ id: "564DE30C00070001", image: "#62C4F0", order: 1, x: 30.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00070001", hover: ["Open A Proper Cup"] },
+		{ id: "564DE30C00080001", image: "#62C4F0", order: 1, x: 28.0000d, y: 14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE30C00080001", hover: ["Open The Other Green Block"] },
+		{ id: "564DE30C00090001", image: "#62C4F0", order: 1, x: 28.0000d, y: 18.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE30C00090001", hover: ["Open Leave the Middle Empty"] },
+		{ id: "564DE00500280001", image: "#62C4F0", order: 1, x: 28.0000d, y: 22.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00500280001", hover: ["Open Another Shade of Tea"] },
+		{ id: "564DE005002A0001", image: "#62C4F0", order: 1, x: 26.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE005002A0001", hover: ["Open Something for the Flask"] },
+		{ id: "564DE30C000A0001", image: "#62C4F0", order: 1, x: 34.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C000A0001", hover: ["Open Ten Seconds of Rooibos"] },
+		{ id: "564DE30C000B0001", image: "#62C4F0", order: 1, x: 32.0000d, y: 14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE30C000B0001", hover: ["Open One Jug, One Toast"] },
+		{ id: "564DE00500290001", image: "#62C4F0", order: 1, x: 32.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00500290001", hover: ["Open A Second Pour"] },
+		{ id: "564DE30C000C0001", image: "#62C4F0", order: 1, x: 32.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE30C000C0001", hover: ["Open Coffee for the Night Shift"] },
+		{ id: "564DE30C000E0001", image: "#62C4F0", order: 1, x: 34.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C000E0001", hover: ["Open A Menu of Nine"] },
+		{ id: "564DE30C000F0001", image: "#62C4F0", order: 1, x: 38.0000d, y: 16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C000F0001", hover: ["Open Seven at Once"] },
+		{ id: "564DE30C00100001", image: "#62C4F0", order: 1, x: 22.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE30C00100001", hover: ["Open Five Ingots and a Stirring Stick"] },
+		{ id: "564DE30C000D0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 24.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE30C000D0001", hover: ["Open Three Potions in One Pocket"] },
+		{ id: "564DE30C00110001", image: "#62C4F0", order: 1, x: 34.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE30C00110001", hover: ["Open The Longer Shift"] },
+		{ id: "5859B10000000002", image: "#62C4F0", order: 1, x: 38.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DB10000000002", hover: ["Open The Hunter Path"] },
+		{ image: "tmm:textures/questpics/magic/background.png", x: 20.0d, y: -2.0d, width: 64.0d, height: 64.0d, rotation: 0.0d, position_locked: true },
 		{ image: "minecraft:textures/item/glass_bottle.png", x: 0.0d, y: -29.0d, width: 2.4d, height: 2.4d, position_locked: true }
 	]
 	order_index: 4
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5759B10000000002", linked_quest: "544DB10000000002", x: 40.0d, y: 12.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "21C1000000000001"
@@ -395,7 +416,7 @@
 			tasks: [
 				{ id: "544DE00500260002", type: "item", item: { id: "herbalbrews:dried_green_tea", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 4.0d
+			x: 16.0d
 			y: 12.0d
 		}
 		{
@@ -404,13 +425,13 @@
 			optional: true
 			rewards: [
 				{ id: "544DE00500270003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544DE00500270004", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 2, team_reward: false }
+				{ id: "544DE00500270004", type: "item", item: { id: "minecraft:bucket", count: 1 }, count: 1, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DE00500270002", type: "item", item: { id: "herbalbrews:tea_kettle", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 8.0d
-			y: 12.0d
+			x: 20.0d
+			y: 16.0d
 		}
 		{
 			id: "544DE00500280001"
@@ -418,13 +439,13 @@
 			optional: true
 			rewards: [
 				{ id: "544DE00500280003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544DE00500280004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 4, team_reward: false }
+				{ id: "544DE00500280004", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 6, team_reward: false }
 			]
 			tasks: [
 				{ id: "544DE00500280002", type: "item", item: { id: "herbalbrews:oolong_tea", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 12.0d
-			y: 10.0d
+			x: 28.0d
+			y: 24.0d
 		}
 		{
 			id: "544DE00500290001"
@@ -437,8 +458,8 @@
 			tasks: [
 				{ id: "544DE00500290002", type: "item", item: { id: "herbalbrews:milk_coffee", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 12.0d
-			y: 14.0d
+			x: 32.0d
+			y: 8.0d
 		}
 		{
 			id: "544DE005002A0001"
@@ -451,8 +472,263 @@
 			tasks: [
 				{ id: "544DE005002A0002", type: "item", item: { id: "herbalbrews:herbal_infusion", count: 1 }, count: 1L, consume_items: false }
 			]
+			x: 24.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE30C00010001"
+			icon: { id: "herbalbrews:tea_blossom" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00010004", type: "item", item: { id: "minecraft:bone_meal", count: 1 }, count: 6, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00010002", type: "advancement", advancement: "herbalbrews:main/find_tea_blossom", criterion: "" }
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00020001"
+			icon: { id: "herbalbrews:green_tea_leaf" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00020004", type: "item", item: { id: "minecraft:oak_sign", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00020002", type: "item", item: { id: "herbalbrews:green_tea_leaf", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00030001"
+			icon: { id: "herbalbrews:green_tea_leaf_block" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00030004", type: "item", item: { id: "minecraft:iron_nugget", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00030002", type: "advancement", advancement: "herbalbrews:main/let_it_dry", criterion: "" }
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00040001"
+			icon: { id: "herbalbrews:stove" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00040003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00040004", type: "item", item: { id: "minecraft:stick", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00040002", type: "advancement", advancement: "herbalbrews:main/place_stove", criterion: "" }
+			]
+			x: 20.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00050001"
+			icon: { id: "herbalbrews:copper_tea_kettle" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00050003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00050004", type: "item", item: { id: "minecraft:blaze_powder", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00050002", type: "advancement", advancement: "herbalbrews:main/place_tea_kettle", criterion: "" }
+			]
+			x: 24.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00060001"
+			icon: { id: "herbalbrews:green_tea" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00060003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00060004", type: "item", item: { id: "minecraft:glass_pane", count: 1 }, count: 7, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00060002", type: "item", item: { id: "herbalbrews:green_tea", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 28.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00070001"
+			icon: { id: "minecraft:glass_bottle" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00070003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE30C00070004", type: "item", item: { id: "herbalbrews:coffee_beans", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00070002", type: "advancement", advancement: "tmm:quests/herbalbrews_green_tea", criterion: "" }
+			]
+			x: 32.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C00080001"
+			icon: { id: "herbalbrews:black_tea_leaf_block" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00080003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00080004", type: "item", item: { id: "minecraft:sugar", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00080002", type: "advancement", advancement: "herbalbrews:main/let_it_dry_2", criterion: "" }
+			]
+			x: 28.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE30C00090001"
+			icon: { id: "herbalbrews:mixed_tea_leaf_block" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00090003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE30C00090004", type: "item", item: { id: "minecraft:hopper", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00090002", type: "advancement", advancement: "herbalbrews:main/let_it_dry_3", criterion: "" }
+			]
+			x: 28.0d
+			y: 20.0d
+		}
+		{
+			id: "544DE30C000A0001"
+			icon: { id: "herbalbrews:rooibos_tea" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C000A0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C000A0004", type: "item", item: { id: "herbalbrews:yerba_mate_leaf", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C000A0002", type: "advancement", advancement: "tmm:quests/herbalbrews_rooibos_tea", criterion: "" }
+			]
+			x: 36.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE30C000B0001"
+			icon: { id: "herbalbrews:jug" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C000B0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C000B0004", type: "item", item: { id: "herbalbrews:hibiscus", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C000B0002", type: "advancement", advancement: "herbalbrews:main/place_jug", criterion: "" }
+			]
+			x: 32.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE30C000C0001"
+			icon: { id: "herbalbrews:coffee" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C000C0003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C000C0004", type: "item", item: { id: "herbalbrews:wild_coffee_plant", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C000C0002", type: "advancement", advancement: "herbalbrews:main/drink_coffee", criterion: "" }
+			]
+			x: 32.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE30C000D0001"
+			icon: { id: "herbalbrews:flask" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C000D0003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE30C000D0004", type: "item", item: { id: "minecraft:magma_cream", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C000D0002", type: "advancement", advancement: "herbalbrews:main/get_a_flask", criterion: "" }
+			]
 			x: 16.0d
-			y: 10.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE30C000E0001"
+			icon: { id: "herbalbrews:yerba_mate_tea" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C000E0003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE30C000E0004", type: "item", item: { id: "minecraft:item_frame", count: 1 }, count: 9, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C000E0002", type: "advancement", advancement: "herbalbrews:main/craft_everything", criterion: "" }
+			]
+			x: 36.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE30C000F0001"
+			icon: { id: "herbalbrews:hibiscus_tea" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C000F0003", type: "xp", xp: 25, team_reward: false }
+				{ id: "544DE30C000F0004", type: "item", item: { id: "herbalbrews:top_hat", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C000F0002", type: "advancement", advancement: "herbalbrews:main/all_effects", criterion: "" }
+			]
+			x: 40.0d
+			y: 16.0d
+		}
+		{
+			id: "544DE30C00100001"
+			icon: { id: "herbalbrews:cauldron" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00100003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00100004", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00100002", type: "advancement", advancement: "herbalbrews:main/place_cauldron", criterion: "" }
+			]
+			x: 20.0d
+			y: 24.0d
+		}
+		{
+			id: "544DE30C00110001"
+			icon: { id: "herbalbrews:coffee_beans" }
+			optional: true
+			rewards: [
+				{ id: "544DE30C00110003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE30C00110004", type: "item", item: { id: "minecraft:flower_pot", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE30C00110002", type: "advancement", advancement: "herbalbrews:main/drink_milk_coffee", criterion: "" }
+			]
+			x: 36.0d
+			y: 8.0d
 		}
 	]
 }

@@ -28,12 +28,15 @@
 		{ id: "564DE005001D0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 3.5000d, width: 3.9795d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544DE005001D0001", hover: ["Open The Fortunate Son"] },
 		{ id: "564DE005001E0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 5.5000d, width: 3.9795d, height: 0.15d, rotation: 26.5651d, position_locked: true, click_action: "open_quest:544DE005001E0001", hover: ["Open A Sweet Rush"] },
 		{ id: "564DE005001F0001", image: "#62C4F0", order: 1, x: 18.0000d, y: 7.5000d, width: 7.0911d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544DE005001F0001", hover: ["Open Sweethearts"] },
+		{ id: "585AE30C00010001", image: "#62C4F0", order: 1, x: 18.0000d, y: -9.7500d, width: 3.5752d, height: 0.15d, rotation: -7.1250d, position_locked: true, click_action: "open_quest:544DE30C00010001", hover: ["Open Tea at the Market"] },
 		{ image: "tmm:textures/questpics/magic/background.png", x: 24.0d, y: -5.5d, width: 62.0d, height: 62.0d, rotation: 0.0d, position_locked: true },
 		{ image: "minecraft:textures/item/bowl.png", x: 0.0d, y: -28.5d, width: 2.4d, height: 2.4d, position_locked: true }
 	]
 	order_index: 3
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "575AE30C00010001", linked_quest: "544DE30C00010001", x: 20.0d, y: -10.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D301000300001"
