@@ -2290,7 +2290,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "After graduation, open Tyr Progression and find Reservoir I in your casting tree. Path experience, or MXP, starts after graduation. Open Improvable Skills separately. Check what buying a perk there would cost in ordinary levels. Could you still afford your next enchantment?\n\nYou can study every branch here and keep your current body. Tick a lesson when you understand your options. The rites themselves belong out in the world.",
+      "description": "Set the desk here. Two books, two bills.\n\nAfter Graduation, find Wizard in Open the Skill Interface. Spending a point on Reservoir I uses the pool you earn through MXP. An enchantment costs ordinary levels. So does an upgrade in Experiment with Improvable Skills. Save the levels you need for the enchantment.\n\nYou can browse now. Go up for the skill screen, down for earning points or right to Check Path Compatibility. Tick when you know which balance to check. Nobody has to change bodies for me.",
       "reward": {
         "xp": 10,
         "item": "furniture:birch_desk",
@@ -2305,8 +2305,8 @@
       "first_log": false,
       "icon": "minecraft:experience_bottle",
       "position": [
-        13,
-        0.0
+        0,
+        0
       ]
     },
     {
@@ -2315,7 +2315,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Search Controls for Open Discipline Skills. Assign a key if it has none. Try K if you kept the default. A Newbie can see “No active Paths.” After graduation, look for Wizard, your first casting tree. Select Reservoir I and read its cost and requirements.\n\nThe arrows show trees you’ve joined. Read the rite in this chapter first. Try Path Rites from your casting tree and scroll to Smith to check your missing work. Opening a preview is safe.\n\nPut your key and next goal on a sign by your practice space.",
+      "description": "Open Options → Controls → Key Binds. Search for Open Discipline Skills. Try K if you kept the default. If two things open, give this one a free key. “No active Paths” can be perfectly true while you’re a Newbie.\n\nAfter Graduation, open Wizard. Use the arrows to change trees you’ve joined. Look under Universal Magic for Reservoir I. Select it to read the cost. Learn rank spends the points.\n\nFor a tree you haven’t joined, open Path Rites from Wizard. Use the arrows there to find Scholar. Check Brushings and the reason below it. Those are yours, even when a friend ticked this lesson. A preview is safe. The server checks the actual rite when you perform it.\n\nPut the key and your next goal on the sign.",
       "reward": {
         "xp": 10,
         "item": "minecraft:birch_sign",
@@ -2330,8 +2330,8 @@
       "first_log": false,
       "icon": "minecraft:lever",
       "position": [
-        21,
-        -38.0
+        0,
+        -4
       ]
     },
     {
@@ -2340,7 +2340,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Pick a piece of armor with a visible modifier. Read the attribute on its tooltip. Put it on, check your armor bar in survival, then take it off. Which number changed?\n\nDo the same for one skill that names an attribute. Check that the spell you care about actually uses it before spending more points.\n\nLeave your comparison gear on this stand between tests.",
+      "description": "Put an iron chestplate on the stand. With your own chest slot empty, check the armor symbols above your health in survival. Take the plate, wear it, compare and put it back. If your Path prevents armor, read its modifier on the tooltip instead.\n\nNow pick a skill with a named attribute. Hunter’s Rooted adds knockback resistance. It won’t add an armor symbol. Tick when you can tell me which number you’d expect to move.",
       "reward": {
         "xp": 15,
         "item": "minecraft:armor_stand",
@@ -2355,8 +2355,8 @@
       "first_log": false,
       "icon": "minecraft:iron_chestplate",
       "position": [
-        29,
-        -42.0
+        -4,
+        -8
       ]
     },
     {
@@ -2365,7 +2365,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Look for the Book of Skills in EMI and check Controls for Improvable Skills. Open the skills screen and pick a perk you’d use today. How many levels would remain for enchanting if you bought it?\n\nLeave enough for the enchantment. Your MXP belongs to your Path and stays put.",
+      "description": "Make a Book of Skills. Top and bottom rows each take a book between two leather. In the middle put one gold ingot between two paper. Right-click the book in hand and open Skills.\n\nTry Mining. Read the Upgrade price and check the experience bar before you buy. Even a purchase that leaves the level number alone can spend part of that bar. You can stop at the quote. Downgrading can return less than you paid.\n\nWant to see the difference? Use the same pick on two patches of ordinary stone with Mining active and inactive. Then look back at Wizard. Your MXP stayed put. Have a cupcake while you do the arithmetic.",
       "reward": {
         "xp": 15,
         "item": "bakery:apple_cupcake",
@@ -2380,8 +2380,8 @@
       "first_log": false,
       "icon": "improvableskills:skills_book",
       "position": [
-        21,
-        -30.0
+        -4,
+        4
       ]
     },
     {
@@ -2390,7 +2390,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Find Reservoir I in Universal Magic. Check your maximum personal mana with an Ars Nouveau spell book equipped. Once you buy a rank, compare the maximum with the same gear. Can you fit in another cast? Try the same spell on the same target and check its cost and cooldown separately.\n\nAim at the center of the red tile and cast from the same spot each time.",
+      "description": "Take an Ars Nouveau spell book and put this red tile at your casting spot. Pick a cheap spell. Write down full mana, how much one cast takes and when you can cast again. Keep the same gear on.\n\nIn Wizard → Universal Magic, Reservoir I costs one point for its first rank. It adds 20 to the Ars maximum before other modifiers. Compare at full mana again. The question is how many casts fit in the pool. A larger pool alone won’t make a cooldown shorter.\n\nTick once you can tell capacity, cost and delay apart. If you’re saving your point, use the preview.",
       "reward": {
         "xp": 15,
         "item": "minecraft:red_glazed_terracotta",
@@ -2405,8 +2405,8 @@
       "first_log": false,
       "icon": "minecraft:clock",
       "position": [
-        29,
-        -38.0
+        0,
+        -8
       ]
     },
     {
@@ -2415,7 +2415,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Pick a skill with more than one rank. How high can it go? Compare the next rank’s effect with the cost of a different skill. If the number on your spell stopped improving, try the same cast without other bonuses before you buy a rank.\n\nMark your test distance with these two carpets. I’ve seen excellent archers get better simply by moving the target closer.",
+      "description": "Mark two firing positions with the yellow carpets. Try the same shot from each. Pick one distance and keep it fixed while you compare perks. I’ve seen excellent archers get better simply by moving the target closer.\n\nSelect Reservoir I. Its five ranks are a limit on that skill. Other gear can change your total. If a number stops moving earlier, take off one bonus at a time and check the same spell again. Tick when you’ve picked the next rank worth paying for.",
       "reward": {
         "xp": 15,
         "item": "minecraft:yellow_carpet",
@@ -2430,8 +2430,8 @@
       "first_log": false,
       "icon": "minecraft:target",
       "position": [
-        37,
-        -42.0
+        -4,
+        -12
       ]
     },
     {
@@ -2440,7 +2440,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Graduate in Information first. Read both lessons before you choose a body and a profession. A Hunter can take up lichdom. A lich can’t start Hunter. A successful Spawn rite replaces Hunter and frees its points. Read Multiclassing before adding a third choice.\n\nWrite the order on the blue signs. Would you still be able to eat your favorite meal? After a rite, reopen the skill screen. Use the arrows to find your new tree before you try the next rite.",
+      "description": "On one blue sign write what you want to do. On the other write what you want to become. Scholar is a profession. A dragon is a body with a very particular idea of breakfast. Wizard takes neither of your two ordinary profession places.\n\nAfter Graduation, open Wizard → Path Rites. Look up each choice before acting. Read the reason at the bottom. Check it again after every change. A Hunter can pursue lichdom. A lich can’t start Hunter. Spawn replaces Hunter and frees its points.\n\nTry the three-profession example above at Multiclassing. For other plans, follow the blue lines to a starting rite. They’re suggestions. If a rite works, its preview gives way to a joined tree. Use the arrows in Open Discipline Skills to find it.",
       "reward": {
         "xp": 15,
         "item": "farmersdelight:blue_canvas_sign",
@@ -2455,8 +2455,8 @@
       "first_log": false,
       "icon": "minecraft:compass",
       "position": [
-        21,
-        4.0
+        4,
+        0
       ]
     },
     {
@@ -5917,7 +5917,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "After graduation, find dry ground under open Overworld sky in clear weather. Remove your armor and empty your main hand. Look level toward sunrise in the east or sunset in the west. Watch First Light count up for ten seconds. When it completes, open Monk and look for Flurry of Blows.\n\nLeave the first hotbar slot free for your fists. For Flurry of Blows, defeat six hostiles with your fists alone. Choose foes still at full health when you start. Mark a practice square with the carpet. The villagers have asked me to remind you that none of them is a training dummy.",
+      "description": "Move anything precious out of the first hotbar slot. Monk reserves it for your fist and locks armor. If you want to stay in your breastplate, this is a fine place to stop reading and tick.\n\nAfter Graduation, stand outside on dry ground in the Overworld with clear sky, no armor and an empty main hand. Face east at dawn or west at sunset. Look level for ten uninterrupted seconds. Watch First Light. If the count stops, check the roof, weather and direction. Open Monk → Classic and look for Reserved Fist.\n\nStart with Deep Breath. Pick a shallow pool in the Overworld where you can surface immediately. Stay submerged for fourteen seconds in a row. Come up early if you need air. Once Water Breathing appears, dip back under and check the bubbles.\n\nPut down the red carpet for fist practice. In Martial Arts, Fist Tempo’s first target is five unassisted fist victories against eligible hostiles. Start with healthy foes. Check the current rank in Challenges. Flurry of Blows comes in Unlimited.",
       "reward": {
         "xp": 10,
         "item": "minecraft:red_carpet",
@@ -5932,8 +5932,8 @@
       "first_log": false,
       "icon": "minecraft:rabbit_foot",
       "position": [
-        29,
-        -24.0
+        12,
+        -12
       ]
     },
     {
@@ -5942,7 +5942,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Earn Monster Hunter by killing a hostile mob yourself. Take the Trial of Venom before lichdom. While Regeneration is active, drink an ordinary Potion of Poison without added effects. Use a safe room. Success clears Poison and announces Hunter. A failed trial can leave you poisoned. I’ve packed supper.\n\nUndead Studies asks for twenty qualifying kills of your own. Read /tyrprogress specialty list. Choose once with /tyrprogress specialty followed by a family name. Your teammates can help with Monster Hunting contracts while you work on your own trials.",
+      "description": "Already a Monk and a Scholar? Check Hunter in Wizard → Path Rites before touching the bottle. “No free profession slot” means stop. Read Dedicated Human. Do this before lichdom and before Unlimited if you want to keep both companions.\n\nEarn Monster Hunter with your own hostile kill. Take a blaze rod and fuel to Basic → Build a Brewing Stand. Brew water bottles with Nether Wart. Give one Awkward Potion a Ghast Tear for Regeneration and another a spider eye for Poison. Keep them separate. Use plain drinkable potions with no added effects.\n\nGet somewhere safe. Drink Regeneration first. Check the actual effect icon and finish the Poison while it’s still there. Monk’s healing alone won’t do. Success clears Poison and announces the unlock. Keep milk handy for a failed attempt. Save supper for afterwards.\n\nOpen Hunter → Hunter Training. Rooted’s first point adds knockback resistance. For Undead Studies count twenty eligible kills of your own. A shared hunting payment can’t tell you how many you’ve made. Use /tyrprogress specialty list to inspect families. Choose only when sure with /tyrprogress specialty followed by one listed name.",
       "reward": {
         "xp": 10,
         "item": "farmersdelight:pasta_with_mutton_chop",
@@ -5957,8 +5957,8 @@
       "first_log": false,
       "icon": "minecraft:crossbow",
       "position": [
-        29,
-        -16.0
+        20,
+        -12
       ]
     },
     {
@@ -5967,7 +5967,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Look up golden armor and a golden carrot in EMI. In the Nether, wear all four pieces of vanilla gold armor and eat a golden carrot or golden apple. Check your diet first. Watch for the Gilded unlock message. Still deciding? Take off one piece before you eat.\n\nTry the ore trial with a pick that can harvest gold and has no Silk Touch. Look for progress toward 32 gold ores. A Gilded lich is called a Piglich. Read both lich lessons before choosing an anchor.\n\nA little gold for the garden, too.",
+      "description": "Set this sunflower beside the portal. Leave your gold in a chest until you know what you’re choosing. The Gilded rite requires all four pieces of vanilla golden armor. If your Path locks armor, check that before investing in a suit.\n\nIn the Nether, eat a golden carrot or golden apple wearing the full set. Remove one piece first if you’re only hungry. Check for Gilded in Open Discipline Skills.\n\nTry mining gold ore with a suitable pick without Silk Touch. Check progress toward 32 before clearing the vein. A Gilded lich is a Piglich. Compare both lichdoms before choosing an anchor.",
       "reward": {
         "xp": 10,
         "item": "minecraft:sunflower",
@@ -5982,8 +5982,8 @@
       "first_log": false,
       "icon": "minecraft:golden_boots",
       "position": [
-        29,
-        -8.0
+        8,
+        -4
       ]
     },
     {
@@ -5992,7 +5992,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Before you accept Lilith’s blood, open Just Another Witchery Remake → A Guest Named Elle, then Six Ranks by Night. Find the feeding and daylight rules before choosing a home. Mark a route you could cover without stepping into sunlight.\n\nAfter a transformation, check your Vampire skills in Tyr Progression. This decision is yours. You can finish the reading and keep the sunrise.\n\nFor a covered doorway. Walk the whole route and check for gaps.",
+      "description": "Use the black wool to roof a short walk from your door. Check for sunlit gaps. Where would you feed, and how would you get home in daylight?\n\nBefore accepting Lilith’s blood, bring an Arthana and a glass to Just Another Witchery Remake → A Guest Named Elle. Continue to Six Ranks by Night. Plan your first feed and find the cure before committing.\n\nAfter changing, find Vampire in Open Discipline Skills. A cure can put its skills to sleep until you change again. Tick for the plan. You can keep the sunrise.",
       "reward": {
         "xp": 10,
         "item": "minecraft:black_wool",
@@ -6007,8 +6007,8 @@
       "first_log": false,
       "icon": "witchery:bottle_of_blood",
       "position": [
-        29,
-        -2.0
+        8,
+        8
       ]
     },
     {
@@ -6017,7 +6017,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Follow Just Another Witchery Remake → A Different Moon and The Huntsman’s Shape. Check what the altar asks for and how to seek a cure before changing anything. Where will you spend the first night?\n\nCheck your Werewolf skills after changing form. You can read this now and decide later.\n\nMark the path between the altar and home.",
+      "description": "Choose where to spend the first night. Mark the way home with this lamp. Werewolf is a separate choice from Vampire.\n\nTake Wolfsbane to Just Another Witchery Remake → A Different Moon. Read the Wolf Altar entry, then The Huntsman’s Shape. Check the altar’s price and find the cure before you change.\n\nLook for Werewolf in Open Discipline Skills afterwards. If the rite is missing, go back to the Wolfsbane page and check Path Rites before paying again.",
       "reward": {
         "xp": 10,
         "item": "furniture:lamp_white",
@@ -6032,8 +6032,8 @@
       "first_log": false,
       "icon": "witchery:wolfsbane",
       "position": [
-        37,
-        -2.0
+        12,
+        8
       ]
     },
     {
@@ -6042,7 +6042,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Graduate in Information and check your Paths first. Aspiring Monks, start Monk before changing. If you want several dragon lineages, master Classic Monk first.\n\nAs a human, look for an Elder Dragon Bone in dragon or hunter structures. Check the Oak Dragon Altar recipe in EMI. Use the placed altar to open the selector. Species and appearance are separate choices. Close the screen before confirming if you need time.\n\nRead the three pantry lessons and stock this breadbox for the body you want. A loaf can be a very disappointing first meal.",
+      "description": "Before taking a dragon body, graduate and read the three pantry lessons. Stock the breadbox. A loaf can be a very disappointing first meal.\n\nWant Monk as well? Join Monk first. For several lineages, finish Classic as a human first. Check Dedicated Human before trying to change. It blocks transformations while on.\n\nSearch dragon or hunter structures for an Elder Dragon Bone. Combine one with one oak plank for an Oak Dragon Altar. Place it and use it to open the selector as a human. Species and appearance are separate choices. Close it before confirming if you need time.\n\nIf you commit, look for your lineage under Dragon. If your menu still shows a blocker, read it before spending another bone.",
       "reward": {
         "xp": 10,
         "item": "bakery:breadbox",
@@ -6057,8 +6057,8 @@
       "first_log": false,
       "icon": "dragonsurvival:oak_dragon_altar",
       "position": [
-        29,
-        8.0
+        4,
+        12
       ]
     },
     {
@@ -6067,7 +6067,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Open Just Another Witchery Remake → A Vessel With a Name. Follow the Taglock, cage and binding instructions there. Compare Soulbind with Soul Severance in EMI before choosing. Where will you keep the phylactery, and how would you undo the bond?\n\nTick when you can answer both. You don’t have to try dying. I do wish more of my champions understood that.\n\nDisplay a reminder of what you bound. Keep the actual phylactery somewhere safer.",
+      "description": "For Forbidden Magic, open Just Another Witchery Remake → A Vessel With a Name. Take your own Taglock. Read the cage and binding steps and compare Soulbind with Soul Severance in EMI.\n\nWhich vessel holds your soul? How would you undo the bond? Keep the phylactery somewhere protected and put an ordinary reminder in this cabinet. Check Lich in Open Discipline Skills if you bind it.\n\nTick for the two answers. You don’t have to try dying. I do wish more of my champions understood that.",
       "reward": {
         "xp": 10,
         "item": "furniture:dark_oak_cabinet",
@@ -6082,8 +6082,8 @@
       "first_log": false,
       "icon": "witchery_forbidden_magic:phylactery",
       "position": [
-        29,
-        18.0
+        0,
+        20
       ]
     },
     {
@@ -6092,7 +6092,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "In Goety, open Your Soul Has an Address to set up the Arca and check its owner. Read On Lichdom before you trust it with your life. Then follow An Agreement With Death for the moon, soul reserve and ritual.\n\nWhat happens to your soul store if the Arca breaks? Decide where to protect it before you drink anything. Reading this lesson leaves you mortal if that’s how you arrived.\n\nMark the last passage to your Arca so you can find it again.",
+      "description": "Goety keeps a different account. Take a Cursed Cage to Goety → Your Soul Has an Address to build an Arca. Verify the owner. Read On Lichdom before following An Agreement With Death for the moon, reserve and ritual.\n\nFind a defensible place for the Arca and mark the last passage with the cyan lamp. What happens to your soul store if the Arca breaks? If you’re unsure, leave the drink alone. A successful change should be visible in Lich.\n\nYou can finish this plan as mortal as you arrived.",
       "reward": {
         "xp": 10,
         "item": "furniture:lamp_cyan",
@@ -6107,8 +6107,8 @@
       "first_log": false,
       "icon": "goety:arca",
       "position": [
-        29,
-        22.0
+        0,
+        24
       ]
     },
     {
@@ -6117,7 +6117,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Compare the Forbidden Magic phylactery with Goety’s Arca. An Archlich keeps both lichdoms active in a body without dragon ancestry. The first opens one Lich tree with 100 paid ranks. Keeping both opens another 100 ranks in that same tree.\n\nLabel the supply chests. Which one keeps the Arca fed? Decide how you would restore each bond before attempting a second ritual.",
+      "description": "Label two supply chests, one for the Forbidden Magic phylactery and one for Goety’s Arca. Which needs feeding? Decide how you’d restore either bond before risking a second one.\n\nThe first lichdom opens one Lich tree with 100 paid ranks. Keeping both active in a body without dragon ancestry makes an Archlich and opens another 100 in the same tree. If the extra ranks disappear, check each bond. Don’t go hunting for a second skill screen.",
       "reward": {
         "xp": 10,
         "item": "farmersdelight:purple_canvas_sign",
@@ -6132,8 +6132,8 @@
       "first_log": false,
       "icon": "minecraft:soul_lantern",
       "position": [
-        37,
-        18.0
+        -4,
+        24
       ]
     },
     {
@@ -6142,7 +6142,7 @@
       "criterion": {
         "type": "checkmark"
       },
-      "description": "Choose one dragon lineage and one source of lichdom. A Cave Dragon, for instance, can bind a phylactery through Forbidden Magic or follow Goety’s Arca ritual. Keep a single anchor. The second half of the Lich tree belongs to Archliches. If you add Sapient Slime, match magma with Cave, green with Forest or blood with Sea.\n\nLook up the binding rite in its own chapter and plan how to reach the anchor from your roost. Mark the way with this banner.",
+      "description": "Mark a route from your roost to one anchor with this black banner. Take a Cave Dragon as an example. Read Lichdom: Forbidden Magic for a phylactery or Lichdom: Goety for an Arca. Keep one dragon lineage and one bond. The second half of the Lich tree belongs to Archliches.\n\nAdding Sapient Slime as well? Match magma with Cave, green with Forest or blood with Sea. Check the combination before absorbing a slime. Tick when you’ve chosen a compatible plan or ruled it out.",
       "reward": {
         "xp": 10,
         "item": "minecraft:black_banner",
@@ -6157,8 +6157,8 @@
       "first_log": false,
       "icon": "minecraft:dragon_head",
       "position": [
-        37,
-        2.0
+        4,
+        16
       ]
     },
     {
@@ -24820,11 +24820,11 @@
       },
       "depends": null,
       "optional": true,
-      "description": "An enchanting table, a skill book and a Path all ask for experience. Which two could spend the same levels?\n\nStart at Read the Two Skill Systems. The upper branches let you compare costs. The lower hub is Check Path Compatibility. Open any Path that catches your eye. Reading about a transformation won’t give you fangs. I asked.",
+      "description": "I’ve put coffee on the desk. You’re about to choose a future and there are rather a lot of them.\n\nOpen Read the Two Skill Systems beside me. Which two of these spend the same experience, enchanting a pick, buying Mining in the Book of Skills or learning Reservoir I in Wizard?\n\nFor a worked example, follow Check Path Compatibility → Multiclassing. We’ll plan a Monk who becomes a Scholar and a Hunter. You can do the whole exercise on paper. A tick records a lesson for the party. Your own skill screen tells you what you’ve earned.",
       "icon": "minecraft:enchanting_table",
       "position": [
-        0,
-        0.0
+        -4,
+        0
       ]
     },
     {
@@ -29708,7 +29708,7 @@
     {
       "chapter": "Paths and Transformations",
       "title": "Newbie and Normie",
-      "description": "A fresh traveler begins as a Newbie. Read the graduation lesson in Information before you give up that protection. Graduation moves you into Normie automatically. You can stay there, improve your casting and leave every profession open.\n\nFind a safe path from home to a practice ground before graduating. Take these torches. I would like your first lesson to happen in daylight.",
+      "description": "Walk from home to a quiet place outdoors and light the way back with these torches. Check your bed and put aside anything you’d hate to lose.\n\nIn Information → Graduation, read what you’ll give up before you leave Newbie protection. You can come back here first. Check /tmmnewbie status for your own answer. A friend’s graduation won’t change it.\n\nOnce you’re Regular, use the key for Open Discipline Skills. Look for Wizard. You can stay a human, improve your casting and leave every profession open. Tick when you know how to check.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29721,14 +29721,14 @@
       "optional": true,
       "icon": "minecraft:wooden_sword",
       "position": [
-        21,
-        38.0
+        0,
+        4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Earn and Invest MXP",
-      "description": "Open your casting tree and write down your MXP, available points and the price of a rank. After graduation, try an activity named in your Path and compare the totals. At the usual rate, 1,000 credited MXP earns a point. Routine work earns less as your level rises.\n\nIf you can afford a rank and it’s still locked, read its deed. You may have a feat left to perform. Keep a separate tally on this paper.",
+      "description": "Put three figures on the paper. Your ordinary experience level, the MXP level in Wizard and the points you can spend. You can earn points and spend them without losing your MXP level.\n\nAfter Graduation try a spell that actually spends mana, such as a cast from an Ars Nouveau book. Use the same spell again on a valid target. Watch for the gain and reopen the tree. A preview costs nothing. A small gain may leave the level unchanged.\n\nEvery 1,000 credited MXP gives one point. Routine work earns a little less as your level rises. Skills drawing on MXP share that budget. A challenge can still block the next rank when you have plenty of points. Select it and read the missing deed.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29741,14 +29741,14 @@
       "optional": true,
       "icon": "minecraft:amethyst_shard",
       "position": [
-        29,
-        38.0
+        0,
+        8
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Changing Your Path",
-      "description": "Compare two choices before you change anything. Respec → Confirm reset refunds purchases in the selected tree under your server’s rules. For a full departure, read /tyrprogress list and check the Path name twice. Use /tyrprogress leave followed by that full name only when ready. It takes effect immediately. Earned MXP and deeds normally stay with you.\n\nA native form needs its own cure. Its tree can go dormant until that form returns. Label one chest for gear and one for cure supplies before you try.",
+      "description": "Before trying a new life, mark one chest for equipment and one for cure supplies. First check which change you actually want.\n\nFor a refund in the selected tree, read Respec. Only press Confirm reset if you mean it. To leave a profession, read /tyrprogress list for the exact name. Only when ready, use /tyrprogress leave followed by the full name. It acts immediately. Check for the departure message. You can’t resign from your automatic baseline.\n\nEarned MXP and deeds normally stay with you. A native body needs its own cure. Its tree can go dormant until that form returns. Switching off Dedicated Human may pause a profession without freeing its place.\n\nTick when you know which change to use. Please leave your soul where it is for the exercise.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29761,14 +29761,14 @@
       "optional": true,
       "icon": "minecraft:grindstone",
       "position": [
-        37,
-        38.0
+        0,
+        12
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Multiclassing",
-      "description": "You can normally practise two compatible professions. A transformation adds another condition. Try planning around a Golem. It can be a Hunter or a Monk. Even though a human can pair Hunter with Monk, a Golem can’t keep all three together.\n\nCheck the entire combination before a rite. Mark a doubtful choice in yellow on your planning signs. Bare Zerker rules out Monk and Rōnin, for instance.",
+      "description": "Mark two spots in yellow on your plan. A human can normally practise two compatible professions. Put Monk in the first place and Scholar in the second. Wizard still fits. Now try adding Hunter on paper.\n\nWith those two joined and Dedicated Human off, open Wizard → Path Rites → Hunter. Look for “No free profession slot.” You can see that refusal without drinking Poison. If you already have a third profession resting, check which one still owns the place.\n\nFollow Dedicated Human to see what you’d have to give up. If you prefer a transformation, check the whole combination first. A Golem can be a Hunter or a Monk. Giving that same Golem both won’t work.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29781,14 +29781,14 @@
       "optional": true,
       "icon": "minecraft:chain",
       "position": [
-        29,
-        26.0
+        8,
+        -8
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Dedicated Human",
-      "description": "If you’re a graduated human in survival, find Dedicated Human in your casting tree. Turning it on lets you practise a third compatible profession and closes the door to transformations. Leave it off if you’re planning a new body.\n\nSwitching it off can suspend the extra profession. Its purchases are kept while it rests. Lay these carpets down for your two usual practice spots and decide where a third would go.",
+      "description": "Put the two blue carpets beside the yellow marks for the two professions you hope to keep alongside Monk. There’s a price for the extra place. Dedicated Human blocks transformations.\n\nWhile human in survival after Graduation, open Wizard. Use the Dedicated Human button only if you accept that price. Check for ON. Reopen Path Rites → Hunter. If the slot warning has gone, read the next requirement. This decision gives you room for the rite. You still have to perform it.\n\nFollow The Monk Path → Scholar → The Hunter Path. If you want both companions in Unlimited, finish both rites before Classic mastery. Leave the choice on. Turning it off can suspend the third profession. It keeps its ranks and still owns the place.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29801,14 +29801,14 @@
       "optional": true,
       "icon": "minecraft:player_head",
       "position": [
-        37,
-        26.0
+        8,
+        -12
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Unlimited Monk",
-      "description": "Check your Classic trials, 125 ranks and Ender Dragon deed. In Frontier, look for the offering of five Mysterious Scrap Metal. To become an Unlimited Monk, master Classic as a human. Go solo or turn on Dedicated Human to keep practising as a Beastfriend, Hearthkeeper, Hunter, Scholar or Smith.\n\nWant two professions alongside Monk? Take both before you master Classic. If you go solo, you can add one later. Turning off Dedicated Human pauses those professions and keeps your ranks. Mark a practice spot for each discipline.",
+      "description": "Lay the white carpet at your practice spot. Do a head count before you cross it.\n\nFor a human Monk, the ordinary route is solo. With Dedicated Human on, Beastfriend, Hearthkeeper, Hunter, Scholar and Smith are possible companions. Want Scholar and Hunter together? Join both before finishing Classic. If you graduate alone, you can add one approved companion later. You can’t save the second place for later.\n\nIn Monk check your Classic trials, 125 ranks and Ender Dragon deed. The last deed can complete mastery for you. Have the roster ready first. In Unlimited, read each realm requirement carefully. The Sacrifice button spends the offering.\n\nLook for Classic Mastery and use Classic → Unlimited. Select Martial Arts → Flurry of Blows and read the next rank’s requirements, including Fist Tempo. An unlocked page still has work for you.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29821,14 +29821,14 @@
       "optional": true,
       "icon": "minecraft:dragon_breath",
       "position": [
-        37,
-        -26.0
+        12,
+        -16
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Hunter Brewing",
-      "description": "Look up Bio-Mutagen and Mutagenic Brew in EMI. Start with a regular timed potion. If you made it in Iron’s Alchemist Cauldron, draw a 250 mB bottle first. Combine the bottle with Bio-Mutagen in a brewing stand. Keep one untreated bottle for comparison.\n\nCheck the effects before drinking. Instant effects and permanent effects give no mutation credit. Flying is excluded here too. Compare /tyrprogress mutations before and after a qualifying dose.",
+      "description": "Fill the three bottles and make Awkward Potions with Nether Wart. Add sugar for Swiftness. Keep one untreated. A bottled 250 mB portion from Iron’s Alchemist Cauldron also has to match a qualifying brew.\n\nCraft Bio-Mutagen from four moss blocks, four rotten flesh and one spider eye in any arrangement. Fuel a brewing stand. Put a Swiftness bottle below and Bio-Mutagen above. Check for Mutagenic Brew with a timed Speed effect. An instant effect, a permanent effect or Flying won’t do.\n\nAs a Hunter, check /tyrprogress mutations before and after a dose. Look for progress in ticks. One bottle needn’t fill the target. If the count won’t move, check the potion and your active Path before making a barrelful. Active mutations can make you hungry.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29841,14 +29841,14 @@
       "optional": true,
       "icon": "minecraft:brewing_stand",
       "position": [
-        37,
-        -18.0
+        20,
+        -16
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Bare Zerker",
-      "description": "Read the Bare Zerker preview before nightfall. Plan a retreat and leave armor and shields at home. Defeat five hostiles in one night with a sword or axe. Avoid spells throughout the attempt. Before sunrise, crouch and use blue dye in the air to paint yourself with woad.\n\nUse the blue carpet to mark the safe way back. The dye goes on you.",
+      "description": "This is a fork away from the Monk plan. Bare Zerker conflicts with Monk and Rōnin. Read the preview before nightfall. Plan a retreat and leave armor and shields at home.\n\nDefeat five hostiles in one night with a sword or axe. Avoid spells throughout the attempt. Check your count in Path Rites before using the dye. Before sunrise, crouch and use blue dye in the air to paint yourself with woad.\n\nUse this blue carpet to mark the safe way back. The dye goes on you.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29861,14 +29861,14 @@
       "optional": true,
       "icon": "minecraft:iron_axe",
       "position": [
-        37,
-        -14.0
+        20,
+        -8
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Rōnin",
-      "description": "At a Bountiful board, wear a complete iron set or better. Plan ten different bounties you can redeem fighting only with swords. Drink an alcoholic beverage between each pair of turn-ins. Check your equipment before leaving. Breaking the rules, abandoning the attempt or dying can reset it.\n\nIf a Path conflict blocks you after the tenth, resolve it and revisit the board in trial gear. Pack a meal for the road. My champions keep forgetting that a drink is only half of supper.",
+      "description": "For a different sword career, check Rōnin in Path Rites first. Wear full iron or better to a Bountiful board. Plan ten different bounties. Fight only with swords and drink alcohol between turn-ins. That’s nine gaps to plan for.\n\nFor supplies see Alcohol is Magic → First Brew: Beer. Bring wheat, wheat seeds and a brown mushroom to the Keg. Take food with you too. Look at the Rōnin preview after the first hand-in and again after the next.\n\nDeath, breaking the rules or abandoning the attempt can reset progress. If a Path conflict blocks you after the tenth, resolve it and revisit the board in trial gear. Check your tree before starting another ten.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29881,14 +29881,14 @@
       "optional": true,
       "icon": "minecraft:iron_sword",
       "position": [
-        45,
-        -14.0
+        24,
+        -8
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Beastfriend",
-      "description": "Choose a companion bonded to you. Personally heal that animal or travel 500 blocks together. Then crouch and use a poppy on the very same companion. Crossing the finish line with someone else’s wolf would be awkward.\n\nCheck the Beastfriend preview before you set out. Mark a resting spot in red for the journey home.",
+      "description": "Pick a companion bonded to you. Check Beastfriend in Path Rites. Set this red wool down at the start of your walk.\n\nPersonally heal the animal when it needs care, or travel 500 blocks together. Keep the same animal close. To join, crouch and use a poppy on that companion. If it fails, check the bond before you try another flower. Crossing the finish line with someone else’s wolf would be awkward.\n\nLook for Beastfriend among the joined trees. Plan a trip you’d both enjoy.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29901,14 +29901,14 @@
       "optional": true,
       "icon": "minecraft:wolf_armor",
       "position": [
-        29,
-        32.0
+        8,
+        4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Hearthkeeper",
-      "description": "Check the recipes for bread, mushroom stew and cake. Make all three yourself. Place your own cake beside a lit campfire. Crouch and ring a bell within eight blocks of the cake to join.\n\nOnce you’re a Hearthkeeper, light a campfire to mark your kitchen. Decide where the bowls will go. Leave room for a guest or two.",
+      "description": "Make bread, mushroom stew and cake yourself. Save one bowl for a guest. Set your cake beside a lit campfire. To join Hearthkeeper, crouch and ring a bell within eight blocks of the cake. Check for your new tree.\n\nIf nothing happens, check who made and placed the cake, the fire and the distance. Light a campfire after joining to mark your kitchen.\n\nIf you came to become Hearth Fae, put the bell away and read that lesson first. My kitchen has had some very interesting misunderstandings.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29921,14 +29921,14 @@
       "optional": true,
       "icon": "minecraft:cake",
       "position": [
-        37,
-        32.0
+        12,
+        4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Scholar",
-      "description": "Look for Local Brewery and Enchanter in Advancements. Earn both and personally finish brushing fifteen blocks of suspicious sand or gravel. Check Scholar in Path Rites before you publish.\n\nWrite a book, sign your own original with the exact title Thesis and put it on an empty lectern. Save some ink for the next volume. I would dearly love to know what you found down there.",
+      "description": "As a graduated human, take lapis and a tool to Basic → Install an Enchanting Table. Enchant something yourself for Enchanter. For Local Brewery take a potion you’ve brewed out of the stand. Look for both in Advancements.\n\nSearch Brush in EMI. Use the ordinary Brush on suspicious sand in a desert well or suspicious gravel in trail ruins. Hold use until the item comes out. Don’t dig up the block. Check Wizard → Path Rites → Scholar for Brushings. Finish fifteen yourself. Stop at fourteen once to see the difference.\n\nWhen it says “Academic prerequisites complete,” check the blocker below as well. For a second profession after Monk, keep a place free. Combine a book, this ink sac and a feather. Write a page, sign your own original with the exact title Thesis and put it on an empty lectern. Check for Scholar. A copy or another author won’t do.\n\nTry Soft Shoes in Fieldcraft. Compare sneaking along the same stretch of floor. Eyes Adjusted needs Darkness to expire naturally. Monk’s Purification after the Wither can clear it too soon. Leave that trial for later if this happens. You can continue to Hunter.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29941,14 +29941,14 @@
       "optional": true,
       "icon": "minecraft:brush",
       "position": [
-        29,
-        -34.0
+        16,
+        -12
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Comparative Magic",
-      "description": "In Scholar, look up Marginalia III and Expanded Catalogue I before starting a ritual journal. Then compare successful rituals from five different mods to earn five Comparative Magic ranks. Five rites from one tradition will leave you with a very fine first chapter.\n\nMake a quill and give each tradition a page. Record the ritual, its result and what changed in Scholar.",
+      "description": "Make a Book and Quill with a book, ink and one of these feathers. Give five different magic traditions a page each.\n\nIn Scholar, check Marginalia III and Expanded Catalogue I first. Expanded Catalogue needs Expanded Finds. As a Scholar, personally brush out a pottery sherd. An old sherd on the mantel won’t count. Check for the rank after each ritual before spending more ingredients.\n\nFor your first page, take a book, black dye and a feather to Occultism → What the Grass Conceals. Follow the chalk and binding lessons to Four Metals, One Worker. Summon the Foliot Crusher yourself and check Comparative Magic before trying another. A ritual that finished too early can be repeated after you qualify.\n\nFor the other pages, consider a Goety Arca, Malum’s Rite of Healing, a basic Ambrosia ritual in Primal Magick and the broom ritual in Witchery. Record the school, result and new rank. Five successful rites from one tradition will leave you with a very fine first chapter.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29961,14 +29961,14 @@
       "optional": true,
       "icon": "minecraft:lectern",
       "position": [
-        37,
-        -34.0
+        16,
+        -16
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Dwarf",
-      "description": "Plan a safe descent to the bottom five layers of the world. Stand directly on bedrock, crouch and use a golden apple on the block beneath your feet. Keep the apple out of your mouth until you’ve decided. It’s an offering.\n\nDwarves can earn MXP mining ore without Silk Touch. Check your pick and leave these ladders for the climb home.",
+      "description": "Save a golden apple for the bottom of the world. Descend by a stair or ladder and carry light. In the Overworld the lowest five layers are Y −64 through −60. Find an exposed bedrock block you can stand on. Use these ladders to keep the return path open.\n\nTo become a Dwarf, stand directly on the bedrock, crouch and use the apple on the block under your feet. Eating it is a very expensive way to miss the point. Check Dwarf in your joined trees.\n\nTry a vein of ore with a suitable pick without Silk Touch and watch for MXP. Keep the first iron for the Smith’s anvil if you like the sound of a workshop.",
       "criterion": {
         "type": "checkmark"
       },
@@ -29981,14 +29981,14 @@
       "optional": true,
       "icon": "minecraft:golden_apple",
       "position": [
-        37,
-        -10.0
+        12,
+        -4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Smith",
-      "description": "Open Smith in Path Rites. Craft an anvil, an iron hoe, four pieces of iron armor and an iron sword, pickaxe, axe and shovel yourself. Personally reforge the armor and the last four tools to Apotheosis Uncommon or better. The hoe and anvil only need crafting.\n\nCheck the missing work again. When you’re ready to join, crouch and use one iron ingot on an anvil. Here are bricks for a level workshop floor.",
+      "description": "Lay a workshop floor with the stone bricks. Check Wizard → Path Rites → Smith. Craft your own anvil, iron hoe, full iron armor, iron sword, pickaxe, axe and shovel. A gift can start your workshop but won’t prove you made it.\n\nAt an Apotheosis Reforging Table, personally reforge the four armor pieces and the sword, pickaxe, axe and shovel to Uncommon or better. Check the rarity on each tooltip. The hoe and anvil only need crafting. Check “Still needed” before spending materials again.\n\nWhen the preview says “Crafts and reforges complete,” check for any other blocker. To join, crouch and use one iron ingot on an anvil. Find Smith in your trees afterwards.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30001,14 +30001,14 @@
       "optional": true,
       "icon": "minecraft:anvil",
       "position": [
-        45,
-        -10.0
+        16,
+        -4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Golem",
-      "description": "Look up the Ancient Motive Core from Embers in EMI. To become a Golem, remove every piece of armor, aim into open air and use the core. The change consumes it. Read Fitting and Repairs before committing.\n\nOrdinary healing won’t mend this body. Stock this barrel with iron ingots. When damaged, hold one in your main hand and use /forgepath repair. A basic repair restores up to four hearts.",
+      "description": "Before changing, fill the barrel with iron ingots and read Fitting and Repairs. A Golem has a different idea of first aid. Only commit if you can keep the barrel stocked.\n\nFind the Ancient Motive Core from Embers in EMI. Remove every piece of armor. Use the core in open air to become a Golem. The change consumes it. Check your new tree before making another.\n\nOrdinary healing won’t mend you. When damaged, hold an iron ingot in your main hand and use /forgepath repair. A basic repair can restore up to four hearts. Compare before and after.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30021,14 +30021,14 @@
       "optional": true,
       "icon": "minecraft:carved_pumpkin",
       "position": [
-        53,
-        -10.0
+        20,
+        -4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Fitting and Repairs",
-      "description": "A Golem can hold an armor piece for an empty slot and run /forgepath install. Allow ten uninterrupted seconds. Fitted armor stays with you through death. To take off the chest piece, make room and use /forgepath remove chest. Leave the spare set on this stand.\n\nCheck Mending on your chest plating. Experience repairs eligible gear first. Only the amount left over can mend your body.",
+      "description": "Use the stand for a spare set. As a Golem, start with an empty armor slot. Hold the matching piece and run /forgepath install. Allow ten uninterrupted seconds. Check the slot before moving on. You earn MXP for the first fit of each kind.\n\nFitted armor stays through death. For the chest piece, make inventory room and use /forgepath remove chest. Put the recovered piece back on the stand.\n\nWhen you test Mending, check the damage on your gear first. Equipment gets the first use of repair experience. Only the remainder can mend your body.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30041,14 +30041,14 @@
       "optional": true,
       "icon": "minecraft:iron_helmet",
       "position": [
-        61,
-        -10.0
+        24,
+        -4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Hearth Fae",
-      "description": "Lay out a square five blocks wide with a lit campfire at the center. Plant four flowers on the same level inside the square. Here are two to get you started. Place a cake directly beside the fire.\n\nTo become Hearth Fae, use a honey bottle on the campfire. A Hearthkeeper would ring a bell instead. Check which life you’re inviting in before you reach for either.",
+      "description": "Mark out a five by five garden. Center a lit campfire. Plant four flowers inside the square on the same level as the fire. These two tulips get you halfway there. Put a cake directly beside the campfire.\n\nCheck your choice. A Hearthkeeper rings a bell. For Hearth Fae, use a honey bottle on the campfire. If the rite fails, check the flame, the cake and all four planting spots before trying another bottle.\n\nLook for Hearth Fae in your joined trees. Read both Pixie and Dryad before making further plans.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30061,14 +30061,14 @@
       "optional": true,
       "icon": "minecraft:honey_bottle",
       "position": [
-        45,
-        32.0
+        16,
+        4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Pixie",
-      "description": "Wait until night with a feather and glowstone dust in your inventory. Find a flowering azalea shrub. Use a honey bottle on the shrub to make the offering. An azalea tree can grow very tall, and I would hate to see you climbing it with an open bottle.\n\nOnce you’re a Pixie, try pollinating these two flowers with an empty hand. Plant them at least eight blocks apart.",
+      "description": "Wait until night. Find a flowering azalea shrub. Carry a feather and glowstone dust in your inventory. To become a Pixie, offer a honey bottle to the shrub. Check for pink flowers on the shrub itself if nothing happens. An azalea tree can grow very tall, and I’d hate to see you climbing it with an open bottle.\n\nFind Pixie in the skill screen. Plant these two flowers at least eight blocks apart. Try pollinating them with an empty hand. Tick when you’ve planned a little flight between the two.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30081,14 +30081,14 @@
       "optional": true,
       "icon": "minecraft:flowering_azalea",
       "position": [
-        53,
-        30.0
+        20,
+        4
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Dryad",
-      "description": "Grow an oak, a birch and a spruce from saplings yourself. Leave a living tree standing with its natural leaves near the trunk. At sunrise, use a flower in your main hand on a log of that tree to join the Dryads.\n\nChoose a clearing with room for three crowns. Try the bone meal on a sapling that has enough light and space.",
+      "description": "Pick a clearing with room for three crowns. Plant oak, birch and spruce saplings. Grow one of each yourself. Try the bone meal on a sapling with light and room overhead. Leave a living tree standing with natural leaves near its trunk.\n\nAt sunrise, use a flower in your main hand on a log of that tree to join the Dryads. If it fails, check the time and the canopy. A fence post with a flowerpot on top will disappoint us both.\n\nCheck for Dryad in your trees. If you’re considering Sapient Slime, keep a patch of moss nearby for the green family.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30101,14 +30101,14 @@
       "optional": true,
       "icon": "minecraft:oak_sapling",
       "position": [
-        53,
-        34.0
+        20,
+        8
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Sexy Demon",
-      "description": "Look up the Potion of Infestation in EMI. Drinking it in the Nether is the rite for Sexy Demon. If you’re considering Monk as well, take the demon form first.\n\nFire and lava suit this body, but rain and water hurt. Check Nether foods and charred meals before leaving. Use these bricks to roof the far side of your portal. Even a goddess can’t promise you a sunny homecoming.",
+      "description": "Look up the Potion of Infestation in EMI. Drinking it in the Nether is the rite for Sexy Demon. If you want Monk too, take the demon form first. Check that order before you practise First Light.\n\nFire and lava suit this body. Rain and water hurt. Check Nether foods and charred meals. Use the bricks to roof the Overworld side of your portal before you change. Even a goddess can’t promise a sunny homecoming.\n\nAfter the rite check Open Discipline Skills while still under cover. If your new tree is missing, read Path Rites before taking another dose.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30121,14 +30121,14 @@
       "optional": true,
       "icon": "minecraft:magma_cream",
       "position": [
-        37,
-        -6.0
+        8,
+        0
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Spawn",
-      "description": "In the Deep Dark, the Spawn rite takes an echo shard in your main hand. Crouch and use it on a sculk catalyst while Darkness is active. Plan a quiet route out with this wool before approaching.\n\nIf you’re a Hunter, becoming Spawn replaces that profession and frees its points. Take Sea Dragon first if you want both forms. After joining, complete your trials and open /tyr_anatomy to choose up to two major and three minor organs as you grow.",
+      "description": "Read this before reaching for a shard. Becoming Spawn replaces Hunter and frees its points. Take Sea Dragon first if you want both forms. Check whether anything clears Darkness from you.\n\nPlan a quiet exit from the Deep Dark with this wool. Hold an echo shard in your main hand. While Darkness is active, crouch and use the shard on a sculk catalyst. If the effect has already gone, retreat and check your plan.\n\nAfter joining, check Spawn and complete the listed trials. Open /tyr_anatomy to see which slots have grown. You can eventually choose up to two major and three minor organs.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30141,14 +30141,14 @@
       "optional": true,
       "icon": "minecraft:sculk_catalyst",
       "position": [
-        45,
-        -6.0
+        12,
+        0
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Sapient Slime",
-      "description": "Check the Potion of Oozing recipe in EMI. Hold the bottle in your main hand and a slimeball in your off hand. Use them on a cauldron and check the new name, Potion of Sapient Oozing, before drinking to transform.\n\nAfter twenty common ranks, right-click a wild slime to choose a family. Absorb it on moss for green, beside lava for magma or beside redstone dust for blood. A Dryad needs green. Mark your chosen spot with a carpet nearby.",
+      "description": "Look up Potion of Oozing in EMI. Hold the potion in your main hand and a slimeball in your off hand. Use them on a cauldron. Check for the name Potion of Sapient Oozing before drinking. Stop here if you’re undecided.\n\nOpen Sapient Slime after changing. At twenty common ranks, right-click a wild slime to choose a family. Plan only one condition at the spot. Moss for green, nearby lava for magma or nearby redstone dust for blood. A Dryad needs green.\n\nUse the lime carpet as a marker beside the chosen spot. Keep the actual moss clear.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30161,14 +30161,14 @@
       "optional": true,
       "icon": "minecraft:slime_ball",
       "position": [
-        61,
-        34.0
+        24,
+        8
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Cave Dragon",
-      "description": "Set aside raw land meat and look up Dragon Survival’s charred foods before choosing Cave. Compare a cooked meal with its charred counterpart. Even a very patient cook with a smoker can make the wrong supper. Keep the smoker for your guests.\n\nOpen Mountain Bastion in the Cave branch. Read which damage it reduces and find a patch of native stone where you could stand your ground.",
+      "description": "Stock raw land meat for Cave. Compare cooked meat with its charred counterpart in Dragon Survival’s recipes. Keep this smoker for your guests. Cooking your lunch twice is a surprisingly poor way to become a dragon.\n\nRead Mountain Bastion in the Cave branch. Find a patch of native stone to stand on and check what damage the skill covers. Pick one sheltered spot to recover before advancing farther.\n\nFor another breath while keeping this body, read A Second Lineage.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30181,14 +30181,14 @@
       "optional": true,
       "icon": "minecraft:magma_block",
       "position": [
-        37,
-        6.0
+        8,
+        16
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Sea Dragon",
-      "description": "Make room for raw seafood and sea plants. Plant the kelp underwater close to home. Check the food tooltip before you cook anything.\n\nFind Sleek Form in the Sea branch. Compare a swim between two landmarks before and after a rank. Look up Aquatic Communion before exploring an ocean monument. Defeating an Elder Guardian as a Sea Dragon can win you peace with some aquatic creatures.",
+      "description": "Plant the kelp underwater close to home. Put raw seafood and sea plants in the pantry. Check the food tooltip before cooking a whole catch.\n\nFind Sleek Form in the Sea branch. Time a swim between two landmarks before and after a rank. Swim back the other way as well. Even a dragon gets help from the current.\n\nLook up Aquatic Communion before you enter an ocean monument. Defeating an Elder Guardian as a Sea Dragon can win peace with some aquatic creatures. Check your own deed before swimming past a second guardian.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30201,14 +30201,14 @@
       "optional": true,
       "icon": "minecraft:prismarine_shard",
       "position": [
-        37,
-        10.0
+        8,
+        20
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Forest Dragon",
-      "description": "Compare an apple, a raw carrot and a loaf of bread before choosing Forest. Stock fruit and vegetables. Grain alone won’t feed you. Plant a row of carrots beside a sunny patch of grass.\n\nLook up Green Recovery for healing on grass or in direct daylight. For Shepherd’s Blessing, complete fifty breeding events as a Forest Dragon. Count the successful pairings, dear one. Counting every animal you feed will make a mess of the arithmetic.",
+      "description": "Compare an apple, a raw carrot and a loaf of bread before choosing Forest. Stock fruit and vegetables. Grain alone won’t feed you. Plant these carrots beside a sunny patch of grass.\n\nRead Green Recovery. Pick a place where you can heal on grass or in direct daylight. For Shepherd’s Blessing, complete fifty breeding events as a Forest Dragon. Check progress after one pair has a baby. Counting every animal you feed will make a mess of the arithmetic.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30221,14 +30221,14 @@
       "optional": true,
       "icon": "minecraft:azalea",
       "position": [
-        37,
-        14.0
+        8,
+        24
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Hybrid Forms",
-      "description": "A hybrid begins with compatible choices. Compare a Dwarf who becomes Hearth Fae, called a Brownie, with a Gilded Pixie, called a Gold Fairy. Each half still calls for its own rite.\n\nFor another example, take Monk before Dragon. If it’s the demon form you want with Monk, take Sexy Demon first. Mark the first rite in yellow and check how your new body will handle the next one.",
+      "description": "Mark two rites in yellow. A Dwarf who becomes Hearth Fae is a Brownie. A Gilded Pixie is a Gold Fairy. Each half calls for its own rite. Take a look at your diet after the first change. Can you still use the second offering?\n\nOrder matters. Take Monk before Dragon. For Monk with Sexy Demon, take the demon form first. Leave Dedicated Human off for a transformation. Check the next preview before you commit. A name for a hybrid doesn’t give you either half.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30241,14 +30241,14 @@
       "optional": true,
       "icon": "minecraft:honeycomb",
       "position": [
-        45,
-        18.0
+        16,
+        0
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "Greater Forms",
-      "description": "Try planning a Dwarf who becomes a Smith and a Golem. That trio fits. For Tinkerhellion, finish Gilded and Pixie before Bare Zerker. For Fairy Queen, combine Hearth Fae, Hearthkeeper and Beastfriend before adding Pixie. Mark each step with a square of wool.\n\nThere’s even room for a Scholar in a Gilded Archlich’s study. Complete both lichdoms and Gilded before Scholar. Losing either lichdom can put that scholarship on hold until the bond returns.",
+      "description": "Lay three purple squares for Dwarf, Smith and Golem. Try planning each rite on its own square. Can you finish the reforges before you start fitting armor?\n\nFor Tinkerhellion, finish Gilded and Pixie before Bare Zerker. For Fairy Queen, combine Hearth Fae, Hearthkeeper and Beastfriend before adding Pixie.\n\nThere’s even room for a Scholar in a Gilded Archlich’s study. Complete both lichdoms and Gilded before Scholar. Losing a bond can put that scholarship on hold. Check for a suspended tree before you rewrite your Thesis.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30261,14 +30261,14 @@
       "optional": true,
       "icon": "minecraft:beacon",
       "position": [
-        53,
-        18.0
+        20,
+        0
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "A Second Lineage",
-      "description": "Keep your original dragon body and grow to full adulthood. Master all its native abilities, the Dragon foundation and your lineage. Monks need 125 Classic ranks before their first dragon form. Stop casting and check that your other Paths allow the new lineage.\n\nFor example, a Cave Dragon can hold an Elder Dragon Heart in the main hand and use /tyrdragon evolve sea. Success spends the heart. Mark the original roost with this banner. You’ll still have one body.",
+      "description": "Mark your original roost with the red banner. Grow to full adulthood. Master your native abilities, Dragon foundation and first lineage. A Monk needs the 125 Classic ranks before the first dragon form for this plan. Check the other Paths for conflicts.\n\nLook for an Elder Dragon Heart in dragon vault loot. Check the name carefully. An Elder Dragon Bone is for the altar. Stop casting before you offer the Heart.\n\nFor example, a Cave Dragon can hold the Heart in the main hand and use /tyrdragon evolve sea. Success spends the Heart. Check the new lineage before offering anything else. You’ll still have one body.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30281,14 +30281,14 @@
       "optional": true,
       "icon": "minecraft:dragon_egg",
       "position": [
-        45,
-        6.0
+        12,
+        16
       ]
     },
     {
       "chapter": "Paths and Transformations",
       "title": "True Dragon",
-      "description": "Once Sea is yours, stop casting and try /tyrdragon breath sea. Check the skills shared by your first pair of lineages. Master those before offering another Elder Dragon Heart for the third.\n\nFor True Dragon, finish the foundation, all three branches and the skills of all three pairs. Check Cave with Sea, Cave with Forest and Sea with Forest separately. Fly this banner by the roost when you’ve chosen your next pair.",
+      "description": "Once you’ve added Sea, stop casting and try /tyrdragon breath sea. Check the selected breath before using it. Fly the cyan banner alongside your first one.\n\nOpen the skills shared by the first pair. Master them before you offer another Elder Dragon Heart for the third lineage. If a third choice is blocked, check that shared branch and your other Paths first.\n\nFor True Dragon, finish the foundation, all three branches and all three pairs. Check Cave with Sea, Cave with Forest and Sea with Forest separately. Tell me which pantry you’ll keep. I still have the breadbox.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30301,8 +30301,8 @@
       "optional": true,
       "icon": "minecraft:end_crystal",
       "position": [
-        53,
-        6.0
+        16,
+        16
       ]
     },
     {
@@ -30428,7 +30428,7 @@
     {
       "chapter": "Paths and Transformations",
       "title": "Leap of Faith",
-      "description": "Wait until you are a Monk in Survival, your previous trial is complete and Leap of Faith is available. Inspect one open Overworld shaft all the way down. A distant view can hide a ledge. At the bottom prepare a water landing near Y −60. Test the water and clear the approach before climbing.\n\nBuild a platform with a central opening near the height limit. Start at Y 319 or higher and fall at least 379 blocks without a stop. Land at Y −59 or lower. Check the counter. A ledge or a trip through a portal can interrupt the fall. Leave the Star Fissure out of it. I had enough excitement watching the first attempt.",
+      "description": "Look for Leap of Faith after Creeper Kiss in Classic. Wait for the trial to be available on your own Monk in survival. Check the whole Overworld shaft from below. A distant view can hide a ledge.\n\nUse scaffolding to inspect the approach. Plan a deep water landing near Y −60, test it from low down and clear everything above it. Leave a way out. Build an opening in a platform near the height limit.\n\nThe start must be at Y 319 or higher, the landing at Y −59 or lower and the uninterrupted fall at least 379 blocks. From 319 to −59 is only 378. Check the actual water surface before you decide. A ledge or a portal can interrupt the fall.\n\nTick for the plan alone. If you make the jump, check the Monk trial as well as the vanilla advancement. Leave the Star Fissure out of it. I had enough excitement watching the first attempt.",
       "criterion": {
         "type": "checkmark"
       },
@@ -30441,8 +30441,8 @@
       "optional": true,
       "icon": "minecraft:water_bucket",
       "position": [
-        37,
-        -22.0
+        12,
+        -8
       ]
     }
   ]
