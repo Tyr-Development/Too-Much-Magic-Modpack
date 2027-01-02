@@ -452,6 +452,101 @@
           "projecte:medium_covalence_dust"
         ]
       }
+    ],
+    "scriptor:writing_table": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/stations/writing_table.json",
+        "inputs": [
+          "#minecraft:wooden_slabs",
+          "minecraft:glass_bottle",
+          "minecraft:paper",
+          "minecraft:purple_wool"
+        ]
+      }
+    ],
+    "scriptor:writable_spellbook": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/spellbooks/writable_spellbook.json",
+        "inputs": [
+          "minecraft:feather",
+          "minecraft:ink_sac",
+          "minecraft:paper",
+          "scriptor:spellbook_binder"
+        ]
+      }
+    ],
+    "scriptor:leather_binder": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/spellbooks/leather_binder.json",
+        "inputs": [
+          "minecraft:leather",
+          "minecraft:stick",
+          "minecraft:string"
+        ]
+      }
+    ],
+    "scriptor:book_of_books": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/spellbooks/book_of_books.json",
+        "inputs": [
+          "minecraft:leather",
+          "minecraft:string",
+          "scriptor:spellbook_binder"
+        ]
+      }
+    ],
+    "scriptor:unwritten_scroll": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/spellbooks/unwritten_scroll.json",
+        "inputs": [
+          "minecraft:copper_ingot",
+          "minecraft:paper",
+          "minecraft:string"
+        ]
+      }
+    ],
+    "scriptor:chalk": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/misc/chalk.json",
+        "inputs": [
+          "minecraft:calcite"
+        ]
+      }
+    ],
+    "scriptor:redirect_crystal": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/misc/redirect_crystal.json",
+        "inputs": [
+          "#minecraft:planks",
+          "minecraft:amethyst_shard",
+          "minecraft:glass"
+        ]
+      }
+    ],
+    "scriptor:casting_crystal": [
+      {
+        "pin": "mods/scriptor-magicae.pw.toml",
+        "digest": "32fece570d3f1086cc59229b1b861fd277da41e8",
+        "path": "data/scriptor/recipe/misc/crystals/casting_crystal.json",
+        "inputs": [
+          "minecraft:amethyst_shard",
+          "minecraft:redstone"
+        ]
+      }
     ]
   },
   "tags": {
@@ -2051,6 +2146,7 @@
     "minecraft:bricks",
     "minecraft:brown_mushroom",
     "minecraft:bucket",
+    "minecraft:calcite",
     "minecraft:candle",
     "minecraft:carrot",
     "minecraft:carved_pumpkin",
@@ -2320,6 +2416,8 @@
     "scriptor:coordinate_tag",
     "scriptor:ethereal_fig",
     "scriptor:mob_tag",
+    "scriptor:note_tier1",
+    "scriptor:note_tier2",
     "scriptor:player_tag",
     "ssedeco:bridle_hook",
     "ssedeco:feed_bag_brown",

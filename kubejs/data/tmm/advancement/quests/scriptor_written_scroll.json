@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "written_scroll": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "scriptor:spell_scroll"
+          }
+        ]
+      }
+    }
+  }
+}

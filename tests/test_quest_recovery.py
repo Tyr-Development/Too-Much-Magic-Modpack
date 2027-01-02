@@ -42,6 +42,12 @@ class Recovery(unittest.TestCase):
         foliot = "544D7C0E03000004"
         djinni = "544D7C0E03000006"
         shortcuts = {
+            # Scriptor books and expeditions can be found in any order.
+            "544D7B0300000004": (None, "544D303001400001"),  # trade via desk
+            "544D7B0300000007": (None, "544D7B0300000006"),  # End independently
+            "544D7B0300000008": (None, "544D7B0300000006"),  # desert pyramid
+            "544D7B0300000012": (None, "544D7B030000000C"),  # found tool spell
+            "544D7B0300000015": (None, "544D7B030000000C"),  # found lectern text
             # Iron's Spells has several independent entry points.
             "544D7C0A03000004": (None, "544D7C0A03000003"),  # found book
             "544D7C0A03000006": (None, "544D7C0A03000005"),  # looted scrolls

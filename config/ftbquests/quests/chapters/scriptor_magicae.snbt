@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D303001400001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "scriptor_magicae"
@@ -6,20 +7,44 @@
 	icon: { id: "scriptor:dictionary" }
 	id: "544D203001400000"
 	images: [
+		{ id: "564D7B0300000004", image: "#62C4F0", order: 1, x: -8.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D7B0300000004", hover: ["Open The Village Linguist"] },
+		{ id: "564DE28C00020001", image: "#62C4F0", order: 1, x: -8.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE28C00020001", hover: ["Open The First Word Back"] },
+		{ id: "564DE28C00010001", image: "#62C4F0", order: 1, x: -2.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE28C00010001", hover: ["Open Read It Before You Say It"] },
+		{ id: "564DE28C00030001", image: "#62C4F0", order: 1, x: -4.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE28C00030001", hover: ["Open A Shelf of Tricks"] },
+		{ id: "564D7B0300000007", image: "#62C4F0", order: 1, x: 0.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D7B0300000007", hover: ["Open The Last Shelf"] },
+		{ id: "564DE28C00060001", image: "#62C4F0", order: 1, x: 0.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE28C00060001", hover: ["Open A Library Across the Void"] },
+		{ id: "564D7B0300000008", image: "#62C4F0", order: 1, x: 2.0000d, y: -10.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D7B0300000008", hover: ["Open Six Dangerous Titles"] },
+		{ id: "564DE28C00050001", image: "#62C4F0", order: 1, x: 2.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE28C00050001", hover: ["Open The Stacks Below"] },
+		{ id: "564DE28C00040001", image: "#62C4F0", order: 1, x: -2.0000d, y: -10.0000d, width: 5.0654d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544DE28C00040001", hover: ["Open An Archivist at Sea"] },
+		{ id: "564DE28C00070001", image: "#62C4F0", order: 1, x: -6.0000d, y: -12.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE28C00070001", hover: ["Open A Word Between Words"] },
+		{ id: "564D7B0300000012", image: "#62C4F0", order: 1, x: 2.1071d, y: 9.8929d, width: 4.7119d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D7B0300000012", hover: ["Open Borrowed Time"] },
+		{ id: "564D7B0300000015", image: "#62C4F0", order: 1, x: 0.0000d, y: 14.0000d, width: 3.0467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7B0300000015", hover: ["Open The Night Shift"] },
+		{ id: "564DE28C00080001", image: "#62C4F0", order: 1, x: -6.0000d, y: 12.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE28C00080001", hover: ["Open A Single Reading"] },
+		{ id: "5857501000A00000", image: "#62C4F0", order: 1, x: 2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D501000A00000", hover: ["Open Iron Materials"] },
+		{ id: "5857501000F00000", image: "#62C4F0", order: 1, x: -10.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D501000F00000", hover: ["Open Try a First Spell or Ritual"] },
+		{ id: "5857E001000B0001", image: "#62C4F0", order: 1, x: 6.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE001000B0001", hover: ["Open A Library Below Ground"] },
+		{ id: "58578C0F03000003", image: "#62C4F0", order: 1, x: -2.0000d, y: -14.0000d, width: 5.0654d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D8C0F03000003", hover: ["Open Across the Gap"] },
+		{ id: "5857502001100000", image: "#62C4F0", order: 1, x: -2.1071d, y: 16.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001100000", hover: ["Open Smelt Without Fuel: Scriptor Lectern"] },
 		{
 			id: "544D7B0200000000"
 			image: "tmm:textures/questpics/scriptor_magicae/background.png"
 			x: 0.0d
-			y: 14.0d
-			width: 32.0d
-			height: 39.98574d
+			y: 6.0d
+			width: 48.0d
+			height: 59.97861d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 16
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5757501000A00000", linked_quest: "544D501000A00000", x: 4.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5757501000F00000", linked_quest: "544D501000F00000", x: -12.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5757E001000B0001", linked_quest: "544DE001000B0001", x: 8.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57578C0F03000003", linked_quest: "544D8C0F03000003", x: -4.0d, y: -16.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5757502001100000", linked_quest: "544D502001100000", x: -4.0d, y: 16.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D303001400001"
@@ -27,7 +52,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D903001400001", type: "xp", xp: 2 }
-				{ id: "544DA03001400002", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 2 }
+				{ id: "544DA03001400002", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1 }
 			]
 			size: 1.5d
 			tasks: [
@@ -49,8 +74,8 @@
 			tasks: [
 				{ id: "544D7B0400000002", type: "item", item: { id: "scriptor:dictionary", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -3.7d
-			y: 2.7d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7B0300000003"
@@ -59,30 +84,29 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000003", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7B0600000003", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7B0600000003", type: "item", item: { id: "scriptor:note_tier1", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000003", type: "advancement", advancement: "scriptor:tome", criterion: "" }
 			]
-			x: 3.7d
-			y: 2.7d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7B0300000004"
 			icon: { id: "minecraft:emerald" }
-			dependencies: ["544D303001400001"]
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000004", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7B0600000004", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000004", type: "item", item: { id: "scriptor:coordinate_tag", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000004", type: "checkmark" }
 			]
-			x: 7.4d
-			y: 1.8d
+			x: -8.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7B0300000005"
@@ -97,8 +121,8 @@
 			tasks: [
 				{ id: "544D7B0400000005", type: "checkmark" }
 			]
-			x: 3.0d
-			y: 5.3d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7B0300000006"
@@ -107,35 +131,33 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000006", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D7B0600000006", type: "item", item: { id: "scriptor:mob_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000006", type: "item", item: { id: "scriptor:note_tier2", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000006", type: "checkmark" }
 			]
-			x: 5.9d
-			y: 7.1d
+			x: 0.0d
+			y: -8.0d
 		}
 		{
 			id: "544D7B0300000007"
 			icon: { id: "scriptor:tome_tier4" }
-			dependencies: ["544D7B0300000006"]
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000007", type: "xp", xp: 50, team_reward: false }
-				{ id: "544D7B0600000007", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 3, team_reward: false }
+				{ id: "544D7B0600000007", type: "item", item: { id: "scriptor:player_tag", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000007", type: "checkmark" }
 			]
-			x: 7.4d
-			y: 9.8d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			id: "544D7B0300000008"
 			icon: { id: "scriptor:artifact_1" }
-			dependencies: ["544D7B0300000006"]
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000008", type: "xp", xp: 40, team_reward: false }
@@ -145,8 +167,8 @@
 			tasks: [
 				{ id: "544D7B0400000008", type: "checkmark" }
 			]
-			x: 5.2d
-			y: 9.8d
+			x: 4.0d
+			y: -12.0d
 		}
 		{
 			id: "544D7B0300000009"
@@ -155,14 +177,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000009", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7B0600000009", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000009", type: "item", item: { id: "minecraft:purple_wool", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000009", type: "item", item: { id: "scriptor:writing_table", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -3.7d
-			y: 5.3d
+			x: -8.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7B030000000A"
@@ -171,14 +193,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B050000000A", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7B060000000A", type: "item", item: { id: "scriptor:player_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B060000000A", type: "item", item: { id: "minecraft:feather", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B040000000A", type: "item", item: { id: "scriptor:spellbook_binder", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: 4.5d
+			y: 4.0d
 		}
 		{
 			id: "544D7B030000000B"
@@ -187,14 +209,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B050000000B", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7B060000000B", type: "item", item: { id: "scriptor:coordinate_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B060000000B", type: "item", item: { id: "minecraft:ink_sac", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B040000000B", type: "item", item: { id: "scriptor:writable_spellbook", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: 7.1d
+			y: 8.0d
 		}
 		{
 			id: "544D7B030000000C"
@@ -210,7 +232,7 @@
 				{ id: "544D7B040000000C", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 10.7d
+			y: 12.0d
 		}
 		{
 			id: "544D7B030000000D"
@@ -219,14 +241,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B050000000D", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7B060000000D", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B060000000D", type: "item", item: { id: "minecraft:leather", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B040000000D", type: "item", item: { id: "scriptor:leather_binder", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -5.9d
-			y: 8.0d
+			x: -12.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7B030000000E"
@@ -241,8 +263,8 @@
 			tasks: [
 				{ id: "544D7B040000000E", type: "checkmark" }
 			]
-			x: -7.4d
-			y: 10.7d
+			x: -16.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7B030000000F"
@@ -251,14 +273,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B050000000F", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7B060000000F", type: "item", item: { id: "scriptor:animal_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B060000000F", type: "item", item: { id: "minecraft:string", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B040000000F", type: "item", item: { id: "scriptor:book_of_books", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -2.2d
-			y: 8.0d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7B0300000010"
@@ -267,14 +289,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000010", type: "xp", xp: 15, team_reward: false }
-				{ id: "544D7B0600000010", type: "item", item: { id: "scriptor:player_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000010", type: "item", item: { id: "minecraft:paper", count: 1 }, count: 3, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000010", type: "item", item: { id: "scriptor:unwritten_scroll", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -3.7d
-			y: 11.6d
+			x: -4.0d
+			y: 12.0d
 		}
 		{
 			id: "544D7B0300000011"
@@ -283,30 +305,29 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000011", type: "xp", xp: 30, team_reward: false }
-				{ id: "544D7B0600000011", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000011", type: "item", item: { id: "scriptor:note_tier1", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000011", type: "checkmark" }
 			]
-			x: -4.4d
-			y: 15.1d
+			x: -4.0d
+			y: 8.0d
 		}
 		{
 			id: "544D7B0300000012"
 			icon: { id: "scriptor:bound_pickaxe" }
-			dependencies: ["544D7B030000000C"]
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000012", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7B0600000012", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7B0600000012", type: "item", item: { id: "scriptor:animal_tag", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000012", type: "checkmark" }
 			]
-			x: 2.2d
-			y: 9.8d
+			x: 4.0d
+			y: 8.0d
 		}
 		{
 			id: "544D7B0300000013"
@@ -315,14 +336,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000013", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7B0600000013", type: "item", item: { id: "scriptor:coordinate_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000013", type: "item", item: { id: "minecraft:calcite", count: 1 }, count: 6, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000013", type: "item", item: { id: "scriptor:chalk", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 4.4d
-			y: 15.1d
+			x: 4.0d
+			y: 12.0d
 		}
 		{
 			id: "544D7B0300000014"
@@ -331,23 +352,22 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000014", type: "xp", xp: 20, team_reward: false }
-				{ id: "544D7B0600000014", type: "item", item: { id: "scriptor:mob_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000014", type: "item", item: { id: "minecraft:glass", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000014", type: "item", item: { id: "scriptor:redirect_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 7.4d
-			y: 14.2d
+			x: 4.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7B0300000015"
 			icon: { id: "scriptor:casting_lectern" }
-			dependencies: ["544D7B030000000C"]
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000015", type: "xp", xp: 35, team_reward: false }
-				{ id: "544D7B0600000015", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000015", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 8, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
@@ -363,14 +383,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B0500000016", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7B0600000016", type: "item", item: { id: "scriptor:animal_tag", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B0600000016", type: "item", item: { id: "minecraft:redstone", count: 1 }, count: 24, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B0400000016", type: "item", item: { id: "scriptor:casting_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: 18.7d
+			y: 20.0d
 		}
 		{
 			id: "544D7B0300000017"
@@ -385,8 +405,8 @@
 			tasks: [
 				{ id: "544D7B0400000017", type: "item", item: { id: "scriptor:animal_casting_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -6.7d
-			y: 21.4d
+			x: -8.0d
+			y: 24.0d
 		}
 		{
 			id: "544D7B0300000018"
@@ -401,8 +421,8 @@
 			tasks: [
 				{ id: "544D7B0400000018", type: "item", item: { id: "scriptor:coordinate_casting_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -3.0d
-			y: 22.2d
+			x: -4.0d
+			y: 24.0d
 		}
 		{
 			id: "544D7B0300000019"
@@ -417,8 +437,8 @@
 			tasks: [
 				{ id: "544D7B0400000019", type: "item", item: { id: "scriptor:player_casting_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 3.0d
-			y: 22.2d
+			x: 4.0d
+			y: 24.0d
 		}
 		{
 			id: "544D7B030000001A"
@@ -427,14 +447,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B050000001A", type: "xp", xp: 25, team_reward: false }
-				{ id: "544D7B060000001A", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7B060000001A", type: "item", item: { id: "scriptor:mob_tag", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7B040000001A", type: "item", item: { id: "scriptor:mob_casting_crystal", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 6.7d
-			y: 21.4d
+			x: 8.0d
+			y: 24.0d
 		}
 		{
 			id: "544D7B030000001B"
@@ -443,14 +463,135 @@
 			optional: true
 			rewards: [
 				{ id: "544D7B050000001B", type: "xp", xp: 60, team_reward: false }
-				{ id: "544D7B060000001B", type: "item", item: { id: "scriptor:ethereal_fig", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D7B060000001B", type: "item", item: { id: "scriptor:player_tag", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D7B040000001B", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 24.9d
+			y: 28.0d
+		}
+		{
+			id: "544DE28C00010001"
+			icon: { id: "scriptor:spellbook_blue" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00010003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE28C00010004", type: "item", item: { id: "scriptor:note_tier1", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00010002", type: "advancement", advancement: "tmm:quests/scriptor_readable", criterion: "" }
+			]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE28C00020001"
+			icon: { id: "minecraft:glow_ink_sac" }
+			dependencies: ["544DE28C00010001"]
+			optional: true
+			rewards: [
+				{ id: "544DE28C00020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE28C00020004", type: "item", item: { id: "scriptor:coordinate_tag", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00020002", type: "checkmark" }
+			]
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE28C00030001"
+			icon: { id: "minecraft:bookshelf" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00030003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE28C00030004", type: "item", item: { id: "scriptor:animal_tag", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00030002", type: "advancement", advancement: "scriptor:tier_1", criterion: "" }
+			]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE28C00040001"
+			icon: { id: "minecraft:oak_chest_boat" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00040003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE28C00040004", type: "item", item: { id: "scriptor:note_tier2", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00040002", type: "advancement", advancement: "scriptor:tier_2", criterion: "" }
+			]
+			x: -4.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE28C00050001"
+			icon: { id: "scriptor:tome_tier3" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00050003", type: "xp", xp: 25, team_reward: false }
+				{ id: "544DE28C00050004", type: "item", item: { id: "scriptor:mob_tag", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00050002", type: "advancement", advancement: "scriptor:tier_3", criterion: "" }
+			]
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE28C00060001"
+			icon: { id: "minecraft:ender_chest" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00060003", type: "xp", xp: 30, team_reward: false }
+				{ id: "544DE28C00060004", type: "item", item: { id: "scriptor:coordinate_tag", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00060002", type: "advancement", advancement: "scriptor:tier_4", criterion: "" }
+			]
+			x: 0.0d
+			y: -16.0d
+		}
+		{
+			id: "544DE28C00070001"
+			icon: { id: "minecraft:feather" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00070003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE28C00070004", type: "item", item: { id: "scriptor:player_tag", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00070002", type: "advancement", advancement: "scriptor:complex_spells", criterion: "" }
+			]
+			x: -8.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE28C00080001"
+			icon: { id: "scriptor:spell_scroll" }
+			optional: true
+			rewards: [
+				{ id: "544DE28C00080003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE28C00080004", type: "item", item: { id: "scriptor:animal_tag", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE28C00080002", type: "advancement", advancement: "tmm:quests/scriptor_written_scroll", criterion: "" }
+			]
+			x: -8.0d
+			y: 12.0d
 		}
 	]
 }

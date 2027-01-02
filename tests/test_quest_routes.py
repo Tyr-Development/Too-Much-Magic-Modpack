@@ -527,6 +527,46 @@ class QuestRoutes(unittest.TestCase):
         self.assertEqual({v["conditions"]["recipe_id"] for v in data["criteria"].values()}, expected)
         self.assertEqual({v["trigger"] for v in data["criteria"].values()}, {"minecraft:recipe_crafted"})
 
+    def test_scriptor_reading_precedes_observation(self):
+        _, text, points, native, guides = self.maps["Scriptor Magicae"]
+        ids = {self.titles[q]: q for q in points}
+        for start, end in (("A Desk for Two", "The Village Linguist"),
+                           ("The Village Linguist", "The First Word Back"),
+                           ("A Book in an Unknown Hand", "Read It Before You Say It"),
+                           ("The First Word Back", "Try a First Spell or Ritual"),
+                           ("The Night Shift", "Smelt Without Fuel: Scriptor Lectern")):
+            self.assertIn((ids[start], ids[end]), guides)
+        read = ids["Read It Before You Say It"]
+        cast = ids["The First Word Back"]
+        self.assertIn((read, cast), native)
+        self.assertEqual(self.parents[cast], [read])
+        self.assertIn('type: "checkmark"', self.blocks[cast])
+        self.assertFalse(self.parents[read])
+        self.assertFalse(self.parents[ids["The Village Linguist"]])
+        self.assertIn('advancement: "scriptor:tome"', self.blocks[ids["A Book in an Unknown Hand"]])
+        self.assertEqual(text.count('image: "#62C4F0"'), len(guides))
+        self.assertEqual(text.count('image: "'), len(guides) + 1)
+
+    def test_scriptor_books_are_not_scraps_and_scrolls_are_not_blanks(self):
+        base = ROOT / "kubejs/data/tmm/advancement/quests"
+        ids = {title: qid for qid, title in self.titles.items()}
+        for title, key, item in (("Read It Before You Say It", "readable", "#scriptor:readable_spellbooks"),
+                                 ("A Single Reading", "written_scroll", "scriptor:spell_scroll")):
+            self.assertIn(f'advancement: "tmm:quests/scriptor_{key}"', self.blocks[ids[title]])
+            data = json.loads((base / f"scriptor_{key}.json").read_text(encoding="utf-8"))
+            self.assertEqual(data, {"criteria": {key: {"trigger": "minecraft:inventory_changed",
+                                                       "conditions": {"items": [{"items": item}]}}}})
+        rows = {row["title"]: row for row in manifest("quest_content_resolved")["quests"]
+                if row["chapter"] == "Scriptor Magicae"}
+        self.assertEqual(rows["One Good Turn"]["criterion"]["id"], "scriptor:unwritten_scroll")
+        for tier, title in enumerate(("A Shelf of Tricks", "An Archivist at Sea",
+                                      "The Stacks Below", "A Library Across the Void"), start=1):
+            self.assertEqual(rows[title]["criterion"]["id"], f"scriptor:tier_{tier}")
+        self.assertEqual({name: row["reward"]["count"] for name, row in rows.items()
+                          if row["reward"]["item"] == "scriptor:ethereal_fig"},
+                         {"The Words We Lost": 1, "In Your Own Hand": 3})
+        self.assertEqual(rows["A Place for Every Word"]["reward"]["item"], "scriptor:player_tag")
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):
