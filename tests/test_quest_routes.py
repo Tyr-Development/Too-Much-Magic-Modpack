@@ -158,6 +158,42 @@ class QuestRoutes(unittest.TestCase):
         self.assertEqual(self.parents[ids["Bring a Bottle"]], [ids["The Last Few Eyes"]])
         self.assertFalse(self.parents[ids["The Last Few Eyes"]])
 
+    def test_basic_contracts_show_what_submit_spends_and_claim_pays(self):
+        chapter, text, points, _, guides = self.maps["Basic"]
+        start = chapter["overview_quest_id"]
+        self.assertIn(f'autofocus_id: "{start}"', text)
+        self.assertEqual(self.titles[start], "Start With a Problem")
+        edges = {(self.titles[a], self.titles[b]) for a, b in guides}
+        for edge in (("Equip the Expedition", "Map Out Your Infrastructure"),
+                     ("Sell Copper I — First Trade", "The Magic Market"),
+                     ("Sell Emeralds I — First Trade", "Curious Purchases"),
+                     ("Reach the Nether for Ingredients", "A Fortress in the Haze")):
+            self.assertIn(edge, edges)
+        lessons = {r["title"]: r["description"] for r in manifest("quest_content")["quests"]
+                   if r["chapter"] == "Basic"}
+        sales = [qid for qid in points if 'command: "qshop ' in self.blocks[qid]]
+        self.assertEqual(len(sales), 16)
+        for qid in sales:
+            block = self.blocks[qid]
+            with self.subTest(contract=self.titles[qid]):
+                body = lessons[self.titles[qid]]
+                task = block.split("tasks: [")[1]
+                count = re.search(r"count: (\d+)L", task)
+                quantity = int(count[1]) if count else 1
+                material = re.search(r'item: \{ id: "minecraft:(\w+)"', task)[1].replace("_", " ")
+                coins = int(re.search(r'qshop currency give \{p\} coins (\d+)"', block)[1])
+                unit = material if quantity == 1 else material + "s"
+                self.assertIn(f"Submit {quantity} {unit} for {coins:,} coins", body)
+                self.assertIn("consumes", body)
+                self.assertIn("wallet", body)
+                self.assertRegex(block, r'type: "xp", [^}]*team_reward: true')
+                self.assertRegex(block, r'coins \d+", [^}]*team_reward: false')
+                if "can_repeat: true" in block:
+                    self.assertIn("repeat_cooldown: 2\n", block)
+                    self.assertIn("two seconds after reset", body)
+                else:
+                    self.assertIn("One-time", body)
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

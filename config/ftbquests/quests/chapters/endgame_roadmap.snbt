@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D302000100001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "endgame_roadmap"
@@ -29,6 +30,17 @@
 		{ id: "564D504001700000", image: "#62C4F0", order: 1, x: 3.0000d, y: 7.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D504001700000", hover: ["Open Sell Iron I — First Trade"] },
 		{ id: "584D304000300001", image: "#62C4F0", order: 1, x: 16.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D304000300001", hover: ["Open Five Waves of Slime"] },
 		{ id: "584D505000100000", image: "#62C4F0", order: 1, x: -7.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D505000100000", hover: ["Open Map Out Your Infrastructure"] },
+		{ id: "584D501000900000", image: "#62C4F0", order: 1, x: -20.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D501000900000", hover: ["Open Find Your First Iron"] },
+		{ id: "584D501000D00000", image: "#62C4F0", order: 1, x: -18.0000d, y: -2.1071d, width: 3.2967d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D501000D00000", hover: ["Open Pick Your First Magic"] },
+		{ id: "584D502001000000", image: "#62C4F0", order: 1, x: -17.5000d, y: 5.0000d, width: 4.7133d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502001000000", hover: ["Open The Magic Market"] },
+		{ id: "584D502000800000", image: "#62C4F0", order: 1, x: -17.5000d, y: 9.0000d, width: 4.7133d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D502000800000", hover: ["Open Curious Purchases"] },
+		{ id: "584D501001000000", image: "#62C4F0", order: 1, x: 6.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D501001000000", hover: ["Open A Little Protection"] },
+		{ id: "584DE00100040001", image: "#62C4F0", order: 1, x: 10.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE00100040001", hover: ["Open A Fortress in the Haze"] },
+		{ id: "584DE00100120001", image: "#62C4F0", order: 1, x: -16.0000d, y: -6.0000d, width: 5.0654d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544DE00100120001", hover: ["Open A Ring of Letters"] },
+		{ id: "584DE00100020001", image: "#62C4F0", order: 1, x: -2.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00100020001", hover: ["Open A Bucket Between Worlds"] },
+		{ id: "584D8C1803000001", image: "#62C4F0", order: 1, x: 2.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C1803000001", hover: ["Open Where Did I Put That?"] },
+		{ id: "584DE00100080001", image: "#62C4F0", order: 1, x: 6.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00100080001", hover: ["Open A Seam of Debris"] },
+		{ id: "584DE00100030001", image: "#62C4F0", order: 1, x: 10.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE00100030001", hover: ["Open The Door Behind You"] },
 		{
 			id: "544D8C0102000000"
 			image: "tmm:textures/questpics/magic/background.png"
@@ -44,7 +56,18 @@
 	progression_mode: "flexible"
 	quest_links: [
 		{ id: "574D304000300001", linked_quest: "544D304000300001", x: 18.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
-		{ id: "574D505000100000", linked_quest: "544D505000100000", x: -6.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
+		{ id: "574D505000100000", linked_quest: "544D505000100000", x: -6.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D501000900000", linked_quest: "544D501000900000", x: -22.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D501000D00000", linked_quest: "544D501000D00000", x: -18.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D502001000000", linked_quest: "544D502001000000", x: -20.0d, y: 5.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D502000800000", linked_quest: "544D502000800000", x: -20.0d, y: 9.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D501001000000", linked_quest: "544D501001000000", x: 6.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00100040001", linked_quest: "544DE00100040001", x: 10.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00100120001", linked_quest: "544DE00100120001", x: -18.0d, y: -8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00100020001", linked_quest: "544DE00100020001", x: -2.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574D8C1803000001", linked_quest: "544D8C1803000001", x: 2.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00100080001", linked_quest: "544DE00100080001", x: 6.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "574DE00100030001", linked_quest: "544DE00100030001", x: 10.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true }
 	]
 	quests: [
 		{
