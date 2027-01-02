@@ -37,7 +37,7 @@ class Recovery(unittest.TestCase):
                                r'count: 1 \}, count: 1, team_reward: false, exclude_from_claim_all: true',
                                self.blocks["544DE11900000001"])
         self.assertEqual(receipt, ring)
-        # Three shortcuts retain their tasks and receipts. Check the live
+        # Shortcuts retain their tasks and receipts. Check the live
         # parent before reconstructing the original edge for the frozen digest.
         foliot = "544D7C0E03000004"
         djinni = "544D7C0E03000006"
@@ -45,6 +45,14 @@ class Recovery(unittest.TestCase):
             "544D7C0E0300000D": (foliot, djinni),  # Transporter
             "544D7C0E03000010": (foliot, djinni),  # Familiar
             "544D7C0E03000012": ("544D7C0E0300000B", "544D7C0E0300000C"),  # Actuator
+            # Enigmatic Legacy+ retains these seven edges as guides only.
+            "544D8C0803000005": (None, "544D8C0803000004"),  # found spellstones
+            "544D8C0803000006": (None, "544D8C0803000005"),  # resonance
+            "544D8C080300000A": (None, "544D8C0803000009"),  # Etherium
+            "544D8C080300000B": (None, "544D8C080300000A"),  # Heart of the Cosmos
+            "544D8C080300000E": (None, "544D8C080300000D"),  # heart comparison
+            "544D8C080300000F": (None, "544D8C080300000E"),  # Worthy
+            "544D8C0803000010": (None, "544D8C080300000F"),  # redemption
         }
         legacy = {}
         for key, block in self.blocks.items():
@@ -56,7 +64,7 @@ class Recovery(unittest.TestCase):
             parents = re.findall(r'dependencies: (.*)', block)
             if key in shortcuts:
                 current, historical = shortcuts[key]
-                self.assertEqual(parents, [json.dumps([current])])
+                self.assertEqual(parents, [] if current is None else [json.dumps([current])], key)
                 parents = [json.dumps([historical])]
             legacy[key] = (ids, parents,
                            block.split("tasks: [", 1)[1].rsplit("]", 1)[0])

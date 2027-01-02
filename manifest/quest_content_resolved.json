@@ -17060,7 +17060,7 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 4
       },
-      "depends": "Seven Places",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C0803000005",
       "task_id": "544D8C0804000005",
@@ -17080,7 +17080,7 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 6
       },
-      "depends": "Every Stone Has a Price",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C0803000006",
       "task_id": "544D8C0804000006",
@@ -17156,7 +17156,7 @@
         "item": "enigmaticlegacyplus:blank_scroll",
         "count": 1
       },
-      "depends": "Two Distant Skies",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C080300000A",
       "task_id": "544D8C080400000A",
@@ -17176,7 +17176,7 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 4
       },
-      "depends": "Metal From the End",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C080300000B",
       "task_id": "544D8C080400000B",
@@ -17232,7 +17232,7 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 4
       },
-      "depends": "An Offer You May Refuse",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C080300000E",
       "task_id": "544D8C080400000E",
@@ -17250,7 +17250,7 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 6
       },
-      "depends": "Two Hearts, Two Purposes",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C080300000F",
       "task_id": "544D8C080400000F",
@@ -17268,7 +17268,7 @@
         "item": "enigmaticlegacyplus:blank_scroll",
         "count": 1
       },
-      "depends": "The Weight of Time",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C0803000010",
       "task_id": "544D8C0804000010",
@@ -17292,6 +17292,25 @@
       "task_id": "544D8C0804000011",
       "xp_reward_id": "544D8C0805000011",
       "item_reward_id": "544D8C0806000011"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "A Library in Twelve Slots",
+      "criterion": {
+        "type": "advancement",
+        "id": "enigmaticlegacyplus:main/antique_bag_filled"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "enigmaticlegacyplus:enchantment_transposer",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE26C00010001",
+      "task_id": "544DE26C00010002",
+      "xp_reward_id": "544DE26C00010003",
+      "item_reward_id": "544DE26C00010004"
     },
     {
       "chapter": "Aura Cascade",

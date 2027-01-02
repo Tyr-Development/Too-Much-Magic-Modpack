@@ -389,6 +389,42 @@ class QuestRoutes(unittest.TestCase):
         # Six originals, four for Arcana, one for Void, one for leggings and two for boots.
         self.assertEqual(sum(g["count"] for g in gifts if g["item"] == "projecte:iron_band"), 6 + 4 + 1 + 1 + 2)
 
+    def test_ring_choice_links_both_ways_without_another_offer(self):
+        rows = [q for q in manifest("quest_content_resolved")["quests"]
+                if q["chapter"] == "Enigmatic Legacy+"]
+        hard = "544DE11900000001"
+        choice = next(q["quest_id"] for q in rows if q["title"] == "An Offer You May Refuse")
+        self.assertIn((hard, choice), self.maps["Information"][4])
+        self.assertIn((choice, hard), self.maps["Enigmatic Legacy+"][4])
+        self.assertFalse(self.parents[choice])
+        for row in rows:
+            self.assertNotIn(hard, self.parents[row["quest_id"]])
+            self.assertNotEqual(row["reward"].get("item"), "enigmaticlegacyplus:cursed_ring")
+
+    def test_library_and_return_are_open_to_readers_who_decline(self):
+        _, _, points, _, guides = self.maps["Enigmatic Legacy+"]
+        ids = {self.titles[q]: q for q in points}
+        bag = ids["A Library in Twelve Slots"]
+        self.assertFalse(self.parents[bag])
+        self.assertIn((ids["Two Distant Skies"], bag), guides)
+        self.assertIn('advancement: "enigmaticlegacyplus:main/antique_bag_filled"', self.blocks[bag])
+        self.assertIn('id: "enigmaticlegacyplus:enchantment_transposer"', self.blocks[bag])
+        self.assertFalse(self.parents[ids["Prepare for a Return"]])
+        self.assertIn((ids["Six Different Answers"], ids["Prepare for a Return"]), guides)
+        panes = [q for q in manifest("quest_content_resolved")["quests"]
+                 if q["chapter"] == "Enigmatic Legacy+"
+                 and q["reward"].get("item") == "enigmaticlegacyplus:astral_glass_pane"]
+        self.assertCountEqual([q["reward"]["count"] for q in panes], [4, 6] * 5 + [4])
+        for path in (("Seven Places", "Every Stone Has a Price", "Resonance"),
+                     ("Two Distant Skies", "Metal From the End", "Six Different Answers"),
+                     ("An Offer You May Refuse", "Two Hearts, Two Purposes",
+                      "The Weight of Time", "A Way Back")):
+            for start, end in pairwise(path):
+                self.assertIn((ids[start], ids[end]), guides)
+                self.assertFalse(self.parents[ids[end]], end)
+        self.assertEqual(self.parents[ids["Seven Places"]], [ids["Reconstruct a Treasure"]])
+        self.assertEqual(self.parents[ids["What the Cube Cost"]], [ids["Six Different Answers"]])
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):
