@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D305000200001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "projecte"
@@ -6,9 +7,10 @@
 	icon: { id: "projecte:philosophers_stone" }
 	id: "544D205000200000"
 	images: [
-		{ id: "564D8C0403000006", image: "#62C4F0", order: 1, x: 13.9571d, y: -10.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000006", hover: ["Open The Marid’s Bargain"] },
-		{ id: "564D8C0403000007", image: "#62C4F0", order: 1, x: -1.9286d, y: -3.1071d, width: 6.7906d, height: 0.15d, rotation: -56.3099d, position_locked: true, click_action: "open_quest:544D8C0403000007", hover: ["Open Teach the Table"] },
-		{ id: "564D8C0403000009", image: "#62C4F0", order: 1, x: 5.9571d, y: -6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000009", hover: ["Open A Chest and a Color"] },
+		{ id: "564DE25C00010001", image: "#62C4F0", order: 1, x: 14.0000d, y: -16.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE25C00010001", hover: ["Open When the Last Bowl Empties"] },
+		{ id: "564D8C0403000006", image: "#62C4F0", order: 1, x: 17.9571d, y: -16.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000006", hover: ["Open The Marid’s Bargain"] },
+		{ id: "564D8C0403000007", image: "#62C4F0", order: 1, x: -1.9464d, y: -4.1071d, width: 8.9174d, height: 0.15d, rotation: -63.4349d, position_locked: true, click_action: "open_quest:544D8C0403000007", hover: ["Open Teach the Table"] },
+		{ id: "564D8C0403000009", image: "#62C4F0", order: 1, x: 5.9571d, y: -8.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000009", hover: ["Open A Chest and a Color"] },
 		{ id: "564D8C040300000B", image: "#62C4F0", order: 1, x: -1.8929d, y: -1.0536d, width: 3.6999d, height: 0.15d, rotation: -26.5651d, position_locked: true, click_action: "open_quest:544D8C040300000B", hover: ["Open Sunlight in a Box"] },
 		{ id: "564D8C040300000C", image: "#62C4F0", order: 1, x: 1.9571d, y: -2.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300000C", hover: ["Open Follow the Charge"] },
 		{ id: "564D8C040300000D", image: "#62C4F0", order: 1, x: 6.0000d, y: -2.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300000D", hover: ["Open Fuel Becomes Matter"] },
@@ -22,20 +24,43 @@
 		{ id: "564D8C0403000017", image: "#62C4F0", order: 1, x: 10.0000d, y: 6.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0403000017", hover: ["Open The First Flower"] },
 		{ id: "564D8C040300001A", image: "#62C4F0", order: 1, x: -1.9571d, y: 5.1071d, width: 11.0991d, height: 0.15d, rotation: 68.1986d, position_locked: true, click_action: "open_quest:544D8C040300001A", hover: ["Open A Wider Desk"] },
 		{ id: "564D8C040300001B", image: "#62C4F0", order: 1, x: 1.9571d, y: 10.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C040300001B", hover: ["Open Teach Another Champion"] },
+		{ id: "5853303000F00001", image: "#62C4F0", order: 1, x: -6.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D303000F00001", hover: ["Open What the Grass Conceals"] },
+		{ id: "58537C0E03000009", image: "#62C4F0", order: 1, x: -6.1071d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D7C0E03000009", hover: ["Open A Name in Green"] },
+		{ id: "5853E24C00030001", image: "#62C4F0", order: 1, x: 0.0000d, y: -18.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE24C00030001", hover: ["Open A Guardian Falls"] },
+		{ id: "58537C0D03000014", image: "#62C4F0", order: 1, x: -2.0000d, y: -16.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D7C0D03000014", hover: ["Open A Star in a Crucible"] },
+		{ id: "58538C190300000D", image: "#62C4F0", order: 1, x: 4.0000d, y: -18.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D8C190300000D", hover: ["Open Three ingots, four pieces"] },
+		{ id: "58537C0C0300000A", image: "#62C4F0", order: 1, x: 8.0000d, y: -18.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D7C0C0300000A", hover: ["Open The Well Looks Back"] },
+		{ id: "58537C060300000C", image: "#62C4F0", order: 1, x: 8.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C060300000C", hover: ["Open A Lasting Promise"] },
+		{ id: "58538C020300000D", image: "#62C4F0", order: 1, x: 12.0000d, y: -18.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D8C020300000D", hover: ["Open A Purple Jacket"] },
+		{ id: "58537C0D03000010", image: "#62C4F0", order: 1, x: 12.0000d, y: -14.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0D03000010", hover: ["Open The Fourth Ring"] },
+		{ id: "5853506000600000", image: "#62C4F0", order: 1, x: 4.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D506000600000", hover: ["Open A World You Can Rebuild"] },
+		{ id: "58538C0303000013", image: "#62C4F0", order: 1, x: 16.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C0303000013", hover: ["Open The Crystal Left Behind"] },
 		{
 			id: "544D8C0402000000"
 			image: "tmm:textures/questpics/magic/background.png"
 			x: 8.0d
-			y: 0.0d
-			width: 30.0d
-			height: 30.0d
+			y: -4.0d
+			width: 42.0d
+			height: 42.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 12
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5753303000F00001", linked_quest: "544D303000F00001", x: -8.0d, y: 0.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57537C0E03000009", linked_quest: "544D7C0E03000009", x: -8.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5753E24C00030001", linked_quest: "544DE24C00030001", x: 0.0d, y: -20.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57537C0D03000014", linked_quest: "544D7C0D03000014", x: -4.0d, y: -16.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57538C190300000D", linked_quest: "544D8C190300000D", x: 4.0d, y: -20.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57537C0C0300000A", linked_quest: "544D7C0C0300000A", x: 8.0d, y: -20.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57537C060300000C", linked_quest: "544D7C060300000C", x: 8.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57538C020300000D", linked_quest: "544D8C020300000D", x: 12.0d, y: -20.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57537C0D03000010", linked_quest: "544D7C0D03000010", x: 12.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "5753506000600000", linked_quest: "544D506000600000", x: 4.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57538C0303000013", linked_quest: "544D8C0303000013", x: 16.0d, y: 10.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D305000200001"
@@ -66,7 +91,7 @@
 				{ id: "544D8C0404000002", type: "checkmark" }
 			]
 			x: 0.0d
-			y: -10.0d
+			y: -16.0d
 		}
 		{
 			id: "544D8C0403000003"
@@ -82,7 +107,7 @@
 				{ id: "544D8C0404000003", type: "checkmark" }
 			]
 			x: 4.0d
-			y: -10.0d
+			y: -16.0d
 		}
 		{
 			id: "544D8C0403000004"
@@ -98,7 +123,7 @@
 				{ id: "544D8C0404000004", type: "checkmark" }
 			]
 			x: 8.0d
-			y: -10.0d
+			y: -16.0d
 		}
 		{
 			id: "544D8C0403000005"
@@ -114,7 +139,7 @@
 				{ id: "544D8C0404000005", type: "checkmark" }
 			]
 			x: 12.0d
-			y: -10.0d
+			y: -16.0d
 		}
 		{
 			id: "544D8C0403000006"
@@ -128,8 +153,8 @@
 			tasks: [
 				{ id: "544D8C0404000006", type: "item", item: { id: "projecte:philosophers_stone", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 16.0d
-			y: -10.0d
+			x: 20.0d
+			y: -16.0d
 		}
 		{
 			id: "544D8C0403000007"
@@ -137,14 +162,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000007", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0406000007", type: "item", item: { id: "projecte:low_covalence_dust", count: 1 }, count: 8, team_reward: false }
+				{ id: "544D8C0406000007", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D8C0404000007", type: "item", item: { id: "projecte:transmutation_table", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0403000008"
@@ -160,7 +185,7 @@
 				{ id: "544D8C0404000008", type: "checkmark" }
 			]
 			x: 4.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0403000009"
@@ -168,14 +193,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000009", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0406000009", type: "item", item: { id: "projecte:medium_covalence_dust", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C0406000009", type: "item", item: { id: "minecraft:stone", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
 				{ id: "544D8C0404000009", type: "item", item: { id: "projecte:alchemical_chest", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 8.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C040300000A"
@@ -184,14 +209,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C040500000A", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C040600000A", type: "item", item: { id: "projecte:high_covalence_dust", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D8C040600000A", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D8C040400000A", type: "item", item: { id: "projecte:condenser_mk1", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 12.0d
-			y: -6.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C040300000B"
@@ -245,7 +270,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C040500000E", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C040600000E", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C040600000E", type: "item", item: { id: "projecte:interdiction_torch", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -305,7 +330,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000012", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0406000012", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0406000012", type: "item", item: { id: "projecte:mobius_fuel", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.2d
 			tasks: [
@@ -335,7 +360,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000014", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0406000014", type: "item", item: { id: "projecte:high_covalence_dust", count: 1 }, count: 2, team_reward: false }
+				{ id: "544D8C0406000014", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -351,7 +376,7 @@
 			optional: true
 			rewards: [
 				{ id: "544DB3000000000D", type: "xp", xp: 10, team_reward: false }
-				{ id: "544DB4000000000D", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
+				{ id: "544DB4000000000D", type: "item", item: { id: "projecte:mobius_fuel", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -397,7 +422,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000018", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0406000018", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0406000018", type: "item", item: { id: "projecte:aeternalis_fuel", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -413,7 +438,7 @@
 			optional: true
 			rewards: [
 				{ id: "544D8C0405000019", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D8C0406000019", type: "item", item: { id: "projecte:iron_band", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D8C0406000019", type: "item", item: { id: "projecte:aeternalis_fuel", count: 1 }, count: 2, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
@@ -451,6 +476,21 @@
 			]
 			x: 4.0d
 			y: 10.0d
+		}
+		{
+			id: "544DE25C00010001"
+			icon: { id: "occultism:golden_sacrificial_bowl" }
+			optional: true
+			rewards: [
+				{ id: "544DE25C00010003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE25C00010004", type: "item", item: { id: "projecte:interdiction_torch", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE25C00010002", type: "advancement", advancement: "tmm:quests/equivalent_exchange", criterion: "" }
+			]
+			x: 16.0d
+			y: -16.0d
 		}
 	]
 }

@@ -327,6 +327,68 @@ class QuestRoutes(unittest.TestCase):
         self.assertLess(finale["description"].index("Count all sixteen at Works"),
                         finale["description"].index("Fit the missing pane"))
 
+    def test_exchange_checklist_matches_the_live_offering_groups(self):
+        data = ROOT / "kubejs/data/tmm"
+        recipe = json.loads((data / "recipe/ritual/equivalent_exchange.json").read_text())
+        checklist = next(q["description"] for q in manifest("quest_content")["quests"]
+                         if q["title"] == "A Price in Twelve Parts")
+        self.assertIn("Binding Rituals", checklist)
+        offerings = re.findall(r"^(\d+)\. (.+) · (.+)$", checklist, re.M)
+        examples = {
+            "Nether Star": "minecraft:nether_star", "Gaia Spirit": "botania:life_essence",
+            "Abyssal Egg": "cataclysm:abyssal_egg", "Ignitium Ingot": "cataclysm:ignitium_ingot",
+            "Cursium Ingot": "cataclysm:cursium_ingot", "Moon Queen trophy": "theaurorian:trophy_moon_queen",
+            "Malignant Lead": "malum:malignant_lead", "Eternal Stella": "forbidden_arcanus:eternal_stella",
+            "Demon Heart": "witchery:demon_heart", "Hellforged Block": "neovitae:hellforged_block",
+            "Ebony Psimetal": "psi:ebony_psimetal", "Replicator Enclosure": "replication:replicator_enclosure",
+        }
+        self.assertEqual({label for _, _, label in offerings}, set(examples))
+        self.assertEqual(len(offerings), 12)
+        choices = []
+        for i, ((n, group, label), item) in enumerate(zip(offerings, recipe["ingredients"], strict=True), 1):
+            self.assertEqual(int(n), i)
+            path = "ritual_of_equivalent_exchange/" + group.lower().replace(" ", "_")
+            self.assertEqual(item, {"tag": "tmm:" + path})
+            choices.append(json.loads((data / "tags/item" / (path + ".json")).read_text())["values"])
+            self.assertIn(examples[label], choices[-1])
+        # The rehearsal replaces Gaia with a second Primordial trophy.
+        rehearsal = {examples[label] for _, _, label in offerings} - {"botania:life_essence"}
+        rehearsal.add("draconicevolution:dragon_heart")
+        self.assertEqual([i for i, group in enumerate(choices) if not rehearsal.intersection(group)], [1])
+        self.assertEqual(len(rehearsal.intersection(choices[0])), 2)
+
+    def test_exchange_proof_is_separate_from_possession_and_withdrawal(self):
+        import hashlib
+
+        chapter, text, points, _, guides = self.maps["ProjectE"]
+        self.assertIn(f'autofocus_id: "{chapter["overview_quest_id"]}"', text)
+        ids = {self.titles[q]: q for q in points}
+        event = ids["When the Last Bowl Empties"]
+        pickup = ids["The Marid’s Bargain"]
+        self.assertIn((event, pickup), guides)
+        self.assertFalse(self.parents[event])
+        self.assertFalse(self.parents[pickup])
+        self.assertIn('type: "item"', self.blocks[pickup])
+        self.assertIn('advancement: "tmm:quests/equivalent_exchange"', self.blocks[event])
+        path = "kubejs/data/tmm/advancement/quests/equivalent_exchange.json"
+        source = (ROOT / path).read_bytes()
+        self.assertIn(f'file = "{path}"\nhash = "{hashlib.sha256(source).hexdigest()}"',
+                      (ROOT / "index.toml").read_text())
+        self.assertEqual(json.loads(source), {"criteria": {"finish_exchange": {
+            "trigger": "occultism:ritual",
+            "conditions": {"ritual_id": "tmm:ritual/equivalent_exchange", "ritual_factory_id": "occultism:craft"},
+        }}})
+        trial = ids["Carry Your Knowledge"]
+        self.assertIn('type: "checkmark"', self.blocks[trial])
+        self.assertEqual(self.parents[trial], [ids["Teach the Table"]])
+        self.assertIn((trial, ids["A World You Can Rebuild"]), guides)
+
+    def test_projecte_gifts_do_not_supply_dust_or_exceed_the_ring_set(self):
+        gifts = [q["reward"] for q in manifest("quest_content_resolved")["quests"] if q["chapter"] == "ProjectE"]
+        self.assertFalse(any("covalence_dust" in gift["item"] for gift in gifts))
+        # Six originals, four for Arcana, one for Void, one for leggings and two for boots.
+        self.assertEqual(sum(g["count"] for g in gifts if g["item"] == "projecte:iron_band"), 6 + 4 + 1 + 1 + 2)
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

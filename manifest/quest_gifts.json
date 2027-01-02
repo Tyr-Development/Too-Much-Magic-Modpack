@@ -424,6 +424,34 @@
           "replication:replica_ingot"
         ]
       }
+    ],
+    "projecte:transmutation_table": [
+      {
+        "pin": "mods/projecte.pw.toml",
+        "digest": "24fb5997727453a15e956522761a3f586e646c2a",
+        "path": "data/projecte/recipe/transmutation_table.json",
+        "inputs": [
+          "#c:obsidians/normal",
+          "#c:stones",
+          "projecte:philosophers_stone"
+        ]
+      }
+    ],
+    "projecte:alchemical_chest": [
+      {
+        "pin": "mods/projecte.pw.toml",
+        "digest": "24fb5997727453a15e956522761a3f586e646c2a",
+        "path": "data/projecte/recipe/alchemical_chest.json",
+        "inputs": [
+          "#c:chests/wooden",
+          "#c:gems/diamond",
+          "#c:ingots/iron",
+          "#c:stones",
+          "projecte:high_covalence_dust",
+          "projecte:low_covalence_dust",
+          "projecte:medium_covalence_dust"
+        ]
+      }
     ]
   },
   "tags": {
@@ -2236,6 +2264,7 @@
     "projecte:aeternalis_fuel",
     "projecte:alchemical_coal",
     "projecte:high_covalence_dust",
+    "projecte:interdiction_torch",
     "projecte:iron_band",
     "projecte:low_covalence_dust",
     "projecte:medium_covalence_dust",

@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "finish_exchange": {
+      "trigger": "occultism:ritual",
+      "conditions": {
+        "ritual_id": "tmm:ritual/equivalent_exchange",
+        "ritual_factory_id": "occultism:craft"
+      }
+    }
+  }
+}
