@@ -631,6 +631,40 @@ class QuestRoutes(unittest.TestCase):
                             ("Three Potions in One Pocket", "get_a_flask")]:
             self.assertEqual(book[title]["criterion"]["id"], "herbalbrews:main/" + goal)
 
+    def test_pastel_first_craft_and_focus_reveal_different_things(self):
+        _, _, points, native, guides = self.maps["Pastel"]
+        ids = {self.titles[q]: q for q in points}
+        routes = {(self.titles[a], self.titles[b]) for a, b in guides}
+        start = ["The First Three Colors", "Leave the Top Clear", "A Little Weight Behind It",
+                 "A Brush Made of Wool", "Yellow Between the Hills", "Three Across the Top",
+                 "The Three-Color Stand", "One Tool for the Road"]
+        self.assertTrue(set(pairwise(start)) <= routes)
+        self.assertTrue({("Leave the Top Clear", "Collect Amethyst"),
+                         ("A Little Weight Behind It", "Bring an Anvil"),
+                         ("A Brush Made of Wool", "Light in a Familiar Wall"),
+                         ("Light in a Familiar Wall", "When Green Lets Go")} <= routes)
+        # Shimmerstone and Fading are accessible before a CMY upgrade.
+        self.assertIn((ids["A Brush Made of Wool"], ids["When Green Lets Go"]), native)
+        self.assertNotIn((ids["The Three-Color Stand"], ids["When Green Lets Go"]), native)
+        for title, goal in [("Leave the Top Clear", "place_pedestal"),
+                            ("A Brush Made of Wool", "craft_using_pedestal"),
+                            ("Yellow Between the Hills", "collect_all_basic_shards"),
+                            ("Three Across the Top", "craft_cmy_pedestal"),
+                            ("The Three-Color Stand", "build_basic_pedestal_structure"),
+                            ("Light in a Familiar Wall", "collect_shimmerstone")]:
+            self.assertIn(f'advancement: "pastel:{goal}", criterion: ""', self.blocks[ids[title]])
+            self.assertFalse(self.parents[ids[title]])
+
+    def test_pastel_working_focus_requires_a_multitool_craft(self):
+        _, _, points, _, _ = self.maps["Pastel"]
+        qid = next(q for q in points if self.titles[q] == "One Tool for the Road")
+        self.assertIn('advancement: "tmm:quests/pastel_multitool", criterion: ""', self.blocks[qid])
+        path = ROOT / "kubejs/data/tmm/advancement/quests/pastel_multitool.json"
+        self.assertEqual(json.loads(path.read_text(encoding="utf-8")), {
+            "criteria": {"craft": {"trigger": "pastel:crafted_with_pedestal",
+                                   "conditions": {"item": {"items": "pastel:multitool"}}}}
+        })
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

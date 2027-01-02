@@ -13842,15 +13842,15 @@
       },
       "reward": {
         "xp": 2,
-        "item": "pastel:amethyst_powder",
-        "count": 1
+        "item": "pastel:polished_calcite",
+        "count": 3
       },
       "depends": null,
       "optional": true,
-      "description": "Open the Pastel Guidebook from your Akashic Tome or surround a book with four gemstone shards. Search hills for Topaz, deep stone for Amethyst and upper or middle layers for Citrine. Gather all three yourself. New discoveries reveal the hidden pages. I’ve been waiting to show you yellow.\n\nPick a few dandelions. Yellow is an excellent color to make mistakes with. Dandelions forgive almost anything.",
+      "description": "I’ve a window in my temple that looks out on a cave. A peculiar view, I know. Come make the glass and I’ll show you why.\n\nOpen the Akashic Tome and choose Pastel’s Colorful World. Tips & Tricks → Gather Your Guidebooks shows how to switch books. For a spare copy put a book in the middle of a crafting table with one gemstone shard above, below and on each side. Try amethyst. Start at Gemstone Shards. If the pages look bare, pick up a shard yourself, then reopen the book.\n\nChoose your first expedition. For my window follow Leave the Top Clear with amethyst. Found another color first? Read Yellow Between the Hills. You can start with any one of the three. Tick once you’ve picked a route. Keep these three Polished Calcite for Three Across the Top.",
       "position": [
-        -5.6,
-        0.0
+        -8,
+        -8
       ],
       "icon": "pastel:guidebook"
     },
@@ -13858,41 +13858,43 @@
       "chapter": "Pastel",
       "title": "A Brush Made of Wool",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "pastel:craft_using_pedestal"
       },
       "reward": {
         "xp": 5,
-        "item": "pastel:yellow_pigment",
+        "item": "pastel:notched_polished_calcite",
         "count": 4
       },
-      "depends": "The First Three Colors",
+      "depends": null,
       "optional": true,
-      "description": "Craft a brush with stick, copper and wool. Use three matching shards, four tuff and two planks for the first pedestal.\n\nCrush a shard under an anvil for two powder. Lay out a basic Pedestal recipe, give it the right powder, clear the top and use your brush.",
+      "description": "Open EMI on Amethyst Glass and press R. The Pedestal recipe needs your own amethyst discovery and A new way to craft. If it’s hidden, pick up a shard and place a Pigment Pedestal yourself. Any successful pedestal recipe can earn this step. Here’s one worth keeping.\n\nOpen the stand with an empty hand. Put ordinary glass in the four corners of the nine squares. Fill the other five with Amethyst Shards. Put four Amethyst Powder in the middle of the three powder slots underneath. Leave a block of air above. Close the screen and use the Paintbrush on the stand.\n\nLook for eight Amethyst Glass above it after about a second. If it sits idle, check for loose shards in the cross and powder below. Remove any solid lid, reopen and try again. Check your own Strangely familiar in Advancements. A neighbor who’s placed a pedestal can share the discovery. Stay by the stand until it finishes. A tick from a friend or an earlier book won’t uncover the ore for you.\n\nKeep the four notched bases for The Three-Color Stand. Visit Light in a Familiar Wall and Yellow Between the Hills in either order.",
       "position": [
-        -5.6,
-        2.6
+        4,
+        -8
       ],
-      "icon": "pastel:paintbrush"
+      "icon": "pastel:amethyst_glass"
     },
     {
       "chapter": "Pastel",
       "title": "The Three-Color Stand",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "pastel:build_basic_pedestal_structure"
       },
       "reward": {
         "xp": 5,
-        "item": "pastel:magenta_pigment",
-        "count": 4
+        "item": "pastel:amethyst_powder",
+        "count": 1
       },
-      "depends": "A Brush Made of Wool",
+      "depends": null,
       "optional": true,
-      "description": "After one real craft and all three colors, use the CMY pedestal page to build the eleven by eleven, four-high focus. Run another recipe. If the page stays hidden check which discovery you still need in Advancements.",
+      "description": "After Three Across the Top, give the CMY Pigment Pedestal an eleven by eleven space, four blocks high including the floor. In Colorful World open Pedestal CMY Upgrade and use the structure preview. Here’s the count for a pale stone version.\n\nFloor • Keep the block under the stand. Center nine rows of Polished Calcite or Polished Calcite Bricks on it. Make them 5, 7, 9, 9, 9, 9, 9, 7 and 5 wide, counting that existing center. That’s 68 new blocks.\n\nInner posts • Walk three blocks north and three east from the center. Put a Polished Calcite Pillar on that floor square and Polished Amethyst on top. Repeat on the other three diagonals. Fill the crafting table with nine Amethyst Shards per purple block, 36 in all.\n\nOuter posts • Go five out in both directions to each corner of the full square. At the height of the stand put Notched Polished Calcite, then a pillar, then Chiseled Polished Calcite. Use temporary supports. Stand all eight pillars upright.\n\nOpen the stand again with an empty hand. Check Funneling Magic. If it’s missing, check CMY ON first, then measure each post from the center. Check your own advancement even if this page was already ticked. A higher finished Focus counts too. Take the Amethyst Powder to One Tool for the Road. You’ll need this Focus again for Midnight Has a Color.",
       "position": [
-        -5.6,
-        5.2
+        4,
+        4
       ],
-      "icon": "pastel:pedestal_all_basic"
+      "icon": "pastel:polished_calcite_pillar"
     },
     {
       "chapter": "Pastel",
@@ -13905,12 +13907,12 @@
         "item": "pastel:green_pigment",
         "count": 3
       },
-      "depends": "The Three-Color Stand",
+      "depends": "A Brush Made of Wool",
       "optional": true,
       "description": "Keep Fading isolated and give it organic material for Vegetal. Make colored saplings, harvest leaves by hand or hoe and crush for pigment.\n\nUse the guide’s mixes to gather the eleven basic colors other than brown. Keep spare leaves for the next batch.",
       "position": [
-        -5.6,
-        7.9
+        8,
+        -4
       ],
       "icon": "pastel:vegetal"
     },
@@ -13929,8 +13931,8 @@
       "optional": true,
       "description": "Follow Fusion Shrine’s nine by nine, five-high preview with open sky.\n\nCombine Topaz, Amethyst and Citrine in lava at midnight under a new moon. Collect Onyx and raise the advanced pedestal to thirteen by thirteen and six high.",
       "position": [
-        -5.6,
-        10.5
+        12,
+        -4
       ],
       "icon": "pastel:fusion_shrine_basalt"
     },
@@ -13949,8 +13951,8 @@
       "optional": true,
       "description": "Find Liquid Crystal and try one controlled contact with water for Frostbite Crystal or lava for Blazing Crystal.\n\nKeep Midnight Solution away from living things and enchanted gear. For a gentler experiment fill a Titration Barrel and follow a fermentation entry before tapping it.",
       "position": [
-        -13.5,
-        13.1
+        12,
+        -8
       ],
       "icon": "pastel:liquid_crystal_bucket"
     },
@@ -13971,8 +13973,8 @@
       "optional": true,
       "description": "Feed pigment to the Color Picker and inspect the matching channel. The conversion goes one way. Transfer to a Flask or Assortment. Try one Ink upgrade at a time and check the color cost before fitting gear with Azure Dike.",
       "position": [
-        -13.5,
-        15.7
+        16,
+        -8
       ],
       "icon": "pastel:color_picker"
     },
@@ -13991,8 +13993,8 @@
       "optional": true,
       "description": "Prepare an isolated daylight Fusion Shrine working with Neolith under clear sky.\n\nContain the Midnight Aberration and recover a Midnight Chip. Prepare Decay Away before you make a Bottle of Ruin. Please put the bottle down very slowly.",
       "position": [
-        2.2,
-        13.1
+        12,
+        0
       ],
       "icon": "pastel:midnight_chip"
     },
@@ -14011,8 +14013,8 @@
       "optional": true,
       "description": "Apply Ruin to bedrock at the very bottom of the Overworld. Break the converted block to air, stop the spread and enter the portal.\n\nConfirm Deeper Down. Find the ceiling return before exploring. Bedrock Dust can seal a portal, so wait until everyone is home.\n\nLeave one yellow light at your landing and the other under the way home.",
       "position": [
-        2.2,
-        15.7
+        12,
+        4
       ],
       "icon": "pastel:bedrock_dust"
     },
@@ -14031,8 +14033,8 @@
       "optional": true,
       "description": "Search geodes for Moonstone. Build the thirteen by thirteen, seven-high Moonstone pedestal from the guide.\n\nAdd twenty-eight chiseled Moonstone blocks for the complex form. A Crystal Apothecary made with Storm Stone can harvest nearby mature clusters for you.\n\nPut a window in your viewing wall so you can see the clusters grow. Leave the pedestal itself exactly as the guide shows it.",
       "position": [
-        2.2,
-        18.4
+        12,
+        8
       ],
       "icon": "pastel:moonstone_shard"
     },
@@ -14051,8 +14053,8 @@
       "optional": true,
       "description": "Mine Stratine and follow Cinderhearth for its structure and fuel. Grow Bismuth near its catalysts, compare harvest purity and refine it here.\n\nFollow the Resonance book for Paltaeria. Grow Malachite and use Fusion to shape a tool. Compare Bedrock equipment before spending more.",
       "position": [
-        -9.0,
-        20.4
+        0,
+        16
       ],
       "icon": "pastel:cinderhearth"
     },
@@ -14073,8 +14075,8 @@
       "optional": true,
       "description": "Bring Stratine and discover Liquid Crystal. Follow Enchanter’s eleven by eleven plan with eight bowls and four buckets or more.\n\nCreate a book, apply it and check the book remains. Try copying and upgrading. Use Treasure Hunter to pursue heads and store experience with Knowledge Gems.",
       "position": [
-        -4.5,
-        22.2
+        4,
+        16
       ],
       "icon": "pastel:enchanter"
     },
@@ -14095,8 +14097,8 @@
       "optional": true,
       "description": "Gather Mermaid’s Gem, Stratine and Quitoxic Reeds. Feed the Workshop Mermaid’s Gem and bottles. Brew with distinct reagents.\n\nTry Vegetal for duration and Onyx for yield. Fill a Pendant, then compare a crafting recipe for experience bottles.",
       "position": [
-        0.0,
-        21.0
+        8,
+        16
       ],
       "icon": "pastel:potion_workshop"
     },
@@ -14115,8 +14117,8 @@
       "optional": true,
       "description": "Use Azurite and Neolith for the network. Link Sender and Gather with a Tuning Stamp within twelve blocks. Filter one item.\n\nTest a Provider, Buffer and Storage before extending the line. Connect a Fabrication Chest and a block placer for a complete job.\n\nTry the orange pigment on a sample before you decorate the outgoing end of the line.",
       "position": [
-        4.5,
-        21.0
+        12,
+        16
       ],
       "icon": "pastel:sender_node"
     },
@@ -14137,8 +14139,8 @@
       "optional": true,
       "description": "Bring Azurite, a Midnight Chip and a head. Follow Spirit Instiller’s two-bowl and two-chime layout.\n\nCombine a head with the favorite item and Vegetal in the Memory recipe. Try a Wooly Pig reconstruction. Inspect existing spawners and the Staff of Remembrance for eligible creatures.",
       "position": [
-        9.0,
-        22.2
+        16,
+        16
       ],
       "icon": "pastel:spirit_instiller"
     },
@@ -14157,8 +14159,8 @@
       "optional": true,
       "description": "Find the Forgotten City and its Moonstone Core. Collect five of eight hint advancements.\n\nCheck the city, Moonstone, an Excavation Site, the floor and Hummingstone Hymn first. Try cracked dragonbone, a revived Hornslake or all eight biomes if needed. Beware the air in Dragonrot Swamp.",
       "position": [
-        13.5,
-        20.4
+        20,
+        16
       ],
       "icon": "pastel:moonstone_core"
     },
@@ -14177,10 +14179,137 @@
       "optional": true,
       "description": "Finish the complex pedestal. Find a Mysterious Locket in a Preservation Chest. Socket it at the Fusion Shrine with a Moonstone Core in Liquid Crystal, sixteen white pigment and sixteen experience.\n\nUse it and follow the Mysterious Compass to the Forsaken Cathedral. You made it. Stay a moment and look up for me.",
       "position": [
-        13.5,
-        23.6
+        20,
+        20
       ],
       "icon": "pastel:mysterious_locket"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Leave the Top Clear",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:place_pedestal"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "pastel:amethyst_calcite_light",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -4,
+        -8
+      ],
+      "icon": "pastel:pedestal_basic_amethyst",
+      "description": "Open Basic → Collect Amethyst. Bring ten loose Amethyst Shards, four tuff and two planks. Leave the budding blocks to grow the next crop. Look for An Exciting Feeling in Pastel’s advancements. Open Colorful World at Pigment Pedestal.\n\nPut three shards across the top of a crafting table. In each remaining row put a plank between two tuff. Take the Pigment Pedestal. Save five shards for glass and two for powder. The basic Topaz and Citrine variants use three matching shards instead. All three take the same powders.\n\nPlace yours on a solid floor with air above. Check for A new way to craft under your own name before trying the recipe. Holding someone’s stand won’t do. For a fresh partner, take turns placing a basic one after each has found a crystal.\n\nPut the two lights beside the work area. Leave room to one side for the anvil in A Little Weight Behind It."
+    },
+    {
+      "chapter": "Pastel",
+      "title": "A Little Weight Behind It",
+      "criterion": {
+        "type": "item",
+        "id": "pastel:paintbrush",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "pastel:chiseled_polished_calcite",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        -8
+      ],
+      "icon": "pastel:paintbrush",
+      "description": "Make Pastel’s Paintbrush in a crafting table. Stick at bottom left, copper ingot in the middle, any wool at top right. Holding it earns this step. The chiseled caps are for the four outer posts later.\n\nNow look up Amethyst Powder in EMI. Basic → Bring an Anvil shows the iron bill. Put a temporary support high enough for the anvil to fall five blocks onto a solid floor. Set the anvil on it. Drop two loose Amethyst Shards together on the landing square. Stand well clear to the side and break the support.\n\nWait for the anvil to land. Pick up four Amethyst Powder. If shards remain, check the alignment and drop height. Try one at a time. Look for Amethyst Powder from Pastel. Collect the anvil with a pick and take the brush, powder, five shards and four glass to A Brush Made of Wool."
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Yellow Between the Hills",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:collect_all_basic_shards"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "pastel:polished_calcite_pillar",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        -4
+      ],
+      "icon": "pastel:citrine_shard",
+      "description": "For Topaz, look in high Overworld hills and mountains from Y 82 up. For Citrine, try exposed stone in ravines and caves around Y 32 to 55. Those are heights for geode centers. Look around the band, too. Return to Basic → Collect Amethyst for the purple geodes.\n\nTake an iron pick without Silk Touch. Mine the largest clusters. Keep the budding blocks. You can discover a color with a crystal block or bud, but you’ll need actual shards for the stand. Set aside two shards of each color for the upgrade and first tool, plus 36 extra amethyst for the Focus.\n\nLook for How many are there? on your own Pastel page. Pass the three kinds around if a friend is missing one. If the CMY page stays hidden, check A Brush Made of Wool for the craft you still need. Put the eight pillars with the chiseled caps and open Three Across the Top."
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Three Across the Top",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:craft_cmy_pedestal"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "pastel:calcite_bricks",
+        "count": 32
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        0
+      ],
+      "icon": "pastel:pedestal_all_basic",
+      "description": "Open Colorful World → Pedestal CMY Upgrade after your first craft and all three discoveries. Set the top row in the stand from left to right. Topaz for cyan, Amethyst for magenta, Citrine for yellow. Put three Polished Calcite across the next row. Smelt calcite from a geode if you used mine. Empty the other squares. This recipe uses no powder.\n\nClose the screen, use the Paintbrush and give it about ten seconds. Watch the stand itself. It changes in place. Look for CMY ON. After your own first craft, interacting with a friend’s upgraded stand can also count.\n\nClaim 32 Polished Calcite Bricks and smelt 36 more calcite for the floor of The Three-Color Stand. Lost the other supplies? Two Polished Calcite stacked make two pillars. A cross of five makes five chiseled caps. Leave its middle empty to make four notched bases."
+    },
+    {
+      "chapter": "Pastel",
+      "title": "One Tool for the Road",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/pastel_multitool"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "pastel:amethyst_chime",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        8
+      ],
+      "icon": "pastel:multitool",
+      "description": "Try the Focus on something that needs it. In EMI press R on Pastel’s Multitool. If it’s hidden, open the stand again and check Funneling Magic. A stand can change color before its Focus works.\n\nCrush one shard of each color you still need as in A Little Weight Behind It. Put one powder in each lower slot, Topaz on the left, Amethyst in the middle, Citrine on the right. You can use the spare Amethyst Powder here.\n\nUse four iron ingots and two sticks. Fill the top row with iron. In the middle row put iron on the left and a stick in the center. Leave the right side empty. Center the second stick on the bottom row. Clear the space above. Close the screen, use the Paintbrush and give it about half a minute. Look for a Multitool with Efficiency I. This craft can credit a qualified neighbor too. Borrowing the tool won’t earn it.\n\nTry a patch of dirt and a log on your next walk. Hang the Amethyst Chime under a solid block by your door. I wanted you to hear the first cave again when you came home."
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Light in a Familiar Wall",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:collect_shimmerstone"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "pastel:polished_basalt",
+        "count": 16
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        -8
+      ],
+      "icon": "pastel:shimmerstone_gem",
+      "description": "Set a few Amethyst Glass blocks into a wall. Look back through the purple window. Did you notice that amber light before?\n\nAfter Strangely familiar, return to a familiar stretch of stone. Look for Shimmerstone Ore in high Overworld caves and mountains. Try the band from sea level to Y 128. If your friend sees it and you don’t, check your personal advancement. Place your own stand and repeat the glass recipe beside it.\n\nMine with an iron pick without Silk Touch and keep two Shimmerstone Gems. Check More than meets the Eye. Carrying the ore itself can count too. You need loose gems for the bottle.\n\nOpen Bottle of Fading in EMI. Work away from your home, crops and storage. Use my sixteen Polished Basalt to set out a separate work pad. Read When Green Lets Go before opening any bottle. Fading can eat nearby organic blocks. The recipe opens with the Shimmerstone discovery. On a basic stand, put a honey bottle in the center, fermented spider eyes in the four corners, the gems above and below and blaze powder on the left and right. No gemstone powder needed. Use your brush. Leave the bottle sealed for the walk home."
     },
     {
       "chapter": "Primal Magick",
