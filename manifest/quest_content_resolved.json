@@ -6040,8 +6040,8 @@
       },
       "reward": {
         "xp": 10,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:mobius_fuel",
+        "count": 2
       },
       "depends": "A Link to Your Account",
       "optional": true,
@@ -15822,8 +15822,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:low_covalence_dust",
-        "count": 8
+        "item": "minecraft:stone",
+        "count": 4
       },
       "depends": null,
       "optional": true,
@@ -15860,8 +15860,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:medium_covalence_dust",
-        "count": 4
+        "item": "minecraft:stone",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -15880,8 +15880,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:high_covalence_dust",
-        "count": 4
+        "item": "projecte:iron_band",
+        "count": 1
       },
       "depends": "A Chest and a Color",
       "optional": true,
@@ -15958,7 +15958,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
+        "item": "projecte:interdiction_torch",
         "count": 1
       },
       "depends": "Fuel Becomes Matter",
@@ -16036,8 +16036,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:mobius_fuel",
+        "count": 2
       },
       "depends": null,
       "optional": true,
@@ -16074,8 +16074,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:high_covalence_dust",
-        "count": 2
+        "item": "projecte:iron_band",
+        "count": 1
       },
       "depends": null,
       "optional": true,
@@ -16130,8 +16130,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:aeternalis_fuel",
+        "count": 2
       },
       "depends": "The First Flower",
       "optional": true,
@@ -16148,8 +16148,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:aeternalis_fuel",
+        "count": 2
       },
       "depends": "A Red Petal Costs Chaos",
       "optional": true,
@@ -16193,6 +16193,25 @@
       "task_id": "544D8C040400001B",
       "xp_reward_id": "544D8C040500001B",
       "item_reward_id": "544D8C040600001B"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "When the Last Bowl Empties",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/equivalent_exchange"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "projecte:interdiction_torch",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE25C00010001",
+      "task_id": "544DE25C00010002",
+      "xp_reward_id": "544DE25C00010003",
+      "item_reward_id": "544DE25C00010004"
     },
     {
       "chapter": "Feywild",

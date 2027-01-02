@@ -6209,12 +6209,12 @@
       },
       "reward": {
         "xp": 10,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:mobius_fuel",
+        "count": 2
       },
       "depends": "A Link to Your Account",
       "optional": true,
-      "description": "Choose the direction in EMI. Put a charged star in EMC to Energy and attach a compatible battery. Use a redstone signal to pause it. For Energy to EMC feed power and leave room in the star. Compare both readings. A round trip costs energy. Never connect the two in a loop or try to drain an EMC Link directly.",
+      "description": "Decide which way the power should go. For the Basic EMC to Energy Converter use a Basic EMC Link in the middle. Put an iron block above it, a dispenser below and gold ingots either side. Fill the corners with redstone. A dropper instead of the dispenser gives Energy to EMC. Read the output before spending the Link.\n\nPlace one beside a compatible machine. Use an empty hand to open it. For power out, put in a charged Klein Star and watch a battery fill. For EMC out, feed power and leave room in the star. Sneak-use to read the status. Apply a redstone signal to pause it.\n\nTick when you’ve seen one end rise and the other fall, then stop. Keep the two directions apart. A loop loses power. Use my two Mobius Fuel toward another test star in A Pocket of EMC.",
       "position": [
         4.0,
         6.0
@@ -16985,7 +16985,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read the Marid crafting pentacle in the Dictionary of Spirits, then Crafting Rituals → Ritual of Equivalent Exchange. Follow Occultism through A Name in Green. Make a fresh bound Marid book. Both ordinary Stone recipes are disabled. Set out twelve labeled spaces, one per offering group. Each group needs just one of its alternatives.\n\nFollow the top row for the Stone. Below it are the Table and storage, power and fuel, tools, then the links and flowers. You can visit a lower row to check a price before you commit.\n\nI’ve set aside Iron Bands while you plan. Keep them out of the ritual. Press U on one in EMI to compare the Harvest Goddess Band, Black Hole Band and the rings you can make later.",
+      "description": "I can replace the baker’s window if you can persuade a Marid to part with a Stone. Start at Occultism → What the Grass Conceals. Follow the chalk and binding lessons through A Name in Green. Keep one fresh bound Marid book.\n\nIn the Dictionary of Spirits open Pentacles. Read Tibira’s Attraction, The Chalk of The Seven Seas and Uphyxes Inverted Tower in order. Then open Binding Rituals → Ritual of Equivalent Exchange. Use its cycling slots to check substitutions. The crafting table recipes are closed.\n\nReserve twelve spaces. Put ONE from each line in its own space. Here’s one set the ritual accepts.\n\n1. Primordial Powers · Nether Star\n\n2. Masters of Magic · Gaia Spirit\n\n3. Ancient Horrors · Abyssal Egg\n\n4. Titans of Destruction · Ignitium Ingot\n\n5. Fallen Sovereigns · Cursium Ingot\n\n6. Conquerors of Other Worlds · Moon Queen trophy\n\n7. Arcane Metallurgy · Malignant Lead\n\n8. Celestial Artifacts · Eternal Stella\n\n9. Forbidden Witchcraft · Demon Heart\n\n10. Blood and Spirit · Hellforged Block\n\n11. Magical Artifice · Ebony Psimetal\n\n12. Sufficiently Advanced Magic · Replicator Enclosure\n\nTick once you have a place for each group. Read across the top for choices. Use the lower rows for the Table, power, equipment, automation and sharing.\n\nSave the Iron Bands from these lessons in a separate chest. Press U on one in EMI. Six bands make one of each tool. Four more can go into Arcana, one into a Void Ring and three into the boots and leggings. I’d start with the Harvest Goddess Band.",
       "position": [
         -4.0,
         0.0
@@ -17005,10 +17005,10 @@
       },
       "depends": "A Price in Twelve Parts",
       "optional": true,
-      "description": "Start with Primordial Powers, Masters of Magic and Ancient Horrors. One possible set is a Nether Star, Wilden Tribute and Pure Darkness. You could substitute a Dragon Heart for the star or a Gaia Spirit for the tribute. Compare the cycling slots in the ritual. Three items from one group still leave two bowls empty.",
+      "description": "For the first three spaces, the Nether Star can come from the Wither or Neo Vitae → A Star in a Crucible. A Dragon Heart or Heart of the Deep can stand in for it.\n\nFor the second, turn to Botania Revived → A Guardian Falls. One Gaia Spirit works. If you’d prefer the Wilden Tribute, follow Ars Nouveau → The Chimera’s Due. Keep it intact.\n\nFor the third, open L_Ender's Cataclysm → An egg is a decision. Leave the Abyssal Egg unplaced. Pure Darkness, a Tectonic Shard or a Remnant Skull will also fit.\n\nTick when your three choices fill three different groups. Reserve this Iron Band for the Zero Ring. You’ll need snowballs and snow blocks too.",
       "position": [
-        0.0,
-        -10.0
+        0,
+        -16
       ],
       "icon": "minecraft:nether_star"
     },
@@ -17025,10 +17025,10 @@
       },
       "depends": "Three Kinds of Power",
       "optional": true,
-      "description": "Gather one Titan of Destruction prize such as an Ignitium Ingot or Infernal Forge. For Fallen Sovereigns you could use a Cursium Ingot or Bone Key. For Conquerors of Other Worlds try a Moon Queen trophy or Crescent Pendant. The Aurorian and Eternal Starlight explain those expeditions. Save separate copies for any equipment you still need.",
+      "description": "For the fourth space follow L_Ender's Cataclysm → Three ingots, four pieces. Reserve one Ignitium Ingot before making armor. Alternatively choose an Infernal Forge, a Gauntlet of Guard or a Witherite Block.\n\nFor the fifth, open Five health is a head start in the same chapter for Cursium. A Bone Key, Divine Soulshard or Essence of the Storm also works. A miner in Occultism → Thirteen Minutes spends its own Egg and Cursium.\n\nFor the sixth, open The Aurorian → An Audience With the Queen. Keep the trophy intact. A Crescent Pendant is another choice.\n\nTick after reserving three separate offerings. With four flint and steel, two Mobius Fuel and two Dark Matter, this Iron Band becomes an Ignition Ring. Test it well away from the village.",
       "position": [
-        4.0,
-        -10.0
+        4,
+        -16
       ],
       "icon": "cataclysm:ignitium_ingot"
     },
@@ -17045,10 +17045,10 @@
       },
       "depends": "On Other Shores",
       "optional": true,
-      "description": "For Arcane Metallurgy compare Hallowsteel, Malignant Lead and a Dark Metal Block. For Celestial Artifacts choose an Eternal Stella, Akashic Singularity or Moonstone Core. For Forbidden Witchcraft bring Refined Evil or a Demon Heart. Follow the matching school’s chapter. I promised you a choice of teachers, even for this.\n\nMake three labels for three sets of offerings. I’ve watched a champion put the same treasure on two lists.",
+      "description": "For the seventh space, start with Malum → The Well Looks Back. Check the Void Favor recipe in EMI for Malignant Lead. Offer one Cthonic Gold at the conduit. Wait for the return. Back away if the Well rejects your offering. Hallowsteel or a Block of Dark Metal fits this group too.\n\nFor the eighth, check Forbidden & Arcanus → A Lasting Promise. Leave the Eternal Stella off your tools. An Akashic Singularity or Moonstone Core can take its place.\n\nFor the ninth, read Just Another Witchery Remake → An Infernal Visitor before agreeing to a sacrifice. Keep the Demon Heart before distilling it. Alternatively bring Refined Evil from Enchanted.\n\nTick once you can point to all three choices. Save my Iron Band for Swiftwolf’s Rending Gale. Four feathers and four Dark Matter finish it.",
       "position": [
-        8.0,
-        -10.0
+        8,
+        -16
       ],
       "icon": "forbidden_arcanus:eternal_stella"
     },
@@ -17065,10 +17065,10 @@
       },
       "depends": "Metals, Stars and Witchcraft",
       "optional": true,
-      "description": "For Blood and Spirit choose a Piercing Vengeance Focus or Hellforged Block. For Magical Artifice try a Soulbone Amulet, Eldritch Insignia or Ebony or Ivory Psimetal. For Sufficiently Advanced Magic choose an Awakened Core, Replicator Enclosure or Eldritch Logic Core. Check all twelve slots before the ritual takes anything.",
+      "description": "For the tenth space use a Hellforged Block from Neo Vitae → The Fourth Ring or a Piercing Vengeance Focus from EvilCraft.\n\nFor the eleventh, follow Psi → Two Colors of the End. Either Ebony or Ivory Psimetal will do. A Soulbone Amulet or Eldritch Insignia is another way in.\n\nFor the last one, open Replication → A Purple Jacket. Keep the Enclosure off your worker. You could spend an Awakened Core or an Eldritch Logic Core instead.\n\nTry this BEFORE activating anything. In your staging chest, replace the Gaia Spirit with a Dragon Heart while leaving the Nether Star in place. Twelve items, two Primordial Powers and no Masters of Magic. Find the empty group in the Dictionary. Return the Heart and restore the Spirit. If you chose other offerings, try the same check with two alternatives on paper.\n\nTick when your list passes all twelve lines. Save my Iron Band for Archangel’s Smite. Press R to see where all four bows go.",
       "position": [
-        12.0,
-        -10.0
+        12,
+        -16
       ],
       "icon": "replication:replicator_enclosure"
     },
@@ -17087,10 +17087,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "For the Ritual of Equivalent Exchange, copy Uphyxes Inverted Tower, the Marid crafting pentacle in the Dictionary. Leave the trident at home. Set all twelve offerings in separate bowls within eight blocks of the golden bowl. Use a fresh bound Marid book on the center.\n\nAllow about ten minutes at normal speed with a standard golden bowl. Offerings vanish in stages. A running bowl gives redstone strength 8. If it never starts, check the chalk, book and all twelve groups before moving anything.\n\nCollect the Stone. Check any catch bowl above the center. Try the portable crafting control and transmute a spare block of stone outside.\n\nUse the Stone and two more Alchemical Coal to build your first batch of Mobius Fuel. Fuel Becomes Matter shows the full sequence.",
+      "description": "This lesson checks possession of the Philosopher’s Stone. A borrowed Stone counts here. When the Last Bowl Empties records the actual ritual. Read it before pressing the book to the bowl.\n\nPick up the Stone yourself. Check your own Table for the three Covalence Dusts. Your teammate’s quest credit can’t teach you their patterns. Keep the Stone for crafting. Search Controls under ProjectE for Extra Function to open its portable crafting grid.\n\nAt minimum charge try the Stone on a single block of plain stone outside, away from builds. Use it without sneaking. Check for cobblestone, then use it again to put the stone back.\n\nPut my two Alchemical Coal with two more and the Stone for one Mobius Fuel. Take the Stone back. Fuel Becomes Matter explains the next exchange. Open Teach the Table for the glassworks.",
       "position": [
-        16.0,
-        -10.0
+        20,
+        -16
       ],
       "icon": "projecte:philosophers_stone"
     },
@@ -17104,15 +17104,15 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:low_covalence_dust",
-        "count": 8
+        "item": "minecraft:stone",
+        "count": 4
       },
       "depends": null,
       "optional": true,
-      "description": "Craft with four obsidian, four stone and the Philosopher’s Stone. Open the Table. Use its learn slot with one inexpensive valued item. Watch the knowledge list and EMC balance change. Search for the item and withdraw one. The Table remembers the pattern for you. It cannot spend a pattern in place of EMC.\n\nPress U over the Low Covalence Dust in EMI. Find a use for it before you put the last piece away.",
+      "description": "Put obsidian in the four corners, a Philosopher’s Stone in the middle and plain stone on the four sides. Take back your Stone and pick up the Transmutation Table. Holding the Table earns this lesson. Use the four stone I’ve left you for the portable version later.\n\nPlace the Table. Empty your hands of valuables. Note your personal EMC, the balance you can spend here. The two small slots below the circles have very different jobs. The right one consumes what you put in it. The left one forgets a pattern. Keep filled containers, named equipment and scrolls well away.\n\nOpen Carry Your Knowledge for one cheap withdrawal. Meet me at the broken window after that.",
       "position": [
-        0.0,
-        -6.0
+        0,
+        -8
       ],
       "icon": "projecte:transmutation_table"
     },
@@ -17129,10 +17129,10 @@
       },
       "depends": "Teach the Table",
       "optional": true,
-      "description": "Upgrade a Table with four Dark Matter Blocks and four stone. Open the Tablet away from home. Find the same learned item, lock the display to its value and compare your balance. Use the unlearn slot only on a pattern you can easily replace. Keep Curio scrolls, modified gear and filled containers out of your experiments.",
+      "description": "Take one ordinary sand and put all other sand away. Check its tooltip for one EMC. Use the right of the two small lower slots on your Table. The sample is spent. Watch your balance change and search for sand. If you already knew it, you can still do the test.\n\nShort of EMC? Feed spare valued dirt the same way. Clear the center lock and check your search if results are missing. Click sand in the results on the right without holding Shift. Take one. Check for one sand in hand and one EMC spent. Tick only after both changes.\n\nFor Advanced → A World You Can Rebuild keep that first sand. Withdraw five more. If you travel, surround the Table with four Dark Matter Blocks in the corners and four stone on the sides. Open the Tablet away from home. Try the same search.\n\nSet the Iron Band aside for a second Harvest Goddess Band. Dress for the Job explains why.",
       "position": [
-        4.0,
-        -6.0
+        4,
+        -8
       ],
       "icon": "projecte:transmutation_tablet"
     },
@@ -17146,15 +17146,15 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:medium_covalence_dust",
-        "count": 4
+        "item": "minecraft:stone",
+        "count": 2
       },
       "depends": null,
       "optional": true,
-      "description": "Look up the three Covalence Dusts in EMI and combine them in the Alchemical Chest recipe. Use it for bulk storage or craft a colored Alchemical Bag. Put a flower in one bag and check a second bag of the same color. Change colors to separate your kits. Keep containers out of one another.\n\nHere’s some Medium dust toward a second chest. Try a second bag in the first color before you give it to anyone.",
+      "description": "First pick up a Philosopher’s Stone personally. Open the Table and search for Covalence Dust. Low costs 1 EMC, Medium 8 and High 208. Budget 217 for one of each. A shared checkmark or a borrowed Table can leave you without the patterns. Pick up the Stone yourself, then reopen the Table. There’s no ordinary crafting recipe for these dusts here.\n\nAcross the top put Low, Medium and High. Put a diamond between two stone below. Finish with a wooden chest between iron ingots. Keep the Alchemical Chest in hand for credit. Save my two stone for another.\n\nFor a bag use that chest in the center, three High dust across the top and five matching wool. Open the bag and put in one flower. Open another of the same color yourself. Both reach the same personal stock. Try a different color for a separate kit. Keep bags out of bags.",
       "position": [
-        8.0,
-        -6.0
+        8,
+        -8
       ],
       "icon": "projecte:alchemical_chest"
     },
@@ -17168,15 +17168,15 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:high_covalence_dust",
-        "count": 4
+        "item": "projecte:iron_band",
+        "count": 1
       },
       "depends": "A Chest and a Color",
       "optional": true,
-      "description": "Use four diamonds, four obsidian and an Alchemical Chest. Put an eligible valued item in the target slot before feeding expendable inputs. Watch EMC accumulate until the first copy appears. Keep input separate from output. MK2 separates them for you, and Expansion’s MK3 has five working sides with shared output below.",
+      "description": "Surround an Alchemical Chest with four diamonds and four obsidian. Check the Energy Condenser MK1 pattern in EMI. Hold the result before placing it.\n\nSet a target first. Try an ordinary sand in the lock slot. Offer a few spare valued dirt in the input. Count the new sand and watch the stored EMC. Nothing? Check the target has a value, the inputs are different and there’s room for output. Remove the feed before changing the target.\n\nFor automation, MK2 separates input and output. MK3 gives each face except the bottom its own target and input. Collect the shared output below.\n\nMake an extra Black Hole Band from this Iron Band. Keep it for the Void Ring with a Gem of Eternal Density and two Red Matter.",
       "position": [
-        12.0,
-        -6.0
+        12,
+        -8
       ],
       "icon": "projecte:condenser_mk1"
     },
@@ -17195,7 +17195,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read the pack recipe in EMI. Surround a Stone above a Diamond Block and furnace with six glowstone blocks. Leave strong light over the Collector. Compare its buffer in light and shade. Insert ordinary fuel and watch it upgrade or place an empty Klein Star inside to charge it.",
+      "description": "For Energy Collector MK1 put six glowstone blocks down the sides of a crafting table. Put the Philosopher’s Stone, a Diamond Block and a furnace down the middle. Recover the Stone. Take the Collector for credit.\n\nLeave strong light above it. Check the buffer, then shade it and compare the rate. Disconnect any neighbor taking EMC if the reading never rises. Try upgrading ordinary coal before inserting an empty Klein Star to charge.\n\nUse my two Alchemical Coal with two more at the Stone or watch the Collector work through fuel upgrades. Follow the Charge shows how to move power to another block.",
       "position": [
         0.0,
         -2.0
@@ -17217,7 +17217,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Place the Stone above a Diamond Block with seven obsidian around them as EMI shows. Put the Relay between a Collector and your Condenser. Give the Condenser a target and check its buffer. A relay moves EMC and rewards connected collectors. An isolated empty one will wait all day.",
+      "description": "Put the Philosopher’s Stone at top center, a Diamond Block in the middle and obsidian in the seven remaining spaces. Collect the Anti-Matter Relay MK1. Keep the Stone.\n\nPlace the Relay between a lit Collector and an Energy Condenser. Set an expensive target you don’t expect to finish. Look for the Condenser to gain EMC without any solid fuel. If it sits idle, check for direct contact, light and a target with room left to fill.\n\nPut this Mobius Fuel toward the eight in a Klein Star Ein. Read A Pocket of EMC before charging it.",
       "position": [
         4.0,
         -2.0
@@ -17239,7 +17239,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Follow the Stone’s fuel upgrades in EMI from coal through Alchemical Coal, Mobius and Aeternalis. Surround a Diamond Block with eight Aeternalis Fuel for Dark Matter. Combine three Dark Matter with six more fuel for Red. Reserve some for the next Collector and Relay tiers.\n\nKeep this extra Aeternalis Fuel toward your next batch. I always forget to budget for the upgrades.",
+      "description": "At the crafting table combine the Stone with four coal for Alchemical Coal. Four of those and the Stone give one Mobius Fuel. Four Mobius and the Stone give one Aeternalis Fuel. Take the Stone back each time. One Aeternalis takes 64 ordinary coal this way.\n\nSurround a Diamond Block with eight Aeternalis Fuel. Pick up the Dark Matter. For Red Matter put three Dark Matter across the middle and six Aeternalis above and below. Press U on both materials to compare the next Collector and Relay tiers.\n\nTake this Aeternalis Fuel for the next batch. I wrote the total on the coal bin. Somebody has added a small, very accurate drawing of a mountain.",
       "position": [
         8.0,
         -2.0
@@ -17254,12 +17254,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
+        "item": "projecte:interdiction_torch",
         "count": 1
       },
       "depends": "Fuel Becomes Matter",
       "optional": true,
-      "description": "Compare the Dark and Red Matter furnaces on a small batch. Check extra output before budgeting a factory. For fieldwork compare the pick, hammer, Katar and Morning Star. Search ProjectE controls for Charge and Mode. Test the lowest setting well away from your floor. My last champion was very quick with the hammer.",
+      "description": "Try a Dark Matter Pickaxe. Use three Dark Matter for the head and two diamonds for the handle. Search Controls under ProjectE for Charge and Change Mode. Start at minimum charge with a small practice wall away from the house. Check what disappears and where the drops land before increasing the area. Compare the hammer, Red Katar and Morning Star in EMI.\n\nFor a stationary test surround a furnace with eight Dark Matter Blocks. Compare a small batch with the Red Matter Furnace. Count outputs before budgeting for extra yield.\n\nTick after one measured test. Place this Interdiction Torch near your outdoor bench. Watch what it pushes away. Keep a real wall too.",
       "position": [
         12.0,
         -2.0
@@ -17281,7 +17281,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Use EMI’s Klein Star Ein recipe. Charge it in a Collector and watch a powered item draw from it. Combine four empty stars per tier through Omega. Project Expansion continues with Magnum, Colossal and Gargantuan families. Empty them before upgrading. The Final Star is a crafting material.",
+      "description": "Surround a diamond with eight Mobius Fuel and take your Klein Star Ein. Put it in a lit Collector. Watch the stored EMC rise. Carry it with a powered tool and compare its charge before and after use. Check which other fuel you’re carrying if the reading stays still.\n\nCombine four stars per tier through Zwei, Drei, Vier, Sphere and Omega. Follow the next recipes in EMI into Project Expansion’s Magnum, Colossal and Gargantuan families. Start with empty stars for crafting and check any charge requirement before using a full one. A Final Star has a separate recipe.\n\nSave these two Mobius Fuel toward the next Ein. I like to carry a spare for the walk home.",
       "position": [
         16.0,
         -2.0
@@ -17303,7 +17303,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Wrap a stick in eight Neo Vitae Iron Dust. Try your rod against a known seam before using it underground. Check EMI for the next two shells. Diamond Dust surrounds the first rod, then Occultism Netherite Dust surrounds the second. Use the reading to decide where to dig. It cannot put a disabled vein back in the world.\n\nLeave a little stone between you and the ore and take a reading from the other side. Try the same test again after you dig it out.\n\nSave my Iron Band for the Black Hole Band. The rod helps you find a vein. The band will help you gather the drops.",
+      "description": "Try this before the Stone if you like. Surround a stick with eight Neo Vitae Iron Dust. Take your first Divining Rod. Right-click a wall with a known vein a little way behind it. Read the average EMC, dig the vein out and try again from the same spot. An average won’t tell you which block to break.\n\nEight Neo Vitae Diamond Dust surround the first rod. Eight Occultism Netherite Dust surround the second. Check Change Mode in ProjectE controls on the higher rods. Even the last one can’t find a vein the world never generated.\n\nFor the drops make a Black Hole Band. Put this Iron Band between two Dark Matter. Fill the top and bottom with string. Try it near one loose block in a clear room before taking it into a storeroom.",
       "position": [
         0.0,
         2.0
@@ -17323,7 +17323,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "The Repair Talisman here takes an Eternal Stella and an Iesnium Anvil. Look up both first. Compare the durability of one eligible tool before and after carrying the talisman. Check Alchemical Chest and Bag contents separately. It cannot promise a second life for every trinket.",
+      "description": "Bring an Eternal Stella and an Iesnium Anvil. Check both recipes before you commit. The Stella could fill a bowl in the Stone ritual. Combine the two for a Repair Talisman.\n\nNote the durability of a worn ordinary tool. Carry it with the Talisman, wait and check again. Try the same pair in an Alchemical Chest, then in an Alchemical Bag. If a special item refuses the repair, compare it with the plain tool first.\n\nTick after observing a change on the test tool. Save this Iron Band for a second Zero Ring. That one can go into the Ring of Arcana without giving up the first.",
       "position": [
         4.0,
         2.0
@@ -17340,12 +17340,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:mobius_fuel",
+        "count": 2
       },
       "depends": null,
       "optional": true,
-      "description": "Make a Dark Matter Pedestal and insert a Harvest Goddess Band beside a small plot. Toggle it with an empty hand and compare nearby growth. Switch it off before swapping items. Try a Repair Talisman or collection band next. Check the Watch of Flowing Time on one machine before leaving it running.\n\nThe Iron Band goes into a Black Hole Band. Check its recipe in EMI before testing collection.",
+      "description": "Fill the bottom row and center column with five Dark Matter Blocks. Put Red Matter in the four remaining spaces. Check the Dark Matter Pedestal in EMI. Hold it before placing it next to a small crop plot.\n\nCraft a Harvest Goddess Band with an Iron Band between two Dark Matter. Fill the top and bottom with a flower between two saplings. Put it on the Pedestal. Use an empty hand to toggle it. Compare nearby growth with a second plot farther away. Switch it off before swapping items. Try the Talisman for repairs or the Black Hole Band for drops.\n\nWatch of Flowing Time can affect nearby work. Test one machine at a time. Use these two Mobius Fuel for your first Ignition Ring, well away from the crops.",
       "position": [
         8.0,
         2.0
@@ -17365,7 +17365,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Compare Red Matter armor with the four Gem recipes in EMI. Check your Path before committing the parts. Search Controls for armor modes and try movement on level ground. For utility compare the Mind Stone for experience, Life Stone for health and hunger, and the Ring of Arcana for selectable effects. Carry a charged reserve.",
+      "description": "Before outfitting yourself check what your Path lets you wear. Press R on Gem Leggings and Gem Boots. In addition to the Red Matter pieces and Omega stars, the leggings take a Black Hole Band and Watch of Flowing Time. For one pair of boots bring two copies of Swiftwolf’s Rending Gale. Check the amulets for the other pieces. The water and lava recipes here also use Neo Vitae sigils.\n\nLook up Helmet Effects and Boots Effects in Controls. Test one change at a time on level ground. For utility compare the Mind Stone for experience and Life Stone for health and hunger.\n\nFor the Ring of Arcana combine Zero, Ignition, Harvest and Swiftwolf with five Red Matter. Tick when you’ve set aside the parts for one upgrade. My Iron Band can replace the Ignition Ring you’ll spend.",
       "position": [
         12.0,
         2.0
@@ -17382,12 +17382,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:high_covalence_dust",
-        "count": 2
+        "item": "projecte:iron_band",
+        "count": 1
       },
       "depends": null,
       "optional": true,
-      "description": "Craft a Basic Link from two Tablets, a Condenser and Covalence Dust as shown in EMI. Set one cheap learned export, cap the receiving chest and watch the owner’s balance. Try one import separately. An offline owner can stop account access. Test before routing a valuable inventory.",
+      "description": "First check the price. For a Basic EMC Link put a Condenser MK1 between two Transmutation Tablets. Put Low, Medium and High dust across the top. Reverse that order below. Collect the Link before placing it.\n\nPlace it yourself. With the owner online, use ordinary sand on the Link to select it for export. Learn it at the Table first. Point a hopper beneath it into a chest. Stop the hopper with a lever after a few items. Check the owner’s balance. Sneak-use the Link empty-handed to clear the export before feeding one spare valued item in from above. Verify the credit. Keep loops and precious gear off the line.\n\nIf it stalls, check the owner’s knowledge, balance, transfer limit and output space. Save the Iron Band for another Black Hole Band. It goes into the Gem Leggings.",
       "position": [
         0.0,
         6.0
@@ -17407,7 +17407,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look up the EMC Catalyst made with a Conjuration Catalyst and Basic Link. Put it under an ordinary Mana Pool. For Ars, combine a Source Jar and Basic Link into an EMC Source Jar. Test with the placer online, spare capacity and no redstone signal. Watch the account debit and pause the refill before walking away.\n\nMark the place to stand when you check the refill with a slab. Make sure you can still reach the switch.",
+      "description": "EMC can also refill two magical supplies. Find the EMC Catalyst in EMI. It uses a Conjuration Catalyst and Basic EMC Link. Set it directly under an ordinary Mana Pool. For Ars, combine a Source Jar and Basic Link for an EMC Source Jar.\n\nPlace one yourself. Start with spare capacity and stay online. Compare your balance and the fill level with the machine paused, then remove its redstone signal briefly. Replace the signal to stop. If nothing moves, check the owner’s balance and whether there’s room to fill.\n\nTick once you’ve observed a debit, a rise and a pause. Save this Iron Band for a spare Swiftwolf’s Rending Gale. That finishes the four spares for the Ring of Arcana.",
       "position": [
         8.0,
         6.0
@@ -17429,7 +17429,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Follow EMI through compressed collectors, relays and a link into a Basic Power Flower. Place it yourself. Watch your balance with the area loaded. Compare the Dark recipe before upgrading. If the owner leaves, a loaded flower can bank its output locally. It does not keep the chunk loaded for you.",
+      "description": "Project Expansion’s Basic Collector and Basic Relay are separate from the ProjectE machines. Check their recipes for the Aeternalis Fuel Block. Nine Basic Collectors in a square give one Basic Compressed Collector.\n\nMake two of those and put them on either side of a Basic EMC Link across the top. Fill both remaining rows with Basic Relays. That’s eighteen Collectors and six Relays. Collect the Basic Power Flower. Place it yourself and watch your balance with the area loaded.\n\nIf the owner leaves, a loaded flower can bank output locally. It won’t keep its own chunk loaded. Use these two Aeternalis Fuel toward another block for the next flower.",
       "position": [
         12.0,
         6.0
@@ -17444,12 +17444,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:aeternalis_fuel",
+        "count": 2
       },
       "depends": "The First Flower",
       "optional": true,
-      "description": "Both direct Red crafting and the upgrade from a Dark flower need a Chaos Shard. Compare the recipes before spending it. The higher direct recipes keep that cost. Read Draconic Evolution, The Crystal Left Behind. For the Matter Upgrader check knowledge of the next machine and the EMC difference before using it.",
+      "description": "Open Draconic Evolution → The Crystal Left Behind before you go looking for a Chaos Shard. The Guardian guards it. You can leave the Basic or Dark flower running while you prepare.\n\nCompare both Red Power Flower recipes in EMI. Each needs a whole shard at bottom center. The upgrade also spends your Dark flower. The direct higher recipes keep the shard cost. Check before committing another island.\n\nFor a Matter Upgrader test a supported block you own. Learn the next tier first and cover the EMC difference. Check that it advanced just one tier. Tick when you’ve chosen which route to budget for.\n\nSave these two Aeternalis Fuel for one Magenta Fuel. You’ll need four in all.",
       "position": [
         16.0,
         6.0
@@ -17464,12 +17464,12 @@
       },
       "reward": {
         "xp": 5,
-        "item": "projecte:iron_band",
-        "count": 1
+        "item": "projecte:aeternalis_fuel",
+        "count": 2
       },
       "depends": "A Red Petal Costs Chaos",
       "optional": true,
-      "description": "Compare the colored tiers through Fading and Final. Eight Final Flowers around a Dragon Egg make a Final Star. A separate Final Star Shard uses eight Colossal Omega stars and a Nether Star. Combine four of each with Yellow Matter for the Compact Sun. Measure the change in nearby production before building another.",
+      "description": "Work up the colors from Red through Magenta, Pink, Purple, Violet, Blue, Cyan, Green, Lime, Yellow, Orange, White, Fading and Final. Press U on the current flower for its upgrade. Check the direct recipe too.\n\nEight Final Power Flowers around a Dragon Egg make a Final Star. Eight Colossal Stars of the Omega tier around a Nether Star make a Final Star Shard. Put Yellow Matter in the middle with four Stars and four Shards alternating around it for the Compact Sun. Count the four eggs before committing any of them.\n\nMeasure one Power Flower over the same loaded interval with and without the Sun directly above it. Tick after comparing the two readings. A banked balance can hide the rate. Keep the owner online.\n\nCombine these two Aeternalis Fuel with the pair from A Red Petal Costs Chaos and the Stone. Start the next line with Magenta Fuel.",
       "position": [
         20.0,
         6.0
@@ -17489,7 +17489,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find the Arcane Transmutation Tablet in EMI. Reserve four Tablets and a Magnum Ein. Use the crafting grid to make a cheap recipe from learned materials, then test refill. Compare the Transmutation Interface and a colored Advanced Alchemical Chest with a matching bag while its owner is online.",
+      "description": "Place a Magnum Star Ein between two Magenta Matter. Above, put a crafting table between Transmutation Tablets. Below, put a chest between another pair of Tablets. Open the Arcane Transmutation Tablet. Try a small recipe using materials you know, such as four planks for a crafting table. Supply enough EMC to replace the inputs and watch what refills.\n\nTick when the craft and the balance agree. Look up the Transmutation Interface for an automated desk. For a remote stock check, compare an Advanced Alchemical Chest with a bag of the same color while the owner is online.\n\nThis Iron Band is for the first Swiftwolf’s Rending Gale in the Gem Boots. A second Iron Band waits in Teach Another Champion.",
       "position": [
         0.0,
         10.0
@@ -17509,12 +17509,33 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Make the Knowledge Sharing Book with six Violet Matter, two Nether Stars and a book. Have both players online and compare a cheap missing pattern before and after sharing. Each pays from their own account. For journeys, use an Alchemical Book’s destination list and compare distance cost between tiers before committing.\n\nPull up a second chair. It’s easier to share what you know if the other person can stay a while.",
+      "description": "Ask before sharing. The Knowledge Sharing Book can teach a whole collection of missing patterns. Make sure you’re both ready to share progression, including gated knowledge. One cheap example is enough to measure the result. It won’t limit what else is shared.\n\nPut a book in the center, Nether Stars above and below and six Violet Matter down the sides. Stay online together. The teacher sneak-uses the book to store their name and hands it over. The student uses it normally. A successful use spends the book. Compare one previously missing pattern before and after. Each player spends their own EMC.\n\nTraveling alone? Learn one new item at the Table, go somewhere else, open the Tablet and withdraw the same item. You can’t teach yourself with the book. Tick after either demonstration.\n\nUse the last Iron Band for the second Gale in your boots. For another journey, look up the Basic Alchemical Book. Open it normally. Add a named destination at home. Walk a little way, reopen the list and check the EMC cost before trying the return. The Basic book keeps its own destinations. Keep a separate way home.",
       "position": [
         4.0,
         10.0
       ],
       "icon": "projectexpansion:knowledge_sharing_book"
+    },
+    {
+      "chapter": "ProjectE",
+      "title": "When the Last Bowl Empties",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/equivalent_exchange"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "projecte:interdiction_torch",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        16,
+        -16
+      ],
+      "icon": "occultism:golden_sacrificial_bowl",
+      "description": "This records a completed Ritual of Equivalent Exchange with you as the summoner. A loan or another Marid craft won’t prove it. Older rituals have no record here. You can keep using an existing Stone.\n\nProject Uphyxes Inverted Tower over a clear 21 by 21 floor. Match the working layer above the display floor. Check eight candles, eight skeleton skulls, four wither skeleton skulls, eight Spirit Attuned Crystals and the colored marks. Set a Golden Ritual Bowl at the center. Place twelve separate Sacrificial Bowls within eight blocks of it.\n\nCheck all twelve groups in A Price in Twelve Parts. Clear extra offerings. The book and treasures will be spent. Use a fresh bound Marid book on the center. Leave the trident at home. This ritual needs no living sacrifice. If idle, check the projection, bound name and missing group. A working bowl gives signal strength eight.\n\nAllow about ten minutes with the standard center. Offerings vanish in stages. Stay online and keep the area loaded. Let it finish. Check any catch bowl above the center before looking on the floor. Collect the Stone for The Marid’s Bargain.\n\nPut this Interdiction Torch at the entrance to the ritual room. Watch which visitors it turns away. I’d still keep the door."
     },
     {
       "chapter": "Feywild",
