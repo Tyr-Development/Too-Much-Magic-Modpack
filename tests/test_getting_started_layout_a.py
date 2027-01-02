@@ -143,7 +143,7 @@ class GettingStartedA(unittest.TestCase):
         self.assertFalse(any(q.get("depends") == title for q in self.resolved))
         for page in ("Welcome to Too Much Magic", title):
             warning = self.authored_by_title[page]["description"]
-            for word in ("Worthy", "Newbie", "15 minutes", "45 hours", "Dimness Charm"):
+            for word in ("Worthy", "Newbie", "15 minutes", "45 hours", "Proof of Dimness"):
                 self.assertIn(word, warning)
         self.assertIn("Soul Crystal", self.authored_by_title[title]["description"])
 

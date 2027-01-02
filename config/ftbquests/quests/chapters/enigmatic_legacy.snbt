@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D304000700001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "enigmatic_legacy"
@@ -6,27 +7,42 @@
 	icon: { id: "enigmaticlegacyplus:the_acknowledgment" }
 	id: "544D204000700000"
 	images: [
-		{ id: "564D8C0803000002", image: "#62C4F0", order: 1, x: -1.8929d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D8C0803000002", hover: ["Open A Heart in the Ruins"] },
-		{ id: "564D8C0803000003", image: "#62C4F0", order: 1, x: 1.9571d, y: -4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000003", hover: ["Open Reconstruct a Treasure"] },
+		{ id: "564D8C0803000002", image: "#62C4F0", order: 1, x: -1.9464d, y: -4.1071d, width: 8.9174d, height: 0.15d, rotation: -63.4349d, position_locked: true, click_action: "open_quest:544D8C0803000002", hover: ["Open A Heart in the Ruins"] },
+		{ id: "564D8C0803000003", image: "#62C4F0", order: 1, x: 1.9571d, y: -8.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000003", hover: ["Open Reconstruct a Treasure"] },
 		{ id: "564D8C0803000007", image: "#62C4F0", order: 1, x: -1.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000007", hover: ["Open A Practical Piece of Jewelry"] },
 		{ id: "564D8C0803000008", image: "#62C4F0", order: 1, x: 1.9571d, y: 0.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000008", hover: ["Open A Map That Glows"] },
 		{ id: "564D8C0803000009", image: "#62C4F0", order: 1, x: 6.0000d, y: 0.0000d, width: 3.3467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000009", hover: ["Open Two Distant Skies"] },
 		{ id: "564D8C080300000D", image: "#62C4F0", order: 1, x: -1.8929d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 45.0000d, position_locked: true, click_action: "open_quest:544D8C080300000D", hover: ["Open An Offer You May Refuse"] },
-		{ id: "564D8C0803000011", image: "#62C4F0", order: 1, x: 13.9571d, y: 4.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000011", hover: ["Open Prepare for a Return"] },
+		{ id: "564D8C0803000011", image: "#62C4F0", order: 1, x: 16.0000d, y: 1.9571d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D8C0803000011", hover: ["Open Prepare for a Return"] },
+		{ id: "564D8C0803000005", image: "#62C4F0", order: 1, x: 10.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000005", hover: ["Open Every Stone Has a Price"] },
+		{ id: "564D8C0803000006", image: "#62C4F0", order: 1, x: 14.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000006", hover: ["Open Resonance"] },
+		{ id: "564D8C080300000A", image: "#62C4F0", order: 1, x: 10.0429d, y: 0.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C080300000A", hover: ["Open Metal From the End"] },
+		{ id: "564D8C080300000B", image: "#62C4F0", order: 1, x: 14.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C080300000B", hover: ["Open Six Different Answers"] },
+		{ id: "564D8C080300000E", image: "#62C4F0", order: 1, x: 2.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C080300000E", hover: ["Open Two Hearts, Two Purposes"] },
+		{ id: "564D8C080300000F", image: "#62C4F0", order: 1, x: 6.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C080300000F", hover: ["Open The Weight of Time"] },
+		{ id: "564D8C0803000010", image: "#62C4F0", order: 1, x: 10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0803000010", hover: ["Open A Way Back"] },
+		{ id: "564DE26C00010001", image: "#62C4F0", order: 1, x: 8.0000d, y: -2.0429d, width: 3.4467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE26C00010001", hover: ["Open A Library in Twelve Slots"] },
+		{ id: "5854E11900000001", image: "#62C4F0", order: 1, x: 0.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE11900000001", hover: ["Open Hard Mode • Seven Curses"] },
+		{ id: "58548C0F03000001", image: "#62C4F0", order: 1, x: 5.9571d, y: -2.0429d, width: 4.9240d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544D8C0F03000001", hover: ["Open The Last Few Eyes"] },
+		{ id: "585482010000000B", image: "#62C4F0", order: 1, x: 16.0000d, y: 6.0429d, width: 3.4467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D82010000000B", hover: ["Open Rest Easy"] },
 		{
 			id: "544D8C0802000000"
 			image: "tmm:textures/questpics/magic/background.png"
 			x: 8.0d
 			y: 0.0d
-			width: 30.0d
-			height: 30.0d
+			width: 36.0d
+			height: 36.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 6
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5754E11900000001", linked_quest: "544DE11900000001", x: 0.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57548C0F03000001", linked_quest: "544D8C0F03000001", x: 4.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "575482010000000B", linked_quest: "544D82010000000B", x: 16.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D304000700001"
@@ -56,7 +72,7 @@
 				{ id: "544D8C0804000002", type: "item", item: { id: "enigmaticlegacyplus:earth_heart", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 0.0d
-			y: -4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0803000003"
@@ -71,7 +87,7 @@
 				{ id: "544D8C0804000003", type: "item", item: { id: "enigmaticlegacyplus:spellcore", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 4.0d
-			y: -4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0803000004"
@@ -87,12 +103,11 @@
 				{ id: "544D8C0804000004", type: "item", item: { id: "enigmaticlegacyplus:spellstone_table", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 8.0d
-			y: -4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0803000005"
 			icon: { id: "enigmaticlegacyplus:ocean_stone" }
-			dependencies: ["544D8C0803000004"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0805000005", type: "xp", xp: 5, team_reward: false }
@@ -103,12 +118,11 @@
 				{ id: "544D8C0804000005", type: "checkmark" }
 			]
 			x: 12.0d
-			y: -4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0803000006"
 			icon: { id: "enigmaticlegacyplus:spellstone_sword" }
-			dependencies: ["544D8C0803000005"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0805000006", type: "xp", xp: 5, team_reward: false }
@@ -119,7 +133,7 @@
 				{ id: "544D8C0804000006", type: "item", item: { id: "enigmaticlegacyplus:spellstone_sword", count: 1 }, count: 1L, consume_items: false }
 			]
 			x: 16.0d
-			y: -4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D8C0803000007"
@@ -169,7 +183,6 @@
 		{
 			id: "544D8C080300000A"
 			icon: { id: "enigmaticlegacyplus:etherium_ingot" }
-			dependencies: ["544D8C0803000009"]
 			optional: true
 			rewards: [
 				{ id: "544D8C080500000A", type: "xp", xp: 5, team_reward: false }
@@ -185,7 +198,6 @@
 		{
 			id: "544D8C080300000B"
 			icon: { id: "enigmaticlegacyplus:cosmic_heart" }
-			dependencies: ["544D8C080300000A"]
 			optional: true
 			rewards: [
 				{ id: "544D8C080500000B", type: "xp", xp: 5, team_reward: false }
@@ -232,7 +244,6 @@
 		{
 			id: "544D8C080300000E"
 			icon: { id: "enigmaticlegacyplus:twisted_heart" }
-			dependencies: ["544D8C080300000D"]
 			optional: true
 			rewards: [
 				{ id: "544D8C080500000E", type: "xp", xp: 5, team_reward: false }
@@ -248,7 +259,6 @@
 		{
 			id: "544D8C080300000F"
 			icon: { id: "enigmaticlegacyplus:abyssal_heart" }
-			dependencies: ["544D8C080300000E"]
 			optional: true
 			rewards: [
 				{ id: "544D8C080500000F", type: "xp", xp: 5, team_reward: false }
@@ -264,7 +274,6 @@
 		{
 			id: "544D8C0803000010"
 			icon: { id: "enigmaticlegacyplus:redemption_ring" }
-			dependencies: ["544D8C080300000F"]
 			optional: true
 			rewards: [
 				{ id: "544D8C0805000010", type: "xp", xp: 5, team_reward: false }
@@ -291,6 +300,21 @@
 			]
 			x: 16.0d
 			y: 4.0d
+		}
+		{
+			id: "544DE26C00010001"
+			icon: { id: "enigmaticlegacyplus:antique_bag" }
+			optional: true
+			rewards: [
+				{ id: "544DE26C00010003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE26C00010004", type: "item", item: { id: "enigmaticlegacyplus:enchantment_transposer", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE26C00010002", type: "advancement", advancement: "enigmaticlegacyplus:main/antique_bag_filled", criterion: "" }
+			]
+			x: 8.0d
+			y: -4.0d
 		}
 	]
 }

@@ -15,7 +15,7 @@
     {
       "chapter": "Information",
       "title": "Welcome to Too Much Magic",
-      "description": "I called for a champion to help me face the Invasion. I laid on a little cake for your arrival. I seem to have got the scale wrong.\n\nConsidering Hard Mode? Read Hard Mode • Seven Curses below Graduation now. Time alive without the ring counts against Worthy, even as a Newbie. At the usual settings without a Dimness Charm, 15 minutes uncursed can mean about 45 hours wearing it to qualify for certain relics. You can ignore the ring entirely.\n\nStart with Claim Your Starter Supplies above the star. Read Being a Newbie for travel and A Dangerous World for shelter before taking a portal. The world keeps moving while you read.\n\nBlue lines open suggestions. Arrows show requirements. Tick after reading or trying the experiment, then click each reward you want. If a friend ticked first, look for your own rewards. Read the Unwitnessed Amulet’s tooltip before you turn it into something else.\n\nPick Your First Magic is open now. A diamond lets you choose Graduation later. Checking both skips on the right ends Newbie protection immediately.",
+      "description": "I called for a champion to help me face the Invasion. I laid on a little cake for your arrival. I seem to have got the scale wrong.\n\nConsidering Hard Mode? Read Hard Mode • Seven Curses below Graduation now. Time alive without the ring counts against Worthy, even as a Newbie. At the usual settings without Proof of Dimness, 15 minutes uncursed can mean about 45 hours wearing it to qualify for certain relics. You can ignore the ring entirely.\n\nStart with Claim Your Starter Supplies above the star. Read Being a Newbie for travel and A Dangerous World for shelter before taking a portal. The world keeps moving while you read.\n\nBlue lines open suggestions. Arrows show requirements. Tick after reading or trying the experiment, then click each reward you want. If a friend ticked first, look for your own rewards. Read the Unwitnessed Amulet’s tooltip before you turn it into something else.\n\nPick Your First Magic is open now. A diamond lets you choose Graduation later. Checking both skips on the right ends Newbie protection immediately.",
       "criterion": {
         "type": "checkmark"
       },
@@ -18390,7 +18390,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find The Acknowledgment in your guides or combine a book with a lantern. Check the entries revealed when you find new materials. You can explore spellstones, Etherium and the Cube without wearing the Ring of the Seven Curses. Leave it in storage while you decide. This book never requires you to bind it.",
+      "description": "I left five holes in the library wall. The mason calls them a mistake. I’m counting on you to make them windows.\n\nLeave the Ring of the Seven Curses alone for now. Read An Offer You May Refuse below if you’re curious. Every window can go in even if your answer is no. Combine a book and a lantern for The Acknowledgment. Use it in hand. Open Resources & Materials after your own discoveries, even if a friend finished a quest for you.\n\nAbove, hunt a spellstone. Straight ahead, make a ring you can take off. At each workbench, set four glowing Astral Glass Panes in a square. Add six more above them for a window two wide and five high. Keep the last four for the door.\n\nTick when you’ve picked a bench. Save this Blank Scroll for A Map That Glows. To make another, fill the middle column with paper and put sticks at top left and bottom right.",
       "position": [
         -4.0,
         0.0
@@ -18412,10 +18412,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Search dungeon loot for an Earth Heart or gather its fragments and assemble them using EMI. Read the new material entry. Keep your first Heart until you have compared the ordinary relic recipes with the two optional Heart branches.",
+      "description": "Open a dungeon chest, search a minecart in an abandoned mineshaft or dig down along one wall of a desert pyramid. Avoid the pressure plate in the center of the treasure room. Watch for a Spellstone Hut underground beneath plains or forest. Mark it if you find one.\n\nEight pieces called Fragment of the Earth craft together in any arrangement. Carry the whole Heart of the Earth for credit. Found one intact? Even better. Set it aside while you compare the recipes in Two Hearts, Two Purposes.\n\nSet a chest for finds under the first four panes. Put spare fragments in it for the next explorer.",
       "position": [
         0.0,
-        -4.0
+        -8
       ],
       "icon": "enigmaticlegacyplus:earth_heart"
     },
@@ -18434,10 +18434,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Look for Spellcores and Spellstone Debris in exploration loot. The core, debris and finished stone have different jobs. Compare the Spellstone Table and your chosen reconstruction in EMI. Set aside a core for the workbench and count the debris for the stone separately.",
+      "description": "I put a Spellcore on the mantelpiece once. It did absolutely nothing. The stone you can wear is a different find.\n\nSearch dungeon chests and mineshafts or the treasure in a Spellstone Hut. Carry one Spellcore for this step. Save that one for a Spellstone Table. You’ll spend a second core and some Spellstone Debris on your first reconstruction. Collect loose debris before you consider breaking anything.\n\nWant to skip the workshop? Look for a finished Will of the Ocean in shipwreck treasure or a Blazing Core in a Nether fortress. Take your find to Every Stone Has a Price to try it.\n\nAdd three rows of two above the chest. One window down.",
       "position": [
         4.0,
-        -4.0
+        -8
       ],
       "icon": "enigmaticlegacyplus:spellcore"
     },
@@ -18456,10 +18456,10 @@
       },
       "depends": "Reconstruct a Treasure",
       "optional": true,
-      "description": "Build the table with a Spellcore, Ichor Droplet, two Ender Pearls and three Crying Obsidian. Open the reconstruction view. Match all seven positions and check the required debris count before taking the result. Equip a compatible stone and read both sides of its bargain.\n\nLay seven squares of carpet in the same arrangement on the floor. Walk through it once before you spend any debris.",
+      "description": "At a crafting table put the Spellcore at top center, an Ichor Droplet between two Ender Pearls across the middle and three Crying Obsidian along the bottom. For Ichor, see Two Distant Skies. Carry the Spellstone Table for credit.\n\nPlace it. To make a Heart of the Golem, put a fresh Spellcore and six Spellstone Debris in their own slots. Fill the seven ingredient spaces in any order with one Iron Ring, two obsidian, two iron ingots and two blocks of redstone. Leave the slot for a finished stone empty. Check the output before taking it.\n\nSalvage is a different job. Empty the table. Insert a spare ordinary spellstone by itself in the stone slot. Taking the four debris destroys that stone. You won’t get a core back.\n\nUse this Blank Scroll for a Scroll of Survivor. Wear it in bright light to help recover health.",
       "position": [
         8.0,
-        -4.0
+        -8
       ],
       "icon": "enigmaticlegacyplus:spellstone_table"
     },
@@ -18474,12 +18474,12 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 4
       },
-      "depends": "Seven Places",
+      "depends": null,
       "optional": true,
-      "description": "Compare the Ocean Stone’s swimming and breathing with the Blazing Core’s fire protection and liability against aquatic foes. Try Forgotten Ice on a safe shore. The Golem Heart changes with armor. Test one effect, then inspect the Spelltuner’s inventory interaction on your chosen stone.",
+      "description": "Stand on dry land. Open your inventory, find the Curios slots and fit one spellstone. Read its tooltip before testing it. My first swimming lesson was also my last attempt to light a campfire underwater.\n\nTry Will of the Ocean in water shallow enough to stand up in. Watch your air, then swim back. Fire hurts more while you wear it. A Blazing Core protects against fire but leaves you vulnerable to underwater creatures. With a Heart of the Golem, compare armor with the armor slots full and empty. Watch out for magic either way.\n\nTick after one comparison. For a favorite, hold a Spelltuner on your inventory cursor and right-click the stone. Check the new tuning on the tool. Give the table its first four panes.",
       "position": [
         12.0,
-        -4.0
+        -8
       ],
       "icon": "enigmaticlegacyplus:ocean_stone"
     },
@@ -18496,12 +18496,12 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 6
       },
-      "depends": "Every Stone Has a Price",
+      "depends": null,
       "optional": true,
-      "description": "Follow the sword recipe in EMI. Hold a compatible spellstone in your other hand and check the resonant ability. Compare the preview before stacking a Spellcore onto the sword in your inventory. Upgrades consume cores through level five. Try one ability after the change.",
+      "description": "For a Resonator of Spell put a Spellcore in the middle, a stick below it and Spellstone Debris on the other three sides. Put amethyst shards in both top corners. Carry the sword for credit.\n\nHold it in your main hand with a spare Heart of the Golem in your off hand. Hold use to let the blade take the stone. Look for Resonator of Golem and a Spellcore in your other hand. Keep that core. Use the blade with the core in your off hand to get the stone back.\n\nCareful in your inventory. Picking up a Spellcore and right-clicking the sword there spends the core to raise resonance, up to level five. That’s the upgrade.\n\nFinish the window over the table. I can finally see which end is sharp.",
       "position": [
         16.0,
-        -4.0
+        -8
       ],
       "icon": "enigmaticlegacyplus:spellstone_sword"
     },
@@ -18520,7 +18520,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Compare the iron, quartz and golden ring recipes. Pick a utility upgrade you will use. The Ender Ring opens your Ender Chest, while the Magnet Ring helps gather drops. Check your available ring slots first. Inspect Astral Fruit before spending End materials on extra room.",
+      "description": "Place iron nuggets in the corners and iron ingots in the four spaces between them. Leave the center open for your finger. Carry the Iron Ring. Make a second if you’re planning a Heart of the Golem.\n\nWant your Ender Chest on the road? Put the chest above the ring, gold ingots on either side, then a pearl between gold nuggets below. Equip the Ring of Ender and bind Ring of Ender in Controls. Try retrieving a single dirt block from your own chest.\n\nFor loose drops instead, look up Magnetic Ring in EMI. For Magic Quartz Ring, start with Exquisite Ring. Check that you have a free Ring slot before you spend the gold.\n\nThis Blank Scroll can become a Scroll of Hunter. Its protection depends on what you’ve killed. Compare its tooltip before and after your next hunt.",
       "position": [
         0.0,
         0.0
@@ -18540,7 +18540,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Find the blank scroll recipe and check its uses. Try Explorer near unopened treasure. Compare Hunter and experience scrolls, and inspect beacon or XP costs before choosing a flight scroll. Keep a return consumable for the journey home. Ask before using another player as a destination.",
+      "description": "A map that points out unopened treasure has strong opinions about which way I should walk.\n\nCraft a Scroll of Explorer. Put sugar between two lapis lazuli across the top, a Blank Scroll between an ink sac and a feather in the middle, then a rabbit’s foot between two sugar cane below.\n\nEquip it in a Scroll slot and bind Arcane Scroll Active Ability in Controls. Stop within five blocks of an unopened dungeon chest. Press the key before you touch the lid. Try again after opening it and waiting sixteen seconds. You’re looking for a temporary highlight. A chest you filled yourself won’t do. Some shared loot chests work differently.\n\nTick after comparing. Put four panes behind the scroll desk. Keep your map there, too. It still knows the way home.",
       "position": [
         4.0,
         0.0
@@ -18560,7 +18560,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Search Nether loot for Infernal Cinder and Ichor Droplets. In the End look for Astral Dust, Starlight Particles and Etherium Ore. Read their pages in The Acknowledgment. Compare Starlight equipment, the Void Pearl’s darkness effects and the Illusion Lantern’s shared damage before choosing a project.\n\nUse yellow glazed terracotta to point the way back to the portal. Check the direction of the first tile before you lay the rest.",
+      "description": "Find the two places on your map where you’ll come back through. Write down the coordinates on both sides of each crossing. Tick when you can name one thing to bring home from each trip. Wait until you’ve graduated to make the trips.\n\nCheck Nether fortress chests or a bastion’s bridge or treasure room for Ichor Droplets and Infernal Cinder. Bring the first droplet to Seven Places.\n\nBring Eyes of Ender to The End → The Last Few Eyes. Search End City chests for Astral Dust, Particle of Starlight and an Antique Book Bag. Look for Etherium Ore in the islands where cities can form. Bring a diamond pick or better.\n\nAdd six panes above your desk. If you broke one, smelt a Sack of Astral Dust for four Astral Glass blocks. Craft them in a square for sixteen panes.",
       "position": [
         8.0,
         0.0
@@ -18580,9 +18580,9 @@
         "item": "enigmaticlegacyplus:blank_scroll",
         "count": 1
       },
-      "depends": "Two Distant Skies",
+      "depends": null,
       "optional": true,
-      "description": "Blast Raw Etherium. Compare a Hammer’s area mode on ordinary stone with a Scythe on a small crop patch. Check Etheric Resonance for enhanced behavior. If your Path permits the armor, inspect its threshold and set bonus. Compare a sword parry with the Etherium Core’s shield.",
+      "description": "Blast Raw Etherium in a blast furnace. Carry the Etherium Ingot. Before making armor, check what your Path lets you wear.\n\nAn Ender Rod is easy to mistake for a lamp in the recipe viewer. Put an Eye of Ender between two Astral Dust. Add blaze rods at top right and bottom left. Make two of these handles. An Etherium Scythe takes two ingots across the top and the handles down one side. An Etherium Sledgehammer takes five ingots around the same two handles. Try the Scythe on a small patch of wheat. Give the Sledgehammer a wall of ordinary stone well away from your floor.\n\nFor a Starlight Ingot, fill the top and bottom rows with Particle of Starlight. Put your ingot between two Etherium Nuggets in the middle.\n\nTry this Blank Scroll as a Scroll of Ageless Wisdom. Sneak and use it in hand to activate. Use it to switch modes. In a Scroll slot, Absorption takes your experience. Extraction gives it back. Test with one level.",
       "position": [
         12.0,
         0.0
@@ -18602,9 +18602,9 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 4
       },
-      "depends": "Metal From the End",
+      "depends": null,
       "optional": true,
-      "description": "Look up the Cosmic Heart and gather a Heart of the Sea, Nether Star, Astral Dust and the other displayed materials. For the Cube keep that Heart, 24 debris and six distinct eligible spellstones. Compare Eye of Nebula, Angel’s Blessing, Lost Engine and your elemental choices. Six copies of a favorite will disappoint us both.",
+      "description": "Take the map from a shipwreck’s map chest and dig at the cross for a Heart of the Sea. Place it in the center with Astral Dust in the corners, a Nether Star from the Wither above, an Eye of Ender below and blaze powder on each side. Carry the Heart of the Cosmos.\n\nMark out six places on a shelf for the Cube. Fill each with a different stone. Pick from Heart of the Golem, Blazing Core, Will of the Ocean, Forgotten Ice Crystal, Revival Leaves, Eye of the Nebula, Angel’s Blessing, Pearl of the Void, Lost Engine and Soul Lantern of Illusion.\n\nSix copies of a favorite will disappoint us both. Save an extra Eye of the Nebula if you’re building a Dimensional Anchor. Set four panes over the shelf.",
       "position": [
         16.0,
         0.0
@@ -18626,7 +18626,7 @@
       },
       "depends": "Six Different Answers",
       "optional": true,
-      "description": "Read the Cube reconstruction before surrendering the six stones. Keep a separate piece for your sword if you still use it. Try the finished Cube somewhere familiar. For workshop upgrades compare the Forger Gem with the later Forger Crystal’s identical-item anvil operation.",
+      "description": "Take a moment to look at those six spellstones. Once they go into the Non-Euclidean Cube, the shelf is going to look rather bare.\n\nAt the Spellstone Table give each stone its own ingredient space. Put the Heart of the Cosmos in the seventh. Add one Spellcore and 24 Spellstone Debris in their own slots. Leave the salvage slot empty. No preview? Count six different names from Six Different Answers. Check that the sword isn’t still holding one.\n\nTake the Cube for credit. Equip it as a spellstone and time a sprint between two landmarks you know. Leave Spellstone Active Ability alone. It can send you somewhere random in the Overworld, Nether or End.\n\nAdd the top six panes. Put the Cube on the shelf when you come home. It looks bigger from here.",
       "position": [
         20.0,
         0.0
@@ -18646,7 +18646,7 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Start with Information → Hard Mode • Seven Curses. You can read the cost now and leave the ring unclaimed. Tick here once you’ve decided, even if your answer is no. I would like you here by choice.\n\nEquipping the Ring of the Seven Curses binds it. Death can leave a piece of your maximum health in a Soul Crystal. Return to where you died and approach your own crystal to recover the fragment. Collecting your gear is a separate trip.\n\nAlready wearing it? Open The Acknowledgment → Loss of Soul. That page appears after you equip the ring. Please don’t put it on just to turn a page.",
+      "description": "You can say no. Tick when you have an answer, even if the answer is “ask me again in a hundred years.” This lesson gives you a Blank Scroll. It can’t bind you.\n\nRead Information → Hard Mode • Seven Curses before you decide. That’s where you can claim the ring yourself after your own Graduation. Leave it there to decline. If you already claimed it, keep it safely unequipped. Time without it counts against Worthy, even during Newbie protection.\n\nEquipping it binds you. You can lose part of your maximum health on death. Approach your own Soul Crystal where you died to reclaim that fragment. Your belongings are a separate errand. Already bound? Open The Acknowledgment → The World → Loss of Soul. Come back here for A Way Back. You can study redemption with the ring still in its box.\n\nSave this Blank Scroll for Gift of the Heaven. Check its price in EMI first. Flight needs an active beacon nearby and drains experience. Practice low.",
       "position": [
         0.0,
         4.0
@@ -18664,9 +18664,9 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 4
       },
-      "depends": "An Offer You May Refuse",
+      "depends": null,
       "optional": true,
-      "description": "For those studying the cursed route, compare the Twisted Heart’s Earth Heart, Ghast Tear, Eye, blaze powder and redstone recipe with the Pure Heart’s Ichor and glowstone version. Trace The Twist through Evil Essence and The Bless through Sacred Crystals. A protective relic does not remove the ring. Reading is enough.",
+      "description": "You can read all three lessons at this desk with bare fingers. For this one, find both Hearts in EMI. Which ingredients would you have to replace to turn a curse recipe into a blessing?\n\nBoth start with a Heart of the Earth, a Ghast Tear above it and an Eye of Ender below. For a Twisted Heart, put blaze powder on both sides and redstone dust in the two lower corners. For a Pure Heart, switch to Ichor Droplets on the sides and glowstone dust below.\n\nEach book uses The Acknowledgment in the center and its Heart below. The Twist takes four Nefarious Essence from the cursed Wither hunt in the corners, netherite ingots on the sides and redstone above. The Bless takes four Sacred Crystals from Purified Ichor Spirits in the Nether, gold ingots and glowstone dust instead.\n\nNo preview? Some cursed or blessed recipes require ingredients whose tooltips say they’ve been tainted.\n\nTick when you can tell them apart. Neither book unbinds you. Put four panes over the reading desk.",
       "position": [
         4.0,
         4.0
@@ -18684,9 +18684,9 @@
         "item": "enigmaticlegacyplus:astral_glass_pane",
         "count": 6
       },
-      "depends": "Two Hearts, Two Purposes",
+      "depends": null,
       "optional": true,
-      "description": "Read the Worthy requirement before hunting Abyssal Hearts. The fraction of your life spent cursed matters. Check eligible bosses and the personal limit, then compare an Abyssal relic with The Infinitum’s upgrade from The Twist and two Cosmic Hearts. Inspect Decision of Annihilation’s corner ingredients before committing. No sacrifice is required here.",
+      "description": "Worthy measures the share of your life spent wearing the ring. The usual threshold is 99.5% after rounding. Fifteen minutes without it, even as a Newbie, can mean about 45 hours wearing it. Proof of Dimness lowers the threshold but already costs a Heart of the Abyss.\n\nFor a chance at that Heart, a Worthy player must deal damage to the Ender Dragon and stay in the End through its death sequence. Look for your drop before leaving. The usual personal limit is five awards. An award can count even if you miss the pickup. Don’t count on a repeat fight to replace one.\n\nCompare the price of Proof of Dimness with The Infinitum in EMI. The book spends a Heart, The Twist, two Hearts of the Cosmos, two Nefarious Essence, two netherite ingots and an Enchanter’s Pearl. Decision of Annihilation can consume the four corner relics. Leave them on the shelf for this comparison.\n\nTick after choosing what you’d save for. Finish the reading window with six panes.",
       "position": [
         8.0,
         4.0
@@ -18704,9 +18704,9 @@
         "item": "enigmaticlegacyplus:blank_scroll",
         "count": 1
       },
-      "depends": "The Weight of Time",
+      "depends": null,
       "optional": true,
-      "description": "Compare Holy Stone and Redemption Ring in The Acknowledgment. The Stone uses a Cursed Stone, three Sacred Crystals, two Ichor, two Glowstone Dust and a Pure Heart. Native redemption depends on death processing or the Hardcore use route and changes access to cursed items. Do not engineer a death. Check your recovery options and read about the six stages.",
+      "description": "Read this before you bind the ring. Look up Holy Stone in EMI. You’ll need an Unholy Stone first. Put a Twisted Heart between lava buckets, stone between two Nefarious Essence and a Nether Star between two Infernal Cinder. Read those rows from the top down.\n\nSurround the Unholy Stone with three Sacred Crystals above and beside it, Ichor Droplets in the top corners, glowstone dust in the bottom corners and a Pure Heart below.\n\nIn ordinary survival the mod checks for a carried Holy Stone when it handles the bound ring on death. Only Hardcore has the direct use shortcut. Other inventory rules can interfere. Please don’t arrange a death to find out.\n\nFor each level of the Ring of Redemption both numbers matter. Compare cursed share and minutes worn.\n\n1 • 0% and 5 minutes\n2 • 10% and 10 minutes\n3 • 25% and 20 minutes\n4 • 45% and 40 minutes\n5 • 75% and 60 minutes\n6 • 99% and 90 minutes\n\nOnly the last two levels restore access to cursed relics. Tick when you can explain the risk. Keep this Blank Scroll for a spare Scroll of Explorer at the desk.",
       "position": [
         12.0,
         4.0
@@ -18726,12 +18726,33 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Read the Storage Crystal and Enigmatic Amulet vessel entries. Compare your actual inventory rules before trusting a recovery effect. The Eldritch Amulet cannot grant keep inventory here. For a distant outpost check the Dimensional Anchor’s charge and dimension limits. Mark an ordinary return route first.",
+      "description": "Put the last four panes in a square over your outpost door. Walk out at dusk and look back. There’s your library. I was right about the windows.\n\nTake three wool of one color and three planks to Information → Rest Easy. Set your bed in a sheltered spot in the Overworld. Mark the route and keep a spare kit there. The Eldritch Amulet won’t keep your inventory here. Read the Enigmatic Amulet tooltip for what its Extradimensional Vessel can hold. Don’t rely on it to return your gear.\n\nFor a distant alternative, look up Dimensional Anchor. It takes a Respawn Anchor between two Etherium Ingots, an Eye of Ender above and an Eye of the Nebula between two End Stone below. Charge the finished block with Eyes of Ender, up to four. Use an empty hand to set your spawn only if you mean to replace your old one. Check for confirmation.\n\nTick once you’ve found the way back on foot. No death, ring or anchor needed.",
       "position": [
         16.0,
         4.0
       ],
       "icon": "enigmaticlegacyplus:storage_crystal"
+    },
+    {
+      "chapter": "Enigmatic Legacy+",
+      "title": "A Library in Twelve Slots",
+      "criterion": {
+        "type": "advancement",
+        "id": "enigmaticlegacyplus:main/antique_bag_filled"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "enigmaticlegacyplus:enchantment_transposer",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        -4
+      ],
+      "icon": "enigmaticlegacyplus:antique_bag",
+      "description": "I do know what a bookshelf is. This one happens to have a handle.\n\nLook for an Antique Book Bag in dungeon chests, abandoned mineshafts or End City treasure. It’s personal storage, like an Ender Chest. Right-click the bag in hand. Bring twelve plain books. Put one in each of the twelve slots and leave the bag open a moment. If Packed to the Brim hasn’t appeared, check for an empty slot. A stack in one corner won’t fill the bag.\n\nYour Tome of Hungering Knowledge can save an enchantment from equipment you’ve outgrown. Test on something expendable. In your inventory, pick up the tome and right-click the enchanted item. The tome becomes an enchanted book and takes the enchantments off the item. Check the book before you put it away."
     },
     {
       "chapter": "Aura Cascade",
@@ -30382,7 +30403,7 @@
         11,
         3
       ],
-      "description": "You owe me no suffering. Read this now and decide after your own Graduation. You can decline by leaving the ring here. Nothing else in Information needs it.\n\nWorthy matters for later relics. Every minute alive without the ring counts against it, including Newbie time. At the usual settings without a Dimness Charm, 15 minutes uncursed can take about 45 hours wearing it to overcome. You can wear it before you’re Worthy.\n\nEquipping the Ring of the Seven Curses in a Ring slot binds it. You can’t simply take it off. Expect double damage, weaker armor, less damage against monsters, hostile neutral creatures, lasting fire and sleepless nights. You gain extra Looting, Fortune and experience, special drops and access to cursed relics.\n\nEach death can take a tenth of your maximum health, up to nine lost fragments. Return to the place you died and approach your own floating Soul Crystal to recover that fragment. Retrieving your gear is a separate errand.\n\nThe line below opens Enigmatic Legacy+ → An Offer You May Refuse. You can say no. If you want to study redemption, follow the reading lessons there to A Way Back. Craft The Acknowledgment with a book and a lantern. Its Loss of Soul entry opens only after you equip the ring.\n\nThe checkmark means you’ve read this. Once /tmmnewbie status says Regular, click the ring reward yourself if you want it. No house required. Claiming leaves it unequipped. If you already claimed it on Welcome, you keep that one."
+      "description": "You owe me no suffering. Read this now and decide after your own Graduation. You can decline by leaving the ring here. Nothing else in Information needs it.\n\nWorthy matters for later relics. Every minute alive without the ring counts against it, including Newbie time. At the usual settings without Proof of Dimness, 15 minutes uncursed can take about 45 hours wearing it to overcome. You can wear it before you’re Worthy.\n\nEquipping the Ring of the Seven Curses in a Ring slot binds it. You can’t simply take it off. Expect double damage, weaker armor, less damage against monsters, hostile neutral creatures, lasting fire and sleepless nights. You gain extra Looting, Fortune and experience, special drops and access to cursed relics.\n\nEach death can take a tenth of your maximum health, up to nine lost fragments. Return to the place you died and approach your own floating Soul Crystal to recover that fragment. Retrieving your gear is a separate errand.\n\nThe line below opens Enigmatic Legacy+ → An Offer You May Refuse. You can say no. If you want to study redemption, follow the reading lessons there to A Way Back. Craft The Acknowledgment with a book and a lantern. Its Loss of Soul entry opens only after you equip the ring.\n\nThe checkmark means you’ve read this. Once /tmmnewbie status says Regular, click the ring reward yourself if you want it. No house required. Claiming leaves it unequipped. If you already claimed it on Welcome, you keep that one."
     },
     {
       "chapter": "Farming & Gardening",
