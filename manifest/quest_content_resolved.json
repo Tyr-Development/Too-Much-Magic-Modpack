@@ -11399,7 +11399,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "occultism:datura_seeds",
+        "item": "occultism:awakened_feather",
         "count": 2
       },
       "depends": "The First Glyph",
@@ -11436,7 +11436,7 @@
       "reward": {
         "xp": 5,
         "item": "occultism:spirit_torch",
-        "count": 4
+        "count": 8
       },
       "depends": "One Ingot in Each Bowl",
       "optional": true,
@@ -11455,8 +11455,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "occultism:otherstone_bricks",
-        "count": 8
+        "item": "occultism:otherstone_slab",
+        "count": 5
       },
       "depends": "A Name in Purple",
       "optional": true,
@@ -11475,8 +11475,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "occultism:copper_sacrificial_bowl",
-        "count": 1
+        "item": "occultism:otherplanks_fence",
+        "count": 12
       },
       "depends": "The Hidden Metal",
       "optional": true,
@@ -11496,7 +11496,7 @@
       "reward": {
         "xp": 5,
         "item": "occultism:silver_sacrificial_bowl",
-        "count": 1
+        "count": 2
       },
       "depends": "A Name in Yellow",
       "optional": true,
@@ -11533,8 +11533,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "occultism:large_candle_purple",
-        "count": 1
+        "item": "occultism:otherplanks_sign",
+        "count": 2
       },
       "depends": "A Name in Purple",
       "optional": true,
@@ -11571,10 +11571,10 @@
       },
       "reward": {
         "xp": 5,
-        "item": "occultism:chiseled_otherstone_bricks",
-        "count": 4
+        "item": "occultism:otherplanks_hanging_sign",
+        "count": 2
       },
-      "depends": "A Name in Purple",
+      "depends": "A Name in Blue",
       "optional": true,
       "quest_id": "544D7C0E0300000D",
       "task_id": "544D7C0E0400000D",
@@ -11609,8 +11609,8 @@
       },
       "reward": {
         "xp": 10,
-        "item": "occultism:datura_seeds",
-        "count": 2
+        "item": "occultism:spirit_lantern",
+        "count": 4
       },
       "depends": "A Mine Without Stairs",
       "optional": true,
@@ -11627,10 +11627,10 @@
       },
       "reward": {
         "xp": 5,
-        "item": "occultism:polished_otherstone",
-        "count": 6
+        "item": "occultism:otherplanks_fence_gate",
+        "count": 2
       },
-      "depends": "A Name in Purple",
+      "depends": "A Name in Blue",
       "optional": true,
       "quest_id": "544D7C0E03000010",
       "task_id": "544D7C0E04000010",
@@ -11645,8 +11645,8 @@
       },
       "reward": {
         "xp": 10,
-        "item": "occultism:chiseled_otherstone_bricks",
-        "count": 4
+        "item": "occultism:datura_seeds",
+        "count": 16
       },
       "depends": "A Name in Yellow",
       "optional": true,
@@ -11666,12 +11666,430 @@
         "item": "occultism:otherstone_bricks_stairs",
         "count": 6
       },
-      "depends": "A Longer Reach",
+      "depends": "An Entire Room in a Block",
       "optional": true,
       "quest_id": "544D7C0E03000012",
       "task_id": "544D7C0E04000012",
       "xp_reward_id": "544D7C0E05000012",
       "item_reward_id": "544D7C0E06000012"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Hire a Courier",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/summon_foliot_transport_items"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_pressure_plate",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00010001",
+      "task_id": "544DE24A00010002",
+      "xp_reward_id": "544DE24A00010003",
+      "item_reward_id": "544DE24A00010004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Sweep the Floor",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/summon_foliot_cleaner"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherplanks_trapdoor",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00020001",
+      "task_id": "544DE24A00020002",
+      "xp_reward_id": "544DE24A00020003",
+      "item_reward_id": "544DE24A00020004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Four Metals, One Worker",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/summon_foliot_crusher"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:purified_ink",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00030001",
+      "task_id": "544DE24A00030002",
+      "xp_reward_id": "544DE24A00030003",
+      "item_reward_id": "544DE24A00030004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "An Anvil on Two Feet",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/familiar_blacksmith"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_bricks_wall",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00040001",
+      "task_id": "544DE24A00040002",
+      "xp_reward_id": "544DE24A00040003",
+      "item_reward_id": "544DE24A00040004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Nose for Treasure",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/familiar_greedy"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherplanks_button",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00050001",
+      "task_id": "544DE24A00050002",
+      "xp_reward_id": "544DE24A00050003",
+      "item_reward_id": "544DE24A00050004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Star by Your Name",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/familiar/blacksmith_upgrade"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "occultism:spirit_campfire",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00060001",
+      "task_id": "544DE24A00060002",
+      "xp_reward_id": "544DE24A00060003",
+      "item_reward_id": "544DE24A00060004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Borrowed End",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/possess_endermite"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherworld_ashes",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00070001",
+      "task_id": "544DE24A00070002",
+      "xp_reward_id": "544DE24A00070003",
+      "item_reward_id": "544DE24A00070004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Pinch of Knowledge",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_research_fragment_dust"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:burnt_otherstone",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00080001",
+      "task_id": "544DE24A00080002",
+      "xp_reward_id": "544DE24A00080003",
+      "item_reward_id": "544DE24A00080004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Stone for Two",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/summon_foliot_otherstone_trader"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_slab",
+        "count": 5
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00090001",
+      "task_id": "544DE24A00090002",
+      "xp_reward_id": "544DE24A00090003",
+      "item_reward_id": "544DE24A00090004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Blue Sky by Supper",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/summon_djinni_clear_weather"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherworld_sapling_natural",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A000A0001",
+      "task_id": "544DE24A000A0002",
+      "xp_reward_id": "544DE24A000A0003",
+      "item_reward_id": "544DE24A000A0004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "The First Pick",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_infused_pickaxe"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_bricks",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A000B0001",
+      "task_id": "544DE24A000B0002",
+      "xp_reward_id": "544DE24A000B0003",
+      "item_reward_id": "544DE24A000B0004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "One Real Increase",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_stabilizer_tier1"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_frame",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A000C0001",
+      "task_id": "544DE24A000C0002",
+      "xp_reward_id": "544DE24A000C0003",
+      "item_reward_id": "544DE24A000C0004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "An Enderman at the Door",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/misc_stabilizer_tier5"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "occultism:otherglass_natural",
+        "count": 16
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A000D0001",
+      "task_id": "544DE24A000D0002",
+      "xp_reward_id": "544DE24A000D0003",
+      "item_reward_id": "544DE24A000D0004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "The Door That Takes You",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_entity_wormhole"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_bricks_slab",
+        "count": 10
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A000E0001",
+      "task_id": "544DE24A000E0002",
+      "xp_reward_id": "544DE24A000E0003",
+      "item_reward_id": "544DE24A000E0004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Sword Behind Glass",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_dimensional_battlefield"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "occultism:datura",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A000F0001",
+      "task_id": "544DE24A000F0002",
+      "xp_reward_id": "544DE24A000F0003",
+      "item_reward_id": "544DE24A000F0004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Run the Master First",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_miner_marid_master"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "occultism:otherstone_button",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00100001",
+      "task_id": "544DE24A00100002",
+      "xp_reward_id": "544DE24A00100003",
+      "item_reward_id": "544DE24A00100004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Thirteen Minutes",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/misc_miner_ancient_eldritch"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "occultism:iesnium_sacrificial_bowl",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00110001",
+      "task_id": "544DE24A00110002",
+      "xp_reward_id": "544DE24A00110003",
+      "item_reward_id": "544DE24A00110004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Very Expensive Appetite",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/summon_marid_crusher"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "occultism:otherworld_sapling",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00120001",
+      "task_id": "544DE24A00120002",
+      "xp_reward_id": "544DE24A00120003",
+      "item_reward_id": "544DE24A00120004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Honey With a Sting",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/possess_bee"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:large_candle",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00130001",
+      "task_id": "544DE24A00130002",
+      "xp_reward_id": "544DE24A00130003",
+      "item_reward_id": "544DE24A00130004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Black as Midnight",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_witherite_dust"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:spirit_torch",
+        "count": 12
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00140001",
+      "task_id": "544DE24A00140002",
+      "xp_reward_id": "544DE24A00140003",
+      "item_reward_id": "544DE24A00140004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "A Skull for the Circle",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/possess_skeleton"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:otherstone_wall",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00150001",
+      "task_id": "544DE24A00150002",
+      "xp_reward_id": "544DE24A00150003",
+      "item_reward_id": "544DE24A00150004"
+    },
+    {
+      "chapter": "Occultism",
+      "title": "Glass for the Unseen",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_infused_lenses"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "occultism:polished_otherstone",
+        "count": 6
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24A00160001",
+      "task_id": "544DE24A00160002",
+      "xp_reward_id": "544DE24A00160003",
+      "item_reward_id": "544DE24A00160004"
     },
     {
       "chapter": "Pastel",
@@ -22082,6 +22500,62 @@
       "task_id": "544D8C1804000013",
       "xp_reward_id": "544D8C1805000013",
       "item_reward_id": "544D8C1806000013"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "A Sandwich for Later",
+      "criterion": {
+        "type": "advancement",
+        "id": "occultism:occultism/craft_satchel"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:item_frame",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24B00010001",
+      "task_id": "544DE24B00010002",
+      "xp_reward_id": "544DE24B00010003",
+      "item_reward_id": "544DE24B00010004"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "Leave the Water at Home",
+      "criterion": {
+        "type": "advancement",
+        "id": "arcanearchives:amphora"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "minecraft:blue_carpet",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24B00020001",
+      "task_id": "544DE24B00020002",
+      "xp_reward_id": "544DE24B00020003",
+      "item_reward_id": "544DE24B00020004"
+    },
+    {
+      "chapter": "Storage & Logistics",
+      "title": "A Key to My Storeroom",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "furniture:dark_oak_cabinet",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24B00030001",
+      "task_id": "544DE24B00030002",
+      "xp_reward_id": "544DE24B00030003",
+      "item_reward_id": "544DE24B00030004"
     },
     {
       "chapter": "Paths and Transformations",

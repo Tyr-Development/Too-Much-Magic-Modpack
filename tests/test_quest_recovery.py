@@ -37,6 +37,15 @@ class Recovery(unittest.TestCase):
                                r'count: 1 \}, count: 1, team_reward: false, exclude_from_claim_all: true',
                                self.blocks["544DE11900000001"])
         self.assertEqual(receipt, ring)
+        # Three shortcuts retain their tasks and receipts. Check the live
+        # parent before reconstructing the original edge for the frozen digest.
+        foliot = "544D7C0E03000004"
+        djinni = "544D7C0E03000006"
+        shortcuts = {
+            "544D7C0E0300000D": (foliot, djinni),  # Transporter
+            "544D7C0E03000010": (foliot, djinni),  # Familiar
+            "544D7C0E03000012": ("544D7C0E0300000B", "544D7C0E0300000C"),  # Actuator
+        }
         legacy = {}
         for key, block in self.blocks.items():
             if key.startswith("544DE"):
@@ -44,8 +53,12 @@ class Recovery(unittest.TestCase):
             ids = re.findall(r'\bid: "([0-9A-F]{16})"', block)[1:]
             if key == "544D301000100001":
                 ids.insert(ids.index("544D401000100001"), receipt)
-            legacy[key] = (ids,
-                           re.findall(r'dependencies: (.*)', block),
+            parents = re.findall(r'dependencies: (.*)', block)
+            if key in shortcuts:
+                current, historical = shortcuts[key]
+                self.assertEqual(parents, [json.dumps([current])])
+                parents = [json.dumps([historical])]
+            legacy[key] = (ids, parents,
                            block.split("tasks: [", 1)[1].rsplit("]", 1)[0])
         self.assertEqual(len(legacy), 1161)
         digest = hashlib.sha256(json.dumps(legacy, sort_keys=True).encode()).hexdigest()
