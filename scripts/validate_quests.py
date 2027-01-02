@@ -225,7 +225,7 @@ def main() -> None:
     image = "textures/questpics/magic/background.png"
     ensure((ROOT / "kubejs/assets/tmm" / image).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Missing walkthrough map artwork")
-    scriptor_count = 27
+    scriptor_count = 35
     ars_xp_only = ({"544DB13000230000", "544DB13000410000", "544DB13000490000", "544DB130004E0000"}
                    if ars_v5 else {"544D303000100001"})
     if ars_v5:
@@ -267,7 +267,9 @@ def main() -> None:
     check_friendship()
     scriptor = (QUESTS / "chapters/scriptor_magicae.snbt").read_text(encoding="utf-8")
     background = "textures/questpics/scriptor_magicae/background.png"
-    ensure(scriptor.count('image: "') == 1 and f'image: "tmm:{background}"' in scriptor
+    # Clickable route lines are solid fills. Keep the single illustrated background.
+    images = re.findall(r'image: "([^"]+)"', scriptor)
+    ensure([image for image in images if image != "#62C4F0"] == [f"tmm:{background}"]
            and (ROOT / "kubejs/assets/tmm" / background).read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),
            "Scriptor requires one installed chapter illustration")
     authored_count = sum(chapter_counts.values())
