@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D303000B00001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "irons_spells_n_spellbooks"
@@ -6,20 +7,56 @@
 	icon: { id: "irons_spellbooks:copper_spell_book" }
 	id: "544D203000B00000"
 	images: [
+		{ id: "564D7C0A03000004", image: "#62C4F0", order: 1, x: 10.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D7C0A03000004", hover: ["Open A First Cast"] },
+		{ id: "564DE27C00020001", image: "#62C4F0", order: 1, x: 12.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE27C00020001", hover: ["Open I Saw That Spark"] },
+		{ id: "564DE27C00180001", image: "#62C4F0", order: 1, x: 14.0000d, y: -6.0000d, width: 5.0654d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544DE27C00180001", hover: ["Open Follow the Footprints"] },
+		{ id: "564DE27C00010001", image: "#62C4F0", order: 1, x: 8.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE27C00010001", hover: ["Open A Place Against Your Heart"] },
+		{ id: "564D7C0A03000006", image: "#62C4F0", order: 1, x: 4.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0A03000006", hover: ["Open A Better Edition"] },
+		{ id: "564DE27C00060001", image: "#62C4F0", order: 1, x: 4.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C00060001", hover: ["Open A Spine of Diamond"] },
+		{ id: "564D7C0A03000010", image: "#62C4F0", order: 1, x: 6.0000d, y: 8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D7C0A03000010", hover: ["Open A Storm in the Binding"] },
+		{ id: "564DE27C00070001", image: "#62C4F0", order: 1, x: 8.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C00070001", hover: ["Open The Storm Holds"] },
+		{ id: "564D7C0A0300000F", image: "#62C4F0", order: 1, x: -2.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D7C0A0300000F", hover: ["Open A Bargain for Ink"] },
+		{ id: "564DE27C00030001", image: "#62C4F0", order: 1, x: 0.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE27C00030001", hover: ["Open The Price of a Shade"] },
+		{ id: "564DE27C00080001", image: "#62C4F0", order: 1, x: 0.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE27C00080001", hover: ["Open One Bottle Left"] },
+		{ id: "564DE27C00040001", image: "#62C4F0", order: 1, x: 2.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE27C00040001", hover: ["Open Six in Chains"] },
+		{ id: "564DE27C00050001", image: "#62C4F0", order: 1, x: 6.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE27C00050001", hover: ["Open The Eighth Page"] },
+		{ id: "564D7C0A0300000C", image: "#62C4F0", order: 1, x: 0.0000d, y: 2.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0A0300000C", hover: ["Open The Road to Mithril"] },
+		{ id: "564DE27C00090001", image: "#62C4F0", order: 1, x: 0.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C00090001", hover: ["Open The Weight of Four"] },
+		{ id: "564DE27C000A0001", image: "#62C4F0", order: 1, x: 0.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C000A0001", hover: ["Open A Shorter Wait"] },
+		{ id: "564DE27C000B0001", image: "#62C4F0", order: 1, x: -2.1071d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C000B0001", hover: ["Open A Light Above the Trees"] },
+		{ id: "564DE27C000C0001", image: "#62C4F0", order: 1, x: -6.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C000C0001", hover: ["Open Where the Needle Bows"] },
+		{ id: "564DE27C000D0001", image: "#62C4F0", order: 1, x: -10.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C000D0001", hover: ["Open Below the Last Stair"] },
+		{ id: "564DE27C000E0001", image: "#62C4F0", order: 1, x: -14.0000d, y: 0.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C000E0001", hover: ["Open Wait for the Silence"] },
+		{ id: "564D7C0A0300000D", image: "#62C4F0", order: 1, x: -17.8929d, y: 0.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D7C0A0300000D", hover: ["Open A King’s Last Lock"] },
+		{ id: "564D7C0A0300000E", image: "#62C4F0", order: 1, x: -2.0000d, y: 2.0000d, width: 4.3583d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D7C0A0300000E", hover: ["Open An Echo in Fire"] },
+		{ id: "564DE27C000F0001", image: "#62C4F0", order: 1, x: -6.1071d, y: 4.0000d, width: 3.2967d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C000F0001", hover: ["Open Where the Ash Settles"] },
+		{ id: "564DE27C00100001", image: "#62C4F0", order: 1, x: -10.0000d, y: 4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C00100001", hover: ["Open The Last Answer"] },
+		{ id: "564DE27C00140001", image: "#62C4F0", order: 1, x: -12.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C00140001", hover: ["Open A Staff From the Vault"] },
+		{ id: "564DE27C00110001", image: "#62C4F0", order: 1, x: -4.0000d, y: -8.0000d, width: 8.2133d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C00110001", hover: ["Open Silk Under the Snow"] },
+		{ id: "564DE27C00120001", image: "#62C4F0", order: 1, x: -10.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544DE27C00120001", hover: ["Open Cold Enough to Write"] },
+		{ id: "564DE27C00130001", image: "#62C4F0", order: 1, x: -8.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE27C00130001", hover: ["Open The Captain’s Share"] },
+		{ id: "564DE27C00150001", image: "#62C4F0", order: 1, x: 4.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544DE27C00150001", hover: ["Open A Third Hand"] },
+		{ id: "564DE27C00160001", image: "#62C4F0", order: 1, x: 12.0000d, y: 6.1071d, width: 3.2967d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C00160001", hover: ["Open A Page That Reads You"] },
+		{ id: "564DE27C00170001", image: "#62C4F0", order: 1, x: 12.0000d, y: 10.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE27C00170001", hover: ["Open The Door on the Inside"] },
+		{ id: "5856E00100090001", image: "#62C4F0", order: 1, x: -2.0000d, y: 6.0000d, width: 5.0654d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544DE00100090001", hover: ["Open One Heirloom at a Time"] },
+		{ id: "58567C0E03000004", image: "#62C4F0", order: 1, x: -6.0000d, y: -4.0000d, width: 3.5467d, height: 0.15d, rotation: 180.0000d, position_locked: true, click_action: "open_quest:544D7C0E03000004", hover: ["Open A Name in Blue"] },
 		{
 			id: "544D7C0A03000000"
 			image: "tmm:textures/questpics/magic/background.png"
 			x: 0.0d
-			y: 8.2d
-			width: 34.2d
-			height: 34.2d
+			y: 0.0d
+			width: 52.0d
+			height: 52.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 5
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5756E00100090001", linked_quest: "544DE00100090001", x: -4.0d, y: 8.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57567C0E03000004", linked_quest: "544D7C0E03000004", x: -8.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D303000B00001"
@@ -33,7 +70,7 @@
 			tasks: [
 				{ id: "544D403000B00001", type: "checkmark" }
 			]
-			x: 2.4d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -49,8 +86,8 @@
 			tasks: [
 				{ id: "544D7C0A04000002", type: "item", item: { id: "irons_spellbooks:scroll", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -5.6d
-			y: 3.3d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7C0A03000003"
@@ -59,19 +96,18 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0A05000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0A06000003", type: "item", item: { id: "irons_spellbooks:uncommon_ink", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0A06000003", type: "item", item: { id: "irons_spellbooks:book_stack", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0A04000003", type: "item", item: { id: "irons_spellbooks:inscription_table", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -5.6d
-			y: 6.6d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7C0A03000004"
 			icon: { id: "minecraft:fire_charge" }
-			dependencies: ["544D7C0A03000003"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0A05000004", type: "xp", xp: 5, team_reward: false }
@@ -81,8 +117,8 @@
 			tasks: [
 				{ id: "544D7C0A04000004", type: "checkmark" }
 			]
-			x: -5.6d
-			y: 9.9d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7C0A03000005"
@@ -97,13 +133,12 @@
 			tasks: [
 				{ id: "544D7C0A04000005", type: "item", item: { id: "irons_spellbooks:scroll_forge", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 10.4d
-			y: 3.3d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7C0A03000006"
 			icon: { id: "irons_spellbooks:arcane_anvil" }
-			dependencies: ["544D7C0A03000005"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0A05000006", type: "xp", xp: 5, team_reward: false }
@@ -113,8 +148,8 @@
 			tasks: [
 				{ id: "544D7C0A04000006", type: "item", item: { id: "irons_spellbooks:arcane_anvil", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 8.0d
-			y: 6.6d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0A03000007"
@@ -129,8 +164,8 @@
 			tasks: [
 				{ id: "544D7C0A04000007", type: "checkmark" }
 			]
-			x: 6.4d
-			y: 9.9d
+			x: 8.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0A03000008"
@@ -139,14 +174,14 @@
 			optional: true
 			rewards: [
 				{ id: "544D7C0A05000008", type: "xp", xp: 10, team_reward: false }
-				{ id: "544D7C0A06000008", type: "item", item: { id: "irons_spellbooks:uncommon_ink", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0A06000008", type: "item", item: { id: "irons_spellbooks:evasion_elixir", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D7C0A04000008", type: "checkmark" }
 			]
-			x: -12.8d
-			y: 13.2d
+			x: 16.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7C0A03000009"
@@ -161,8 +196,8 @@
 			tasks: [
 				{ id: "544D7C0A04000009", type: "checkmark" }
 			]
-			x: -9.6d
-			y: 13.2d
+			x: 16.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7C0A0300000A"
@@ -177,8 +212,8 @@
 			tasks: [
 				{ id: "544D7C0A0400000A", type: "checkmark" }
 			]
-			x: -6.4d
-			y: 13.2d
+			x: 16.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0A0300000B"
@@ -193,29 +228,27 @@
 			tasks: [
 				{ id: "544D7C0A0400000B", type: "checkmark" }
 			]
-			x: -3.2d
-			y: 13.2d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0A0300000C"
-			icon: { id: "irons_spellbooks:wayward_compass" }
-			dependencies: ["544D7C0A03000004"]
+			icon: { id: "irons_spellbooks:deepslate_mithril_ore" }
 			optional: true
 			rewards: [
 				{ id: "544D7C0A0500000C", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0A0600000C", type: "item", item: { id: "irons_spellbooks:uncommon_ink", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0A0600000C", type: "item", item: { id: "irons_spellbooks:shriving_stone", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0A0400000C", type: "checkmark" }
 			]
-			x: 1.6d
-			y: 13.2d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0A0300000D"
 			icon: { id: "irons_spellbooks:bone_key" }
-			dependencies: ["544D7C0A0300000C"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0A0500000D", type: "xp", xp: 10, team_reward: false }
@@ -225,13 +258,12 @@
 			tasks: [
 				{ id: "544D7C0A0400000D", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 16.5d
+			x: -20.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7C0A0300000E"
 			icon: { id: "irons_spellbooks:cinderous_soulcaller" }
-			dependencies: ["544D7C0A0300000C"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0A0500000E", type: "xp", xp: 10, team_reward: false }
@@ -241,13 +273,12 @@
 			tasks: [
 				{ id: "544D7C0A0400000E", type: "checkmark" }
 			]
-			x: 3.2d
-			y: 16.5d
+			x: -4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0A0300000F"
 			icon: { id: "irons_spellbooks:common_ink" }
-			dependencies: ["544D7C0A03000005"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0A0500000F", type: "xp", xp: 5, team_reward: false }
@@ -257,24 +288,383 @@
 			tasks: [
 				{ id: "544D7C0A0400000F", type: "item", item: { id: "irons_spellbooks:common_ink", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 12.8d
-			y: 6.6d
+			x: -4.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7C0A03000010"
 			icon: { id: "irons_spellbooks:netherite_spell_book" }
-			dependencies: ["544D7C0A03000006"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0A05000010", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0A06000010", type: "item", item: { id: "irons_spellbooks:blank_rune", count: 1 }, count: 1, team_reward: false }
+				{ id: "544D7C0A06000010", type: "item", item: { id: "irons_spellbooks:invisibility_elixir", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
 				{ id: "544D7C0A04000010", type: "checkmark" }
 			]
-			x: 9.6d
-			y: 9.9d
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE27C00010001"
+			icon: { id: "irons_spellbooks:wimpy_spell_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE27C00010004", type: "item", item: { id: "irons_spellbooks:wisewood_bookshelf", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00010002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/spell_book_equip", criterion: "" }
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE27C00020001"
+			icon: { id: "irons_spellbooks:fire_rune" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00020003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00020004", type: "item", item: { id: "irons_spellbooks:fire_rune", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00020002", type: "advancement", advancement: "tmm:quests/iron_firebolt", criterion: "" }
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE27C00030001"
+			icon: { id: "irons_spellbooks:alchemist_cauldron" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE27C00030004", type: "item", item: { id: "irons_spellbooks:oakskin_elixir", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00030002", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE27C00040001"
+			icon: { id: "irons_spellbooks:iron_spell_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00040003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00040004", type: "item", item: { id: "irons_spellbooks:hogskin", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00040002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/spell_book_iron", criterion: "" }
+			]
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE27C00050001"
+			icon: { id: "irons_spellbooks:gold_spell_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00050003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00050004", type: "item", item: { id: "irons_spellbooks:nature_rune", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00050002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/spell_book_gold", criterion: "" }
+			]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE27C00060001"
+			icon: { id: "irons_spellbooks:diamond_spell_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00060003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00060004", type: "item", item: { id: "irons_spellbooks:protection_rune", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00060002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/spell_book_diamond", criterion: "" }
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE27C00070001"
+			icon: { id: "irons_spellbooks:ruined_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00070003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE27C00070004", type: "item", item: { id: "irons_spellbooks:greater_invisibility_elixir", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00070002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/spell_book_netherite", criterion: "" }
+			]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE27C00080001"
+			icon: { id: "irons_spellbooks:legendary_ink" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00080003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE27C00080004", type: "item", item: { id: "irons_spellbooks:holy_rune", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00080002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/ink_legendary", criterion: "" }
+			]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE27C00090001"
+			icon: { id: "irons_spellbooks:mithril_ingot" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00090003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00090004", type: "item", item: { id: "irons_spellbooks:arcane_ingot", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00090002", type: "advancement", advancement: "tmm:quests/iron_mithril_ingot_from_scrap", criterion: "" }
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE27C000A0001"
+			icon: { id: "irons_spellbooks:cooldown_ring" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C000A0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C000A0004", type: "item", item: { id: "irons_spellbooks:cooldown_rune", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C000A0002", type: "advancement", advancement: "tmm:quests/iron_cooldown_ring", criterion: "" }
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE27C000B0001"
+			icon: { id: "irons_spellbooks:pyromancer_helmet" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C000B0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C000B0004", type: "item", item: { id: "irons_spellbooks:arcane_essence", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C000B0002", type: "advancement", advancement: "tmm:quests/iron_pyromancer_tower", criterion: "" }
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE27C000C0001"
+			icon: { id: "irons_spellbooks:wayward_compass" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C000C0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C000C0004", type: "item", item: { id: "irons_spellbooks:invisibility_elixir", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C000C0002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/make_wayward_compass", criterion: "" }
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE27C000D0001"
+			icon: { id: "irons_spellbooks:bone_vault" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C000D0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C000D0004", type: "item", item: { id: "irons_spellbooks:greater_healing_potion", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C000D0002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs", criterion: "" }
+			]
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE27C000E0001"
+			icon: { id: "irons_spellbooks:dead_king_phylactery" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C000E0003", type: "xp", xp: 30, team_reward: false }
+				{ id: "544DE27C000E0004", type: "item", item: { id: "irons_spellbooks:greater_oakskin_elixir", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C000E0002", type: "advancement", advancement: "tmm:quests/iron_dead_king", criterion: "" }
+			]
+			x: -16.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE27C000F0001"
+			icon: { id: "irons_spellbooks:cinderous_soul_rune" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C000F0003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C000F0004", type: "item", item: { id: "irons_spellbooks:fire_rune", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C000F0002", type: "advancement", advancement: "tmm:quests/iron_citadel", criterion: "" }
+			]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE27C00100001"
+			icon: { id: "irons_spellbooks:decrepit_key" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00100003", type: "xp", xp: 30, team_reward: false }
+				{ id: "544DE27C00100004", type: "item", item: { id: "irons_spellbooks:greater_healing_potion", count: 1 }, count: 3, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00100002", type: "advancement", advancement: "tmm:quests/iron_fire_boss", criterion: "" }
+			]
+			x: -12.0d
+			y: 4.0d
+		}
+		{
+			id: "544DE27C00110001"
+			icon: { id: "irons_spellbooks:ice_spider_egg" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00110003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00110004", type: "item", item: { id: "irons_spellbooks:ice_rune", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00110002", type: "advancement", advancement: "tmm:quests/iron_ice_spider_den", criterion: "" }
+			]
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE27C00120001"
+			icon: { id: "irons_spellbooks:ice_spell_book" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00120003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE27C00120004", type: "item", item: { id: "irons_spellbooks:arcane_ingot", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00120002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/spell_book_frostbranded", criterion: "" }
+			]
+			x: -12.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE27C00130001"
+			icon: { id: "irons_spellbooks:ice_staff" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00130003", type: "xp", xp: 20, team_reward: false }
+				{ id: "544DE27C00130004", type: "item", item: { id: "irons_spellbooks:greater_evasion_elixir", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00130002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/staff_ice", criterion: "" }
+			]
+			x: -8.0d
+			y: -12.0d
+		}
+		{
+			id: "544DE27C00140001"
+			icon: { id: "irons_spellbooks:pyrium_staff" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00140003", type: "xp", xp: 25, team_reward: false }
+				{ id: "544DE27C00140004", type: "item", item: { id: "irons_spellbooks:protection_rune", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00140002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/staff_pyrium", criterion: "" }
+			]
+			x: -12.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE27C00150001"
+			icon: { id: "irons_spellbooks:artificer_cane" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00150003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE27C00150004", type: "item", item: { id: "irons_spellbooks:arcane_essence", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00150002", type: "advancement", advancement: "irons_spellbooks:irons_spellbooks/staff_artificer", criterion: "" }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE27C00160001"
+			icon: { id: "irons_spellbooks:eldritch_manuscript" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00160003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE27C00160004", type: "item", item: { id: "irons_spellbooks:arcane_rune", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00160002", type: "advancement", advancement: "tmm:quests/iron_eldritch_manuscript", criterion: "" }
+			]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE27C00170001"
+			icon: { id: "irons_spellbooks:portal_frame" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00170003", type: "xp", xp: 25, team_reward: false }
+				{ id: "544DE27C00170004", type: "item", item: { id: "irons_spellbooks:wisewood_chiseled_bookshelf", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00170002", type: "advancement", advancement: "tmm:quests/iron_pocket_dimension", criterion: "" }
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			id: "544DE27C00180001"
+			icon: { id: "irons_spellbooks:wizard_boots" }
+			optional: true
+			rewards: [
+				{ id: "544DE27C00180003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE27C00180004", type: "item", item: { id: "irons_spellbooks:lightning_rune", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE27C00180002", type: "advancement", advancement: "tmm:quests/iron_school_boots", criterion: "" }
+			]
+			x: 16.0d
+			y: -8.0d
 		}
 	]
 }

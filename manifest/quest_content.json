@@ -10997,10 +10997,10 @@
       },
       "depends": null,
       "optional": true,
-      "description": "Bring two copper ingots, six paper and a string. A stone pick is enough for copper. Pin Copper Spell Book in EMI or use a book you already found. Equip it in the Spellbook slot. Look up Iron’s spell selection and casting in Controls. The nine schools are open to you. You have five spaces to start.\n\nMake six more sheets of paper and save them for Write Your Own, where you’ll bring the ink and choose a focus.",
+      "description": "I left five pages blank for you. I have very strong opinions about page six.\n\nIn EMI find Flimsy Journal. Down the left of a crafting table put copper ingot, string, copper ingot. Fill the other two columns with paper. A stone pick will get you the copper. Three sugar cane in a row make three paper.\n\nTick when you’ve chosen a book. Go right for a scroll, up to write one, down to mine or left to visit a wizard. Keep this Magic Cloth and the next for A Spine of Diamond.",
       "position": [
-        2.4,
-        0.0
+        0,
+        0
       ],
       "icon": "irons_spellbooks:copper_spell_book"
     },
@@ -11019,10 +11019,10 @@
       },
       "depends": "Five Empty Pages",
       "optional": true,
-      "description": "Look in structures, trade or use the Scroll Forge route beside this lesson.\n\nRead the scroll’s spell, level, rarity, cost and school before spending it. A rolled-up spell in your pocket will earn the gift. It still needs a page.",
+      "description": "Read the spell, school, level and mana cost on a scroll. Put one in your inventory for credit. Try the supply chests in a Pyromancer Tower. Loot varies. Write Your Own gives you a choice of spells.\n\nUsing a loose scroll spends it on one cast. If you’d like to do that twice, take it to Let the Ink Set instead. Fold this second cloth into the binding pile.",
       "position": [
-        -5.6,
-        3.3
+        4,
+        0
       ],
       "icon": "irons_spellbooks:scroll"
     },
@@ -11036,15 +11036,15 @@
       },
       "reward": {
         "xp": 5,
-        "item": "irons_spellbooks:uncommon_ink",
+        "item": "irons_spellbooks:book_stack",
         "count": 1
       },
       "depends": "A Spell With a Name",
       "optional": true,
-      "description": "Put the book and scroll on the Inscription Table. Select an open slot and inscribe. The scroll disappears. Equip the book again and select that spell. Check its name and level on your display.\n\nIf your scroll needs a different school or a higher grade of ink, save this one for a spell it can actually make.",
+      "description": "My first desk had a drawer full of spells. I could cast none of them.\n\nPut a book at top right, three wooden slabs across the middle and a wooden fence in each bottom corner. Carrying the Inscription Table earns the Book Stack. Set it by the desk to mark the place.\n\nTake off your spell book. Put it and the scroll in the table, choose an empty slot and inscribe. Check for the spell on the page before taking the book back. The scroll is spent. If full, use the table to extract a removable spell first.",
       "position": [
-        -5.6,
-        6.6
+        8,
+        0
       ],
       "icon": "irons_spellbooks:inscription_table"
     },
@@ -11059,12 +11059,12 @@
         "item": "irons_spellbooks:blank_rune",
         "count": 1
       },
-      "depends": "Let the Ink Set",
+      "depends": null,
       "optional": true,
-      "description": "Try Firebolt or another inexpensive spell against a clear target. Hold through its cast time if required and watch mana recover separately from cooldown.\n\nTry again when both are ready. I’m very proud of you. That fence was due for replacement.",
+      "description": "A found book with a spell already in it works too. Equip the book. In Controls search Spell Wheel Hold and Cast Selected Spell. Clear any conflicts. Hold the wheel open, point to your spell and release. Check its name before you cast.\n\nAim at a safe target. Hold through the cast if needed. Look for the effect, the mana spent and a separate cooldown. Wait for both to recover and repeat before ticking. I’m very proud of you. That fence was due for replacement.\n\nEight Blaze Rods around my Blank Runestone make a Fire Rune.",
       "position": [
-        -5.6,
-        9.9
+        12,
+        0
       ],
       "icon": "minecraft:fire_charge"
     },
@@ -11083,10 +11083,10 @@
       },
       "depends": "Five Empty Pages",
       "optional": true,
-      "description": "Look up a school focus and Common Ink through EMI. Bring both and one paper to the Scroll Forge.\n\nChoose an available spell and take the result. All three ingredients go. A blank list can mean the rarity or focus is wrong. Rare finds can have no forge recipe.\n\nLook up Blank Rune in EMI. Pick a school before you spend it.",
+      "description": "Build a Scroll Forge with polished deepslate across the top and Crying Obsidian in the centre and across the bottom. Carry it for credit. Try ruined portals for the obsidian. Mine it with a diamond pick.\n\nPut in one paper, Common Ink and a Blaze Rod from a Nether fortress. Choose Firebolt and take the scroll. All three ingredients go. Empty list? Check the school focus and minimum ink grade. Some finds, like Raise Hell, stay treasure.\n\nTry tower supplies or A Bargain for Ink. Eight Arcane Essence around this stone make an Arcane Rune.",
       "position": [
-        10.4,
-        3.3
+        0,
+        -4
       ],
       "icon": "irons_spellbooks:scroll_forge"
     },
@@ -11103,12 +11103,12 @@
         "item": "irons_spellbooks:arcane_rune",
         "count": 1
       },
-      "depends": "Write Your Own",
+      "depends": null,
       "optional": true,
-      "description": "Try two matching scrolls in the Arcane Anvil. Check the preview and level cap before paying. Compare the ink upgrade for a compatible scroll. Upgrade to a six-slot Iron or eight-slot Gold book when you need more room.",
+      "description": "Two copies of a spell and room to grow? Put three amethyst blocks on top, a diamond in the centre and an anvil between polished deepslate along the bottom. Carrying the Arcane Anvil earns credit. Found scrolls work too.\n\nPreview two matching scrolls of equal level, then try one scroll with ink of the next grade. Look for the higher level and check the cost before taking it. At the cap, save the spare.\n\nCollect eight Arcane Runes around an Upgrade Orb for a mana upgrade. The Weight of Four shows the core.",
       "position": [
-        8.0,
-        6.6
+        4,
+        4
       ],
       "icon": "irons_spellbooks:arcane_anvil"
     },
@@ -11125,10 +11125,10 @@
       },
       "depends": "A Better Edition",
       "optional": true,
-      "description": "Bind a particular spell to an Affinity Ring with its scroll, equip and check the level. Compare imbuing a compatible weapon.\n\nUse the anvil preview for Upgrade Orbs and slot upgrades. Read what a Shriving Stone will remove before taking the result.",
+      "description": "Pick one spell you already cast. Craft the empty Affinity ring with a bucket and a Mithril Scrap diagonally below and to its right. At the Arcane Anvil put the Unattuned ring with a spare scroll of that spell. Check the name before spending it.\n\nWear the ring. Compare the same spell level with it on and off. Tick for the comparison. Try the Oakskin Elixir before your next fight.\n\nA compatible weapon can carry a spell too. Preview the scroll there, then preview a Shriving Stone on imbued gear. Read what disappears before accepting.",
       "position": [
-        6.4,
-        9.9
+        8,
+        4
       ],
       "icon": "irons_spellbooks:affinity_ring"
     },
@@ -11140,15 +11140,15 @@
       },
       "reward": {
         "xp": 10,
-        "item": "irons_spellbooks:uncommon_ink",
+        "item": "irons_spellbooks:evasion_elixir",
         "count": 1
       },
       "depends": "A First Cast",
       "optional": true,
-      "description": "Try Icicle or Ray of Frost against one enemy before casting Blizzard. Compare Lightning Bolt with Chain Lightning on separated targets.\n\nKeep friends clear. I’ve found that a lecture on conductivity is best given before the storm.",
+      "description": "Put a Frozen Bone from a stray in the forge for Ice. Try Icicle on a lone monster. Back up and try maintaining Ray of Frost. How long can you keep it on the same target before you need mana?\n\nFor Lightning use a Bottle o’ Lightning. Try Lightning Bolt, then Chain Lightning with a second enemy nearby. Keep friends away. Compare where the damage lands and tick for either experiment. I brought an Evasion Elixir for the trip home.",
       "position": [
-        -12.8,
-        13.2
+        16,
+        -4
       ],
       "icon": "minecraft:ice"
     },
@@ -11165,10 +11165,10 @@
       },
       "depends": "A First Cast",
       "optional": true,
-      "description": "Try Nature’s Root on a hostile creature and Oakskin on yourself. Point Touch Dig at a replaceable block within eight blocks and check the cost.\n\nCompare a summoned companion with an Evocation attack and watch how long the summon stays.",
+      "description": "A poisonous potato in the forge points to Nature. Root a hostile creature and watch it try to follow you. Try Oakskin and look for the effect on yourself. For quieter work use Touch Dig on nearby dirt. Respect claims and tool limits.\n\nAn emerald points to Evocation. Compare Magic Missile with Summon Vex. Which leaves a helper behind? Tick for one comparison.\n\nSave both cloths. With the third from An Extraordinary Pulse you can give a favourite book more room.",
       "position": [
-        -9.6,
-        13.2
+        16,
+        0
       ],
       "icon": "minecraft:oak_sapling"
     },
@@ -11185,10 +11185,10 @@
       },
       "depends": "A First Cast",
       "optional": true,
-      "description": "Compare Blood Slash with Ray of Siphoning and check health and mana separately. Try a Holy healing circle on an injured ally. Raise Dead calls temporary help. I’ll leave the introductions to you.",
+      "description": "Use a Blood Vial for Blood or a Divine Pearl for Holy. Check the lowest ink grade that offers your spell before taking it. Compare Blood Slash with Ray of Siphoning on a hostile mob. Watch your hearts as well as your mana. Or step into Healing Circle while hurt and watch for healing. Tick for the change you saw.\n\nFor a Lesser Spell Slot Improvement put three Magic Cloth down the middle and six Hogskin from hoglins along the sides. Preview it with your book on the Arcane Anvil. Check capacity before and after.",
       "position": [
-        -6.4,
-        13.2
+        16,
+        4
       ],
       "icon": "minecraft:ghast_tear"
     },
@@ -11205,10 +11205,10 @@
       },
       "depends": "A First Cast",
       "optional": true,
-      "description": "Try Ender Teleport to a visible landing. Summon Ender Chest and verify your own inventory. Seek Planar Sight or Telekinesis for Eldritch practice. Check the Legendary Pocket Dimension cost and return method before entering.",
+      "description": "An Ender Pearl in the forge opens Ender spells. Try Teleport across flat ground to a clear landing in sight. Summon Ender Chest, leave a named item and check for it in your own Ender Chest at home. Tick for a safe crossing or a successful retrieval.\n\nKeep eight pearls to surround this Blank Runestone for an Ender Rune. An Echo Shard from an ancient city points to Eldritch instead. Open A Page That Reads You before you try to forge an Eldritch spell.",
       "position": [
-        -3.2,
-        13.2
+        12,
+        4
       ],
       "icon": "minecraft:ender_eye"
     },
@@ -11220,17 +11220,17 @@
       },
       "reward": {
         "xp": 5,
-        "item": "irons_spellbooks:uncommon_ink",
+        "item": "irons_spellbooks:shriving_stone",
         "count": 1
       },
-      "depends": "A First Cast",
+      "depends": null,
       "optional": true,
-      "description": "Follow a Wayward Compass or a Furled Map to a wizard site. Watch for opposing schools and an Archevoker.\n\nMine Mithril and follow its raw, ingot and scrap uses in EMI. Inspect the Alchemist Cauldron recipes for a second way to prepare supplies.",
+      "description": "Diamond will disappoint you here. Leave that vein intact. Open Vanilla → One Heirloom at a Time for a Netherite Pickaxe. Both Mithril Ore and Deepslate Mithril Ore need Netherite.\n\nIn the Overworld search from Y −63 through −38. Check Y on the debug screen. Branch sideways above bedrock, watch for lava and bring a pick without Silk Touch. If you’ve brought the whole block home, place it and mine it again with the right pick.\n\nTick when you’ve seen Raw Mithril drop. Blast it for one Mithril Scrap. Keep the Shriving Stone for A Personal Signature.",
       "position": [
-        1.6,
-        13.2
+        0,
+        4
       ],
-      "icon": "irons_spellbooks:wayward_compass"
+      "icon": "irons_spellbooks:deepslate_mithril_ore"
     },
     {
       "chapter": "Iron's Spells 'n Spellbooks",
@@ -11243,12 +11243,12 @@
         "item": "irons_spellbooks:magic_cloth",
         "count": 2
       },
-      "depends": "The Road to Mithril",
+      "depends": null,
       "optional": true,
-      "description": "Explore the Catacombs and defeat the Dead King. Take your own Bone Key to a Bone Vault and inspect the Phylactery Shards. The door opening is what I want you to remember. That was quite a fight.",
+      "description": "One king. Several adventurers. Check your own pack for a Bone Key. Use it on a Bone Vault in the Catacombs. If it refuses, check the key and try a vault you haven’t opened. Tick when the vault pays you.\n\nFor another fight, get eight Dead King Phylactery Shards from vaults. Craft them around a Soul Lantern. Use the finished phylactery on the Dead King Soul when everyone is ready.\n\nI’ve folded two cloths for the Frostbranded Book. An Echo in Fire supplies the third.",
       "position": [
-        0.0,
-        16.5
+        -20,
+        0
       ],
       "icon": "irons_spellbooks:bone_key"
     },
@@ -11263,12 +11263,12 @@
         "item": "irons_spellbooks:magic_cloth",
         "count": 1
       },
-      "depends": "The Road to Mithril",
+      "depends": null,
       "optional": true,
-      "description": "Search the Lost Citadel for a Cinderous Keystone. Build the Cinderous Soulcaller from its recipe, prepare for fire and use it to summon the Echo of Tyros. Check this after surviving the encounter.",
+      "description": "For the Nether expedition find two Ancient Knowledge Fragments in Catacombs treasure and two Cinder Essence from Ancient Knights or Ancient Battleground loot. Pin the Furled Map for The Citadel in EMI. Put paper in the corners and centre, fragments above and below, essence on the sides.\n\nIn the Nether, mark your portal, use the map and head for the red X. Follow Where the Ash Settles to call the Echo of Tyros. Tick here when you’ve survived the encounter and found your way back. Keep the last cloth for Cold Enough to Write.",
       "position": [
-        3.2,
-        16.5
+        -4,
+        4
       ],
       "icon": "irons_spellbooks:cinderous_soulcaller"
     },
@@ -11285,12 +11285,12 @@
         "item": "irons_spellbooks:evocation_rune",
         "count": 1
       },
-      "depends": "Write Your Own",
+      "depends": null,
       "optional": true,
-      "description": "If you work with Occultism, lay out Craft Foliot with Purified Ink, Arcane Essence and a copper ingot.\n\nActivate with a bound Foliot book for four Common Ink in a minute. Ordinary ink routes work too. Take either supply back to the Scroll Forge.",
+      "description": "A bottle of Common Ink in your inventory earns an Evocation Rune. Use it on Wizard Boots for Archevoker Boots in Follow the Footprints. Put the ink through Write Your Own.\n\nFor four bottles, open Occultism → A Name in Blue. Follow the Dictionary of Spirits diagram for Craft Foliot. Put Purified Ink, Arcane Essence and one copper ingot in separate offering bowls. Use the bound Foliot book on the central Golden Sacrificial Bowl. Give it a minute.\n\nNo ritual? Check the chalk, the bound spirit and the three separate offerings before you spend more.",
       "position": [
-        12.8,
-        6.6
+        -4,
+        -4
       ],
       "icon": "irons_spellbooks:common_ink"
     },
@@ -11302,17 +11302,520 @@
       },
       "reward": {
         "xp": 5,
-        "item": "irons_spellbooks:blank_rune",
+        "item": "irons_spellbooks:invisibility_elixir",
         "count": 1
       },
-      "depends": "A Better Edition",
+      "depends": null,
       "optional": true,
-      "description": "Take a Ruined Book, four Magic Cloth, one Netherite Ingot, two ordinary blood bottles and a Lightning Bottle to the Netherite Spell Book recipe.\n\nIn an Alchemist Cauldron each Iron’s Blood Vial moves 250 mB of EvilCraft Blood. Check the preview before bottling.",
+      "description": "Before spending a Netherite Ingot, pin Ancient Codex. Find a Ruined Book in ancient city loot or a Citadel bookshelf. For a Bottle o’ Lightning, use an empty glass bottle on a charged creeper. A fence alone won’t save you from the blast. Prepare cover and an escape first.\n\nSet aside two Blood Vials or Hexerei Blood Bottles. An Iron’s vial holds 250 mB of EvilCraft Blood in the Alchemist Cauldron. Check the fluid before drawing it.\n\nYou’ll need four Magic Cloth too. Tick for gathering the parts. Use this Invisibility Elixir to scout the next shelf. Armour can give you away.",
       "position": [
-        9.6,
-        9.9
+        8,
+        8
       ],
       "icon": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Place Against Your Heart",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_equip"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "irons_spellbooks:wisewood_bookshelf",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        -4
+      ],
+      "icon": "irons_spellbooks:wimpy_spell_book",
+      "description": "Open the Curios slots beside your inventory and put a book in Spellbook. See it stay there after you close and reopen the panel? Even a blank journal can earn this shelf. Try the wheel to see why we still need a scroll.\n\nIf the slot is occupied, stow the old book on your side of the desk before swapping. If you’ve done this before, look for the existing advancement."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "I Saw That Spark",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_firebolt"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:fire_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        12,
+        -4
+      ],
+      "icon": "irons_spellbooks:fire_rune",
+      "description": "I’ll stand well behind you for this one.\n\nAt dusk pick a lone zombie with clear ground behind it. Select Firebolt and lead the target a little. I want the bolt itself to hurt it. A miss, a fully blocked shot or fire on the ground won’t do.\n\nA scroll can land the hit too. The spark earns one Fire Rune either way. Try it on Wizard Boots in Follow the Footprints."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Price of a Shade",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "irons_spellbooks:oakskin_elixir",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        -8
+      ],
+      "icon": "irons_spellbooks:alchemist_cauldron",
+      "description": "At an Alchemist Cauldron, use four Common Ink bottles, 250 mB each. Drop in one copper ingot. Draw the Uncommon Ink with an empty bottle. Four in, one out. Tick for the change. If it stalls, check for leftover fluid and count bottles before adding another ingot.\n\nTo build one, flank a cauldron with iron ingots and put two more above those ingots. Along the bottom put Cinder Essence between two Arcane Essence. See An Echo in Fire for cinders.\n\nCombine this Oakskin Elixir with a second in the empty cauldron. Drop in an amethyst shard for the greater brew."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Six in Chains",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_iron"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:hogskin",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        -8
+      ],
+      "icon": "irons_spellbooks:iron_spell_book",
+      "description": "When five favourites all refuse to leave, try an Ironbound Tome. Put three chains down the left. Fill the two spaces to their right on the top and bottom rows with leather. Put two sheets of paper in the middle row.\n\nCarry the tome for credit. Check its six spaces before extracting anything from your old journal. My piece of Hogskin is half the pair for The Eighth Page."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Eighth Page",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_gold"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:nature_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        -8
+      ],
+      "icon": "irons_spellbooks:gold_spell_book",
+      "description": "For an Apprentice’s Spell Book put three gold ingots down the left, two Hogskin across the rest of the middle row and four Arcane Essence in the remaining spaces. Hunt hoglins for hide and look through tower supplies for essence.\n\nCarry the book and check its eight spaces. Inscribe your favourites one at a time. Take the old book along until the new wheel feels familiar. Use the Nature Rune on Wizard Boots with Arcane Essence for Plagued Boots."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Spine of Diamond",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_diamond"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:protection_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        8
+      ],
+      "icon": "irons_spellbooks:diamond_spell_book",
+      "description": "Take the two cloths from your first lessons. Missing one? Surround wool with eight Arcane Essence. Place diamond, cloth, diamond down the left. Put an enchanted book in the middle and the second cloth on its right. Fill the four spaces with Hogskin.\n\nCarry the Enchanted Spell Book to earn two Protective Runes. Check its ten slots before moving your spells. I keep a cheap enchanted book for the binding. Mending has other appointments."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Storm Holds",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_netherite"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "irons_spellbooks:greater_invisibility_elixir",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        8,
+        12
+      ],
+      "icon": "irons_spellbooks:ruined_book",
+      "description": "For the Ancient Codex, put four Magic Cloth in the corners, Netherite Ingot at the top and Bottle o’ Lightning below. The Ruined Book sits between the two blood containers in the middle.\n\nCheck the output before taking it. The book in your inventory earns two Greater Invisibility Elixirs. Leave one by the bed for a recovery trip. Try one familiar spell in the twelve slots. Equip the book and cast twice before you retire the old one."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "One Bottle Left",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/ink_legendary"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "irons_spellbooks:holy_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        -12
+      ],
+      "icon": "irons_spellbooks:legendary_ink",
+      "description": "Four Uncommon Ink and an iron ingot make one Rare. Four Rare and a gold ingot make Epic. Four Epic and an amethyst shard make Legendary. Use the Alchemist Cauldron as in The Price of a Shade. Draw each result before changing grades.\n\nThat last bottle costs 256 Common Ink if you start at the bottom. A found Legendary bottle earns the same two Holy Runes. Check the focus and spell before spending it. Pair a Holy Rune with Wizard Boots and Arcane Essence to make Priest Boots."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Weight of Four",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_mithril_ingot_from_scrap"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:arcane_ingot",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        8
+      ],
+      "icon": "irons_spellbooks:mithril_ingot",
+      "description": "Blast four Raw Mithril separately for four scraps and put the scraps in a square. Take the Mithril Ingot from the crafting grid. This lesson is watching the recipe. Found an ingot instead? A blast furnace turns it back into four scraps.\n\nFor an Empty Upgrade Orb put your ingot in the middle, four Arcane Ingots in the corners and four Cinder Essence in the gaps. I’ll cover one corner. For another, surround a copper ingot with eight Arcane Essence. Preview a specialised orb on compatible gear at the Arcane Anvil before paying."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Shorter Wait",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_cooldown_ring"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:cooldown_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        0,
+        12
+      ],
+      "icon": "irons_spellbooks:cooldown_ring",
+      "description": "One scrap is enough. Put copper ingots above, below, left and right of a Mithril Scrap. Craft the Ring of Recovery yourself. Borrowing mine will let you test it but won’t earn this Recovery Rune.\n\nCast the same spell on the same target with and without the ring. Compare the cooldown as it starts. Watch your mana separately. For another Recovery Rune surround a Blank Runestone with eight phantom membranes. Eight runes around an Upgrade Orb give you a second route to shorter waits."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Light Above the Trees",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_pyromancer_tower"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:arcane_essence",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -4,
+        0
+      ],
+      "icon": "irons_spellbooks:pyromancer_helmet",
+      "description": "Look above forests, hills, plains and swamps for a Pyromancer Tower. Bring a shield, blocks for cover and a way to put yourself out. Mark the stairs as you climb. If you hear casting, get a wall between you and the wizard.\n\nEntering the tower earns two Arcane Essence. Try the storage and supplies for a scroll or ink. If the cupboards are bare, try another tower or an Evoker Fort. Watch for an Archevoker there. Save the essence for the compass."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Where the Needle Bows",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/make_wayward_compass"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:invisibility_elixir",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -8,
+        0
+      ],
+      "icon": "irons_spellbooks:wayward_compass",
+      "description": "I thought the needle was pointing north. Then I walked round the house.\n\nPut a Soul Lantern in the middle, Arcane Essence in the corners and iron ingots between them. Hold the Wayward Compass in the Overworld. If the tooltip says no Catacombs are loaded, use the search control it shows.\n\nCarrying the compass earns an Invisibility Elixir. Follow the needle to the Catacombs. Take torches and a spare weapon. Leave heavy armour on for a fight even if it spoils a perfectly good disguise."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Below the Last Stair",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/enter_catacombs"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:greater_healing_potion",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -12,
+        0
+      ],
+      "icon": "irons_spellbooks:bone_vault",
+      "description": "When the compass turns back on itself, mark the spot. Look for the way down. If you have to dig, cut stairs and light them on the same side. You’ll know which way is out.\n\nCrossing into the Catacombs earns a Greater Potion of Healing. Keep it for the throne room. Look for Ancient Knowledge Fragments along the walls. Clear an escape route and wait for the party before disturbing the body."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Wait for the Silence",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_dead_king"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "irons_spellbooks:greater_oakskin_elixir",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -16,
+        0
+      ],
+      "icon": "irons_spellbooks:dead_king_phylactery",
+      "description": "Once everyone is ready, interact with the king’s body if he’s still quiet. Take cover from spells. Deal with his company before they box you in. When he drops, keep your weapon out. He has been dead before.\n\nWait out the feint. This lesson looks for a player credited with killing the Dead King. A body on a throne, the surviving soul and a helper’s key are different things.\n\nI’ve sent two Greater Oakskin Elixirs. Keep one for another attempt and one for the trip to the Citadel."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Where the Ash Settles",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_citadel"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:fire_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -8,
+        4
+      ],
+      "icon": "irons_spellbooks:cinderous_soul_rune",
+      "description": "Follow the map from An Echo in Fire in the Nether. Carry Fire Resistance, mark your way across gaps and leave a clear run to the portal. Entering the Citadel earns two Fire Runes. Try the bookshelves for a Ruined Book and the spawner rewards for cinders.\n\nFind the Cinderous Soul Rune and clear the floor around it. Leave your caller in your pack until everyone has healed. Take the runes home for a Fire Upgrade Orb if you have six more."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Last Answer",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_fire_boss"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "irons_spellbooks:greater_healing_potion",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -12,
+        4
+      ],
+      "icon": "irons_spellbooks:decrepit_key",
+      "description": "For a Cinderous Soulcaller, put six Cinder Essence down the outer columns. Put Netherite Scrap above and below an Echo Shard in the middle. Use the caller by the Cinderous Soul Rune. Success spends it.\n\n“Nothing echoes back” means try again closer, up on the rune’s floor. “An echo has already answered” means the fight is on. Spread out and keep room to move out of fire.\n\nEarn the kill on the Echo of Tyros. Take your Decrepit Key to a Cinderous Vault. I’ve packed three strong healing potions for the way back."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Silk Under the Snow",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_ice_spider_den"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:ice_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -8,
+        -8
+      ],
+      "icon": "irons_spellbooks:ice_spider_egg",
+      "description": "Search inland snow and ice away from the mountains. For directions, put Magic Cloth in the middle, Frozen Bones from strays at top left and bottom right and four cobwebs against the cloth. Use the Furled Map marked Infested Ruin.\n\nEntering the Ice Spider Den earns two Ice Runes. Keep a sword for webs and a way back to daylight. Hunt Ice Spiders for Icy Fangs. Check the basement for Frozen Bones. Try one Ice Rune and Arcane Essence on Wizard Boots for Cryomancer Boots."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Cold Enough to Write",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_frostbranded"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "irons_spellbooks:arcane_ingot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -12,
+        -8
+      ],
+      "icon": "irons_spellbooks:ice_spell_book",
+      "description": "Drop one Icy Fang into 250 mB of water in an Alchemist Cauldron. Draw the venom into a glass bottle. Repeat for three Ice Venom Vials.\n\nPut the vials across the top. Set a Ruined Book between two Mithril Scrap and lay three Magic Cloth underneath. Missing cloth? Surround wool with Arcane Essence. Carrying the Frostbranded Book earns two Arcane Ingots. You’ll need a third for The Captain’s Share."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Captain’s Share",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/staff_ice"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "irons_spellbooks:greater_evasion_elixir",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -8,
+        -12
+      ],
+      "icon": "irons_spellbooks:ice_staff",
+      "description": "For a Permafrost Shard, look for the Impaled Icebreaker around frozen oceans, ice spikes or frozen peaks. Take supplies for the cold and a way to climb aboard. Try the captain’s quarters. The spiders can keep their fangs.\n\nPut Arcane Ingots on the rising diagonal of a crafting table. Fit four Frozen Bones against the centre ingot. Combine that Frosted Helve with the shard and carry the Ice Staff. Compare an Ice spell with the staff in hand and stowed. I’ve packed two Greater Evasion Elixirs for the next ship."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Staff From the Vault",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/staff_pyrium"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "irons_spellbooks:protection_rune",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        -12,
+        8
+      ],
+      "icon": "irons_spellbooks:pyrium_staff",
+      "description": "Look for Pyrium Ingots in Cinderous Vaults. You’ll want two. Save them before you start putting things through the blast furnace. A single vault may leave you short.\n\nPut Magic Cloth in the middle, Pyrium above and to the right, and a Netherite Ingot at bottom left. Carry the Pyrium Staff and compare the same Fire spell with and without it.\n\nFour Protective Runes put you halfway to the ring of eight around an Upgrade Orb. Check the result against your travelling gear at the Arcane Anvil. I’d like you back in one piece."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Third Hand",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/staff_artificer"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:arcane_essence",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        4,
+        -4
+      ],
+      "icon": "irons_spellbooks:artificer_cane",
+      "description": "Both hands busy? Try a Graybeard Staff first. Put iron at bottom left, a wooden shovel in the middle and Arcane Essence at top right. Compare the same spell with the staff in hand and then put away.\n\nFor this lesson carry an Artificer’s Cane. Lay three crimson planks on that same rising diagonal. Put an amethyst shard at top middle and put gold ingots at middle right and bottom middle.\n\nRead the two tooltips before choosing. Save my two Arcane Essence for the Alchemist Cauldron."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Page That Reads You",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_eldritch_manuscript"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "irons_spellbooks:arcane_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        12,
+        8
+      ],
+      "icon": "irons_spellbooks:eldritch_manuscript",
+      "description": "Eight Ancient Knowledge Fragments around an Echo Shard make one Eldritch Manuscript. Look in Catacombs walls and Citadel bookshelves for fragments. Save a second Echo Shard from an ancient city for the Scroll Forge.\n\nCrafting earns two Arcane Runes for your next mana upgrade. Use the manuscript. Follow the lines from an available spell and hold to learn. Each lesson costs a manuscript. Look for the learned message on your own screen even if a friend earned the tick.\n\nTry Planar Sight to see creatures through a wall. For a room of your own, work towards Pocket Dimension."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Door on the Inside",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_pocket_dimension"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "irons_spellbooks:wisewood_chiseled_bookshelf",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        12,
+        12
+      ],
+      "icon": "irons_spellbooks:portal_frame",
+      "description": "Once you’ve learned Pocket Dimension, bring paper, an Echo Shard and Legendary Ink to the Scroll Forge. Inscribe the scroll. Check the displayed cost against your maximum mana. It starts at 300 before modifiers. Try Mana Upgrade Orbs if you fall short.\n\nAfter graduation, stand somewhere safe out of combat. Cast and hold still. Entering the room earns a Wisewood Chiseled Bookshelf. Step into the return portal to get back. A second cast inside won’t do it.\n\nFive empty pages and now a library all your own. Leave me a chair."
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Follow the Footprints",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_school_boots"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "irons_spellbooks:lightning_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "position": [
+        16,
+        -8
+      ],
+      "icon": "irons_spellbooks:wizard_boots",
+      "description": "I know where you’ve been. You’ve left little scorch marks all the way across my carpet.\n\nMake four Magic Cloth by surrounding wool with Arcane Essence. Lay them out like boots. With plain Wizard Boots, a Fire Rune and one more Arcane Essence, craft Pyromancer Boots. You can also smith them with the rune as template, boots in the middle and essence on the right. Check the preview for any enchantments you want to keep.\n\nAny of the eight school recipes counts. Try the same spell before and after changing shoes. Use my Lightning Rune on a second pair for storm work. For Netherite Battlemage Boots, save a plain pair for a Netherite upgrade instead."
     },
     {
       "chapter": "Mahou Tsukai",

@@ -10355,7 +10355,7 @@
       },
       "reward": {
         "xp": 5,
-        "item": "irons_spellbooks:uncommon_ink",
+        "item": "irons_spellbooks:book_stack",
         "count": 1
       },
       "depends": "A Spell With a Name",
@@ -10376,7 +10376,7 @@
         "item": "irons_spellbooks:blank_rune",
         "count": 1
       },
-      "depends": "Let the Ink Set",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A03000004",
       "task_id": "544D7C0A04000004",
@@ -10416,7 +10416,7 @@
         "item": "irons_spellbooks:arcane_rune",
         "count": 1
       },
-      "depends": "Write Your Own",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A03000006",
       "task_id": "544D7C0A04000006",
@@ -10449,7 +10449,7 @@
       },
       "reward": {
         "xp": 10,
-        "item": "irons_spellbooks:uncommon_ink",
+        "item": "irons_spellbooks:evasion_elixir",
         "count": 1
       },
       "depends": "A First Cast",
@@ -10521,10 +10521,10 @@
       },
       "reward": {
         "xp": 5,
-        "item": "irons_spellbooks:uncommon_ink",
+        "item": "irons_spellbooks:shriving_stone",
         "count": 1
       },
-      "depends": "A First Cast",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A0300000C",
       "task_id": "544D7C0A0400000C",
@@ -10542,7 +10542,7 @@
         "item": "irons_spellbooks:magic_cloth",
         "count": 2
       },
-      "depends": "The Road to Mithril",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A0300000D",
       "task_id": "544D7C0A0400000D",
@@ -10560,7 +10560,7 @@
         "item": "irons_spellbooks:magic_cloth",
         "count": 1
       },
-      "depends": "The Road to Mithril",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A0300000E",
       "task_id": "544D7C0A0400000E",
@@ -10580,7 +10580,7 @@
         "item": "irons_spellbooks:evocation_rune",
         "count": 1
       },
-      "depends": "Write Your Own",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A0300000F",
       "task_id": "544D7C0A0400000F",
@@ -10595,15 +10595,470 @@
       },
       "reward": {
         "xp": 5,
-        "item": "irons_spellbooks:blank_rune",
+        "item": "irons_spellbooks:invisibility_elixir",
         "count": 1
       },
-      "depends": "A Better Edition",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0A03000010",
       "task_id": "544D7C0A04000010",
       "xp_reward_id": "544D7C0A05000010",
       "item_reward_id": "544D7C0A06000010"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Place Against Your Heart",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_equip"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "irons_spellbooks:wisewood_bookshelf",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00010001",
+      "task_id": "544DE27C00010002",
+      "xp_reward_id": "544DE27C00010003",
+      "item_reward_id": "544DE27C00010004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "I Saw That Spark",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_firebolt"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:fire_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00020001",
+      "task_id": "544DE27C00020002",
+      "xp_reward_id": "544DE27C00020003",
+      "item_reward_id": "544DE27C00020004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Price of a Shade",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "irons_spellbooks:oakskin_elixir",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00030001",
+      "task_id": "544DE27C00030002",
+      "xp_reward_id": "544DE27C00030003",
+      "item_reward_id": "544DE27C00030004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Six in Chains",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_iron"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:hogskin",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00040001",
+      "task_id": "544DE27C00040002",
+      "xp_reward_id": "544DE27C00040003",
+      "item_reward_id": "544DE27C00040004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Eighth Page",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_gold"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:nature_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00050001",
+      "task_id": "544DE27C00050002",
+      "xp_reward_id": "544DE27C00050003",
+      "item_reward_id": "544DE27C00050004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Spine of Diamond",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_diamond"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:protection_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00060001",
+      "task_id": "544DE27C00060002",
+      "xp_reward_id": "544DE27C00060003",
+      "item_reward_id": "544DE27C00060004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Storm Holds",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_netherite"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "irons_spellbooks:greater_invisibility_elixir",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00070001",
+      "task_id": "544DE27C00070002",
+      "xp_reward_id": "544DE27C00070003",
+      "item_reward_id": "544DE27C00070004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "One Bottle Left",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/ink_legendary"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "irons_spellbooks:holy_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00080001",
+      "task_id": "544DE27C00080002",
+      "xp_reward_id": "544DE27C00080003",
+      "item_reward_id": "544DE27C00080004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Weight of Four",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_mithril_ingot_from_scrap"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:arcane_ingot",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00090001",
+      "task_id": "544DE27C00090002",
+      "xp_reward_id": "544DE27C00090003",
+      "item_reward_id": "544DE27C00090004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Shorter Wait",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_cooldown_ring"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:cooldown_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C000A0001",
+      "task_id": "544DE27C000A0002",
+      "xp_reward_id": "544DE27C000A0003",
+      "item_reward_id": "544DE27C000A0004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Light Above the Trees",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_pyromancer_tower"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:arcane_essence",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C000B0001",
+      "task_id": "544DE27C000B0002",
+      "xp_reward_id": "544DE27C000B0003",
+      "item_reward_id": "544DE27C000B0004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Where the Needle Bows",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/make_wayward_compass"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:invisibility_elixir",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C000C0001",
+      "task_id": "544DE27C000C0002",
+      "xp_reward_id": "544DE27C000C0003",
+      "item_reward_id": "544DE27C000C0004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Below the Last Stair",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/enter_catacombs"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:greater_healing_potion",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C000D0001",
+      "task_id": "544DE27C000D0002",
+      "xp_reward_id": "544DE27C000D0003",
+      "item_reward_id": "544DE27C000D0004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Wait for the Silence",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_dead_king"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "irons_spellbooks:greater_oakskin_elixir",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C000E0001",
+      "task_id": "544DE27C000E0002",
+      "xp_reward_id": "544DE27C000E0003",
+      "item_reward_id": "544DE27C000E0004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Where the Ash Settles",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_citadel"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:fire_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C000F0001",
+      "task_id": "544DE27C000F0002",
+      "xp_reward_id": "544DE27C000F0003",
+      "item_reward_id": "544DE27C000F0004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Last Answer",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_fire_boss"
+      },
+      "reward": {
+        "xp": 30,
+        "item": "irons_spellbooks:greater_healing_potion",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00100001",
+      "task_id": "544DE27C00100002",
+      "xp_reward_id": "544DE27C00100003",
+      "item_reward_id": "544DE27C00100004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Silk Under the Snow",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_ice_spider_den"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:ice_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00110001",
+      "task_id": "544DE27C00110002",
+      "xp_reward_id": "544DE27C00110003",
+      "item_reward_id": "544DE27C00110004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Cold Enough to Write",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/spell_book_frostbranded"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "irons_spellbooks:arcane_ingot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00120001",
+      "task_id": "544DE27C00120002",
+      "xp_reward_id": "544DE27C00120003",
+      "item_reward_id": "544DE27C00120004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Captain’s Share",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/staff_ice"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "irons_spellbooks:greater_evasion_elixir",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00130001",
+      "task_id": "544DE27C00130002",
+      "xp_reward_id": "544DE27C00130003",
+      "item_reward_id": "544DE27C00130004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Staff From the Vault",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/staff_pyrium"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "irons_spellbooks:protection_rune",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00140001",
+      "task_id": "544DE27C00140002",
+      "xp_reward_id": "544DE27C00140003",
+      "item_reward_id": "544DE27C00140004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Third Hand",
+      "criterion": {
+        "type": "advancement",
+        "id": "irons_spellbooks:irons_spellbooks/staff_artificer"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "irons_spellbooks:arcane_essence",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00150001",
+      "task_id": "544DE27C00150002",
+      "xp_reward_id": "544DE27C00150003",
+      "item_reward_id": "544DE27C00150004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "A Page That Reads You",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_eldritch_manuscript"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "irons_spellbooks:arcane_rune",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00160001",
+      "task_id": "544DE27C00160002",
+      "xp_reward_id": "544DE27C00160003",
+      "item_reward_id": "544DE27C00160004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "The Door on the Inside",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_pocket_dimension"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "irons_spellbooks:wisewood_chiseled_bookshelf",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00170001",
+      "task_id": "544DE27C00170002",
+      "xp_reward_id": "544DE27C00170003",
+      "item_reward_id": "544DE27C00170004"
+    },
+    {
+      "chapter": "Iron's Spells 'n Spellbooks",
+      "title": "Follow the Footprints",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/iron_school_boots"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "irons_spellbooks:lightning_rune",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE27C00180001",
+      "task_id": "544DE27C00180002",
+      "xp_reward_id": "544DE27C00180003",
+      "item_reward_id": "544DE27C00180004"
     },
     {
       "chapter": "Mahou Tsukai",

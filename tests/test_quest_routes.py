@@ -460,6 +460,73 @@ class QuestRoutes(unittest.TestCase):
                             ("Unlimited Monk", "before finishing Classic")]:
             self.assertIn(clue, lessons[title])
 
+    def test_iron_school_and_expedition_shortcuts(self):
+        name = "Iron's Spells 'n Spellbooks"
+        _, _, points, _, guides = self.maps[name]
+        ids = {self.titles[q]: q for q in points}
+        for start, end in (("Let the Ink Set", "A First Cast"),
+                           ("A First Cast", "I Saw That Spark"),
+                           ("Five Empty Pages", "The Road to Mithril"),
+                           ("The Road to Mithril", "One Heirloom at a Time"),
+                           ("A Bargain for Ink", "A Name in Blue"),
+                           ("Below the Last Stair", "Wait for the Silence"),
+                           ("Where the Ash Settles", "The Last Answer")):
+            self.assertIn((ids[start], ids[end]), guides)
+        for title in ("A First Cast", "The Road to Mithril", "A Bargain for Ink",
+                      "Below the Last Stair", "Wait for the Silence", "The Last Answer"):
+            self.assertFalse(self.parents[ids[title]])
+        self.assertIn('advancement: "irons_spellbooks:irons_spellbooks/spell_book_equip"',
+                      self.blocks[ids["A Place Against Your Heart"]])
+        self.assertIn('advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs"',
+                      self.blocks[ids["Below the Last Stair"]])
+        for row in manifest("quest_content_resolved")["quests"]:
+            if row["chapter"] == name:
+                self.assertFalse(row["reward"]["item"].endswith("_ink"), row["title"])
+
+    def test_iron_actions_have_distinct_targets(self):
+        base = ROOT / "kubejs/data/tmm/advancement/quests"
+        ids = {title: qid for qid, title in self.titles.items()}
+
+        def check(title, key, trigger):
+            self.assertIn(f'advancement: "tmm:quests/iron_{key}"', self.blocks[ids[title]])
+            spec = json.loads((base / f"iron_{key}.json").read_text(encoding="utf-8"))
+            self.assertEqual(set(spec), {"criteria"})
+            criterion, = spec["criteria"].values()
+            self.assertEqual(criterion["trigger"], "minecraft:" + trigger)
+            return criterion["conditions"]
+
+        self.assertEqual(check("I Saw That Spark", "firebolt", "player_hurt_entity"),
+                         {"damage": {"blocked": False, "taken": {"min": 0.001}, "type": {
+                             "direct_entity": {"type": "irons_spellbooks:firebolt"}}}})
+        for title, boss in (("Wait for the Silence", "dead_king"), ("The Last Answer", "fire_boss")):
+            self.assertEqual(check(title, boss, "player_killed_entity"),
+                             {"entity": {"type": "irons_spellbooks:" + boss}})
+        for title, recipe in (("The Weight of Four", "mithril_ingot_from_scrap"),
+                              ("A Shorter Wait", "cooldown_ring"),
+                              ("A Page That Reads You", "eldritch_manuscript")):
+            self.assertEqual(check(title, recipe, "recipe_crafted"),
+                             {"recipe_id": "irons_spellbooks:" + recipe})
+        self.assertEqual(check("The Door on the Inside", "pocket_dimension", "changed_dimension"),
+                         {"to": "irons_spellbooks:pocket_dimension"})
+        for title, site in (("A Light Above the Trees", "pyromancer_tower"),
+                            ("Silk Under the Snow", "ice_spider_den"),
+                            ("Where the Ash Settles", "citadel")):
+            player, = check(title, site, "location")["player"]
+            self.assertEqual(player["entity"], "this")
+            self.assertEqual(player["predicate"]["location"], {"structures": "irons_spellbooks:" + site})
+
+    def test_iron_boot_recipes_are_alternatives(self):
+        path = ROOT / "kubejs/data/tmm/advancement/quests/iron_school_boots.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        alternatives, = data["requirements"]
+        self.assertCountEqual(alternatives, list(data["criteria"]))
+        expected = {f"irons_spellbooks:{school}_boots_{method}"
+                    for school in ("archevoker", "cryomancer", "cultist", "electromancer",
+                                   "plagued", "priest", "pyromancer", "shadowwalker")
+                    for method in ("crafting", "smithing")}
+        self.assertEqual({v["conditions"]["recipe_id"] for v in data["criteria"].values()}, expected)
+        self.assertEqual({v["trigger"] for v in data["criteria"].values()}, {"minecraft:recipe_crafted"})
+
     def test_invalid_guide_rejected(self):
         chapter, text, *_ = self.maps["Information"]
         with self.assertRaises(ValueError):

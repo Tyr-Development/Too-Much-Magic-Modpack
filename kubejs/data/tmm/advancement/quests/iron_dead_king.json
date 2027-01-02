@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "dead_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "irons_spellbooks:dead_king"
+        }
+      }
+    }
+  }
+}
