@@ -8016,8 +8016,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "botania:livingwood_twig",
-        "count": 2
+        "item": "botania:vial",
+        "count": 3
       },
       "depends": "The First Blue Spark",
       "optional": true,
@@ -8128,8 +8128,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "botania:light_blue_shiny_flower",
-        "count": 1
+        "item": "botania:dreamwood_wall",
+        "count": 6
       },
       "depends": "Four Pillars and You",
       "optional": true,
@@ -8164,8 +8164,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "botania:pink_mushroom",
-        "count": 1
+        "item": "extrabotany:potato_chips",
+        "count": 4
       },
       "depends": "A Second Invitation",
       "optional": true,
@@ -8182,8 +8182,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "botania:lens_normal",
-        "count": 1
+        "item": "botania:mana_cookie",
+        "count": 2
       },
       "depends": "A Parcel for Alfheim",
       "optional": true,
@@ -8200,8 +8200,8 @@
       },
       "reward": {
         "xp": 10,
-        "item": "botania:livingrock",
-        "count": 5
+        "item": "botania:livingwood_wall",
+        "count": 8
       },
       "depends": "Admission for One",
       "optional": true,
@@ -8229,6 +8229,192 @@
       "task_id": "544D7C0204000011",
       "xp_reward_id": "544D7C0205000011",
       "item_reward_id": "544D7C0206000011"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "An Open Door",
+      "criterion": {
+        "type": "advancement",
+        "id": "botania:main/elf_portal_open"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "botania:redstone_root",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00010001",
+      "task_id": "544DE24C00010002",
+      "xp_reward_id": "544DE24C00010003",
+      "item_reward_id": "544DE24C00010004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "Orechid on Deepslate",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "botania:mana_glass_pane",
+        "count": 8
+      },
+      "depends": "A Parcel for Alfheim",
+      "optional": true,
+      "quest_id": "544DE24C00020001",
+      "task_id": "544DE24C00020002",
+      "xp_reward_id": "544DE24C00020003",
+      "item_reward_id": "544DE24C00020004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "A Guardian Falls",
+      "criterion": {
+        "type": "advancement",
+        "id": "botania:main/gaia_guardian_kill"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "botania:black_lotus",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00030001",
+      "task_id": "544DE24C00030002",
+      "xp_reward_id": "544DE24C00030003",
+      "item_reward_id": "544DE24C00030004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "The Stronger Guardian",
+      "criterion": {
+        "type": "advancement",
+        "id": "botania:challenge/gaia_guardian_hardmode"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "botania:cosmetic_botanist_emblem",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00040001",
+      "task_id": "544DE24C00040002",
+      "xp_reward_id": "544DE24C00040003",
+      "item_reward_id": "544DE24C00040004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "The Third Trial",
+      "criterion": {
+        "type": "advancement",
+        "id": "extrabotany:main/gaia_trial"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "extrabotany:gaia_quartz_pillar",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00050001",
+      "task_id": "544DE24C00050002",
+      "xp_reward_id": "544DE24C00050003",
+      "item_reward_id": "544DE24C00050004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "The Last Reflection",
+      "criterion": {
+        "type": "advancement",
+        "id": "extrabotany:main/ego_defeat"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "extrabotany:fox_mask",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00060001",
+      "task_id": "544DE24C00060002",
+      "xp_reward_id": "544DE24C00060003",
+      "item_reward_id": "544DE24C00060004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "Beyond the Last Rank",
+      "criterion": {
+        "type": "advancement",
+        "id": "extrabotany:main/herrscher_defeat"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "botania:cosmetic_ancient_mask",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00070001",
+      "task_id": "544DE24C00070002",
+      "xp_reward_id": "544DE24C00070003",
+      "item_reward_id": "544DE24C00070004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "Fuel for Two Metals",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "extrabotany:gilded_potato",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00080001",
+      "task_id": "544DE24C00080002",
+      "xp_reward_id": "544DE24C00080003",
+      "item_reward_id": "544DE24C00080004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "Four Seasons at the Altar",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "botania:mana_powder",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C00090001",
+      "task_id": "544DE24C00090002",
+      "xp_reward_id": "544DE24C00090003",
+      "item_reward_id": "544DE24C00090004"
+    },
+    {
+      "chapter": "Botania Revived",
+      "title": "A Bottle for the Road",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "botania:livingwood_twig",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE24C000A0001",
+      "task_id": "544DE24C000A0002",
+      "xp_reward_id": "544DE24C000A0003",
+      "item_reward_id": "544DE24C000A0004"
     },
     {
       "chapter": "Eidolon: Repraised",

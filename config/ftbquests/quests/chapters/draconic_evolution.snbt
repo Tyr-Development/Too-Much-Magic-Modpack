@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D305000100001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "draconic_evolution"
@@ -16,20 +17,25 @@
 		{ id: "564D8C0303000011", image: "#62C4F0", order: 1, x: -1.9286d, y: 3.1071d, width: 6.7906d, height: 0.15d, rotation: 56.3099d, position_locked: true, click_action: "open_quest:544D8C0303000011", hover: ["Open Ten Thousand Blocks Out"] },
 		{ id: "564D8C0303000013", image: "#62C4F0", order: 1, x: 5.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0303000013", hover: ["Open The Crystal Left Behind"] },
 		{ id: "564D8C0303000015", image: "#62C4F0", order: 1, x: 13.9571d, y: 6.0000d, width: 3.4467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D8C0303000015", hover: ["Open An Egg and Four Fragments"] },
+		{ id: "5852E24C00020001", image: "#62C4F0", order: 1, x: -6.1071d, y: -2.1071d, width: 4.7119d, height: 0.15d, rotation: -135.0000d, position_locked: true, click_action: "open_quest:544DE24C00020001", hover: ["Open Orechid on Deepslate"] },
+		{ id: "58527C0E0300000F", image: "#62C4F0", order: 1, x: -6.1071d, y: 2.1071d, width: 4.7119d, height: 0.15d, rotation: 135.0000d, position_locked: true, click_action: "open_quest:544D7C0E0300000F", hover: ["Open A Very Long Shift"] },
 		{
 			id: "544D8C0302000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 10.0d
+			x: 8.0d
 			y: 0.0d
-			width: 34.0d
-			height: 34.0d
+			width: 40.0d
+			height: 40.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 16
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "5752E24C00020001", linked_quest: "544DE24C00020001", x: -8.0d, y: -4.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "57527C0E0300000F", linked_quest: "544D7C0E0300000F", x: -8.0d, y: 4.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D305000100001"
