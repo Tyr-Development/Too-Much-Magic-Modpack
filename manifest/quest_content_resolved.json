@@ -20698,7 +20698,8 @@
       "chapter": "The Twilight Forest",
       "title": "A Pool in a Clearing",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:root"
       },
       "reward": {
         "xp": 5,
@@ -20736,14 +20737,15 @@
       "chapter": "The Twilight Forest",
       "title": "The Courtyard",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_naga"
       },
       "reward": {
         "xp": 5,
         "item": "twilightforest:cooked_venison",
         "count": 3
       },
-      "depends": "Here Be Serpents",
+      "depends": null,
       "optional": true,
       "quest_id": "544D8C1003000003",
       "task_id": "544D8C1004000003",
@@ -20754,7 +20756,8 @@
       "chapter": "The Twilight Forest",
       "title": "Six Shields",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_lich"
       },
       "reward": {
         "xp": 5,
@@ -20790,7 +20793,8 @@
       "chapter": "The Twilight Forest",
       "title": "The Swamp Route",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_labyrinth"
       },
       "reward": {
         "xp": 5,
@@ -20808,7 +20812,8 @@
       "chapter": "The Twilight Forest",
       "title": "Count the Heads",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_hydra"
       },
       "reward": {
         "xp": 5,
@@ -20826,7 +20831,8 @@
       "chapter": "The Twilight Forest",
       "title": "The Dark Forest Route",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_knights"
       },
       "reward": {
         "xp": 5,
@@ -20844,7 +20850,8 @@
       "chapter": "The Twilight Forest",
       "title": "A Trap in the Tower",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_ur_ghast"
       },
       "reward": {
         "xp": 5,
@@ -20862,7 +20869,8 @@
       "chapter": "The Twilight Forest",
       "title": "The Snow Route",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_yeti"
       },
       "reward": {
         "xp": 5,
@@ -20880,12 +20888,13 @@
       "chapter": "The Twilight Forest",
       "title": "Above the Glacier",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_glacier"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:cooked_venison",
-        "count": 2
+        "item": "twilightforest:ice_bomb",
+        "count": 3
       },
       "depends": "The Snow Route",
       "optional": true,
@@ -20898,7 +20907,8 @@
       "chapter": "The Twilight Forest",
       "title": "Three Roads Meet",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_merge"
       },
       "reward": {
         "xp": 5,
@@ -20921,11 +20931,12 @@
       "chapter": "The Twilight Forest",
       "title": "Back Underground",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilightforest:progress_troll"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:giant_leaves",
+        "item": "twilightforest:giant_log",
         "count": 1
       },
       "depends": "Three Roads Meet",
@@ -20939,12 +20950,13 @@
       "chapter": "The Twilight Forest",
       "title": "The Castle Keeper",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilight_forest_final_boss:a_tussel_with_calamity"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:berry_medley",
-        "count": 1
+        "item": "twilightforest:knightmetal_ingot",
+        "count": 3
       },
       "depends": "Back Underground",
       "optional": true,
@@ -20961,8 +20973,8 @@
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:blackberry",
-        "count": 4
+        "item": "twilightforest:giant_cobblestone",
+        "count": 1
       },
       "depends": "The Castle Keeper",
       "optional": true,
@@ -20975,12 +20987,13 @@
       "chapter": "The Twilight Forest",
       "title": "Before the Chest Fades",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "twilight_lootr:boss_chest"
       },
       "reward": {
         "xp": 5,
-        "item": "twilightforest:cicada",
-        "count": 1
+        "item": "twilightforest:red_thread",
+        "count": 6
       },
       "depends": null,
       "optional": true,
@@ -21006,6 +21019,540 @@
       "task_id": "544D8C1004000011",
       "xp_reward_id": "544D8C1005000011",
       "item_reward_id": "544D8C1006000011"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Ink in the Leaves",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:magic_map"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:raven_feather",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00010001",
+      "task_id": "544DE29C00010002",
+      "xp_reward_id": "544DE29C00010003",
+      "item_reward_id": "544DE29C00010004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "An Eight-Legged Shortcut",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hedge"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:oak_drying_rack",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00020001",
+      "task_id": "544DE29C00020002",
+      "xp_reward_id": "544DE29C00020003",
+      "item_reward_id": "544DE29C00020004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Small Hill",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hill1"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:liveroot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00030001",
+      "task_id": "544DE29C00030002",
+      "xp_reward_id": "544DE29C00030003",
+      "item_reward_id": "544DE29C00030004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Hiss in the Middle",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hill2"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:ironwood_ingot",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00040001",
+      "task_id": "544DE29C00040002",
+      "xp_reward_id": "544DE29C00040003",
+      "item_reward_id": "544DE29C00040004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Voice in the Vault",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:hill3"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:ore_magnet",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00050001",
+      "task_id": "544DE29C00050002",
+      "xp_reward_id": "544DE29C00050003",
+      "item_reward_id": "544DE29C00050004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Wear the Scales",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:naga_armors"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:tanned_leather",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00060001",
+      "task_id": "544DE29C00060002",
+      "xp_reward_id": "544DE29C00060003",
+      "item_reward_id": "544DE29C00060004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Four Ways to Hold a Tower",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:lich_scepters"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "twilightforest:greater_potion_flask",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00070001",
+      "task_id": "544DE29C00070002",
+      "xp_reward_id": "544DE29C00070003",
+      "item_reward_id": "544DE29C00070004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Map for One Floor",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:maze_map"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:red_thread",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00080001",
+      "task_id": "544DE29C00080002",
+      "xp_reward_id": "544DE29C00080003",
+      "item_reward_id": "544DE29C00080004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Very Expensive Margin",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:ore_map"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:ore_meter",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00090001",
+      "task_id": "544DE29C00090002",
+      "xp_reward_id": "544DE29C00090003",
+      "item_reward_id": "544DE29C00090004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Beyond the Iron Bars",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:mazebreaker"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:steeleaf_ingot",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C000A0001",
+      "task_id": "544DE29C000A0002",
+      "xp_reward_id": "544DE29C000A0003",
+      "item_reward_id": "544DE29C000A0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Head for the Door",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:progress_trophy_pedestal"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:firefly_jar",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C000B0001",
+      "task_id": "544DE29C000B0002",
+      "xp_reward_id": "544DE29C000B0003",
+      "item_reward_id": "544DE29C000B0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Three Little Screams",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:ghast_trap"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:towerwood",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C000C0001",
+      "task_id": "544DE29C000C0002",
+      "xp_reward_id": "544DE29C000C0003",
+      "item_reward_id": "544DE29C000C0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Slice of the Evidence",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:experiment_115"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:raspberry",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C000D0001",
+      "task_id": "544DE29C000D0002",
+      "xp_reward_id": "544DE29C000D0003",
+      "item_reward_id": "544DE29C000D0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Missing Slice",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:experiment_115_self_replenishing"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:berry_medley",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C000E0001",
+      "task_id": "544DE29C000E0002",
+      "xp_reward_id": "544DE29C000E0003",
+      "item_reward_id": "544DE29C000E0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "White on White",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:arctic_armor_dyed"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:arctic_fur",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C000F0001",
+      "task_id": "544DE29C000F0002",
+      "xp_reward_id": "544DE29C000F0003",
+      "item_reward_id": "544DE29C000F0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "One Perfect Strike",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:break_glass_sword"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:ice_bomb",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00100001",
+      "task_id": "544DE29C00100002",
+      "xp_reward_id": "544DE29C00100003",
+      "item_reward_id": "544DE29C00100004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Higher Than the Weather",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:beanstalk"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:giant_leaves",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00110001",
+      "task_id": "544DE29C00110002",
+      "xp_reward_id": "544DE29C00110003",
+      "item_reward_id": "544DE29C00110004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Miner in the Clouds",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:giants"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:giant_cobblestone",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00120001",
+      "task_id": "544DE29C00120002",
+      "xp_reward_id": "544DE29C00120003",
+      "item_reward_id": "544DE29C00120004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Mind the Floor",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:giant_pickaxe",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:giant_log",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00130001",
+      "task_id": "544DE29C00130002",
+      "xp_reward_id": "544DE29C00130003",
+      "item_reward_id": "544DE29C00130004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Past the Last Thorn",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:progression_end"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "twilightforest:charm_of_life_1",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00140001",
+      "task_id": "544DE29C00140002",
+      "xp_reward_id": "544DE29C00140003",
+      "item_reward_id": "544DE29C00140004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Tool for the End of the World",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilight_forest_final_boss:no_stone_left_unturned"
+      },
+      "reward": {
+        "xp": 25,
+        "item": "twilightforest:keepsake_casket",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00150001",
+      "task_id": "544DE29C00150002",
+      "xp_reward_id": "544DE29C00150003",
+      "item_reward_id": "544DE29C00150004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "The Last Colour",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:quest_ram"
+      },
+      "reward": {
+        "xp": 20,
+        "item": "twilightforest:transformation_powder",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00160001",
+      "task_id": "544DE29C00160002",
+      "xp_reward_id": "544DE29C00160003",
+      "item_reward_id": "544DE29C00160004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Coat for the Road",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:craft_travellers_gear"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:red_thread",
+        "count": 3
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00170001",
+      "task_id": "544DE29C00170002",
+      "xp_reward_id": "544DE29C00170003",
+      "item_reward_id": "544DE29C00170004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Thread Through the Trees",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:modify_travellers_gear"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:tannin",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00180001",
+      "task_id": "544DE29C00180002",
+      "xp_reward_id": "544DE29C00180003",
+      "item_reward_id": "544DE29C00180004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "In the Roots of the Highlands",
+      "criterion": {
+        "type": "advancement",
+        "id": "twilightforest:troll"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:meef_jerky",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C00190001",
+      "task_id": "544DE29C00190002",
+      "xp_reward_id": "544DE29C00190003",
+      "item_reward_id": "544DE29C00190004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "One Slot to Remember",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:charm_of_keeping_1",
+        "count": 1
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:mason_jar",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C001A0001",
+      "task_id": "544DE29C001A0002",
+      "xp_reward_id": "544DE29C001A0003",
+      "item_reward_id": "544DE29C001A0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "Sixteen Ingots",
+      "criterion": {
+        "type": "item",
+        "id": "twilightforest:block_and_chain",
+        "count": 1
+      },
+      "reward": {
+        "xp": 15,
+        "item": "twilightforest:armor_shard_cluster",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C001B0001",
+      "task_id": "544DE29C001B0002",
+      "xp_reward_id": "544DE29C001B0003",
+      "item_reward_id": "544DE29C001B0004"
+    },
+    {
+      "chapter": "The Twilight Forest",
+      "title": "A Heart in the Trunk",
+      "criterion": {
+        "type": "checkmark"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "twilightforest:firefly",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE29C001C0001",
+      "task_id": "544DE29C001C0002",
+      "xp_reward_id": "544DE29C001C0003",
+      "item_reward_id": "544DE29C001C0004"
     },
     {
       "chapter": "The Bumblezone",

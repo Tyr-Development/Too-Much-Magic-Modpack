@@ -42,6 +42,7 @@ class Recovery(unittest.TestCase):
         foliot = "544D7C0E03000004"
         djinni = "544D7C0E03000006"
         shortcuts = {
+            "544D8C1003000003": (None, "544D8C1003000002"),  # a Magic Map Focus is optional
             # Scriptor books and expeditions can be found in any order.
             "544D7B0300000004": (None, "544D303001400001"),  # trade via desk
             "544D7B0300000007": (None, "544D7B0300000006"),  # End independently
@@ -82,6 +83,30 @@ class Recovery(unittest.TestCase):
                 parents = [json.dumps([historical])]
             legacy[key] = (ids, parents,
                            block.split("tasks: [", 1)[1].rsplit("]", 1)[0])
+        # CheckmarkTask and AdvancementTask share one boolean keyed by task ID.
+        # Freeze every replacement separately before comparing the original bytes.
+        twilight = {
+            "01": "twilightforest:root",
+            "03": "twilightforest:progress_naga",
+            "04": "twilightforest:progress_lich",
+            "06": "twilightforest:progress_labyrinth",
+            "07": "twilightforest:progress_hydra",
+            "08": "twilightforest:progress_knights",
+            "09": "twilightforest:progress_ur_ghast",
+            "0A": "twilightforest:progress_yeti",
+            "0B": "twilightforest:progress_glacier",
+            "0C": "twilightforest:progress_merge",
+            "0D": "twilightforest:progress_troll",
+            "0E": "twilight_forest_final_boss:a_tussel_with_calamity",
+            "10": "twilight_lootr:boss_chest",
+        }
+        for suffix, advancement in twilight.items():
+            quest = "544D8C10030000" + suffix
+            task = "544D8C10040000" + suffix
+            updated = f'id: "{task}", type: "advancement", advancement: "{advancement}", criterion: ""'
+            self.assertIn(updated, self.blocks[quest], quest)
+            ids, parents, payload = legacy[quest]
+            legacy[quest] = ids, parents, payload.replace(updated, f'id: "{task}", type: "checkmark"')
         self.assertEqual(len(legacy), 1161)
         digest = hashlib.sha256(json.dumps(legacy, sort_keys=True).encode()).hexdigest()
         self.assertEqual(digest, "27744fae30c3e3d76056b0d51e26027a2f657f57f97fc8f38e6487ee92ff1ecf")
