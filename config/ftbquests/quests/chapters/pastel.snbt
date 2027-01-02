@@ -1,4 +1,5 @@
 {
+	autofocus_id: "544D303001000001"
 	default_hide_dependency_lines: false
 	default_quest_shape: "rsquare"
 	filename: "pastel"
@@ -6,20 +7,37 @@
 	icon: { id: "pastel:paintbrush" }
 	id: "544D203001000000"
 	images: [
+		{ id: "564DE31C00010001", image: "#62C4F0", order: 1, x: -5.8929d, y: -8.0000d, width: 3.2967d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE31C00010001", hover: ["Open Leave the Top Clear"] },
+		{ id: "564DE31C00020001", image: "#62C4F0", order: 1, x: -2.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE31C00020001", hover: ["Open A Little Weight Behind It"] },
+		{ id: "564D7C0F03000002", image: "#62C4F0", order: 1, x: 2.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544D7C0F03000002", hover: ["Open A Brush Made of Wool"] },
+		{ id: "564DE31C00030001", image: "#62C4F0", order: 1, x: 4.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE31C00030001", hover: ["Open Yellow Between the Hills"] },
+		{ id: "564DE31C00040001", image: "#62C4F0", order: 1, x: 4.0000d, y: -2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE31C00040001", hover: ["Open Three Across the Top"] },
+		{ id: "564D7C0F03000003", image: "#62C4F0", order: 1, x: 4.0000d, y: 2.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0F03000003", hover: ["Open The Three-Color Stand"] },
+		{ id: "564DE31C00050001", image: "#62C4F0", order: 1, x: 4.0000d, y: 6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544DE31C00050001", hover: ["Open One Tool for the Road"] },
+		{ id: "564DE31C00060001", image: "#62C4F0", order: 1, x: 6.0000d, y: -8.0000d, width: 3.5467d, height: 0.15d, rotation: 0.0000d, position_locked: true, click_action: "open_quest:544DE31C00060001", hover: ["Open Light in a Familiar Wall"] },
+		{ id: "564D7C0F03000004", image: "#62C4F0", order: 1, x: 8.0000d, y: -6.0000d, width: 3.5467d, height: 0.15d, rotation: 90.0000d, position_locked: true, click_action: "open_quest:544D7C0F03000004", hover: ["Open When Green Lets Go"] },
+		{ id: "564D7C0F03000005", image: "#62C4F0", order: 1, x: 8.0000d, y: 0.0000d, width: 11.6651d, height: 0.15d, rotation: -45.0000d, position_locked: true, click_action: "open_quest:544D7C0F03000005", hover: ["Open Midnight Has a Color"] },
+		{ id: "585C502000700000", image: "#62C4F0", order: 1, x: -8.0000d, y: -10.1071d, width: 3.2967d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D502000700000", hover: ["Open Gather Your Guidebooks"] },
+		{ id: "585C504001100000", image: "#62C4F0", order: 1, x: -4.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D504001100000", hover: ["Open Collect Amethyst"] },
+		{ id: "585C505000300000", image: "#62C4F0", order: 1, x: 0.0000d, y: -10.0000d, width: 3.5467d, height: 0.15d, rotation: -90.0000d, position_locked: true, click_action: "open_quest:544D505000300000", hover: ["Open Bring an Anvil"] },
 		{
 			id: "544D7C0F03000000"
 			image: "tmm:textures/questpics/magic/background.png"
-			x: 0.0d
-			y: 11.8d
-			width: 38.1d
-			height: 38.1d
+			x: 4.0d
+			y: 4.0d
+			width: 48.0d
+			height: 48.0d
 			rotation: 0.0d
 			position_locked: true
 		}
 	]
 	order_index: 10
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{ id: "575C502000700000", linked_quest: "544D502000700000", x: -8.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "575C504001100000", linked_quest: "544D504001100000", x: -4.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true },
+		{ id: "575C505000300000", linked_quest: "544D505000300000", x: 0.0d, y: -12.0d, size: 1.0d, hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			id: "544D303001000001"
@@ -27,51 +45,49 @@
 			optional: true
 			rewards: [
 				{ id: "544D903001000001", type: "xp", xp: 2 }
-				{ id: "544DA03001000002", type: "item", item: { id: "pastel:amethyst_powder", count: 1 }, count: 1 }
+				{ id: "544DA03001000002", type: "item", item: { id: "pastel:polished_calcite", count: 1 }, count: 3 }
 			]
 			size: 1.5d
 			tasks: [
 				{ id: "544D403001000001", type: "checkmark" }
 			]
-			x: -5.6d
-			y: 0.0d
+			x: -8.0d
+			y: -8.0d
 		}
 		{
 			id: "544D7C0F03000002"
-			icon: { id: "pastel:paintbrush" }
-			dependencies: ["544D303001000001"]
+			icon: { id: "pastel:amethyst_glass" }
 			optional: true
 			rewards: [
 				{ id: "544D7C0F05000002", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0F06000002", type: "item", item: { id: "pastel:yellow_pigment", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0F06000002", type: "item", item: { id: "pastel:notched_polished_calcite", count: 1 }, count: 4, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D7C0F04000002", type: "checkmark" }
+				{ id: "544D7C0F04000002", type: "advancement", advancement: "pastel:craft_using_pedestal", criterion: "" }
 			]
-			x: -5.6d
-			y: 2.6d
+			x: 4.0d
+			y: -8.0d
 		}
 		{
 			id: "544D7C0F03000003"
-			icon: { id: "pastel:pedestal_all_basic" }
-			dependencies: ["544D7C0F03000002"]
+			icon: { id: "pastel:polished_calcite_pillar" }
 			optional: true
 			rewards: [
 				{ id: "544D7C0F05000003", type: "xp", xp: 5, team_reward: false }
-				{ id: "544D7C0F06000003", type: "item", item: { id: "pastel:magenta_pigment", count: 1 }, count: 4, team_reward: false }
+				{ id: "544D7C0F06000003", type: "item", item: { id: "pastel:amethyst_powder", count: 1 }, count: 1, team_reward: false }
 			]
 			size: 1.0d
 			tasks: [
-				{ id: "544D7C0F04000003", type: "checkmark" }
+				{ id: "544D7C0F04000003", type: "advancement", advancement: "pastel:build_basic_pedestal_structure", criterion: "" }
 			]
-			x: -5.6d
-			y: 5.2d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0F03000004"
 			icon: { id: "pastel:vegetal" }
-			dependencies: ["544D7C0F03000003"]
+			dependencies: ["544D7C0F03000002"]
 			optional: true
 			rewards: [
 				{ id: "544D7C0F05000004", type: "xp", xp: 5, team_reward: false }
@@ -81,8 +97,8 @@
 			tasks: [
 				{ id: "544D7C0F04000004", type: "checkmark" }
 			]
-			x: -5.6d
-			y: 7.9d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7C0F03000005"
@@ -97,8 +113,8 @@
 			tasks: [
 				{ id: "544D7C0F04000005", type: "checkmark" }
 			]
-			x: -5.6d
-			y: 10.5d
+			x: 12.0d
+			y: -4.0d
 		}
 		{
 			id: "544D7C0F03000006"
@@ -113,8 +129,8 @@
 			tasks: [
 				{ id: "544D7C0F04000006", type: "checkmark" }
 			]
-			x: -13.5d
-			y: 13.1d
+			x: 12.0d
+			y: -8.0d
 		}
 		{
 			id: "544D7C0F03000007"
@@ -129,8 +145,8 @@
 			tasks: [
 				{ id: "544D7C0F04000007", type: "item", item: { id: "pastel:color_picker", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -13.5d
-			y: 15.7d
+			x: 16.0d
+			y: -8.0d
 		}
 		{
 			id: "544D7C0F03000008"
@@ -145,8 +161,8 @@
 			tasks: [
 				{ id: "544D7C0F04000008", type: "checkmark" }
 			]
-			x: 2.2d
-			y: 13.1d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			id: "544D7C0F03000009"
@@ -161,8 +177,8 @@
 			tasks: [
 				{ id: "544D7C0F04000009", type: "checkmark" }
 			]
-			x: 2.2d
-			y: 15.7d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			id: "544D7C0F0300000A"
@@ -177,8 +193,8 @@
 			tasks: [
 				{ id: "544D7C0F0400000A", type: "checkmark" }
 			]
-			x: 2.2d
-			y: 18.4d
+			x: 12.0d
+			y: 8.0d
 		}
 		{
 			id: "544D7C0F0300000B"
@@ -193,8 +209,8 @@
 			tasks: [
 				{ id: "544D7C0F0400000B", type: "checkmark" }
 			]
-			x: -9.0d
-			y: 20.4d
+			x: 0.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0F0300000C"
@@ -209,8 +225,8 @@
 			tasks: [
 				{ id: "544D7C0F0400000C", type: "item", item: { id: "pastel:enchanter", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: -4.5d
-			y: 22.2d
+			x: 4.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0F0300000D"
@@ -225,8 +241,8 @@
 			tasks: [
 				{ id: "544D7C0F0400000D", type: "item", item: { id: "pastel:potion_workshop", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 0.0d
-			y: 21.0d
+			x: 8.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0F0300000E"
@@ -241,8 +257,8 @@
 			tasks: [
 				{ id: "544D7C0F0400000E", type: "checkmark" }
 			]
-			x: 4.5d
-			y: 21.0d
+			x: 12.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0F0300000F"
@@ -257,8 +273,8 @@
 			tasks: [
 				{ id: "544D7C0F0400000F", type: "item", item: { id: "pastel:spirit_instiller", count: 1 }, count: 1L, consume_items: false }
 			]
-			x: 9.0d
-			y: 22.2d
+			x: 16.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0F03000010"
@@ -273,8 +289,8 @@
 			tasks: [
 				{ id: "544D7C0F04000010", type: "checkmark" }
 			]
-			x: 13.5d
-			y: 20.4d
+			x: 20.0d
+			y: 16.0d
 		}
 		{
 			id: "544D7C0F03000011"
@@ -289,8 +305,98 @@
 			tasks: [
 				{ id: "544D7C0F04000011", type: "checkmark" }
 			]
-			x: 13.5d
-			y: 23.6d
+			x: 20.0d
+			y: 20.0d
+		}
+		{
+			id: "544DE31C00010001"
+			icon: { id: "pastel:pedestal_basic_amethyst" }
+			optional: true
+			rewards: [
+				{ id: "544DE31C00010003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE31C00010004", type: "item", item: { id: "pastel:amethyst_calcite_light", count: 1 }, count: 2, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE31C00010002", type: "advancement", advancement: "pastel:place_pedestal", criterion: "" }
+			]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE31C00020001"
+			icon: { id: "pastel:paintbrush" }
+			optional: true
+			rewards: [
+				{ id: "544DE31C00020003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE31C00020004", type: "item", item: { id: "pastel:chiseled_polished_calcite", count: 1 }, count: 4, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE31C00020002", type: "item", item: { id: "pastel:paintbrush", count: 1 }, count: 1L, consume_items: false }
+			]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			id: "544DE31C00030001"
+			icon: { id: "pastel:citrine_shard" }
+			optional: true
+			rewards: [
+				{ id: "544DE31C00030003", type: "xp", xp: 5, team_reward: false }
+				{ id: "544DE31C00030004", type: "item", item: { id: "pastel:polished_calcite_pillar", count: 1 }, count: 8, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE31C00030002", type: "advancement", advancement: "pastel:collect_all_basic_shards", criterion: "" }
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "544DE31C00040001"
+			icon: { id: "pastel:pedestal_all_basic" }
+			optional: true
+			rewards: [
+				{ id: "544DE31C00040003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE31C00040004", type: "item", item: { id: "pastel:calcite_bricks", count: 1 }, count: 32, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE31C00040002", type: "advancement", advancement: "pastel:craft_cmy_pedestal", criterion: "" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "544DE31C00050001"
+			icon: { id: "pastel:multitool" }
+			optional: true
+			rewards: [
+				{ id: "544DE31C00050003", type: "xp", xp: 15, team_reward: false }
+				{ id: "544DE31C00050004", type: "item", item: { id: "pastel:amethyst_chime", count: 1 }, count: 1, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE31C00050002", type: "advancement", advancement: "tmm:quests/pastel_multitool", criterion: "" }
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "544DE31C00060001"
+			icon: { id: "pastel:shimmerstone_gem" }
+			optional: true
+			rewards: [
+				{ id: "544DE31C00060003", type: "xp", xp: 10, team_reward: false }
+				{ id: "544DE31C00060004", type: "item", item: { id: "pastel:polished_basalt", count: 1 }, count: 16, team_reward: false }
+			]
+			size: 1.0d
+			tasks: [
+				{ id: "544DE31C00060002", type: "advancement", advancement: "pastel:collect_shimmerstone", criterion: "" }
+			]
+			x: 8.0d
+			y: -8.0d
 		}
 	]
 }

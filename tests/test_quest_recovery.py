@@ -42,6 +42,10 @@ class Recovery(unittest.TestCase):
         foliot = "544D7C0E03000004"
         djinni = "544D7C0E03000006"
         shortcuts = {
+            # Fading follows the first craft. The Focus serves a separate branch.
+            "544D7C0F03000002": (None, "544D303001000001"),
+            "544D7C0F03000003": (None, "544D7C0F03000002"),
+            "544D7C0F03000004": ("544D7C0F03000002", "544D7C0F03000003"),
             "544D8C1003000003": (None, "544D8C1003000002"),  # a Magic Map Focus is optional
             # Scriptor books and expeditions can be found in any order.
             "544D7B0300000004": (None, "544D303001400001"),  # trade via desk
@@ -100,9 +104,15 @@ class Recovery(unittest.TestCase):
             "0E": "twilight_forest_final_boss:a_tussel_with_calamity",
             "10": "twilight_lootr:boss_chest",
         }
-        for suffix, advancement in twilight.items():
-            quest = "544D8C10030000" + suffix
-            task = "544D8C10040000" + suffix
+        boolean_updates = {
+            "544D8C10030000" + suffix: ("544D8C10040000" + suffix, goal)
+            for suffix, goal in twilight.items()
+        }
+        boolean_updates.update({
+            "544D7C0F03000002": ("544D7C0F04000002", "pastel:craft_using_pedestal"),
+            "544D7C0F03000003": ("544D7C0F04000003", "pastel:build_basic_pedestal_structure"),
+        })
+        for quest, (task, advancement) in boolean_updates.items():
             updated = f'id: "{task}", type: "advancement", advancement: "{advancement}", criterion: ""'
             self.assertIn(updated, self.blocks[quest], quest)
             ids, parents, payload = legacy[quest]

@@ -12891,8 +12891,8 @@
       },
       "reward": {
         "xp": 2,
-        "item": "pastel:amethyst_powder",
-        "count": 1
+        "item": "pastel:polished_calcite",
+        "count": 3
       },
       "depends": null,
       "optional": true,
@@ -12905,14 +12905,15 @@
       "chapter": "Pastel",
       "title": "A Brush Made of Wool",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "pastel:craft_using_pedestal"
       },
       "reward": {
         "xp": 5,
-        "item": "pastel:yellow_pigment",
+        "item": "pastel:notched_polished_calcite",
         "count": 4
       },
-      "depends": "The First Three Colors",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0F03000002",
       "task_id": "544D7C0F04000002",
@@ -12923,14 +12924,15 @@
       "chapter": "Pastel",
       "title": "The Three-Color Stand",
       "criterion": {
-        "type": "checkmark"
+        "type": "advancement",
+        "id": "pastel:build_basic_pedestal_structure"
       },
       "reward": {
         "xp": 5,
-        "item": "pastel:magenta_pigment",
-        "count": 4
+        "item": "pastel:amethyst_powder",
+        "count": 1
       },
-      "depends": "A Brush Made of Wool",
+      "depends": null,
       "optional": true,
       "quest_id": "544D7C0F03000003",
       "task_id": "544D7C0F04000003",
@@ -12948,7 +12950,7 @@
         "item": "pastel:green_pigment",
         "count": 3
       },
-      "depends": "The Three-Color Stand",
+      "depends": "A Brush Made of Wool",
       "optional": true,
       "quest_id": "544D7C0F03000004",
       "task_id": "544D7C0F04000004",
@@ -13196,6 +13198,121 @@
       "task_id": "544D7C0F04000011",
       "xp_reward_id": "544D7C0F05000011",
       "item_reward_id": "544D7C0F06000011"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Leave the Top Clear",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:place_pedestal"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "pastel:amethyst_calcite_light",
+        "count": 2
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE31C00010001",
+      "task_id": "544DE31C00010002",
+      "xp_reward_id": "544DE31C00010003",
+      "item_reward_id": "544DE31C00010004"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "A Little Weight Behind It",
+      "criterion": {
+        "type": "item",
+        "id": "pastel:paintbrush",
+        "count": 1
+      },
+      "reward": {
+        "xp": 5,
+        "item": "pastel:chiseled_polished_calcite",
+        "count": 4
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE31C00020001",
+      "task_id": "544DE31C00020002",
+      "xp_reward_id": "544DE31C00020003",
+      "item_reward_id": "544DE31C00020004"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Yellow Between the Hills",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:collect_all_basic_shards"
+      },
+      "reward": {
+        "xp": 5,
+        "item": "pastel:polished_calcite_pillar",
+        "count": 8
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE31C00030001",
+      "task_id": "544DE31C00030002",
+      "xp_reward_id": "544DE31C00030003",
+      "item_reward_id": "544DE31C00030004"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Three Across the Top",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:craft_cmy_pedestal"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "pastel:calcite_bricks",
+        "count": 32
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE31C00040001",
+      "task_id": "544DE31C00040002",
+      "xp_reward_id": "544DE31C00040003",
+      "item_reward_id": "544DE31C00040004"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "One Tool for the Road",
+      "criterion": {
+        "type": "advancement",
+        "id": "tmm:quests/pastel_multitool"
+      },
+      "reward": {
+        "xp": 15,
+        "item": "pastel:amethyst_chime",
+        "count": 1
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE31C00050001",
+      "task_id": "544DE31C00050002",
+      "xp_reward_id": "544DE31C00050003",
+      "item_reward_id": "544DE31C00050004"
+    },
+    {
+      "chapter": "Pastel",
+      "title": "Light in a Familiar Wall",
+      "criterion": {
+        "type": "advancement",
+        "id": "pastel:collect_shimmerstone"
+      },
+      "reward": {
+        "xp": 10,
+        "item": "pastel:polished_basalt",
+        "count": 16
+      },
+      "depends": null,
+      "optional": true,
+      "quest_id": "544DE31C00060001",
+      "task_id": "544DE31C00060002",
+      "xp_reward_id": "544DE31C00060003",
+      "item_reward_id": "544DE31C00060004"
     },
     {
       "chapter": "Primal Magick",
